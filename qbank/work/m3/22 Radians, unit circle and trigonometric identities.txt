@@ -1,0 +1,253 @@
+title: Radian measure, the unit circle and trigonometric identities
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 3.4–3.6 and AHL 3.9–3.10: radians, arc length and sector area, exact values from the unit circle, $\sin^2\theta+\cos^2\theta=1$ and double-angle identities; questions marked (AHL) use reciprocal ratios, their Pythagorean identities, compound angle identities and the double angle identity for tan. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given.
+intro: $\pi$ radians $=180^\circ$. For a sector of radius $r$ and angle $\theta$ radians: arc length $l=r\theta$, area $A=\tfrac12r^2\theta$.
+intro: On the unit circle the point at angle $\theta$ is $(\cos\theta,\sin\theta)$ and $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$. Exact values come from $\theta=0,\tfrac{\pi}{6},\tfrac{\pi}{4},\tfrac{\pi}{3},\tfrac{\pi}{2}$ and the signs in each quadrant.
+intro: $\cos^2\theta+\sin^2\theta=1$; $\sin2\theta=2\sin\theta\cos\theta$; $\cos2\theta=\cos^2\theta-\sin^2\theta=2\cos^2\theta-1=1-2\sin^2\theta$.
+intro: (AHL) $\sec\theta=\dfrac{1}{\cos\theta}$, $\csc\theta=\dfrac{1}{\sin\theta}$, $\cot\theta=\dfrac{1}{\tan\theta}$; $1+\tan^2\theta=\sec^2\theta$ and $1+\cot^2\theta=\csc^2\theta$.
+intro: (AHL) $\sin(A\pm B)=\sin A\cos B\pm\cos A\sin B$; $\cos(A\pm B)=\cos A\cos B\mp\sin A\sin B$; $\tan(A\pm B)=\dfrac{\tan A\pm\tan B}{1\mp\tan A\tan B}$; $\tan2\theta=\dfrac{2\tan\theta}{1-\tan^2\theta}$.
+
+@mc
+[No calculator] What is $225^\circ$ in radians?
+A. $\dfrac{3\pi}{4}$
+B. $\dfrac{4\pi}{5}$
+C. $\dfrac{5\pi}{4}$
+D. $\dfrac{5\pi}{2}$
+= C | $225\times\dfrac{\pi}{180}=\dfrac{5\pi}{4}$. $\tfrac{3\pi}{4}$ is $135^\circ$ (the reference angle placed in the wrong quadrant), $\tfrac{4\pi}{5}$ comes from inverting the fraction $\tfrac{225}{180}=\tfrac54$, and $\tfrac{5\pi}{2}$ comes from using $\tfrac{\pi}{90}$ instead of $\tfrac{\pi}{180}$.
+
+@mc
+[No calculator] A sector of a circle has radius $8$ cm and angle $0.75$ radians. What is the perimeter of the sector?
+A. $14$ cm
+B. $22$ cm
+C. $24$ cm
+D. $48$ cm
+= B | The arc length is $8\times0.75=6$ cm, and the perimeter adds both radii: $6+8+8=22$ cm. $14$ cm includes only one radius, $24$ is the area $\tfrac12\times64\times0.75$ in $\text{cm}^2$, not a length, and $48$ is the area without the factor $\tfrac12$.
+
+@mc
+[No calculator] What is the exact value of $\tan\dfrac{5\pi}{6}$?
+A. $-\sqrt3$
+B. $-\dfrac{1}{\sqrt3}$
+C. $\dfrac{1}{\sqrt3}$
+D. $\sqrt3$
+= B | $\tfrac{5\pi}{6}$ is in the second quadrant with reference angle $\tfrac{\pi}{6}$; there $\sin>0$ and $\cos<0$, so $\tan\tfrac{5\pi}{6}=-\tan\tfrac{\pi}{6}=-\tfrac{1}{\sqrt3}$. $-\sqrt3$ uses the reference angle $\tfrac{\pi}{3}$, $\tfrac{1}{\sqrt3}$ ignores the sign in the second quadrant, and $\sqrt3$ makes both errors.
+
+@mc
+[No calculator] Given that $\sin\theta=-\tfrac35$ and $\pi<\theta<\tfrac{3\pi}{2}$, what is the value of $\sin2\theta$?
+A. $-\dfrac{24}{25}$
+B. $-\dfrac{6}{5}$
+C. $\dfrac{7}{25}$
+D. $\dfrac{24}{25}$
+= D | In the third quadrant $\cos\theta<0$, so $\cos\theta=-\tfrac45$ and $\sin2\theta=2\left(-\tfrac35\right)\left(-\tfrac45\right)=\tfrac{24}{25}$. $-\tfrac{24}{25}$ takes $\cos\theta=+\tfrac45$, $-\tfrac65$ is simply $2\sin\theta$, and $\tfrac{7}{25}$ is $\cos2\theta=1-2\sin^2\theta$, not $\sin2\theta$.
+
+@mc
+(AHL) [No calculator] Given that $\tan x=2$ and $0<x<\tfrac{\pi}{2}$, what is the exact value of $\sec x$?
+A. $\dfrac{1}{\sqrt5}$
+B. $\dfrac{\sqrt5}{2}$
+C. $\sqrt3$
+D. $\sqrt5$
+= D | $\sec^2x=1+\tan^2x=5$, and $\sec x>0$ in the first quadrant, so $\sec x=\sqrt5$. $\tfrac{1}{\sqrt5}$ is $\cos x$, $\tfrac{\sqrt5}{2}$ is $\csc x$, and $\sqrt3$ comes from $1+\tan x$ instead of $1+\tan^2x$.
+
+@mc
+(AHL) [No calculator] What is the exact value of $\cos75^\circ$?
+A. $\dfrac{\sqrt6-\sqrt2}{4}$
+B. $\dfrac{\sqrt6}{4}$
+C. $\dfrac{\sqrt6+\sqrt2}{4}$
+D. $\dfrac{\sqrt2+\sqrt3}{2}$
+= A | $\cos(45^\circ+30^\circ)=\cos45^\circ\cos30^\circ-\sin45^\circ\sin30^\circ=\tfrac{\sqrt6}{4}-\tfrac{\sqrt2}{4}$. Using a plus sign gives $\tfrac{\sqrt6+\sqrt2}{4}$ (which is $\cos15^\circ$), $\tfrac{\sqrt6}{4}$ keeps only the product of cosines, and $\tfrac{\sqrt2+\sqrt3}{2}$ wrongly assumes $\cos(A+B)=\cos A+\cos B$; it is greater than $1$, so it cannot be a cosine.
+
+@sa 4
+[No calculator] A sector of a circle has area $15\ \text{cm}^2$ and arc length $6$ cm. Find the radius of the circle and the angle of the sector in radians.
+= $\tfrac12r^2\theta=15$ and $r\theta=6$ M1
+$\tfrac12r(r\theta)=15\Rightarrow3r=15$ M1
+$r=5$ cm A1
+$\theta=\dfrac65=1.2$ radians A1
+
+@sa 5
+[No calculator] Given that $\cos\theta=\tfrac23$ and $\tfrac{3\pi}{2}<\theta<2\pi$, find the exact values of
+(a) $\sin\theta$ [2]
+(b) $\sin2\theta$ [2]
+(c) $\cos2\theta$ [1]
+= (a) $\sin^2\theta=1-\tfrac49=\tfrac59$ M1
+$\sin\theta<0$ in the fourth quadrant, so $\sin\theta=-\dfrac{\sqrt5}{3}$ A1
+(b) $\sin2\theta=2\left(-\dfrac{\sqrt5}{3}\right)\left(\dfrac23\right)$ M1 $=-\dfrac{4\sqrt5}{9}$ A1
+(c) $\cos2\theta=2\times\tfrac49-1=-\dfrac19$ A1
+
+@sa 4
+[No calculator]
+(a) Show that $(\sin x+\cos x)^2=1+\sin2x$. [2]
+(b) Given that $\sin2x=\tfrac14$ and $0<x<\tfrac{\pi}{2}$, find the exact value of $\sin x+\cos x$. [2]
+= (a) $(\sin x+\cos x)^2=\sin^2x+2\sin x\cos x+\cos^2x$ M1
+$=1+\sin2x$ A1 AG
+(b) $(\sin x+\cos x)^2=\tfrac54$ M1
+$\sin x$ and $\cos x$ are both positive, so $\sin x+\cos x=\dfrac{\sqrt5}{2}$ A1
+
+@sa 5
+[Calculator] A chord $AB$ of a circle with centre $O$ and radius $10$ cm subtends an angle $AOB=\tfrac{2\pi}{3}$ at the centre.
+(a) Find the length of the chord $AB$. [2]
+(b) Find the area of the minor segment cut off by $AB$. [3]
+= (a) $AB^2=10^2+10^2-2\times100\cos\tfrac{2\pi}{3}=300$ M1
+$AB=10\sqrt3=17.3$ cm A1
+(b) Sector $=\tfrac12\times100\times\tfrac{2\pi}{3}=104.72$; triangle $=\tfrac12\times100\times\sin\tfrac{2\pi}{3}=43.30$ M1A1
+Segment $=61.4\ \text{cm}^2$ A1
+
+@sa 3
+[No calculator] Write down the exact values of
+(a) $\sin\dfrac{7\pi}{6}$ [1]
+(b) $\cos\left(-\dfrac{\pi}{4}\right)$ [1]
+(c) $\tan\dfrac{2\pi}{3}$ [1]
+= (a) $-\dfrac12$ A1
+(b) $\dfrac{\sqrt2}{2}$ (accept $\dfrac{1}{\sqrt2}$) A1
+(c) $-\sqrt3$ A1
+
+@sa 4
+(AHL) [No calculator] Prove that $\dfrac{1+\tan^2x}{1+\cot^2x}=\tan^2x$, for all $x$ where both sides are defined.
+= Using $1+\tan^2x=\sec^2x$ and $1+\cot^2x=\csc^2x$ M1
+LHS $=\dfrac{\sec^2x}{\csc^2x}$ A1
+$=\dfrac{1/\cos^2x}{1/\sin^2x}=\dfrac{\sin^2x}{\cos^2x}$ M1
+$=\tan^2x=$ RHS A1 AG
+
+@sa 5
+(AHL) [No calculator] Angle $A$ is acute with $\sin A=\tfrac35$, and angle $B$ is obtuse with $\cos B=-\tfrac{5}{13}$.
+(a) Find $\cos A$ and $\sin B$. [2]
+(b) Find the exact value of $\sin(A+B)$. [2]
+(c) Find the exact value of $\cos(A-B)$. [1]
+= (a) $\cos A=\tfrac45$ A1; $\sin B=\tfrac{12}{13}$ (positive since $B$ is obtuse) A1
+(b) $\sin(A+B)=\tfrac35\left(-\tfrac{5}{13}\right)+\tfrac45\times\tfrac{12}{13}$ M1 $=\dfrac{33}{65}$ A1
+(c) $\cos(A-B)=\tfrac45\left(-\tfrac{5}{13}\right)+\tfrac35\times\tfrac{12}{13}=\dfrac{16}{65}$ A1
+
+@sa 4
+(AHL) [No calculator] By writing $\dfrac{\pi}{12}=\dfrac{\pi}{3}-\dfrac{\pi}{4}$, show that $\tan\dfrac{\pi}{12}=2-\sqrt3$.
+= $\tan\left(\tfrac{\pi}{3}-\tfrac{\pi}{4}\right)=\dfrac{\sqrt3-1}{1+\sqrt3\times1}$ M1A1
+Multiplying numerator and denominator by $\sqrt3-1$: $\dfrac{(\sqrt3-1)^2}{3-1}$ M1
+$=\dfrac{4-2\sqrt3}{2}=2-\sqrt3$ A1 AG
+
+@sa 4
+[No calculator] A pendulum of length $60$ cm swings so that its tip moves along an arc of length $15$ cm.
+(a) Find the angle of swing in radians. [1]
+(b) Find the area swept out by the pendulum in one swing. [2]
+(c) Without a calculator, explain whether the angle of swing is more or less than $15^\circ$. [1]
+= (a) $\theta=\dfrac{15}{60}=0.25$ rad A1
+(b) $\tfrac12\times60^2\times0.25$ M1 $=450\ \text{cm}^2$ A1
+(c) $15^\circ=\dfrac{15\pi}{180}=\dfrac{\pi}{12}>\dfrac{3}{12}=0.25$, so the swing is less than $15^\circ$ R1
+
+@sa 5
+(AHL) [No calculator] Show that $\cos3x=4\cos^3x-3\cos x$.
+= $\cos3x=\cos(2x+x)=\cos2x\cos x-\sin2x\sin x$ M1A1
+$=(2\cos^2x-1)\cos x-2\sin^2x\cos x$ A1
+$=2\cos^3x-\cos x-2(1-\cos^2x)\cos x$ M1
+$=4\cos^3x-3\cos x$ A1 AG
+
+@sa 4
+(AHL) [No calculator] Given that $\csc\theta=-3$ and $\pi<\theta<\tfrac{3\pi}{2}$, find the exact values of $\cot\theta$ and $\sec\theta$.
+= $\cot^2\theta=\csc^2\theta-1=8$ M1
+In the third quadrant $\tan\theta>0$, so $\cot\theta=2\sqrt2$ A1
+$\sin\theta=-\tfrac13$, $\cos\theta=-\dfrac{2\sqrt2}{3}$ (negative in the third quadrant) M1
+$\sec\theta=-\dfrac{3}{2\sqrt2}=-\dfrac{3\sqrt2}{4}$ A1
+
+@st 9 A sector-shaped flower bed
+[No calculator] A gardener has $40$ m of edging to surround a flower bed in the shape of a sector of a circle, with radius $r$ m and angle $\theta$ radians. All of the edging is used.
+(a) Show that $\theta=\dfrac{40-2r}{r}$. [2]
+(b) Show that the area of the bed is $A=20r-r^2$. [2]
+(c) Find the value of $r$ that gives the maximum area, and the corresponding values of $\theta$ and $A$. [3]
+(d) Given that $\theta\leq2\pi$, show that $r\geq\dfrac{20}{\pi+1}$. [2]
+= (a) Perimeter $=2r+r\theta=40$ M1, so $\theta=\dfrac{40-2r}{r}$ A1 AG
+(b) $A=\tfrac12r^2\theta=\tfrac12r^2\times\dfrac{40-2r}{r}$ M1 $=\tfrac12r(40-2r)=20r-r^2$ A1 AG
+(c) $A=100-(r-10)^2$, so the maximum is at $r=10$ m M1A1
+$\theta=2$ radians and $A=100\ \text{m}^2$ A1
+(d) $\dfrac{40-2r}{r}\leq2\pi\Rightarrow40\leq(2\pi+2)r$ M1
+$r\geq\dfrac{40}{2\pi+2}=\dfrac{20}{\pi+1}$ A1 AG
+
+@st 10 Overlapping circles
+[No calculator] Two circles, each of radius $6$ cm, have centres $P$ and $Q$ with $PQ=6$ cm. The circles intersect at $A$ and $B$.
+(a) Explain why triangle $APQ$ is equilateral, and hence write down angle $APB$ in radians. [3]
+(b) Find the exact area of the sector $PAB$ of the circle with centre $P$ (the minor sector). [2]
+(c) Find the exact area of triangle $PAB$. [2]
+(d) Hence show that the area of the region common to both circles is $24\pi-18\sqrt3\ \text{cm}^2$. [3]
+= (a) $PA=QA=6$ (radii) and $PQ=6$, so all three sides are $6$ R1
+Angle $APQ=\tfrac{\pi}{3}$, and by symmetry about $PQ$, angle $APB=\tfrac{2\pi}{3}$ M1A1
+(b) $\tfrac12\times36\times\tfrac{2\pi}{3}=12\pi$ M1A1
+(c) $\tfrac12\times36\times\sin\tfrac{2\pi}{3}=9\sqrt3$ M1A1
+(d) One segment $=12\pi-9\sqrt3$ M1
+The common region consists of two congruent segments (one in each circle, either side of $AB$) R1
+$2(12\pi-9\sqrt3)=24\pi-18\sqrt3$ A1 AG
+
+@st 9 A cone from a sector
+[Calculator] A sector of a circle with radius $12$ cm and angle $\tfrac{5\pi}{6}$ radians is cut from card. The two straight edges are joined, without overlap, to form the curved surface of a cone.
+(a) Find the arc length of the sector, in terms of $\pi$. [1]
+(b) Hence show that the base radius of the cone is $5$ cm. [2]
+(c) Write down the slant height of the cone and find its vertical height. [2]
+(d) Find the volume of the cone. [2]
+(e) Verify that the area of the sector equals the curved surface area of the cone. [2]
+= (a) $12\times\tfrac{5\pi}{6}=10\pi$ cm A1
+(b) The arc becomes the circumference of the base: $2\pi r=10\pi$ M1A1, so $r=5$ cm AG
+(c) Slant height $12$ cm A1; $h=\sqrt{144-25}=\sqrt{119}=10.9$ cm A1
+(d) $V=\tfrac13\pi\times25\times\sqrt{119}$ M1 $=286\ \text{cm}^3$ (285.6…) A1
+(e) Sector: $\tfrac12\times144\times\tfrac{5\pi}{6}=60\pi$ A1; cone: $\pi\times5\times12=60\pi$ A1
+
+@st 10 Exact values for one-eighth of a turn
+[No calculator]
+(a) Starting from $\cos2\theta=\cos^2\theta-\sin^2\theta$, show that $\cos2\theta=1-2\sin^2\theta$. [1]
+(b) Use (a) with $\theta=\dfrac{\pi}{8}$ to show that $\sin\dfrac{\pi}{8}=\dfrac{\sqrt{2-\sqrt2}}{2}$. [4]
+(c) Find a similar exact expression for $\cos\dfrac{\pi}{8}$. [2]
+(d) Hence show that $\tan\dfrac{\pi}{8}=\sqrt2-1$. [3]
+= (a) $\cos^2\theta=1-\sin^2\theta$, so $\cos2\theta=1-\sin^2\theta-\sin^2\theta=1-2\sin^2\theta$ A1 AG
+(b) $\cos\tfrac{\pi}{4}=1-2\sin^2\tfrac{\pi}{8}$ M1
+$\sin^2\tfrac{\pi}{8}=\dfrac{1-\tfrac{\sqrt2}{2}}{2}=\dfrac{2-\sqrt2}{4}$ A1
+$\sin\tfrac{\pi}{8}>0$ because $\tfrac{\pi}{8}$ is in the first quadrant R1
+$\sin\tfrac{\pi}{8}=\dfrac{\sqrt{2-\sqrt2}}{2}$ A1 AG
+(c) $\cos^2\tfrac{\pi}{8}=1-\dfrac{2-\sqrt2}{4}=\dfrac{2+\sqrt2}{4}$ M1; $\cos\tfrac{\pi}{8}=\dfrac{\sqrt{2+\sqrt2}}{2}$ A1
+(d) $\tan\tfrac{\pi}{8}=\sqrt{\dfrac{2-\sqrt2}{2+\sqrt2}}$ M1
+$=\sqrt{\dfrac{(2-\sqrt2)^2}{(2+\sqrt2)(2-\sqrt2)}}=\sqrt{\dfrac{(2-\sqrt2)^2}{2}}$ A1
+$=\dfrac{2-\sqrt2}{\sqrt2}=\sqrt2-1$ A1 AG
+
+@st 12 A drive belt
+[Calculator] A drive belt passes tightly around two pulleys, modelled as circles with radii $15$ cm and $5$ cm, whose centres $A$ and $B$ are $40$ cm apart. The belt does not cross itself. Each straight section of belt is a common tangent, touching the large pulley at $P$ and the small pulley at $Q$, so that $AP$ and $BQ$ are both perpendicular to $PQ$, and $APQB$ is a trapezium.
+(a) By drawing a line through $B$ parallel to $PQ$, show that $PQ=\sqrt{1500}$ cm. [3]
+(b) Let $\varphi$ be the angle between $AB$ and that parallel line. Show that $\varphi=0.253$ radians, correct to 3 significant figures. [2]
+(c) The belt is in contact with the large pulley through an angle of $\pi+2\varphi$ radians. Write down the angle of contact with the small pulley. [1]
+(d) Find the total length of the belt. [4]
+(e) Explain why the large pulley has more than half its circumference in contact with the belt. [2]
+= (a) The line through $B$ parallel to $PQ$ meets $AP$ at $N$, with $BN=PQ$ and $AN=15-5=10$ cm M1A1
+$PQ=\sqrt{40^2-10^2}=\sqrt{1500}$ $(38.7$ cm$)$ A1 AG
+(b) $\sin\varphi=\dfrac{10}{40}$ M1; $\varphi=0.2527\ldots=0.253$ A1 AG
+(c) $\pi-2\varphi$ A1
+(d) Large arc $=15(\pi+2\varphi)=54.70$ A1; small arc $=5(\pi-2\varphi)=13.18$ A1
+Straight sections $=2\sqrt{1500}=77.46$ M1
+Total $=145$ cm (145.3…) A1
+(e) The tangents are tilted towards the small pulley, so they touch the large pulley beyond the diameter perpendicular to $AB$ R1
+hence the contact angle $\pi+2\varphi$ exceeds $\pi$ A1
+
+@st 17 Investigation: exact trigonometric values for 36° and 72°
+(AHL) [No calculator] In this investigation, $\theta=36^\circ=\dfrac{\pi}{5}$.
+(a) Use compound angle identities to show that $\sin3x=3\sin x-4\sin^3x$. [4]
+(b) Explain why $\sin3\theta=\sin2\theta$. [2]
+(c) Hence show that $4\cos^2\theta-2\cos\theta-1=0$. [4]
+(d) Solve this equation and deduce that $\cos36^\circ=\dfrac{1+\sqrt5}{4}$. [3]
+(e) Find the exact value of $\cos72^\circ$, and hence write down the exact value of $\sin18^\circ$. [4]
+= (a) $\sin3x=\sin(2x+x)=\sin2x\cos x+\cos2x\sin x$ M1
+$=2\sin x\cos^2x+(1-2\sin^2x)\sin x$ A1
+$=2\sin x(1-\sin^2x)+\sin x-2\sin^3x$ M1
+$=3\sin x-4\sin^3x$ A1 AG
+(b) $5\theta=180^\circ$, so $3\theta=180^\circ-2\theta$ M1
+and $\sin(180^\circ-\alpha)=\sin\alpha$ gives $\sin3\theta=\sin2\theta$ R1
+(c) $3\sin\theta-4\sin^3\theta=2\sin\theta\cos\theta$ M1
+Divide by $\sin\theta\neq0$: $3-4\sin^2\theta=2\cos\theta$ A1
+$3-4(1-\cos^2\theta)=2\cos\theta$ M1
+$4\cos^2\theta-2\cos\theta-1=0$ A1 AG
+(d) $\cos\theta=\dfrac{2\pm\sqrt{4+16}}{8}=\dfrac{1\pm\sqrt5}{4}$ M1A1
+$\cos36^\circ>0$, so $\cos36^\circ=\dfrac{1+\sqrt5}{4}$ R1 AG
+(e) $\cos72^\circ=2\cos^236^\circ-1=2\times\dfrac{6+2\sqrt5}{16}-1$ M1A1
+$=\dfrac{\sqrt5-1}{4}$ A1
+$\sin18^\circ=\cos72^\circ=\dfrac{\sqrt5-1}{4}$ A1
+
+@st 10 The half-angle tangent substitution
+(AHL) [No calculator] Let $t=\tan\dfrac{x}{2}$, where $-\pi<x<\pi$.
+(a) Show that $\cos^2\dfrac{x}{2}=\dfrac{1}{1+t^2}$. [2]
+(b) Hence show that $\sin x=\dfrac{2t}{1+t^2}$. [3]
+(c) Show that $\cos x=\dfrac{1-t^2}{1+t^2}$. [3]
+(d) Given that $\tan\dfrac{x}{2}=\dfrac13$, find the exact values of $\sin x$ and $\cos x$. [2]
+= (a) $1+\tan^2\tfrac{x}{2}=\sec^2\tfrac{x}{2}$ M1, so $\cos^2\tfrac{x}{2}=\dfrac{1}{1+t^2}$ A1 AG
+(b) $\sin x=2\sin\tfrac{x}{2}\cos\tfrac{x}{2}$ M1 $=2\tan\tfrac{x}{2}\cos^2\tfrac{x}{2}$ M1
+$=\dfrac{2t}{1+t^2}$ A1 AG
+(c) $\cos x=2\cos^2\tfrac{x}{2}-1$ M1 $=\dfrac{2}{1+t^2}-1$ A1 $=\dfrac{1-t^2}{1+t^2}$ A1 AG
+(d) $\sin x=\dfrac{2/3}{10/9}=\dfrac35$ A1; $\cos x=\dfrac{8/9}{10/9}=\dfrac45$ A1

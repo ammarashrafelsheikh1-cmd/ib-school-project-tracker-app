@@ -1,0 +1,248 @@
+title: Tangents, normals, stationary points and curve sketching
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL content: tangents and normals, increasing and decreasing functions, the second derivative, local maxima and minima, points of inflection, and the graphical relationships between $f$, $f'$ and $f''$. Questions marked (AHL) use additional higher level derivatives. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given.
+intro: Tangent at $x=a$: $y-f(a)=f'(a)(x-a)$. Normal at $x=a$: gradient $-\dfrac{1}{f'(a)}$ (when $f'(a)\neq0$).
+intro: $f$ is increasing where $f'(x)>0$ and decreasing where $f'(x)<0$; stationary points satisfy $f'(x)=0$.
+intro: Second derivative test: $f'(a)=0$ and $f''(a)<0$ gives a local maximum, $f''(a)>0$ a local minimum; if $f''(a)=0$ the test fails, so look at the sign of $f'$ on each side.
+intro: A point of inflection is where the concavity changes, so $f''$ changes sign there; $f''(a)=0$ alone is not enough. A stationary point of inflection has $f'(a)=0$ as well.
+intro: Graph links: zeros of $f'$ where it changes sign are turning points of $f$; turning points of $f'$ are points of inflection of $f$; $f$ is concave up where $f'$ is increasing.
+
+@mc
+[No calculator] Find the equation of the tangent to the curve $y=x^{3}-2x$ at the point where $x=1$.
+A. $y=-x$
+B. $y=x$
+C. $y=3x-4$
+D. $y=x-2$
+= D | $y'=3x^{2}-2$, so the gradient at $x=1$ is $1$, and the point is $(1,\,-1)$. The tangent is $y+1=1(x-1)$, i.e. $y=x-2$. The line $y=-x$ is the normal at that point, $y=x$ passes through $(1,1)$ instead of $(1,-1)$, and $y=3x-4$ uses gradient $3$ from differentiating only the $x^{3}$ term.
+
+@mc
+[No calculator] Find the equation of the normal to the curve $y=e^{2x}$ at the point where $x=0$.
+A. $y=2x+1$
+B. $y=-\dfrac{1}{2}x+1$
+C. $y=\dfrac{1}{2}x+1$
+D. $y=-2x+1$
+= B | $y'=2e^{2x}$, so the tangent gradient at $(0,\,1)$ is $2$ and the normal gradient is $-\dfrac12$, giving $y=-\dfrac12x+1$. The line $y=2x+1$ is the tangent, $y=\dfrac12x+1$ forgets the minus sign in the negative reciprocal, and $y=-2x+1$ only changes the sign without taking the reciprocal.
+
+@mc
+The graph of $y=f'(x)$ crosses the $x$-axis at $x=2$, with $f'(x)>0$ just to the left of $x=2$ and $f'(x)<0$ just to the right. What can be concluded about the graph of $y=f(x)$?
+A. It has a local maximum point at $x=2$.
+B. It has a local minimum point at $x=2$.
+C. It has a point of inflection at $x=2$.
+D. It crosses the $x$-axis at $x=2$.
+= A | $f$ is increasing to the left of $x=2$ and decreasing to the right, so $f$ has a local maximum there. A local minimum would need $f'$ to change from negative to positive. A point of inflection of $f$ corresponds to a turning point of $f'$, not to a zero where $f'$ changes sign. A zero of $f'$ says nothing about the value of $f(2)$ itself.
+
+@mc
+The second derivative of a function $f$ is $f''(x)=(x-1)^{2}(x-3)$. At which values of $x$ does the graph of $y=f(x)$ have a point of inflection?
+A. $x=1$ only
+B. $x=3$ only
+C. $x=1$ and $x=3$
+D. $x=\dfrac{7}{3}$ only
+= B | $(x-1)^{2}\geq0$, so the sign of $f''$ is the sign of $x-3$: $f''$ changes sign at $x=3$ but not at $x=1$, where it is negative on both sides. A point of inflection needs a change of concavity, so $f''(1)=0$ alone is not enough. The value $\dfrac73$ is where $f'''(x)=0$, which is not the condition for inflection of $f$.
+
+@mc
+[No calculator] Let $f(x)=x^{3}-6x^{2}+9x+1$. Find the set of values of $x$ for which $f$ is decreasing.
+A. $x<2$
+B. $x<1$ or $x>3$
+C. $1<x<3$
+D. $x>2$
+= C | $f'(x)=3x^{2}-12x+9=3(x-1)(x-3)$, which is negative between its roots, so $f$ is decreasing for $1<x<3$. The set $x<1$ or $x>3$ is where $f$ is increasing. The conditions $x<2$ and $x>2$ come from $f''(x)=6x-12$ and describe concavity, not whether $f$ is increasing or decreasing.
+
+@mc
+[No calculator] Let $f(x)=x^{4}-6x^{2}$. At which of these values of $x$ is the graph of $f$ both decreasing and concave down?
+A. $x=-1.5$
+B. $x=-0.5$
+C. $x=0.5$
+D. $x=1.5$
+= C | $f'(x)=4x\left(x^{2}-3\right)$ and $f''(x)=12\left(x^{2}-1\right)$. Concave down needs $-1<x<1$, which leaves $\pm0.5$; at $x=0.5$, $f'(0.5)=-5.5<0$ (decreasing), while at $x=-0.5$, $f'(-0.5)=5.5>0$ (increasing). At $x=1.5$ the graph is decreasing but concave up ($f''=15$), and at $x=-1.5$ it is increasing and concave up.
+
+@mc
+[No calculator] Which statement about the stationary point of the curve $y=xe^{-x}$ is correct?
+A. It is a local maximum at $\left(1,\,e^{-1}\right)$.
+B. It is a local minimum at $\left(1,\,e^{-1}\right)$.
+C. It is a local maximum at $\left(-1,\,-e\right)$.
+D. It is a local minimum at $\left(0,\,0\right)$.
+= A | $y'=e^{-x}-xe^{-x}=(1-x)e^{-x}$, which is zero only at $x=1$, where $y=e^{-1}$. $y''=(x-2)e^{-x}$ gives $y''(1)=-e^{-1}<0$, so it is a maximum, not a minimum. The point $(-1,-e)$ comes from a sign slip in solving $1-x=0$, and the origin is where the curve crosses the axes, not a stationary point ($y'(0)=1$).
+
+@sa 3
+[No calculator] Find the coordinates of the point on the curve $y=x^{2}-5x+3$ at which the tangent is parallel to the line $y=3x+1$.
+= $\dfrac{dy}{dx}=2x-5$ A1
+$2x-5=3$ M1, so $x=4$ and $y=16-20+3=-1$: the point is $(4,\,-1)$ A1
+
+@sa 5
+[No calculator] The tangent to the curve $y=\ln x$ at the point $P\left(a,\,\ln a\right)$ passes through the origin. Find the value of $a$ and the equation of this tangent.
+= $\dfrac{dy}{dx}=\dfrac1x$, so the gradient at $P$ is $\dfrac1a$ A1
+Tangent: $y-\ln a=\dfrac1a(x-a)$ M1
+Through $(0,0)$: $-\ln a=-1$ M1, so $a=e$ A1
+Tangent: $y=\dfrac{x}{e}$ A1
+
+@sa 5
+[No calculator] The point $P(4,\,4)$ lies on the curve $y=2\sqrt{x}$. The normal to the curve at $P$ meets the $x$-axis at $Q$. Find the area of triangle $OPQ$, where $O$ is the origin.
+= $\dfrac{dy}{dx}=x^{-1/2}$, so the tangent gradient at $P$ is $\dfrac12$ A1
+Normal gradient $-2$ M1; normal: $y-4=-2(x-4)$, i.e. $y=-2x+12$ A1
+$Q=(6,\,0)$ A1
+Area $=\dfrac12\times6\times4=12$ A1
+
+@sa 5
+[No calculator] The curve $y=x^{3}+ax^{2}+bx$ has a stationary point at $(1,\,-5)$.
+(a) Find the values of $a$ and $b$. [3]
+(b) Determine the nature of this stationary point. [2]
+= (a) $1+a+b=-5$ A1 and $y'(1)=3+2a+b=0$ A1
+Solving: $a=3$, $b=-9$ A1
+(b) $y''=6x+2a=6x+6$, so $y''(1)=12$ M1; $12>0$, so $(1,-5)$ is a local minimum A1
+
+@sa 6
+[No calculator] Let $f(x)=x^{4}-4x^{3}$. Find the coordinates of the stationary points of the graph of $f$ and determine their nature, justifying your answers.
+= $f'(x)=4x^{3}-12x^{2}=4x^{2}(x-3)$ M1A1
+Stationary points at $(0,\,0)$ and $(3,\,-27)$ A1
+$f''(x)=12x^{2}-24x$; $f''(3)=36>0$, so $(3,-27)$ is a local minimum A1
+$f''(0)=0$, so the second derivative test fails; $4x^{2}\geq0$, so $f'(x)<0$ on both sides of $x=0$ (near $0$) R1
+Hence $(0,0)$ is a stationary point of inflection (horizontal inflection) A1
+
+@sa 3
+[Calculator] Let $f(x)=x\sin x$ for $0\leq x\leq\pi$. Find the coordinates of the local maximum point of the graph of $f$.
+= $f'(x)=\sin x+x\cos x=0$ M1
+$x=2.03$ A1 (2.02875...), $f(x)=1.82$ A1 (1.81970...)
+Accept the maximum found directly from a graph on a GDC.
+
+@sa 6
+[No calculator] A function $f$ has derivative $f'(x)=(x+2)(x-1)^{2}$.
+(a) Find the $x$-coordinates of the stationary points of $f$ and determine their nature. [3]
+(b) Find the $x$-coordinates of the points of inflection of the graph of $f$. [3]
+= (a) Stationary at $x=-2$ and $x=1$ A1
+$f'$ changes from negative to positive at $x=-2$, so it is a local minimum R1
+$(x-1)^{2}\geq0$, so $f'$ is positive on both sides of $x=1$: a stationary point of inflection R1
+(b) $f''(x)=(x-1)^{2}+2(x+2)(x-1)=(x-1)(3x+3)=3(x-1)(x+1)$ M1A1
+$f''$ changes sign at both roots, so points of inflection at $x=-1$ and $x=1$ A1
+
+@sa 4
+[No calculator] Let $f(x)=e^{-x^{2}}$. Find the exact $x$-coordinates of the points of inflection of the graph of $f$, justifying that they are points of inflection.
+= $f'(x)=-2xe^{-x^{2}}$ A1
+$f''(x)=-2e^{-x^{2}}+4x^{2}e^{-x^{2}}=\left(4x^{2}-2\right)e^{-x^{2}}$ M1A1
+$f''(x)=0$ when $x=\pm\dfrac{1}{\sqrt2}$; $e^{-x^{2}}>0$ and $4x^{2}-2$ changes sign at each of these simple roots, so both are points of inflection R1
+
+@sa 4
+[No calculator] Let $f(x)=\ln\left(x^{2}+1\right)$. Find the set of values of $x$ for which the graph of $f$ is concave up.
+= $f'(x)=\dfrac{2x}{x^{2}+1}$ A1
+$f''(x)=\dfrac{2\left(x^{2}+1\right)-2x\cdot2x}{\left(x^{2}+1\right)^{2}}=\dfrac{2\left(1-x^{2}\right)}{\left(x^{2}+1\right)^{2}}$ M1A1
+Concave up when $f''(x)>0$: $-1<x<1$ A1
+
+@sa 3
+(AHL) [No calculator] Find the equation of the tangent to $y=\tan x$ at the point where $x=\dfrac{\pi}{4}$, and the $y$-intercept of this tangent.
+= $\dfrac{dy}{dx}=\sec^{2}x$, which is $2$ at $x=\dfrac{\pi}{4}$ A1
+$y-1=2\left(x-\dfrac{\pi}{4}\right)$, i.e. $y=2x+1-\dfrac{\pi}{2}$ A1
+$y$-intercept $1-\dfrac{\pi}{2}$ A1
+
+@sa 4
+[No calculator] The line $y=kx$ is a tangent to the curve $y=x^{2}+4$. Find the possible values of $k$ and the corresponding points of contact.
+= At the point $\left(a,\,a^{2}+4\right)$ the tangent gradient is $2a$ M1
+The tangent passes through the origin, so $a^{2}+4=2a\times a$ M1
+$a^{2}=4$, $a=\pm2$ A1
+$k=4$ with contact at $(2,\,8)$, and $k=-4$ with contact at $(-2,\,8)$ A1
+Accept a discriminant method: $x^{2}-kx+4=0$ has a repeated root, so $k^{2}=16$.
+
+@st 13 Sketching a quadratic times an exponential
+[No calculator] Let $f(x)=\left(x^{2}-3\right)e^{x}$, for $x\in\mathbb{R}$.
+(a) Find the exact $x$-intercepts of the graph of $f$. [2]
+(b) Show that $f'(x)=(x+3)(x-1)e^{x}$, and hence find the exact coordinates of the stationary points. [4]
+(c) Determine the nature of each stationary point. [2]
+(d) Given that $f''(x)=\left(x^{2}+4x-1\right)e^{x}$, find the exact $x$-coordinates of the points of inflection. [3]
+(e) Describe the behaviour of $f(x)$ as $x\to-\infty$, and hence state the range of $f$. [2]
+= (a) $e^{x}>0$, so $x^{2}-3=0$ M1; $x=\pm\sqrt3$ A1
+(b) $f'(x)=2xe^{x}+\left(x^{2}-3\right)e^{x}=\left(x^{2}+2x-3\right)e^{x}$ M1 $=(x+3)(x-1)e^{x}$ AG
+Stationary at $x=-3$ and $x=1$ A1; points $\left(-3,\,6e^{-3}\right)$ A1 and $\left(1,\,-2e\right)$ A1
+(c) $f'$ changes from positive to negative at $x=-3$: local maximum R1; from negative to positive at $x=1$: local minimum R1
+Accept the second derivative test: $f''(-3)=2e^{-3}\times(-1)<0$ and $f''(1)=4e>0$.
+(d) $x^{2}+4x-1=0$ M1; $x=-2\pm\sqrt5$ A1; these are simple roots, so $f''$ changes sign at each: both are points of inflection R1
+(e) As $x\to-\infty$, $e^{x}\to0$ faster than $x^{2}-3$ grows, so $f(x)\to0$ (from above) A1
+The global minimum is $-2e$ and $f$ is unbounded above as $x\to\infty$, so the range is $f(x)\geq-2e$ A1
+
+@st 8 Reading the graph of a derivative
+The graph of $y=f'(x)$ for $-2\leq x\leq5$ is described below (the graph of $f$ itself is not given).
+- It crosses the $x$-axis at $x=-1$, $x=2$ and $x=4$.
+- $f'(x)<0$ for $-2\leq x<-1$ and $2<x<4$; $f'(x)>0$ for $-1<x<2$ and $4<x\leq5$.
+- It has a local maximum point at $x=0.214$ and a local minimum point at $x=3.12$, and no other turning points.
+(a) Write down the $x$-coordinates of the local minimum points of $f$. Justify your answer. [2]
+(b) Write down the $x$-coordinate of the local maximum point of $f$. [1]
+(c) Find the $x$-coordinates of the points of inflection of the graph of $f$. Justify your answer. [2]
+(d) Write down the interval on which the graph of $f$ is concave down. [1]
+(e) Determine whether $f(4)$ is greater than or less than $f(2)$. Justify your answer. [2]
+= (a) $x=-1$ and $x=4$ A1; at each, $f'$ changes sign from negative to positive R1
+(b) $x=2$ A1
+(c) $x=0.214$ and $x=3.12$ A1; $f'$ has turning points there, so $f''$ changes sign and the concavity of $f$ changes R1
+(d) $0.214<x<3.12$ (where $f'$ is decreasing) A1
+(e) $f'(x)<0$ for $2<x<4$, so $f$ is decreasing on this interval R1; hence $f(4)<f(2)$ A1
+
+@st 11 A rational function with three inflections
+[No calculator] Let $f(x)=\dfrac{x}{x^{2}+4}$, for $x\in\mathbb{R}$.
+(a) Show that $f'(x)=\dfrac{4-x^{2}}{\left(x^{2}+4\right)^{2}}$. [3]
+(b) Find the coordinates of the stationary points of the graph of $f$ and determine their nature. [3]
+(c) The second derivative is $f''(x)=\dfrac{2x\left(x^{2}-12\right)}{\left(x^{2}+4\right)^{3}}$. Find the exact coordinates of the points of inflection. [3]
+(d) Find the range of $f$, justifying your answer. [2]
+= (a) $f'(x)=\dfrac{1\cdot\left(x^{2}+4\right)-x\cdot2x}{\left(x^{2}+4\right)^{2}}$ M1A1 $=\dfrac{4-x^{2}}{\left(x^{2}+4\right)^{2}}$ A1 AG
+(b) $x=\pm2$ A1; $\left(2,\,\dfrac14\right)$ is a local maximum and $\left(-2,\,-\dfrac14\right)$ a local minimum A1, since $f'$ changes from $+$ to $-$ at $x=2$ and from $-$ to $+$ at $x=-2$ R1
+(c) $x=0$ or $x=\pm2\sqrt3$ M1 (simple roots, so $f''$ changes sign at each)
+$(0,\,0)$ A1, $\left(2\sqrt3,\,\dfrac{\sqrt3}{8}\right)$ and $\left(-2\sqrt3,\,-\dfrac{\sqrt3}{8}\right)$ A1
+(d) $f(x)\to0$ as $x\to\pm\infty$, so the turning points are the global extreme values R1; range $-\dfrac14\leq f(x)\leq\dfrac14$ A1
+
+@st 9 Where the normal meets the curve again
+[No calculator] The point $A(1,\,1)$ lies on the curve $y=x^{2}$.
+(a) Find the equation of the normal to the curve at $A$. [3]
+(b) The normal meets the curve again at $B$. Find the coordinates of $B$. [3]
+(c) The tangent at $A$ and the normal at $A$ meet the $y$-axis at $P$ and $Q$ respectively. Find the area of triangle $APQ$. [3]
+= (a) $\dfrac{dy}{dx}=2x=2$ at $A$ A1; normal gradient $-\dfrac12$ M1; $y=-\dfrac12x+\dfrac32$ A1
+(b) $x^{2}=-\dfrac12x+\dfrac32$ M1, $2x^{2}+x-3=0$, $(2x+3)(x-1)=0$ A1
+$B=\left(-\dfrac32,\,\dfrac94\right)$ A1
+(c) Tangent $y=2x-1$, so $P=(0,-1)$; $Q=\left(0,\dfrac32\right)$ A1
+Base $PQ=\dfrac52$, height (distance from $A$ to the $y$-axis) $=1$ M1
+Area $=\dfrac12\times\dfrac52\times1=\dfrac54$ A1
+
+@st 11 A cubic family
+[No calculator] Let $f(x)=x^{3}-3kx^{2}+4$, where $k>0$.
+(a) Show that the graph of $f$ has stationary points at $x=0$ and $x=2k$. [2]
+(b) The local minimum point of the graph lies on the $x$-axis. Find the value of $k$. [3]
+(c) For the value of $k$ found in (b), find the equation of the tangent to the graph at its point of inflection. [4]
+(d) Find the set of values of $k$ for which the equation $f(x)=0$ has three distinct real roots. [2]
+= (a) $f'(x)=3x^{2}-6kx=3x(x-2k)$ M1, which is $0$ at $x=0$ and $x=2k$ A1 AG
+(b) $f''(x)=6x-6k$; $f''(2k)=6k>0$, so the minimum is at $x=2k$ R1
+$f(2k)=8k^{3}-12k^{3}+4=4-4k^{3}=0$ M1; $k=1$ A1
+(c) $f(x)=x^{3}-3x^{2}+4$, $f''(x)=6x-6=0$ at $x=1$ M1 (and $f''$ changes sign)
+$f(1)=2$ and $f'(1)=-3$ A1A1; tangent $y=-3x+5$ A1
+(d) The local maximum $f(0)=4$ is positive, so three roots need the local minimum below the axis: $4-4k^{3}<0$ M1; $k>1$ A1
+
+@st 11 Designing a roller coaster section
+[Calculator] An engineer models a section of a roller coaster track by $h(x)=0.002x^{3}-0.21x^{2}+6x+5$ for $0\leq x\leq70$, where $h$ is the height of the track in metres at a horizontal distance $x$ metres from the start of the section.
+(a) Find $h'(x)$. [1]
+(b) Find the coordinates of the top of the hill (the local maximum) and the bottom of the dip (the local minimum) on this section. [4]
+(c) Show that the graph of $h$ has a point of inflection at $x=35$, and find the gradient of the track there. [3]
+(d) Safety rules require that the track never descends at an angle steeper than $55^\circ$ to the horizontal. Determine whether this section meets the rule. Justify your answer. [3]
+= (a) $h'(x)=0.006x^{2}-0.42x+6$ A1
+(b) $h'(x)=0$ M1; $x=20$ or $x=50$ A1
+Top of the hill $(20,\,57)$ A1; bottom of the dip $(50,\,30)$ A1
+(c) $h''(x)=0.012x-0.42=0$ at $x=35$, and $h''$ changes sign there (linear) R1
+$h'(35)=7.35-14.7+6=-1.35$ M1A1
+(d) The track descends only for $20<x<50$; the steepest descent is where $h'$ is most negative, at the inflection point $x=35$ R1
+Angle $=\arctan1.35=53.5^\circ$ M1
+$53.5^\circ<55^\circ$, so the section meets the rule A1
+
+@st 16 Investigation: how many tangents to a cubic pass through a point?
+In this investigation you will find how many tangents to the curve $y=x^{3}$ pass through a given point $(p,\,q)$.
+(a) Show that the tangent to $y=x^{3}$ at the point $\left(t,\,t^{3}\right)$ has equation $y=3t^{2}x-2t^{3}$. [2]
+(b) Find the equations of all the tangents to $y=x^{3}$ that pass through the point $(2,\,0)$. [3]
+(c) Show that the tangent at $\left(t,\,t^{3}\right)$ passes through $(p,\,q)$ if and only if $2t^{3}-3pt^{2}+q=0$. [1]
+(d) Let $g(t)=2t^{3}-3pt^{2}+q$, where $p>0$. Find the coordinates of the stationary points of the graph of $g$, in terms of $p$ and $q$. [3]
+(e) Hence show that exactly three tangents to $y=x^{3}$ pass through $(p,\,q)$ if and only if $0<q<p^{3}$. [4]
+(f) State the number of tangents to $y=x^{3}$ that pass through (i) $(1,\,2)$; (ii) $(3,\,1)$. [2]
+(g) Describe geometrically the region of points $(p,\,q)$ with $p>0$ from which three tangents can be drawn. [1]
+= (a) Gradient $3t^{2}$ A1; $y-t^{3}=3t^{2}(x-t)$, so $y=3t^{2}x-2t^{3}$ A1 AG
+(b) $0=6t^{2}-2t^{3}$ M1, so $2t^{2}(3-t)=0$, $t=0$ or $t=3$ A1
+Tangents $y=0$ and $y=27x-54$ A1
+(c) Substituting $(p,q)$: $q=3t^{2}p-2t^{3}$, i.e. $2t^{3}-3pt^{2}+q=0$ A1 AG
+(d) $g'(t)=6t^{2}-6pt=6t(t-p)$ M1, zero at $t=0$ and $t=p$ A1
+Stationary points $(0,\,q)$ and $\left(p,\,q-p^{3}\right)$ A1
+(e) Each real root $t$ gives one tangent, and distinct roots give distinct tangents R1
+$g$ is a cubic with positive leading coefficient, with a local maximum at $t=0$ and a local minimum at $t=p$ M1
+Three distinct real roots if and only if the local maximum is above the axis and the local minimum is below it: $q>0$ and $q-p^{3}<0$ M1A1
+so $0<q<p^{3}$ AG
+(f) (i) $q=2>1=p^{3}$: one tangent A1 (ii) $0<1<27$: three tangents A1
+(g) The points strictly between the $x$-axis and the curve $y=x^{3}$ (for $x>0$) R1
+Note: in (b), $q=0$ lies on the boundary, so the double root $t=0$ gives only two tangents.

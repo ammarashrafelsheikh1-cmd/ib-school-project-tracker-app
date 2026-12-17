@@ -1,0 +1,694 @@
+title: Language and rhetorical techniques
+subject: IB English A: Language and Literature HL · Paper 1 and Paper 2 skills
+note: Every example sentence and passage in this bank is original. Name the choice precisely, quote it, explain how it works on the reader, then link it to the writer's purpose.
+intro: Identify (label the choice) → explain (how it works on the reader) → evaluate (why it matters for purpose and audience).
+intro: Pin every technique to a short, embedded quotation. A label with no reference earns very little under Criterion B.
+intro: Use the precise term (anaphora, not "repetition"), but terminology never replaces analysis of effect.
+intro: Effects must be specific: "creates urgency by withholding the main verb" beats "makes the reader want to read on".
+
+@mc
+A speaker says: "We will rebuild the library. We will reopen the clinic. We will return the river to the children who swim in it." Which technique is most clearly used?
+A. Epistrophe
+B. Anaphora
+C. Chiasmus
+D. Asyndeton
+= B | "We will" is repeated at the start of successive sentences, which is anaphora. Epistrophe repeats words at the end of clauses; here the endings all differ.
+
+@mc
+"The decision was made without the students, the budget was cut without the students, and now the school will close without the students." Which technique does this sentence rely on?
+A. Anaphora
+B. Epistrophe
+C. Polysyndeton
+D. Antithesis
+= B | The phrase "without the students" closes each clause, which is epistrophe. The effect is to hammer home who has been excluded. Only one "and" appears, so it is not polysyndeton.
+
+@mc
+A travel writer reflects: "She did not travel to find stories; she found stories because she travelled." Which term best describes the structure of this sentence?
+A. Chiasmus
+B. Oxymoron
+C. Anaphora
+D. Hypophora
+= A | The key terms are reversed (travel → find stories / found stories → travelled), an ABBA pattern that defines chiasmus. The reversal makes the reader reconsider cause and effect.
+
+@mc
+"The app promises connection but delivers isolation." Which technique is most clearly used?
+A. Antithesis
+B. Chiasmus
+C. Anaphora
+D. Metonymy
+= A | Opposed ideas (connection/isolation) are set against each other in a balanced, parallel structure, which is antithesis. There is no reversal of terms, so it is not chiasmus.
+
+@mc
+A hiking guide advises: "Pack light, start early, ask locals." What is the omission of conjunctions between these clauses called?
+A. Polysyndeton
+B. Ellipsis
+C. Asyndeton
+D. Parenthesis
+= C | Leaving out conjunctions ("and") between clauses is asyndeton. Here it creates a brisk, practical, checklist-like rhythm that suits instructional writing.
+
+@mc
+"And the wind kept rising and the lights kept failing and the radio kept hissing and still nobody came." Which technique is most clearly used?
+A. Asyndeton
+B. Litotes
+C. Polysyndeton
+D. Zeugma
+= C | The repeated "and" between clauses is polysyndeton. It piles up the dangers so the reader feels the waiting stretch out, which sharpens the final "still nobody came".
+
+@mc
+An op-ed asks: "What did the committee do with the money? It bought a statue of itself." Which device is this?
+A. Rhetorical question
+B. Hypophora
+C. Apostrophe
+D. Aposiopesis
+= B | The writer raises a question and immediately answers it, which is hypophora. A rhetorical question is left unanswered because the answer is assumed. The answer here delivers a satirical punchline.
+
+@mc
+A restaurant reviewer writes: "The new tasting menu is not exactly cheap." What is this understatement, made by negating the opposite, called?
+A. Hyperbole
+B. Litotes
+C. Euphemism
+D. Oxymoron
+= B | Litotes affirms something by denying its opposite ("not exactly cheap" = expensive). The understatement creates a dry, wry tone that criticises without sounding shrill.
+
+@mc
+An internal company memo states: "Some roles will be released into the wider job market." The phrase is best described as
+A. euphemism.
+B. oxymoron.
+C. litotes.
+D. hyperbole.
+= A | The phrase softens a harsh reality (staff losing their jobs) with mild, almost generous-sounding wording, which is euphemism. Its effect is to distance the company from responsibility.
+
+@mc
+"The queue for the new phone stretched halfway to the coast." Which technique is used?
+A. Simile
+B. Hyperbole
+C. Metonymy
+D. Litotes
+= B | The deliberate exaggeration of the queue's length is hyperbole, used here for humour and to suggest consumer frenzy. There is no "like" or "as", so it is not a simile.
+
+@mc
+"The city's ring road is a noose that tightens every rush hour." Which technique is most clearly used?
+A. Simile
+B. Personification
+C. Metaphor
+D. Onomatopoeia
+= C | The road is said to *be* a noose, with no "like" or "as", which is metaphor. "Tightens" extends the image, suggesting suffocation and threat.
+
+@mc
+"The old printing press groaned, complained, and finally gave up." Which technique is used?
+A. Zoomorphism
+B. Personification
+C. Simile
+D. Synecdoche
+= B | A machine is given human behaviour (complaining, giving up), which is personification. Zoomorphism works the other way, giving animal traits to people or objects.
+
+@mc
+A sports report states: "Reporters swarmed the minister, buzzing with questions." Which technique is used?
+A. Synecdoche
+B. Personification
+C. Apostrophe
+D. Zoomorphism
+= D | Humans are given the traits of insects ("swarmed", "buzzing"), which is zoomorphism. It presents the press as an aggressive, irritating mass.
+
+@mc
+"The farm needs more hands before the harvest." Which technique does "hands" illustrate?
+A. Metonymy
+B. Metaphor
+C. Euphemism
+D. Synecdoche
+= D | A part (hands) stands for the whole (workers), which is synecdoche. Metonymy substitutes something *associated* with the thing rather than a part of it.
+
+@mc
+A news report states: "The palace has declined to comment on the reports." The word "palace" is an example of
+A. synecdoche.
+B. allusion.
+C. metonymy.
+D. hypophora.
+= C | The building stands for the people and institution closely associated with it (the royal household), which is metonymy. The palace is not part of the royal staff, so this is not synecdoche.
+
+@mc
+An advertising slogan reads: "Bold, bright and built to last." Which sound device dominates?
+A. Sibilance
+B. Alliteration
+C. Assonance
+D. Onomatopoeia
+= B | The repeated initial "b" sound is alliteration (plosive alliteration), which makes the slogan punchy and memorable. Sibilance would need repeated "s" sounds.
+
+@mc
+A travel memoir describes "the soft, slow seethe of the sea on the shingle". Which sound device dominates?
+A. Plosive alliteration
+B. Onomatopoeia
+C. Assonance
+D. Sibilance
+= D | Repeated "s" and "sh" sounds are sibilance. They mimic the hush of waves and create a calm, hypnotic mood. Plosives (b, p, t, d) would sound harsher.
+
+@mc
+A poem describes "the low, slow drone of the old road". Which sound device is most prominent?
+A. Assonance
+B. Sibilance
+C. Consonance
+D. Plosive alliteration
+= A | The repeated long "o" vowel sound (low, slow, drone, old, road) is assonance. It slows the line down and conveys monotony.
+
+@mc
+"The kettle hissed, the toast popped, and the radio crackled into life." Which technique is most clearly used?
+A. Chiasmus
+B. Polysyndeton
+C. Epistrophe
+D. Onomatopoeia
+= D | "Hissed", "popped" and "crackled" imitate the sounds they describe, which is onomatopoeia. The effect is an immediate sensory scene of a busy morning.
+
+@mc
+A columnist calls a politician's statement "a masterpiece of honest deception". The phrase "honest deception" is
+A. a paradox.
+B. a juxtaposition of images.
+C. an antithesis.
+D. an oxymoron.
+= D | Two contradictory words are placed side by side in a compressed phrase, which is an oxymoron. A paradox is a whole statement that seems self-contradictory but contains a truth.
+
+@mc
+"The more choices the menu offered, the less free the diners felt." This statement is best described as
+A. litotes.
+B. an oxymoron.
+C. chiasmus.
+D. a paradox.
+= D | The statement seems self-contradictory (more choice should mean more freedom) yet expresses a recognisable truth about decision fatigue, which makes it a paradox.
+
+@mc
+A blogger whose flight was delayed eleven hours posts: "Another flawless day for the airline." Which kind of irony is this?
+A. Dramatic irony
+B. Situational irony
+C. Verbal irony
+D. Structural irony
+= C | The writer says the opposite of what they mean, which is verbal irony (here sarcasm). Situational irony is an outcome that contradicts expectations; dramatic irony depends on the audience knowing more than a character.
+
+@mc
+"The fire station burned down during its own fire-safety open day." Which kind of irony is this?
+A. Dramatic irony
+B. Verbal irony
+C. Situational irony
+D. Sarcasm
+= C | The outcome directly contradicts what we would expect of a fire station, which is situational irony. Nobody is saying the opposite of what they mean, so it is not verbal irony.
+
+@mc
+In a play, the audience has just watched a character hide a letter. A second character, unaware of this, says: "At least there are no secrets in this house." Which device is created?
+A. Verbal irony
+B. Soliloquy
+C. Dramatic irony
+D. Aside
+= C | The audience knows something the speaker does not, so the line carries a meaning the character cannot see. This is dramatic irony, and it builds tension because the audience anticipates the secret's exposure.
+
+@mc
+A business columnist writes: "Our negotiations had become Sisyphean." The word "Sisyphean" is an example of
+A. litotes.
+B. onomatopoeia.
+C. allusion.
+D. apostrophe.
+= C | The word refers to the Greek myth of Sisyphus, condemned to push a boulder uphill forever, which makes it an allusion. It compresses a whole story of futile, endless labour into one word.
+
+@mc
+An environmental poem begins: "O river, you who carried our grandparents' boats, why do you carry our plastic now?" The address to the river is called
+A. apostrophe.
+B. hypophora.
+C. direct address to the reader.
+D. ellipsis.
+= A | Speaking directly to an absent person or a non-human thing (here a river) is apostrophe. It creates intimacy and lament, and frames pollution as a betrayal of a relationship.
+
+@mc
+A digital-wellbeing poster says: "Switch it off. Unplug it. Walk away for one hour." The verbs are in which mood?
+A. Interrogative
+B. Imperative
+C. Conditional
+D. Subjunctive
+= B | The verbs are commands addressed to the reader, which is the imperative mood. Its effect is direct and urgent, typical of calls to action.
+
+@mc
+"Schools must act now; parents should support them; governments could do far more." Which statement about the modal verbs is correct?
+A. All three express the same level of certainty.
+B. "Could" expresses stronger obligation than "must".
+C. The modals move from high obligation ("must") to a softer suggestion of possibility ("could").
+D. Modal verbs only express past time.
+= C | "Must" is high modality (obligation), "should" medium (advice), and "could" lower (possibility). Analysing shifts in modality shows how firmly a writer pushes each group.
+
+@mc
+A mayor's speech ends: "Together, we can make our streets safe again." What is the main effect of the inclusive pronoun "we"?
+A. It distances the mayor from responsibility.
+B. It presents safety as a shared goal and builds solidarity between speaker and audience.
+C. It makes the statement more formal and impersonal.
+D. It signals that the mayor is uncertain.
+= B | Inclusive "we" binds speaker and audience into one group with a common aim. It is a classic way to build rapport and make the audience feel responsible for the outcome.
+
+@mc
+A research summary states: "These results may suggest a possible link, although further research would be needed." What does the hedging mainly convey?
+A. A humorous tone
+B. Hostility towards other researchers
+C. Complete certainty about the conclusion
+D. Scientific caution, which protects the writer's credibility
+= D | Hedges such as "may", "possible" and "would be needed" signal caution. In academic and scientific texts this builds ethos, because the writer does not claim more than the evidence supports.
+
+@mc
+A government press release says: "Mistakes were made in the handling of the flood warnings." What is the main effect of the passive construction?
+A. It emphasises who made the mistakes.
+B. It creates a tone of celebration.
+C. It makes the sentence more vivid.
+D. It avoids naming who was responsible.
+= D | The agentless passive ("were made", with no "by...") deletes the responsible party. Analysing this "agent deletion" shows how institutions can admit fault while avoiding blame.
+
+@mc
+Compare: "We will close the library in March." and "The implementation of the closure will take place in March." What does the second version's nominalisation achieve?
+A. It makes the decision sound more personal and emotional.
+B. It turns the action into an abstract noun, which makes the decision sound impersonal and bureaucratic.
+C. It adds a rhetorical question.
+D. It shortens the sentence for impact.
+= B | Turning verbs into nouns ("implementation", "closure") removes the people doing the action. The writing sounds official and inevitable, which distances readers from the human decision.
+
+@mc
+"She walked into the market, past the fish stalls glittering with ice, past the old men arguing over dominoes, past the children selling mint by the bunch." This is best described as
+A. a periodic sentence.
+B. a minor sentence.
+C. a cumulative (loose) sentence.
+D. an inverted sentence.
+= C | The main clause comes first ("She walked into the market") and detail is then added in a chain of phrases, which is a cumulative sentence. It immerses the reader in the market as the narrator moves through it.
+
+@mc
+"Despite the rain, despite the closed roads, despite every warning on the radio, the volunteers came." Why is this a periodic sentence?
+A. It begins with the main clause.
+B. It contains no verb.
+C. It asks a question.
+D. The main clause is held back until the end.
+= D | A periodic sentence withholds the main clause ("the volunteers came") until the final position. The delay builds suspense and makes the volunteers' arrival land with force.
+
+@mc
+A memoir reads: "Then the call. The one every parent dreads." What is the most likely effect of these minor sentences?
+A. They create suspense and imitate the shock of the moment.
+B. They slow the pace with lengthy description.
+C. They make the tone more formal and academic.
+D. They introduce a counter-argument.
+= A | Minor sentences (fragments with no main verb) are abrupt. Here they mimic a stunned, halting mind and make the reader brace for bad news.
+
+@mc
+In a short story, a character whispers: "If he finds out what we did, then—" The breaking off of the sentence is called
+A. parenthesis.
+B. aposiopesis.
+C. asyndeton.
+D. epizeuxis.
+= B | Aposiopesis is a deliberate break in speech, as if the speaker cannot or will not continue. It suggests fear and leaves the reader to imagine the consequence.
+
+@mc
+A columnist writes: "The minister (who, it should be said, has never taken a bus) announced cuts to bus routes." What is the main purpose of the parenthesis?
+A. To give neutral background information
+B. To introduce a statistic
+C. To correct a grammatical error
+D. To slip in a pointed aside that undermines the minister's authority
+= D | The bracketed aside sounds casual but works as a jab: it implies the minister is out of touch with the people affected. Parenthesis often carries a writer's voice and attitude.
+
+@mc
+"There is only one explanation for the empty shelves: panic." What does the colon do here?
+A. It lists several causes.
+B. It introduces a quotation.
+C. It separates two unrelated sentences.
+D. It builds anticipation and then delivers a stark, single-word explanation.
+= D | The colon creates a pause that sets up a reveal. Placing "panic" alone after it gives the word maximum weight.
+
+@mc
+A photo essay places an image of a luxury yacht directly beside an image of a fishing boat with patched sails. Which technique does this layout use?
+A. Antithesis
+B. Juxtaposition
+C. Chiasmus
+D. Synecdoche
+= B | Placing contrasting images side by side for the viewer to compare is juxtaposition. Antithesis is a verbal device that sets opposed ideas in parallel grammatical structures.
+
+@mc
+"The sky sulked all afternoon as the family waited for news." Which technique is used?
+A. Zoomorphism
+B. Pathetic fallacy
+C. Synecdoche
+D. Onomatopoeia
+= B | The weather is given human feelings that mirror the characters' mood (anxiety, gloom), which is pathetic fallacy. It works through personification but is named for this mirroring function.
+
+@mc
+"He paced the anxious corridor until midnight." Which technique is used?
+A. Oxymoron
+B. Synaesthesia
+C. Synecdoche
+D. Transferred epithet
+= D | The adjective "anxious" describes the man's state but is attached to the corridor, which is a transferred epithet (hypallage). The anxiety seems to soak into the setting itself.
+
+@mc
+"She lost her keys and her temper on the same morning." Which technique is used?
+A. Chiasmus
+B. Antithesis
+C. Zeugma
+D. Polysyndeton
+= C | One verb ("lost") governs two objects in different senses (literal keys, figurative temper), which is zeugma. The effect is witty and compresses the morning's frustrations.
+
+@mc
+"Fear leads to silence; silence leads to complicity." Which technique is used?
+A. Anadiplosis
+B. Chiasmus
+C. Anaphora
+D. Epistrophe
+= A | The last word of one clause ("silence") begins the next, which is anadiplosis. It creates a chain of cause and effect, suggesting an inevitable slide from fear to guilt.
+
+@mc
+"Never, never, never sign a contract you have not read." Which technique is used?
+A. Anaphora
+B. Epistrophe
+C. Epizeuxis
+D. Zeugma
+= C | The immediate repetition of a word with nothing in between is epizeuxis. It intensifies the warning. Anaphora repeats words at the start of successive clauses or sentences.
+
+@mc
+A candidate says in a debate: "I will not even mention my opponent's three failed businesses." Which device is this?
+A. Litotes
+B. Euphemism
+C. Hypophora
+D. Apophasis
+= D | Apophasis (paralipsis) raises a point by claiming not to raise it. The speaker gets the attack in while appearing above such tactics.
+
+@mc
+An opinion piece states: "Some will say this plan is too expensive. But consider the cost of doing nothing." What is the writer doing?
+A. Making an ad hominem attack
+B. Using a bandwagon appeal
+C. Committing a slippery-slope fallacy
+D. Anticipating and rebutting an objection (procatalepsis)
+= D | Raising an objection before the audience can and then answering it is procatalepsis. It makes the writer seem fair-minded while neutralising resistance.
+
+@mc
+An advertisement asks: "Over two million families have already switched. Why haven't you?" Which persuasive strategy is this?
+A. Testimonial
+B. Ad hominem
+C. Bandwagon appeal
+D. Straw man
+= C | The appeal pressures readers to follow the crowd, which is a bandwagon appeal. The rhetorical question adds a slight sense of guilt for being left behind.
+
+@mc
+"If we allow phones at lunch, next they will want them in lessons, then in exams, and soon nobody will learn anything." Which fallacy is this?
+A. Red herring
+B. False dichotomy
+C. Straw man
+D. Slippery slope
+= D | The argument claims one small step will inevitably lead to an extreme outcome, without evidence for each link. That is a slippery slope.
+
+@mc
+A campaign leaflet declares: "Either we build the motorway or the town dies." Which fallacy is this?
+A. False dichotomy
+B. Hasty generalisation
+C. Ad hominem
+D. Slippery slope
+= A | Only two options are presented when others clearly exist (public transport, other investment), which is a false dichotomy (false dilemma).
+
+@mc
+"Why listen to her views on climate policy? She drives a car." Which fallacy is this?
+A. Ad hominem
+B. Appeal to authority
+C. Bandwagon
+D. Straw man
+= A | The argument attacks the person instead of engaging with her views, which is ad hominem.
+
+@mc
+A charity leaflet opens: "As a paediatric nurse for twenty years, I have seen what untreated asthma does to a child." What does the opening clause mainly establish?
+A. Ethos
+B. Kairos
+C. Logos
+D. Bathos
+= A | Stating professional experience builds the writer's credibility and authority, which is ethos. The rest of the sentence then adds pathos.
+
+@mc
+"Since the cycle lanes opened, accidents on the high street have fallen by 40%, according to the council's own figures." Which appeal is mainly used?
+A. Kairos
+B. Pathos
+C. Logos
+D. Bathos
+= C | Statistical evidence appeals to reason, which is logos. Citing "the council's own figures" also suggests the data cannot easily be dismissed.
+
+@mc
+"With the election only three days away, there has never been a more urgent moment to register." Which rhetorical concept is mainly at work?
+A. Ethos
+B. Logos
+C. Kairos
+D. Bathos
+= C | Kairos is the appeal to the right or opportune moment. The writer uses timing to create urgency.
+
+@mc
+"He had survived a shipwreck, two wars and a revolution, only to be defeated by the self-checkout machine." Which technique creates the humour?
+A. Bathos (anticlimax)
+B. Climax
+C. Paradox
+D. Hyperbole
+= A | The sentence builds through grand ordeals, then drops to something trivial. This sudden fall from the serious to the ridiculous is bathos, or anticlimax.
+
+@mc
+"It was a mistake, then a scandal, then a national disgrace." Which technique is used?
+A. Climax (auxesis)
+B. Chiasmus
+C. Bathos
+D. Litotes
+= A | The terms are arranged in order of increasing seriousness, which is climax (auxesis). It shows a situation spiralling out of control.
+
+@mc
+A tabloid headline says that tourists are "flooding" into a small village. What does the connotation of "flooding" mainly suggest?
+A. An uncontrollable threat that overwhelms the village
+B. A calm and orderly process
+C. A precise statistical increase
+D. A welcome, refreshing arrival
+= A | "Flooding" carries connotations of disaster and loss of control. Applied to people, such water metaphors can dehumanise and stir alarm, so it is worth analysing as loaded language.
+
+@mc
+A fashion blog describes "a loud yellow dress". Which technique is this?
+A. Synaesthesia
+B. Oxymoron
+C. Onomatopoeia
+D. Transferred epithet
+= A | A sound word ("loud") describes something visual (colour). This mixing of senses is synaesthesia, and it conveys how eye-catching the dress is.
+
+@mc
+"Gone are the days when a letter took a month to arrive." Which technique is used?
+A. Chiasmus
+B. Inversion (hyperbaton)
+C. Zeugma
+D. Ellipsis
+= B | The normal word order ("The days ... are gone") is reversed to put "Gone" first. This inversion foregrounds the sense of loss and gives the sentence a reflective, slightly nostalgic tone.
+
+@mc
+A toy advertisement promises: "Get ready to be un-bored." What is "un-bored"?
+A. A neologism
+B. An oxymoron
+C. A euphemism
+D. A cliché
+= A | "Un-bored" is a newly coined word, which is a neologism. Its playful, childlike quality suits the target audience and makes the product feel fresh.
+
+@mc
+A bakery's chalkboard reads: "We knead you to try our new rye." Which device is this?
+A. Assonance
+B. Pun
+C. Onomatopoeia
+D. Allusion
+= B | "Knead" sounds like "need" and also refers to working dough. The double meaning is a pun (a homophone pun here), creating a friendly, humorous brand voice.
+
+@mc
+In a short story, the narrator notices a stopped clock in the hallway at three separate key moments. A recurring image like this is called a
+A. flashback.
+B. foreshadowing device.
+C. motif.
+D. frame narrative.
+= C | An image, idea or object that recurs throughout a text is a motif. Once readers interpret it as standing for something (for example, a family frozen in grief), it also works symbolically.
+
+@mc
+A novel's first chapter ends: "Nobody noticed the hairline crack in the dam that spring." Which technique is used?
+A. Flashback
+B. In medias res
+C. Epilogue
+D. Foreshadowing
+= D | The detail hints at a future disaster without stating it, which is foreshadowing. It creates suspense and dramatic expectation.
+
+@mc
+A memoir opens: "The second time the boat flipped, I stopped screaming." Which narrative technique does this opening use?
+A. In medias res
+B. Frame narrative
+C. Flashback
+D. Prologue
+= A | The story begins in the middle of the action, which is in medias res. The reader is plunged into a crisis and wants to know what led up to it.
+
+@sa 2
+A protest speech includes the lines: "They told us the river was clean. They told us the fish were safe. They told us not to worry." Identify one technique and explain its effect.
+= Award [1] for identifying a valid technique and [1] for a developed effect linked to purpose.
+- Anaphora ("They told us") [1]. The repetition builds a cumulative sense of betrayal: each official reassurance is listed and, by implication, exposed as false, which turns the audience against "them" [1].
+- Accept tricolon: three parallel claims build to the most patronising one, "not to worry" [1], with a similar effect [1].
+
+@sa 3
+Compare these two sentences from news reports about the same event.
+Version 1: "The council has decided to close the youth centre."
+Version 2: "The youth centre, where hundreds of teenagers found a safe place after school, will be shut."
+Explain how the choices in Version 2 shape the reader's response differently.
+= Any three of the following, [1] each:
+- The relative clause adds human detail ("hundreds of teenagers", "safe place"), which makes the closure feel like a loss of protection rather than an administrative decision.
+- The passive "will be shut" removes the council as agent, so the focus falls on the victims rather than the decision-maker. This can make the closure seem imposed and unavoidable.
+- "Shut" is blunter and more emotive than "close", which sharpens the sense of finality.
+- Overall, Version 2 positions readers to sympathise with the young people, while Version 1 is neutral and institutional.
+
+@sa 2
+An architecture critic writes: "The new tower stands over the old quarter like a guard over prisoners." Identify the technique and explain how it conveys the writer's attitude.
+= Simile [1]. Comparing the tower to a guard and the old quarter to prisoners suggests domination and loss of freedom. The writer presents the development as oppressive rather than impressive, which conveys a critical attitude [1].
+
+@sa 2
+A car advertisement uses the slogan: "Small car. Big ideas." Explain how the language of the slogan works.
+= Any two, [1] each:
+- Two minor sentences give the slogan a punchy, memorable rhythm.
+- Antithesis (small/big) suggests the car is compact and economical yet innovative, so it turns a possible weakness into a strength.
+- The parallel structure (adjective + noun, twice) makes the contrast neat and easy to remember.
+
+@sa 2
+A charity poster asks: "How long could you survive without clean water?" Explain the effect of this rhetorical question on the reader.
+= It directly involves the reader through second-person address, forcing them to imagine the hardship personally [1]. Most readers have never had to consider this, so the question makes the privilege of clean water visible and produces guilt or empathy that supports the call to donate [1].
+
+@sa 3
+An opinion column describes social media as a casino: "every scroll a pull of the lever, every notification a small jackpot, and the house always wins." Explain how the extended metaphor supports the writer's argument.
+= Award up to [3]:
+- The metaphor maps the features of gambling onto app use (scrolling = pulling a lever; notifications = small wins), which suggests the design is deliberately addictive [1].
+- "The house always wins" implies that tech companies profit while users lose time and attention, so it frames users as exploited [1].
+- The parallel structure ("every..., every...") mimics the repetitive, compulsive habit it describes, which makes the argument feel experienced rather than abstract [1].
+
+@sa 2
+A travel blog says: "You'll smell the bakery before you see it." Explain the effect of the second-person address and the sensory detail.
+= Second person ("you") places readers inside the experience as if they were walking the street themselves, which creates intimacy and invitation [1]. Olfactory imagery ("smell") is vivid and appealing, and the claim that the smell arrives first suggests the bakery's quality is irresistible [1].
+
+@sa 2
+A news agency reports that an air strike caused "collateral damage". Explain why critics might object to this phrase.
+= It is a euphemism: abstract, technical language that hides the reality of civilian deaths and destroyed homes [1]. This sanitising effect reduces the reader's emotional response and can make violence seem acceptable or routine [1].
+
+@sa 3
+A short story contains this passage: "The door opened. Nobody spoke. Then she saw the envelope." Explain how sentence structure creates tension here.
+= Award up to [3]:
+- Short simple sentences create a slow, halting rhythm, like held breath [1].
+- Each sentence adds one detail, which controls the release of information and makes the reader wait [1].
+- "Nobody spoke" uses silence to suggest dread, and the final sentence places "the envelope" in the end-focus position, which signals that it carries the bad news [1].
+
+@sa 2
+A company's apology email begins: "We let you down." Explain why this opening might be effective.
+= The first-person plural and active voice take direct ownership of the failure, in contrast with evasive passives such as "mistakes were made" [1]. The short, plain sentence sounds sincere and unspun, which helps rebuild trust with customers [1].
+
+@sa 2
+Two public health posters read: (1) "You must wash your hands." (2) "You might want to wash your hands." Explain how the modality differs and why a writer might choose each.
+= Poster 1 uses high modality ("must"), expressing obligation; it suits an emergency where compliance matters more than politeness [1]. Poster 2 uses low modality ("might"), which is polite and suggestive and avoids sounding bossy; it suits a friendly campaign that wants to avoid resistance [1].
+
+@sa 2
+In a novel, a teenager's text message reads: "fine... whatever... see you later I guess". Explain the effect of the ellipses.
+= The ellipses suggest pauses, hesitation or unspoken feelings [1]. Combined with "whatever" and "I guess", they imply that the character is not fine at all, so the reader infers hurt or resentment beneath the surface [1].
+
+@sa 3
+Explain the difference between a metaphor and a symbol, using one original example of each.
+= Metaphor: a direct comparison stating that one thing is another, used locally to describe something, e.g. "The exam hall was a freezer" (meaning cold, tense) [1].
+Symbol: an object, character or image that stands for a broader idea, often across a whole text, e.g. a caged bird that recurs in a story to represent a character's lack of freedom [1].
+Key difference: a metaphor is a figure of speech in a particular phrase, whereas a symbol has a literal existence in the text and gathers meaning through repetition and context [1].
+
+@sa 2
+A report on another country refers to its leadership as a "regime" rather than a "government". Explain the effect of this word choice.
+= "Regime" carries negative connotations of authoritarianism, illegitimacy and oppression, whereas "government" is neutral [1]. The choice positions readers to view the leadership with suspicion and shows the writer's bias, so it is loaded language [1].
+
+@sa 2
+A speaker at a technology conference says: "So why do most start-ups fail? Not for lack of ideas. They fail because they run out of time." Identify the device and explain why it suits a live audience.
+= Hypophora: the speaker poses a question and answers it [1]. It mirrors a question the audience is probably already thinking, holds attention through a brief moment of suspense, and gives the speaker control of the answer, which suits a spoken, engaging presentation [1].
+
+@sa 3
+A hotel review states: "The service was not without its problems." Identify the device and explain the tone it creates.
+= Litotes / understatement: criticism made by negating the opposite ("not without problems") [1]. The tone is restrained, dry and perhaps ironic [1]. It suggests the problems were significant but lets the reader infer this, which makes the reviewer seem measured and credible rather than angry [1].
+
+@sa 2
+A satirical website runs the headline: "Government announces bold plan to study whether it should plan." Explain how the humour works.
+= Verbal irony: "bold plan" is undercut by the absurdly cautious content (studying whether to plan), so the opposite of boldness is exposed [1]. The circular repetition of "plan" mocks bureaucratic indecision and invites readers to share the writer's frustration with government inaction [1].
+
+@sa 2
+A memoir describes the day the writer left home: "Rain hammered the windows as if the house itself refused to let me go." Explain how setting reflects emotion here.
+= Pathetic fallacy and personification: the violent weather and the "refusing" house mirror the narrator's turmoil and reluctance [1]. Projecting emotion onto the setting lets the writer suggest grief and attachment without stating them directly, which makes the moment more poignant [1].
+
+@sa 2
+A food blog reads: "The kitchen smelled of burnt sugar, cardamom and something faintly like rain on hot stone." Explain the effect of the imagery.
+= Olfactory imagery triggers memory and appetite and creates a vivid, immersive sense of place [1]. The final simile ("like rain on hot stone") is unexpected and poetic, which presents the writer as a sensitive, literary guide and makes the blog more than a recipe [1].
+
+@sa 3
+A graduation speech says: "You arrived as strangers. You leave as friends. You will return as the people who change this town." Explain how the structure of these sentences contributes to the speech's purpose.
+= Award up to [3]:
+- Tricolon of parallel sentences (arrived / leave / will return) gives a memorable, ceremonial rhythm suited to a formal occasion [1].
+- The sentences move through time (past, present, future), which creates a narrative of growth [1].
+- Climax: the final sentence is the longest and most ambitious, so it ends on inspiration and positions graduates as agents of change, which fulfils the speech's motivational purpose [1].
+
+@sa 2
+A youth manifesto declares: "We did not choose the crisis, but we will choose the response." Explain the effect of the parallel structure.
+= The parallel clauses ("did not choose... will choose...") set passivity against agency, turning victimhood into empowerment [1]. The neat balance makes the line quotable and gives the manifesto a confident, determined tone [1].
+
+@sa 2
+An advert for a budget airline uses the headline "Fly further. Pay less. Smile more." Identify two techniques and briefly explain their combined effect.
+= Imperatives and tricolon (accept parallelism or minor sentences) [1]. Together they create a brisk, upbeat rhythm and frame the product as a lifestyle (smiling), not just a cheap ticket; the commands push the reader towards booking [1].
+
+@st 8 Charity appeal
+Read the following extract from a charity appeal letter.
+"Amira is nine. Every morning she walks four kilometres to collect water that may make her sick. She carries it home on her head, past the school she cannot attend because there is no time left in her day. You could change that. Not someday. Today. Just a small monthly gift puts a well in her village, and a pencil back in her hand."
+(a) Identify the narrative technique the letter uses to open, by focusing on one named child. [1]
+(b) Explain the effect of the minor sentences "Not someday. Today." [2]
+(c) Analyse how the final sentence uses language to appeal to the reader. [3]
+(d) Write a topic sentence for a Paper 1 paragraph on how the letter persuades its reader. [2]
+= (a) Personal anecdote / case study (accept individualisation or a narrative hook) [1].
+(b) The abrupt fragments create urgency [1]. Rejecting "someday" in favour of "Today" closes off delay and presses for immediate action [1].
+(c) Any three, [1] each: minimisation ("just a small monthly gift") makes donating feel easy; cause-and-effect structure shows a direct impact; the concrete image of "a pencil back in her hand" symbolises education and a restored childhood; the parallel phrases ("a well... and a pencil") link water to learning, suggesting one gift solves two problems.
+(d) Award [2] for a topic sentence that names the writer's purpose, a rich idea and a method, e.g. "By narrowing a vast crisis to the daily routine of a single nine-year-old, the letter turns abstract statistics into personal responsibility, inviting the reader to see their donation as an immediate rescue." Award [1] for a topic sentence that names a technique without a clear idea.
+
+@st 8 Opinion column on tourism
+Read the following extract from an opinion column.
+"Every summer the cruise ships arrive like clockwork, each one a floating city that empties onto our streets for six frantic hours. They buy fridge magnets. They photograph our grandmothers. Then they leave, and the town exhales. Tourism, we are told, is our lifeline. Perhaps. But a lifeline can also be a leash."
+(a) Identify the metaphor used to describe the cruise ships. [1]
+(b) Explain the effect of the short sentences "They buy fridge magnets. They photograph our grandmothers." [2]
+(c) Explain how the final two sentences develop the writer's argument. [3]
+(d) Identify the writer's overall tone, supporting your answer with one reference. [2]
+= (a) "a floating city" [1].
+(b) Their flat, list-like rhythm makes the tourists' behaviour seem mechanical and shallow [1]. The trivial purchase and the intrusive photographing of "our grandmothers" suggest that tourists consume the town as a spectacle without engaging with it, which creates resentment [1].
+(c) "Perhaps" concedes the official argument briefly and grudgingly, signalling scepticism [1]. The writer then reworks the cliché "lifeline" into "leash": the same object (a rope) now suggests control and dependence [1]. The antithesis implies that economic reliance on tourism traps the town, so it is the column's central claim [1].
+(d) Tone: resentful, wry or sardonic, accept similar (critical, weary) [1]. Valid reference, e.g. "the town exhales", which personifies the town as relieved when tourists leave; or the sceptical "Perhaps" [1].
+
+@st 8 Political speech
+Read the following extract from a speech by a youth employment campaigner.
+"They call us the lost generation. Lost? We know exactly where we are. We are in the queues outside job centres. We are in the unpaid internships. We are in the spare bedrooms of our parents' houses at thirty. We are not lost. We have been left."
+(a) Identify the device used in "Lost? We know exactly where we are." [1]
+(b) Identify the repeated structure in the middle sentences and explain its effect. [3]
+(c) Analyse the effect of the final two sentences. [2]
+(d) Explain how the speaker positions the audience in relation to "they". [2]
+= (a) Rhetorical question / repetition of the label as a question (accept hypophora, since it is answered) [1].
+(b) Anaphora / parallelism: "We are in..." [1]. The repetition builds a catalogue of concrete settings that proves the generation's situation is known and specific [1]. The details escalate in personal humiliation (queues → unpaid work → living with parents at thirty), so frustration accumulates [1].
+(c) Antithesis (lost / left) shifts responsibility: "lost" implies personal failure, whereas the passive "have been left" implies abandonment by others [1]. The short, emphatic sentences make the reversal memorable and give a defiant ending [1].
+(d) "They" (unnamed authorities or older generations) are set up as the outsiders who label and abandon, while "we" unites the speaker with the audience [1]. The audience is positioned as a wronged, capable group, encouraged to reject the label and blame those in power [1].
+
+@st 8 Product advertisement copy
+Read the following copy from a magazine advertisement for a reusable water bottle.
+"Meet Tidewell. Forged from recycled steel. Keeps drinks ice-cold for 24 hours. Survives drops, dents and the bottom of your backpack. Every bottle sold removes one kilogram of plastic from the ocean. Your thirst. Our planet. One choice."
+(a) Identify one example of asyndeton or minor sentences in the copy. [1]
+(b) Explain how the copy combines practical and ethical appeals. [3]
+(c) Explain the effect of "Survives drops, dents and the bottom of your backpack." [2]
+(d) Analyse the closing tricolon "Your thirst. Our planet. One choice." [2]
+= (a) Any valid example, e.g. "Forged from recycled steel." or "Your thirst. Our planet." [1].
+(b) Practical appeal: features that solve everyday problems (temperature, durability) [1]. Ethical appeal: recycled material and the claim about removing plastic from the ocean [1]. Combined, they let the reader feel that a self-interested purchase is also a virtuous act, which removes any sense of sacrifice [1].
+(c) The list moves from serious hazards (drops, dents) to a comic, familiar one ("the bottom of your backpack") [1]. The humour and the second-person "your" create a friendly, relatable brand voice, while alliteration ("drops, dents") adds punch [1].
+(d) The pronouns move from personal ("Your") to collective ("Our") to a single decision ("One choice"), linking individual desire to global responsibility [1]. The fragments create a slogan-like rhythm and end the copy with an implied call to action [1].
+
+@st 8 Travel memoir
+Read the following extract from a travel memoir.
+"The night train shuddered out of the station, and with it went the last of my certainty. Outside, villages flickered past like matches struck and blown out. Somewhere a dog barked at nothing. Across from me, an old woman peeled an orange in one unbroken spiral, as if she had all the time the world had forgotten to give me."
+(a) Identify the simile in the second sentence. [1]
+(b) Explain how the first sentence connects the physical journey to an emotional one. [2]
+(c) Explain the contrast between the narrator and the old woman. [3]
+(d) Explain how the detail "a dog barked at nothing" contributes to the mood. [2]
+= (a) "like matches struck and blown out" [1].
+(b) Zeugma / syntactic linking: the train takes away both the narrator and "the last of my certainty" [1]. The literal departure mirrors an inner loss of security, which sets up the memoir as a journey of self-doubt [1].
+(c) The old woman's calm, practised action ("one unbroken spiral") suggests patience and control [1]. The narrator, by contrast, is anxious and short of time ("time the world had forgotten to give me") [1]. The juxtaposition shows the narrator's restlessness and perhaps envy of the woman's contentment, deepening the reflective tone [1].
+(d) The detail suggests something unseen and slightly ominous in the dark, which creates unease [1]. "At nothing" also echoes the narrator's own uncertainty, as anxiety without a clear object [1].
+
+@st 8 Satirical column
+Read the following extract from a satirical newspaper column.
+"Good news for exhausted parents: scientists have finally discovered the cause of teenage tiredness. After a ten-year study costing several million pounds, researchers can confirm that young people who stay up until three in the morning are tired the next day. The team now plans a follow-up study into whether water is wet."
+(a) Identify the overall genre convention being parodied. [1]
+(b) Explain how the writer creates humour through anticlimax. [3]
+(c) Explain the purpose of the final sentence. [2]
+(d) Suggest what the writer's serious target is and how the reader infers it. [2]
+= (a) A science news report / press release announcing a breakthrough [1].
+(b) The build-up is grand ("finally discovered", "ten-year study", "several million pounds") [1]. The "discovery" is absurdly obvious, so the gap between the elaborate set-up and the trivial result creates bathos [1]. The formal register ("researchers can confirm") is kept throughout, and this deadpan delivery heightens the comedy [1].
+(c) It extends the absurdity with an even more obvious "question" [1] and confirms that the piece is satire, mocking research that wastes money proving the self-evident [1].
+(d) Target: wasteful or pointless spending on research, or the way media hype trivial findings [1]. The reader infers it from the exaggerated cost and duration set against the obvious conclusion; the irony implies criticism without stating it [1].

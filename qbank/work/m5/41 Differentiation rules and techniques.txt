@@ -1,0 +1,241 @@
+title: Differentiation rules and techniques
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL content: derivatives of $x^n$, $\sin x$, $\cos x$, $e^x$ and $\ln x$, and the chain, product and quotient rules. Questions marked (AHL) cover the derivatives of $\tan x$, $\sec x$, $\csc x$, $\cot x$, $a^x$, $\log_a x$ and the inverse trigonometric functions, implicit and logarithmic differentiation, and higher derivatives. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given.
+intro: Chain rule: $\dfrac{dy}{dx}=\dfrac{dy}{du}\times\dfrac{du}{dx}$. Product rule: $(uv)'=u'v+uv'$. Quotient rule: $\left(\dfrac{u}{v}\right)'=\dfrac{u'v-uv'}{v^{2}}$.
+intro: $\dfrac{d}{dx}\tan x=\sec^{2}x$, $\dfrac{d}{dx}\sec x=\sec x\tan x$, $\dfrac{d}{dx}\csc x=-\csc x\cot x$, $\dfrac{d}{dx}\cot x=-\csc^{2}x$ (AHL).
+intro: $\dfrac{d}{dx}a^{x}=a^{x}\ln a$ and $\dfrac{d}{dx}\log_{a}x=\dfrac{1}{x\ln a}$ (AHL).
+intro: $\dfrac{d}{dx}\arcsin x=\dfrac{1}{\sqrt{1-x^{2}}}$, $\dfrac{d}{dx}\arccos x=-\dfrac{1}{\sqrt{1-x^{2}}}$, $\dfrac{d}{dx}\arctan x=\dfrac{1}{1+x^{2}}$ (AHL).
+intro: Implicit differentiation: differentiate every term with respect to $x$, writing $\dfrac{d}{dx}\left(g(y)\right)=g'(y)\dfrac{dy}{dx}$, then make $\dfrac{dy}{dx}$ the subject.
+
+@mc
+[No calculator] Let $f(x)=x^{2}e^{3x}$. Find $f'(x)$.
+A. $6xe^{3x}$
+B. $2xe^{3x}+x^{2}e^{3x}$
+C. $xe^{3x}(2+3x)$
+D. $3x^{2}e^{3x}$
+= C | By the product rule, $f'(x)=2x\cdot e^{3x}+x^{2}\cdot3e^{3x}=xe^{3x}(2+3x)$. Multiplying the two separate derivatives gives $6xe^{3x}$, which is not how a product is differentiated. Writing $x^{2}e^{3x}$ for the second term forgets the chain-rule factor $3$ and gives $2xe^{3x}+x^{2}e^{3x}$, and $3x^{2}e^{3x}$ differentiates only the exponential factor.
+
+@mc
+[No calculator] Find $\dfrac{dy}{dx}$ when $y=\ln(\cos x)$.
+A. $\tan x$
+B. $-\dfrac{\cos x}{\sin x}$
+C. $\dfrac{1}{\cos x}$
+D. $-\tan x$
+= D | By the chain rule, $\dfrac{dy}{dx}=\dfrac{1}{\cos x}\times(-\sin x)=-\tan x$. Losing the minus sign from $\dfrac{d}{dx}\cos x=-\sin x$ gives $\tan x$; $\dfrac{1}{\cos x}$ forgets to multiply by the derivative of the inner function; and $-\dfrac{\cos x}{\sin x}$ divides by the inner derivative instead of multiplying by it.
+
+@mc
+(AHL) [No calculator] Find $\dfrac{d}{dx}\arctan(2x)$.
+A. $\dfrac{2}{\sqrt{1-4x^{2}}}$
+B. $\dfrac{1}{1+4x^{2}}$
+C. $\dfrac{2}{1+2x^{2}}$
+D. $\dfrac{2}{1+4x^{2}}$
+= D | With $u=2x$, $\dfrac{d}{dx}\arctan u=\dfrac{1}{1+u^{2}}\times\dfrac{du}{dx}=\dfrac{2}{1+4x^{2}}$. Omitting the chain-rule factor gives $\dfrac{1}{1+4x^{2}}$; writing $1+2x^{2}$ squares only $x$ instead of $2x$; and the square-root form belongs to $\arcsin(2x)$.
+
+@mc
+(AHL) [No calculator] Let $f(x)=\log_{2}\left(x^{2}+1\right)$. Find $f'(x)$.
+A. $\dfrac{2x}{(x^{2}+1)\ln2}$
+B. $\dfrac{2x\ln2}{x^{2}+1}$
+C. $\dfrac{1}{(x^{2}+1)\ln2}$
+D. $\dfrac{2x}{x^{2}+1}$
+= A | Since $\log_{2}u=\dfrac{\ln u}{\ln2}$, $f'(x)=\dfrac{1}{\ln2}\times\dfrac{2x}{x^{2}+1}$. Treating $\log_{2}$ as $\ln$ gives $\dfrac{2x}{x^{2}+1}$; multiplying by $\ln2$ instead of dividing confuses this with the derivative of $2^{x}$; and $\dfrac{1}{(x^{2}+1)\ln2}$ leaves out the derivative $2x$ of the inner function.
+
+@mc
+(AHL) [No calculator] The curve $x^{2}+xy+y^{2}=7$ passes through the point $(1,\,2)$. Find the gradient of the curve at this point.
+A. $-\dfrac{5}{4}$
+B. $-1$
+C. $-\dfrac{4}{5}$
+D. $\dfrac{4}{5}$
+= C | Differentiating implicitly, $2x+\left(y+x\dfrac{dy}{dx}\right)+2y\dfrac{dy}{dx}=0$, so $\dfrac{dy}{dx}=-\dfrac{2x+y}{x+2y}=-\dfrac{4}{5}$ at $(1,2)$. The value $-\dfrac54$ is the reciprocal (the numerator and denominator swapped), $-1$ comes from differentiating $xy$ as $y$ only (forgetting the product rule), and $\dfrac45$ loses the minus sign when rearranging.
+
+@mc
+[No calculator] Let $f(x)=\sin^{2}x$. Find $f''(x)$.
+A. $2\cos 2x$
+B. $-2\cos 2x$
+C. $\sin 2x$
+D. $\cos 2x$
+= A | $f'(x)=2\sin x\cos x=\sin 2x$, so $f''(x)=2\cos 2x$. The expression $\sin 2x$ is only the first derivative; $\cos 2x$ forgets the chain-rule factor $2$ when differentiating $\sin 2x$; and $-2\cos 2x$ uses the wrong sign for the derivative of $\sin$.
+
+@mc
+(AHL) Let $y=xe^{2x}$. Which expression gives $\dfrac{d^{n}y}{dx^{n}}$ for every positive integer $n$?
+A. $2^{n}(x+n)e^{2x}$
+B. $2^{n-1}(2x+n)e^{2x}$
+C. $2^{n}(2x+n)e^{2x}$
+D. $2^{n-1}(x+n)e^{2x}$
+= B | $y'=(1+2x)e^{2x}$, $y''=(4+4x)e^{2x}=2(2x+2)e^{2x}$, $y'''=(12+8x)e^{2x}=4(2x+3)e^{2x}$, which fits $2^{n-1}(2x+n)e^{2x}$. Checking $n=1$ rules out the others: $2^{n}(x+n)e^{2x}$ gives $(2x+2)e^{2x}$, $2^{n}(2x+n)e^{2x}$ gives $(4x+2)e^{2x}$, and $2^{n-1}(x+n)e^{2x}$ gives $(x+1)e^{2x}$, none of which equals $y'$.
+
+@sa 4
+[No calculator] Let $f(x)=\dfrac{x^{2}}{\ln x}$, for $x>1$.
+(a) Show that $f'(x)=\dfrac{x\left(2\ln x-1\right)}{(\ln x)^{2}}$. [2]
+(b) Find the exact value of $x$ for which $f'(x)=0$. [2]
+= (a) Quotient rule: $f'(x)=\dfrac{2x\ln x-x^{2}\cdot\frac1x}{(\ln x)^{2}}$ M1A1 $=\dfrac{x(2\ln x-1)}{(\ln x)^{2}}$ AG
+(b) $x>1$, so $x\neq0$ and $2\ln x-1=0$ M1; $x=e^{1/2}=\sqrt{e}$ A1
+
+@sa 3
+[No calculator] Let $f(x)=\sqrt{4x^{2}+9}$. Find $f'(x)$ and hence find $f'(2)$.
+= $f(x)=\left(4x^{2}+9\right)^{1/2}$, so $f'(x)=\dfrac12\left(4x^{2}+9\right)^{-1/2}\times8x$ M1 $=\dfrac{4x}{\sqrt{4x^{2}+9}}$ A1
+$f'(2)=\dfrac{8}{\sqrt{25}}=\dfrac85$ A1
+
+@sa 4
+[No calculator] Let $y=\ln\left(\dfrac{x^{2}}{\sqrt{2x+1}}\right)$, for $x>0$. By first using the laws of logarithms, find $\dfrac{dy}{dx}$, giving your answer as a single fraction.
+= $y=2\ln x-\dfrac12\ln(2x+1)$ M1A1
+$\dfrac{dy}{dx}=\dfrac{2}{x}-\dfrac{1}{2}\times\dfrac{2}{2x+1}=\dfrac2x-\dfrac{1}{2x+1}$ A1
+$=\dfrac{2(2x+1)-x}{x(2x+1)}=\dfrac{3x+2}{x(2x+1)}$ A1
+Accept equivalent forms. Award M1 for a correct attempt at the quotient and chain rules without simplifying first.
+
+@sa 4
+(AHL) [No calculator] Let $y=\arcsin x$, for $-1<x<1$. By writing $x=\sin y$, use implicit differentiation to show that $\dfrac{dy}{dx}=\dfrac{1}{\sqrt{1-x^{2}}}$.
+= $\sin y=x$, so $\cos y\dfrac{dy}{dx}=1$ M1A1
+$\dfrac{dy}{dx}=\dfrac{1}{\cos y}$; since $-\dfrac{\pi}{2}<y<\dfrac{\pi}{2}$, $\cos y>0$ R1
+so $\cos y=\sqrt{1-\sin^{2}y}=\sqrt{1-x^{2}}$ A1, giving $\dfrac{dy}{dx}=\dfrac{1}{\sqrt{1-x^{2}}}$ AG
+Award R1 only if the positive root is justified by the range of $\arcsin$.
+
+@sa 5
+(AHL) [No calculator] The curve $C$ has equation $x^{2}y+y^{3}=10$.
+(a) Verify that the point $P(3,\,1)$ lies on $C$. [1]
+(b) Find the equation of the normal to $C$ at $P$, giving your answer in the form $y=mx+c$. [4]
+= (a) $9\times1+1=10$ A1
+(b) $2xy+x^{2}\dfrac{dy}{dx}+3y^{2}\dfrac{dy}{dx}=0$ M1A1 (product rule on $x^{2}y$)
+At $P$: $6+12\dfrac{dy}{dx}=0$, so $\dfrac{dy}{dx}=-\dfrac12$ A1
+Normal gradient $2$: $y-1=2(x-3)$, so $y=2x-5$ A1
+
+@sa 5
+(AHL) [No calculator] Let $y=x^{\sin x}$, for $x>0$. Use logarithmic differentiation to find $\dfrac{dy}{dx}$, and show that $\dfrac{dy}{dx}=1$ when $x=\dfrac{\pi}{2}$.
+= $\ln y=\sin x\ln x$ M1
+$\dfrac1y\dfrac{dy}{dx}=\cos x\ln x+\dfrac{\sin x}{x}$ A1A1
+$\dfrac{dy}{dx}=x^{\sin x}\left(\cos x\ln x+\dfrac{\sin x}{x}\right)$
+At $x=\dfrac{\pi}{2}$: $y=\left(\dfrac{\pi}{2}\right)^{1}=\dfrac{\pi}{2}$ A1, and $\dfrac{dy}{dx}=\dfrac{\pi}{2}\left(0+\dfrac{1}{\pi/2}\right)$ M1 $=1$ AG
+
+@sa 5
+[No calculator] Let $y=e^{x}\sin x$. Find $\dfrac{dy}{dx}$ and $\dfrac{d^{2}y}{dx^{2}}$, and hence show that $\dfrac{d^{2}y}{dx^{2}}-2\dfrac{dy}{dx}+2y=0$.
+= $\dfrac{dy}{dx}=e^{x}\sin x+e^{x}\cos x$ M1A1
+$\dfrac{d^{2}y}{dx^{2}}=e^{x}(\sin x+\cos x)+e^{x}(\cos x-\sin x)=2e^{x}\cos x$ A1
+$2e^{x}\cos x-2e^{x}(\sin x+\cos x)+2e^{x}\sin x$ M1 $=0$ A1 AG
+
+@sa 3
+[Calculator] Water drains from a tank so that the volume remaining after $t$ hours is $V(t)=200e^{-0.15t}$ litres. Find the rate at which the volume is changing when $t=4$, and interpret the sign of your answer.
+= $V'(t)=200\times(-0.15)e^{-0.15t}=-30e^{-0.15t}$ M1
+$V'(4)=-30e^{-0.6}=-16.5$ litres per hour (3 s.f.) A1
+Negative: the volume is decreasing, so water is leaving at about $16.5$ litres per hour at that instant R1
+
+@sa 4
+(AHL) [No calculator]
+(a) Show that $\dfrac{d}{dx}\left(\sec x+\tan x\right)=\sec x\left(\sec x+\tan x\right)$. [2]
+(b) Hence find $\dfrac{d}{dx}\ln\left(\sec x+\tan x\right)$, for $-\dfrac{\pi}{2}<x<\dfrac{\pi}{2}$, in its simplest form. [2]
+= (a) $\dfrac{d}{dx}(\sec x+\tan x)=\sec x\tan x+\sec^{2}x$ A1 $=\sec x(\tan x+\sec x)$ A1 AG
+(b) Chain rule: $\dfrac{\sec x(\sec x+\tan x)}{\sec x+\tan x}$ M1 $=\sec x$ A1
+
+@sa 4
+[No calculator] The functions $f$ and $g$ are differentiable, with $f(2)=3$, $f'(2)=-1$, $g(2)=5$ and $g'(2)=4$.
+(a) Given $h(x)=f(x)\,g(x)$, find $h'(2)$. [2]
+(b) Given $k(x)=\dfrac{f(x)}{g(x)}$, find $k'(2)$. [2]
+= (a) $h'(2)=f'(2)g(2)+f(2)g'(2)$ M1 $=-5+12=7$ A1
+(b) $k'(2)=\dfrac{f'(2)g(2)-f(2)g'(2)}{g(2)^{2}}$ M1 $=\dfrac{-5-12}{25}=-\dfrac{17}{25}$ A1
+
+@sa 4
+(AHL) [No calculator] Let $f(x)=\arctan x+\arctan\left(\dfrac1x\right)$, for $x>0$.
+(a) Show that $f'(x)=0$. [3]
+(b) Hence find the value of $f(x)$ for all $x>0$. [1]
+= (a) $\dfrac{d}{dx}\arctan\left(\dfrac1x\right)=\dfrac{1}{1+x^{-2}}\times\left(-\dfrac{1}{x^{2}}\right)$ M1A1 $=-\dfrac{1}{x^{2}+1}$
+so $f'(x)=\dfrac{1}{1+x^{2}}-\dfrac{1}{1+x^{2}}=0$ A1 AG
+(b) $f$ is constant on $x>0$, and $f(1)=\dfrac{\pi}{4}+\dfrac{\pi}{4}=\dfrac{\pi}{2}$, so $f(x)=\dfrac{\pi}{2}$ A1
+
+@st 7 An exponential over a quadratic
+[No calculator] Let $f(x)=\dfrac{e^{2x}}{x^{2}+1}$.
+(a) Show that $f'(x)=\dfrac{2e^{2x}\left(x^{2}-x+1\right)}{\left(x^{2}+1\right)^{2}}$. [3]
+(b) Hence show that $f$ is increasing for all $x\in\mathbb{R}$. [2]
+(c) Find the equation of the tangent to $y=f(x)$ at the point where $x=0$. [2]
+= (a) $f'(x)=\dfrac{2e^{2x}\left(x^{2}+1\right)-e^{2x}\cdot2x}{\left(x^{2}+1\right)^{2}}$ M1A1 $=\dfrac{2e^{2x}\left(x^{2}+1-x\right)}{\left(x^{2}+1\right)^{2}}$ A1 AG
+(b) $x^{2}-x+1$ has discriminant $1-4=-3<0$ and positive leading coefficient, so $x^{2}-x+1>0$ (or $=\left(x-\frac12\right)^{2}+\frac34>0$) R1
+$e^{2x}>0$ and $\left(x^{2}+1\right)^{2}>0$, so $f'(x)>0$ for all $x$ R1 AG
+(c) $f(0)=1$ and $f'(0)=2$ A1; tangent $y=2x+1$ A1
+
+@st 12 Horizontal and vertical tangents on a tilted ellipse
+(AHL) [No calculator] The curve $C$ has equation $x^{2}-xy+y^{2}=12$.
+(a) Show that $\dfrac{dy}{dx}=\dfrac{y-2x}{2y-x}$. [3]
+(b) Find the coordinates of the points on $C$ at which the tangent is horizontal. [3]
+(c) Find the coordinates of the points on $C$ at which the tangent is vertical. [2]
+(d) By differentiating implicitly a second time, find the value of $\dfrac{d^{2}y}{dx^{2}}$ at the point on $C$ in the first quadrant found in (b), and interpret your answer. [4]
+= (a) $2x-\left(y+x\dfrac{dy}{dx}\right)+2y\dfrac{dy}{dx}=0$ M1A1 (A1 for the product rule on $xy$)
+$(2y-x)\dfrac{dy}{dx}=y-2x$, so $\dfrac{dy}{dx}=\dfrac{y-2x}{2y-x}$ A1 AG
+(b) Horizontal tangent: $y-2x=0$, so $y=2x$ M1
+$x^{2}-2x^{2}+4x^{2}=12$, $3x^{2}=12$, $x=\pm2$ A1; points $(2,\,4)$ and $(-2,\,-4)$ A1
+(c) Vertical tangent: $2y-x=0$, so $x=2y$; $4y^{2}-2y^{2}+y^{2}=12$, $y=\pm2$ M1; points $(4,\,2)$ and $(-4,\,-2)$ A1
+(d) Differentiating $2x-y-x\dfrac{dy}{dx}+2y\dfrac{dy}{dx}=0$: $2-2\dfrac{dy}{dx}-x\dfrac{d^{2}y}{dx^{2}}+2\left(\dfrac{dy}{dx}\right)^{2}+2y\dfrac{d^{2}y}{dx^{2}}=0$ M1A1
+At $(2,4)$, $\dfrac{dy}{dx}=0$: $2+(8-2)\dfrac{d^{2}y}{dx^{2}}=0$, so $\dfrac{d^{2}y}{dx^{2}}=-\dfrac13$ A1
+Negative second derivative: $(2,4)$ is a local maximum point of the curve (its highest point) R1
+Accept differentiating the quotient in (a) with ECF.
+
+@st 9 Bacteria doubling every three hours
+(AHL) [Calculator] The number of bacteria in a culture $t$ hours after the start of an experiment is modelled by $N(t)=500\times2^{t/3}$.
+(a) Find an expression for $\dfrac{dN}{dt}$. [2]
+(b) Show that $\dfrac{dN}{dt}=kN$, stating the exact value of the constant $k$. [2]
+(c) Find the rate of growth of the culture when it contains $4000$ bacteria. [2]
+(d) Find the time at which the culture is growing at a rate of $1000$ bacteria per hour. [3]
+= (a) $\dfrac{dN}{dt}=500\times2^{t/3}\times\ln2\times\dfrac13$ M1A1 $=\dfrac{500\ln2}{3}\,2^{t/3}$
+(b) $\dfrac{dN}{dt}=\dfrac{\ln2}{3}\times500\times2^{t/3}=\dfrac{\ln2}{3}N$ M1, so $k=\dfrac{\ln2}{3}$ A1
+(c) $\dfrac{\ln2}{3}\times4000$ M1 $=924$ bacteria per hour (3 s.f.) A1
+(d) $N=\dfrac{1000}{k}=4328.08\ldots$ M1; $2^{t/3}=8.6561\ldots$ M1; $t=9.34$ hours A1
+Accept solving $\dfrac{500\ln2}{3}2^{t/3}=1000$ directly with a GDC.
+
+@st 7 An inverse sine combination
+(AHL) [No calculator] Let $f(x)=\arcsin x-x\sqrt{1-x^{2}}$, for $-1\leq x\leq1$.
+(a) Show that $f'(x)=\dfrac{2x^{2}}{\sqrt{1-x^{2}}}$ for $-1<x<1$. [4]
+(b) Explain why $f$ is increasing on $-1<x<1$, and hence find the range of $f$. [3]
+= (a) $\dfrac{d}{dx}\left(x\sqrt{1-x^{2}}\right)=\sqrt{1-x^{2}}+x\times\dfrac{-2x}{2\sqrt{1-x^{2}}}=\sqrt{1-x^{2}}-\dfrac{x^{2}}{\sqrt{1-x^{2}}}$ M1A1
+$f'(x)=\dfrac{1}{\sqrt{1-x^{2}}}-\sqrt{1-x^{2}}+\dfrac{x^{2}}{\sqrt{1-x^{2}}}=\dfrac{1-(1-x^{2})+x^{2}}{\sqrt{1-x^{2}}}$ M1A1 $=\dfrac{2x^{2}}{\sqrt{1-x^{2}}}$ AG
+(b) $f'(x)\geq0$, with equality only at the single point $x=0$, so $f$ is increasing R1
+$f(-1)=-\dfrac{\pi}{2}$ and $f(1)=\dfrac{\pi}{2}$ A1; range $-\dfrac{\pi}{2}\leq f(x)\leq\dfrac{\pi}{2}$ A1
+
+@st 8 A general formula for repeated derivatives
+(AHL) [No calculator] Let $f(x)=\dfrac{1}{1-2x}$, for $x\neq\dfrac12$.
+(a) Find $f'(x)$ and $f''(x)$. [2]
+(b) Write down a conjecture for $f^{(n)}(x)$, where $n\in\mathbb{Z}^{+}$. [1]
+(c) Prove your conjecture by mathematical induction. [5]
+= (a) $f'(x)=2(1-2x)^{-2}$ A1; $f''(x)=8(1-2x)^{-3}$ A1
+(b) $f^{(n)}(x)=\dfrac{2^{n}\,n!}{(1-2x)^{n+1}}$ A1
+(c) $n=1$: $\dfrac{2\times1}{(1-2x)^{2}}=f'(x)$, true R1
+Assume $f^{(k)}(x)=2^{k}k!\,(1-2x)^{-(k+1)}$ for some $k\in\mathbb{Z}^{+}$ M1
+$f^{(k+1)}(x)=2^{k}k!\times\left(-(k+1)\right)(1-2x)^{-(k+2)}\times(-2)$ M1 $=2^{k+1}(k+1)!\,(1-2x)^{-(k+2)}$ A1, the formula for $n=k+1$
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$, so true for all $n\in\mathbb{Z}^{+}$ R1
+Award the final R1 only if the previous three marks are earned.
+
+@st 9 Composite functions from a table
+[No calculator] The table gives values of the differentiable functions $f$ and $g$ and their derivatives.
+| $x$ | $1$ | $2$ | $3$ |
+|---|---|---|---|
+| $f(x)$ | $3$ | $1$ | $2$ |
+| $f'(x)$ | $4$ | $-2$ | $5$ |
+| $g(x)$ | $2$ | $3$ | $1$ |
+| $g'(x)$ | $-1$ | $6$ | $3$ |
+(a) Let $h(x)=f\left(g(x)\right)$. Find $h'(1)$. [2]
+(b) Hence find the equation of the tangent to $y=h(x)$ at $x=1$. [1]
+(c) Let $k(x)=\left(g(x)\right)^{3}$. Find $k'(2)$. [2]
+(d) Let $m(x)=\dfrac{f(x)}{g(x)}$. Find $m'(3)$. [2]
+(e) Let $p(x)=f\left(f(x)\right)$. Find $p'(1)$. [2]
+= (a) $h'(1)=f'\left(g(1)\right)g'(1)=f'(2)\times(-1)$ M1 $=2$ A1
+(b) $h(1)=f(2)=1$, so $y-1=2(x-1)$, i.e. $y=2x-1$ A1 (ECF from (a))
+(c) $k'(2)=3\left(g(2)\right)^{2}g'(2)=3\times9\times6$ M1 $=162$ A1
+(d) $m'(3)=\dfrac{f'(3)g(3)-f(3)g'(3)}{g(3)^{2}}=\dfrac{5\times1-2\times3}{1}$ M1 $=-1$ A1
+(e) $p'(1)=f'\left(f(1)\right)f'(1)=f'(3)\times4$ M1 $=20$ A1
+
+@st 18 Investigation: the derivatives of e^x cos x
+(AHL) [No calculator] In this investigation, $f(x)=e^{x}\cos x$ and $f^{(n)}(x)$ denotes its $n$th derivative.
+(a) Find $f'(x)$ and $f''(x)$, simplifying your answers. [3]
+(b) Find $f'''(x)$ and $f^{(4)}(x)$, and show that $f^{(4)}(x)=-4f(x)$. [3]
+(c) Hence find $f^{(12)}(x)$ and $f^{(10)}(x)$. [3]
+(d) Show that $\cos x-\sin x=\sqrt2\cos\left(x+\dfrac{\pi}{4}\right)$. [2]
+(e) Prove by mathematical induction that $f^{(n)}(x)=2^{n/2}e^{x}\cos\left(x+\dfrac{n\pi}{4}\right)$ for all $n\in\mathbb{Z}^{+}$. [6]
+(f) Show that the formula in (e) agrees with your answer for $f^{(12)}(x)$ in (c). [1]
+= (a) $f'(x)=e^{x}\cos x-e^{x}\sin x=e^{x}(\cos x-\sin x)$ M1A1
+$f''(x)=e^{x}(\cos x-\sin x)+e^{x}(-\sin x-\cos x)=-2e^{x}\sin x$ A1
+(b) $f'''(x)=-2e^{x}\sin x-2e^{x}\cos x=-2e^{x}(\sin x+\cos x)$ A1
+$f^{(4)}(x)=-2e^{x}(\sin x+\cos x)-2e^{x}(\cos x-\sin x)$ M1 $=-4e^{x}\cos x=-4f(x)$ A1 AG
+(c) Applying (b) repeatedly, $f^{(4k)}(x)=(-4)^{k}f(x)$ M1, so $f^{(12)}(x)=(-4)^{3}f(x)=-64e^{x}\cos x$ A1
+$f^{(10)}(x)=(-4)^{2}f''(x)=16\times\left(-2e^{x}\sin x\right)=-32e^{x}\sin x$ A1
+(d) $\sqrt2\cos\left(x+\dfrac{\pi}{4}\right)=\sqrt2\left(\cos x\cdot\dfrac{1}{\sqrt2}-\sin x\cdot\dfrac{1}{\sqrt2}\right)$ M1A1 $=\cos x-\sin x$ AG
+(e) $n=1$: $\sqrt2e^{x}\cos\left(x+\dfrac{\pi}{4}\right)=e^{x}(\cos x-\sin x)=f'(x)$ by (d), so true R1
+Assume $f^{(k)}(x)=2^{k/2}e^{x}\cos\left(x+\dfrac{k\pi}{4}\right)$ for some $k\in\mathbb{Z}^{+}$ M1
+$f^{(k+1)}(x)=2^{k/2}e^{x}\left[\cos\left(x+\dfrac{k\pi}{4}\right)-\sin\left(x+\dfrac{k\pi}{4}\right)\right]$ M1A1
+By (d) with $x$ replaced by $x+\dfrac{k\pi}{4}$: $=2^{k/2}e^{x}\sqrt2\cos\left(x+\dfrac{k\pi}{4}+\dfrac{\pi}{4}\right)=2^{(k+1)/2}e^{x}\cos\left(x+\dfrac{(k+1)\pi}{4}\right)$ A1
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$, so true for all $n\in\mathbb{Z}^{+}$ R1
+(f) $n=12$: $2^{6}e^{x}\cos(x+3\pi)=64e^{x}(-\cos x)=-64e^{x}\cos x$, as in (c) A1

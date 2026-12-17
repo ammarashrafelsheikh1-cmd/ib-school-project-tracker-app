@@ -1,0 +1,256 @@
+title: De Moivre's theorem, roots of complex numbers and polynomials
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: All questions are additional higher level (AHL): powers and $n$th roots of complex numbers by De Moivre's theorem, roots of unity, conjugate roots of polynomials with real coefficients, and trigonometric identities. Arguments are in radians; principal arguments satisfy $-\pi<\arg z\leq\pi$. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given; ECF = error carried forward.
+intro: De Moivre's theorem: $\left(r\operatorname{cis}\theta\right)^{n}=r^{n}\operatorname{cis}n\theta$, i.e. $\left(re^{i\theta}\right)^{n}=r^{n}e^{in\theta}$.
+intro: The $n$ roots of $z^{n}=re^{i\theta}$ are $r^{1/n}e^{i(\theta+2k\pi)/n}$, $k=0,1,\ldots,n-1$; they form a regular $n$-gon centred at the origin.
+intro: The $n$th roots of unity $1,\omega,\omega^{2},\ldots,\omega^{n-1}$, with $\omega=e^{2\pi i/n}$, sum to $0$ for $n\geq2$.
+intro: If a polynomial has real coefficients, its non-real roots occur in conjugate pairs, and $(z-w)(z-w^{*})=z^{2}-2\operatorname{Re}(w)z+\lvert w\rvert^{2}$.
+intro: With $z=\operatorname{cis}\theta$: $z^{n}+z^{-n}=2\cos n\theta$ and $z^{n}-z^{-n}=2i\sin n\theta$.
+
+@mc
+(AHL) [No calculator] Find $(1+i)^{8}$.
+A. $-16$
+B. $16$
+C. $16i$
+D. $256$
+= B | $1+i=\sqrt2\operatorname{cis}\dfrac\pi4$, so $(1+i)^{8}=\left(\sqrt2\right)^{8}\operatorname{cis}2\pi=16$. $256=2^{8}$ uses modulus $2$ instead of $\sqrt2$; $-16$ uses an argument of $\pi$ (from multiplying $\dfrac\pi4$ by $4$); $16i$ uses an argument of $\dfrac{\pi}{2}$.
+
+@mc
+(AHL) Which of the following is NOT a cube root of $8i$?
+A. $2\operatorname{cis}\dfrac{\pi}{6}$
+B. $2\operatorname{cis}\dfrac{5\pi}{6}$
+C. $2\operatorname{cis}\left(-\dfrac{\pi}{2}\right)$
+D. $2\operatorname{cis}\dfrac{\pi}{2}$
+= D | $8i=8\operatorname{cis}\dfrac\pi2$, so the cube roots are $2\operatorname{cis}\left(\dfrac\pi6+\dfrac{2k\pi}{3}\right)$: arguments $\dfrac\pi6$, $\dfrac{5\pi}6$ and $\dfrac{3\pi}{2}\equiv-\dfrac\pi2$. The number $2\operatorname{cis}\dfrac\pi2=2i$ keeps the original argument instead of dividing it by $3$; its cube is $8i^{3}=-8i$.
+
+@mc
+(AHL) [No calculator] Find the product of the four fourth roots of unity.
+A. $-1$
+B. $0$
+C. $1$
+D. $4$
+= A | The fourth roots of unity are $1,i,-1,-i$, and $1\times i\times(-1)\times(-i)=i^{2}\times1=-1$. $0$ is their sum, not their product; $1$ assumes that the product of roots of unity is always $1$, which holds only when $n$ is odd; $4$ counts the roots.
+
+@mc
+(AHL) A cubic polynomial with real coefficients and leading coefficient $1$ has roots $3$ and $2-i$. Which is the polynomial?
+A. $x^{3}+x^{2}-7x-15$
+B. $x^{3}-7x^{2}+15x-9$
+C. $x^{3}-7x^{2}+17x-15$
+D. $x^{3}-x^{2}-7x+15$
+= C | By the conjugate root theorem, $2+i$ is also a root, and $(x-(2-i))(x-(2+i))=x^{2}-4x+5$. Then $(x-3)\left(x^{2}-4x+5\right)=x^{3}-7x^{2}+17x-15$. The polynomial with $15x-9$ uses $x^{2}-4x+3$, taking $i^{2}=+1$; the one with $+x^{2}$ uses $x^{2}+4x+5$, the factor for roots $-2\pm i$; the one ending $+15$ uses the factor $x+3$.
+
+@mc
+(AHL) Which expression is equal to $\left(\cos\theta+i\sin\theta\right)^{-3}$?
+A. $\cos\theta^{-3}+i\sin\theta^{-3}$
+B. $\cos3\theta+i\sin3\theta$
+C. $-\cos3\theta-i\sin3\theta$
+D. $\cos3\theta-i\sin3\theta$
+= D | De Moivre's theorem holds for negative integers: $\operatorname{cis}(-3\theta)=\cos(-3\theta)+i\sin(-3\theta)=\cos3\theta-i\sin3\theta$, because cosine is even and sine is odd. The expression with $+i\sin3\theta$ is the cube, not its reciprocal; negating the cosine as well treats $\operatorname{cis}(-3\theta)$ as $-\operatorname{cis}3\theta$; applying the power to the angle as $\theta^{-3}$ is meaningless here.
+
+@mc
+(AHL) How many of the solutions of $z^{6}=64$ are real?
+A. $0$
+B. $1$
+C. $2$
+D. $6$
+= C | The solutions are $2\operatorname{cis}\dfrac{k\pi}{3}$, $k=0,\ldots,5$. They are real only for arguments $0$ and $\pi$, giving $z=2$ and $z=-2$. Counting only $z=2$ forgets the even power; $6$ counts all the roots, most of which are non-real; non-real roots come in conjugate pairs, but this does not exclude real roots.
+
+@mc
+(AHL) [No calculator] Find the modulus of $\dfrac{\left(\sqrt3-i\right)^{5}}{(1+i)^{4}}$.
+A. $4$
+B. $8$
+C. $16$
+D. $32$
+= B | $\left\lvert\sqrt3-i\right\rvert^{5}=2^{5}=32$ and $\lvert1+i\rvert^{4}=\left(\sqrt2\right)^{4}=4$, so the modulus is $\dfrac{32}{4}=8$. $32$ ignores the denominator; $16$ uses $\lvert1+i\rvert^{4}=2$, raising $\sqrt2$ to the power $2$ instead of $4$; $4$ uses $\lvert\sqrt3-i\rvert^{4}=16$, raising to the power $4$ instead of $5$.
+
+@sa 3
+(AHL) [No calculator] Use De Moivre's theorem to find $\left(1-\sqrt3\,i\right)^{6}$.
+= $1-\sqrt3\,i=2\operatorname{cis}\left(-\dfrac\pi3\right)$ A1
+$\left(1-\sqrt3\,i\right)^{6}=2^{6}\operatorname{cis}(-2\pi)$ M1
+$=64$ A1
+
+@sa 4
+(AHL) [No calculator] Find $(-2+2i)^{5}$ in the form $a+bi$.
+= $-2+2i=2\sqrt2\operatorname{cis}\dfrac{3\pi}{4}$ A1
+$(-2+2i)^{5}=\left(2\sqrt2\right)^{5}\operatorname{cis}\dfrac{15\pi}{4}=128\sqrt2\operatorname{cis}\left(-\dfrac\pi4\right)$ M1A1
+$=128\sqrt2\left(\dfrac{\sqrt2}{2}-\dfrac{\sqrt2}{2}i\right)=128-128i$ A1
+
+@sa 5
+(AHL) [No calculator] Solve $z^{3}=-27$, giving your answers in the form $a+bi$.
+= $-27=27\operatorname{cis}\pi$ A1
+$z=3\operatorname{cis}\left(\dfrac{\pi+2k\pi}{3}\right)$, $k=0,1,2$ M1
+Arguments $\dfrac\pi3$, $\pi$, $\dfrac{5\pi}{3}$ (or $-\dfrac\pi3$) A1
+$z=-3$ and $z=\dfrac32\pm\dfrac{3\sqrt3}{2}i$ A2 (A1 for one correct non-real root)
+
+@sa 5
+(AHL) [No calculator] Solve $z^{4}=-16i$, giving your answers in the form $re^{i\theta}$ with $-\pi<\theta\leq\pi$.
+= $-16i=16e^{-i\pi/2}$ A1
+$z=2e^{i\left(-\frac\pi8+\frac{k\pi}{2}\right)}$ M1A1
+$z=2e^{-i\pi/8}$, $2e^{3i\pi/8}$, $2e^{7i\pi/8}$, $2e^{-5i\pi/8}$ A2 (A1 for two or three correct)
+
+@sa 5
+(AHL) [No calculator] Let $w=1+\sqrt3\,i$.
+(a) Find the smallest positive integer $n$ for which $w^{n}$ is real, and find $w^{n}$ for this $n$. [3]
+(b) Show that there is no positive integer $n$ for which $w^{n}$ is purely imaginary. [2]
+= (a) $w=2\operatorname{cis}\dfrac\pi3$, so $w^{n}=2^{n}\operatorname{cis}\dfrac{n\pi}{3}$ M1
+Real when $\dfrac{n\pi}{3}$ is a multiple of $\pi$: $n=3$ A1; $w^{3}=8\operatorname{cis}\pi=-8$ A1
+(b) Purely imaginary requires $\dfrac{n\pi}{3}=\dfrac\pi2+k\pi$, i.e. $n=\dfrac32+3k$ M1
+This is never an integer, so no such $n$ exists R1
+
+@sa 5
+(AHL) [No calculator] Use De Moivre's theorem to show that $\cos3\theta=4\cos^{3}\theta-3\cos\theta$.
+= $\cos3\theta+i\sin3\theta=(\cos\theta+i\sin\theta)^{3}$ M1
+Expanding: $c^{3}+3ic^{2}s-3cs^{2}-is^{3}$, where $c=\cos\theta$, $s=\sin\theta$ A1
+Equating real parts: $\cos3\theta=c^{3}-3cs^{2}$ M1
+$=c^{3}-3c\left(1-c^{2}\right)$ M1
+$=4\cos^{3}\theta-3\cos\theta$ A1 AG
+
+@sa 4
+(AHL) [No calculator] Given that $2+3i$ is a root of $z^{3}-6z^{2}+21z-26=0$, find the other two roots.
+= $2-3i$ is also a root, since the coefficients are real R1 A1
+$(z-2-3i)(z-2+3i)=z^{2}-4z+13$ A1
+$z^{3}-6z^{2}+21z-26=\left(z^{2}-4z+13\right)(z-2)$, so the third root is $2$ A1
+
+@sa 4
+(AHL) [No calculator] A polynomial $p(z)$ of degree $4$, with real coefficients and leading coefficient $1$, has roots $1+i$ and $2i$. Find $p(z)$ in expanded form.
+= The other roots are $1-i$ and $-2i$ R1
+Quadratic factors $z^{2}-2z+2$ and $z^{2}+4$ A1A1
+$p(z)=z^{4}-2z^{3}+6z^{2}-8z+8$ A1
+
+@sa 4
+(AHL) [No calculator] Let $\omega=e^{2\pi i/3}$.
+(a) Show that $1+\omega+\omega^{2}=0$. [2]
+(b) Hence find the value of $(1-\omega)\left(1-\omega^{2}\right)$. [2]
+= (a) $\omega^{3}=1$ and $\omega\neq1$; $\omega^{3}-1=(\omega-1)\left(\omega^{2}+\omega+1\right)=0$ M1
+Since $\omega-1\neq0$, $1+\omega+\omega^{2}=0$ A1 AG
+(b) $1-\omega-\omega^{2}+\omega^{3}=2-\left(\omega+\omega^{2}\right)$ M1
+$=2-(-1)=3$ A1
+
+@sa 5
+(AHL) [No calculator] Let $z=\cos\theta+i\sin\theta$. By expanding $\left(z-\dfrac1z\right)^{3}$, show that $\sin^{3}\theta=\dfrac{3\sin\theta-\sin3\theta}{4}$.
+= $z-\dfrac1z=2i\sin\theta$, so $\left(z-\dfrac1z\right)^{3}=(2i)^{3}\sin^{3}\theta=-8i\sin^{3}\theta$ M1A1
+Also $\left(z-\dfrac1z\right)^{3}=z^{3}-3z+\dfrac3z-\dfrac1{z^{3}}=\left(z^{3}-z^{-3}\right)-3\left(z-z^{-1}\right)$ M1
+$=2i\sin3\theta-6i\sin\theta$ A1
+$-8i\sin^{3}\theta=2i\sin3\theta-6i\sin\theta\Rightarrow\sin^{3}\theta=\dfrac{3\sin\theta-\sin3\theta}{4}$ A1 AG
+
+@sa 3
+(AHL) [No calculator] Let $z=\cos\theta+i\sin\theta$. Show that $z^{n}+z^{-n}=2\cos n\theta$ for $n\in\mathbb{Z}^{+}$.
+= $z^{n}=\cos n\theta+i\sin n\theta$ by De Moivre's theorem A1
+$z^{-n}=\cos(-n\theta)+i\sin(-n\theta)=\cos n\theta-i\sin n\theta$ M1A1
+Adding gives $2\cos n\theta$ AG
+
+@sa 5
+(AHL) [No calculator] The solutions of $z^{5}=1$ are $1,\omega,\omega^{2},\omega^{3},\omega^{4}$, where $\omega=e^{2\pi i/5}$.
+(a) Explain why the sum of the solutions is $0$. [2]
+(b) Hence show that $\cos\dfrac{2\pi}{5}+\cos\dfrac{4\pi}{5}=-\dfrac12$. [3]
+= (a) The sum is a geometric series with ratio $\omega$: $\dfrac{1-\omega^{5}}{1-\omega}$ M1, which is $0$ since $\omega^{5}=1$ and $\omega\neq1$ A1
+(Accept: the sum of the roots of $z^{5}-1=0$ is minus the coefficient of $z^{4}$, which is $0$.)
+(b) Real parts: $1+\cos\dfrac{2\pi}5+\cos\dfrac{4\pi}5+\cos\dfrac{6\pi}5+\cos\dfrac{8\pi}5=0$ M1
+$\cos\dfrac{8\pi}5=\cos\dfrac{2\pi}5$ and $\cos\dfrac{6\pi}5=\cos\dfrac{4\pi}5$ R1
+$1+2\left(\cos\dfrac{2\pi}5+\cos\dfrac{4\pi}5\right)=0$, giving the result A1 AG
+
+@st 8 Cube roots of unity
+(AHL) [No calculator]
+(a) Solve $z^{3}=1$, giving your answers in the form $a+bi$. [3]
+(b) Let $\omega$ be the root with positive imaginary part. Show that $\omega^{2}=\omega^{*}$. [2]
+(c) Find the value of $\omega^{20}+\omega^{10}+1$. [3]
+= (a) $z=\operatorname{cis}\dfrac{2k\pi}{3}$, $k=0,1,2$ M1
+$z=1$, $-\dfrac12+\dfrac{\sqrt3}{2}i$, $-\dfrac12-\dfrac{\sqrt3}{2}i$ A2 (A1 for two correct)
+(b) $\omega=\operatorname{cis}\dfrac{2\pi}3$, so $\omega^{2}=\operatorname{cis}\dfrac{4\pi}{3}=\operatorname{cis}\left(-\dfrac{2\pi}3\right)$ M1, which is $\omega^{*}$ A1 AG
+(c) $\omega^{20}=\omega^{18}\omega^{2}=\omega^{2}$ and $\omega^{10}=\omega$ M1A1
+Sum $=\omega^{2}+\omega+1=0$ A1
+
+@st 12 A formula for cos 5θ
+(AHL) [No calculator]
+(a) Use De Moivre's theorem to show that $\cos5\theta=16\cos^{5}\theta-20\cos^{3}\theta+5\cos\theta$. [5]
+(b) Hence find the five solutions of $16x^{5}-20x^{3}+5x=0$ in the form $\cos\alpha$, where $0<\alpha<\pi$. [4]
+(c) Hence show that $\cos^{2}\dfrac{\pi}{10}=\dfrac{5+\sqrt5}{8}$. [3]
+= (a) $\cos5\theta$ is the real part of $(c+is)^{5}$: $c^{5}-10c^{3}s^{2}+5cs^{4}$ M1A1
+Substitute $s^{2}=1-c^{2}$: $c^{5}-10c^{3}\left(1-c^{2}\right)+5c\left(1-c^{2}\right)^{2}$ M1
+$=c^{5}-10c^{3}+10c^{5}+5c-10c^{3}+5c^{5}$ A1
+$=16c^{5}-20c^{3}+5c$ A1 AG
+(b) With $x=\cos\theta$ the equation is $\cos5\theta=0$ M1
+$5\theta=\dfrac\pi2,\dfrac{3\pi}2,\dfrac{5\pi}2,\dfrac{7\pi}2,\dfrac{9\pi}2$ A1
+$x=\cos\dfrac\pi{10},\cos\dfrac{3\pi}{10},\cos\dfrac\pi2,\cos\dfrac{7\pi}{10},\cos\dfrac{9\pi}{10}$ A1; these are distinct because cosine is one-to-one on $(0,\pi)$ R1
+(c) For $x\neq0$: $16x^{4}-20x^{2}+5=0$, so $x^{2}=\dfrac{20\pm\sqrt{80}}{32}=\dfrac{5\pm\sqrt5}{8}$ M1A1
+$\cos\dfrac\pi{10}$ is the largest root, so $\cos^{2}\dfrac\pi{10}$ takes the larger value $\dfrac{5+\sqrt5}{8}$ R1 AG
+
+@st 16 Investigation: sums of cosines
+(AHL) [No calculator] Let $C_n=\displaystyle\sum_{k=0}^{n-1}\cos k\theta$ and $S=\displaystyle\sum_{k=0}^{n-1}e^{ik\theta}$, where $n\geq2$ and $\theta$ is not a multiple of $2\pi$.
+(a) Explain why $C_n=\operatorname{Re}(S)$. [1]
+(b) Show that $S=\dfrac{e^{in\theta}-1}{e^{i\theta}-1}$. [2]
+(c) Show that $e^{i\alpha}-1=2i\sin\dfrac\alpha2\,e^{i\alpha/2}$ for any real $\alpha$. [2]
+(d) Hence show that $S=e^{i(n-1)\theta/2}\,\dfrac{\sin\frac{n\theta}{2}}{\sin\frac{\theta}{2}}$. [3]
+(e) Deduce a formula for $C_n$. [2]
+(f) Use your formula to find the exact value of $\displaystyle\sum_{k=0}^{5}\cos\dfrac{k\pi}{6}$. [3]
+(g) Show that $\displaystyle\sum_{k=1}^{n-1}\cos\dfrac{2k\pi}{n}=-1$, and interpret this using the $n$th roots of unity. [3]
+= (a) $e^{ik\theta}=\cos k\theta+i\sin k\theta$, so the real part of $S$ is $\sum\cos k\theta$ R1
+(b) $S$ is a geometric series with first term $1$, ratio $e^{i\theta}\neq1$ and $n$ terms M1, so $S=\dfrac{\left(e^{i\theta}\right)^{n}-1}{e^{i\theta}-1}$ A1 AG
+(c) $e^{i\alpha}-1=e^{i\alpha/2}\left(e^{i\alpha/2}-e^{-i\alpha/2}\right)$ M1 $=e^{i\alpha/2}\times2i\sin\dfrac\alpha2$ A1 AG
+(d) $S=\dfrac{2i\sin\frac{n\theta}2e^{in\theta/2}}{2i\sin\frac\theta2e^{i\theta/2}}$ M1A1 $=e^{i(n-1)\theta/2}\dfrac{\sin\frac{n\theta}2}{\sin\frac\theta2}$ A1 AG
+(e) $C_n=\operatorname{Re}(S)$ M1 $=\dfrac{\cos\frac{(n-1)\theta}{2}\sin\frac{n\theta}{2}}{\sin\frac\theta2}$ A1
+(f) $n=6$, $\theta=\dfrac\pi6$: $\dfrac{\cos\frac{5\pi}{12}\sin\frac\pi2}{\sin\frac\pi{12}}$ M1A1
+$\cos\dfrac{5\pi}{12}=\sin\dfrac{\pi}{12}$, so the sum is $1$ A1
+(g) $\theta=\dfrac{2\pi}n$: $\sin\dfrac{n\theta}2=\sin\pi=0$, so $C_n=0$ M1; removing the $k=0$ term ($\cos0=1$) gives $-1$ A1 AG
+The $n$th roots of unity sum to $0$; their real parts sum to $0$, and the root $1$ contributes $1$ R1
+
+@st 9 A quartic with a given root
+(AHL) [No calculator] Let $p(z)=z^{4}-4z^{3}+14z^{2}-4z+13$.
+(a) Show that $i$ is a root of $p(z)=0$. [2]
+(b) Hence find all the roots of $p(z)=0$. [4]
+(c) The roots are plotted on an Argand diagram. Find the area of the quadrilateral with these points as vertices. [3]
+= (a) $i^{4}-4i^{3}+14i^{2}-4i+13=1+4i-14-4i+13$ M1 $=0$ A1
+(b) $-i$ is also a root (real coefficients), so $z^{2}+1$ is a factor R1
+$p(z)=\left(z^{2}+1\right)\left(z^{2}-4z+13\right)$ M1A1
+Roots $\pm i$ and $2\pm3i$ A1
+(c) The vertices $i$, $-i$, $2-3i$, $2+3i$ form a trapezium with parallel vertical sides of lengths $2$ and $6$, a distance $2$ apart M1A1
+Area $=\dfrac{2+6}{2}\times2=8$ A1
+
+@st 8 Sixth roots and a hexagon
+(AHL) [No calculator]
+(a) Solve $z^{6}=64$, giving your answers in modulus–argument form. [2]
+(b) Find the area of the hexagon whose vertices are these roots. [2]
+(c) Hence write down the solutions of $(z-1)^{6}=64$, and describe how their hexagon is related to the one in (b). [2]
+(d) Show that the solutions of $z^{6}=-64$ are obtained by rotating those in (a) through $\dfrac\pi6$ about the origin. [2]
+= (a) $z=2\operatorname{cis}\dfrac{k\pi}3$, $k=0,1,\ldots,5$ M1A1
+(b) Six equilateral triangles of side $2$: $6\times\dfrac{\sqrt3}{4}\times4=6\sqrt3$ M1A1
+(c) $z=1+2\operatorname{cis}\dfrac{k\pi}{3}$ A1; the hexagon is translated $1$ unit in the positive real direction A1
+(d) $-64=64\operatorname{cis}\pi$, so the solutions are $2\operatorname{cis}\left(\dfrac\pi6+\dfrac{k\pi}3\right)$ M1, which are the solutions in (a) multiplied by $\operatorname{cis}\dfrac\pi6$, a rotation through $\dfrac\pi6$ R1
+
+@st 10 The tangent of π/12
+(AHL) [No calculator]
+(a) Use De Moivre's theorem to show that $\tan3\theta=\dfrac{3t-t^{3}}{1-3t^{2}}$, where $t=\tan\theta$. [4]
+(b) By taking $\theta=\dfrac\pi{12}$, show that $t=\tan\dfrac{\pi}{12}$ satisfies $t^{3}-3t^{2}-3t+1=0$. [2]
+(c) Hence find the exact value of $\tan\dfrac{\pi}{12}$. [4]
+= (a) $\cos3\theta=c^{3}-3cs^{2}$ and $\sin3\theta=3c^{2}s-s^{3}$ (from $(c+is)^{3}$) M1A1
+$\tan3\theta=\dfrac{3c^{2}s-s^{3}}{c^{3}-3cs^{2}}$; divide numerator and denominator by $c^{3}$ M1
+$=\dfrac{3t-t^{3}}{1-3t^{2}}$ A1 AG
+(b) $\tan\dfrac\pi4=1$, so $3t-t^{3}=1-3t^{2}$ M1, giving $t^{3}-3t^{2}-3t+1=0$ A1 AG
+(c) $t=-1$ is a root, so $(t+1)\left(t^{2}-4t+1\right)=0$ M1A1
+$t=2\pm\sqrt3$ A1
+$0<\tan\dfrac\pi{12}<\tan\dfrac\pi4=1$, so $\tan\dfrac\pi{12}=2-\sqrt3$ R1
+
+@st 8 Cube roots forming a triangle
+(AHL) [No calculator] Let $w=4\sqrt2(1+i)$.
+(a) Write $w$ in modulus–argument form. [2]
+(b) Find the three cube roots of $w$ in modulus–argument form. [3]
+(c) Verify that $-\sqrt2+\sqrt2\,i$ is one of the cube roots. [1]
+(d) Find the area of the triangle formed by the three cube roots. [2]
+= (a) $\lvert w\rvert=4\sqrt2\times\sqrt2=8$, $\arg w=\dfrac\pi4$, so $w=8\operatorname{cis}\dfrac\pi4$ A1A1
+(b) $2\operatorname{cis}\left(\dfrac\pi{12}+\dfrac{2k\pi}{3}\right)$ M1
+$2\operatorname{cis}\dfrac\pi{12}$, $2\operatorname{cis}\dfrac{3\pi}4$, $2\operatorname{cis}\left(-\dfrac{7\pi}{12}\right)$ A2 (A1 for two correct)
+(c) $-\sqrt2+\sqrt2\,i=2\operatorname{cis}\dfrac{3\pi}4$, which is in the list A1 (or by expanding its cube to get $4\sqrt2+4\sqrt2\,i$)
+(d) Equilateral triangle inscribed in a circle of radius $2$, side $2\sqrt3$ M1
+Area $=\dfrac{\sqrt3}{4}\times12=3\sqrt3$ A1
+
+@st 9 The conjugate root theorem
+(AHL) [No calculator]
+(a) Given that $(z_1z_2)^{*}=z_1^{*}z_2^{*}$ and $(z_1+z_2)^{*}=z_1^{*}+z_2^{*}$, explain why $\left(z^{n}\right)^{*}=\left(z^{*}\right)^{n}$ and why $(az^{n})^{*}=a\left(z^{*}\right)^{n}$ for real $a$. [2]
+(b) Let $p(z)=a_nz^{n}+\ldots+a_1z+a_0$ with real coefficients, and let $p(w)=0$. Prove that $p\left(w^{*}\right)=0$. [3]
+(c) Explain why every cubic equation with real coefficients has at least one real root. [2]
+(d) Find the cubic polynomial with real coefficients and leading coefficient $1$ whose roots include $1-2i$ and $-1$. [2]
+= (a) Applying the product rule repeatedly to $z\times z\times\ldots\times z$ gives $\left(z^{n}\right)^{*}=\left(z^{*}\right)^{n}$ R1; $a^{*}=a$ for real $a$, so $(az^{n})^{*}=a^{*}\left(z^{n}\right)^{*}=a\left(z^{*}\right)^{n}$ R1
+(b) $p\left(w^{*}\right)=\sum a_k\left(w^{*}\right)^{k}=\sum\left(a_kw^{k}\right)^{*}$ M1A1
+$=\left(\sum a_kw^{k}\right)^{*}=\left(p(w)\right)^{*}=0^{*}=0$ A1
+(c) A cubic has three roots (counted with multiplicity) R1; non-real roots come in conjugate pairs, so they cannot account for all three, and at least one root is real R1
+(d) $(z-1+2i)(z-1-2i)=z^{2}-2z+5$ A1; $\left(z^{2}-2z+5\right)(z+1)=z^{3}-z^{2}+3z+5$ A1

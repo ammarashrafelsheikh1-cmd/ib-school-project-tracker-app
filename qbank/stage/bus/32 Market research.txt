@@ -1,0 +1,259 @@
+title: Market research
+subject: IB Business Management SL · Original question bank
+note: Syllabus 4.4: why and how organizations carry out market research, primary and secondary research methods, sampling methods, qualitative and quantitative data, ethical considerations and the reliability of findings. All organizations, places and data are invented.
+intro: Primary (field) research collects new data first-hand for a specific purpose: surveys, interviews, focus groups and observation. Secondary (desk) research uses data that already exist: market reports, government statistics, academic journals, media articles, company records.
+intro: Quantitative data are numerical and can be analysed statistically; qualitative data describe opinions, feelings and reasons ("why" customers behave as they do).
+intro: Sampling methods: random (everyone has an equal chance of selection), stratified (random selection from each subgroup in proportion to its size), quota (the researcher fills a set number from each group, chosen non-randomly), cluster (randomly chosen groups, such as towns, are studied), snowball (respondents recommend others) and convenience (whoever is easiest to reach).
+intro: Stratified sample for a group = (size of group ÷ size of population) × total sample size.
+intro: Research is more reliable when the sample is large and representative, questions are unbiased and the method is suited to the purpose.
+intro: Ethical research obtains informed consent, protects confidentiality and personal data, avoids misleading or pressuring respondents, and takes special care with children and vulnerable people.
+
+@mc
+Which of the following is an example of primary market research for a new restaurant?
+A. Reading a government report on household spending on eating out
+B. Studying the published accounts of rival restaurant chains in the city
+C. Downloading a market research agency's report on food delivery trends
+D. Counting how many people walk past the proposed site at lunchtime
+= D | Counting passers-by is observation carried out first-hand for the restaurant's own purpose, so it is primary research. Government reports, published accounts and agency reports already exist and were collected for other purposes, so they are secondary sources, even if they are recent.
+
+@mc
+An interviewer for Dunmore Cereals is told to stop shoppers in a supermarket until she has questioned 40 men and 60 women, choosing whoever is willing to stop. Which sampling method is being used?
+A. Stratified sampling
+B. Quota sampling
+C. Random sampling
+D. Cluster sampling
+= B | The interviewer fills set numbers for each group but chooses the individuals herself, which is quota sampling. Stratified sampling also uses groups, but selects people randomly within each group; random sampling gives everyone an equal chance; cluster sampling studies whole randomly chosen groups such as particular towns.
+
+@mc
+A company that makes equipment for the rare sport of underwater hockey asks each player it interviews to introduce other players they know. What is the main limitation of this sampling method?
+A. It is too expensive for researching small, hard-to-reach groups
+B. It cannot produce any useful qualitative data from respondents
+C. Respondents may share similar views because they know each other
+D. It needs a complete list of all players before it can be started
+= C | This is snowball sampling: because each respondent recommends friends, the sample may be made up of connected people with similar opinions, so it may not represent all players. It is usually a cheap way to reach rare groups, it works well for qualitative interviews, and it does not need a full list of the population (random sampling does).
+
+@mc
+Ardley Logistics has 2 000 employees: 1 200 in warehouses, 500 in administration and 300 in sales. It takes a stratified sample of 80 employees. How many sales employees should be in the sample?
+A. 12
+B. 20
+C. 27
+D. 48
+= A | 300 ÷ 2 000 × 80 = 12. 20 is the number of administration staff, 48 the number of warehouse staff, and 27 comes from dividing the sample equally between the three departments (80 ÷ 3), which ignores their different sizes.
+
+@mc
+Which research method is most likely to produce qualitative data about why customers choose a brand?
+A. A questionnaire asking customers to rate the brand from 1 to 10
+B. A record of the number of units sold in each store each week
+C. A count of visitors to the brand's website on each day of a month
+D. A group discussion in which customers talk about their choices
+= D | A focus group discussion produces detailed opinions and reasons in customers' own words, which is qualitative data. Ratings, sales figures and visitor counts are numerical, so they are quantitative, even though ratings measure opinions.
+
+@mc
+Vela Cosmetics posts a satisfaction survey on its own website, and 1 500 visitors choose to complete it. Why might the results not be representative of all Vela's customers?
+A. 1 500 is too small a sample to give any useful results at all
+B. Online surveys can only produce qualitative data about opinions
+C. People who choose to answer may be the most loyal or the most unhappy
+D. The survey uses secondary data, which are always out of date
+= C | Respondents selected themselves, so the sample is likely to over-represent customers with strong views and those who visit the website, which causes bias. 1 500 is a reasonable size, online surveys can produce quantitative data such as ratings, and the survey is primary research.
+
+@mc
+A toy company plans a focus group with children aged 7–9. Which action is most important to make the research ethical?
+A. Obtaining informed consent from parents and explaining the purpose
+B. Keeping the group small so that the research is cheap to carry out
+C. Offering the children free toys if they say positive things
+D. Using the same children in every focus group to save time
+= A | Children cannot give fully informed consent, so parents' consent and a clear explanation are essential. A small group is a cost decision, not an ethical one; rewarding positive comments biases the results and pressures children; reusing the same children reduces reliability rather than improving ethics.
+
+@mc
+A researcher randomly selects three of the 20 districts in a city and then surveys every household in those three districts. Which sampling method is this?
+A. Cluster sampling
+B. Stratified sampling
+C. Quota sampling
+D. Snowball sampling
+= A | Choosing whole groups (districts) at random and studying everyone in them is cluster sampling. Stratified sampling would select some households randomly from every district in proportion to size; quota sampling uses non-random selection to fill set numbers; snowball sampling relies on recommendations.
+
+@mc
+In a survey of 800 households, 240 said they would "definitely" buy a new meal kit and 160 said they would "probably" buy it. If the sample is representative, how many of the area's 50 000 households would definitely buy it?
+A. 10 000
+B. 15 000
+C. 25 000
+D. 35 000
+= B | 240 ÷ 800 = 30%, and 30% of 50 000 = 15 000. 10 000 uses the "probably" figure, 25 000 adds "definitely" and "probably" (50%), and 35 000 is the number who would not definitely buy. In practice, stated intentions usually overstate actual purchases, so even 15 000 is likely to be optimistic.
+
+@sa 2
+Define the term *primary market research*.
+= Award [1] for a partial definition and [2] for a full definition, for example: the collection of new, first-hand data [1] by or for a business, for its own specific purpose (for example through surveys, interviews or observation) [1].
+
+@sa 2
+Define the term *focus group*.
+= Award [1] for a partial definition and [2] for a full definition, for example: a small group of people, usually chosen to represent the target market [1], who discuss their opinions about a product, brand or idea, led by a moderator, to give qualitative data [1].
+
+@sa 2
+Outline one difference between quota sampling and stratified sampling.
+= Award [1] for a basic and [2] for a developed difference, for example: in stratified sampling, people within each subgroup are selected randomly [1], whereas in quota sampling the researcher chooses who to ask until the quota for each group is filled, so selection is not random and more open to bias [1].
+
+@sa 2
+Outline why a larger sample usually gives more reliable research findings.
+= A larger sample reduces the effect of unusual responses (sampling error) [1], so results are more likely to reflect the views of the whole population, provided the sample is also representative [1].
+
+@sa 2
+A sports shop's customer database contains 10 000 customers: 4 400 aged 18–34, 3 400 aged 35–54 and 2 200 aged 55 and over. The shop wants a stratified sample of 150 customers. Calculate how many customers from each age group should be in the sample.
+= 18–34: 4 400 ÷ 10 000 × 150 = 66; 35–54: 3 400 ÷ 10 000 × 150 = 51; 55 and over: 2 200 ÷ 10 000 × 150 = 33.
+Award [2] for all three correct numbers, [1] for one or two correct or for correct method shown.
+
+@sa 2
+In a survey of 500 potential customers, respondents were asked the highest price they would pay for a reusable water bottle.
+| Highest price (\$) | Number of respondents |
+|---|---|
+| Under 15 | 140 |
+| 15–24.99 | 180 |
+| 25–34.99 | 95 |
+| 35–44.99 | 60 |
+| 45 or more | 25 |
+Calculate the percentage of respondents who would pay at least \$25.
+= (95 + 60 + 25) = 180 respondents [1]; 180 ÷ 500 × 100 = 36% [1].
+
+@sa 4
+Explain two advantages of secondary research for a small start-up business.
+= Award [1] for each advantage and [1] for each explanation applied to a start-up, up to [4]. For example:
+- It is cheaper than primary research (much is free, such as government statistics), which matters with limited funds.
+- It is quick to obtain, so the start-up can assess market size and trends before committing money.
+- It can cover large populations (national data) that a start-up could never survey itself.
+- It helps plan primary research by showing what is already known.
+
+@sa 4
+Explain two limitations of convenience sampling.
+= Award [1] for each limitation and [1] for each explanation, up to [4]. For example:
+- The sample is unlikely to be representative: people easiest to reach (for example friends or shoppers at one time and place) may differ from the target market.
+- Results are biased, so decisions based on them carry more risk.
+- Findings cannot be generalised with confidence to the whole population.
+- Researchers may unconsciously choose people similar to themselves.
+
+@sa 4
+Explain two ethical issues a business should consider when collecting customer data through social media.
+= Award [1] for each issue and [1] for each explanation, up to [4]. For example:
+- Consent: users may not know their posts or browsing data are being collected and analysed.
+- Privacy and data protection: personal data must be stored securely and used only for the stated purpose.
+- Honesty: researchers should not pose as ordinary users or hide the commercial purpose.
+- Vulnerable users, such as children, may be targeted without adequate protection.
+
+@sa 4
+Explain two advantages of observation as a method of primary research.
+= Award [1] for each advantage and [1] for each explanation, up to [4]. For example:
+- It records what people actually do rather than what they say they do, avoiding the gap between stated and real behaviour.
+- It does not depend on people agreeing to answer questions, so non-response is less of a problem.
+- It can reveal behaviour customers are unaware of (for example which shelves they look at first).
+- It can be cheap, for example counting footfall outside a site.
+
+@sa 4
+Distinguish between qualitative and quantitative research, using an example of each for a business launching a new snack.
+= Award up to [2] for the distinction: quantitative research collects numerical data that can be measured and analysed statistically [1]; qualitative research collects opinions, feelings and reasons that explain behaviour [1].
+Award up to [2] for examples applied to the snack: quantitative, for example a survey showing 42% of respondents would buy it at \$1.50 [1]; qualitative, for example a taste panel discussing why they like or dislike the flavour and packaging [1].
+
+@st 18 Brisa Juice: should the research decide?
+Brisa Juice makes cold-pressed vegetable juices in the city of Calvero. Its owner, Mateo Ruiz, wants to launch a range of juice "shots" at \$4.50 each and sell them through gyms and offices. To test demand, Mateo asked his two employees to survey people at the entrance of Calvero's largest gym on two weekday evenings. They stopped people until they had questioned 600: 300 men and 300 women.
+Results: 228 of the 600 respondents (38%) said they would buy a juice shot at least once a week. Many respondents said that the price was "a bit high" but that they liked the idea of a quick health drink. Mateo estimates that there are 85 000 adults in Calvero and has calculated that the shots will be profitable if more than 8 000 people buy one each week.
+A market research agency has offered to carry out a stratified random sample of 1 000 Calvero adults, with taste tests in three districts, for \$12 000. Mateo's annual marketing budget is \$30 000.
+(a) Identify the sampling method used by Brisa's employees. [2]
+(b) Using the survey result, calculate an estimate of the number of adults in Calvero who would buy a juice shot each week. [2]
+(c) Explain two reasons why the survey results may not be reliable. [4]
+(d) Discuss whether Brisa Juice should pay the agency to carry out further research before launching the juice shots. [10]
+= (a) Quota sampling [1]: the employees filled set numbers of men and women but chose respondents themselves, so selection was not random [1].
+(b) 38% × 85 000 [1] = 32 300 adults [1].
+(c) Award [1] for each reason and [1] for its application, up to [4]: the sample was taken only at a gym, so it over-represents health-conscious people; only weekday evenings were covered; stated intentions ("would buy") often exceed actual purchases, especially as many found the price high; employees may have influenced answers or chosen friendly-looking respondents.
+(d) For paying the agency: the current estimate (32 300) is probably far too high because of gym bias; a representative stratified sample would give a more reliable estimate of demand across Calvero; taste tests would provide qualitative data on flavour and price; reduces the risk of a costly failed launch; even a much lower estimate might still exceed the 8 000 break-even level, giving confidence.
+Against: \$12 000 is 40% of the annual marketing budget, leaving less for promotion; research takes time, allowing rivals to launch first; the target market is gym users and office workers anyway, so a gym sample is not irrelevant; Mateo could run a cheaper trial (test-selling in a few gyms), which measures actual buying behaviour.
+Judgement: a strong answer may conclude that some further research is needed because the decision depends on whether demand exceeds 8 000 a week, but that a small test launch could be better value than the agency's survey. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] both sides using the data; [7–8] balanced with a judgement; [9–10] judgement weighs cost, reliability and risk and is fully justified.
+
+@st 18 Halden Bike Share: interpreting a survey
+Halden City Council is considering a public bike-sharing scheme run by a private operator, Spoke & Co. Spoke & Co emailed a questionnaire to 2 500 residents who had signed up to the council's newsletter; 400 replied. One question asked: "Given the serious traffic and pollution problems in Halden, how likely are you to use a bike-share scheme?"
+| Response | Number of respondents |
+|---|---|
+| Very likely | 64 |
+| Likely | 92 |
+| Unsure | 118 |
+| Unlikely | 80 |
+| Very unlikely | 46 |
+| Total | 400 |
+Spoke & Co also held two focus groups of eight people each. Participants said they worried about safety on busy roads and wanted docking stations near train stations. Secondary data from the national transport ministry show that in similar-sized cities, about 4% of adults use bike-share schemes at least once a month.
+Spoke & Co's report to the council states: "Our research proves that strong demand exists."
+(a) Define the term *secondary research*. [2]
+(b) Calculate the percentage of respondents who said they were "very likely" or "likely" to use the scheme. [2]
+(c) Explain two weaknesses in the design of Spoke & Co's questionnaire research. [4]
+(d) Evaluate the claim that Spoke & Co's research "proves that strong demand exists". [10]
+= (a) The collection and use of data that already exist [1], having been gathered by others for a different purpose (for example government statistics or published reports) [1].
+(b) 64 + 92 = 156 [1]; 156 ÷ 400 × 100 = 39% [1].
+(c) Award [1] for each weakness and [1] for its application, up to [4]: the question is leading, because it mentions "serious traffic and pollution problems", encouraging positive answers; the sample was drawn only from newsletter subscribers, who may be more engaged with council issues than typical residents; only 16% replied (400 of 2 500), so non-response bias is likely; "likely to use" measures intention, not behaviour.
+(d) Supporting the claim: 39% said they were likely to use the scheme, a sizeable minority; focus groups show interest and give practical ideas (stations near train stations); the quantitative and qualitative data provide some evidence.
+Against: the leading question and self-selected sample bias the results upwards; 61% were unsure or unlikely; the ministry's data suggest only about 4% of adults actually use such schemes monthly, far below 39%; focus groups were small (16 people) and raised safety concerns that might reduce use; Spoke & Co has a financial interest in the scheme going ahead, so its interpretation may be biased.
+Judgement: a strong answer is likely to conclude that the research does not "prove" strong demand; it suggests some interest, but an independent, representative survey with neutral wording, or a pilot scheme, is needed. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] both sides with data; [7–8] balanced with a judgement; [9–10] judgement fully justified, using the secondary data and the operator's interest.
+
+@st 18 Marrow & Mead: researching a board-game café
+Two friends plan to open Marrow & Mead, a board-game café in the student district of Kelby. Customers would pay a \$6 table fee to play from a library of 400 games while buying drinks and snacks. They have \$8 000 for market research and promotion before opening.
+They have found that Kelby has 14 000 university students, and that a national report on leisure spending shows board-game sales grew by 9% a year over the last five years. However, there are no board-game cafés in Kelby to study, and the friends do not know whether students would pay a table fee or how often they would visit.
+Their options for primary research are:
+- an online survey shared on student social media pages, costing almost nothing;
+- three focus groups of eight students each, run by a professional moderator, costing \$1 800 in total;
+- a "pop-up" weekend in a rented hall, where students can play games for the \$6 fee while the friends observe and talk to them, costing \$2 500.
+(a) Outline one advantage of the national report as a source of information. [2]
+(b) Calculate the percentage of the research and promotion budget that the focus groups and the pop-up weekend would use together. [2]
+(c) Explain one advantage and one disadvantage of using the online survey. [4]
+(d) Recommend which primary research method, or combination of methods, Marrow & Mead should use. [10]
+= (a) For example: it is free or cheap and quick to obtain [1], and it shows a growing national interest in board games, suggesting a promising market trend [1]. Accept other relevant advantages.
+(b) (1 800 + 2 500) ÷ 8 000 × 100 [1] = 53.75% (accept 53.8%) [1].
+(c) Advantage [2]: very cheap and fast, and can reach many of Kelby's 14 000 students, giving quantitative data on likely visits and willingness to pay. Disadvantage [2]: self-selected, so respondents may be board-game fans and overstate demand; also students may say they would pay \$6 but not actually do so.
+(d) Online survey: cheapest, large reach, quantitative data, but unreliable because of self-selection and intention-behaviour gap.
+Focus groups: detailed qualitative insight into what students want (games, food, atmosphere, price), but small sample (24), cost \$1 800, and group pressure may influence views.
+Pop-up weekend: tests actual behaviour at the real price, gives observation data and direct feedback, and builds awareness (also acts as promotion); but costs \$2 500 (31% of budget), is a one-off event that may attract only curious visitors, and results depend on the weekend chosen.
+Judgement: a strong answer may recommend combining the free online survey (to gauge interest and ideas) with the pop-up (to test real willingness to pay), leaving more than half the budget for promotion. Accept any justified recommendation.
+Level guide: [1–2] generic; [3–4] some application, one method; [5–6] at least two methods analysed in context; [7–8] balanced comparison with a recommendation; [9–10] recommendation fully justified with reference to budget, reliability and the information needed.
+
+@st 18 Tessaly Cosmetics: data from social media
+Tessaly Cosmetics is a medium-sized skincare company in Norvale. Its marketing team wants to understand why sales of its men's range have stalled. A data analytics firm has offered to collect and analyse 50 000 public social media posts that mention Tessaly or its rivals, using software that identifies whether posts are positive or negative. It can also identify the age, location and interests of many users from their profiles. The cost would be \$9 000.
+An alternative is to commission a survey of 500 male skincare buyers recruited through a panel company, at \$6 per completed response plus a fixed design fee of \$1 500.
+Tessaly's marketing director favours the social media analysis: "It's quick, cheap per person and shows what people really say when they are not being asked." The company's legal adviser is worried about data protection laws and the company's reputation, because Tessaly's brand values stress "honesty and respect".
+(a) Define the term *quantitative data*. [2]
+(b) Calculate the total cost of the panel survey. [2]
+(c) Explain two ethical issues raised by the social media analysis. [4]
+(d) Evaluate the two research options for Tessaly Cosmetics. [10]
+= (a) Data in numerical form [1] that can be measured, counted and analysed statistically, for example sales figures or percentages [1].
+(b) 500 × \$6 + \$1 500 [1] = \$4 500 [1].
+(c) Award [1] for each issue and [1] for its application, up to [4]: users have not consented to their posts being analysed for commercial purposes; profiling age, location and interests raises privacy and data protection concerns; collecting data without people's knowledge conflicts with Tessaly's values of honesty and respect, risking reputational damage if publicised; minors' posts may be included.
+(d) Social media analysis: very large sample (50 000); unprompted opinions avoid interviewer and question bias; includes rivals, so allows comparison; quick. But costs \$9 000, twice the survey; sentiment software may misread sarcasm; social media users may not represent all male buyers; ethical and legal risks.
+Panel survey: cheaper (\$4 500); respondents give informed consent; questions can target the specific problem (why sales have stalled); but small sample (500); panel members may be "professional" respondents; responses may be less honest than spontaneous posts.
+Judgement: a strong answer may conclude that the survey is more consistent with Tessaly's values and cheaper, perhaps combined with anonymised, aggregated social listening that complies with data laws. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one option; [5–6] both options analysed using the data; [7–8] balanced evaluation with a judgement; [9–10] judgement fully justified, weighing reliability, cost, ethics and brand values.
+
+@st 18 Quill & Co: researching school customers
+Quill & Co supplies stationery and art materials directly to schools. It wants to find out whether schools would buy a new range of refillable markers that cost 30% more than disposable markers but last five times as long. There are 1 200 schools in its sales area, divided into 8 regions.
+The sales director proposes cluster sampling: randomly choosing 2 regions, which together contain 310 schools, and phoning every school's purchasing manager. A junior researcher suggests a stratified random sample of 150 schools by type (primary, secondary and special schools) across all 8 regions, but this would take longer because the schools are spread widely and some regions have no sales representative.
+Previous research by Quill & Co found that primary schools buy 70% of its markers, and that purchasing decisions are often made by individual teachers rather than by purchasing managers. Several teachers have asked for "eco-friendly" products, and some schools are reducing spending because of tight budgets.
+(a) Define the term *cluster sampling*. [2]
+(b) Calculate the percentage of Quill & Co's schools that would be contacted under the sales director's proposal. [2]
+(c) Explain two ways in which the research could produce misleading results even if the sampling method is sound. [4]
+(d) Discuss which sampling method Quill & Co should use. [10]
+= (a) A sampling method in which the population is divided into groups (clusters), often by location [1], some clusters are chosen at random, and all or a random selection of members within them are surveyed [1].
+(b) 310 ÷ 1 200 × 100 [1] = 25.8% [1].
+(c) Award [1] for each way and [1] for its application, up to [4]: contacting purchasing managers misses teachers, who often make the decision; schools may say they will buy "eco-friendly" products but choose cheaper ones when budgets are tight; phone interviews may be rushed or answered by the wrong person; the question may not explain the five-times-longer life, so respondents focus on the 30% higher price.
+(d) Cluster sampling: quicker and cheaper, as calls are concentrated; covers 310 schools, a larger sample; but two regions may not represent the whole area (for example richer or more rural regions), and the mix of school types may be unbalanced.
+Stratified sampling: represents each type of school in proportion (important because primary schools buy 70% of markers); covers all regions, so less regional bias; random selection reduces researcher bias; but smaller sample (150), slower and more costly, especially in regions with no representative.
+Judgement: a strong answer may recommend stratified sampling because school type strongly affects buying, and the decision justifies the extra cost, while ensuring teachers are included as respondents. Accept any justified conclusion, including clusters chosen to reflect regional differences.
+Level guide: [1–2] generic; [3–4] some application, one method; [5–6] both methods analysed in context; [7–8] balanced with a judgement; [9–10] judgement fully justified, weighing representativeness, cost and the decision-makers issue.
+
+@st 18 Fennick Foods: a new recipe test
+Fennick Foods makes a well-known brand of tomato soup. To cut costs and reduce salt, it has developed a new recipe. In a blind taste test, 250 regular buyers tried both recipes without knowing which was which. 58% preferred the new recipe, 30% preferred the old recipe and 12% had no preference. The new recipe would reduce costs by \$0.06 per can on annual sales of 18 million cans.
+In follow-up interviews, several long-standing customers said that the original taste "reminds them of childhood" and that they would be "angry" if it changed. Fennick's research manager notes that the taste test was held in one city and that participants were paid \$20 each.
+A rival brand changed its recipe two years ago after a similar test and lost market share, because customers who were loyal to the old taste complained on social media.
+(a) Outline one advantage of a blind taste test. [2]
+(b) Calculate the number of participants who preferred the new recipe and the annual cost saving from the new recipe. [2]
+(c) Explain two limitations of the taste test results. [4]
+(d) Discuss whether Fennick Foods should replace its original recipe with the new recipe. [10]
+= (a) Participants do not know which product is which [1], so their judgement is based on taste alone and is not influenced by brand image or loyalty [1].
+(b) 58% × 250 = 145 participants [1]; saving = 18 000 000 × \$0.06 = \$1 080 000 a year [1].
+(c) Award [1] for each limitation and [1] for its application, up to [4]: held in one city, so not representative of all regions; 250 is a small sample relative to 18 million cans; payment may encourage positive or careless answers; in reality customers do not taste blind, so brand attachment and the emotional value of the original (as shown in interviews) are ignored; a single sip is different from eating a full bowl regularly.
+(d) For: most participants (58%) preferred the new recipe; saves about \$1.08 million a year; lower salt supports health trends and may meet future regulations; improves the brand's image with health-conscious buyers.
+Against: qualitative evidence shows strong emotional attachment; the rival's experience shows risk of backlash and lost share; 42% did not prefer the new recipe, and those who preferred the old one may be the most loyal buyers; limitations of the test reduce confidence.
+Judgement: a strong answer may suggest a phased or partial approach, such as launching the new recipe as a "reduced salt" variant while keeping the original, or conducting wider research first. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] both sides with data; [7–8] balanced with a judgement; [9–10] judgement fully justified, weighing quantitative and qualitative evidence and risk.

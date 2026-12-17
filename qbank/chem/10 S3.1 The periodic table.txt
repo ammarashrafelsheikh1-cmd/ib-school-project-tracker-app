@@ -1,0 +1,398 @@
+title: S3.1 The periodic table: classification of elements
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Questions marked (HL) go beyond the SL syllabus. First ionization energies (kJ mol⁻¹): Li 520, Be 900, B 801, C 1086, N 1402, O 1314, F 1681, Ne 2081, Na 496, Mg 738, Al 578, Si 787, P 1012, S 1000, Cl 1251, Ar 1521, K 419.
+intro: Period number = number of occupied main energy levels. Group number (1–2, 13–18) relates to the number of valence electrons. Blocks: s, p, d, f, named after the sublevel being filled.
+intro: Across a period: nuclear charge increases while shielding stays about the same, so effective nuclear charge increases. Atomic radius decreases; ionization energy, electron affinity and electronegativity generally increase.
+intro: Down a group: more occupied energy levels and more shielding. Atomic radius increases; ionization energy and electronegativity decrease.
+intro: Cations are smaller than their atoms (an energy level is lost); anions are larger than their atoms (more electron–electron repulsion, same nuclear charge).
+intro: Metal oxides are basic, non-metal oxides are acidic, {{Al2O3}} is amphoteric. Oxidation state: the charge an atom would have if all its bonds were ionic; elements are 0, and the sum in a compound is 0 (or the ion charge).
+
+@mc
+Which element is in period 3 and group 15?
+A. Nitrogen
+B. Phosphorus
+C. Arsenic
+D. Sulfur
+= B | Phosphorus, 1s² 2s² 2p⁶ 3s² 3p³: three occupied main levels and five valence electrons.
+
+@mc
+To which block of the periodic table does iron belong?
+A. s
+B. p
+C. d
+D. f
+= C | Iron's highest-energy electrons are in the 3d sublevel ([Ar]3d⁶4s²).
+
+@mc
+Which statement explains why atomic radius decreases across period 3?
+A. Nuclear charge increases while shielding stays almost constant.
+B. The number of occupied energy levels decreases.
+C. Electrons are added to new energy levels.
+D. The atoms gain more neutrons.
+= A | The extra electrons go into the same main level, so they shield each other poorly. The increased nuclear charge pulls all the electrons closer.
+
+@mc
+Which atom has the largest atomic radius?
+A. Na
+B. Mg
+C. K
+D. Cl
+= C | K has four occupied energy levels; the others have three. Within period 3, Na is the largest.
+
+@mc
+Which list shows the species in order of increasing radius?
+A. {{Na+}} < Na < K
+B. Na < {{Na+}} < K
+C. K < Na < {{Na+}}
+D. {{Na+}} < K < Na
+= A | {{Na+}} has lost its n = 3 level, so it is smaller than the Na atom. K has an extra occupied level (n = 4), so it is the largest.
+
+@mc
+Which element has the highest first ionization energy?
+A. Lithium
+B. Sodium
+C. Neon
+D. Argon
+= C | Noble gases have the highest IE in their period. Neon's outer electrons are closer to the nucleus than argon's, so neon's IE is higher (2081 vs 1521 kJ mol⁻¹).
+
+@mc
+Why does first ionization energy decrease down group 1?
+A. Nuclear charge decreases.
+B. The metallic bonding becomes weaker.
+C. The atoms have fewer electrons.
+D. The outer electron is further from the nucleus and more shielded.
+= D | Nuclear charge increases down the group, but the extra shielding and distance outweigh it, so the outer electron is easier to remove.
+
+@mc
+Which element is a metalloid?
+A. Aluminium
+B. Carbon
+C. Phosphorus
+D. Silicon
+= D | Silicon is a semiconductor with properties between those of metals and non-metals. Germanium, arsenic and antimony are other examples.
+
+@mc
+What is the trend in electronegativity across period 2 from Li to F?
+A. It decreases.
+B. It increases.
+C. It stays the same.
+D. It increases then decreases.
+= B | Increasing nuclear charge and decreasing radius mean the atoms attract bonding electrons more strongly: Li 1.0 to F 4.0.
+
+@mc
+Which oxide dissolves in water to form an acidic solution?
+A. {{Na2O}}
+B. MgO
+C. {{SO3}}
+D. CaO
+= C | {{SO3 + H2O -> H2SO4}}. Metal oxides such as {{Na2O}}, MgO and CaO form alkaline solutions.
+
+@mc
+Which oxide is amphoteric?
+A. {{Na2O}}
+B. {{SO2}}
+C. {{P4O10}}
+D. {{Al2O3}}
+= D | Aluminium oxide reacts with both acids and bases.
+
+@mc
+What is the oxidation state of chromium in {{K2Cr2O7}}?
+A. +3
+B. +12
+C. +7
+D. +6
+= D | 2(+1) + 2x + 7(−2) = 0, so 2x = +12 and x = +6.
+
+@mc
+What is the oxidation state of manganese in {{MnO4-}}?
+A. +4
+B. +6
+C. +7
+D. +8
+= C | x + 4(−2) = −1, so x = +7.
+
+@mc
+What is the oxidation state of oxygen in hydrogen peroxide, {{H2O2}}?
+A. −2
+B. −1
+C. 0
+D. +1
+= B | 2(+1) + 2x = 0, so x = −1. Peroxides are an exception to the usual −2.
+
+@mc
+What is the oxidation state of hydrogen in sodium hydride, NaH?
+A. −1
+B. 0
+C. +1
+D. +2
+= A | Na is always +1 in compounds, so H must be −1 here. In metal hydrides hydrogen is the more electronegative element.
+
+@mc
+Which halogen is the strongest oxidizing agent?
+A. Fluorine
+B. Chlorine
+C. Bromine
+D. Iodine
+= A | Fluorine's small atoms attract an extra electron most strongly. Oxidizing power decreases down group 17.
+
+@mc
+Chlorine water is added to aqueous potassium bromide. What is observed?
+A. No change
+B. The solution turns orange/yellow-brown.
+C. A purple gas is given off.
+D. A white precipitate forms.
+= B | {{Cl2 + 2Br- -> 2Cl- + Br2}}. Chlorine is more reactive and displaces bromine, which colours the solution.
+
+@mc
+Which mixture would show no reaction?
+A. {{Cl2(aq)}} + KI(aq)
+B. {{Br2(aq)}} + KI(aq)
+C. {{Cl2(aq)}} + KBr(aq)
+D. {{I2(aq)}} + KCl(aq)
+= D | Iodine is less reactive than chlorine, so it cannot oxidize chloride ions.
+
+@mc
+What are the products when potassium reacts with water?
+A. Potassium oxide and hydrogen
+B. Potassium oxide and oxygen
+C. Potassium hydroxide and oxygen
+D. Potassium hydroxide and hydrogen
+= D | {{2K + 2H2O -> 2KOH + H2}}.
+
+@mc
+Why does the reactivity of the group 1 metals increase down the group?
+A. Their first ionization energies decrease, so they lose their outer electron more easily.
+B. Their melting points increase.
+C. They have more electrons in their outer shell.
+D. Their electronegativity increases.
+= A | Reactions of group 1 metals involve losing the outer s electron. This gets easier down the group.
+
+@mc
+Which property increases down group 17?
+A. Electronegativity
+B. First ionization energy
+C. Atomic radius
+D. Oxidizing strength
+= C | More occupied energy levels. The other three properties decrease down the group.
+
+@mc
+Which equation shows a non-metal oxide reacting with water?
+A. {{Na2O + H2O -> 2NaOH}}
+B. {{P4O10 + 6H2O -> 4H3PO4}}
+C. {{CaO + H2O -> Ca(OH)2}}
+D. {{MgO + 2HCl -> MgCl2 + H2O}}
+= B | Phosphorus(V) oxide forms phosphoric acid. The other equations involve metal oxides.
+
+@mc
+Which statement about the oxides of period 3 is correct?
+A. Their acidic character decreases from Na to Cl.
+B. Their bonding changes from ionic to covalent from Na to Cl.
+C. All of them dissolve in water.
+D. All of them are solids at room temperature.
+= B | {{Na2O}} and MgO are ionic; the oxides of P, S and Cl are molecular. Acidic character increases across the period; {{SiO2}} and {{Al2O3}} are insoluble; {{SO2}} is a gas.
+
+@mc
+Which gas from car engines contributes to acid deposition?
+A. {{CO2}}
+B. {{N2}}
+C. {{NO2}}
+D. {{H2O}}
+= C | Nitrogen oxides form nitric acid: {{2NO2 + H2O -> HNO3 + HNO2}}. {{CO2}} makes rain slightly acidic (pH about 5.6) but is not counted as causing acid deposition.
+
+@mc
+Which ion has the smallest radius?
+A. {{O^2-}}
+B. {{F-}}
+C. {{Na+}}
+D. {{Mg^2+}}
+= D | All four ions are isoelectronic (10 electrons). {{Mg^2+}} has the highest nuclear charge (12), so it pulls the electrons in most strongly.
+
+@mc
+Why is the first ionization energy of aluminium lower than that of magnesium?
+A. Aluminium has a smaller nuclear charge.
+B. The electron removed from aluminium is in a 3p orbital, which is higher in energy than 3s.
+C. Aluminium has a paired electron in its 3p orbital.
+D. Magnesium is in the p-block.
+= B | 3p electrons are higher in energy and partly shielded by the 3s electrons, so less energy is needed to remove one.
+
+@mc
+Why is the first ionization energy of sulfur lower than that of phosphorus?
+A. Sulfur has a smaller nuclear charge.
+B. Sulfur's outer electrons are in a higher energy level.
+C. In sulfur, one 3p orbital holds a pair of electrons, and their repulsion makes one easier to remove.
+D. Phosphorus has a full 3p sublevel.
+= C | P is 3p³ with three unpaired electrons. S is 3p⁴, and the extra electron pairs up, so repulsion within that orbital lowers the energy needed.
+
+@mc
+Which element forms an oxide with the formula {{X2O3}} and has three valence electrons?
+A. Magnesium
+B. Aluminium
+C. Silicon
+D. Nitrogen
+= B | Aluminium (group 13) forms {{Al^3+}} and {{Al2O3}}.
+
+@mc
+Which name is correct for {{MnO2}}?
+A. Manganese(II) oxide
+B. Manganese(VI) oxide
+C. Manganese dioxide(II)
+D. Manganese(IV) oxide
+= D | Two oxygens at −2 each balance Mn at +4.
+
+@mc
+What is the oxidation state of sulfur in the thiosulfate ion, {{S2O3^2-}}?
+A. +2
+B. +3
+C. +4
+D. +6
+= A | 2x + 3(−2) = −2, so x = +2 (an average value for the two S atoms).
+
+@mc
+What happens to the pH of the ocean as it absorbs more carbon dioxide?
+A. It decreases.
+B. It increases.
+C. It stays at 7.
+D. It becomes exactly neutral.
+= A | {{CO2 + H2O <=> H2CO3 <=> H+ + HCO3-}}. More dissolved {{CO2}} gives more {{H+}}, so pH falls (ocean acidification).
+
+@mc
+(HL) Which property is characteristic of transition elements?
+A. Formation of complex ions
+B. Colourless compounds
+C. Only one oxidation state in compounds
+D. Low density
+= A | Transition elements form complex ions with ligands, have variable oxidation states and usually form coloured compounds.
+
+@sa 2
+Explain why the first ionization energy increases across period 3 in general.
+= Nuclear charge increases while electrons are added to the same main energy level, so shielding is similar [1]; effective nuclear charge increases and atomic radius decreases, so the outer electrons are held more strongly [1].
+
+@sa 2
+Explain why the {{Cl-}} ion is larger than the Cl atom.
+= The ion has one more electron but the same nuclear charge [1]; the increased electron–electron repulsion spreads the electron cloud out [1].
+
+@sa 2
+Explain why {{Mg^2+}} is smaller than {{Na+}}, even though both have the configuration 1s² 2s² 2p⁶.
+= Mg has 12 protons, Na has 11 [1]; with the same number of electrons, the greater nuclear charge pulls the electrons closer [1].
+
+@sa 2
+Write equations for the reactions of (a) sodium oxide and (b) sulfur dioxide with water.
+= (a) {{Na2O + H2O -> 2NaOH}} [1]. (b) {{SO2 + H2O -> H2SO3}} [1].
+
+@sa 2
+Write two equations to show that aluminium oxide is amphoteric.
+= With acid: {{Al2O3 + 6HCl -> 2AlCl3 + 3H2O}} [1]. With base: {{Al2O3 + 2NaOH + 3H2O -> 2NaAl(OH)4}} (accept {{2NaAlO2 + H2O}}) [1].
+
+@sa 2
+Write an ionic equation for the reaction of bromine water with potassium iodide solution, and state the colour change.
+= {{Br2 + 2I- -> 2Br- + I2}} [1]. Orange/yellow to brown (darker brown) [1].
+
+@sa 3
+Deduce the oxidation states of nitrogen in {{NH3}}, {{N2O}}, {{NO2}} and {{HNO3}}.
+= {{NH3}}: −3 [1]. {{N2O}}: +1; {{NO2}}: +4 [1]. {{HNO3}}: +5 [1].
+
+@sa 2
+Explain why fluorine is more electronegative than iodine.
+= Fluorine's outer electrons are much closer to the nucleus with fewer shielding electrons [1]; the nucleus attracts a bonding pair more strongly in F (despite iodine's greater nuclear charge) [1].
+
+@sa 2
+Describe the reaction of lithium with water and write the equation.
+= Lithium floats and fizzes steadily, releasing a gas, and slowly gets smaller [1]. {{2Li + 2H2O -> 2LiOH + H2}} [1].
+
+@sa 2
+State the trend in the melting points of the halogens down group 17 and explain it.
+= Melting points increase [1]; the molecules have more electrons, so London forces between them increase [1].
+
+@sa 2
+Explain why sulfur dioxide from burning coal leads to acid deposition.
+= Coal contains sulfur, which burns to {{SO2}}; {{SO2}} dissolves in rain to form sulfurous acid, {{H2SO3}} [1]; it can also be oxidized to {{SO3}}, giving sulfuric acid, {{H2SO4}} [1].
+
+@sa 2
+(HL) Identify the element in period 3 that has the following successive ionization energies (kJ mol⁻¹): 578, 1817, 2745, 11 577, 14 842. Explain your answer.
+= Aluminium [1]: the large jump is between the 3rd and 4th IE, so it has three valence electrons/is in group 13 [1].
+
+@sa 2
+Deduce the name of {{Cu2O}} and of {{CuO}} using oxidation states.
+= {{Cu2O}}: copper(I) oxide [1]. CuO: copper(II) oxide [1].
+
+@sa 2
+State two pieces of evidence that silicon is a metalloid.
+= It is a semiconductor/conducts electricity weakly (more at higher temperature) [1]; it has a shiny, metallic appearance but is brittle/forms an acidic oxide/forms covalent bonds like non-metals [1].
+
+@sa 2
+Explain why the first ionization energy of oxygen is lower than that of nitrogen.
+= N is 2p³, with three unpaired electrons in separate orbitals; O is 2p⁴, with one pair in the same orbital [1]; repulsion between the paired electrons makes one easier to remove [1].
+
+@st 8 Trends across period 3
+The table shows data for the period 3 elements.
+| Element | Na | Mg | Al | Si | P | S | Cl |
+| Atomic radius / pm | 186 | 160 | 143 | 117 | 110 | 104 | 99 |
+| First IE / kJ mol⁻¹ | 496 | 738 | 578 | 787 | 1012 | 1000 | 1251 |
+(a) Describe and explain the trend in atomic radius. [2]
+(b) Explain the general increase in first ionization energy. [2]
+(c) Explain the decrease in first IE from Mg to Al. [2]
+(d) Explain the decrease in first IE from P to S. [2]
+= (a) Radius decreases across the period [1]: nuclear charge increases while electrons enter the same level with similar shielding, so the electrons are pulled closer [1].
+(b) Effective nuclear charge increases and radius decreases [1], so the outer electron is attracted more strongly and more energy is needed to remove it [1].
+(c) Al loses a 3p electron; Mg loses a 3s electron [1]; the 3p electron is higher in energy/further from the nucleus and is partly shielded by the 3s electrons [1].
+(d) In S the electron removed is from a doubly occupied 3p orbital [1]; electron–electron repulsion between the paired electrons makes it easier to remove [1].
+
+@st 8 Oxides of period 3
+Consider the oxides {{Na2O}}, MgO, {{Al2O3}}, {{SiO2}}, {{P4O10}} and {{SO3}}.
+(a) State the trend in the acid–base character of the oxides across period 3. [1]
+(b) Write an equation for the reaction of MgO with hydrochloric acid. [1]
+(c) Write an equation for the reaction of {{P4O10}} with water. [1]
+(d) Explain the difference in bonding between {{Na2O}} and {{SO3}} using electronegativity. [2]
+(e) Predict the pH of the solution formed when {{Na2O}} and when {{SO3}} are added to water. [2]
+(f) Suggest why {{SiO2}} does not dissolve in water although it is an acidic oxide. [1]
+= (a) Basic to amphoteric ({{Al2O3}}) to acidic [1].
+(b) {{MgO + 2HCl -> MgCl2 + H2O}} [1].
+(c) {{P4O10 + 6H2O -> 4H3PO4}} [1].
+(d) Na–O: Δχ = 2.5, so electrons are transferred: ionic [1]; S–O: Δχ = 0.8, so electrons are shared: covalent (molecular) [1].
+(e) {{Na2O}}: about 13–14 (alkaline, NaOH) [1]; {{SO3}}: about 1 or lower (acidic, {{H2SO4}}) [1].
+(f) It is a giant covalent network; very strong Si–O bonds would have to break [1].
+
+@st 7 Halogen displacement
+A student adds solutions of the halogens to solutions of potassium halides.
+| Added | KCl(aq) | KBr(aq) | KI(aq) |
+| {{Cl2(aq)}} | — | orange | brown |
+| {{Br2(aq)}} | no change | — | brown |
+| {{I2(aq)}} | no change | no change | — |
+(a) Write an ionic equation for the reaction of chlorine with iodide ions. [1]
+(b) Deduce the order of reactivity of the halogens from these results. [1]
+(c) Explain this order in terms of atomic structure. [2]
+(d) Identify the oxidizing agent in the reaction of bromine with iodide ions, and state the change in oxidation state of iodine. [2]
+(e) Suggest how the student could confirm that iodine is formed. [1]
+= (a) {{Cl2 + 2I- -> 2Cl- + I2}} [1].
+(b) Cl > Br > I [1].
+(c) Down the group, atoms are larger and the outer shell is more shielded [1]; the attraction for an extra electron decreases, so the halogens are weaker oxidizing agents [1].
+(d) {{Br2}} [1]; iodine: −1 to 0 [1].
+(e) Add hexane/a non-polar solvent and shake: a purple/violet organic layer (or add starch: blue-black) [1].
+
+@st 7 Group 1 metals
+Lithium, sodium and potassium are stored under oil.
+(a) Explain why they are stored under oil. [1]
+(b) Describe two differences between the reactions of sodium and potassium with water. [2]
+(c) Write the equation for the reaction of sodium with water, including state symbols. [2]
+(d) Explain why the reactivity increases down the group. [2]
+= (a) They react rapidly with oxygen and water (vapour) in the air [1].
+(b) Potassium reacts more vigorously/faster [1]; potassium's hydrogen ignites with a lilac flame, sodium melts into a ball but usually does not ignite [1].
+(c) {{2Na(s) + 2H2O(l) -> 2NaOH(aq) + H2(g)}} [1 for equation, 1 for state symbols].
+(d) The outer electron is further from the nucleus and more shielded [1], so the first ionization energy is lower and the electron is lost more easily [1].
+
+@st 6 Ocean acidification
+Since 1750 the average pH of surface ocean water has fallen from about 8.2 to about 8.1.
+(a) Write equations to show how dissolved carbon dioxide produces hydrogen ions. [2]
+(b) Calculate the factor by which [{{H+}}] has increased. [2]
+(c) Suggest why lower pH harms organisms that build shells of calcium carbonate. [2]
+= (a) {{CO2 + H2O <=> H2CO3}} [1]; {{H2CO3 <=> H+ + HCO3-}} [1].
+(b) $10^{-8.1}/10^{-8.2} = 10^{0.1}$ [1] = 1.26, an increase of about 26% [1].
+(c) {{H+}} reacts with carbonate ions, {{CO3^2- + H+ -> HCO3-}}, lowering their concentration [1]; less carbonate is available to make shells, and existing shells may dissolve [1].
+
+@st 6 Oxidation states
+(a) State the rules used to assign oxidation states to (i) an uncombined element and (ii) oxygen in most compounds. [2]
+(b) Deduce the oxidation state of: (i) Cl in {{ClO3-}} (ii) V in {{VO2+}} (iii) C in {{CH3OH}}. [3]
+(c) Explain why the oxidation state of oxygen in {{OF2}} is +2. [1]
+= (a) (i) 0 [1]; (ii) −2 [1].
+(b) (i) +5 [1]; (ii) +5 [1]; (iii) −2 [1].
+(c) Fluorine is more electronegative than oxygen, so each F is assigned −1 and O must be +2 [1].

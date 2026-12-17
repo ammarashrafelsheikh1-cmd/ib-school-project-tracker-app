@@ -1,0 +1,157 @@
+title: Theme B synoptic exam practice
+subject: IB Physics HL · Original question bank
+note: Exam-style questions that combine two or more sub-topics of Theme B (thermal energy transfers, greenhouse effect, gas laws, thermodynamics and circuits). Questions marked (HL) use B.4 content. Data-booklet constants used: σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴, R = 8.31 J K⁻¹ mol⁻¹. Specific heat capacity of water 4180 J kg⁻¹ K⁻¹; specific latent heat of fusion of ice 3.34 × 10⁵ J kg⁻¹; specific latent heat of vaporisation of water 2.26 × 10⁶ J kg⁻¹.
+intro: Electrical energy into thermal energy: $VIt = mc\Delta T$ or $VIt = mL$ when there are no losses; efficiency = useful energy out ÷ energy in.
+intro: Steady temperature means power in = power out (for example electrical power = power lost by conduction, convection and radiation).
+intro: For an ideal monatomic gas, $U = \dfrac{3}{2}nRT = \dfrac{3}{2}pV$.
+intro: Density of an ideal gas: $\rho = \dfrac{pM}{RT}$, where M is the molar mass in kg mol⁻¹.
+
+@mc
+An electric kettle rated at 2.0 kW takes 4.0 minutes to heat 1.2 kg of water from 20 °C to 100 °C. What fraction of the electrical energy supplied is not used to heat the water?
+A. 0.16
+B. 0.84
+C. 1.04
+D. 1.20
+= A | Energy to heat the water $= 1.2 \times 4180 \times 80 = 4.01\times10^{5}$ J; energy supplied $= 2000 \times 240 = 4.80\times10^{5}$ J; efficiency 0.84, so the fraction wasted is 0.16. 0.84 is the efficiency itself; 1.04 uses a temperature rise of 100 K; 1.20 inverts the efficiency. Values above 1 are impossible.
+
+@mc
+A 50 W immersion heater is placed in a large mass of crushed ice at 0 °C. What mass of ice melts in 10 minutes if all the energy goes into the ice?
+A. 9.0 g
+B. 13 g
+C. 90 g
+D. 900 g
+= C | $m = \dfrac{Pt}{L_f} = \dfrac{50 \times 600}{3.34\times10^5} = 0.090$ kg $= 90$ g. Using the latent heat of vaporisation gives 13 g; 9.0 g and 900 g are power-of-ten slips.
+
+@mc
+A sealed container of volume $3.0\times10^{-3}$ m³ holds an ideal monatomic gas at a pressure of $2.0\times10^5$ Pa. What is the internal energy of the gas?
+A. 300 J
+B. 600 J
+C. 900 J
+D. 1500 J
+= C | $U = \dfrac{3}{2}nRT = \dfrac{3}{2}pV = 1.5 \times 2.0\times10^5 \times 3.0\times10^{-3} = 900$ J. 600 J is pV alone; 1500 J uses $\frac{5}{2}pV$ (a diatomic gas); 300 J uses $\frac{1}{2}pV$.
+
+@mc
+A nichrome wire of mass 2.0 g and resistance 4.0 Ω carries a current of 1.5 A. The specific heat capacity of nichrome is 450 J kg⁻¹ K⁻¹. What is the initial rate of rise of temperature of the wire, before it loses significant energy?
+A. 0.010 K s⁻¹
+B. 6.7 K s⁻¹
+C. 10 K s⁻¹
+D. $1.0\times10^{4}$ K s⁻¹
+= C | $P = I^2R = 9.0$ W and $\dfrac{\Delta T}{\Delta t} = \dfrac{P}{mc} = \dfrac{9.0}{0.0020 \times 450} = 10$ K s⁻¹. 6.7 K s⁻¹ uses $IR = 6.0$ instead of the power; 0.010 K s⁻¹ uses the mass in grams; $1.0\times10^{4}$ K s⁻¹ uses c in kJ kg⁻¹ K⁻¹.
+
+@mc
+Solar panels of total area 12 m² have an efficiency of 0.18. The intensity of sunlight on them is 800 W m⁻². What is their electrical power output?
+A. 144 W
+B. 1.7 kW
+C. 9.6 kW
+D. 53 kW
+= B | $P = 0.18 \times 800 \times 12 = 1.7\times10^{3}$ W. 144 W ignores the area; 9.6 kW is the incident power, ignoring the efficiency; 53 kW divides by the efficiency instead of multiplying.
+
+@mc
+Which feature of metals best explains why they are good conductors of both electricity and thermal energy?
+A. They have high melting points, so their lattices are not easily disrupted
+B. Their ions are packed closely together in a regular crystal lattice
+C. Their atoms have high masses, so they store a lot of internal energy
+D. They contain delocalised electrons that move freely through the lattice
+= D | Free (delocalised) electrons carry charge for electrical conduction and also transfer kinetic energy rapidly through the metal. Close packing and a regular lattice are shared with non-metallic crystals that conduct poorly; atomic mass and melting point do not determine conductivity.
+
+@mc
+(HL) An ideal gas is compressed at constant pressure, and its temperature falls. Which gives the signs of Q, the energy transferred to the gas by heating, W, the work done by the gas, and ΔU?
+A. Q positive, W negative, ΔU negative
+B. Q negative, W positive, ΔU negative
+C. Q positive, W negative, ΔU positive
+D. Q negative, W negative, ΔU negative
+= D | The volume decreases, so the gas does negative work; the temperature falls, so ΔU is negative; $Q = \Delta U + W$ is the sum of two negative quantities, so energy leaves the gas by heating. The other combinations get the sign of the work or of the heat transfer wrong.
+
+@mc
+A flat black plate faces the Sun and absorbs 600 W m⁻². It loses energy only by radiation from its front surface and behaves as a black body. What is its equilibrium temperature?
+A. 227 K
+B. 321 K
+C. 381 K
+D. 1.0 × 10⁵ K
+= B | At equilibrium $\sigma T^4 = 600$, so $T = 321$ K (48 °C). 381 K assumes it absorbs on both faces (1200 W m⁻²); 227 K divides by 4 as for a rotating planet; $1.0\times10^{5}$ K takes a square root instead of a fourth root.
+
+@sa 3
+An electric shower has a power of 9.0 kW and operates at 230 V. Water enters it at 12 °C and flows through at 0.060 kg s⁻¹. Calculate the current drawn and the temperature of the water leaving the shower, assuming no energy losses.
+= $I = \dfrac{9000}{230} = 39$ A [1]; $\Delta T = \dfrac{P}{(\Delta m/\Delta t)c} = \dfrac{9000}{0.060 \times 4180} = 36$ K [1]; outlet temperature = 48 °C [1].
+
+@sa 3
+(HL) A sealed rigid container holds 0.10 mol of an ideal monatomic gas. A 5.0 Ω resistor inside the container carries a current of 0.40 A for 60 s. Determine the rise in temperature of the gas. Ignore the heat capacity of the container and resistor.
+= Energy supplied $= I^2Rt = 0.40^2 \times 5.0 \times 60 = 48$ J [1]; at constant volume W = 0, so $\Delta U = Q = 48$ J [1]; $\Delta T = \dfrac{48}{1.5 \times 0.10 \times 8.31} = 39$ K [1].
+
+@sa 3
+When a lamp is switched on, its filament temperature rises rapidly and then stays constant. Explain why.
+= Initially the electrical power input exceeds the power lost, so the filament's internal energy and temperature rise [1]; the power radiated increases steeply with temperature ($\propto T^4$), and the resistance rises so the electrical power falls [1]; the temperature becomes constant when the power radiated (and conducted) equals the electrical power supplied [1].
+
+@sa 3
+A hand warmer uses a 3.7 V rechargeable cell with a capacity of 2.5 A h to drive current through a 4.0 Ω heating element. The internal resistance of the cell is negligible. Calculate the energy stored in the cell and the time for which the warmer can operate.
+= Charge $= 2.5 \times 3600 = 9000$ C, so energy $= 9000 \times 3.7 = 3.3\times10^{4}$ J [1]; $I = \dfrac{3.7}{4.0} = 0.925$ A [1]; time $= \dfrac{2.5}{0.925} = 2.7$ h [1].
+
+@sa 2
+Sweating cools the body. Explain, in terms of molecules, why evaporation lowers the temperature of the remaining liquid.
+= The molecules with the highest kinetic energies are the ones able to escape from the liquid surface [1]; the mean kinetic energy of the remaining molecules falls, so the temperature of the liquid (and the skin) falls [1].
+
+@st 9 Measuring a specific heat capacity electrically
+A 1.00 kg aluminium block contains an electric heater and a thermometer. The heater is connected to a 12.0 V supply and carries a current of 4.00 A.
+| time / s | 0 | 100 | 200 | 300 | 400 | 500 |
+|---|---|---|---|---|---|---|
+| temperature / °C | 20.0 | 23.9 | 28.9 | 33.9 | 38.8 | 43.6 |
+(a) Calculate the power of the heater. [1]
+(b) Suggest why the temperature rises more slowly in the first 100 s than later. [1]
+(c) Use the data between 100 s and 500 s to determine the specific heat capacity of aluminium. [3]
+(d) The accepted value is 900 J kg⁻¹ K⁻¹. Calculate the percentage difference and explain whether energy losses account for it. [2]
+(e) Suggest two improvements to the experiment. [2]
+= (a) $P = 12.0 \times 4.00 = 48.0$ W [1].
+(b) The heater and the thermometer take time to warm up and reach thermal contact with the block [1].
+(c) Rate of rise $= \dfrac{43.6 - 23.9}{400} = 0.0493$ K s⁻¹ [1]; $c = \dfrac{P}{m(\Delta T/\Delta t)} = \dfrac{48.0}{1.00 \times 0.0493}$ [1] $= 975$ J kg⁻¹ K⁻¹ [1].
+(d) $\dfrac{975 - 900}{900} \times 100 = 8$ % [1]; yes: energy lost to the surroundings means less than 48 W heats the block, so the temperature rises more slowly and the calculated c is too large [1].
+(e) Any two: insulate the block (lagging); put oil or thermal paste in the heater and thermometer holes; start below room temperature and finish the same amount above it; use a joulemeter to measure the energy directly; plot a graph and use the gradient of the linear section [2].
+
+@st 8 Heating a house
+A house has an external wall area of 80 m². The walls are solid brick 0.30 m thick with thermal conductivity 0.60 W m⁻¹ K⁻¹. On a winter day the temperature difference between the inner and outer wall surfaces is 15 K. The house is heated by electric heaters running from a 230 V supply.
+(a) Calculate the rate of energy loss through the walls. [2]
+(b) Calculate the total current drawn by the heaters to replace this loss and the total resistance of the heaters. [2]
+(c) A 0.050 m layer of insulation of thermal conductivity 0.035 W m⁻¹ K⁻¹ is added to the walls. The total temperature difference across brick and insulation is still 15 K. Determine the new rate of energy loss. [2]
+(d) The heaters are switched by a circuit in which a thermistor and a fixed resistor form a potential divider. Outline how the output pd of the potential divider changes as the room warms, if the output is taken across the fixed resistor and the thermistor is NTC. [2]
+= (a) $P = \dfrac{0.60 \times 80 \times 15}{0.30}$ [1] $= 2.4\times10^{3}$ W [1].
+(b) $I = \dfrac{2400}{230} = 10$ A [1]; $R = \dfrac{230}{10.4} = 22$ Ω [1].
+(c) Same power through each layer: $\Delta T = P\left(\dfrac{0.30}{0.60 \times 80} + \dfrac{0.050}{0.035 \times 80}\right) = P(0.00625 + 0.01786)$ [1]; $P = \dfrac{15}{0.0241} = 620$ W [1].
+(d) As the room warms, the thermistor's resistance falls [1]; it takes a smaller share of the supply pd, so the pd across the fixed resistor rises (and can switch the heaters off at a set value) [1].
+
+@st 8 (HL) A diesel generator
+A diesel generator burns fuel that releases energy at a rate of 50 kW. The engine's thermal efficiency is 0.35 and the electrical generator converts 90 % of the engine's mechanical output into electrical energy. The combustion gases reach about 900 K and energy is rejected at about 320 K.
+(a) Calculate the electrical power output. [2]
+(b) Calculate the Carnot efficiency for the engine and comment on the actual efficiency. [2]
+(c) The generator supplies a load at 230 V through cables of total resistance 0.10 Ω. Calculate the current and the power wasted in the cables. [2]
+(d) Calculate the rate at which energy is rejected by the engine to the surroundings. [1]
+(e) Suggest a use for the rejected energy. [1]
+= (a) Mechanical power $= 0.35 \times 50 = 17.5$ kW [1]; electrical power $= 0.90 \times 17.5 = 15.8$ kW [1].
+(b) $1 - \dfrac{320}{900} = 0.64$ [1]; the actual 0.35 is much lower because real processes are irreversible (friction, heat flow across finite temperature differences, incomplete combustion) [1].
+(c) $I = \dfrac{15\,750}{230} = 68$ A [1]; $P = I^2R = 68.5^2 \times 0.10 = 470$ W [1].
+(d) $50 - 17.5 = 32.5$ kW [1].
+(e) Heating water or buildings (combined heat and power) [1].
+
+@st 8 A solar water heater
+A flat solar collector of area 2.5 m² receives sunlight of intensity 750 W m⁻² and absorbs 90 % of it. Its plate has a special coating of emissivity 0.12 and runs at 330 K. It radiates to a clear sky whose effective temperature is 270 K. Ignore convection and conduction losses.
+(a) Calculate the power absorbed from the sunlight. [1]
+(b) Calculate the net power lost by radiation from the plate. [2]
+(c) Determine the time needed to heat 150 kg of water from 15 °C to 45 °C, assuming the net power goes into the water. [2]
+(d) Calculate the net radiative loss if the coating were ordinary black paint of emissivity 0.95, and comment on the choice of coating. [2]
+(e) Suggest why a glass cover over the plate reduces the energy loss. [1]
+= (a) $0.90 \times 750 \times 2.5 = 1690$ W [1].
+(b) $P = e\sigma A(T^4 - T_s^4) = 0.12 \times 5.67\times10^{-8} \times 2.5 \times (330^4 - 270^4)$ [1] $= 110$ W [1].
+(c) Net power $= 1690 - 111 = 1580$ W; energy $= 150 \times 4180 \times 30 = 1.88\times10^7$ J [1]; $t = 1.19\times10^4$ s (3.3 h) [1].
+(d) $\dfrac{0.95}{0.12} \times 111 = 880$ W [1]; the special coating still absorbs sunlight strongly but emits far less infrared, so much more of the absorbed power heats the water [1].
+(e) Glass is opaque to the long-wavelength infrared emitted by the plate (and stops convection), so less energy escapes (a greenhouse effect) [1].
+
+@st 8 A hot-air balloon
+The envelope of a hot-air balloon has a volume of 2500 m³. Outside air is at 15 °C and $1.01\times10^5$ Pa; the air inside is heated to 100 °C at the same pressure. Molar mass of air = 0.029 kg mol⁻¹.
+(a) Show that the density of the outside air is about 1.2 kg m⁻³. [2]
+(b) Calculate the density of the air inside the envelope. [1]
+(c) Determine the maximum total mass of envelope, basket and passengers that the balloon can lift. [2]
+(d) Explain, in terms of molecules, why the hot air is less dense than the cold air at the same pressure. [2]
+(e) Suggest why balloon flights are usually made in the cool early morning. [1]
+= (a) $\rho = \dfrac{pM}{RT} = \dfrac{1.01\times10^5 \times 0.029}{8.31 \times 288}$ [1] $= 1.22$ kg m⁻³ [1].
+(b) $\rho = \dfrac{1.01\times10^5 \times 0.029}{8.31 \times 373} = 0.945$ kg m⁻³ [1].
+(c) Mass of air displaced minus mass of hot air $= 2500 \times (1.224 - 0.945)$ [1] $= 700$ kg [1].
+(d) Hotter molecules move faster and hit the walls harder and more often [1]; for the same pressure there must be fewer molecules per unit volume, so the density is lower [1].
+(e) The colder the outside air, the greater the density difference and so the greater the lift for the same burner temperature [1].

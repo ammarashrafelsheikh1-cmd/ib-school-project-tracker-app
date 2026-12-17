@@ -1,0 +1,199 @@
+title: D.2 (HL) Electric potential and equipotentials
+subject: IB Physics HL · Original question bank
+note: All questions in this file are additional higher level content (HL): electric potential energy, electric potential, potential gradient, equipotential surfaces and the work done moving charges. Data booklet values: k = 8.99 × 10⁹ N m² C⁻², e = 1.60 × 10⁻¹⁹ C, m_e = 9.11 × 10⁻³¹ kg.
+intro: Electric potential energy of two point charges: $E_p = k\dfrac{q_1 q_2}{r}$, the work done to bring them together from infinite separation (positive for like charges, negative for unlike charges).
+intro: Electric potential at a point: $V_e = \dfrac{kQ}{r}$, the work done per unit positive charge in bringing a small test charge from infinity to the point. Potentials from several charges add as scalars.
+intro: Work done moving a charge: $W = q\Delta V_e$; the electric potential energy of a charge $q$ at a point is $qV_e$.
+intro: Field strength is minus the potential gradient: $E = -\dfrac{\Delta V_e}{\Delta r}$; between parallel plates $E = \dfrac{V}{d}$.
+intro: Equipotential surfaces are perpendicular to field lines; no work is done moving a charge along one.
+
+@mc
+(HL) Which is the definition of the electric potential at a point?
+A. The work done per unit positive charge in bringing a small positive charge from infinity to the point
+B. The work done per unit positive charge in moving a small positive charge from the point to earth
+C. The force per unit positive charge on a small positive charge placed at the point
+D. The potential energy stored by any charge placed at the point
+= A | Electric potential is work done per unit positive test charge bringing it from infinity, where $V_e = 0$. Force per unit charge is the field strength, and the potential energy depends on the size of the charge, whereas the potential does not.
+
+@mc
+(HL) What is the electric potential 0.30 m from a point charge of $+6.0$ nC?
+A. 16 V
+B. 180 V
+C. 599 V
+D. $1.80 \times 10^{3}$ V
+= B | $V = \dfrac{kQ}{r} = \dfrac{8.99\times10^{9}\times6.0\times10^{-9}}{0.30} = 180$ V. 599 V divides by $r^2$ (that would be a field strength in N C⁻¹), 16 V multiplies by $r$, and $1.80\times10^{3}$ V uses $r = 0.030$ m.
+
+@mc
+(HL) An electron is moved towards a fixed negative point charge. Which describes the electric potential at the electron's position and the electric potential energy of the system?
+A. Potential increases; potential energy increases
+B. Potential decreases; potential energy decreases
+C. Potential decreases; potential energy increases
+D. Potential increases; potential energy decreases
+= C | Near a negative charge $V_e = \dfrac{kQ}{r}$ is negative and becomes more negative closer in, so the potential decreases. The electron's potential energy is $qV_e$ with $q$ negative, so it increases; work must be done to push two like charges together.
+
+@mc
+(HL) Point charges of $+2.0\ \mu$C and $-3.0\ \mu$C are 0.15 m apart. What is the electric potential energy of this pair of charges?
+A. $-2.4$ J
+B. $-0.36$ J
+C. $+0.36$ J
+D. $+2.4$ J
+= B | $E_p = \dfrac{kq_1q_2}{r} = \dfrac{8.99\times10^{9}\times(2.0\times10^{-6})\times(-3.0\times10^{-6})}{0.15} = -0.36$ J. It is negative because the charges attract (work would be needed to separate them). $\pm2.4$ J divides by $r^2$, and $+0.36$ J ignores the sign of the charges.
+
+@mc
+(HL) In a uniform electric field the potential falls from 200 V to 50 V over a distance of 3.0 cm in the $+x$ direction. What is the electric field strength?
+A. 50 V m⁻¹ in the $-x$ direction
+B. 5000 V m⁻¹ in the $-x$ direction
+C. 50 V m⁻¹ in the $+x$ direction
+D. 5000 V m⁻¹ in the $+x$ direction
+= D | $E = -\dfrac{\Delta V}{\Delta x} = -\dfrac{50 - 200}{0.030} = +5000$ V m⁻¹. The field points from high to low potential, which is the $+x$ direction. 50 V m⁻¹ uses the distance in centimetres, and the $-x$ direction comes from ignoring the minus sign in the potential gradient.
+
+@mc
+(HL) Two large parallel plates have a potential difference between them. Which describes the equipotential surfaces between the plates, away from the edges, drawn at equal intervals of potential?
+A. Planes perpendicular to the plates, equally spaced
+B. Planes parallel to the plates, closer together near the positive plate
+C. Cylinders around the field lines, equally spaced
+D. Planes parallel to the plates, equally spaced
+= D | The field between the plates is uniform and perpendicular to the plates, so the equipotentials are planes parallel to the plates. Since $\Delta x = \dfrac{\Delta V}{E}$ with $E$ constant, equal steps in potential are equally spaced. Planes perpendicular to the plates would contain the field lines, not cross them at right angles.
+
+@mc
+(HL) A charge of $+5.0\ \mu$C is moved 0.20 m along an equipotential surface where the potential is 300 V. How much work is done on the charge by the electric field?
+A. 0 J
+B. $3.0 \times 10^{-4}$ J
+C. $1.5 \times 10^{-3}$ J
+D. $7.5 \times 10^{-3}$ J
+= A | $W = q\Delta V$ and $\Delta V = 0$ along an equipotential, so no work is done: the electric force is perpendicular to the surface. $1.5\times10^{-3}$ J is $qV$, the potential energy at the surface, and $3.0\times10^{-4}$ J and $7.5\times10^{-3}$ J wrongly bring the distance moved into the calculation.
+
+@mc
+(HL) A charge of $+2.0\ \mu$C is moved from a point where the potential is $+120$ V to a point where it is $-30$ V. What is the work done on the charge by the external agent moving it slowly?
+A. $-3.0 \times 10^{-4}$ J
+B. $-1.8 \times 10^{-4}$ J
+C. $+1.8 \times 10^{-4}$ J
+D. $+3.0 \times 10^{-4}$ J
+= A | $W = q\Delta V = 2.0\times10^{-6}\times(-30 - 120) = -3.0\times10^{-4}$ J. A positive charge moving to lower potential loses potential energy; the field does positive work and the external agent does negative work. $\pm1.8\times10^{-4}$ J uses a potential difference of 90 V, ignoring the sign of $-30$ V.
+
+@mc
+(HL) Point charges $+Q$ and $-Q$ are fixed a distance apart. Which describes the electric potential and the electric field strength at the midpoint between them?
+A. Potential zero, field strength zero
+B. Potential not zero, field strength not zero
+C. Potential not zero, field strength zero
+D. Potential zero, field strength not zero
+= D | Potentials are scalars: $\dfrac{kQ}{r} + \dfrac{k(-Q)}{r} = 0$. Fields are vectors: both point from $+Q$ towards $-Q$ at the midpoint, so they add. This shows that zero potential does not imply zero field, since $E$ depends on the potential gradient, not the value.
+
+@mc
+(HL) Which describes how the electric potential $V$ varies with distance $r$ from an isolated positive point charge?
+A. $V$ is positive and decreases in proportion to $\dfrac{1}{r^2}$.
+B. $V$ is negative and increases towards zero in proportion to $\dfrac{1}{r}$.
+C. $V$ is positive and decreases in proportion to $\dfrac{1}{r}$.
+D. $V$ is positive and decreases linearly to zero at a finite distance.
+= C | $V = \dfrac{kQ}{r}$ with $Q > 0$, so the potential is positive and inversely proportional to $r$, tending to zero at infinity. The $\dfrac{1}{r^2}$ dependence belongs to the field strength; negative potentials surround negative charges (or masses in a gravitational field).
+
+@mc
+(HL) A charge of $+4.0$ nC is 0.20 m from point P and a charge of $-2.0$ nC is 0.10 m from P. What is the electric potential at P?
+A. $-180$ V
+B. 0 V
+C. 180 V
+D. 360 V
+= B | $V = k\left(\dfrac{4.0\times10^{-9}}{0.20} + \dfrac{-2.0\times10^{-9}}{0.10}\right) = k(2.0\times10^{-8} - 2.0\times10^{-8}) = 0$ V. 360 V ignores the sign of the negative charge, and $\pm180$ V counts only one of the two charges.
+
+@mc
+(HL) At a point P near an isolated point charge, the electric potential is 600 V and the electric field strength is 200 V m⁻¹. How far is P from the charge?
+A. 0.33 m
+B. 1.7 m
+C. 3.0 m
+D. 9.0 m
+= C | $V = \dfrac{kQ}{r}$ and $E = \dfrac{kQ}{r^2}$, so $\dfrac{V}{E} = r = \dfrac{600}{200} = 3.0$ m. 0.33 m is $\dfrac{E}{V}$, 1.7 m is $\sqrt{\dfrac{V}{E}}$, and 9.0 m squares the ratio.
+
+@sa 2
+(HL) Define electric potential at a point, and state why it is negative at points near an isolated negative charge.
+= Award [1] for: work done per unit positive charge in bringing a small positive test charge from infinity to the point. Award [1] for: a positive test charge is attracted by the negative charge, so the field does work on it as it moves in (negative work by the external agent), giving a potential below the zero at infinity.
+
+@sa 2
+(HL) Distinguish between electric potential and electric potential energy.
+= Award [1] for: potential is a property of a point in the field (work per unit charge, unit V or J C⁻¹) and does not depend on any test charge. Award [1] for: potential energy belongs to a charge (or system of charges) at that point, unit J, and equals $qV_e$, so it depends on the size and sign of the charge.
+
+@sa 2
+(HL) Calculate the minimum work needed to bring a charge of $+3.0$ nC from infinity to a point 0.050 m from a fixed charge of $+8.0$ nC.
+= Award [1] for: $W = qV = \dfrac{kQq}{r} = \dfrac{8.99\times10^{9}\times8.0\times10^{-9}\times3.0\times10^{-9}}{0.050}$. Award [1] for: $W = 4.3\times10^{-6}$ J.
+
+@sa 2
+(HL) Explain why electric field lines are always perpendicular to equipotential surfaces.
+= Award [1] for: no work is done moving a charge along an equipotential surface ($\Delta V = 0$). Award [1] for: so the electric force (and field) can have no component along the surface; it must be perpendicular to it. Accept an argument from $E = -\dfrac{\Delta V}{\Delta r}$ being zero along the surface.
+
+@sa 3
+(HL) Two parallel plates are 4.0 cm apart. One plate is earthed and the other is at $+600$ V. Determine the electric field strength between the plates and the potential at a point 1.0 cm from the earthed plate, and describe the equipotential surface through that point.
+= Award [1] for: $E = \dfrac{600}{0.040} = 1.5\times10^{4}$ V m⁻¹. Award [1] for: the potential rises uniformly from the earthed plate, so $V = 1.5\times10^{4}\times0.010 = 150$ V. Award [1] for: the 150 V equipotential is a plane parallel to the plates, 1.0 cm from the earthed plate.
+
+@sa 3
+(HL) Two charges of $+5.0$ nC are 0.40 m apart. Calculate the electric potential at the midpoint between them, and the minimum work needed to bring a charge of $+1.0$ nC from infinity to that point. State the electric field strength at that point.
+= Award [1] for: $V = 2\times\dfrac{8.99\times10^{9}\times5.0\times10^{-9}}{0.20} = 450$ V. Award [1] for: $W = qV = 4.5\times10^{-7}$ J. Award [1] for: field strength zero (the equal fields cancel), even though the potential is not zero.
+
+@sa 3
+(HL) An alpha particle (charge $+2e$) with a kinetic energy of 5.0 MeV is fired directly at a gold nucleus (charge $+79e$). Determine the distance of closest approach, treating the nucleus as a point charge that does not recoil.
+= Award [1] for: at closest approach all the kinetic energy has become electric potential energy, $E_k = \dfrac{k(2e)(79e)}{d}$. Award [1] for: $E_k = 5.0\times10^{6}\times1.60\times10^{-19} = 8.0\times10^{-13}$ J. Award [1] for: $d = 4.5\times10^{-14}$ m.
+
+@sa 2
+(HL) An electron moves from a point where the electric potential is $-40$ V to a point where it is $+60$ V. Determine the change in the electron's electric potential energy and the change in its kinetic energy if only the electric force acts.
+= Award [1] for: $\Delta E_p = q\Delta V = (-1.60\times10^{-19})\times(+100) = -1.6\times10^{-17}$ J (a decrease). Award [1] for: the kinetic energy increases by $1.6\times10^{-17}$ J (energy is conserved).
+
+@st 8 Potential around a charged sphere
+A small metal sphere of radius 0.10 m carries a charge $Q$. The electric potential is measured at distances $r$ from its centre.
+| $r$ / m | $V$ / V |
+|---|---|
+| 0.10 | 180 |
+| 0.20 | 89.9 |
+| 0.28 | 64.2 |
+| 0.32 | 56.2 |
+| 0.40 | 45.0 |
+| 0.50 | 36.0 |
+(a) Use the data to determine $Q$. [2]
+(b) Estimate the electric field strength at $r = 0.30$ m using the data, and compare it with the value from $E = \dfrac{kQ}{r^2}$. [3]
+(c) Calculate the work needed to move a charge of $+2.0$ nC from $r = 0.40$ m to $r = 0.20$ m. [2]
+(d) Describe the shape of the equipotential surfaces around the sphere. [1]
+= (a) Award [1] for: $Q = \dfrac{Vr}{k} = \dfrac{180\times0.10}{8.99\times10^{9}}$ (any row). Award [1] for: $Q = 2.0\times10^{-9}$ C.
+(b) Award [1] for: $E \approx -\dfrac{\Delta V}{\Delta r} = \dfrac{64.2 - 56.2}{0.04}$. Award [1] for: $E \approx 200$ V m⁻¹ directed away from the sphere. Award [1] for: $\dfrac{kQ}{r^2} = \dfrac{8.99\times10^{9}\times2.0\times10^{-9}}{0.30^2} = 200$ V m⁻¹; the values agree. ECF from (a).
+(c) Award [1] for: $W = q\Delta V = 2.0\times10^{-9}\times(89.9 - 45.0)$. Award [1] for: $W = 9.0\times10^{-8}$ J.
+(d) Award [1] for: concentric spheres centred on the sphere (spreading further apart for equal steps of potential).
+
+@st 9 An electron between parallel plates
+Two parallel plates in a vacuum are 5.0 cm apart. One is earthed and the other is at $+1500$ V.
+(a) Calculate the electric field strength between the plates. [1]
+(b) Equipotential surfaces are drawn at 300 V intervals. Describe their shape and spacing. [2]
+(c) An electron is released from rest at the earthed plate. Calculate the work done on the electron by the field as it crosses to the other plate, and hence its speed when it arrives. [3]
+(d) State the work done by the field if the electron instead moves 2.0 cm parallel to the plates. [1]
+(e) The plate separation is doubled while the potential difference stays at 1500 V. State and explain the effect on the speed with which the electron reaches the positive plate. [2]
+= (a) Award [1] for: $E = \dfrac{1500}{0.050} = 3.0\times10^{4}$ V m⁻¹.
+(b) Award [1] for: planes parallel to the plates. Award [1] for: equally spaced, 1.0 cm apart ($\Delta x = \dfrac{300}{3.0\times10^{4}}$).
+(c) Award [1] for: $W = e\Delta V = 1.60\times10^{-19}\times1500 = 2.4\times10^{-16}$ J. Award [1] for: $\tfrac12 m_e v^2 = 2.4\times10^{-16}$ J. Award [1] for: $v = 2.3\times10^{7}$ m s⁻¹.
+(d) Award [1] for: zero (it moves along an equipotential).
+(e) Award [1] for: the speed is unchanged. Award [1] for: the work done depends only on the potential difference, $W = e\Delta V$; the field is halved but the distance is doubled.
+
+@st 7 Assembling three charges
+Three small charged spheres are placed at the corners of an equilateral triangle of side 0.10 m. Their charges are $+2.0\ \mu$C, $+2.0\ \mu$C and $-3.0\ \mu$C.
+(a) Define the electric potential energy of a system of charges. [1]
+(b) Calculate the electric potential energy of the system. [3]
+(c) Interpret the sign of your answer to (b). [2]
+(d) State the minimum work needed to separate all three charges to infinity. [1]
+= (a) Award [1] for: the work done to assemble the system by bringing the charges from infinite separation to their positions.
+(b) Award [1] for: sum over the three pairs $E_p = \dfrac{k}{r}(q_1q_2 + q_1q_3 + q_2q_3)$. Award [1] for: $= \dfrac{8.99\times10^{9}}{0.10}\times(4.0 - 6.0 - 6.0)\times10^{-12}$. Award [1] for: $E_p = -0.72$ J.
+(c) Award [1] for: negative means the system is bound overall. Award [1] for: the work done by the attractive forces as the system is assembled exceeds the work needed against the repulsion between the two positive charges; energy is released when the system forms.
+(d) Award [1] for: $+0.72$ J. ECF from (b).
+
+@st 8 Field and potential on a line between two charges
+A charge of $+4.0$ nC is fixed at $x = 0$ and a charge of $+1.0$ nC is fixed at $x = 0.30$ m.
+(a) Show that the resultant electric field is zero at $x = 0.20$ m. [2]
+(b) Calculate the electric potential at $x = 0.20$ m. [2]
+(c) Explain why the potential is not zero at the point where the field is zero. [2]
+(d) A small positive charge is released from rest at $x = 0.25$ m and moves only along the line. The electric potential at $x = 0.25$ m is 324 V, and the potential has this same value at $x = 0.133$ m. Describe the subsequent motion of the charge. [2]
+= (a) Award [1] for: field of $+4.0$ nC at 0.20 m is $\dfrac{k\times4.0\times10^{-9}}{0.20^2} = 899$ N C⁻¹ in $+x$. Award [1] for: field of $+1.0$ nC at 0.10 m is $\dfrac{k\times1.0\times10^{-9}}{0.10^2} = 899$ N C⁻¹ in $-x$, so they cancel.
+(b) Award [1] for: $V = k\left(\dfrac{4.0\times10^{-9}}{0.20} + \dfrac{1.0\times10^{-9}}{0.10}\right)$. Award [1] for: $V = 270$ V.
+(c) Award [1] for: the field is related to the gradient of the potential ($E = -\dfrac{\Delta V}{\Delta x}$), not its value. Award [1] for: potentials of positive charges are both positive and add as scalars, whereas the field vectors are opposite and cancel; at $x = 0.20$ m the potential has a minimum along the line.
+(d) Award [1] for: the charge accelerates towards $x = 0.20$ m (lower potential), reaching its maximum speed there. Award [1] for: it continues and slows down until it stops at $x = 0.133$ m, where its potential energy is again equal to the starting value, then returns: it oscillates between $x = 0.133$ m and $x = 0.25$ m.
+
+@st 7 Comparing electric and gravitational fields
+A metal sphere of radius 0.20 m carries a charge of $+50$ nC, spread uniformly over its surface.
+(a) State two similarities and two differences between the electric field of this sphere and the gravitational field of a planet. [4]
+(b) Calculate the electric potential at the surface of the sphere. [1]
+(c) Determine the minimum energy needed to move an electron from the surface of the sphere to infinity. [2]
+= (a) Award [1] each, up to [2], for similarities: both are radial outside the sphere; both obey an inverse-square law for field strength; potential varies as $\dfrac{1}{r}$ in both; both act as if the source were a point at the centre; potential is zero at infinity in both. Award [1] each, up to [2], for differences: gravitational forces are only attractive, electric forces can attract or repel; gravitational potential is always negative, electric potential here is positive; the electric force is far stronger for typical particle-scale quantities; mass has one sign while charge has two; electric fields can be shielded by conductors, gravitational fields cannot.
+(b) Award [1] for: $V = \dfrac{8.99\times10^{9}\times50\times10^{-9}}{0.20} = 2.2\times10^{3}$ V.
+(c) Award [1] for: the electron's potential energy at the surface is $qV = -1.60\times10^{-19}\times2.25\times10^{3}$ J, and it is zero at infinity. Award [1] for: energy needed $= 3.6\times10^{-16}$ J. ECF from (b).

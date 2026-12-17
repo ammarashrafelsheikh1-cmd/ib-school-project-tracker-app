@@ -1,0 +1,350 @@
+title: C.1 Simple harmonic motion
+subject: IB Physics HL · Original question bank
+note: Original practice questions on C.1. Questions marked (HL) use additional higher level content only (phase angle, $x = x_0\sin(\omega t + \phi)$, the velocity equations and the energy equations). Take g = 9.81 m s⁻² (data booklet). Angles in SHM equations are in radians.
+intro: Simple harmonic motion (SHM): the acceleration is proportional to the displacement from equilibrium and directed towards equilibrium, $a = -\omega^2 x$.
+intro: $T = \dfrac{1}{f} = \dfrac{2\pi}{\omega}$. The period of SHM does not depend on the amplitude.
+intro: Mass–spring system: $T = 2\pi\sqrt{\dfrac{m}{k}}$. Simple pendulum (small amplitude): $T = 2\pi\sqrt{\dfrac{l}{g}}$.
+intro: Kinetic and potential energy are exchanged twice per cycle; with no damping the total energy is constant.
+intro: (HL) $x = x_0\sin(\omega t + \phi)$, $v = \omega x_0\cos(\omega t + \phi)$, $v = \pm\omega\sqrt{x_0^2 - x^2}$.
+intro: (HL) $E_T = \tfrac12 m\omega^2 x_0^2$, $E_p = \tfrac12 m\omega^2 x^2$, $E_K = \tfrac12 m\omega^2(x_0^2 - x^2)$.
+
+@mc
+Which condition must be satisfied for an object to move with simple harmonic motion?
+A. Its acceleration is proportional to its displacement and directed towards equilibrium.
+B. Its restoring force has a constant magnitude and is directed towards equilibrium.
+C. Its velocity is proportional to its displacement and directed away from equilibrium.
+D. Its period is proportional to its amplitude and independent of its mass.
+= A | SHM is defined by $a = -\omega^2 x$: the acceleration (and so the restoring force) is proportional to the displacement and opposite to it. A restoring force of constant magnitude gives a periodic motion that is not SHM, and the period of SHM does not depend on the amplitude.
+
+@mc
+Which motion is simple harmonic, to a good approximation?
+A. A ball bouncing vertically on a hard floor with no loss of energy
+B. A puck sliding at constant speed back and forth between two walls
+C. A car driving at constant speed around a circular track
+D. A child on a playground swing moving through a small angle
+= D | For small angles a swing behaves as a simple pendulum: the restoring force is approximately proportional to the displacement. The bouncing ball has a constant acceleration $g$ between bounces, the puck has zero acceleration between collisions, and the car moves in a circle (only the projection of its motion onto a diameter would be SHM).
+
+@mc
+A data logger records the acceleration $a$ and the displacement $x$ of an oscillating trolley. Which graph of $a$ against $x$ shows that the motion is simple harmonic?
+A. A straight line through the origin with a negative gradient
+B. A straight line through the origin with a positive gradient
+C. A sine curve that passes through the origin
+D. A horizontal line at a constant negative value of $a$
+= A | $a = -\omega^2 x$, so $a$ is directly proportional to $x$ with a negative constant of proportionality. A positive gradient would mean the acceleration points away from equilibrium; sine curves describe graphs of displacement or acceleration against time, not against each other.
+
+@mc
+Why must the amplitude of a simple pendulum be small for $T = 2\pi\sqrt{l/g}$ to apply?
+A. Air resistance on the bob is negligible only when it moves slowly.
+B. The tension in the string stays constant only for small angles.
+C. The gravitational field is uniform only over a short distance.
+D. The restoring force is close to proportional to the displacement only for small angles.
+= D | The restoring force is $mg\sin\theta$. Only for small angles is $\sin\theta \approx \theta$ (in radians), so that the force is proportional to the displacement and the motion is SHM. The tension varies during every swing, and $g$ is effectively uniform over any laboratory pendulum.
+
+@mc
+For an object moving with simple harmonic motion, which two quantities are both zero at the same instant?
+A. Displacement and acceleration
+B. Displacement and velocity
+C. Velocity and acceleration
+D. Kinetic energy and acceleration
+= A | At the equilibrium position $x = 0$, so $a = -\omega^2 x = 0$ as well, while the speed is maximum. At the extremes of the motion the velocity and kinetic energy are zero but the acceleration has its maximum magnitude.
+
+@mc
+A mass–spring system oscillates with a period of 0.80 s when its amplitude is 3.0 cm. The amplitude is increased to 6.0 cm and the spring still obeys Hooke's law. What is the new period?
+A. 0.57 s
+B. 0.80 s
+C. 1.13 s
+D. 1.60 s
+= B | $T = 2\pi\sqrt{m/k}$ does not depend on the amplitude: doubling the amplitude doubles the distance travelled per cycle but also doubles the maximum speed. 1.13 s and 1.60 s wrongly assume that the period grows as $\sqrt{x_0}$ or as $x_0$.
+
+@mc
+The acceleration of a particle is given by $a = -25x$, where $a$ is in m s⁻² and $x$ is in m. What is the period of the motion?
+A. 0.200 s
+B. 0.251 s
+C. 1.26 s
+D. 31.4 s
+= C | Comparing with $a = -\omega^2 x$ gives $\omega^2 = 25$ s⁻², so $\omega = 5.0$ rad s⁻¹ and $T = 2\pi/\omega = 1.26$ s. 0.200 s is $1/\omega$, 0.251 s is $2\pi/\omega^2$ and 31.4 s is $2\pi\omega$.
+
+@mc
+A mass of 0.250 kg hangs from a spring of spring constant 40.0 N m⁻¹. What is the period of its vertical oscillations?
+A. 0.0393 s
+B. 0.497 s
+C. 2.01 s
+D. 79.5 s
+= B | $T = 2\pi\sqrt{0.250/40.0} = 0.497$ s. 0.0393 s omits the square root, 2.01 s is the frequency in Hz quoted as a period, and 79.5 s uses $k/m$ instead of $m/k$.
+
+@mc
+A pendulum of length 0.800 m is used to measure the gravitational field strength on another planet. Twenty complete oscillations take 52.0 s. What is the gravitational field strength?
+A. 4.67 m s⁻²
+B. 12.1 m s⁻²
+C. 18.7 m s⁻²
+D. 214 m s⁻²
+= A | $T = 52.0/20 = 2.60$ s and $g = 4\pi^2 l/T^2 = 4\pi^2(0.800)/2.60^2 = 4.67$ m s⁻². 12.1 m s⁻² does not square $T$; 18.7 m s⁻² takes the time for half an oscillation (1.30 s) as the period; 214 m s⁻² uses $20/52.0$ s as the period.
+
+@mc
+The length of a simple pendulum is reduced by 36%. By what factor is its frequency multiplied?
+A. 0.640
+B. 0.800
+C. 1.25
+D. 1.56
+= C | The new length is $0.64l$ and $f \propto 1/\sqrt{l}$, so the factor is $1/\sqrt{0.64} = 1/0.8 = 1.25$. 0.800 is the factor for the period; 0.640 and 1.56 leave out the square root.
+
+@mc
+A glider attached to springs oscillates with SHM of period $T$ on a frictionless air track. What is the time between two successive instants at which its kinetic energy is a maximum?
+A. $T/4$
+B. $T/2$
+C. $T$
+D. $2T$
+= B | The kinetic energy is maximum each time the glider passes through equilibrium. This happens twice per cycle (once in each direction), so the interval is $T/2$. $T$ is the time between passes in the same direction; $T/4$ is the time from equilibrium to an extreme.
+
+@mc
+Which statement describes how the elastic potential energy of an undamped horizontal mass–spring oscillator varies with time?
+A. It varies with the same frequency as the displacement and is negative for half of each cycle.
+B. It stays constant, because the total energy of the oscillator is conserved.
+C. It varies with half the frequency of the displacement and is never negative.
+D. It varies with twice the frequency of the displacement and is never negative.
+= D | The potential energy depends on $x^2$, so it is maximum at both $x = +x_0$ and $x = -x_0$: two maxima per cycle, and it is never negative. It is the total energy, not the potential energy, that stays constant.
+
+@mc
+A simple pendulum and a vertical mass–spring system each have a period of 1.00 s on Earth. Both are taken to the Moon, where the gravitational field strength is smaller. Which describes the periods on the Moon?
+A. Pendulum: longer than 1.00 s; mass–spring: 1.00 s
+B. Pendulum: shorter than 1.00 s; mass–spring: 1.00 s
+C. Pendulum: longer than 1.00 s; mass–spring: longer than 1.00 s
+D. Pendulum: 1.00 s; mass–spring: longer than 1.00 s
+= A | $T = 2\pi\sqrt{l/g}$ increases when $g$ decreases. $T = 2\pi\sqrt{m/k}$ does not contain $g$: gravity only changes the equilibrium extension of the spring, not the restoring force per unit displacement.
+
+@mc
+An object moves with SHM with an amplitude of 3.0 cm and a period of 0.60 s. What is the magnitude of its maximum acceleration?
+A. 0.0833 m s⁻²
+B. 0.314 m s⁻²
+C. 3.29 m s⁻²
+D. 329 m s⁻²
+= C | $\omega = 2\pi/0.60 = 10.5$ rad s⁻¹ and $a_{max} = \omega^2 x_0 = 109.7 \times 0.030 = 3.29$ m s⁻². 0.314 m s⁻² is $\omega x_0$, 0.0833 m s⁻² uses $f^2$ instead of $\omega^2$, and 329 m s⁻² leaves the amplitude in centimetres.
+
+@mc
+(HL) What is the phase difference between the acceleration and the displacement of a particle moving with SHM?
+A. $0$ rad
+B. $\dfrac{\pi}{4}$ rad
+C. $\dfrac{\pi}{2}$ rad
+D. $\pi$ rad
+= D | $a = -\omega^2 x$: the acceleration always points opposite to the displacement, so the two are in antiphase, a phase difference of $\pi$. A phase difference of $\pi/2$ is between velocity and displacement.
+
+@mc
+(HL) The displacement of a particle is given by $x = 0.040\sin(10\pi t)$, where $x$ is in metres and $t$ is in seconds. What is the maximum speed of the particle?
+A. 0.200 m s⁻¹
+B. 0.400 m s⁻¹
+C. 1.26 m s⁻¹
+D. 39.5 m s⁻¹
+= C | $\omega = 10\pi$ rad s⁻¹, so $v_{max} = \omega x_0 = 10\pi \times 0.040 = 1.26$ m s⁻¹. 0.200 m s⁻¹ uses $f = 5.0$ Hz in place of $\omega$, 0.400 m s⁻¹ drops the $\pi$, and 39.5 is $\omega^2 x_0$, the maximum acceleration in m s⁻².
+
+@mc
+(HL) A particle moves with SHM of amplitude 5.0 cm and angular frequency 4.0 rad s⁻¹. What is its speed when its displacement is 4.0 cm?
+A. 0.040 m s⁻¹
+B. 0.12 m s⁻¹
+C. 0.16 m s⁻¹
+D. 0.20 m s⁻¹
+= B | $v = \omega\sqrt{x_0^2 - x^2} = 4.0\sqrt{5.0^2 - 4.0^2} = 12$ cm s⁻¹ $= 0.12$ m s⁻¹. 0.040 m s⁻¹ uses $\omega(x_0 - x)$, 0.16 m s⁻¹ uses $\omega x$, and 0.20 m s⁻¹ is the maximum speed $\omega x_0$.
+
+@mc
+(HL) An oscillator moves with SHM of amplitude $x_0$. At what displacement from equilibrium is its potential energy three times its kinetic energy?
+A. $0.25\,x_0$
+B. $0.50\,x_0$
+C. $0.75\,x_0$
+D. $0.87\,x_0$
+= D | $E_p = \tfrac34 E_T$, so $\tfrac12 m\omega^2x^2 = \tfrac34 \cdot \tfrac12 m\omega^2x_0^2$ and $x = \tfrac{\sqrt3}{2}x_0 = 0.87\,x_0$. $0.50\,x_0$ is where the kinetic energy is three times the potential energy; $0.75\,x_0$ wrongly treats the potential energy as proportional to $x$.
+
+@mc
+(HL) A mass–spring oscillator has total energy $E$. The mass is replaced by one four times as large and the system is set oscillating with the same amplitude. What is the new total energy?
+A. $\tfrac14 E$
+B. $E$
+C. $2E$
+D. $4E$
+= B | $E_T = \tfrac12 m\omega^2x_0^2$ with $\omega^2 = k/m$, so $E_T = \tfrac12 kx_0^2$, which does not depend on the mass. Quadrupling $m$ divides $\omega^2$ by four; the value $4E$ ignores this change in $\omega$.
+
+@mc
+(HL) The motion of an oscillator is described by $x = x_0\sin(\omega t + \phi)$. At $t = 0$ the oscillator passes through its equilibrium position moving in the negative direction. What is $\phi$?
+A. $0$
+B. $\dfrac{\pi}{2}$
+C. $\pi$
+D. $\dfrac{3\pi}{2}$
+= C | $x = x_0\sin\phi = 0$ requires $\phi = 0$ or $\pi$. The velocity $v = \omega x_0\cos\phi$ must be negative, so $\cos\phi = -1$ and $\phi = \pi$. $\phi = 0$ gives motion in the positive direction, and $\pi/2$ or $3\pi/2$ would start the motion at an extreme.
+
+@sa 2
+State the two conditions on the acceleration of an object that are needed for its motion to be simple harmonic.
+= The acceleration (or resultant force) is proportional to the displacement from the equilibrium position [1]. It is directed towards the equilibrium position, opposite to the displacement [1]. Accept $a = -\omega^2 x$ with the symbols defined for both marks.
+
+@sa 3
+A trolley of mass $m$ is attached between two springs on a horizontal track. When it is displaced by $x$ from equilibrium, the resultant force on it is $-kx$, where $k$ is a constant. Show that the trolley moves with SHM and deduce an expression for its period.
+= $ma = -kx$, so $a = -\dfrac{k}{m}x$ [1]. $k/m$ is a positive constant, so the acceleration is proportional to the displacement and opposite to it: SHM with $\omega^2 = k/m$ [1]. $T = \dfrac{2\pi}{\omega} = 2\pi\sqrt{\dfrac{m}{k}}$ [1].
+
+@sa 2
+A mass of 0.150 kg on a spring makes 25 complete oscillations in 18.0 s. Determine the spring constant.
+= $T = 18.0/25 = 0.720$ s [1]. $k = \dfrac{4\pi^2 m}{T^2} = \dfrac{4\pi^2(0.150)}{0.720^2} = 11.4$ N m⁻¹ [1].
+
+@sa 3
+A pendulum clock keeps correct time when its pendulum has a period of exactly 2.000 s. On a hot day the pendulum rod expands and the clock loses 30 s in one day (86 400 s). Determine the fractional increase in the length of the pendulum.
+= The clock counts oscillations and registers 2.000 s for each one; in 86 400 s it registers 86 370 s, so it completes 43 185 oscillations [1]. Actual period $= 86\,400/43\,185 = 2.000\,69$ s, a fractional increase in $T$ of $3.47 \times 10^{-4}$ [1]. $l \propto T^2$, so the fractional increase in length is $(1.000\,347)^2 - 1 = 6.95 \times 10^{-4}$ (about 0.07%) [1]. Accept $2 \times 3.47 \times 10^{-4}$.
+
+@sa 3
+A simple pendulum is released from rest at its maximum displacement. Describe the energy changes during one complete oscillation, assuming that no energy is dissipated.
+= At maximum displacement the energy is all gravitational potential energy and the kinetic energy is zero [1]. As the bob swings down, gravitational potential energy is transferred to kinetic energy, which is maximum at the lowest (equilibrium) point [1]. Kinetic energy is transferred back to gravitational potential energy as the bob rises to the other extreme; the exchange happens twice per oscillation and the total energy stays constant [1].
+
+@sa 3
+(HL) The displacement of a particle is $x = 0.060\cos(8.0t)$, where $x$ is in metres and $t$ is in seconds. Calculate the displacement, the velocity and the acceleration of the particle at $t = 0.10$ s.
+= $x = 0.060\cos(0.80) = 0.0418$ m [1]. $v = -\omega x_0\sin(\omega t) = -8.0 \times 0.060 \times \sin(0.80) = -0.344$ m s⁻¹ [1]. $a = -\omega^2 x = -64 \times 0.0418 = -2.68$ m s⁻² [1]. Calculator in radians; accept magnitudes with the direction (towards negative $x$) stated.
+
+@sa 2
+(HL) A mass of 0.40 kg oscillates with SHM of amplitude 0.12 m and period 1.5 s. Calculate the total energy of the oscillation.
+= $\omega = 2\pi/1.5 = 4.19$ rad s⁻¹ [1]. $E_T = \tfrac12 m\omega^2x_0^2 = \tfrac12(0.40)(4.19)^2(0.12)^2 = 0.0505$ J [1].
+
+@sa 2
+(HL) An oscillator moves with SHM of amplitude 8.0 cm. Determine the magnitude of its displacement when its speed is half of its maximum speed.
+= $\omega\sqrt{x_0^2 - x^2} = \tfrac12\omega x_0$, so $x_0^2 - x^2 = \tfrac14 x_0^2$ [1]. $x = \tfrac{\sqrt3}{2}x_0 = 6.9$ cm [1].
+
+@sa 2
+(HL) Two oscillators have displacements $x_1 = x_0\sin(\omega t)$ and $x_2 = x_0\sin(\omega t + \tfrac{\pi}{3})$. The period of each is 0.90 s. Calculate the time between oscillator 2 reaching its maximum displacement and oscillator 1 reaching its maximum displacement.
+= A phase difference of $\pi/3$ is one-sixth of a cycle [1]. $\Delta t = T/6 = 0.90/6 = 0.15$ s, with oscillator 2 reaching the maximum first [1].
+
+@sa 2
+A student claims that doubling the mass hung on a spring will halve the frequency of its oscillations. Determine whether the claim is correct.
+= $f = \dfrac{1}{2\pi}\sqrt{\dfrac{k}{m}}$, so $f \propto 1/\sqrt{m}$ [1]. Doubling $m$ multiplies $f$ by $1/\sqrt2 = 0.71$: the frequency falls by about 29%, not 50%, so the claim is incorrect [1].
+
+@sa 3
+A cylindrical buoy of mass 2.0 kg and cross-sectional area 0.010 m² floats upright in water of density 1000 kg m⁻³. When it is pushed down a further distance $y$ from its equilibrium position, the upthrust on it increases by $\rho A g y$. Show that the buoy moves with SHM when released and calculate its period. Ignore resistive forces.
+= Resultant force $= -\rho A g y$ (upwards when the buoy is below equilibrium), so $a = -\dfrac{\rho A g}{m}y$ [1]. $\rho A g/m$ is constant, so the motion is SHM with $\omega^2 = \dfrac{1000 \times 0.010 \times 9.81}{2.0} = 49.1$ s⁻² [1]. $T = 2\pi/\omega = 2\pi/7.00 = 0.90$ s [1].
+
+@sa 3
+(HL) An oscillator has amplitude 4.0 cm and period 1.2 s. At $t = 0$ its displacement is +2.0 cm and it is moving in the positive direction. Its displacement is given by $x = x_0\sin(\omega t + \phi)$. Determine $\phi$ and the earliest time at which the displacement is +4.0 cm.
+= $\sin\phi = 2.0/4.0 = 0.5$ and $\cos\phi > 0$ because the velocity is positive, so $\phi = \pi/6$ (0.52 rad) [1]. Maximum displacement when $\omega t + \pi/6 = \pi/2$ [1]. $t = \dfrac{\pi/3}{2\pi/1.2} = 0.20$ s [1].
+
+@st 8 Mass–spring investigation
+A student investigates how the period $T$ of a mass–spring system depends on the mass $m$ hung from the spring. For each mass she measures the time $t$ for 10 oscillations.
+| $m$ / kg | 0.100 | 0.200 | 0.300 | 0.400 | 0.500 |
+|---|---|---|---|---|---|
+| $t$ / s (10 oscillations) | 4.45 | 6.03 | 7.27 | 8.32 | 9.27 |
+| $T^2$ / s² | 0.198 | 0.364 |  | 0.692 | 0.859 |
+(a) Explain why the student times 10 oscillations rather than a single oscillation. [2]
+(b) Calculate the missing value of $T^2$ for $m$ = 0.300 kg. [1]
+(c) Show that a graph of $T^2$ against $m$ is predicted to be a straight line, and state an expression for its gradient. [2]
+(d) The best-fit line has a gradient of 1.65 s² kg⁻¹. Determine the spring constant. [2]
+(e) The best-fit line meets the $T^2$ axis at 0.033 s² instead of passing through the origin. Suggest a reason for this. [1]
+= (a) The absolute uncertainty due to reaction time in starting and stopping the stopwatch is about the same for any timing [1]. Dividing the time for 10 oscillations by 10 makes the uncertainty in $T$ (and the percentage uncertainty) about ten times smaller [1].
+(b) $T = 0.727$ s, so $T^2 = 0.529$ s² [1].
+(c) $T = 2\pi\sqrt{m/k}$ gives $T^2 = \dfrac{4\pi^2}{k}m$ [1]. $T^2$ is proportional to $m$: a straight line through the origin with gradient $4\pi^2/k$ [1].
+(d) $k = \dfrac{4\pi^2}{\text{gradient}}$ [1] $= \dfrac{4\pi^2}{1.65} = 23.9$ N m⁻¹ [1]. ECF from (c).
+(e) The spring itself has mass and part of it oscillates with the load, so the oscillating mass is greater than $m$ (by about 0.02 kg) [1].
+
+@st 8 Testing the pendulum equation with a log graph
+To test the relationship between the period $T$ of a simple pendulum and its length $l$, a student records the following data.
+| $l$ / m | 0.200 | 0.400 | 0.800 | 1.200 | 1.600 |
+|---|---|---|---|---|---|
+| $T$ / s | 0.90 | 1.27 | 1.79 | 2.20 | 2.54 |
+She plots $\ln(T/\text{s})$ on the vertical axis against $\ln(l/\text{m})$ on the horizontal axis.
+(a) Show that the theory of the simple pendulum predicts a straight line with a gradient of 0.5. [2]
+(b) The best-fit line has a gradient of 0.499 and meets the vertical axis at 0.696. Determine the value of $g$ given by the intercept. [3]
+(c) Explain why the student keeps the amplitude of the swing small. [2]
+(d) State one advantage of plotting $\ln T$ against $\ln l$ rather than $T$ against $l$. [1]
+= (a) $T = 2\pi\sqrt{l/g}$, so $\ln T = \tfrac12\ln l + \ln\left(\dfrac{2\pi}{\sqrt g}\right)$ [1]. This has the form $y = mx + c$ with gradient $\tfrac12$ and a constant intercept [1].
+(b) $\ln\left(\dfrac{2\pi}{\sqrt g}\right) = 0.696$, so $\dfrac{2\pi}{\sqrt g} = e^{0.696} = 2.006$ [1]. $\sqrt g = 3.132$ [1]. $g = 9.81$ m s⁻² [1].
+(c) The equation is derived for small angles, for which $\sin\theta \approx \theta$ [1]. Only then is the restoring force proportional to the displacement, so that the motion is SHM with a period independent of amplitude [1].
+(d) The gradient gives the power $n$ in $T \propto l^n$ directly, so the form of the relationship is tested rather than assumed [1].
+
+@st 9 A vibrating sensor
+(HL) A sensor fixed to a vibrating machine moves with SHM. Its displacement $x$, in cm, at time $t$, in s, is given by $x = 2.5\sin\left(12t + \dfrac{\pi}{3}\right)$.
+(a) State the amplitude and the angular frequency of the motion. [1]
+(b) Calculate the period. [1]
+(c) Calculate the displacement at $t = 0$. [1]
+(d) Determine the velocity of the sensor at $t = 0$, including its direction. [2]
+(e) Calculate the earliest time after $t = 0$ at which the sensor passes through its equilibrium position. [2]
+(f) Calculate the acceleration of the sensor when its displacement is −1.5 cm. [2]
+= (a) Amplitude 2.5 cm and angular frequency 12 rad s⁻¹ (both needed) [1].
+(b) $T = 2\pi/12 = 0.52$ s [1].
+(c) $x = 2.5\sin(\pi/3) = 2.17$ cm [1].
+(d) $v = \omega x_0\cos(\omega t + \phi) = 12 \times 2.5 \times \cos(\pi/3)$ [1] $= 15$ cm s⁻¹ (0.15 m s⁻¹) in the positive direction, away from equilibrium [1].
+(e) The sensor is at equilibrium when $12t + \pi/3 = \pi$ [1]. $t = \dfrac{2\pi/3}{12} = 0.17$ s [1].
+(f) $a = -\omega^2 x = -144 \times (-0.015)$ [1] $= +2.2$ m s⁻², in the positive direction (towards equilibrium) [1].
+
+@st 8 Energy of an air-track glider
+(HL) A glider of mass 0.30 kg on a horizontal air track is attached between two springs. It oscillates with SHM of amplitude 6.0 cm and has a total energy of 24 mJ.
+(a) Show that the angular frequency is about 6.7 rad s⁻¹. [2]
+(b) Calculate the period. [1]
+(c) Calculate the maximum speed of the glider. [1]
+(d) Calculate the kinetic energy of the glider when its displacement is 3.0 cm. [2]
+(e) The air supply is reduced, so a small frictional force acts on the glider. Describe the effect on the total energy and on the amplitude over many oscillations. [2]
+= (a) $E_T = \tfrac12 m\omega^2x_0^2$, so $\omega^2 = \dfrac{2E_T}{mx_0^2} = \dfrac{2(0.024)}{0.30 \times 0.060^2}$ [1] $= 44.4$ s⁻², giving $\omega = 6.67$ rad s⁻¹ [1].
+(b) $T = 2\pi/6.67 = 0.94$ s [1].
+(c) $v_{max} = \omega x_0 = 6.67 \times 0.060 = 0.40$ m s⁻¹ [1].
+(d) $E_K = \tfrac12 m\omega^2(x_0^2 - x^2) = \tfrac12(0.30)(44.4)(0.060^2 - 0.030^2)$ [1] $= 0.018$ J (18 mJ) [1]. Accept $E_T - E_p = 24 - 6 = 18$ mJ.
+(e) The total energy decreases because work is done against friction, transferring energy to the surroundings as thermal energy [1]. The amplitude decreases gradually (since $E_T \propto x_0^2$) while the period stays approximately the same [1].
+
+@st 7 Car suspension
+A car body of mass 1.20 × 10³ kg rests on its suspension springs, which act together as a single spring. When four passengers of total mass 280 kg get in, the car body moves down by 2.5 cm.
+(a) Calculate the combined spring constant of the suspension. [2]
+(b) Calculate the period of vertical oscillation of the loaded car body. [2]
+(c) Explain why the vertical oscillations of the loaded car body are simple harmonic about its new equilibrium position, even though its weight acts on it. [2]
+(d) State and explain how the period would change if two of the passengers got out. [1]
+= (a) Extra force on the springs $= 280 \times 9.81 = 2.75 \times 10^3$ N [1]. $k = 2747/0.025 = 1.10 \times 10^5$ N m⁻¹ [1].
+(b) Oscillating mass $= 1480$ kg [1]. $T = 2\pi\sqrt{1480/1.10 \times 10^5} = 0.73$ s [1].
+(c) At the new equilibrium position the spring force balances the weight [1]. For a further displacement $x$ the spring force changes by $kx$ while the weight is unchanged, so the resultant force is $-kx$ and $a = -(k/m)x$ [1].
+(d) The mass decreases, so the period decreases, since $T \propto \sqrt{m}$ [1].
+
+@st 8 Two pendulums out of step
+(HL) Two identical simple pendulums, P and Q, each have a period of 1.60 s and an amplitude of 5.0 cm. At $t = 0$, P is released from rest at its maximum positive displacement, while Q passes through its equilibrium position moving in the positive direction.
+(a) Write expressions for the displacements $x_P$ and $x_Q$, in cm, in the form $x = x_0\sin(\omega t + \phi)$, with numerical values. [3]
+(b) State the phase difference between P and Q and identify which pendulum leads. [2]
+(c) Determine the speed of Q at the first instant when the displacement of P is +3.0 cm. [3]
+= (a) $\omega = 2\pi/1.60 = 3.93$ rad s⁻¹ [1]. $x_P = 5.0\sin(3.93t + \pi/2)$ [1]. $x_Q = 5.0\sin(3.93t)$ [1].
+(b) $\pi/2$ rad (a quarter of a cycle) [1]. P leads: it reaches its maximum displacement 0.40 s before Q does [1].
+(c) $x_P = 5.0\cos(\omega t) = 3.0$, so $\cos\omega t = 0.60$ and $\sin\omega t = 0.80$ [1]. $x_Q = 5.0 \times 0.80 = 4.0$ cm [1]. $v_Q = \omega\sqrt{x_0^2 - x_Q^2} = 3.93\sqrt{25 - 16} = 11.8$ cm s⁻¹ (0.12 m s⁻¹) [1]. Accept $v_Q = \omega x_0\cos\omega t = 3.93 \times 5.0 \times 0.60$.
+
+@st 9 Loudspeaker cone
+(HL) The cone of a loudspeaker vibrates with SHM at a frequency of 400 Hz and an amplitude of 0.25 mm. The vibrating part of the cone has a mass of 15 g.
+(a) Calculate the angular frequency. [1]
+(b) Calculate the maximum speed of the cone. [1]
+(c) Calculate the maximum acceleration of the cone and express it as a multiple of $g$. [2]
+(d) Determine the maximum resultant force on the cone. [1]
+(e) Calculate the total energy of the oscillation. [2]
+(f) Calculate the speed of the cone when its displacement is 0.15 mm. [2]
+= (a) $\omega = 2\pi \times 400 = 2.51 \times 10^3$ rad s⁻¹ [1].
+(b) $v_{max} = \omega x_0 = 2513 \times 0.25 \times 10^{-3} = 0.63$ m s⁻¹ [1].
+(c) $a_{max} = \omega^2 x_0 = 2513^2 \times 0.25 \times 10^{-3} = 1.58 \times 10^3$ m s⁻² [1]. This is about $161g$ [1].
+(d) $F = ma_{max} = 0.015 \times 1579 = 24$ N [1].
+(e) $E_T = \tfrac12 m\omega^2x_0^2 = \tfrac12(0.015)(0.628)^2$ [1] $= 2.96 \times 10^{-3}$ J [1].
+(f) $v = \omega\sqrt{x_0^2 - x^2} = 2513\sqrt{(0.25 \times 10^{-3})^2 - (0.15 \times 10^{-3})^2}$ [1] $= 2513 \times 0.20 \times 10^{-3} = 0.50$ m s⁻¹ [1].
+
+@st 7 Checking for SHM with a smartphone
+A smartphone is fixed to a trolley that oscillates on a horizontal track between two springs. The phone's accelerometer and a motion sensor give the following simultaneous values of displacement $x$ and acceleration $a$.
+| $x$ / cm | −4.0 | −2.0 | 0.0 | +2.0 | +4.0 |
+|---|---|---|---|---|---|
+| $a$ / m s⁻² | +1.57 | +0.80 | 0.00 | −0.78 | −1.59 |
+(a) Explain how the data support the hypothesis that the trolley moves with SHM. [2]
+(b) Determine the angular frequency and the period of the oscillation. [3]
+(c) The trolley is set oscillating with a smaller amplitude. Predict the new period, giving a reason. [1]
+(d) Suggest why the values of $a/x$ calculated from the data are not all exactly equal. [1]
+= (a) $a/x$ is approximately constant (about −39.5 s⁻²), so $a$ is proportional to $x$ [1]. $a$ always has the opposite sign to $x$, so the acceleration is directed towards equilibrium [1].
+(b) $\omega^2$ = mean of $|a/x|$ (or magnitude of the gradient of $a$ against $x$) $= 39.5$ s⁻² [1]. $\omega = 6.3$ rad s⁻¹ [1]. $T = 2\pi/\omega = 1.0$ s [1].
+(c) 1.0 s, because the period of SHM is independent of amplitude [1].
+(d) Any one: random uncertainty in the sensor readings; readings not taken at exactly the same instant; friction on the trolley [1].
+
+@st 9 Oscillating liquid in a U-tube
+A U-tube of uniform cross-sectional area $A$ contains liquid of density $\rho$. The total length of the liquid column, measured along the tube, is $L$ = 0.60 m. The liquid is displaced so that its level in one arm is a distance $x$ below the equilibrium level and its level in the other arm is $x$ above it. The liquid is then released.
+(a) Show that the resultant force on the liquid column has magnitude $2\rho A g x$. [2]
+(b) Hence show that the liquid moves with SHM with angular frequency $\omega = \sqrt{2g/L}$. [3]
+(c) Calculate the period of oscillation. [1]
+(d) In practice the oscillations die away after a few cycles. Identify the cause and state its effect on the amplitude. [2]
+(e) State one assumption made in this model. [1]
+= (a) The difference in height between the two surfaces is $2x$ [1]. The weight of this unbalanced column, $(\rho A \cdot 2x)g$, provides the restoring force, so $F = 2\rho A g x$ [1].
+(b) The mass of liquid moving is $\rho A L$ [1]. $a = -\dfrac{2\rho A g x}{\rho A L} = -\dfrac{2g}{L}x$ [1]. The acceleration is proportional to $x$ and opposite in direction, so the motion is SHM with $\omega^2 = 2g/L$ [1].
+(c) $T = 2\pi\sqrt{\dfrac{L}{2g}} = 2\pi\sqrt{\dfrac{0.60}{19.62}} = 1.10$ s [1].
+(d) Viscous (frictional) forces between the liquid and the walls of the tube [1]. Energy is dissipated, so the amplitude decreases with each oscillation [1].
+(e) Any one: no viscosity or friction; uniform cross-section; all the liquid moves with the same speed; surface tension negligible [1].
+
+@st 8 Seed-sorting tray
+(HL) In a seed-sorting machine, a horizontal mesh tray oscillates vertically with SHM at a frequency of 12 Hz. Seeds rest loosely on the mesh.
+(a) Explain why, if the amplitude is too large, the seeds lose contact with the mesh near the top of each oscillation. [2]
+(b) Determine the maximum amplitude for which the seeds remain in contact with the mesh throughout the oscillation. [2]
+(c) The amplitude is set to 2.5 mm. State the displacement above the equilibrium position at which the seeds first lose contact. [1]
+(d) Calculate the speed of the seeds at the instant they lose contact. [3]
+= (a) Above the equilibrium position the mesh accelerates downwards with magnitude $\omega^2 x$, which increases with $x$ [1]. The downward acceleration of a seed can be at most $g$ (the contact force cannot pull it down), so where $\omega^2 x > g$ the mesh moves away from the seed [1].
+(b) $\omega = 2\pi \times 12 = 75.4$ rad s⁻¹ [1]. $\omega^2 x_0 = g$, so $x_0 = 9.81/75.4^2 = 1.7 \times 10^{-3}$ m (1.73 mm) [1].
+(c) 1.7 mm above equilibrium, where $\omega^2 x = g$ [1].
+(d) $v = \omega\sqrt{x_0^2 - x^2}$ [1] $= 75.4\sqrt{(2.5 \times 10^{-3})^2 - (1.73 \times 10^{-3})^2}$ [1] $= 0.14$ m s⁻¹ [1]. ECF from (b) and (c).

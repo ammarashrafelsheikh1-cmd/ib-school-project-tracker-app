@@ -1,0 +1,226 @@
+title: Motivation and demotivation
+subject: IB Business Management SL · Original question bank
+note: Unit 2.4: motivation theories (Taylor, Maslow, Herzberg, Adams' equity theory, Pink's drive theory), financial rewards and non-financial rewards. All organisations, people and places are invented.
+intro: Taylor (scientific management): workers are motivated mainly by money; break work into simple, measured tasks and pay by output (piece rates).
+intro: Maslow: a hierarchy of needs: physiological, safety, love and belonging (social), esteem, self-actualisation; once a lower need is largely met, the next level motivates.
+intro: Herzberg: hygiene factors (pay, working conditions, supervision, company policy, job security) prevent dissatisfaction but do not motivate; motivators (achievement, recognition, responsibility, the work itself, advancement) create satisfaction.
+intro: Adams' equity theory: employees compare their inputs and rewards with those of others; perceived unfairness leads to lower effort or leaving. Pink's drive theory: for complex, creative work, intrinsic motivation from autonomy, mastery and purpose matters more than "carrot and stick" rewards.
+intro: Financial rewards: salary, wages (time and piece rates), commission, profit-related pay, performance-related pay (PRP), employee share ownership, fringe payments. Non-financial rewards: job enrichment, job rotation, job enlargement, empowerment, purpose and belonging, teamwork.
+
+@mc
+Which approach to motivation is most closely associated with Frederick Taylor?
+A. Paying workers by the number of units they produce
+B. Giving workers responsibility for planning their own tasks
+C. Rotating workers between jobs to reduce boredom
+D. Allowing workers to choose their own working hours
+= A | Taylor believed that workers are motivated mainly by money and should be paid according to output, so piece rates fit his scientific management approach. Giving responsibility for planning is job enrichment, rotating jobs is job rotation, and choosing working hours gives autonomy, which is closer to Pink's ideas.
+
+@mc
+Halberd Engineering offers all employees permanent contracts and a company pension scheme. Which level of Maslow's hierarchy do these mainly satisfy?
+A. Physiological needs
+B. Love and belonging needs
+C. Safety needs
+D. Esteem needs
+= C | Permanent contracts and pensions give job security and protection against future hardship, which are safety needs. Physiological needs are basics such as food and shelter met by a wage, belonging needs concern relationships and acceptance at work, and esteem needs concern status and recognition.
+
+@mc
+According to Herzberg, which of the following is a **hygiene factor**?
+A. Recognition for excellent work
+B. The quality of working conditions
+C. Opportunities for promotion
+D. Responsibility for a project
+= B | Working conditions are a hygiene factor: if poor they cause dissatisfaction, but improving them does not in itself motivate. Recognition, advancement (promotion) and responsibility are all motivators in Herzberg's theory.
+
+@mc
+Brannock Hotels installs air conditioning in its staff rooms and raises basic pay to match local rivals. According to Herzberg, what is the most likely result?
+A. Staff will be strongly motivated to work harder in future.
+B. Staff will seek more responsibility and promotion.
+C. Staff will become dissatisfied because pay is a motivator.
+D. Staff dissatisfaction will fall, but motivation may not rise.
+= D | Pay and working conditions are hygiene factors, so improving them removes causes of dissatisfaction without creating real motivation. Herzberg argued that motivation comes from motivators such as achievement and responsibility, and he classed pay as a hygiene factor, not a motivator.
+
+@mc
+Lina, a nurse at Westvale Clinic, learns that a newly hired nurse with less experience doing the same job is paid 10% more than her. According to Adams' equity theory, what is Lina most likely to do?
+A. Work harder to prove she deserves the higher salary
+B. Reduce her effort or look for a job elsewhere
+C. Ignore the difference because pay is a hygiene factor
+D. Ask for more responsibility to reach self-actualisation
+= B | Adams argued that employees compare their input–reward ratio with others'; feeling under-rewarded leads them to restore fairness by cutting effort, asking for more pay or leaving. Ignoring pay as a hygiene factor applies Herzberg, not Adams, and self-actualisation is a Maslow idea.
+
+@mc
+Quillon Software lets its programmers spend one day a week on projects of their own choice. Which element of Pink's drive theory does this mainly support?
+A. Autonomy
+B. Mastery
+C. Purpose
+D. Belonging
+= A | Choosing what to work on is self-direction, which Pink calls autonomy. Mastery is the urge to get better at something, purpose is working towards something bigger than oneself, and belonging is not one of Pink's three elements.
+
+@mc
+A supermarket shelf-filler at Dunmere Foods is now also asked to operate a till and to unload deliveries, at the same level of skill and responsibility. What is this an example of?
+A. Job enrichment
+B. Empowerment
+C. Job enlargement
+D. Delegation
+= C | Adding more tasks of a similar level (horizontal loading) is job enlargement. Job enrichment adds tasks with more responsibility or skill (vertical loading), empowerment gives staff authority to make decisions, and delegation passes a manager's authority down; none of these happens here.
+
+@mc
+At Corrigan Furniture, assembly teams now plan their own work schedules, order their own materials and carry out their own quality checks. What is this an example of?
+A. Job rotation
+B. Job enlargement
+C. Piece-rate pay
+D. Job enrichment
+= D | Giving workers responsibility for planning, ordering and checking quality adds more challenging, higher-level tasks, which is job enrichment. Job rotation moves workers between tasks, job enlargement adds tasks of the same level, and piece-rate pay is a financial reward.
+
+@mc
+What is the main reason a company might offer employee share ownership to its staff?
+A. It guarantees employees a fixed annual payment.
+B. It links employees' rewards to the success of the company.
+C. It reduces the number of shareholders in the company.
+D. It replaces the need to pay a basic salary.
+= B | Owning shares gives employees a stake in the company, so they gain from higher profits and share prices and are encouraged to work towards the company's success. Dividends and share prices are not guaranteed, share schemes increase rather than reduce the number of shareholders, and they are an addition to pay, not a substitute for salary.
+
+@mc
+Which of the following is a fringe payment (fringe benefit)?
+A. Private health insurance paid for by the employer
+B. A 3% commission on each sale an employee makes
+C. A bonus linked to an employee's appraisal rating
+D. A share of company profits paid to every employee
+= A | Fringe payments are benefits in addition to pay, such as health insurance, company cars or staff discounts. Commission, appraisal-linked bonuses (performance-related pay) and profit-sharing are other forms of financial reward linked to sales, performance or profits.
+
+@mc
+Tomas, a warehouse worker, is paid \$18 an hour for a 38-hour week. Overtime is paid at time and a half. Last week he worked 42 hours. What was his gross pay for the week?
+A. \$684
+B. \$756
+C. \$792
+D. \$828
+= C | Basic pay = 38 × \$18 = \$684; overtime = 4 × \$18 × 1.5 = \$108; total = \$792. \$684 ignores the overtime, \$756 pays the overtime at the normal rate (4 × \$18 = \$72), and \$828 pays it at double time (4 × \$36 = \$144).
+
+@sa 2
+Define *job enrichment*.
+= Markscheme: Redesigning a job to give the employee more challenging tasks with greater responsibility or decision-making authority [1] (vertical loading), so that the work itself becomes more satisfying and motivating [1].
+
+@sa 2
+Distinguish between Herzberg's hygiene factors and motivators.
+= Markscheme: Hygiene factors (e.g. pay, working conditions, supervision) prevent dissatisfaction if adequate but do not motivate [1]; motivators (e.g. achievement, recognition, responsibility) are linked to the job itself and create satisfaction and motivation [1].
+
+@sa 2
+Outline Taylor's view of what motivates workers.
+= Markscheme: Taylor believed workers are motivated mainly by money/financial reward [1], so tasks should be simplified and measured and workers paid according to output (piece rates) to maximise productivity [1].
+
+@sa 2
+A garment worker at Ostrava Textiles is paid a piece rate of \$0.85 for each item that passes inspection. Last week she made 440 items, of which 20 failed inspection. Calculate her pay for the week.
+= Markscheme: Items paid = 440 − 20 = 420 [1]; pay = 420 × \$0.85 = \$357 [1]. Award [1] for \$374 (failed items included).
+
+@sa 2
+Mira, a car salesperson, is paid a basic salary of \$1 500 a month plus commission of 4% on the value of the cars she sells. In March she sold cars worth \$62 000. Calculate her total pay for March.
+= Markscheme: Commission = 4% × \$62 000 = \$2 480 [1]; total pay = \$1 500 + \$2 480 = \$3 980 [1].
+
+@sa 4
+Explain **two** disadvantages of introducing performance-related pay for teachers.
+= Markscheme: Award [1] for each disadvantage and [1] for development, up to [4]. For example:
+- Performance is hard to measure fairly [1]: exam results depend on students' ability and background, so teachers may be rewarded or penalised for factors outside their control [1].
+- Damages teamwork [1]: teachers may compete rather than share resources and ideas [1].
+- Encourages narrow focus [1]: teachers may "teach to the test" and neglect activities that are not measured [1].
+- May demotivate (Adams) if teachers see awards as unfair [1].
+
+@sa 4
+Explain **two** limitations of Maslow's hierarchy of needs as a guide for managers.
+= Markscheme: Award [1] for each limitation and [1] for development, up to [4]. For example:
+- Needs are not always met in order [1]: some people value esteem or creativity even when lower needs are not fully satisfied (e.g. artists on low pay) [1].
+- Hard to measure which level an employee has reached [1], so managers cannot easily choose the right reward [1].
+- Cultural differences [1]: the order and importance of needs (e.g. belonging vs esteem) may differ between societies [1].
+
+@sa 4
+Gigloop, an app-based delivery firm, pays its riders a fee per delivery. Riders recently discovered that new riders receive a higher fee per delivery than riders who joined two years ago. Explain, using Adams' equity theory, how this may affect the longer-serving riders.
+= Markscheme: Adams: employees compare their inputs and outcomes with those of others [1]. Longer-serving riders contribute the same or more (experience, loyalty) but receive a lower fee, so they perceive inequity [1]. To restore fairness they may reduce effort (fewer deliveries, lower service quality) [1], demand equal fees or leave for a rival app, raising Gigloop's rider turnover [1].
+
+@sa 2
+Outline what is meant by *empowerment*.
+= Markscheme: Giving employees the authority and resources to make decisions about their own work [1] without having to refer to a manager, e.g. allowing hotel receptionists to offer refunds up to a limit [1].
+
+@sa 4
+Explain **two** ways in which teamwork can motivate employees.
+= Markscheme: Award [1] for each way and [1] for development, up to [4]. For example:
+- Meets social/belonging needs [1] (Maslow): working with colleagues gives a sense of acceptance and friendship [1].
+- Shared goals and responsibility [1]: team members encourage each other and take pride in team achievements (Herzberg's achievement and recognition) [1].
+- Opportunities to learn new skills from colleagues (Pink's mastery) [1], increasing interest in the work [1].
+
+@sa 2
+Valmont Paints shares 10% of its annual profit equally among its 160 employees. Last year profit was \$2.4 million. Calculate the profit-related payment each employee received.
+= Markscheme: Profit pool = 10% × \$2 400 000 = \$240 000 [1]; payment per employee = \$240 000 ÷ 160 = \$1 500 [1].
+
+@st 18 Kelso Call Centre
+Kelso Call Centre (KCC) handles customer enquiries for energy companies. Its 220 advisers are paid \$14 an hour. Calls are scripted, and advisers are monitored on the number of calls handled per hour. Desks are crowded, and breaks are strictly timed. Labour turnover reached 46% last year, and absence is high.
+An exit survey of advisers who left gave these main reasons:
+| Main reason for leaving | % of leavers |
+|---|---|
+| Boring, repetitive work | 34% |
+| No say in how to handle calls | 24% |
+| Pay below other local employers | 22% |
+| Poor working environment | 20% |
+The operations manager wants to introduce a bonus of \$0.40 for each call handled above 12 calls an hour. The HR manager prefers job enrichment: experienced advisers would be allowed to solve customers' problems without following scripts, and teams would set their own targets.
+(a) Define *labour turnover*. [2]
+(b) Using Herzberg's theory, explain why improving pay and the working environment might not be enough to motivate KCC's advisers. [4]
+(c) Explain **one** risk of the operations manager's bonus scheme. [2]
+(d) Evaluate the two proposals for improving motivation at KCC. [10]
+= (a) The proportion of a workforce that leaves an organisation during a period [1], usually expressed as the number of leavers divided by the average number of staff × 100 [1].
+(b) Pay and working environment are hygiene factors [1]; improving them would reduce dissatisfaction (42% of leavers cited these reasons) [1], but would not motivate [1], because 58% left for reasons connected with the work itself: boring tasks and no say, which relate to motivators such as responsibility and the work itself [1].
+(c) Advisers may rush calls to earn the bonus [1], reducing the quality of customer service and causing repeat calls or complaints for KCC's energy-company clients [1].
+(d) Bonus scheme:
+- For: simple, links pay to output (Taylor), addresses the 22% citing low pay; quick to introduce.
+- Against: pay is a hygiene factor; does not address boring work; risk to quality; may increase stress and absence; cost.
+Job enrichment:
+- For: addresses the main reasons for leaving (34% boring work, 24% no say); motivators (responsibility, the work itself); autonomy (Pink); may reduce turnover and recruitment and training costs; better customer service.
+- Against: needs training and trust; risk of inconsistent advice or errors without scripts; KCC's clients may require scripts; not suitable for new advisers; pay still below local rivals.
+Conclusion: a justified judgement, e.g. job enrichment for experienced advisers combined with raising pay to the local rate, rather than a per-call bonus.
+Level guide: [1–2] limited; [3–4] some analysis, one-sided; [5–6] analysis of both proposals with some use of the data; [7–8] balanced, well-applied analysis with a conclusion; [9–10] balanced, insightful evaluation using the data and theory, with a substantiated judgement.
+
+@st 12 Gaskell Fabrics
+Gaskell Fabrics (GF) makes cushion covers. Its machinists are paid a piece rate of \$0.90 for each cover. A typical machinist makes 380 covers in a 40-hour week. Recently, retailers have complained about loose stitching, and GF's rejection rate has risen from 2% to 7% of output. The production manager proposes paying machinists a time rate of \$9.00 an hour instead, with a quality bonus of \$30 a week for any machinist whose rejection rate stays below 2%.
+(a) Calculate the weekly pay of a typical machinist under (i) the current piece rate and (ii) the proposed time rate, without the bonus. [3]
+(b) Explain **one** reason why piece rates may have caused the quality problem. [2]
+(c) Discuss the proposal to replace piece rates with a time rate and quality bonus. [7]
+= (a) (i) 380 × \$0.90 = \$342 [1]. (ii) 40 × \$9.00 = \$360 [1]; the time rate pays \$18 more a week for typical output [1].
+(b) Piece rates reward quantity, not quality [1], so machinists work as fast as possible to raise their pay and take less care with stitching, increasing rejections [1].
+(c) For the proposal:
+- Removes the incentive to rush; quality bonus rewards accuracy; fewer rejections and complaints, protecting GF's reputation with retailers.
+- More predictable pay (safety needs) for machinists, who would earn at least \$18 more a week.
+Against:
+- Higher labour cost per cover at current output; output may fall because effort is no longer linked to pay; need for more supervision (Taylor).
+- Fast, accurate machinists may lose out and feel inequity (Adams).
+- Causes of quality problems may be other factors (machines, materials, training).
+Conclusion: justified, e.g. a combination such as a piece rate paid only on covers that pass inspection.
+Level guide: [1–2] limited; [3–4] some analysis, one-sided; [5–6] balanced analysis with application; [7] balanced, well-applied analysis with a substantiated conclusion.
+
+@st 16 Ardent Children's Hospital
+Ardent Children's Hospital is a non-profit hospital in the city of Pell. Its nurses are paid in line with national pay scales, and the hospital cannot afford large pay rises. A staff survey found that nurses value their work with children highly but feel that their skills are not developed, that they have little say in how their wards are run and that senior managers rarely acknowledge good work. Twelve nurses left last year to work at a private clinic that pays 8% more.
+The chief nurse has two proposals within the same budget:
+- Proposal 1: a one-off payment of \$1 200 to every nurse who stays for the next 12 months.
+- Proposal 2: funded specialist training courses, ward teams that decide their own shift patterns and an annual staff awards evening.
+(a) Outline **one** financial and **one** non-financial reward mentioned in the case. [4]
+(b) Explain how Pink's drive theory supports Proposal 2. [4]
+(c) Recommend which proposal the hospital should choose. [8]
+= (a) Financial: the one-off retention payment of \$1 200 [1], a cash reward given to nurses who stay for 12 months [1]. Non-financial: specialist training, ward team decision-making or staff awards [1], with a valid outline, e.g. teams deciding their own shift patterns gives nurses more control over their work [1].
+(b) Pink: for complex work, intrinsic motivation from autonomy, mastery and purpose is more effective than extra money [1]. Ward teams deciding shift patterns gives autonomy [1]; specialist training develops mastery [1]; nurses already value working with children, so the hospital can reinforce purpose, e.g. by recognising their work at the awards evening [1].
+(c) Proposal 1:
+- For: directly addresses the pay gap with the private clinic; may retain nurses for 12 months.
+- Against: one-off, so the effect disappears afterwards; pay is a hygiene factor; does not deal with skills, say or recognition, the main survey complaints.
+Proposal 2:
+- For: matches survey findings; motivators (recognition, responsibility, growth); Pink's autonomy, mastery and purpose; longer-lasting effect; better skills improve patient care.
+- Against: does not close the 8% pay gap; trained nurses may become more attractive to the private clinic; shift self-scheduling may be difficult to coordinate.
+Conclusion: a justified recommendation, likely Proposal 2 given the survey evidence, possibly with a smaller retention payment.
+Level guide: [1–2] limited; [3–4] some analysis, mainly one-sided; [5–6] balanced analysis using the case; [7–8] balanced, well-applied analysis with a substantiated recommendation.
+
+@st 10 Veyra Technologies
+Veyra Technologies, a public limited company that makes medical sensors, plans an employee share ownership scheme. Every employee with more than one year's service would receive shares worth \$2 000 each year, which they must keep for three years. The finance director says the scheme will cost about \$1.1 million a year. Some employees say they would rather have a pay rise, and the trade union points out that the share price fell by 30% last year.
+(a) Define *employee share ownership*. [2]
+(b) Explain **two** benefits of the scheme for Veyra Technologies. [4]
+(c) Explain **two** reasons why employees might prefer a pay rise. [4]
+= (a) A scheme in which employees are given or allowed to buy shares in the company they work for [1], so that they become part-owners and share in its success through dividends and share price rises [1].
+(b) Award [1] for each benefit and [1] for development, up to [4]. For example:
+- Aligns employees' interests with the company's [1]: staff benefit from higher profits and share prices, so may work harder and reduce waste [1].
+- Improves retention [1]: shares must be kept for three years, so employees have a reason to stay, reducing labour turnover [1].
+(c) Award [1] for each reason and [1] for development, up to [4]. For example:
+- Risk [1]: the value of shares can fall, as the 30% fall last year shows, while a pay rise is guaranteed [1].
+- Delay and lack of cash [1]: shares must be held for three years, whereas a pay rise helps with living costs now [1].
+- Little link between one employee's effort and the share price in a large company [1].

@@ -1,0 +1,373 @@
+title: Tone, voice and register
+subject: IB English A: Language and Literature HL · Paper 1 and Paper 2 skills
+note: All extracts are original. Tone is the writer's attitude; mood is the atmosphere the reader feels. Always support a tone word with a quotation and say how the language creates it.
+intro: Use precise tone words (sardonic, elegiac, conciliatory, indignant), never vague ones (sad, negative, weird).
+intro: Track tone shifts: look for pivots such as "But", "And yet", a change in sentence length, or a move from humour to seriousness.
+intro: Register is the variety of language chosen for a context: formality, vocabulary (technical, colloquial, slang), and spoken or written mode.
+intro: Voice includes who speaks (narrator, persona, speaker) and how reliable, close or distant that voice is.
+
+@mc
+An office worker posts online: "Oh, wonderful. Another 'urgent' meeting that could have been an email." Which word best describes the tone?
+A. Ominous
+B. Wistful
+C. Reverent
+D. Sardonic
+= D | The writer mocks the meeting with bitter humour: the sarcastic "Oh, wonderful" and the scare quotes around "urgent" show contempt. "Sardonic" captures this grimly mocking attitude.
+
+@mc
+"I still remember the smell of my grandmother's kitchen, the radio murmuring, the window fogged with steam. I would give a great deal to stand there once more." Which word best describes the tone?
+A. Indignant
+B. Clinical
+C. Flippant
+D. Nostalgic
+= D | Fond sensory memories combined with longing ("I would give a great deal") create a nostalgic, wistful tone: affection for a lost past.
+
+@mc
+"It is an outrage that in one of the richest cities on earth, children sleep in doorways." Which word best describes the tone?
+A. Indignant
+B. Whimsical
+C. Conciliatory
+D. Detached
+= A | "Outrage" and the juxtaposition of wealth with homeless children express anger at injustice, which is an indignant tone.
+
+@mc
+"She taught three generations to read, and asked for nothing but their attention. The town is quieter without her." Which word best describes the tone?
+A. Elegiac
+B. Sardonic
+C. Alarmist
+D. Flippant
+= A | The extract mourns a person while celebrating her life. "The town is quieter without her" understates the loss with dignity, which is characteristic of an elegiac tone.
+
+@mc
+A laboratory report states: "The subject was observed to exhibit an elevated heart rate following exposure to the stimulus." How is the tone best described?
+A. Emotive and urgent
+B. Nostalgic and warm
+C. Sardonic and mocking
+D. Clinical and detached
+= D | Passive voice, technical vocabulary and the impersonal "subject" remove any emotion or personal involvement, producing a clinical, detached tone suited to scientific writing.
+
+@mc
+A tech help column begins: "I am, as my children remind me daily, the least technical person alive, so if I can set up this router, so can you." Which tone does the writer adopt?
+A. Condescending
+B. Ominous
+C. Self-deprecating
+D. Elegiac
+= C | The writer makes fun of their own weakness to reassure the reader. This self-deprecating humour builds rapport and lowers the reader's anxiety about technology.
+
+@mc
+A university statement reads: "We recognise that many of you are frustrated, and you have every right to be. We would like to work with you to find a solution." Which word best describes the tone?
+A. Conciliatory
+B. Scornful
+C. Celebratory
+D. Defiant
+= A | The statement acknowledges the audience's feelings and offers cooperation, which is a conciliatory tone aimed at calming conflict.
+
+@mc
+A short story opens: "The lights in the house across the road had not come on for three days." Which tone or atmosphere does this create?
+A. Ominous
+B. Celebratory
+C. Whimsical
+D. Didactic
+= A | The quiet, factual statement suggests something is wrong without saying what. The unexplained absence creates an ominous, foreboding atmosphere.
+
+@mc
+A school cyber-safety leaflet says: "Always back up your files. Never share your password. Remember: convenience is the enemy of security." Which word best describes the tone?
+A. Nostalgic
+B. Didactic
+C. Whimsical
+D. Elegiac
+= B | Imperatives, absolute adverbs ("always", "never") and a maxim-like final sentence show the writer instructing the reader, which is a didactic tone.
+
+@mc
+"Whatever we do, the glaciers will melt. The meetings, the pledges, the hashtags: none of it will matter." Which word best describes the tone?
+A. Defiant
+B. Optimistic
+C. Defeatist
+D. Reverent
+= C | Absolute claims ("whatever we do", "none of it will matter") and the dismissive list of efforts express hopelessness, which is a defeatist tone.
+
+@mc
+"My first attempt at sourdough could have been used to build a wall. My second was worse. But somewhere in the third loaf, kneading at two in the morning after my father's funeral, I stopped making bread and started making sense of things." Which statement best describes the tone of this extract?
+A. It remains humorous throughout.
+B. It is consistently mournful from the first sentence.
+C. It shifts at "But" from comic self-deprecation to quiet, poignant reflection.
+D. It shifts from anger to celebration.
+= C | The hyperbole about the bread is comic and self-mocking. "But" pivots to grief ("after my father's funeral") and insight ("making sense of things"). Naming the pivot and both tones earns credit.
+
+@mc
+Which statement correctly distinguishes tone from mood?
+A. Tone is the writer's attitude towards the subject or audience; mood is the atmosphere or feeling created for the reader.
+B. Tone and mood are identical terms.
+C. Mood is the writer's attitude; tone is the setting of the text.
+D. Tone refers only to speech, and mood only to written texts.
+= A | Tone belongs to the writer or speaker (for example sardonic, earnest); mood is the emotional atmosphere the reader experiences (for example tense, eerie). A writer can create a tense mood while keeping a detached tone.
+
+@mc
+Which feature is most typical of a formal written register?
+A. Frequent contractions such as "won't" and "it's"
+B. Slang and emojis
+C. Direct, chatty questions to the reader such as "Right?"
+D. Complex subordinate clauses and specialised vocabulary
+= D | Formal written register tends to use complete, often complex sentences, precise or technical vocabulary and an impersonal stance. Contractions, slang and chatty questions belong to informal registers.
+
+@mc
+A manager emails: "Let's circle back offline and leverage our synergies going forward." Which term best describes this language?
+A. Dialect
+B. Archaism
+C. Corporate jargon
+D. Onomatopoeia
+= C | Specialised buzzwords from a professional group ("circle back", "leverage", "synergies") are jargon. To outsiders it can sound vague or empty, which writers often satirise.
+
+@mc
+In a novel, a character from a fishing village says: "We was out past the point afore the sun come up." What is the main function of this non-standard dialect?
+A. To show that the author's grammar is incorrect
+B. To establish the character's regional and social identity and make the voice feel authentic
+C. To make the text more formal
+D. To confuse the reader deliberately
+= B | Dialect features ("We was", "afore", "come" as past tense) root the character in a place and community. They also give the voice authenticity, and can raise questions about how language relates to class and identity.
+
+@mc
+A memoir narrator moves between English and Arabic phrases when describing conversations with family. This practice is called
+A. malapropism.
+B. code-switching.
+C. neologism.
+D. euphemism.
+= B | Alternating between languages or varieties is code-switching. In literature it often signals belonging, intimacy or a dual identity.
+
+@mc
+A poet who has never worked at sea writes a poem in the voice of a lighthouse keeper. The voice adopted is best called a
+A. chorus.
+B. persona.
+C. implied reader.
+D. omniscient narrator.
+= B | A persona is a voice or character the writer adopts, distinct from the writer. Analysing "the speaker" rather than "the poet" avoids confusing the two.
+
+@mc
+A short story begins: "I am the most reasonable man in this building, which is why I had to cut the cables." What kind of narrator is this?
+A. An omniscient narrator
+B. An objective narrator
+C. A second-person narrator
+D. An unreliable narrator
+= D | The narrator's self-description clashes with his alarming action, so readers learn not to trust his judgement. This gap creates irony and invites readers to read against the narrator.
+
+@mc
+"Maria believed the letter would make everything right; her brother, two streets away, had already decided to burn it unread." Which narrative perspective is used?
+A. First person
+B. Third-person limited
+C. Second person
+D. Third-person omniscient
+= D | The narrator knows the thoughts and actions of several characters in different places, which is omniscient. This creates dramatic irony, because the reader knows Maria's hope is doomed.
+
+@mc
+"He checked his phone again. Still nothing. Of course she hadn't replied. Why would she, after what he'd said?" The last three sentences are an example of
+A. free indirect discourse.
+B. direct speech.
+C. omniscient intrusion.
+D. epistolary form.
+= A | The narration stays in the third person ("he") but takes on the character's own thoughts and idiom ("Of course she hadn't replied"), without quotation marks. This blending is free indirect discourse, and it brings readers close to his anxiety.
+
+@mc
+A story begins: "You wake at six. You tell yourself today will be different. You know it won't." Which narrative technique is this?
+A. Second-person narration
+B. First-person narration
+C. Epistolary form
+D. Omniscient narration
+= A | The protagonist is "you" throughout, which places readers in the character's position. The effect is unsettling and immersive, and it suggests a routine readers might share.
+
+@mc
+In register analysis, "tenor" refers to
+A. the subject matter of a text.
+B. the relationship between the participants, such as their status, distance and familiarity.
+C. whether a text is spoken or written.
+D. the font and layout of a text.
+= B | Field is the subject, tenor the relationship between participants, and mode the channel (spoken or written). Tenor explains why we write differently to a head teacher and to a friend.
+
+@mc
+A social media post for a sports brand reads: "Lowkey the comfiest trainers we've ever dropped, no cap." What does the register suggest about the target audience?
+A. Retired professionals
+B. Teenagers and young adults who use current online slang
+C. Academic researchers
+D. Legal professionals
+= B | Slang such as "lowkey", "dropped" and "no cap" belongs to young people's online speech. The brand mirrors the audience's language to appear authentic and in touch.
+
+@mc
+A head of state who usually speaks formally posts online: "Big day tomorrow! Wish me luck, folks." Why might a politician choose this register?
+A. To sound more distant and authoritative
+B. To provide technical policy detail
+C. To appear relatable and approachable to ordinary voters
+D. To meet the conventions of a legal document
+= C | The informal register (exclamation, "folks", casual request) narrows the distance between leader and public. Such a shift is often a deliberate image-management strategy, and worth evaluating critically.
+
+@mc
+"Every new minister promises to fix the trains. The trains, unimpressed, continue to be late." Which word best describes the tone?
+A. Reverent
+B. Earnest
+C. Alarmist
+D. Cynical
+= D | The writer implies that promises are always broken; personifying the trains as "unimpressed" adds dry humour. The attitude of distrust towards those in power is cynical.
+
+@mc
+"The cathedral did not ask for silence; it simply received it, as the sea receives rain." Which word best describes the tone?
+A. Sardonic
+B. Flippant
+C. Reverent
+D. Indignant
+= C | The calm, measured syntax and the gentle simile convey awe and respect for the building, which is a reverent tone.
+
+@mc
+"Unless action is taken within months, our coastline as we know it will vanish, and with it, everything we hold dear." Which word best describes the tone?
+A. Whimsical
+B. Nostalgic
+C. Detached
+D. Alarmist
+= D | The tight deadline, the absolute verb "vanish" and the sweeping "everything we hold dear" heighten fear. That makes the tone alarmist, though it may be deliberately so for persuasive effect.
+
+@mc
+"The cat, who considered himself the landlord, inspected the new sofa and found it adequate." Which word best describes the tone?
+A. Menacing
+B. Elegiac
+C. Whimsical
+D. Didactic
+= C | Playful anthropomorphism (the cat as a fussy landlord) and gentle understatement ("found it adequate") create a light, whimsical tone.
+
+@mc
+A student writes: "The tone of the review is negative." Which revision would gain the most credit in a Paper 1 response?
+A. "The tone of the review is bad."
+B. "The tone of the review is very negative."
+C. "The review adopts a sardonic tone, mocking the restaurant's pretensions through exaggerated praise."
+D. "The tone is negative and weird."
+= C | A precise tone word, a sense of how the tone is created (exaggerated praise) and what it targets (pretension) together show understanding and analysis. Intensifiers such as "very" add nothing.
+
+@mc
+"Fifty years, three floods and one very stubborn landlord later, the corner bookshop is still open, and tonight the whole street is invited to the party." Which word best describes the tone?
+A. Ominous
+B. Celebratory
+C. Elegiac
+D. Scornful
+= B | The extract celebrates survival against the odds. The humorous list of obstacles and the inclusive invitation create a warm, celebratory tone.
+
+@mc
+"The council's so-called 'consultation' consisted of one poster, taped to a lamppost, in the rain." Which word best describes the tone?
+A. Reverent
+B. Scornful
+C. Conciliatory
+D. Wistful
+= B | "So-called" and the scare quotes dismiss the process. The deflating list of details (one poster, a lamppost, the rain) exposes how inadequate it was, so the tone is scornful.
+
+@sa 2
+"Nobody asked the bees. They were simply expected to keep working, as they always had, while we sprayed the fields and called it progress." Identify the tone and support your answer with one reference.
+= Tone: critical, accusatory or bitter (accept ironic or indignant) [1].
+Reference with brief explanation, e.g. "called it progress" ironically questions whether destroying pollinators is progress; or "simply expected" implies human arrogance [1].
+
+@sa 3
+Explain how the diction creates a nostalgic tone in this extract: "Saturday mornings meant cartoons, cereal eaten too fast, and my father whistling off-key in the garage. The house smelled of sawdust and toast."
+= Award up to [3]:
+- Habitual phrasing ("Saturday mornings meant...") presents the memory as a cherished, repeated ritual [1].
+- Affectionate, specific details (cereal "eaten too fast", whistling "off-key") show fondness for imperfection, which is typical of warm nostalgia [1].
+- Sensory imagery ("sawdust and toast") anchors the memory physically and evokes comfort and a vanished childhood [1].
+
+@sa 2
+Using an original example, explain the difference between tone and mood.
+= Tone is the writer's attitude; mood is the atmosphere experienced by the reader [1]. Valid example showing the difference, e.g. a crime report written in a calm, factual tone ("The body was found at 6 a.m.") can still create a disturbing mood for the reader [1].
+
+@sa 3
+"For years I mocked people who talked to their houseplants. Then I moved to a new city where I knew no one, and the fern on the windowsill became the only living thing that heard my voice all week." Describe the tone shift and explain how it is signalled.
+= The tone shifts from light, self-mocking humour ("I mocked people who talked to their houseplants") [1] to loneliness and poignancy [1]. It is signalled by "Then" and the move to a longer, heavier sentence ending on the isolating detail "the only living thing that heard my voice all week" [1].
+
+@sa 2
+A children's museum sign reads: "Can you spot the dinosaur's footprints? Follow them to find out what it ate for lunch!" Explain how the register suits the audience.
+= Simple vocabulary, a direct question and an exclamation create an informal, playful register suitable for young children [1]. The interactive instruction ("Follow them") and the humanised detail ("what it ate for lunch") turn learning into a game, which matches the purpose of engaging children [1].
+
+@sa 2
+Rewrite this sentence from a student's Paper 1 essay in an appropriate academic register: "Basically the writer is trying to get people to feel bad about stuff like plastic."
+= Award [2] for a precise, formal revision with no vague words, e.g. "The writer seeks to provoke guilt in readers about their dependence on single-use plastics." Award [1] if the register is improved but vagueness remains (for example "things" or "stuff").
+
+@sa 2
+Explain how free indirect discourse can create intimacy between the reader and a character.
+= It blends the narrator's third-person voice with the character's own thoughts and idiom, so readers hear the character's mind directly without quotation marks [1]. This closeness invites empathy, while the narrator can still keep some ironic distance, so the reader both shares and judges the character's perspective [1].
+
+@sa 3
+A narrator says: "I never gossip. I only mentioned to Mrs Hart, and to the postman, and to my sister, that the new neighbours argue rather loudly." Explain how the narrator's unreliability creates humour and meaning.
+= Award up to [3]:
+- The narrator's claim ("I never gossip") is immediately contradicted by her actions [1].
+- Polysyndeton ("and to... and to...") lengthens the list of people told, which makes the contradiction comic [1].
+- The gap between self-image and behaviour produces irony: readers judge the narrator, and the text may comment on self-deception or small-community surveillance [1].
+
+@sa 2
+Why might a writer of a newspaper opinion column adopt a conversational register rather than a formal one?
+= A conversational register (contractions, direct address, rhetorical questions) builds rapport and makes the writer sound like a trusted peer rather than a distant authority [1]. This can make the argument feel like common sense and more persuasive to a general audience [1].
+
+@sa 2
+A poem is spoken in the voice of a statue in a city square that watches protests over a century. Explain one effect of using this persona.
+= The statue's fixed, long-lived perspective lets the poem view many historical events side by side, showing patterns of repetition or change [1]. Its stillness and silence can make it an ironic witness: it sees everything but cannot act, which may comment on public indifference [1].
+
+@sa 2
+Identify two features of spoken register in this transcribed interview: "Well, I mean, it was, like, the hardest thing I've ever done, you know? But yeah, we got there."
+= Any two, [1] each: discourse markers or fillers ("well", "I mean", "like"); tag question or seeking agreement ("you know?"); informal affirmation ("yeah"); false starts or repetition ("it was, like,"); a loose, additive sentence structure.
+
+@sa 3
+Analyse how this extract creates an ambivalent tone: "The new shopping centre is magnificent: glass ceilings, marble floors, a fountain that sings on the hour. Where the market used to be, there is now a car park. It is very clean."
+= Award up to [3]:
+- The opening is admiring ("magnificent"; the list of luxurious features) [1].
+- The second sentence quietly notes what was lost (the market), which introduces regret without stating it [1].
+- The flat final sentence, "It is very clean", sounds like praise but implies sterility and loss of character. The understatement leaves readers torn between admiration and sadness, which creates ambivalence [1].
+
+@sa 2
+A student writes: "The tone of the poem is sad." Explain why this is weak and suggest a stronger description, with a reason.
+= "Sad" is vague and does not show how the tone is created or how it changes [1]. A stronger answer uses a precise word and links it to evidence, e.g. "The poem's elegiac tone, created through the slow, end-stopped lines and images of emptied rooms, mourns the speaker's mother while also honouring her" [1].
+
+@sa 2
+Explain one limitation and one advantage of first-person narration for a reader.
+= Limitation: readers only see what the narrator knows or chooses to share, so information may be partial, biased or unreliable [1]. Advantage: direct access to the narrator's thoughts and feelings creates intimacy and empathy, and can make the story feel like a personal confession [1].
+
+@st 8 Blog post: a tone shift
+Read the following extract from a personal blog.
+"Let me set the scene: one tent, two adults who had never camped, and a weather forecast we had decided to ignore. By midnight our 'waterproof' sleeping bags were paddling pools. We laughed until we cried. Then, around three a.m., the laughing stopped. The river we had camped beside had risen to within a metre of the tent, and in the beam of my torch the water looked black and very fast."
+(a) Identify the tone of the first three sentences, with one reference. [2]
+(b) Identify the sentence where the tone shifts and describe the new tone. [2]
+(c) Explain how language and sentence structure create the new tone. [4]
+= (a) Comic, self-deprecating or light-hearted [1]; reference, e.g. the hyperbolic "paddling pools" or the scare quotes around "waterproof" [1].
+(b) "Then, around three a.m., the laughing stopped." [1]. The new tone is tense, fearful or ominous [1].
+(c) Any four, [1] each:
+- The short sentence "the laughing stopped" is blunt, signalling an abrupt change.
+- The precise time ("three a.m.") and distance ("within a metre") replace jokes with sober facts.
+- The colour and speed imagery ("black and very fast") makes the water menacing.
+- The torch beam narrows the visual field, so the reader shares the limited, frightened view.
+- The understated "very fast" is more chilling than exaggeration would be.
+
+@st 8 Same message, two audiences
+A library is closing for refurbishment. Read the two notices.
+Notice 1 (email to staff): "Please be advised that the main branch will be closed from 3 to 28 March for scheduled refurbishment works. Staff will be redeployed to satellite sites in accordance with the attached rota."
+Notice 2 (poster for children): "Shhh... the library is getting a makeover! We're closed from 3 to 28 March while we build you a brand-new story corner. See you soon, bookworms!"
+(a) Identify two features of formal register in Notice 1. [2]
+(b) Identify two features that make Notice 2 suitable for children. [2]
+(c) Explain how the relationship between writer and reader (tenor) differs between the notices. [2]
+(d) Explain how Notice 2 turns an inconvenience into something positive. [2]
+= (a) Any two, [1] each: "Please be advised"; passive voice ("will be closed", "will be redeployed"); technical or administrative vocabulary ("redeployed", "satellite sites", "in accordance with"); no contractions.
+(b) Any two, [1] each: onomatopoeic "Shhh" playing on library silence; exclamations; the playful metaphor "makeover"; the affectionate term "bookworms"; contractions and simple vocabulary; direct address ("you").
+(c) Notice 1 is distant and hierarchical: an institution instructs employees impersonally [1]. Notice 2 is warm and familiar: the library speaks like a friend, using "we" and "you" [1].
+(d) The closure is reframed as an exciting improvement ("makeover", "brand-new story corner") rather than a loss [1], and "See you soon" promises a happy return, which reduces disappointment [1].
+
+@st 8 Short story: an unreliable narrator
+Read the opening of a short story.
+"My brother says I exaggerate, which is the single most unfair thing anyone has ever said to anyone in the history of the world. I simply notice more than other people. For example, I noticed that the new boy at school looked at me exactly forty-one times on Tuesday, which proves he is either in love with me or a spy."
+(a) Identify the narrative perspective. [1]
+(b) Explain how the first sentence undermines the narrator's reliability. [2]
+(c) Explain how the narrator's voice creates humour. [3]
+(d) Suggest what the reader learns about the narrator that she does not realise herself. [2]
+= (a) First-person narration [1].
+(b) She denies exaggerating in a sentence that is itself wildly hyperbolic ("the single most unfair thing... in the history of the world") [1], so her words disprove her claim and the reader learns to doubt her [1].
+(c) Any three, [1] each: comic hyperbole; absurd precision ("exactly forty-one times") presented as evidence; the false dichotomy ("in love with me or a spy"); the confident, logical-sounding tone applied to absurd conclusions; the youthful, breathless rhythm.
+(d) Valid inference with brief support, e.g. she is self-absorbed or insecure and craves attention [1], or she is a young, imaginative teenager whose dramatic interpretations reveal loneliness or a wish to feel special [1].
+
+@st 8 Speech at a farewell
+Read the following extract from a speech given at a retirement party for a school caretaker.
+"For thirty-two years, Ray has unlocked this building before any of us were awake. He has fixed boilers in blizzards, rescued footballs from roofs and, on one occasion we are still not allowed to discuss, a goat from the staffroom. He has never once asked for thanks. So tonight, Ray, you are going to get it, whether you like it or not."
+(a) Identify the overall purpose of the speech. [1]
+(b) Explain how the list in the second sentence creates a balance of respect and humour. [3]
+(c) Explain the effect of the direct address to Ray in the final sentence. [2]
+(d) Describe the overall tone of the extract, with one reference. [2]
+= (a) To honour or celebrate Ray and thank him on his retirement (ceremonial or epideictic speech) [1].
+(b) The list begins with demanding, admirable tasks ("fixed boilers in blizzards") which convey dedication [1]. It then moves to comic domestic rescues ("footballs from roofs") [1] and ends with the absurd goat, whose mock-secrecy ("we are still not allowed to discuss") creates laughter and a sense of shared community history [1].
+(c) It turns from talking about Ray to talking to him, which makes the moment personal and emotional [1]. The playful insistence ("whether you like it or not") acknowledges his modesty affectionately and prompts the applause or thanks [1].
+(d) Warm, affectionate and celebratory, with humorous touches [1]; reference, e.g. "He has never once asked for thanks", or the goat anecdote [1].

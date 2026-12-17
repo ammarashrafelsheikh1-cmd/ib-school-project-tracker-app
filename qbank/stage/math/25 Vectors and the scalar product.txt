@@ -1,0 +1,252 @@
+title: Vectors, magnitude and the scalar product
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: AHL 3.12–3.13: algebraic and geometric representation of vectors in two and three dimensions, magnitude, unit vectors, position vectors, the scalar product, the angle between two vectors, and perpendicular and parallel vectors. All questions in this file are additional higher level content. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given.
+intro: For $\mathbf{v}=\begin{pmatrix}v_1\\v_2\\v_3\end{pmatrix}$: $|\mathbf{v}|=\sqrt{v_1^2+v_2^2+v_3^2}$; a unit vector in the direction of $\mathbf{v}$ is $\dfrac{1}{|\mathbf{v}|}\mathbf{v}$.
+intro: $\overrightarrow{AB}=\mathbf{b}-\mathbf{a}$, where $\mathbf{a}$ and $\mathbf{b}$ are the position vectors of $A$ and $B$.
+intro: Scalar product: $\mathbf{v}\cdot\mathbf{w}=v_1w_1+v_2w_2+v_3w_3=|\mathbf{v}||\mathbf{w}|\cos\theta$, so $\cos\theta=\dfrac{\mathbf{v}\cdot\mathbf{w}}{|\mathbf{v}||\mathbf{w}|}$, with $0\leq\theta\leq\pi$.
+intro: Non-zero vectors are perpendicular if and only if $\mathbf{v}\cdot\mathbf{w}=0$, and parallel if and only if $\mathbf{w}=k\mathbf{v}$ for some scalar $k\neq0$.
+intro: $\mathbf{v}\cdot\mathbf{v}=|\mathbf{v}|^2$ and the scalar product distributes over addition: $(\mathbf{a}+\mathbf{b})\cdot\mathbf{c}=\mathbf{a}\cdot\mathbf{c}+\mathbf{b}\cdot\mathbf{c}$.
+
+@mc
+(AHL) [No calculator] Which is the unit vector in the same direction as $\mathbf{a}=\begin{pmatrix}2\\-3\\6\end{pmatrix}$?
+A. $\dfrac{1}{49}\begin{pmatrix}2\\-3\\6\end{pmatrix}$
+B. $\dfrac17\begin{pmatrix}2\\-3\\6\end{pmatrix}$
+C. $\dfrac15\begin{pmatrix}2\\-3\\6\end{pmatrix}$
+D. $\dfrac{1}{\sqrt7}\begin{pmatrix}2\\-3\\6\end{pmatrix}$
+= B | $|\mathbf{a}|=\sqrt{4+9+36}=7$, so the unit vector is $\tfrac17\mathbf{a}$. $\tfrac{1}{49}$ divides by $|\mathbf{a}|^2$, $\tfrac{1}{\sqrt7}$ takes the square root twice, and $\tfrac15$ divides by the sum of the components $2-3+6$.
+
+@mc
+(AHL) [No calculator] Let $\mathbf{a}=\begin{pmatrix}3\\-1\\2\end{pmatrix}$ and $\mathbf{b}=\begin{pmatrix}1\\4\\-2\end{pmatrix}$. What is $\mathbf{a}\cdot\mathbf{b}$?
+A. $-5$
+B. $3$
+C. $7$
+D. $11$
+= A | $\mathbf{a}\cdot\mathbf{b}=3\times1+(-1)\times4+2\times(-2)=3-4-4=-5$. $3$ comes from a sign slip in the last product, $11$ ignores both negative signs, and $7$ adds all six components instead of multiplying corresponding pairs.
+
+@mc
+(AHL) [No calculator] For which value of $k$ are $\begin{pmatrix}k\\2\\-1\end{pmatrix}$ and $\begin{pmatrix}3\\k\\4\end{pmatrix}$ perpendicular?
+A. $-\dfrac45$
+B. $\dfrac23$
+C. $\dfrac45$
+D. $\dfrac54$
+= C | Perpendicular means the scalar product is zero: $3k+2k-4=0$, so $k=\tfrac45$. $-\tfrac45$ comes from a sign slip with the $-1\times4$ term, $\tfrac23$ treats the middle product $2\times k$ as $2$, and $\tfrac54$ inverts the answer.
+
+@mc
+(AHL) [Calculator] What is the angle between the vectors $\begin{pmatrix}1\\2\\2\end{pmatrix}$ and $\begin{pmatrix}2\\-1\\2\end{pmatrix}$?
+A. $26.4^\circ$
+B. $48.2^\circ$
+C. $63.6^\circ$
+D. $116.4^\circ$
+= C | The scalar product is $2-2+4=4$ and both magnitudes are $3$, so $\cos\theta=\tfrac49$ and $\theta=63.6^\circ$. $116.4^\circ$ results from a sign error giving $\cos\theta=-\tfrac49$, $26.4^\circ$ is the complement (using sine instead of cosine), and $48.2^\circ$ divides by $3+3$ instead of $3\times3$.
+
+@mc
+(AHL) Which vector is parallel to $\begin{pmatrix}2\\-1\\3\end{pmatrix}$?
+A. $\begin{pmatrix}4\\-2\\3\end{pmatrix}$
+B. $\begin{pmatrix}1\\-2\\3\end{pmatrix}$
+C. $\begin{pmatrix}6\\-3\\6\end{pmatrix}$
+D. $\begin{pmatrix}-4\\2\\-6\end{pmatrix}$
+= D | $\begin{pmatrix}-4\\2\\-6\end{pmatrix}=-2\begin{pmatrix}2\\-1\\3\end{pmatrix}$; a negative multiple is still parallel (opposite direction). The others scale only some components: $\begin{pmatrix}4\\-2\\3\end{pmatrix}$ doubles the first two only, $\begin{pmatrix}6\\-3\\6\end{pmatrix}$ uses factors $3,3,2$, and $\begin{pmatrix}1\\-2\\3\end{pmatrix}$ swaps the sizes of the first two components.
+
+@mc
+(AHL) $OABC$ is a parallelogram with $\overrightarrow{OA}=\mathbf{a}$ and $\overrightarrow{OC}=\mathbf{c}$. $M$ is the midpoint of $AB$. Which expression equals $\overrightarrow{OM}$?
+A. $\mathbf{a}+\tfrac12\mathbf{c}$
+B. $\tfrac12\mathbf{a}+\mathbf{c}$
+C. $\tfrac12(\mathbf{a}+\mathbf{c})$
+D. $\mathbf{a}-\tfrac12\mathbf{c}$
+= A | $\overrightarrow{AB}=\overrightarrow{OC}=\mathbf{c}$, so $\overrightarrow{OM}=\overrightarrow{OA}+\tfrac12\overrightarrow{AB}=\mathbf{a}+\tfrac12\mathbf{c}$. $\tfrac12\mathbf{a}+\mathbf{c}$ is the midpoint of $CB$, $\tfrac12(\mathbf{a}+\mathbf{c})$ is the centre of the parallelogram, and $\mathbf{a}-\tfrac12\mathbf{c}$ moves from $A$ away from $B$.
+
+@sa 3
+(AHL) [No calculator] The points $A$ and $B$ have coordinates $(1,-2,3)$ and $(4,0,-1)$.
+(a) Find $\overrightarrow{AB}$. [1]
+(b) Find a unit vector in the direction of $\overrightarrow{AB}$. [2]
+= (a) $\overrightarrow{AB}=\begin{pmatrix}3\\2\\-4\end{pmatrix}$ A1
+(b) $|\overrightarrow{AB}|=\sqrt{9+4+16}=\sqrt{29}$ A1
+Unit vector $\dfrac{1}{\sqrt{29}}\begin{pmatrix}3\\2\\-4\end{pmatrix}$ A1
+
+@sa 4
+(AHL) [No calculator] Find the scalars $p$ and $q$ such that $p\begin{pmatrix}2\\1\end{pmatrix}+q\begin{pmatrix}-1\\3\end{pmatrix}=\begin{pmatrix}8\\-3\end{pmatrix}$.
+= $2p-q=8$ and $p+3q=-3$ M1A1
+Solving: $q=2p-8$, so $p+6p-24=-3$ M1
+$p=3$, $q=-2$ A1
+
+@sa 5
+(AHL) [Calculator] The points $A(2,1,0)$, $B(1,-1,2)$ and $C(4,0,1)$ form a triangle. Find angle $ABC$.
+= $\overrightarrow{BA}=\begin{pmatrix}1\\2\\-2\end{pmatrix}$, $\overrightarrow{BC}=\begin{pmatrix}3\\1\\-1\end{pmatrix}$ A1A1
+$\overrightarrow{BA}\cdot\overrightarrow{BC}=3+2+2=7$; $|\overrightarrow{BA}|=3$, $|\overrightarrow{BC}|=\sqrt{11}$ A1
+$\cos A\hat{B}C=\dfrac{7}{3\sqrt{11}}$ M1
+Angle $ABC=45.3^\circ$ A1
+Note: using $\overrightarrow{AB}$ with $\overrightarrow{BC}$ gives the exterior angle $134.7^\circ$; award M1A0 at most for that final value.
+
+@sa 3
+(AHL) [No calculator] Find the vector of magnitude $10$ that is parallel to $\begin{pmatrix}3\\0\\-4\end{pmatrix}$ but points in the opposite direction.
+= $\left|\begin{pmatrix}3\\0\\-4\end{pmatrix}\right|=5$ A1
+$-\dfrac{10}{5}\begin{pmatrix}3\\0\\-4\end{pmatrix}$ M1 $=\begin{pmatrix}-6\\0\\8\end{pmatrix}$ A1
+
+@sa 4
+(AHL) [No calculator]
+(a) Show that $(\mathbf{a}+\mathbf{b})\cdot(\mathbf{a}-\mathbf{b})=|\mathbf{a}|^2-|\mathbf{b}|^2$. [2]
+(b) $OABC$ is a rhombus with $\overrightarrow{OA}=\mathbf{a}$ and $\overrightarrow{OC}=\mathbf{c}$. Use (a) to prove that the diagonals of a rhombus are perpendicular. [2]
+= (a) $\mathbf{a}\cdot\mathbf{a}-\mathbf{a}\cdot\mathbf{b}+\mathbf{b}\cdot\mathbf{a}-\mathbf{b}\cdot\mathbf{b}$ M1
+$=|\mathbf{a}|^2-|\mathbf{b}|^2$, since $\mathbf{a}\cdot\mathbf{b}=\mathbf{b}\cdot\mathbf{a}$ A1 AG
+(b) The diagonals are $\overrightarrow{OB}=\mathbf{a}+\mathbf{c}$ and $\overrightarrow{CA}=\mathbf{a}-\mathbf{c}$ A1
+Their scalar product is $|\mathbf{a}|^2-|\mathbf{c}|^2=0$ because the sides of a rhombus are equal, so the diagonals are perpendicular R1
+
+@sa 5
+(AHL) [No calculator] The vectors $\mathbf{a}$ and $\mathbf{b}$ satisfy $|\mathbf{a}|=3$, $|\mathbf{b}|=5$, and the angle between them is $\dfrac{\pi}{3}$.
+(a) Find $\mathbf{a}\cdot\mathbf{b}$. [1]
+(b) Find $|\mathbf{a}+\mathbf{b}|$. [2]
+(c) Find $|2\mathbf{a}-\mathbf{b}|$. [2]
+= (a) $3\times5\times\cos\tfrac{\pi}{3}=7.5$ A1
+(b) $|\mathbf{a}+\mathbf{b}|^2=|\mathbf{a}|^2+2\mathbf{a}\cdot\mathbf{b}+|\mathbf{b}|^2=9+15+25$ M1
+$|\mathbf{a}+\mathbf{b}|=7$ A1
+(c) $|2\mathbf{a}-\mathbf{b}|^2=4|\mathbf{a}|^2-4\mathbf{a}\cdot\mathbf{b}+|\mathbf{b}|^2=36-30+25=31$ M1
+$|2\mathbf{a}-\mathbf{b}|=\sqrt{31}$ A1
+
+@sa 5
+(AHL) [No calculator] Let $\mathbf{r}(t)=\begin{pmatrix}1+2t\\3-t\\t\end{pmatrix}$, $t\in\mathbb{R}$, and $\mathbf{d}=\begin{pmatrix}2\\-1\\1\end{pmatrix}$.
+(a) Show that $|\mathbf{r}(t)|^2=6t^2-2t+10$. [2]
+(b) Find the value of $t$ for which $|\mathbf{r}(t)|$ is least. [1]
+(c) Show that, for this value of $t$, $\mathbf{r}(t)$ is perpendicular to $\mathbf{d}$. [2]
+= (a) $(1+2t)^2+(3-t)^2+t^2=1+4t+4t^2+9-6t+t^2+t^2$ M1
+$=6t^2-2t+10$ A1 AG
+(b) Vertex of the quadratic: $t=\dfrac{2}{12}=\dfrac16$ A1
+(c) $\mathbf{r}\cdot\mathbf{d}=2(1+2t)-(3-t)+t=6t-1$ M1
+$=0$ when $t=\tfrac16$, so they are perpendicular R1 AG
+
+@sa 3
+(AHL) [No calculator] In triangle $OAB$, $\overrightarrow{OA}=\mathbf{a}$ and $\overrightarrow{OB}=\mathbf{b}$. The point $P$ lies on $AB$ with $AP:PB=2:1$. Express $\overrightarrow{OP}$ in terms of $\mathbf{a}$ and $\mathbf{b}$.
+= $\overrightarrow{AB}=\mathbf{b}-\mathbf{a}$ A1
+$\overrightarrow{OP}=\mathbf{a}+\tfrac23(\mathbf{b}-\mathbf{a})$ M1
+$=\tfrac13\mathbf{a}+\tfrac23\mathbf{b}$ A1
+
+@sa 5
+(AHL) [Calculator] A cube has one vertex at the origin $O$ and edges along the positive $x$-, $y$- and $z$-axes.
+(a) Find the angle between a space diagonal of the cube from $O$ and the $z$-axis. [2]
+(b) Find the acute angle between two space diagonals of the cube. [3]
+= (a) Using $\begin{pmatrix}1\\1\\1\end{pmatrix}$ and $\begin{pmatrix}0\\0\\1\end{pmatrix}$: $\cos\theta=\dfrac{1}{\sqrt3}$ M1
+$\theta=54.7^\circ$ A1
+(b) Two diagonals, e.g. $\begin{pmatrix}1\\1\\1\end{pmatrix}$ and $\begin{pmatrix}1\\1\\-1\end{pmatrix}$ A1
+$\cos\phi=\dfrac{1+1-1}{\sqrt3\sqrt3}=\dfrac13$ M1
+$\phi=70.5^\circ$ A1
+Note: the size of the cube does not matter, since only directions are used.
+
+@sa 4
+(AHL) [No calculator] Find a unit vector that is perpendicular to both $\begin{pmatrix}1\\2\\0\end{pmatrix}$ and $\begin{pmatrix}0\\1\\3\end{pmatrix}$, using scalar products only.
+= Let $\mathbf{v}=\begin{pmatrix}x\\y\\z\end{pmatrix}$: $x+2y=0$ and $y+3z=0$ M1
+Taking $z=1$: $y=-3$, $x=6$, so $\mathbf{v}=\begin{pmatrix}6\\-3\\1\end{pmatrix}$ A1
+$|\mathbf{v}|=\sqrt{46}$ A1
+Unit vector $\pm\dfrac{1}{\sqrt{46}}\begin{pmatrix}6\\-3\\1\end{pmatrix}$ A1
+
+@sa 3
+(AHL) [No calculator] The vectors $\begin{pmatrix}2\\m\\6\end{pmatrix}$ and $\begin{pmatrix}n\\4\\3\end{pmatrix}$ are parallel. Find $m$ and $n$.
+= $\begin{pmatrix}2\\m\\6\end{pmatrix}=\lambda\begin{pmatrix}n\\4\\3\end{pmatrix}$ M1
+Third components: $\lambda=2$ A1
+$n=1$ and $m=8$ A1
+
+@st 11 A parallelogram in space
+(AHL) [Calculator] The points $A(1,0,2)$, $B(4,2,1)$, $C(6,5,3)$ and $D(3,3,4)$ are given.
+(a) Show that $ABCD$ is a parallelogram. [2]
+(b) Find the angle $DAB$. [4]
+(c) Find the area of $ABCD$. [2]
+(d) Determine whether $ABCD$ is a rectangle, a rhombus, or neither, justifying your answer. [3]
+= (a) $\overrightarrow{AB}=\begin{pmatrix}3\\2\\-1\end{pmatrix}$ and $\overrightarrow{DC}=\begin{pmatrix}3\\2\\-1\end{pmatrix}$ A1
+One pair of opposite sides is equal and parallel, so $ABCD$ is a parallelogram R1
+(b) $\overrightarrow{AD}=\begin{pmatrix}2\\3\\2\end{pmatrix}$ A1
+$\overrightarrow{AB}\cdot\overrightarrow{AD}=6+6-2=10$; $|\overrightarrow{AB}|=\sqrt{14}$, $|\overrightarrow{AD}|=\sqrt{17}$ A1
+$\cos\theta=\dfrac{10}{\sqrt{238}}$ M1
+$\theta=49.6^\circ$ A1
+(c) Area $=|\overrightarrow{AB}||\overrightarrow{AD}|\sin\theta$ M1 $=11.7$ (exactly $\sqrt{138}$) A1
+(d) $\overrightarrow{AB}\cdot\overrightarrow{AD}=10\neq0$, so it is not a rectangle R1
+$|\overrightarrow{AB}|\neq|\overrightarrow{AD}|$ R1 (or $\overrightarrow{AC}\cdot\overrightarrow{BD}=3\neq0$), so it is not a rhombus
+Neither A1
+
+@st 9 Crossing a river
+(AHL) [Calculator] A river with straight parallel banks is $200$ m wide and flows due east at $3\ \text{km h}^{-1}$. Take $\mathbf{i}$ as a unit vector due east and $\mathbf{j}$ as a unit vector due north. A boat can move at $5\ \text{km h}^{-1}$ relative to the water, and it starts on the south bank.
+(a) The boat is steered due north. Find its resultant velocity vector and its speed. [2]
+(b) Find how far downstream it lands on the north bank. [2]
+(c) The boat is instead steered so that it travels straight across, due north. Find the velocity of the boat relative to the water, and the angle between its heading and due north. [3]
+(d) Find the crossing time in (c), in minutes. [2]
+= (a) $\mathbf{v}=3\mathbf{i}+5\mathbf{j}$ (current plus the boat's own velocity) A1; speed $\sqrt{34}=5.83\ \text{km h}^{-1}$ A1
+(b) Crossing takes $\dfrac{0.2}{5}=0.04$ h M1; drift $=3\times0.04=0.12$ km $=120$ m A1
+(c) Relative velocity $a\mathbf{i}+b\mathbf{j}$ with $a+3=0$ and $a^2+b^2=25$ M1
+$-3\mathbf{i}+4\mathbf{j}$ A1
+Angle $=\tan^{-1}\dfrac34=36.9^\circ$ west of north (upstream) A1
+(d) Resultant velocity $4\mathbf{j}$, so time $=\dfrac{0.2}{4}=0.05$ h M1 $=3$ minutes A1
+
+@st 9 Vector proofs in geometry
+(AHL) [No calculator]
+(a) $OABC$ is a parallelogram with $\overrightarrow{OA}=\mathbf{a}$ and $\overrightarrow{OC}=\mathbf{c}$. Find the position vectors of the midpoints of the diagonals $OB$ and $AC$, and hence prove that the diagonals of a parallelogram bisect each other. [3]
+(b) $AB$ is a diameter of a circle with centre $O$, and $C$ is another point on the circle. Let $\overrightarrow{OA}=\mathbf{a}$ and $\overrightarrow{OC}=\mathbf{c}$.
+(i) Write down $\overrightarrow{OB}$ in terms of $\mathbf{a}$, and state the relationship between $|\mathbf{a}|$ and $|\mathbf{c}|$. [2]
+(ii) Prove that angle $ACB$ is a right angle. [4]
+= (a) $\overrightarrow{OB}=\mathbf{a}+\mathbf{c}$, so the midpoint of $OB$ is $\tfrac12(\mathbf{a}+\mathbf{c})$ A1
+Midpoint of $AC$: $\tfrac12(\mathbf{a}+\mathbf{c})$ A1
+The midpoints coincide, so each diagonal passes through the midpoint of the other R1
+(b)(i) $\overrightarrow{OB}=-\mathbf{a}$ A1; $|\mathbf{a}|=|\mathbf{c}|$ (radii) A1
+(ii) $\overrightarrow{CA}=\mathbf{a}-\mathbf{c}$ and $\overrightarrow{CB}=-\mathbf{a}-\mathbf{c}$ A1
+$\overrightarrow{CA}\cdot\overrightarrow{CB}=-(\mathbf{a}-\mathbf{c})\cdot(\mathbf{a}+\mathbf{c})$ M1
+$=-\left(|\mathbf{a}|^2-|\mathbf{c}|^2\right)=0$ A1
+Both vectors are non-zero since $C\neq A,B$, so angle $ACB=90^\circ$ R1
+
+@st 9 Two boats on a collision course
+(AHL) [No calculator] Positions are given in kilometres relative to a harbour, with $\mathbf{i}$ east and $\mathbf{j}$ north, and $t$ is the time in hours after noon. Boat $A$ has position vector $\mathbf{r}_A=(2+3t)\mathbf{i}+(1+4t)\mathbf{j}$ and boat $B$ has position vector $\mathbf{r}_B=11\mathbf{i}+(-2+5t)\mathbf{j}$.
+(a) Find the speed of each boat. [2]
+(b) Show that the distance $d$ km between the boats satisfies $d^2=10(t-3)^2$. [4]
+(c) Hence show that the boats collide, and find the time and position of the collision. [3]
+= (a) $|3\mathbf{i}+4\mathbf{j}|=5\ \text{km h}^{-1}$ A1; $|5\mathbf{j}|=5\ \text{km h}^{-1}$ A1
+(b) $\mathbf{r}_A-\mathbf{r}_B=(3t-9)\mathbf{i}+(3-t)\mathbf{j}$ M1A1
+$d^2=(3t-9)^2+(3-t)^2=9(t-3)^2+(t-3)^2$ M1
+$=10(t-3)^2$ A1 AG
+(c) $d=0$ when $t=3$ R1, i.e. at 3 pm A1
+Position $11\mathbf{i}+13\mathbf{j}$ A1
+
+@st 9 Angle and area of a triangle
+(AHL) [No calculator] The points $A(0,1,2)$, $B(2,3,1)$ and $C(-1,2,4)$ form a triangle.
+(a) Find $\overrightarrow{AB}$ and $\overrightarrow{AC}$, and their magnitudes. [3]
+(b) Show that $\cos B\hat{A}C=-\dfrac{2}{3\sqrt6}$, and state what this tells you about angle $BAC$. [3]
+(c) Find the exact area of the triangle. [3]
+= (a) $\overrightarrow{AB}=\begin{pmatrix}2\\2\\-1\end{pmatrix}$, $|\overrightarrow{AB}|=3$ A1
+$\overrightarrow{AC}=\begin{pmatrix}-1\\1\\2\end{pmatrix}$ A1, $|\overrightarrow{AC}|=\sqrt6$ A1
+(b) $\overrightarrow{AB}\cdot\overrightarrow{AC}=-2+2-2=-2$ M1
+$\cos B\hat{A}C=\dfrac{-2}{3\sqrt6}$ A1 AG
+Negative, so angle $BAC$ is obtuse R1
+(c) $\sin B\hat{A}C=\sqrt{1-\dfrac{4}{54}}=\sqrt{\dfrac{50}{54}}$ M1A1
+Area $=\tfrac12\times3\times\sqrt6\times\sqrt{\dfrac{50}{54}}=\tfrac12\sqrt{50}=\dfrac{5\sqrt2}{2}$ A1
+
+@st 11 From a square to a cube
+(AHL) [No calculator] The points $O(0,0,0)$, $A(2,2,1)$ and $C(1,-2,2)$ are given.
+(a) Show that $OA$ and $OC$ are perpendicular and of equal length. [2]
+(b) $OABC$ is a square. Find the coordinates of $B$ and of the centre of the square. [2]
+(c) Find the angle between $\overrightarrow{OB}$ and $\overrightarrow{OA}$. [2]
+(d) Find a vector $\overrightarrow{OD}$ of length $3$, with positive $x$-component, perpendicular to both $\overrightarrow{OA}$ and $\overrightarrow{OC}$. [3]
+(e) $OA$, $OC$ and $OD$ are three edges of a cube. Find the coordinates of the vertex of the cube furthest from $O$, and verify that its distance from $O$ is $3\sqrt3$. [2]
+= (a) $\overrightarrow{OA}\cdot\overrightarrow{OC}=2-4+2=0$ A1; $|\overrightarrow{OA}|=|\overrightarrow{OC}|=3$ A1
+(b) $\overrightarrow{OB}=\overrightarrow{OA}+\overrightarrow{OC}$, $B(3,0,3)$ A1; centre $\left(\tfrac32,0,\tfrac32\right)$ A1
+(c) $\cos\theta=\dfrac{6+0+3}{\sqrt{18}\times3}=\dfrac{1}{\sqrt2}$ M1, $\theta=45^\circ$ A1
+(d) $2x+2y+z=0$ and $x-2y+2z=0$ M1
+Adding: $3x+3z=0$, so $z=-x$ and $y=-\tfrac{x}{2}$; e.g. $\begin{pmatrix}2\\-1\\-2\end{pmatrix}$ A1
+Its length is $3$, so $\overrightarrow{OD}=\begin{pmatrix}2\\-1\\-2\end{pmatrix}$ A1
+(e) $\overrightarrow{OA}+\overrightarrow{OC}+\overrightarrow{OD}=\begin{pmatrix}5\\-1\\1\end{pmatrix}$, vertex $(5,-1,1)$ A1
+$\sqrt{25+1+1}=\sqrt{27}=3\sqrt3$ A1
+
+@st 16 Investigation: the Cauchy–Schwarz and triangle inequalities
+(AHL) [No calculator] This investigation uses the scalar product to prove two inequalities for vectors and then applies them.
+(a) Explain why $|\mathbf{a}\cdot\mathbf{b}|\leq|\mathbf{a}||\mathbf{b}|$ for all vectors $\mathbf{a}$ and $\mathbf{b}$, and state when equality holds for non-zero vectors. [3]
+(b) Show that $|\mathbf{a}+\mathbf{b}|^2=|\mathbf{a}|^2+2\,\mathbf{a}\cdot\mathbf{b}+|\mathbf{b}|^2$. [2]
+(c) Hence prove that $|\mathbf{a}+\mathbf{b}|\leq|\mathbf{a}|+|\mathbf{b}|$, and interpret this result geometrically. [4]
+(d) By writing $2x+3y+6z$ as a scalar product, show that if $x^2+y^2+z^2=1$ then $2x+3y+6z\leq7$. [4]
+(e) Find the values of $x$, $y$ and $z$ for which $2x+3y+6z=7$ and $x^2+y^2+z^2=1$. [3]
+= (a) $\mathbf{a}\cdot\mathbf{b}=|\mathbf{a}||\mathbf{b}|\cos\theta$ M1 and $|\cos\theta|\leq1$ R1
+Equality when $\cos\theta=\pm1$, i.e. $\mathbf{a}$ and $\mathbf{b}$ are parallel A1
+(b) $(\mathbf{a}+\mathbf{b})\cdot(\mathbf{a}+\mathbf{b})=\mathbf{a}\cdot\mathbf{a}+\mathbf{a}\cdot\mathbf{b}+\mathbf{b}\cdot\mathbf{a}+\mathbf{b}\cdot\mathbf{b}$ M1
+$=|\mathbf{a}|^2+2\,\mathbf{a}\cdot\mathbf{b}+|\mathbf{b}|^2$ A1 AG
+(c) By (a), $\mathbf{a}\cdot\mathbf{b}\leq|\mathbf{a}||\mathbf{b}|$ M1
+$|\mathbf{a}+\mathbf{b}|^2\leq|\mathbf{a}|^2+2|\mathbf{a}||\mathbf{b}|+|\mathbf{b}|^2=\left(|\mathbf{a}|+|\mathbf{b}|\right)^2$ A1
+Both sides are non-negative, so taking square roots keeps the inequality R1 AG
+In a triangle, one side is at most the sum of the other two R1
+(d) $2x+3y+6z=\begin{pmatrix}2\\3\\6\end{pmatrix}\cdot\begin{pmatrix}x\\y\\z\end{pmatrix}$ M1
+$\leq\sqrt{4+9+36}\times\sqrt{x^2+y^2+z^2}$ M1
+$=7\times1$ A1, so $2x+3y+6z\leq7$ R1 AG
+(e) Equality needs $\begin{pmatrix}x\\y\\z\end{pmatrix}=k\begin{pmatrix}2\\3\\6\end{pmatrix}$ with $k>0$ M1
+$49k^2=1$, $k=\tfrac17$ A1
+$x=\tfrac27$, $y=\tfrac37$, $z=\tfrac67$ A1

@@ -1,0 +1,252 @@
+title: R1.3 Energy from fuels
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Enthalpies of combustion (kJ mol⁻¹): {{H2}} −286, {{CH4}} −891, {{C3H8}} −2219, {{C8H18}} −5470, {{CH3OH}} −726, {{C2H5OH}} −1367, C (graphite) −394.
+intro: Complete combustion of hydrocarbons and alcohols gives {{CO2}} and {{H2O}}. With limited oxygen, incomplete combustion gives CO (toxic) and/or C (soot) and releases less energy.
+intro: Specific energy = energy released per unit mass (kJ g⁻¹ or MJ kg⁻¹). Energy density = energy released per unit volume (kJ cm⁻³ or MJ dm⁻³).
+intro: Fossil fuels (coal, crude oil, natural gas) formed from ancient organisms over millions of years and are non-renewable. Burning them adds {{CO2}}, a greenhouse gas. Greenhouse gases absorb infrared radiation because their vibrations change the molecular dipole.
+intro: Biofuels come from recently living material, e.g. ethanol by fermentation: {{C6H12O6 -> 2C2H5OH + 2CO2}}. Their carbon was recently taken from the air by photosynthesis: {{6CO2 + 6H2O -> C6H12O6 + 6O2}}.
+intro: In a fuel cell, a fuel is oxidized at the anode and oxygen is reduced at the cathode, converting chemical energy directly to electrical energy. Hydrogen cell (acidic electrolyte): anode {{H2 -> 2H+ + 2e-}}; cathode {{O2 + 4H+ + 4e- -> 2H2O}}.
+
+@mc
+What are the products of the complete combustion of propane?
+A. Carbon monoxide and water
+B. Carbon dioxide and water
+C. Carbon and water
+D. Carbon dioxide and hydrogen
+= B | {{C3H8 + 5O2 -> 3CO2 + 4H2O}}.
+
+@mc
+What is the coefficient of {{O2}} when the equation for the complete combustion of octane is balanced with whole numbers? {{2C8H18 + xO2 -> 16CO2 + 18H2O}}
+A. 17
+B. 18
+C. 25
+D. 34
+= C | O atoms on the right: 32 + 18 = 50, so 25 {{O2}}.
+
+@mc
+Which statement about incomplete combustion is correct?
+A. It releases more energy than complete combustion.
+B. It occurs when there is excess oxygen.
+C. It can produce carbon monoxide, which is toxic.
+D. It produces only carbon dioxide.
+= C | CO binds strongly to haemoglobin, reducing oxygen transport in the blood. Less energy is released than in complete combustion.
+
+@mc
+What is the specific energy of methane? ($M$ = 16.05 g mol⁻¹)
+A. 16.1 kJ g⁻¹
+B. 39.3 kJ g⁻¹
+C. 55.5 kJ g⁻¹
+D. 891 kJ g⁻¹
+= C | 891/16.05 = 55.5 kJ g⁻¹.
+
+@mc
+Which fuel has the highest specific energy?
+A. Methane
+B. Hydrogen
+C. Octane
+D. Ethanol
+= B | Hydrogen: 286/2.02 = 142 kJ g⁻¹, far higher than methane (55.5), octane (47.9) or ethanol (29.7).
+
+@mc
+Why does hydrogen gas have a low energy density compared with petrol, despite its high specific energy?
+A. It releases little energy when burned.
+B. It produces {{CO2}}.
+C. Its density is very low, so a given volume contains little mass.
+D. It is a liquid at room temperature.
+= C | At room conditions 1 dm³ of {{H2}} has a mass of only about 0.08 g. It must be compressed or liquefied for storage.
+
+@mc
+Which gas is NOT a greenhouse gas?
+A. {{CO2}}
+B. {{CH4}}
+C. {{H2O}}
+D. {{N2}}
+= D | Vibrations of the symmetrical {{N2}} molecule do not change its dipole moment, so it does not absorb infrared radiation.
+
+@mc
+Why does carbon dioxide absorb infrared radiation?
+A. It is a polar molecule.
+B. Some of its vibrations (bending and asymmetric stretching) change its dipole moment.
+C. Its C=O bonds break when IR is absorbed.
+D. It is a gas at room temperature.
+= B | {{CO2}} is non-polar overall, but its bending and asymmetric stretches produce a temporary dipole.
+
+@mc
+Which equation represents fermentation?
+A. {{C6H12O6 -> 2C2H5OH + 2CO2}}
+B. {{C6H12O6 + 6O2 -> 6CO2 + 6H2O}}
+C. {{6CO2 + 6H2O -> C6H12O6 + 6O2}}
+D. {{C2H5OH + 3O2 -> 2CO2 + 3H2O}}
+= A | Yeast enzymes convert glucose to ethanol and carbon dioxide in the absence of oxygen.
+
+@mc
+Which statement about biofuels is correct?
+A. The {{CO2}} they release was recently absorbed from the atmosphere by plants.
+B. They produce no {{CO2}} when burned.
+C. They are fossil fuels.
+D. They have higher specific energy than hydrocarbons.
+= A | Biofuels release {{CO2}} on combustion, but the carbon came from photosynthesis, so they can be close to carbon-neutral apart from processing and transport.
+
+@mc
+Which fuel releases the least {{CO2}} per kJ of energy?
+A. Coal (carbon)
+B. Octane
+C. Ethanol
+D. Methane
+= D | {{CO2}} per kJ: carbon 44/394 = 0.112 g; octane 352/5470 = 0.064 g; ethanol 88/1367 = 0.064 g; methane 44/891 = 0.049 g.
+
+@mc
+What happens at the anode of a hydrogen–oxygen fuel cell with an acidic electrolyte?
+A. {{O2 + 4H+ + 4e- -> 2H2O}}
+B. {{2H+ + 2e- -> H2}}
+C. {{2H2O -> O2 + 4H+ + 4e-}}
+D. {{H2 -> 2H+ + 2e-}}
+= D | Oxidation (loss of electrons) of the fuel happens at the anode.
+
+@mc
+Which is an advantage of a fuel cell over burning the same fuel in an engine?
+A. Fuel cells do not need a fuel.
+B. Fuel cells convert chemical energy to electrical energy more efficiently.
+C. Fuel cells are cheaper to build.
+D. Fuel cells do not need oxygen.
+= B | Burning wastes much of the energy as heat; a fuel cell converts it directly to electricity, often at 40–60% efficiency.
+
+@mc
+Which fuel has the highest energy density? (Densities in g cm⁻³: octane 0.703, ethanol 0.789, methanol 0.792.)
+A. Methanol
+B. Ethanol
+C. Octane
+D. They are all equal.
+= C | Octane 47.9 × 0.703 = 33.7 kJ cm⁻³; ethanol 29.7 × 0.789 = 23.4; methanol 22.7 × 0.792 = 17.9.
+
+@mc
+Which fuel is non-renewable?
+A. Biodiesel
+B. Wood
+C. Ethanol from sugar cane
+D. Natural gas
+= D | Natural gas formed over millions of years and cannot be replaced on a human timescale.
+
+@mc
+What is the main reason that the burning of coal causes more environmental damage per unit of energy than natural gas?
+A. Coal produces more {{CO2}} per kJ and often contains sulfur, which produces {{SO2}}.
+B. Coal has a higher specific energy.
+C. Coal does not produce {{CO2}}.
+D. Coal burns more completely.
+= A | Coal is mostly carbon, which gives 0.112 g {{CO2}} per kJ compared with 0.049 g for methane. Sulfur impurities cause acid deposition.
+
+@mc
+Which equation shows incomplete combustion of methane producing soot?
+A. {{CH4 + O2 -> C + 2H2O}}
+B. {{2CH4 + 3O2 -> 2CO + 4H2O}}
+C. {{CH4 + 2O2 -> CO2 + 2H2O}}
+D. {{CH4 + H2O -> CO + 3H2}}
+= A | Soot is carbon. The equation forming CO also shows incomplete combustion, but the product there is carbon monoxide.
+
+@mc
+A fuel cell runs on methanol. What is the product at the anode? (Acidic electrolyte)
+A. {{O2}}
+B. {{CO2}}
+C. {{H2}}
+D. {{CH4}}
+= B | {{CH3OH + H2O -> CO2 + 6H+ + 6e-}}. Methanol is oxidized to carbon dioxide.
+
+@sa 2
+Write balanced equations for (a) the complete combustion of ethanol and (b) the incomplete combustion of ethanol producing carbon monoxide.
+= (a) {{C2H5OH + 3O2 -> 2CO2 + 3H2O}} [1]. (b) {{C2H5OH + 2O2 -> 2CO + 3H2O}} [1].
+
+@sa 2
+Calculate the specific energy, in kJ g⁻¹, of propane ($M$ = 44.11 g mol⁻¹).
+= 2219/44.11 [1] = 50.3 kJ g⁻¹ [1].
+
+@sa 2
+Calculate the energy density of ethanol in kJ cm⁻³. (Density = 0.789 g cm⁻³, $M$ = 46.08 g mol⁻¹.)
+= Specific energy = 1367/46.08 = 29.7 kJ g⁻¹ [1]; × 0.789 = 23.4 kJ cm⁻³ [1].
+
+@sa 3
+Explain how increasing levels of carbon dioxide lead to global warming.
+= The Earth's surface absorbs sunlight and re-emits energy as infrared radiation [1]; {{CO2}} molecules absorb IR (bending/asymmetric stretch changes the dipole) and re-emit it in all directions, some back towards the Earth [1]; more {{CO2}} traps more energy in the lower atmosphere, raising the average temperature [1].
+
+@sa 2
+State one advantage and one disadvantage of using ethanol from sugar cane instead of petrol.
+= Advantage: renewable/its {{CO2}} was recently absorbed by photosynthesis, so lower net emissions [1]. Disadvantage: lower energy density so more fuel needed/uses farmland that could grow food/deforestation/fertilizer and processing use energy [1].
+
+@sa 2
+Write the half-equations at each electrode of a hydrogen–oxygen fuel cell with an alkaline electrolyte.
+= Anode: {{H2 + 2OH- -> 2H2O + 2e-}} [1]. Cathode: {{O2 + 2H2O + 4e- -> 4OH-}} [1].
+
+@sa 2
+Explain why carbon monoxide is dangerous.
+= It binds to haemoglobin much more strongly than oxygen [1], reducing the blood's ability to transport oxygen to cells; it is colourless and odourless so it is not detected [1].
+
+@sa 2
+Calculate the mass of carbon dioxide produced when 1.00 kg of methane burns completely.
+= n({{CH4}}) = 1000/16.05 = 62.3 mol [1]; m({{CO2}}) = 62.3 × 44.01 = 2742 g (2.74 kg) [1].
+
+@sa 2
+Describe how crude oil is separated into useful fractions.
+= Fractional distillation: crude oil is vaporized and passes up a column that is hotter at the bottom and cooler at the top [1]; fractions condense at different heights according to their boiling points, which depend on chain length [1].
+
+@sa 2
+Explain why fossil fuels are described as non-renewable.
+= They formed from the remains of organisms over millions of years [1]; they are being used much faster than they can be replaced [1].
+
+@sa 2
+State two reasons why hydrogen is not yet widely used as a vehicle fuel.
+= Low energy density, so it must be stored under high pressure or as a liquid at very low temperature [1]; most hydrogen is made from fossil fuels (steam reforming)/few refuelling stations/flammable and leaks easily (any one) [1].
+
+@sa 2
+Explain why methane released from landfill and livestock is of concern even though there is much less of it than {{CO2}} in the atmosphere.
+= Each methane molecule absorbs infrared radiation much more strongly than {{CO2}} (higher global warming potential) [1]; so small amounts contribute significantly to the greenhouse effect [1].
+
+@st 8 Comparing fuels
+| Fuel | Formula | $\Delta H_c$ / kJ mol⁻¹ | M / g mol⁻¹ | Density / g cm⁻³ |
+|---|---|---|---|---|
+| Octane | {{C8H18}} | −5470 | 114.26 | 0.703 |
+| Ethanol | {{C2H5OH}} | −1367 | 46.08 | 0.789 |
+| Hydrogen | {{H2}} | −286 | 2.02 | 0.071 (liquid) |
+(a) Calculate the specific energy of each fuel. [2]
+(b) Calculate the energy density of liquid hydrogen and of octane. [2]
+(c) Suggest why aircraft use kerosene (similar to octane) rather than liquid hydrogen, despite the specific energy values. [2]
+(d) Calculate the mass of {{CO2}} released per kJ for octane. [2]
+= (a) Octane 47.9 kJ g⁻¹; ethanol 29.7 kJ g⁻¹ [1]; hydrogen 142 kJ g⁻¹ [1].
+(b) Hydrogen: 142 × 0.071 = 10.1 kJ cm⁻³ [1]; octane: 47.9 × 0.703 = 33.7 kJ cm⁻³ [1].
+(c) Kerosene has a much higher energy density, so the fuel tanks can be smaller [1]; liquid hydrogen must be kept at very low temperature in heavy insulated tanks [1].
+(d) 8 mol {{CO2}} = 352.1 g per 5470 kJ [1]; 0.0644 g kJ⁻¹ [1].
+
+@st 7 Biofuels
+Ethanol can be produced from sugar cane by fermentation.
+(a) Write the equation for the fermentation of glucose. [1]
+(b) Calculate the maximum mass of ethanol from 1.00 kg of glucose. [2]
+(c) Explain why ethanol from sugar cane is described as "nearly carbon-neutral". [2]
+(d) Explain why it is not completely carbon-neutral. [1]
+(e) State the conditions needed for fermentation. [1]
+= (a) {{C6H12O6 -> 2C2H5OH + 2CO2}} [1].
+(b) n(glucose) = 1000/180.18 = 5.55 mol, so 11.1 mol ethanol [1]; mass = 11.1 × 46.08 = 511 g [1].
+(c) The {{CO2}} released by burning ethanol (and by fermentation) [1] equals the {{CO2}} absorbed by the sugar cane during photosynthesis [1].
+(d) Energy from fossil fuels is used in farming (machinery, fertilizer), distillation and transport [1].
+(e) Yeast in anaerobic conditions at about 30–40 °C [1].
+
+@st 7 Fuel cells
+A hydrogen fuel cell with an acidic (proton exchange) membrane powers a bus.
+(a) Write the half-equations at the anode and cathode. [2]
+(b) Write the overall equation. [1]
+(c) State the direction of electron flow in the external circuit. [1]
+(d) Suggest two advantages of fuel-cell buses over diesel buses. [2]
+(e) Suggest one reason why the overall environmental benefit depends on how the hydrogen is produced. [1]
+= (a) Anode: {{H2 -> 2H+ + 2e-}} [1]; cathode: {{O2 + 4H+ + 4e- -> 2H2O}} [1].
+(b) {{2H2 + O2 -> 2H2O}} [1].
+(c) From anode to cathode [1].
+(d) Only water produced at the point of use/no {{CO2}}, CO, {{NO_x}} or particulates [1]; more efficient/quieter [1].
+(e) Most hydrogen is produced from methane (steam reforming), which releases {{CO2}}; it is only low-carbon if made by electrolysis using renewable electricity [1].
+
+@st 6 Combustion and air quality
+A gas boiler in a poorly ventilated room burns methane.
+(a) Write an equation for the incomplete combustion of methane producing carbon monoxide. [1]
+(b) Explain why less energy is released by incomplete combustion than by complete combustion. [2]
+(c) Suggest one sign that a gas flame is burning incompletely. [1]
+(d) Calculate the volume of air (21% oxygen) at STP needed for the complete combustion of 1.00 mol of methane. [2]
+= (a) {{2CH4 + 3O2 -> 2CO + 4H2O}} [1].
+(b) CO (and C) still contain energy that can be released by further oxidation [1]; fewer strong C=O bonds in {{CO2}} are formed, so less energy is released [1].
+(c) Yellow/orange flame or soot on surfaces [1].
+(d) 2.00 mol {{O2}} = 45.4 dm³ [1]; air = 45.4/0.21 = 216 dm³ [1].

@@ -1,0 +1,265 @@
+title: E.3 Half-life, activity and exponential decay
+subject: IB Physics HL · Original question bank
+note: Original practice questions on the random nature of decay, half-life, activity, count rate and background radiation. Questions marked (HL) cover the decay constant, $A = \lambda N$, the exponential decay equations and the determination of half-life from data. Take 1 year = 3.16 × 10⁷ s and 1 u = 1.661 × 10⁻²⁷ kg.
+intro: Radioactive decay is random (the moment a given nucleus decays cannot be predicted) and spontaneous (it is unaffected by temperature, pressure or chemical state).
+intro: Half-life $T_{1/2}$: the time for the number of undecayed nuclei, or the activity, of a sample to fall to half its value. After $n$ half-lives the fraction remaining is $\left(\tfrac{1}{2}\right)^n$.
+intro: Activity $A$ is the number of decays per second (Bq). A detector measures a count rate, which must be corrected by subtracting the background count rate.
+intro: (HL) $N = N_0e^{-\lambda t}$, $A = \lambda N = \lambda N_0 e^{-\lambda t}$ and $\lambda = \dfrac{\ln 2}{T_{1/2}}$.
+intro: (HL) A graph of $\ln A$ against $t$ is a straight line of gradient $-\lambda$; a long half-life is found from $T_{1/2} = \dfrac{N\ln 2}{A}$, by measuring the activity and the number of nuclei.
+
+@mc
+What is meant by the half-life of a radioactive nuclide?
+A. The average time for which a nucleus of the nuclide exists before it decays
+B. Half of the time taken for all the nuclei in a sample to decay
+C. The time taken for the activity of a sample of the nuclide to fall to half its initial value
+D. The time taken for the mass of a sample of the nuclide to fall to half its initial value
+= C | The half-life is the time for the number of undecayed nuclei, and hence the activity, to halve. A sample never decays completely, so half of the time "for all nuclei to decay" is meaningless; the total mass of a sample barely changes because the daughter nuclei remain; and the average lifetime of a nucleus is longer than the half-life.
+
+@mc
+What fraction of the nuclei in a pure radioactive sample has decayed after three half-lives?
+A. 0.125
+B. 0.667
+C. 0.750
+D. 0.875
+= D | After three half-lives the fraction remaining is $\left(\tfrac{1}{2}\right)^3 = 0.125$, so the fraction that has decayed is $1 - 0.125 = 0.875$. 0.125 is the fraction remaining, 0.750 is the fraction decayed after two half-lives, and 0.667 assumes a linear decrease.
+
+@mc
+A sample of a radioactive nuclide with a half-life of 5.0 hours has an activity of 640 Bq. How long will it take for the activity to fall to 40 Bq?
+A. 15 h
+B. 16 h
+C. 20 h
+D. 80 h
+= C | 640 → 320 → 160 → 80 → 40 Bq is four halvings, so the time is $4 \times 5.0 = 20$ h. 15 h miscounts the steps as three halvings, 16 h is the ratio $\dfrac{640}{40}$ taken as a time, and 80 h multiplies that ratio by the half-life.
+
+@mc
+A GM tube records a count rate of 245 counts per minute from a source. Two hours later it records 77 counts per minute. The background count rate is 21 counts per minute. What is the half-life of the source?
+A. 0.50 h
+B. 1.0 h
+C. 1.2 h
+D. 2.0 h
+= B | The corrected count rates are $245 - 21 = 224$ and $77 - 21 = 56$ counts per minute; $224 \to 112 \to 56$ is two half-lives in 2 hours, so $T_{1/2} = 1.0$ h. Ignoring the background gives a ratio of 3.18 and a half-life of about 1.2 h.
+
+@mc
+Which statement describes the random nature of radioactive decay?
+A. It is impossible to predict when a particular nucleus will decay.
+B. Each nucleus in a sample decays after the same length of time.
+C. The activity of a sample changes when its temperature changes.
+D. The type of radiation emitted by a nuclide changes from one decay to the next.
+= A | Random means that each nucleus has a constant probability of decaying per unit time, so the moment of a particular decay cannot be predicted, although the behaviour of a large number of nuclei is predictable. Decay is not affected by temperature (it is spontaneous), and a given nuclide decays by the same mode each time.
+
+@mc
+A sample of a radioactive element is heated from 20 °C to 800 °C and then combined chemically with oxygen. What is the effect on its half-life?
+A. It increases, because the nuclei vibrate more.
+B. It is unchanged, because decay is a nuclear process unaffected by these conditions.
+C. It decreases, because the nuclei gain kinetic energy.
+D. It is unchanged by heating but changed by the chemical reaction.
+= B | Radioactive decay is spontaneous: it depends only on the nucleus, and the energies involved in heating or chemical bonding (a few eV at most) are far too small to affect nuclear processes (MeV). Neither heating nor chemical combination changes the half-life.
+
+@mc
+Which is the largest contributor to the average natural background radiation dose received by people in most countries?
+A. Radon gas released from rocks and soil
+B. Cosmic rays from space
+C. Discharges from nuclear power stations
+D. Radioactive fallout from past weapons tests
+= A | Radon, a radioactive gas produced in the uranium decay series, seeps out of rocks and soil and collects in buildings; it gives the largest share of the natural background. Cosmic rays contribute less at ground level, and nuclear power and fallout are man-made and contribute only a tiny fraction.
+
+@mc
+(HL) A radioactive nuclide has a half-life of 8.0 days. What is its decay constant?
+A. $1.00 \times 10^{-6}$ s⁻¹
+B. $1.45 \times 10^{-6}$ s⁻¹
+C. $2.09 \times 10^{-6}$ s⁻¹
+D. $8.66 \times 10^{-2}$ s⁻¹
+= A | $\lambda = \dfrac{\ln 2}{T_{1/2}} = \dfrac{0.693}{8.0 \times 86\,400\ \text{s}} = 1.00 \times 10^{-6}$ s⁻¹. $1.45 \times 10^{-6}$ s⁻¹ is $\dfrac{1}{T_{1/2}}$, $2.09 \times 10^{-6}$ s⁻¹ is $\dfrac{1}{T_{1/2}\ln 2}$, and 0.0866 is the decay constant per day mislabelled as per second.
+
+@mc
+(HL) A sample of a radioactive nuclide of half-life 6.0 hours has an activity of $5.0 \times 10^{6}$ Bq. How many undecayed nuclei does it contain?
+A. $4.33 \times 10^{7}$
+B. $7.49 \times 10^{10}$
+C. $1.08 \times 10^{11}$
+D. $1.56 \times 10^{11}$
+= D | $\lambda = \dfrac{0.693}{6.0 \times 3600} = 3.21 \times 10^{-5}$ s⁻¹ and $N = \dfrac{A}{\lambda} = 1.56 \times 10^{11}$. Using the half-life in hours gives $4.33 \times 10^{7}$, $A \times T_{1/2}$ without $\ln 2$ gives $1.08 \times 10^{11}$, and multiplying by $\ln 2$ instead of dividing gives $7.49 \times 10^{10}$.
+
+@mc
+(HL) The decay constant of a nuclide is 0.050 s⁻¹. What fraction of the original nuclei remains undecayed after 30 s?
+A. 0.0498
+B. 0.223
+C. 0.354
+D. 0.777
+= B | $\dfrac{N}{N_0} = e^{-\lambda t} = e^{-0.050 \times 30} = e^{-1.5} = 0.223$. 0.777 is the fraction that has decayed, 0.354 is $2^{-1.5}$ (taking 1.5 as the number of half-lives), and 0.0498 is $e^{-3}$.
+
+@mc
+(HL) The activity $A$ of a sample is measured at intervals and $\ln A$ is plotted against time $t$. What does the graph show?
+A. A curve of decreasing gradient that approaches zero
+B. A straight line whose gradient is $-\dfrac{1}{T_{1/2}}$
+C. A straight line whose gradient is $-T_{1/2}$
+D. A straight line whose gradient is $-\lambda$
+= D | Taking logarithms of $A = A_0e^{-\lambda t}$ gives $\ln A = \ln A_0 - \lambda t$, a straight line of gradient $-\lambda$ and intercept $\ln A_0$. A curve approaching zero describes a graph of $A$ itself against $t$, and the gradient is $-\dfrac{\ln 2}{T_{1/2}}$, not $-\dfrac{1}{T_{1/2}}$.
+
+@mc
+(HL) The half-life of a nuclide is thought to be about $10^{9}$ years. How could it be determined?
+A. Measure the activity of a sample every year and plot a decay curve.
+B. Measure the activity of a sample of known mass and calculate the number of nuclei.
+C. Measure the time for the activity of a sample to halve.
+D. Heat a sample strongly to speed up the decay, and then scale the result.
+= B | Over any practical time the activity barely changes, so a decay curve cannot be drawn. Instead the number of nuclei $N$ is found from the mass and the molar mass, the activity $A$ is measured, and $T_{1/2} = \dfrac{N\ln 2}{A}$. Heating does not change the rate of decay.
+
+@mc
+A pure sample of nuclide X decays to a stable daughter nuclide Y. What is $\dfrac{\text{number of Y nuclei}}{\text{number of X nuclei}}$ after two half-lives?
+A. 0.25
+B. 0.75
+C. 3.0
+D. 4.0
+= C | After two half-lives a quarter of X remains and three quarters have become Y, so the ratio is $\dfrac{0.75}{0.25} = 3.0$. 0.25 and 0.75 are the fractions of X and Y, not their ratio, and 4.0 is the factor by which X has decreased.
+
+@mc
+The activity per gram of carbon in a wooden tool is one eighth of the activity per gram of carbon in living wood. The half-life of carbon-14 is 5730 years. What is the approximate age of the tool?
+A. 5730 years
+B. 11 500 years
+C. 17 200 years
+D. 45 800 years
+= C | One eighth is $\left(\tfrac{1}{2}\right)^3$, so three half-lives have passed: $3 \times 5730 \approx 17\,200$ years. 11 500 years is two half-lives, and 45 800 years multiplies the half-life by 8 instead of finding the number of halvings.
+
+@sa 2
+State what is meant by the statement that radioactive decay is *random* and *spontaneous*.
+= Markscheme: random: the time at which a particular nucleus decays cannot be predicted; each nucleus has a constant probability of decaying per unit time [1]; spontaneous: the decay is not affected by external conditions such as temperature, pressure or chemical combination [1].
+
+@sa 2
+State two sources of background radiation, and explain why the background count rate must be measured in an experiment to determine half-life.
+= Markscheme: any two of: radon gas from rocks / rocks and soil / cosmic rays / food and drink, e.g. potassium-40 / medical uses / building materials [1]; the detector records background as well as the source, so the background must be subtracted from each reading to obtain the count rate due to the source alone; otherwise the half-life is overestimated [1].
+
+@sa 2
+The activity of a sample falls from 3200 Bq to 200 Bq in 36 days. Determine the half-life of the sample.
+= Markscheme: $\dfrac{3200}{200} = 16 = 2^4$, so four half-lives [1]; $T_{1/2} = \dfrac{36}{4} = 9.0$ days [1].
+
+@sa 2
+(HL) Starting from $N = N_0e^{-\lambda t}$, show that $\lambda = \dfrac{\ln 2}{T_{1/2}}$.
+= Markscheme: when $t = T_{1/2}$, $N = \dfrac{N_0}{2}$, so $\dfrac{1}{2} = e^{-\lambda T_{1/2}}$ [1]; taking natural logarithms, $\ln 2 = \lambda T_{1/2}$, so $\lambda = \dfrac{\ln 2}{T_{1/2}}$ [1].
+
+@sa 3
+(HL) Strontium-90 has a half-life of 28.8 years. Calculate the activity of 1.0 μg of pure strontium-90. Take the mass of one atom as 90 u.
+= Markscheme: $N = \dfrac{1.0 \times 10^{-9}}{90 \times 1.661 \times 10^{-27}} = 6.69 \times 10^{15}$ [1]; $\lambda = \dfrac{0.693}{28.8 \times 3.16 \times 10^{7}} = 7.62 \times 10^{-10}$ s⁻¹ [1]; $A = \lambda N = 5.1 \times 10^{6}$ Bq [1].
+
+@sa 3
+(HL) A radioactive nuclide has a half-life of 6.0 hours. Calculate the time taken for the activity of a sample to fall to 10% of its initial value.
+= Markscheme: $0.10 = e^{-\lambda t}$, so $t = \dfrac{\ln 10}{\lambda}$ [1]; $\lambda = \dfrac{\ln 2}{6.0} = 0.116$ h⁻¹ [1]; $t = \dfrac{2.303}{0.116} = 19.9$ h [1]. Accept 20 h.
+
+@sa 2
+A student records the number of counts in successive 10-second intervals from a long-lived source. The numbers vary from one interval to the next. Explain why, and suggest how she could reduce the effect of this variation on her result.
+= Markscheme: decay is random, so the number of decays in equal intervals fluctuates around a mean [1]; count for a longer time / repeat and average / use a larger total count, since the percentage uncertainty is smaller for larger counts [1].
+
+@sa 3
+A hospital chooses a radioactive tracer to be injected into a patient to image an organ. Explain why the tracer should emit gamma rays and should have a half-life of a few hours.
+= Markscheme: gamma rays are penetrating, so they leave the body and can be detected outside it [1]; they are weakly ionising, so cause less damage to tissue than alpha or beta [1]; a half-life of a few hours lasts long enough for the image to be taken, but the activity falls quickly afterwards so the patient's total dose is small [1].
+
+@sa 2
+(HL) A sample contains 5.0 g of a radioactive nuclide of half-life 2.6 years. Calculate the mass of this nuclide that remains after 10.0 years.
+= Markscheme: $m = 5.0 \times \left(\tfrac{1}{2}\right)^{10.0/2.6}$ or $5.0e^{-(0.693/2.6) \times 10.0}$ [1]; $= 0.35$ g [1].
+
+@st 10 Measuring a half-life
+A student measures the count rate from a radioactive source with a GM tube. Before the source is brought in, she measures a background count rate of 24 counts per minute.
+| Time / min | Measured count rate / min⁻¹ |
+|---|---|
+| 0 | 844 |
+| 5 | 641 |
+| 10 | 480 |
+| 15 | 372 |
+| 20 | 279 |
+| 25 | 219 |
+| 30 | 171 |
+| 40 | 106 |
+(a) Calculate the corrected count rate at $t = 0$ and at $t = 40$ min. [2]
+(b) Describe how the student should use the data to determine the half-life graphically. [2]
+(c) Use the data to estimate the half-life of the source. [2]
+(d) Predict the measured count rate at $t = 60$ min. [2]
+(e) Explain why the points do not lie exactly on a smooth curve. [1]
+(f) State why the source and the GM tube must stay in the same positions throughout. [1]
+= (a) $844 - 24 = 820$ min⁻¹ [1]; $106 - 24 = 82$ min⁻¹ [1].
+(b) plot the corrected count rate against time and draw a smooth best-fit curve [1]; read the time for the count rate to fall from any value to half that value, and average several such readings [1].
+(c) the corrected rate falls from 820 to 410 min⁻¹ between 10 min (456) and 15 min (348) [1]; $T_{1/2} \approx 12$ min [1]. Accept 11–13 min.
+(d) 60 min is 5 half-lives, so corrected rate $= \dfrac{820}{32} \approx 26$ min⁻¹ [1]; measured rate $\approx 26 + 24 = 50$ min⁻¹ [1]. ECF from (c).
+(e) radioactive decay is random, so counts fluctuate about the expected values [1].
+(f) the count rate depends on distance / on the fraction of the radiation reaching the tube, so only the change due to decay is measured [1].
+
+@st 10 (HL) A logarithmic graph of activity
+The activity $A$ of a sample of a short-lived nuclide is measured every 20 minutes.
+| $t$ / min | $A$ / Bq | $\ln(A\ /\ \text{Bq})$ |
+|---|---|---|
+| 0 | 4500 | 8.41 |
+| 20 | 2840 | 7.95 |
+| 40 | 1790 | |
+| 60 | 1130 | 7.03 |
+| 80 | 710 | |
+| 100 | 450 | 6.11 |
+(a) Complete the table. [1]
+(b) Explain why a graph of $\ln A$ against $t$ is expected to be a straight line. [2]
+(c) Determine the decay constant of the nuclide, in min⁻¹. [3]
+(d) Calculate the half-life of the nuclide. [1]
+(e) Calculate the number of undecayed nuclei at $t = 0$. [2]
+(f) State the significance of the intercept on the $\ln A$ axis. [1]
+= (a) 7.49 and 6.57 [1].
+(b) $A = A_0e^{-\lambda t}$ gives $\ln A = \ln A_0 - \lambda t$ [1]; which has the form $y = c + mx$, with gradient $-\lambda$ [1].
+(c) gradient $= \dfrac{6.11 - 8.41}{100 - 0}$ (or from a best-fit line) [1]; $= -0.0230$ min⁻¹ [1]; $\lambda = 0.0230$ min⁻¹ [1].
+(d) $T_{1/2} = \dfrac{0.693}{0.0230} = 30$ min [1].
+(e) $\lambda = \dfrac{0.0230}{60} = 3.83 \times 10^{-4}$ s⁻¹ [1]; $N_0 = \dfrac{A_0}{\lambda} = \dfrac{4500}{3.83 \times 10^{-4}} = 1.2 \times 10^{7}$ [1].
+(f) intercept $= \ln A_0$, giving the initial activity / the activity at $t = 0$ [1].
+
+@st 9 (HL) A very long half-life
+A student is given a 1.00 g sample of pure uranium-238. The activity of the sample is measured as $1.24 \times 10^{4}$ Bq.
+(a) Explain why the half-life of uranium-238 cannot be found by measuring how its activity changes with time. [1]
+(b) Calculate the number of uranium-238 nuclei in the sample. Take the mass of one atom as 238 u. [2]
+(c) Determine the half-life of uranium-238, in years. [3]
+(d) The sample is in fact a thin disc, and the student measures its activity with a GM tube placed close to one face. Suggest two reasons why the count rate is much smaller than $1.24 \times 10^{4}$ s⁻¹. [2]
+(e) State one assumption made in (c). [1]
+= (a) the activity changes by an immeasurably small amount over any practical time / the half-life is far longer than the experiment [1].
+(b) $N = \dfrac{1.00 \times 10^{-3}}{238 \times 1.661 \times 10^{-27}}$ [1]; $= 2.53 \times 10^{21}$ [1].
+(c) $\lambda = \dfrac{A}{N} = \dfrac{1.24 \times 10^{4}}{2.53 \times 10^{21}} = 4.90 \times 10^{-18}$ s⁻¹ [1]; $T_{1/2} = \dfrac{\ln 2}{\lambda} = 1.41 \times 10^{17}$ s [1]; $= 4.5 \times 10^{9}$ years [1].
+(d) any two of: radiation is emitted in all directions, so only a fraction enters the tube / alpha particles are absorbed within the sample itself or by air and the tube window / the GM tube does not detect every particle that enters it / dead time [2].
+(e) the measured activity is due to uranium-238 alone (no daughter products contribute) / the sample is pure [1].
+
+@st 8 (HL) Dating a rock
+Potassium-40 decays to argon-40 with a half-life of $1.25 \times 10^{9}$ years. Argon is a gas that cannot escape from solid rock once the rock has formed, and none is present when the rock forms. In a rock sample, the ratio $\dfrac{\text{number of argon-40 atoms}}{\text{number of potassium-40 atoms}}$ is 0.35. Assume that every potassium-40 decay produces argon-40.
+(a) Explain why the original number of potassium-40 atoms was 1.35 times the present number. [1]
+(b) Determine the age of the rock. [4]
+(c) Explain why this method cannot be used for a rock that is only a few thousand years old. [2]
+(d) State one reason why the true age may differ from your answer. [1]
+= (a) every argon-40 atom was once a potassium-40 atom, so $N_0 = N_K + N_{Ar} = N_K + 0.35N_K = 1.35N_K$ [1].
+(b) $\dfrac{N}{N_0} = \dfrac{1}{1.35} = e^{-\lambda t}$ [1]; $\lambda = \dfrac{0.693}{1.25 \times 10^{9}} = 5.55 \times 10^{-10}$ y⁻¹ [1]; $t = \dfrac{\ln 1.35}{\lambda}$ [1]; $= 5.4 \times 10^{8}$ years [1].
+(c) in a few thousand years only a tiny fraction of the potassium-40 decays [1]; so the amount of argon-40 would be too small to measure accurately / the ratio would have a very large percentage uncertainty [1].
+(d) some argon may have escaped / not all potassium-40 decays produce argon-40 (some produce calcium-40) / argon may have been present initially [1].
+
+@st 9 (HL) A medical tracer
+A hospital uses a gamma-emitting tracer with a half-life of 6.0 hours. A patient must receive an activity of 400 MBq at the moment of injection, at 14:00. The tracer is prepared in a laboratory at 08:00 on the same day.
+(a) Calculate the activity that must be prepared at 08:00. [2]
+(b) Calculate the number of tracer nuclei injected into the patient. [3]
+(c) Calculate the activity of the tracer remaining in the patient at 14:00 the next day, assuming none is excreted. [2]
+(d) In practice the activity in the body falls faster than this. Suggest why. [1]
+(e) Suggest why the tracer must be prepared on the same day it is used. [1]
+= (a) 6 hours is one half-life [1]; $2 \times 400 = 800$ MBq [1].
+(b) $\lambda = \dfrac{0.693}{6.0 \times 3600} = 3.21 \times 10^{-5}$ s⁻¹ [1]; $N = \dfrac{A}{\lambda} = \dfrac{4.00 \times 10^{8}}{3.21 \times 10^{-5}}$ [1]; $= 1.2 \times 10^{13}$ [1].
+(c) 24 h is 4 half-lives [1]; $\dfrac{400}{16} = 25$ MBq [1].
+(d) the tracer is also removed from the body by biological processes, e.g. excreted in urine [1].
+(e) its short half-life means its activity falls substantially within hours, so it cannot be stored for long [1].
+
+@st 7 Background radiation survey
+Before an experiment, a student measures the background count in six separate 1-minute intervals: 18, 25, 21, 16, 23, 19 counts.
+(a) Calculate the mean background count rate, with its uncertainty, using half the range. [2]
+(b) Explain why the readings differ even though nothing in the laboratory changes. [1]
+(c) A source is placed near the GM tube and the measured count rate is 152 counts per minute. Calculate the count rate due to the source. [1]
+(d) Later in the experiment, the measured count rate has fallen to 30 counts per minute. Discuss whether this reading is useful for finding the half-life of the source. [2]
+(e) Suggest one improvement to the measurement of background. [1]
+= (a) mean $= \dfrac{122}{6} = 20.3$ min⁻¹ [1]; uncertainty $= \dfrac{25 - 16}{2} = 4.5$ min⁻¹, so $(20 \pm 5)$ min⁻¹ [1].
+(b) radioactive decay (and the arrival of cosmic rays) is random [1].
+(c) $152 - 20 = 132$ min⁻¹ [1]. Accept 131–132 min⁻¹.
+(d) the corrected rate is only about 10 min⁻¹ [1]; this is comparable to the uncertainty of about 5 min⁻¹ in the background, so the percentage uncertainty is about 50% and the reading is of little use [1].
+(e) count for a longer total time (e.g. 10 minutes or more) / take more readings [1].
+
+@st 7 (HL) The source in a smoke detector
+A smoke detector contains a source of americium-241, an alpha emitter with a half-life of 432 years. The activity of the source is 37 kBq.
+(a) Calculate the number of americium-241 nuclei in the source. [2]
+(b) Calculate the mass of americium-241 in the source. Take the mass of one atom as 241 u. [1]
+(c) Calculate the percentage decrease in the activity over the 10-year working life of the detector. [2]
+(d) Explain why an alpha emitter is suitable for this application and is not a hazard to people in the room. [2]
+= (a) $\lambda = \dfrac{0.693}{432 \times 3.16 \times 10^{7}} = 5.08 \times 10^{-11}$ s⁻¹ [1]; $N = \dfrac{A}{\lambda} = \dfrac{3.7 \times 10^{4}}{5.08 \times 10^{-11}} = 7.3 \times 10^{14}$ [1].
+(b) $m = 7.3 \times 10^{14} \times 241 \times 1.661 \times 10^{-27} = 2.9 \times 10^{-10}$ kg [1].
+(c) $\dfrac{A}{A_0} = \left(\tfrac{1}{2}\right)^{10/432} = 0.984$ [1]; decrease $= 1.6\%$ [1].
+(d) alpha particles are strongly ionising, so they ionise the air in the detector chamber and allow a current to flow (smoke absorbs them and reduces the current) [1]; they have a range of only a few cm in air and are stopped by the casing, so none reach people in the room [1].

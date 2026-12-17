@@ -1,0 +1,348 @@
+title: Final accounts: statement of profit or loss
+subject: IB Business Management SL · Original question bank
+note: Original practice questions for 3.4 Final accounts (purpose of accounts, statement of profit or loss, principles and ethics of accounting). All businesses and figures are invented. Statements follow the IB layout; tax is charged on profit before tax at the rate stated. Each 10-mark part has expected points and a brief level guide.
+intro: Final accounts are used by stakeholders: shareholders and potential investors (profitability, dividends), managers (decision-making and control), banks and suppliers (ability to pay), employees and unions (pay claims, job security), government (tax) and competitors (benchmarking).
+intro: Statement of profit or loss layout: sales revenue − cost of sales = gross profit; gross profit − expenses = profit before interest and tax; − interest = profit before tax; − tax = profit for period; − dividends = retained profit.
+intro: Cost of sales is the direct cost of the goods sold; for a trading business, cost of sales = opening stock + purchases − closing stock.
+intro: Only revenue expenditure (expenses) and depreciation appear as costs; buying non-current assets and repaying the capital of a loan do not, although loan interest does.
+intro: Accounting ethics: accounts should be honest and comply with accounting rules; inflating revenue, hiding costs or overvaluing stock misleads stakeholders.
+
+@mc
+Which stakeholder of Halvard Ltd is most likely to use its final accounts mainly to judge whether a new loan could be repaid with interest?
+A. A trade union representing its workers
+B. A bank considering a loan application
+C. A local community group near its factory
+D. The tax authority of the country
+= B | A lender examines profit, cash and existing debts to assess whether loan interest and repayments can be met. A union is mainly interested in pay and job security, a community group in local effects, and the tax authority in the profit on which tax is due.
+
+@mc
+Meadowlark Ltd had sales revenue of \$380 000, cost of sales of \$228 000 and expenses of \$97 000. What was its gross profit?
+A. \$55 000
+B. \$131 000
+C. \$152 000
+D. \$283 000
+= C | Gross profit = sales revenue − cost of sales = \$380 000 − \$228 000 = \$152 000. \$55 000 also subtracts expenses (profit before interest and tax), \$283 000 subtracts expenses instead of cost of sales, and \$131 000 is cost of sales minus expenses, which has no meaning.
+
+@mc
+Torrent Ltd's profit before interest and tax was \$84 000 and its interest was \$9 000. Tax is charged at 25% of profit before tax. What was its profit for period?
+A. \$54 000
+B. \$56 250
+C. \$63 000
+D. \$75 000
+= B | Profit before tax = \$84 000 − \$9 000 = \$75 000; tax = 25% × \$75 000 = \$18 750; profit for period = \$56 250. \$54 000 wrongly charges tax on profit before interest, \$63 000 takes tax off but ignores interest, and \$75 000 is profit before tax.
+
+@mc
+Ridgeback Ltd paid 40% of its profit for period as dividends and kept the rest, which gave retained profit of \$48 000. How much did it pay in dividends?
+A. \$19 200
+B. \$28 800
+C. \$32 000
+D. \$80 000
+= C | Retained profit is 60% of profit for period, so profit for period = \$48 000 ÷ 0.6 = \$80 000 and dividends = 40% × \$80 000 = \$32 000. \$19 200 is 40% of retained profit, \$28 800 is 60% of retained profit, and \$80 000 is the profit for period.
+
+@mc
+In its last financial year, Cobble Lane Books had opening stock of \$14 000, made purchases of \$96 000 and had closing stock of \$18 000. What was its cost of sales?
+A. \$78 000
+B. \$92 000
+C. \$100 000
+D. \$128 000
+= B | Cost of sales = opening stock + purchases − closing stock = \$14 000 + \$96 000 − \$18 000 = \$92 000. \$78 000 ignores opening stock, \$100 000 swaps opening and closing stock, and \$128 000 adds closing stock instead of subtracting it.
+
+@mc
+Which of the following items appears in a company's statement of profit or loss?
+A. Interest paid on the bank loan during the year
+B. The value of the bank loan still outstanding
+C. The amount of share capital issued
+D. The cash held in the company's bank account
+= A | Interest is a cost of the year, deducted from profit before interest and tax. The outstanding loan, share capital and cash are balances at a point in time, so they appear in the statement of financial position.
+
+@mc
+Which change, on its own, would reduce a clothing retailer's gross profit?
+A. An increase in the price it pays for its stock
+B. An increase in the interest rate on its loan
+C. An increase in the rent for its shops
+D. An increase in the dividend paid to shareholders
+= A | Gross profit = sales revenue − cost of sales, and the price paid for stock is part of cost of sales. Rent is an expense deducted after gross profit, interest after profit before interest and tax, and dividends are paid out of profit for period.
+
+@mc
+Oriel Ltd's profit for period was \$60 000 after tax at 25% of profit before tax. Its interest was \$6 000. What was its profit before interest and tax?
+A. \$66 000
+B. \$75 000
+C. \$81 000
+D. \$86 000
+= D | Profit before tax = \$60 000 ÷ 0.75 = \$80 000, so profit before interest and tax = \$80 000 + \$6 000 = \$86 000. \$66 000 forgets to add back the tax, \$75 000 adds 25% of profit for period instead of dividing by 0.75 and ignores interest, and \$81 000 makes the same tax error but adds back interest.
+
+@mc
+In a statement of profit or loss, which item is deducted from profit before tax to give profit for period?
+A. Interest on loans
+B. Cost of sales
+C. Dividends to shareholders
+D. Corporation tax
+= D | Profit for period is what remains after tax has been deducted from profit before tax. Interest is deducted before this point, cost of sales is deducted to find gross profit, and dividends are deducted afterwards to give retained profit.
+
+@sa 2
+Define the term statement of profit or loss.
+= A financial statement that records a firm's revenue and costs over a period of time, usually a year [1], showing whether it made a profit or a loss and how that profit was used (tax, dividends, retained profit) [1].
+
+@sa 4
+Novaline Ltd is a private limited company. Explain why two different stakeholder groups would be interested in its final accounts.
+= Award [2] for each stakeholder explained, up to [4]:
+- Shareholders: to see whether the firm is profitable and whether dividends are likely, and to judge the value of their investment [2].
+- Banks or other lenders: to judge whether Novaline can meet interest payments and repay loans before lending more [2].
+- Suppliers: to judge whether Novaline will be able to pay for goods supplied on credit [2].
+- Employees and trade unions: to support pay claims and assess job security [2].
+- Managers: to monitor performance against targets and plan [2].
+
+@sa 3
+Ardent Optics had the following results for the year.
+| Item | \$ |
+|---|---|
+| Sales revenue | 512 000 |
+| Cost of sales | 301 000 |
+| Wages and salaries | 94 000 |
+| Rent | 36 000 |
+| Marketing | 18 500 |
+| Depreciation | 12 000 |
+| Interest on loan | 7 000 |
+Calculate Ardent Optics' gross profit and profit before interest and tax.
+= Gross profit = \$512 000 − \$301 000 = \$211 000 [1].
+Expenses = \$94 000 + \$36 000 + \$18 500 + \$12 000 = \$160 500 [1] (interest is not an expense in this calculation).
+Profit before interest and tax = \$211 000 − \$160 500 = \$50 500 [1]. ECF from gross profit.
+
+@sa 3
+Juniper Home Store had opening stock of \$22 500, purchases of \$141 000 and closing stock of \$19 800 for the year. Its sales revenue was \$236 000. Calculate its cost of sales and its gross profit.
+= Cost of sales = \$22 500 + \$141 000 − \$19 800 [1] = \$143 700 [1].
+Gross profit = \$236 000 − \$143 700 = \$92 300 [1]. ECF from cost of sales.
+
+@sa 5
+Tidewell Ltd has provided the following information for the year ended 31 December 2025: sales revenue \$640 000; cost of sales \$352 000; expenses \$188 000; interest \$14 000; tax at 25% of profit before tax; dividends \$30 000. Construct Tidewell's statement of profit or loss.
+= Award [1] for each correct pair of lines, up to [5]:
+| Tidewell Ltd, statement of profit or loss for the year ended 31 December 2025 | \$ |
+|---|---|
+| Sales revenue | 640 000 |
+| Cost of sales | 352 000 |
+| Gross profit | 288 000 |
+| Expenses | 188 000 |
+| Profit before interest and tax | 100 000 |
+| Interest | 14 000 |
+| Profit before tax | 86 000 |
+| Tax | 21 500 |
+| Profit for period | 64 500 |
+| Dividends | 30 000 |
+| Retained profit | 34 500 |
+Gross profit [1]; profit before interest and tax [1]; profit before tax [1]; tax and profit for period [1]; retained profit and a correct title/layout [1]. Apply ECF.
+
+@sa 2
+Explain the difference between gross profit and profit before interest and tax.
+= Gross profit is sales revenue minus cost of sales, i.e. the profit made on trading before overheads are paid [1]. Profit before interest and tax is gross profit minus expenses (overheads such as rent, salaries and marketing), so it shows the profit from the firm's operations as a whole [1].
+
+@sa 4
+Over two years, Arcadia Juices' sales revenue rose by 18% but its profit for period fell. Explain two possible reasons for this.
+= Award [2] for each reason explained, up to [4]:
+- Cost of sales rose faster than revenue, e.g. fruit prices increased or discounts were given to win sales, so gross profit fell [2].
+- Expenses rose, e.g. extra marketing or salaries to support growth, reducing profit before interest and tax [2].
+- Interest rose because the firm borrowed more to expand, or interest rates went up [2].
+- Tax rates increased [1]. (Accept any reason linked to a line of the statement of profit or loss.)
+
+@sa 3
+Peregrine Ltd made a profit for period of \$210 000. It has 1 200 000 shares and the board pays a dividend of \$0.06 per share.
+(i) Calculate the total dividend paid. [1]
+(ii) Calculate the retained profit. [1]
+(iii) State where the retained profit appears in Peregrine's statement of financial position. [1]
+= (i) 1 200 000 × \$0.06 = \$72 000 [1].
+(ii) \$210 000 − \$72 000 = \$138 000 [1]. ECF from (i).
+(iii) It is added to retained earnings in the equity section [1].
+
+@sa 2
+Explain why the statement of profit or loss of a sole trader does not include a dividends line.
+= Dividends are payments of profit to shareholders [1]; a sole trader has no shares or shareholders because the business is owned by one person, who keeps all of the profit [1].
+
+@sa 4
+Outline why each of the following stakeholders might examine the statement of profit or loss of Corvia Ltd, a large cement producer.
+(i) The tax authority [2]
+(ii) A trade union representing Corvia's workers [2]
+= (i) Corporation tax is charged on profit before tax [1], so the tax authority checks that profit has been reported accurately and the correct tax has been paid [1].
+(ii) A rising profit may support a claim for higher pay or bonuses [1]; falling profits or losses may signal job cuts, so the union can prepare to protect members' jobs [1].
+
+@sa 2
+Ballantyne Ltd made a profit before tax of \$145 000. The rate of corporation tax is 22%. Calculate its tax and its profit for period.
+= Tax = 22% × \$145 000 = \$31 900 [1].
+Profit for period = \$145 000 − \$31 900 = \$113 100 [1].
+
+@sa 4
+Near the end of the financial year, the sales director of Orvane Ltd asks the accountant to include in this year's accounts an order worth \$90 000 that the customer will receive and pay for next year, so that the sales target is met. Explain why this would be unethical.
+= It overstates this year's revenue and profit [1], so the accounts would not give a true and fair view of performance [1]. Stakeholders such as shareholders, banks and the tax authority would make decisions on misleading information, e.g. lending or investing on the basis of inflated profit [1]. It also benefits the director personally (meeting a target or bonus) at the expense of honesty, and next year's revenue would be understated [1].
+
+@st 10 Kettle and Crumb Ltd: first year's results
+Kettle and Crumb Ltd runs a café. The following data relate to its first year of trading, ending 31 August 2026.
+| Item | \$ |
+|---|---|
+| Wages | 81 000 |
+| Sales revenue | 268 000 |
+| Interest on loan | 3 200 |
+| Rent | 30 000 |
+| Cost of sales (food and drink) | 92 400 |
+| Dividends | 10 000 |
+| Utilities | 9 600 |
+| Depreciation of equipment | 6 000 |
+Tax is charged at 20% of profit before tax.
+(a) Define the term gross profit. [2]
+(b) Construct the statement of profit or loss for Kettle and Crumb Ltd for the year ended 31 August 2026. [5]
+(c) Explain why the café's bank would be interested in this statement. [3]
+= (a) The profit made from trading [1], calculated as sales revenue minus cost of sales, before expenses are deducted [1].
+(b)
+| Kettle and Crumb Ltd, statement of profit or loss for the year ended 31 August 2026 | \$ |
+|---|---|
+| Sales revenue | 268 000 |
+| Cost of sales | 92 400 |
+| Gross profit | 175 600 |
+| Expenses | 126 600 |
+| Profit before interest and tax | 49 000 |
+| Interest | 3 200 |
+| Profit before tax | 45 800 |
+| Tax | 9 160 |
+| Profit for period | 36 640 |
+| Dividends | 10 000 |
+| Retained profit | 26 640 |
+Award [1] gross profit; [1] expenses of \$126 600 (wages, rent, utilities, depreciation); [1] profit before interest and tax and profit before tax; [1] tax and profit for period; [1] retained profit with correct layout. ECF.
+(c) The café has a loan, so the bank wants to know whether profits cover interest [1]: profit before interest and tax of \$49 000 is about 15 times the interest of \$3 200 [1], suggesting the café can afford its loan and may be a safe borrower if it asks for more finance [1].
+
+@st 10 Brisa Apparel Ltd: more sales, less profit
+Brisa Apparel Ltd designs and sells sportswear. Its managers are puzzled that profit fell in 2026 even though sales grew. Tax is 25% of profit before tax in both years.
+| | 2025 (\$) | 2026 (\$) |
+|---|---|---|
+| Sales revenue | 820 000 | 940 000 |
+| Cost of sales | 451 000 | 573 400 |
+| Expenses | 262 000 | 301 000 |
+| Interest | 12 000 | 21 000 |
+(a) State two stakeholder groups, other than managers, that would be concerned by a fall in Brisa's profit. [2]
+(b) Calculate Brisa's profit for period in 2025 and in 2026. [4]
+(c) Using your answers and the data, explain two reasons why Brisa's profit fell. [4]
+= (a) Any two, e.g. shareholders [1], banks or lenders [1]; accept employees or suppliers.
+(b) 2025: gross profit \$369 000; profit before interest and tax \$107 000; profit before tax \$95 000 [1]; tax \$23 750; profit for period \$71 250 [1].
+2026: gross profit \$366 600; profit before interest and tax \$65 600; profit before tax \$44 600 [1]; tax \$11 150; profit for period \$33 450 [1].
+(c) Award [2] for each reason, up to [4]:
+- Cost of sales rose by 27% while revenue rose by only 15%, so cost of sales went from 55% to 61% of revenue and gross profit actually fell slightly (\$369 000 to \$366 600) [2]; e.g. higher fabric prices or heavy discounting.
+- Expenses rose by \$39 000 and interest by \$9 000, possibly due to growth spending and new borrowing, cutting profit before tax by more than half [2].
+
+@st 10 Tomasz Plumbing Ltd: a service business
+Tomasz runs a plumbing business as a private limited company. For the year just ended: revenue from jobs \$96 500; materials used on jobs \$28 400 (treated as cost of sales); van running costs \$7 800; insurance \$2 300; phone \$1 100; depreciation of the van \$4 000; interest on the van loan \$900. Tax is 20% of profit before tax. No dividends were paid.
+(a) Outline why the materials used on jobs are treated as cost of sales while insurance is treated as an expense. [2]
+(b) Construct Tomasz Plumbing Ltd's statement of profit or loss for the year. [4]
+(c) Explain two ways in which Tomasz could increase his profit for period. [4]
+= (a) Materials are a direct cost of each job, varying with the work done [1]; insurance is an overhead (indirect cost) paid whatever the number of jobs [1].
+(b) Gross profit = \$96 500 − \$28 400 = \$68 100 [1]; expenses = \$15 200, so profit before interest and tax = \$52 900 [1]; profit before tax = \$52 000 [1]; tax = \$10 400 and profit for period = \$41 600 [1]. Retained profit = \$41 600 (no dividends). Accept the answer in table form.
+(c) Award [2] for each way explained, up to [4]:
+- Raise prices for call-outs or emergency work, increasing revenue per job if customers accept it [2].
+- Buy materials in bulk or from cheaper suppliers to reduce cost of sales [2].
+- Reduce expenses, e.g. plan routes to cut van running costs [2].
+- Take on more jobs per week (better scheduling), as overheads are mostly fixed [2].
+
+@st 20 Larchmont Ltd: how much to pay shareholders?
+Larchmont Ltd makes kitchen appliances. Its results for the year ended 30 June 2026 are: sales revenue \$1 450 000; cost of sales \$798 000; expenses \$412 000; interest \$26 000. Tax is 25% of profit before tax. The board must decide on dividends.
+- Option A: pay 60% of profit for period as dividends (as in previous years).
+- Option B: pay only 20% as dividends and use retained profit to help fund a \$150 000 production line for energy-efficient ovens.
+Many of Larchmont's shareholders are retired people who rely on dividends for income. Larchmont's bank has offered a loan for the production line at 9% interest.
+(a) Define the term retained profit. [2]
+(b) Construct Larchmont's statement of profit or loss up to profit for period. [5]
+(c) Calculate the retained profit under Option A and under Option B. [3]
+(d) Evaluate the two dividend options for Larchmont. [10]
+= (a) The part of profit for period that is kept in the business after dividends have been paid [1], used as an internal source of finance [1].
+(b) Gross profit = \$652 000 [1]; profit before interest and tax = \$240 000 [1]; profit before tax = \$214 000 [1]; tax = \$53 500 [1]; profit for period = \$160 500 [1]. ECF.
+(c) Option A: dividends = 60% × \$160 500 = \$96 300, so retained profit = \$64 200 [1]. Option B: dividends = \$32 100 [1], so retained profit = \$128 400 [1]. ECF from (b).
+(d) Expected points:
+- Option A keeps shareholders who rely on dividend income satisfied and maintains a stable dividend policy; a sudden cut may cause shareholders to sell or lose confidence.
+- But Option A retains only \$64 200, so about \$85 800 of the \$150 000 must be borrowed, adding about \$7 700 a year in interest at 9% on top of the existing \$26 000.
+- Option B funds most of the production line internally (\$128 400), with no interest or repayments, and only \$21 600 needs to be found elsewhere.
+- Dividends fall by \$64 200 under Option B, which may anger retired shareholders.
+- If energy-efficient ovens are successful, future profit and dividends could rise, benefiting shareholders in the long term.
+- A compromise (e.g. 40% payout) or explaining the strategy to shareholders could reduce opposition.
+Conclusion: a justified judgement, e.g. Option B because internal finance avoids extra interest and supports long-term growth, provided the board communicates its reasons; or Option A if shareholder relations are critical and the loan is affordable.
+Level guide: 9–10 = balanced evaluation using the calculations and stakeholder interests, justified conclusion; 7–8 = balanced with some use of data; 5–6 = both options analysed with limited data or weak conclusion; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Pebble Bay Gifts: valuing the closing stock
+Pebble Bay Gifts is a seaside gift shop. For the year just ended its sales revenue was \$184 000, opening stock was \$21 000, purchases were \$108 500 and its expenses were \$52 300. The owner, Hana, valued the closing stock at \$24 500. However, \$6 000 of this stock is damaged or out of fashion and could only be sold at a large discount; a fair value for the closing stock is \$18 500.
+Cost of sales = opening stock + purchases − closing stock.
+(a) Define the term cost of sales. [2]
+(b) Using Hana's stock value of \$24 500, calculate the cost of sales, the gross profit and the profit before interest and tax. [4]
+(c) Explain how using the fair value of closing stock would change the profit, and why Hana's valuation is unethical. [4]
+= (a) The direct costs of producing or buying the goods that were sold in the period [1], e.g. the cost of the stock sold by a shop [1].
+(b) Cost of sales = \$21 000 + \$108 500 − \$24 500 = \$105 000 [1]. Gross profit = \$184 000 − \$105 000 = \$79 000 [1]. Profit before interest and tax = \$79 000 − \$52 300 [1] = \$26 700 [1].
+(c) With closing stock of \$18 500, cost of sales rises to \$111 000, so gross profit and profit before interest and tax fall by \$6 000 (to \$73 000 and \$20 700) [1]. Hana's valuation overstates both profit and the value of assets [1]; stakeholders such as a lender or a potential buyer of the shop would be misled [1], and it would also understate costs in a way that reduces this year's accuracy and shifts the loss into a later year [1].
+
+@st 10 Harrow Logistics Ltd: completing the accounts
+Part of Harrow Logistics Ltd's statement of profit or loss is shown below. Tax is charged at 24% of profit before tax.
+| Item | \$ |
+|---|---|
+| Sales revenue | 2 300 000 |
+| Cost of sales | ? |
+| Gross profit | 920 000 |
+| Expenses | 610 000 |
+| Profit before interest and tax | ? |
+| Interest | 45 000 |
+| Profit before tax | ? |
+| Tax | ? |
+| Profit for period | ? |
+| Dividends | 120 000 |
+| Retained profit | ? |
+(a) Define the term profit for period. [2]
+(b) Calculate the missing figures. [4]
+(c) Harrow's drivers are negotiating a pay rise. Explain how their trade union might use this statement of profit or loss. [4]
+= (a) The profit left after all costs, including interest and tax, have been deducted from revenue [1]; it belongs to the owners and is either paid as dividends or retained [1].
+(b) Cost of sales = \$1 380 000 [1]; profit before interest and tax = \$310 000 and profit before tax = \$265 000 [1]; tax = \$63 600 and profit for period = \$201 400 [1]; retained profit = \$81 400 [1].
+(c) The union can show that Harrow is profitable, with a profit for period of \$201 400 [1], and that \$120 000 was paid to shareholders as dividends [1], arguing that the firm can afford to share more of its profit with the drivers who earn it [1]. However, the employer may reply that profit is needed for reinvestment (only \$81 400 was retained) or that the profit is small relative to revenue, so the union would need to consider whether a pay rise threatens jobs [1].
+
+@st 10 Quillstack Ltd: a software company's revenue streams
+Quillstack Ltd sells accounting software by annual subscription. In the year just ended it had 3 400 subscribers paying \$480 each, earned \$214 000 from set-up and training fees, and received \$90 000 from licensing its software to a partner company. Cost of sales (server hosting and customer support) was \$581 000. Expenses were: developers' salaries \$760 000, marketing \$310 000, office costs \$128 000 and depreciation \$42 000. Quillstack has no loans, pays tax at 25% of profit before tax and paid no dividends.
+(a) Outline one purpose of a statement of profit or loss for Quillstack's managers. [2]
+(b) Calculate Quillstack's total revenue. [2]
+(c) Calculate Quillstack's profit for period. [4]
+(d) Explain why investors might still value Quillstack highly even though its profit for period is small compared with its revenue. [2]
+= (a) It shows whether the business is profitable and which costs are largest [1], helping managers to control costs and make decisions such as pricing or how much to spend on marketing [1].
+(b) Subscriptions = 3 400 × \$480 = \$1 632 000 [1]; total revenue = \$1 632 000 + \$214 000 + \$90 000 = \$1 936 000 [1].
+(c) Gross profit = \$1 936 000 − \$581 000 = \$1 355 000 [1]; expenses = \$1 240 000 [1]; profit before interest and tax = profit before tax = \$115 000 [1]; tax = \$28 750, so profit for period = \$86 250 [1]. ECF from (b).
+(d) Subscription revenue is recurring and predictable, and its gross profit is high (about 70% of revenue) [1]; much of the expense is investment in developers and marketing to grow the customer base, which may lead to much higher future profits [1].
+
+@st 20 Fernhill Bakery Ltd: correcting the draft accounts
+A trainee bookkeeper at Fernhill Bakery Ltd prepared the following draft statement of profit or loss for the year.
+| Item | \$ |
+|---|---|
+| Sales revenue | 720 000 |
+| Cost of sales | 302 000 |
+| Gross profit | 418 000 |
+| Expenses: wages | 188 000 |
+| Expenses: rent | 48 000 |
+| Expenses: utilities | 22 000 |
+| Expenses: new oven bought during the year | 65 000 |
+| Expenses: repayment of part of the bank loan | 30 000 |
+| Profit before interest and tax | 65 000 |
+| Interest | 9 000 |
+| Profit before tax | 56 000 |
+The accountant points out two errors: the oven is a non-current asset, and the charge for using it this year is depreciation of \$6 000; and only loan interest, not repayments of the amount borrowed, is a cost. Tax is 25% of profit before tax. Fernhill wants to borrow \$200 000 to open a second shop.
+(a) Distinguish between capital expenditure and revenue expenditure, using an example from Fernhill. [2]
+(b) Calculate Fernhill's corrected profit before interest and tax. [3]
+(c) Calculate Fernhill's corrected profit for period. [2]
+(d) Explain why the trainee's errors matter to Fernhill's shareholders. [3]
+(e) Evaluate the usefulness of the corrected statement of profit or loss to the bank deciding whether to lend \$200 000. [10]
+= (a) Capital expenditure is spending on non-current assets used for more than a year, e.g. the new oven [1]; revenue expenditure is spending on day-to-day running costs, e.g. wages or utilities [1].
+(b) Correct expenses = \$188 000 + \$48 000 + \$22 000 + \$6 000 = \$264 000 [1] (remove the \$65 000 oven and the \$30 000 loan repayment, add \$6 000 depreciation) [1]. Profit before interest and tax = \$418 000 − \$264 000 = \$154 000 [1].
+(c) Profit before tax = \$154 000 − \$9 000 = \$145 000 [1]; tax = \$36 250, profit for period = \$108 750 [1]. ECF from (b).
+(d) The draft understated profit before interest and tax by \$89 000 [1]; shareholders might think the business is performing badly, sell shares or accept lower dividends [1], and they could lose confidence in management's control of the accounts [1].
+(e) Expected points:
+- Useful: shows Fernhill is profitable (profit before interest and tax \$154 000) and that current interest of \$9 000 is covered many times, suggesting it can afford more interest.
+- Useful: shows the gross profit (58% of revenue) and the main costs, so the bank can judge how a second shop might perform.
+- Limitations: it is historical; a second shop may not repeat the first's performance; it shows profit, not cash, so the bank also needs the statement of financial position (existing loan, assets for security) and a cash flow forecast.
+- The draft errors raise questions about the reliability of Fernhill's record keeping; the bank may want audited accounts.
+- It does not show qualitative factors such as location of the new shop, competition or management experience.
+Conclusion: useful as a starting point because it shows strong profitability, but not sufficient on its own; the bank should combine it with the statement of financial position, cash flow forecasts and a business plan for the second shop.
+Level guide: 9–10 = balanced, uses the corrected figures, judgement on usefulness well justified; 7–8 = balanced with some use of data; 5–6 = strengths and limitations with limited data; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Saffron Route Ltd: working backwards
+Saffron Route Ltd imports spices. The finance manager has lost part of the year's statement of profit or loss, but knows that: retained profit was \$45 000; dividends were \$30 000; tax was 25% of profit before tax; interest was \$15 000; expenses were \$210 000; and cost of sales was 60% of sales revenue.
+(a) Define the term dividends. [2]
+(b) Calculate Saffron Route's profit for period and profit before tax. [3]
+(c) Calculate its sales revenue and its cost of sales. [3]
+(d) State one limitation of the statement of profit or loss for judging Saffron Route's performance. [2]
+= (a) The share of a company's profit for period paid to its shareholders [1], usually as an amount per share, decided by the board [1].
+(b) Profit for period = \$45 000 + \$30 000 = \$75 000 [1]. Profit before tax = \$75 000 ÷ 0.75 [1] = \$100 000 [1].
+(c) Profit before interest and tax = \$115 000; gross profit = \$115 000 + \$210 000 = \$325 000 [1]. Gross profit is 40% of revenue, so sales revenue = \$325 000 ÷ 0.4 = \$812 500 [1]; cost of sales = \$487 500 [1]. ECF from (b).
+(d) It is based on past data and may not reflect future performance [1], and it does not show cash flow or liquidity (or: it ignores qualitative factors such as customer loyalty) [1].

@@ -1,0 +1,216 @@
+title: D.1 Kepler's laws and Newton's law of gravitation
+subject: IB Physics HL · Original question bank
+note: Original practice questions on Kepler's three laws, Newton's universal law of gravitation and when bodies can be treated as point masses. Data booklet values: G = 6.67 × 10⁻¹¹ N m² kg⁻², g = 9.81 m s⁻². Orbits are treated as circular unless the question says otherwise.
+intro: Kepler's first law: each planet moves in an ellipse with the Sun at one focus.
+intro: Kepler's second law: the line joining a planet to the Sun sweeps out equal areas in equal times, so a planet moves fastest when it is closest to the Sun.
+intro: Kepler's third law: $T^2 \propto r^3$; for a circular orbit $\dfrac{T^2}{r^3} = \dfrac{4\pi^2}{GM}$, where $M$ is the mass of the central body.
+intro: Newton's universal law of gravitation: $F = G\dfrac{Mm}{r^2}$, an attractive force along the line joining the two point masses.
+intro: A spherically symmetric body acts as a point mass at its centre for points outside it; any body acts approximately as a point mass when the separation is much larger than its size.
+
+@mc
+Which statement is Kepler's first law of planetary motion?
+A. Each planet moves in a circle with the Sun at its centre.
+B. Each planet moves in an ellipse with the Sun at its centre.
+C. Each planet moves in a circle at a speed set by the Sun's mass.
+D. Each planet moves in an ellipse with the Sun at one focus.
+= D | Kepler's first law states that orbits are ellipses with the Sun at one focus. The centre of an ellipse is empty for a planetary orbit; a circle is only the special case of zero eccentricity, and a law about speed is not the first law.
+
+@mc
+A comet moves in a highly elliptical orbit around a star. Where in its orbit is the speed of the comet greatest?
+A. At the point farthest from the star
+B. At the point closest to the star
+C. At the two ends of the minor axis of the ellipse
+D. At every point, since the speed is constant along the orbit
+= B | By Kepler's second law, the line from the star to the comet sweeps out equal areas in equal times. Near the star the radius is short, so the comet must cover a longer arc in the same time: its speed is greatest at closest approach and least at the farthest point. The speed is constant only for a circular orbit.
+
+@mc
+Planet X orbits a star at four times the orbital radius of planet Y. What is $\dfrac{\text{period of X}}{\text{period of Y}}$?
+A. 2
+B. 4
+C. 8
+D. 16
+= C | $T \propto r^{3/2}$, so the ratio is $4^{3/2} = 8$. A ratio of 2 takes $T \propto \sqrt r$, 4 assumes $T \propto r$, and 16 assumes $T \propto r^2$.
+
+@mc
+The gravitational force between two point masses is $F$. One mass is doubled and the separation is tripled. What is the new force?
+A. $\dfrac{2F}{9}$
+B. $\dfrac{2F}{3}$
+C. $\dfrac{3F}{2}$
+D. $18F$
+= A | $F \propto \dfrac{Mm}{r^2}$, so the new force is $F \times \dfrac{2}{3^2} = \dfrac{2F}{9}$. $\dfrac{2F}{3}$ forgets to square the distance, $\dfrac{3F}{2}$ inverts the ratio, and $18F$ multiplies by $r^2$ instead of dividing.
+
+@mc
+For which pair of bodies does $F = G\dfrac{m_1 m_2}{r^2}$, with $r$ the distance between their centres, give the force exactly?
+A. Two cubes of uniform density whose centres are one side length apart
+B. Two thin uniform rods placed end to end along the same line
+C. A uniform sphere and a flat uniform plate placed just above it
+D. Two uniform solid spheres resting with their surfaces touching
+= D | A spherically symmetric mass attracts any outside mass as if all its mass were at its centre, even when the spheres touch. Cubes, rods and plates are not spherically symmetric; for them the formula is only an approximation that improves when the separation is much larger than their sizes.
+
+@mc
+The Earth has about 81 times the mass of the Moon. The Earth exerts a gravitational force of magnitude $F$ on the Moon. What is the magnitude of the gravitational force exerted by the Moon on the Earth?
+A. $\dfrac{F}{81}$
+B. $\dfrac{F}{9}$
+C. $F$
+D. $81F$
+= C | The two forces form a Newton's third law pair, so they are equal in magnitude and opposite in direction. The Moon's smaller mass affects its acceleration, not the size of the force. $\dfrac{F}{81}$ wrongly assumes the force depends only on the mass of the body exerting it.
+
+@mc
+In a laboratory demonstration, a lead sphere of mass 12.0 kg is placed with its centre 0.150 m from the centre of a small lead sphere of mass 0.800 kg. What is the gravitational force between them?
+A. $4.27 \times 10^{-9}$ N
+B. $7.11 \times 10^{-9}$ N
+C. $2.85 \times 10^{-8}$ N
+D. $1.14 \times 10^{-7}$ N
+= C | $F = \dfrac{6.67\times10^{-11}\times 12.0 \times 0.800}{0.150^2} = 2.85\times10^{-8}$ N. $4.27\times10^{-9}$ N comes from dividing by $r$ instead of $r^2$; $7.11\times10^{-9}$ N uses double the separation; $1.14\times10^{-7}$ N uses half the separation (a radius instead of the distance between centres).
+
+@mc
+What are the units of the gravitational constant $G$ expressed in SI base units?
+A. $\text{m}^3\ \text{kg}^{-1}\ \text{s}^{-2}$
+B. $\text{m}\ \text{kg}^{-1}\ \text{s}^{-2}$
+C. $\text{m}^3\ \text{kg}\ \text{s}^{-2}$
+D. $\text{m}^2\ \text{kg}^{-2}\ \text{s}^{-2}$
+= A | $G = \dfrac{Fr^2}{Mm}$ has units $\dfrac{\text{kg m s}^{-2}\times \text{m}^2}{\text{kg}^2} = \text{m}^3\ \text{kg}^{-1}\ \text{s}^{-2}$. The other units come from dropping $r^2$, cancelling the masses in the wrong direction, or leaving the newton unexpanded and then mixing it up with kg.
+
+@mc
+For all the planets orbiting one star, the ratio $\dfrac{T^2}{r^3}$ has the same value. Which quantity determines this value?
+A. The mass of the planet
+B. The mass of the star
+C. The radius of the star
+D. The total mass of all the planets
+= B | For a circular orbit $\dfrac{T^2}{r^3} = \dfrac{4\pi^2}{GM}$, where $M$ is the mass of the central star. The planet's own mass cancels from $\dfrac{GMm}{r^2} = m\omega^2 r$, and the star's radius does not appear as long as the planets orbit outside it.
+
+@mc
+A planet orbits a star in a circular orbit of radius $1.2 \times 10^{11}$ m with a period of $2.0 \times 10^{7}$ s. What is the mass of the star?
+A. $2.1 \times 10^{19}$ kg
+B. $6.5 \times 10^{28}$ kg
+C. $6.4 \times 10^{29}$ kg
+D. $2.6 \times 10^{30}$ kg
+= D | $M = \dfrac{4\pi^2 r^3}{GT^2} = \dfrac{4\pi^2 (1.2\times10^{11})^3}{6.67\times10^{-11}\times(2.0\times10^{7})^2} = 2.6\times10^{30}$ kg. $6.5\times10^{28}$ kg omits $4\pi^2$, $6.4\times10^{29}$ kg uses $\pi^2$ instead of $4\pi^2$, and $2.1\times10^{19}$ kg uses $r^2$ instead of $r^3$.
+
+@mc
+Near closest approach, the line joining a planet to its star sweeps out an area $S$ in 30 days. How long does the line take to sweep out an area $2S$ when the planet is near its farthest point from the star?
+A. 15 days
+B. 30 days
+C. 60 days
+D. 120 days
+= C | Kepler's second law says equal areas are swept in equal times anywhere on the orbit, so the rate of sweeping area is constant: area $2S$ takes $2 \times 30 = 60$ days. The planet moves more slowly far from the star, but the longer radius exactly compensates, so the position on the orbit does not change the answer.
+
+@mc
+A student measures the gravitational force $F$ between two fixed masses $M$ and $m$ for different separations $r$ and plots $F$ against $\dfrac{1}{r^2}$. What graph is expected?
+A. A straight line through the origin with gradient $GMm$
+B. A straight line through the origin with gradient $\dfrac{GM}{m}$
+C. A straight line with a positive intercept and gradient $GMm$
+D. A curve that falls steeply and approaches the horizontal axis
+= A | $F = GMm \times \dfrac{1}{r^2}$, which has the form $y = kx$: a straight line through the origin with gradient $GMm$. A falling curve is what $F$ against $r$ looks like, and there is no reason for an intercept since $F \to 0$ as $\dfrac{1}{r^2} \to 0$.
+
+@sa 3
+State Kepler's second law and explain why it means a planet in an elliptical orbit moves fastest when it is closest to the Sun.
+= Award [1] for: the line joining the planet to the Sun sweeps out equal areas in equal times. Award [1] for: near the Sun the radius line is short, so a given area corresponds to a longer arc of the orbit. Award [1] for: a longer distance is covered in the same time, so the speed is greatest at closest approach (and least at the farthest point).
+
+@sa 3
+A planet of mass $m$ moves in a circular orbit of radius $r$ around a star of mass $M$ with period $T$. Show that $T^2 = \dfrac{4\pi^2}{GM}\,r^3$.
+= Award [1] for: the gravitational force provides the centripetal force, $\dfrac{GMm}{r^2} = \dfrac{mv^2}{r}$ (or $= m\omega^2 r$). Award [1] for: substituting $v = \dfrac{2\pi r}{T}$ (or $\omega = \dfrac{2\pi}{T}$) to get $\dfrac{GM}{r^2} = \dfrac{4\pi^2 r}{T^2}$. Award [1] for: rearranging to $T^2 = \dfrac{4\pi^2}{GM}r^3$, noting that $m$ cancels.
+
+@sa 3
+Two moons orbit the planet Rhavos in circular orbits. The inner moon has an orbital radius of $2.4 \times 10^{8}$ m and a period of 3.2 days. The outer moon has an orbital radius of $5.4 \times 10^{8}$ m. Calculate the orbital period of the outer moon, in days.
+= Award [1] for: using Kepler's third law in ratio form, $\dfrac{T_2^2}{T_1^2} = \dfrac{r_2^3}{r_1^3}$. Award [1] for: $T_2 = 3.2 \times \left(\dfrac{5.4}{2.4}\right)^{3/2}$. Award [1] for: $T_2 = 10.8 \approx 11$ days. Accept working through $\dfrac{4\pi^2}{GM}$ if consistent.
+
+@sa 2
+An asteroid orbits the Sun in an approximately circular orbit with a period of 8.0 years. The Earth's orbit has a radius of 1.0 AU and a period of 1.0 year. Determine the orbital radius of the asteroid in AU.
+= Award [1] for: $\dfrac{r^3}{(1.0\ \text{AU})^3} = \dfrac{(8.0\ \text{yr})^2}{(1.0\ \text{yr})^2}$, so $r^3 = 64$. Award [1] for: $r = 4.0$ AU. Do not award the second mark for $8.0^{2} = 64$ AU or $\sqrt{8.0} = 2.8$ AU.
+
+@sa 2
+Outline why Newton's law of gravitation, with $r$ measured to the centre of the Earth, can be used for the force between the Earth and a satellite even though neither body is a point.
+= Award [1] for: the Earth is (approximately) spherically symmetric, so outside it the Earth attracts as if all its mass were concentrated at its centre. Award [1] for: the satellite is very small compared with its distance from the Earth's centre, so it can be treated as a point mass.
+
+@sa 3
+Two students of masses 60 kg and 75 kg stand with their centres of mass 1.5 m apart. Calculate the gravitational force between them and compare it with the weight of the 60 kg student.
+= Award [1] for: $F = \dfrac{6.67\times10^{-11}\times 60\times 75}{1.5^2}$. Award [1] for: $F = 1.3\times10^{-7}$ N. Award [1] for: weight $= 60\times 9.81 = 589$ N, so the weight is about $4\times10^{9}$ times larger; the force between the students is negligible. Accept any valid comparison that uses both values.
+
+@sa 3
+The Moon is $3.84 \times 10^{8}$ m from the Earth and about $1.50 \times 10^{11}$ m from the Sun. The mass of the Sun is $1.99 \times 10^{30}$ kg and the mass of the Earth is $5.97 \times 10^{24}$ kg. Determine the ratio $\dfrac{\text{force of the Sun on the Moon}}{\text{force of the Earth on the Moon}}$ and comment on the answer.
+= Award [1] for: ratio $= \dfrac{M_S}{M_E}\times\left(\dfrac{r_{EM}}{r_{SM}}\right)^2$ (the Moon's mass and $G$ cancel). Award [1] for: $= \dfrac{1.99\times10^{30}}{5.97\times10^{24}}\times\left(\dfrac{3.84\times10^{8}}{1.50\times10^{11}}\right)^2 = 2.2$. Award [1] for a sensible comment: the Sun pulls on the Moon about twice as hard as the Earth does; the Moon stays with the Earth because the Sun accelerates the Earth and the Moon almost equally, so both orbit the Sun together.
+
+@sa 2
+A space probe moves directly away from a planet. When it is $2R$ from the centre of the planet, where $R$ is the planet's radius, the gravitational force on it is 950 N. Calculate the gravitational force on the probe when it is $5R$ from the centre.
+= Award [1] for: $F \propto \dfrac{1}{r^2}$, so $F = 950\times\left(\dfrac{2}{5}\right)^2$. Award [1] for: $F = 152 \approx 150$ N. Do not award the second mark for $950\times\dfrac{2}{5} = 380$ N.
+
+@sa 3
+Explain why a uniform sphere and a hollow spherical shell of the same total mass exert the same gravitational force on a satellite far outside them, and state one situation in which treating a planet as a point mass would give an inaccurate force.
+= Award [1] for: both are spherically symmetric, so each attracts an outside mass as if all its mass were at its centre. Award [1] for: the same mass and the same centre-to-satellite distance give the same $F = \dfrac{GMm}{r^2}$. Award [1] for one valid situation: e.g. a strongly non-spherical body (a flattened or irregular asteroid) at a distance comparable to its size; a probe very close to a large mountain range or irregular mass concentration. Do not accept "a satellite far away from the planet".
+
+@st 9 Planets of the star Veyra
+Astronomers detect three planets in approximately circular orbits around the star Veyra.
+| Planet | Orbital radius $r$ / m | Period $T$ / days |
+|---|---|---|
+| Veyra b | $6.0 \times 10^{10}$ | 103 |
+| Veyra c | $1.1 \times 10^{11}$ | 257 |
+| Veyra d | $2.3 \times 10^{11}$ | 776 |
+(a) Show that the data are consistent with Kepler's third law. [3]
+(b) Determine the mass of Veyra. [3]
+(c) A fourth planet, Veyra e, is later found with an orbital radius of $4.0 \times 10^{11}$ m. Predict its orbital period in days. [2]
+(d) State one assumption made in your calculation in (b). [1]
+= (a) Award [1] for converting periods to seconds (e.g. $103\times86400 = 8.90\times10^{6}$ s). Award [1] for calculating $\dfrac{T^2}{r^3}$ for all three planets: $3.67\times10^{-19}$, $3.70\times10^{-19}$, $3.69\times10^{-19}\ \text{s}^2\ \text{m}^{-3}$. Award [1] for concluding that the ratio is constant (within about 1%), so $T^2 \propto r^3$. Accept the same argument in days$^2$ m$^{-3}$ (about $4.9\times10^{-29}$).
+(b) Award [1] for $\dfrac{T^2}{r^3} = \dfrac{4\pi^2}{GM}$. Award [1] for $M = \dfrac{4\pi^2}{6.67\times10^{-11}\times 3.69\times10^{-19}}$. Award [1] for $M = 1.6\times10^{30}$ kg. Allow ECF from (a). Do not award the final mark if days were used for $T$.
+(c) Award [1] for $T = 776\times\left(\dfrac{4.0}{2.3}\right)^{3/2}$ or $T = \sqrt{3.69\times10^{-19}\times(4.0\times10^{11})^3}$. Award [1] for $T \approx 1.78\times10^{3}$ days. ECF from (a) or (b).
+(d) Award [1] for one of: the orbits are circular; the mass of each planet is negligible compared with the star's; the only significant force on each planet is the gravitational force of Veyra (forces between planets ignored).
+
+@st 8 Comet Torvald
+Comet Torvald moves around the Sun in a highly elliptical orbit. Its closest distance to the Sun is $8.8 \times 10^{10}$ m and its greatest distance is $5.3 \times 10^{12}$ m. At closest approach its speed is $5.4 \times 10^{4}$ m s⁻¹.
+(a) State where the Sun is located relative to the elliptical orbit. [1]
+(b) Calculate the ratio $\dfrac{\text{gravitational force on the comet at closest approach}}{\text{gravitational force on the comet at greatest distance}}$. [2]
+(c) At closest approach and at greatest distance the comet's velocity is perpendicular to the line joining it to the Sun. Use Kepler's second law to show that $r_1 v_1 = r_2 v_2$ for these two points, where $r$ is the distance from the Sun and $v$ the speed. [3]
+(d) Hence calculate the speed of the comet at its greatest distance from the Sun. [2]
+= (a) Award [1] for: at one focus of the ellipse (not at the centre).
+(b) Award [1] for: ratio $= \left(\dfrac{5.3\times10^{12}}{8.8\times10^{10}}\right)^2$. Award [1] for: $\approx 3.6\times10^{3}$.
+(c) Award [1] for: in a short time $\Delta t$ the comet moves a distance $v\Delta t$ perpendicular to the radius. Award [1] for: the area swept is approximately a thin triangle of area $\tfrac12 r v\Delta t$. Award [1] for: equal areas in equal times gives $\tfrac12 r_1 v_1\Delta t = \tfrac12 r_2 v_2 \Delta t$, so $r_1 v_1 = r_2 v_2$.
+(d) Award [1] for: $v_2 = \dfrac{5.4\times10^{4}\times 8.8\times10^{10}}{5.3\times10^{12}}$. Award [1] for: $v_2 = 9.0\times10^{2}$ m s⁻¹ (about 900 m s⁻¹).
+
+@st 8 Measuring G with a torsion balance
+In a school version of a classic experiment, a small lead sphere of mass 0.730 kg hangs from a torsion fibre. A large lead sphere of mass 158 kg is placed so that the distance between the centres of the two spheres is 0.230 m.
+(a) Calculate the gravitational force between the spheres, using the accepted value of $G$. [2]
+(b) Compare this force with the weight of the small sphere. [2]
+(c) Suggest two reasons why spheres are used and why the experiment must be shielded from air currents. [2]
+(d) The students' measurement of the force is $1.42 \times 10^{-7}$ N. Determine the value of $G$ from their measurement and its percentage difference from the accepted value. [2]
+= (a) Award [1] for: $F = \dfrac{6.67\times10^{-11}\times158\times0.730}{0.230^2}$. Award [1] for: $F = 1.45\times10^{-7}$ N.
+(b) Award [1] for: weight $= 0.730\times9.81 = 7.16$ N. Award [1] for: the gravitational force is about $2\times10^{-8}$ of the weight (about 50 million times smaller). ECF from (a).
+(c) Award [1] for: spheres (spherically symmetric) act as point masses at their centres, so $r$ is simply the distance between centres. Award [1] for: the force is so tiny that air currents (or vibrations) produce forces of similar or larger size, which would swamp the effect.
+(d) Award [1] for: $G = \dfrac{1.42\times10^{-7}\times0.230^2}{158\times0.730} = 6.51\times10^{-11}$ N m² kg⁻². Award [1] for: percentage difference $\approx 2.4$% (below the accepted value). ECF for a consistent percentage.
+
+@st 8 Moons of the giant planet Orvane
+Four moons orbit the planet Orvane in circular orbits.
+| Moon | $r$ / m | $T$ / s |
+|---|---|---|
+| I | $1.5 \times 10^{8}$ | $7.90 \times 10^{4}$ |
+| II | $3.0 \times 10^{8}$ | $2.23 \times 10^{5}$ |
+| III | $6.0 \times 10^{8}$ | $6.32 \times 10^{5}$ |
+| IV | $1.2 \times 10^{9}$ | $1.79 \times 10^{6}$ |
+A student plots a graph of $\lg(T/\text{s})$ on the vertical axis against $\lg(r/\text{m})$ on the horizontal axis.
+(a) Explain why the graph is a straight line and state the expected value of its gradient. [3]
+(b) The vertical intercept of the line is $-7.37$. Determine the mass of Orvane. [3]
+(c) A probe is to be placed in a circular orbit around Orvane with a period of exactly 50 hours. Calculate the radius of this orbit. [2]
+= (a) Award [1] for: $T^2 = \dfrac{4\pi^2}{GM}r^3$, so $T = \dfrac{2\pi}{\sqrt{GM}}\,r^{3/2}$. Award [1] for: taking logs, $\lg T = \tfrac32\lg r + \lg\dfrac{2\pi}{\sqrt{GM}}$, which has the form $y = mx + c$. Award [1] for: gradient $= 1.5$ (accept a value calculated from the table, $\approx 1.50$).
+(b) Award [1] for: $\lg\dfrac{2\pi}{\sqrt{GM}} = -7.37$, so $\dfrac{2\pi}{\sqrt{GM}} = 10^{-7.37} = 4.27\times10^{-8}$. Award [1] for: $GM = \left(\dfrac{2\pi}{4.27\times10^{-8}}\right)^2 = 2.17\times10^{16}$. Award [1] for: $M = 3.3\times10^{26}$ kg. Accept answers from $3.2\times10^{26}$ to $3.3\times10^{26}$ kg, including values found from the table data.
+(c) Award [1] for: $T = 50\times3600 = 1.80\times10^{5}$ s and $r = 1.5\times10^{8}\times\left(\dfrac{1.80\times10^{5}}{7.90\times10^{4}}\right)^{2/3}$ (or $r = \sqrt[3]{GMT^2/4\pi^2}$). Award [1] for: $r = 2.6\times10^{8}$ m.
+
+@st 7 A probe between the Earth and the Moon
+A probe of mass 2500 kg is on the straight line joining the centres of the Earth and the Moon, $1.00 \times 10^{8}$ m from the centre of the Earth. The distance between the centres of the Earth and the Moon is $3.84 \times 10^{8}$ m. Mass of the Earth $= 5.97 \times 10^{24}$ kg; mass of the Moon $= 7.35 \times 10^{22}$ kg.
+(a) Calculate the gravitational force exerted on the probe by the Earth. [2]
+(b) Calculate the gravitational force exerted on the probe by the Moon. [1]
+(c) State the magnitude and direction of the resultant gravitational force on the probe. [1]
+(d) Show that the resultant gravitational force on the probe is zero at about 90% of the way from the centre of the Earth to the centre of the Moon. [3]
+= (a) Award [1] for: $F_E = \dfrac{6.67\times10^{-11}\times5.97\times10^{24}\times2500}{(1.00\times10^{8})^2}$. Award [1] for: $F_E = 99.5$ N.
+(b) Award [1] for: distance to Moon $= 2.84\times10^{8}$ m, so $F_M = 0.152$ N.
+(c) Award [1] for: $99.4$ N (accept 99 N) towards the Earth. ECF from (a) and (b).
+(d) Award [1] for: at the null point $\dfrac{GM_E m}{x^2} = \dfrac{GM_M m}{(d-x)^2}$. Award [1] for: $\dfrac{d-x}{x} = \sqrt{\dfrac{M_M}{M_E}} = \sqrt{\dfrac{7.35\times10^{22}}{5.97\times10^{24}}} = 0.111$. Award [1] for: $x = \dfrac{d}{1.111} = 3.46\times10^{8}$ m, which is $0.90d$. Accept substitution of $x = 0.90d$ into both forces showing they are equal to within rounding.
+
+@st 8 Newton's Moon test
+Newton compared the acceleration of the Moon with the acceleration of free fall at the Earth's surface. Use these data: radius of the Earth $= 6.37 \times 10^{6}$ m; radius of the Moon's orbit $= 3.84 \times 10^{8}$ m; orbital period of the Moon $= 27.3$ days.
+(a) Calculate the centripetal acceleration of the Moon. [2]
+(b) Assuming that gravity obeys an inverse-square law, calculate the acceleration that the Earth's gravity should give the Moon, starting from $g = 9.81$ m s⁻² at the Earth's surface. [2]
+(c) Comment on your answers to (a) and (b). [2]
+(d) Explain why the Moon accelerates towards the Earth but does not get closer to it. [2]
+= (a) Award [1] for: $a = \dfrac{4\pi^2 r}{T^2}$ with $T = 27.3\times86400 = 2.36\times10^{6}$ s. Award [1] for: $a = 2.72\times10^{-3}$ m s⁻².
+(b) Award [1] for: $a = 9.81\times\left(\dfrac{6.37\times10^{6}}{3.84\times10^{8}}\right)^2$. Award [1] for: $a = 2.70\times10^{-3}$ m s⁻².
+(c) Award [1] for: the two values agree to within about 1%. Award [1] for: this supports the idea that the same gravitational force that makes objects fall on Earth keeps the Moon in orbit, and that it decreases as $\dfrac{1}{r^2}$.
+(d) Award [1] for: the Moon has a velocity perpendicular to the gravitational force (tangential to the orbit). Award [1] for: the force changes only the direction of the velocity, not its magnitude (no work is done in a circular orbit), so the Moon continually "falls" around the Earth at a constant distance.

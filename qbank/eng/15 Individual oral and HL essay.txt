@@ -1,0 +1,310 @@
+title: The individual oral and the HL essay
+subject: IB English A: Language and Literature HL · Internal assessment and HL essay
+note: Facts follow the current subject guide (first assessment 2021); check details such as dates and draft rules with your teacher. Your Paper 2 works (A Doll's House, The Things They Carried) cannot be used for the oral or the HL essay, so the examples here use other works and invented bodies of work.
+intro: Individual oral: 15 minutes (about 10 minutes speaking, 5 minutes of teacher questions). Examine how a global issue is presented through the content and form of one literary work and one non-literary body of work, using an extract of up to 40 lines from each. You may bring clean extracts and an outline of up to 10 bullet points.
+intro: Oral criteria (40 marks): A knowledge, understanding and interpretation 10; B analysis and evaluation 10; C focus and organisation 10; D language 10. Weighting: 20% at HL, 30% at SL.
+intro: HL essay: 1200 to 1500 words on one literary work or one non-literary body of work, following a line of inquiry. Criteria (20 marks): A 5, B 5, C focus, organisation and development 5, D language 5. Weighting: 20%.
+intro: In both: a focused, arguable claim, evidence from the text, analysis of authorial choices, and a clear structure.
+
+@mc
+How long is the individual oral, and how is the time divided?
+A. 15 minutes: about 10 minutes of the student speaking, then about 5 minutes of questions from the teacher
+B. 20 minutes: 15 minutes speaking, then 5 minutes of questions
+C. 10 minutes of speaking only, with no questions
+D. 15 minutes of questions from the teacher, with no prepared talk
+= A | The questions in the last five minutes give the student a chance to clarify or extend points, so they are part of the assessment, not an afterthought.
+
+@mc
+What does the individual oral ask students to do?
+A. Compare two poems on a theme chosen by the teacher
+B. Summarise the plot of two literary works studied in class
+C. Examine how a global issue of their choice is presented through the content and form of one literary work and one non-literary body of work
+D. Present a creative piece of writing and explain its aims
+= C | Content and form must both be addressed: what each text says about the issue, and how its choices present it.
+
+@mc
+How long may each extract used in the individual oral be?
+A. Up to 100 lines from the literary work and any length from the non-literary text
+B. Exactly one page from each text
+C. Up to 40 lines, from the literary work and from the non-literary body of work
+D. There is no limit; students may use whole works
+= C | A short non-literary text such as an advertisement may be used whole. A tight extract allows close analysis within the time available.
+
+@mc
+What may a student bring into the individual oral?
+A. Fully annotated extracts and a written script
+B. Clean copies of the two extracts and an outline of no more than 10 bullet points
+C. The complete works with notes in the margins
+D. Nothing at all
+= B | The outline is a prompt, not a script. Reading from notes usually weakens focus and delivery.
+
+@mc
+How many marks is the individual oral worth, and how are they divided?
+A. 40 marks: four criteria worth 10 marks each
+B. 20 marks: four criteria worth 5 marks each
+C. 30 marks: three criteria worth 10 marks each
+D. 25 marks: one holistic mark
+= A | The criteria are knowledge, understanding and interpretation; analysis and evaluation; focus and organisation; and language. The HL essay, by contrast, is out of 20.
+
+@mc
+What percentage of the final grade does the individual oral carry at HL?
+A. 20%
+B. 30%
+C. 35%
+D. 25%
+= A | At SL the oral carries 30%. At HL the weight is lower because the HL essay is added.
+
+@mc
+Which global issue is best formulated for the individual oral?
+A. "Identity"
+B. "How social expectations restrict people's freedom to define their own identity"
+C. "Society is bad"
+D. "The life and times of Oscar Wilde"
+= B | A good global issue is focused, arguable across both texts and phrased as an issue rather than a single word, a judgement or a biography.
+
+@mc
+In the individual oral, what does Criterion A reward?
+A. The originality of the chosen global issue alone
+B. The number of literary terms used
+C. Fluent pronunciation and accent
+D. Knowledge and understanding of the extracts and of the works from which they are taken, and interpretation of their implications for the global issue
+= D | Students must situate each extract within its whole work or body of work, not treat it as if it stood alone.
+
+@mc
+What does Criterion C in the individual oral mainly assess?
+A. Knowledge of the authors' biographies
+B. Grammar and pronunciation
+C. How well the oral stays focused on the global issue, balances the two texts and is clearly organised
+D. The quality of the extracts chosen by the teacher
+= C | A clear structure with signposting ("Turning now to the advertisement...") and roughly equal attention to both texts helps examiners follow the argument.
+
+@mc
+What is the main purpose of the teacher's questions in the final five minutes?
+A. To let the teacher deliver a model answer
+B. To test the student on works not mentioned in the oral
+C. To trick the student into contradicting the presentation
+D. To give the student the opportunity to clarify, extend or deepen points made in the presentation
+= D | Questions often invite more on the global issue, on a feature not yet discussed, or on the wider work. Good answers stay precise and refer to the texts.
+
+@mc
+Which structure is acceptable for the individual oral?
+A. Only a structure that discusses the non-literary text first
+B. Only a structure that discusses the literary text for the whole ten minutes
+C. Either text-by-text or an integrated structure that moves between the texts, as long as the global issue stays central and both texts receive balanced attention
+D. Any structure, as long as every literary term in the extract is listed
+= C | No single structure is required. Many students introduce the issue, analyse each extract with links to the whole text, compare, and conclude.
+
+@mc
+Which opening to an individual oral is strongest?
+A. "The first extract has many techniques, such as metaphor, irony and alliteration."
+B. "I am going to talk about two texts, which I liked a lot."
+C. "Oscar Wilde was born in Dublin and went to university, then wrote many plays."
+D. "Today I will examine how the global issue of how social expectations restrict personal identity is presented in Wilde's The Importance of Being Earnest and in a series of fashion-brand advertisements, both of which use performance and surface to show identity as something constructed."
+= D | The best opening states the global issue, names the texts and signals a line of argument. The others are vague, biographical or a list of techniques.
+
+@mc
+Why should students choose extracts carefully for the individual oral?
+A. The longest extracts always earn the most marks
+B. The extracts must be rich in the global issue and in analysable features of language, structure or visual design
+C. Extracts should avoid the global issue, so that the student can introduce it themselves
+D. Extracts must come from the first page of each work
+= B | A strong extract lets the student move from detail to the issue and from the extract to the whole work.
+
+@mc
+Which is a common weakness in individual orals?
+A. Summarising the plot or describing the advertisement instead of analysing how choices present the global issue
+B. Referring to the work as a whole as well as the extract
+C. Using subject terminology accurately
+D. Comparing how the two texts treat the global issue
+= A | Description is not analysis. Each point should explain how a feature creates meaning related to the issue.
+
+@mc
+What is a non-literary body of work for the oral?
+A. Any single poem
+B. A set of related non-literary texts by one creator or from one source, such as an illustrator's series of posters or a charity's campaign
+C. A literary work in translation
+D. The student's essay on a literary work
+= B | Showing how the extract fits the body of work (recurring images, slogans, design choices) earns credit under Criterion A.
+
+@mc
+How long is the HL essay?
+A. 800 to 1000 words
+B. 1200 to 1500 words
+C. 2000 to 2500 words
+D. There is no word limit
+= B | Staying within the limit is part of focus: an essay that runs over risks losing marks, and examiners may stop reading at the limit.
+
+@mc
+How is the HL essay marked?
+A. Out of 20, with four criteria worth 5 marks each
+B. Out of 40, with four criteria worth 10 marks each
+C. Out of 30, with two criteria worth 15 marks each
+D. Out of 25, with five criteria worth 5 marks each
+= A | The criteria are knowledge, understanding and interpretation; analysis and evaluation; focus, organisation and development; and language.
+
+@mc
+What is a "line of inquiry" in the HL essay?
+A. A summary of the work's plot
+B. A list of all the themes in the work
+C. A focused question or angle that the essay investigates and answers with a sustained argument
+D. A biography of the author
+= C | A line of inquiry often begins as a question in the learner portfolio and becomes the essay's thesis once the student has explored it.
+
+@mc
+Which is the strongest line of inquiry for an HL essay on Death and the Maiden?
+A. "Dorfman's life and political career"
+B. "What is Death and the Maiden about?"
+C. "How does Dorfman use the uncertain identity of Roberto Miranda to question whether justice is possible after a dictatorship?"
+D. "All the themes of Death and the Maiden"
+= C | It is focused, arguable, linked to an authorial choice and open to a developed answer within 1500 words.
+
+@mc
+On what may the HL essay be written?
+A. One literary work or one non-literary body of work studied in the course, not used in other assessment components
+B. Two literary works compared, as in Paper 2
+C. A text the student has not studied in the course
+D. Only a work in translation
+= A | Unlike Paper 2, the HL essay focuses on a single work or body of work, which allows depth.
+
+@mc
+Which statement about secondary sources in the HL essay is most accurate?
+A. They are forbidden.
+B. They may be used to support the student's own argument and must be fully acknowledged, but the essay's interpretation should be the student's own.
+C. The essay should mainly summarise critics' views.
+D. They do not need to be cited if they are from websites.
+= B | Academic honesty requires consistent citation and a bibliography. Critics are most useful when the student agrees, disagrees or builds on them.
+
+@mc
+Which statement best describes the teacher's role with the HL essay draft?
+A. The teacher writes the thesis and the student writes the rest
+B. The teacher corrects every error in the draft before submission
+C. The teacher can give general feedback on a draft but must not edit or rewrite it
+D. The teacher may not read any part of the essay before submission
+= C | The final essay must be the student's own work. Check your school's internal deadlines and draft policy.
+
+@mc
+What does Criterion C reward in the HL essay?
+A. Use of the same structure as a Paper 2 essay
+B. The number of quotations included
+C. The length of the introduction
+D. A clear focus on the line of inquiry, logical organisation and the development of ideas across the essay
+= D | "Development" means the argument grows: each paragraph should add something rather than repeat the thesis.
+
+@mc
+How does the HL essay differ from the Paper 2 essay?
+A. Both are timed and comparative.
+B. The HL essay is a prepared, researched piece on one work or body of work, with citations; Paper 2 is a timed, closed-book comparison of two works in response to an unseen question.
+C. The HL essay is written in the exam hall in 1 hour 45 minutes.
+D. Paper 2 requires a bibliography.
+= B | The HL essay allows exact quotation and precise referencing, so the standard of accuracy is higher.
+
+@mc
+Which thesis is most suitable for an HL essay on The Importance of Being Earnest?
+A. "Oscar Wilde was a famous Irish writer who lived in the nineteenth century."
+B. "The Importance of Being Earnest is a very funny play."
+C. "In this essay I will talk about identity, love, marriage, society and humour."
+D. "Wilde uses the invented identities of 'Ernest' and 'Bunbury' to suggest that respectable Victorian identity is itself a performance, so that the play's comedy becomes a critique of earnestness."
+= D | A good thesis is specific, arguable and tied to an authorial choice. It sets up the whole essay.
+
+@mc
+A student's IO outline contains ten full sentences of 40 words each, to be read aloud. What is the problem?
+A. The outline must be written in the second person
+B. There is no problem
+C. The outline should contain twenty bullet points
+D. The outline should be brief bullet-point prompts, not a script; reading aloud usually harms delivery and focus
+= D | Examiners and teachers listen for a spoken, engaged presentation. Rehearse from prompts so the analysis sounds thought through rather than recited.
+
+@mc
+What is the best way to move from the literary extract to the non-literary extract in an oral?
+A. Repeat the whole introduction
+B. Stop, pause and simply say "Now the second text."
+C. Move on without any link, since examiners know there are two texts
+D. Use a linking sentence that connects both texts through the global issue, such as "Where Wilde turns identity into a comic mask, the advertisements sell it as a product."
+= D | Transitions that compare keep the global issue central and show the examiner how the parts fit together.
+
+@sa 2
+Formulate a focused global issue that could link Death and the Maiden to a non-literary body of work, and name a suitable body of work.
+= Award [1] for a focused issue, e.g. "how societies confront the memory of state violence" or "the difficulty of achieving justice for victims of abuses of power"; [1] for a suitable non-literary body of work, e.g. a human-rights organisation's poster campaign or a photographer's series on the families of the disappeared.
+
+@sa 2
+Explain why the individual oral must address both content and form.
+= Content shows what each text presents about the global issue, while form shows how choices of language, structure or visual design shape that presentation [1]. Without form, the oral becomes a discussion of ideas rather than an analysis of texts, which limits marks under Criterion B [1].
+
+@sa 3
+Write the first three bullet points of an IO outline on the global issue "the pressure to perform an acceptable identity in public", using The Importance of Being Earnest and a series of social media influencer posts.
+= Award [1] per relevant, concise bullet, e.g.: "Global issue: performing acceptable identity; both texts present identity as a constructed surface"; "Earnest extract: Jack/Ernest double life; epigrams expose society's love of appearances"; "Posts: staged 'candid' photos, hashtags such as #nofilter; irony of authenticity as performance".
+
+@sa 2
+Explain how a student can situate an extract within the whole work in the individual oral.
+= By briefly explaining where the extract comes in the work and what has happened before or after it [1], and by linking features of the extract to patterns elsewhere in the work (recurring symbols, character development, the ending) [1].
+
+@sa 2
+Explain how to prepare for the teacher's questions in the final five minutes.
+= Anticipate likely questions, e.g. about parts of the extracts not covered, the wider work, or a counter-argument about the global issue [1]. Practise answering briefly with precise references, and treat questions as a chance to extend analysis rather than to repeat the presentation [1].
+
+@sa 2
+Turn the broad topic "war in The Things They Carried" into a line of inquiry suitable for an HL essay, and explain why it works. (This is practice only: a Paper 2 work cannot be used for the HL essay.)
+= Award [1] for a focused question, e.g. "How does O'Brien's use of contradictory retellings challenge the idea that a war story can be true?"; [1] for explaining that it names a specific authorial choice, is arguable and can be developed within the word limit.
+
+@sa 2
+Explain one difference in how quotations should be used in the HL essay compared with Paper 2.
+= In the HL essay, students can and should quote exactly and cite page or line numbers, because they have the text available [1]. In Paper 2, which is closed book, close paraphrase and short remembered quotations are acceptable [1].
+
+@sa 2
+Explain how a student can use a critic's view in an HL essay without letting it replace their own argument.
+= Introduce the critic's view briefly and accurately, with a citation [1], then respond to it: test it against the text, agree with qualification, or disagree with evidence, so that it serves the student's own thesis [1].
+
+@sa 2
+Explain one strategy for keeping an HL essay within 1500 words without losing analysis.
+= Award [2] for a developed strategy, e.g. cut plot summary and general context, keeping only what supports the line of inquiry [1]; use short embedded quotations instead of long block quotations and avoid repeating the thesis in every paragraph [1].
+
+@sa 2
+Explain why the thesis of the HL essay should be arguable.
+= An arguable thesis makes a claim that a reasonable reader could dispute, which creates the need for evidence and analysis [1]. A statement of fact ("The play is a comedy") leaves nothing to develop, while an argument allows evaluation and a sense of progression, rewarded under Criteria B and C [1].
+
+@sa 2
+Give two features of a strong conclusion to an individual oral.
+= Any two, [1] each: returns to the global issue with a final insight rather than a repetition; synthesises how the two texts present the issue similarly and differently; comments on the significance of the issue beyond the texts; ends within the time limit without rushing.
+
+@sa 2
+Explain why balance between the two texts matters in the individual oral.
+= The task asks for the global issue in both a literary and a non-literary text, so spending most of the time on one leaves the other underdeveloped [1]. Criterion C explicitly rewards balance, and comparison is stronger when both texts receive real analysis [1].
+
+@sa 2
+In Death and the Maiden, Paulina believes Dr Miranda is the man who tortured her, but the play never confirms it. Explain how this uncertainty could serve a global issue in the oral.
+= The uncertainty forces the audience to judge without proof, mirroring the difficulty societies face in achieving justice after dictatorship [1]. It links to issues such as "justice and memory after state violence", since the form (an unresolved ending) enacts the problem the play explores [1].
+
+@sa 2
+Explain the difference between a topic and a global issue for the individual oral.
+= A topic is a broad subject area, such as "gender" or "war" [1]. A global issue is a focused, arguable problem of wide significance that affects people locally and across borders, e.g. "how media representations limit the roles available to women" [1].
+
+@st 10 Planning an individual oral
+Global issue: "how societies silence those who challenge power". Literary work: Death and the Maiden (an extract from the final scene). Non-literary body of work: a series of posters by an invented press-freedom charity, Open Page.
+(a) Write a one-sentence introduction that states the global issue, the texts and a line of argument. [2]
+(b) Give two analysis points for the literary extract, each linking a feature of form to the issue. [3]
+(c) Give two analysis points for a poster in the series, each linking a design or language choice to the issue. [3]
+(d) Write a transition sentence that compares the two texts. [2]
+= (a) Award [2] for a sentence that names the issue, both texts and a comparative claim, e.g. "Both Dorfman's Death and the Maiden and Open Page's poster campaign present silence as a weapon of the powerful, but while Dorfman leaves his audience unable to reach a verdict, the posters demand a clear response." Award [1] if the line of argument is missing.
+(b) Award up to [3] for relevant points linking form to the issue, e.g. stage directions placing characters in a concert hall facing a mirror turn the audience's own silence into a subject [1]; the ambiguity about Roberto's guilt shows how silencing makes truth impossible to establish [1]; Paulina's insistence on telling her story reverses who controls speech [1].
+(c) Award up to [3] for relevant points, e.g. an image of a taped mouth or empty speech bubble makes silence visible [1]; imperative slogans ("Read what they burned") call the viewer to act [1]; consistent typography and colour across the series build a recognisable campaign identity [1].
+(d) Award [2] for a transition that compares both texts through the issue, e.g. "Where Dorfman makes silence a burden the audience must carry out of the theatre, the posters turn it into a call to speak." Award [1] for a transition without comparison.
+
+@st 8 Evaluating an oral opening
+A student begins an oral: "Good morning. The global issue I chose is gender. Oscar Wilde was born in 1854 in Dublin. He wrote The Importance of Being Earnest, which is a comedy. The second text is some adverts. In the first extract there is lots of irony, and in the adverts there are colours and fonts."
+(a) Identify three weaknesses in this opening. [3]
+(b) Rewrite the opening (two or three sentences) to fix them. [3]
+(c) Explain which criteria your rewrite would most improve. [2]
+= (a) Award [1] each, up to [3]: the global issue is a broad topic ("gender") rather than a focused issue; biographical detail replaces argument; the non-literary text is vaguely identified ("some adverts") with no body of work; techniques are listed without effect or link to the issue; no line of argument connects the texts.
+(b) Award up to [3]: a focused global issue [1]; precise identification of both texts, including the body of work [1]; a line of argument showing how both texts present the issue [1]. E.g. "Both Wilde's The Importance of Being Earnest and a 2020s perfume campaign present femininity as a performance staged for others. Wilde exposes it through Lady Bracknell's rules for a suitable match, while the campaign sells it through soft focus and the slogan 'Be effortlessly you'."
+(c) Award up to [2]: Criterion C (focus and organisation), since the issue and structure are now clear [1]; Criterion A (knowledge, understanding and interpretation), since both texts are identified and interpreted in relation to the issue [1].
+
+@st 10 Planning an HL essay
+A student wants to write an HL essay on the short story "A Family Supper" by Kazuo Ishiguro.
+(a) Write a focused line of inquiry. [2]
+(b) Write an arguable thesis that answers it. [2]
+(c) Outline three body paragraphs, each with a claim and the kind of evidence it would use. [3]
+(d) Explain how the student could use a secondary source responsibly. [3]
+= (a) Award [2] for a focused, arguable question tied to an authorial choice, e.g. "How does Ishiguro use what is left unsaid to create tension and ambiguity in 'A Family Supper'?" Award [1] for a relevant but broad question.
+(b) Award [2] for a thesis that answers the question with a specific claim, e.g. "Ishiguro's restrained dialogue and unexplained details turn an ordinary meal into a scene of possible menace, leaving the reader to share the narrator's uncertainty about his father's intentions." Award [1] for a relevant but descriptive thesis.
+(c) Award [1] per paragraph with a clear claim and suitable evidence, e.g.: the narrator's flat, unemotional narration (key lines of narration); silences and evasions in the father's dialogue (exchanges about the family's past); details given weight without explanation (objects and setting, the meal itself).
+(d) Award up to [3]: choose a reputable critical source relevant to the line of inquiry [1]; summarise or quote it accurately with a citation and bibliography entry [1]; respond to it by testing it against the text, so that it supports or sharpens the student's own argument rather than replacing it [1].

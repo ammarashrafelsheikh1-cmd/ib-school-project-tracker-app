@@ -1,0 +1,195 @@
+title: D.3 Motion of charged particles in electric and magnetic fields
+subject: IB Physics HL · Original question bank
+note: Original practice questions on charged particles in uniform electric fields, the magnetic force $F = qvB\sin\theta$, circular motion in magnetic fields and motion in perpendicular electric and magnetic fields (velocity selectors). Data booklet values: e = 1.60 × 10⁻¹⁹ C, m_e = 9.11 × 10⁻³¹ kg, g = 9.81 m s⁻². Where needed: mass of a proton = 1.67 × 10⁻²⁷ kg. Gravity on the particles is negligible unless stated. Particles move in a vacuum.
+intro: In a uniform electric field a charge experiences a constant force $F = qE$; a particle entering perpendicular to the field follows a parabolic path (like a projectile).
+intro: Accelerating a charge from rest through a potential difference $V$ gives it kinetic energy $\tfrac12 mv^2 = qV$.
+intro: Magnetic force on a moving charge: $F = qvB\sin\theta$, perpendicular to both $\vec v$ and $\vec B$ ($\vec F = q\vec v\times\vec B$). It does no work, so the speed is constant.
+intro: Perpendicular to a uniform magnetic field a charge moves in a circle: $qvB = \dfrac{mv^2}{r}$, so $r = \dfrac{mv}{qB}$ and $T = \dfrac{2\pi m}{qB}$ (independent of speed).
+intro: In perpendicular electric and magnetic fields, particles with $v = \dfrac{E}{B}$ pass undeflected because $qE = qvB$.
+
+@mc
+An electron enters the region between two parallel charged plates, moving parallel to the plates. What is the shape of its path between the plates?
+A. A straight line that is undeflected
+B. An arc of a circle
+C. A parabola
+D. A straight line at an angle to the plates
+= C | The field between the plates is uniform, so the force $eE$ on the electron is constant and perpendicular to its initial velocity, just like gravity on a horizontally thrown ball: the path is a parabola. A circular arc requires a force that stays perpendicular to the velocity, which is the case in a magnetic field.
+
+@mc
+A proton is accelerated from rest through a potential difference of 500 V. What is its final speed?
+A. $2.19 \times 10^{5}$ m s⁻¹
+B. $3.10 \times 10^{5}$ m s⁻¹
+C. $1.33 \times 10^{7}$ m s⁻¹
+D. $9.58 \times 10^{10}$ m s⁻¹
+= B | $\tfrac12 m_p v^2 = eV$, so $v = \sqrt{\dfrac{2\times1.60\times10^{-19}\times500}{1.67\times10^{-27}}} = 3.10\times10^{5}$ m s⁻¹. $2.19\times10^{5}$ omits the factor 2, $1.33\times10^{7}$ uses the electron mass, and $9.58\times10^{10}$ is $v^2$.
+
+@mc
+A proton moves at $4.0 \times 10^{5}$ m s⁻¹ at an angle of $30^\circ$ to a uniform magnetic field of 0.20 T. What is the magnitude of the magnetic force on the proton?
+A. $6.4 \times 10^{-15}$ N
+B. $1.1 \times 10^{-14}$ N
+C. $1.3 \times 10^{-14}$ N
+D. $2.6 \times 10^{-14}$ N
+= A | $F = qvB\sin\theta = 1.60\times10^{-19}\times4.0\times10^{5}\times0.20\times\sin30^\circ = 6.4\times10^{-15}$ N. $1.1\times10^{-14}$ N uses $\cos30^\circ$, $1.3\times10^{-14}$ N ignores the angle, and $2.6\times10^{-14}$ N divides by $\sin30^\circ$.
+
+@mc
+A charged particle moves through a region containing only a uniform magnetic field. Which quantity of the particle must remain constant?
+A. Its velocity
+B. Its speed
+C. Its momentum
+D. Its acceleration
+= B | The magnetic force is always perpendicular to the velocity, so it does no work and the kinetic energy (speed) is constant. The direction of motion changes, so the velocity, the momentum and the direction of the acceleration all change.
+
+@mc
+A proton moving perpendicular to a uniform magnetic field follows a circle of radius $r$. An alpha particle (twice the charge and about four times the mass of the proton) enters the same field at the same speed. What is the radius of its path?
+A. $\dfrac{r}{2}$
+B. $r$
+C. $2r$
+D. $4r$
+= C | $r = \dfrac{mv}{qB}$: the mass is multiplied by 4 and the charge by 2, so the radius doubles. $4r$ ignores the larger charge, and $\dfrac{r}{2}$ inverts the ratio.
+
+@mc
+An electron moves in a circle in a uniform magnetic field. Its speed is doubled while it stays in the same field. What happens to the period of its circular motion?
+A. It halves.
+B. It stays the same.
+C. It doubles.
+D. It increases by a factor of four.
+= B | $T = \dfrac{2\pi r}{v}$ with $r = \dfrac{mv}{eB}$ gives $T = \dfrac{2\pi m}{eB}$, which does not depend on the speed. The radius doubles, but so does the speed, so the time for one revolution is unchanged.
+
+@mc
+An electron moves in the $+x$ direction in a uniform magnetic field that points in the $+z$ direction. In which direction is the initial magnetic force on the electron?
+A. $+y$
+B. $-y$
+C. $+z$
+D. $-x$
+= A | $\vec F = q\vec v\times\vec B$ with $\hat x\times\hat z = -\hat y$. Because the electron's charge is negative, the force is in the $+y$ direction. $-y$ is the direction for a positive charge; the force cannot be along the field or opposite to the velocity.
+
+@mc
+In a velocity selector, a uniform electric field of $3.0 \times 10^{4}$ V m⁻¹ is perpendicular to a uniform magnetic field of 0.015 T. What is the speed of the charged particles that pass through undeflected?
+A. $5.0 \times 10^{-7}$ m s⁻¹
+B. $4.5 \times 10^{2}$ m s⁻¹
+C. $2.0 \times 10^{3}$ m s⁻¹
+D. $2.0 \times 10^{6}$ m s⁻¹
+= D | Undeflected particles have $qE = qvB$, so $v = \dfrac{E}{B} = \dfrac{3.0\times10^{4}}{0.015} = 2.0\times10^{6}$ m s⁻¹. $4.5\times10^{2}$ multiplies $E$ by $B$, $5.0\times10^{-7}$ inverts the ratio, and $2.0\times10^{3}$ uses $B$ in millitesla.
+
+@mc
+Positive ions enter a velocity selector. Ions with speed $\dfrac{E}{B}$ pass straight through. What happens to ions that enter with a greater speed?
+A. They pass straight through because the forces scale together.
+B. They are deflected in the direction of the electric force.
+C. They slow down until their speed equals $\dfrac{E}{B}$.
+D. They are deflected in the direction of the magnetic force.
+= D | The electric force $qE$ does not depend on speed, but the magnetic force $qvB$ does. For faster ions $qvB > qE$, so the resultant force is in the direction of the magnetic force and they are deflected that way. Slower ions are deflected in the direction of the electric force.
+
+@mc
+An electron is released from rest in a uniform electric field that points in the $+x$ direction. Which describes its subsequent motion?
+A. It accelerates uniformly in the $-x$ direction.
+B. It accelerates uniformly in the $+x$ direction.
+C. It moves at constant velocity in the $-x$ direction.
+D. It moves in a circle in a plane perpendicular to $x$.
+= A | The force on a negative charge is opposite to the field: $\vec F = -e\vec E$, a constant force in the $-x$ direction, so the electron accelerates uniformly in the $-x$ direction. A constant force cannot produce constant velocity, and circular motion needs a force perpendicular to the velocity.
+
+@mc
+A proton and an electron are in the same uniform electric field. What is $\dfrac{\text{magnitude of acceleration of the electron}}{\text{magnitude of acceleration of the proton}}$?
+A. 1
+B. 43
+C. $1.8 \times 10^{3}$
+D. $3.4 \times 10^{6}$
+= C | Both experience a force of the same magnitude $eE$, so $\dfrac{a_e}{a_p} = \dfrac{m_p}{m_e} = \dfrac{1.67\times10^{-27}}{9.11\times10^{-31}} = 1.8\times10^{3}$. A ratio of 1 confuses equal forces with equal accelerations; 43 is the square root of the mass ratio and $3.4\times10^{6}$ its square.
+
+@mc
+Singly charged ions of mass 20 u and 22 u enter a uniform magnetic field with the same speed, perpendicular to the field. The 20 u ions move in a circle of radius 0.100 m. What is the radius of the path of the 22 u ions?
+A. 0.0909 m
+B. 0.100 m
+C. 0.105 m
+D. 0.110 m
+= D | With the same $v$, $q$ and $B$, $r = \dfrac{mv}{qB} \propto m$, so $r = 0.100\times\dfrac{22}{20} = 0.110$ m. 0.0909 m inverts the ratio, 0.105 m assumes $r \propto \sqrt m$ (true for ions accelerated through the same potential difference, not for equal speeds), and 0.100 m ignores the mass.
+
+@sa 3
+Explain why a charged particle moving perpendicular to a uniform magnetic field moves in a circle.
+= Award [1] for: the magnetic force $qvB$ is always perpendicular to the velocity. Award [1] for: so it does no work: the speed is constant, and since $v$ and $B$ are constant the force has constant magnitude. Award [1] for: a force of constant magnitude always perpendicular to the velocity is a centripetal force, giving uniform circular motion.
+
+@sa 3
+Show that the radius of the path of a particle of mass $m$ and charge $q$ moving at speed $v$ perpendicular to a magnetic field $B$ is $r = \dfrac{mv}{qB}$. Calculate the radius for an electron moving at $3.0 \times 10^{6}$ m s⁻¹ in a field of 2.0 mT.
+= Award [1] for: $qvB = \dfrac{mv^2}{r}$, rearranged to $r = \dfrac{mv}{qB}$. Award [1] for: $r = \dfrac{9.11\times10^{-31}\times3.0\times10^{6}}{1.60\times10^{-19}\times2.0\times10^{-3}}$. Award [1] for: $r = 8.5\times10^{-3}$ m.
+
+@sa 3
+An electron moving horizontally at $2.0 \times 10^{7}$ m s⁻¹ enters the uniform vertical electric field between two horizontal plates. The plates are 8.0 cm long and the field strength is $2.0 \times 10^{3}$ V m⁻¹. Calculate the vertical deflection of the electron as it leaves the plates.
+= Award [1] for: time between the plates $t = \dfrac{0.080}{2.0\times10^{7}} = 4.0\times10^{-9}$ s (horizontal velocity constant). Award [1] for: $a = \dfrac{eE}{m_e} = 3.5\times10^{14}$ m s⁻². Award [1] for: $y = \tfrac12 at^2 = 2.8\times10^{-3}$ m.
+
+@sa 3
+Show that the period of a charged particle moving in a circle in a uniform magnetic field does not depend on its speed, and calculate the period for a proton in a field of 0.50 T.
+= Award [1] for: $T = \dfrac{2\pi r}{v}$ with $r = \dfrac{mv}{qB}$. Award [1] for: $T = \dfrac{2\pi m}{qB}$, in which $v$ cancels. Award [1] for: $T = \dfrac{2\pi\times1.67\times10^{-27}}{1.60\times10^{-19}\times0.50} = 1.3\times10^{-7}$ s.
+
+@sa 3
+Explain how a region of perpendicular uniform electric and magnetic fields can select charged particles of one speed only.
+= Award [1] for: the electric force $qE$ and the magnetic force $qvB$ are arranged to act in opposite directions. Award [1] for: they balance only when $qE = qvB$, i.e. $v = \dfrac{E}{B}$; such particles pass straight through (to a slit). Award [1] for: faster particles are deflected towards the magnetic force and slower ones towards the electric force, so they miss the exit slit. Note that the selected speed is independent of charge and mass.
+
+@sa 2
+Explain why a magnetic field cannot change the kinetic energy of a charged particle.
+= Award [1] for: the magnetic force is always perpendicular to the velocity (displacement) of the particle. Award [1] for: so the work done by the force, $Fs\cos90^\circ$, is zero, and by the work–energy principle the kinetic energy is unchanged.
+
+@sa 2
+A proton moves due north in a uniform magnetic field that points vertically downwards. Determine the direction of the magnetic force on the proton.
+= Award [1] for: a correct method, e.g. $\vec F = q\vec v\times\vec B$ with north $\times$ down, or Fleming's left-hand rule with the current in the direction of the proton's motion. Award [1] for: due west.
+
+@sa 2
+Electrons are accelerated from rest through a potential difference of 150 V. Show that their final speed is $v = \sqrt{\dfrac{2eV}{m_e}}$ and calculate it.
+= Award [1] for: work done by the field $eV$ equals the gain in kinetic energy $\tfrac12 m_e v^2$, rearranged to the given expression. Award [1] for: $v = \sqrt{\dfrac{2\times1.60\times10^{-19}\times150}{9.11\times10^{-31}}} = 7.3\times10^{6}$ m s⁻¹.
+
+@st 9 An electron deflection tube
+In an evacuated tube, electrons are accelerated from rest through a potential difference of 2.5 kV. They then pass midway between two horizontal parallel plates that are 6.0 cm long and 2.0 cm apart, with a potential difference of 300 V between them.
+(a) Calculate the speed of the electrons as they enter the plates. [2]
+(b) Calculate the electric field strength between the plates. [1]
+(c) Calculate the time each electron spends between the plates. [1]
+(d) Determine the vertical deflection of the electrons as they leave the plates, and show that they do not hit a plate. [3]
+(e) Describe the path of the electrons between the plates and after leaving them. [2]
+= (a) Award [1] for: $\tfrac12 m_e v^2 = eV$, $v = \sqrt{\dfrac{2\times1.60\times10^{-19}\times2500}{9.11\times10^{-31}}}$. Award [1] for: $v = 3.0\times10^{7}$ m s⁻¹.
+(b) Award [1] for: $E = \dfrac{300}{0.020} = 1.5\times10^{4}$ V m⁻¹.
+(c) Award [1] for: $t = \dfrac{0.060}{2.96\times10^{7}} = 2.0\times10^{-9}$ s. ECF from (a).
+(d) Award [1] for: $a = \dfrac{eE}{m_e} = 2.6\times10^{15}$ m s⁻². Award [1] for: $y = \tfrac12 at^2 = 5.4\times10^{-3}$ m. Award [1] for: this is less than 1.0 cm (half the plate separation), so the electrons leave without hitting a plate. ECF.
+(e) Award [1] for: between the plates, a parabolic path curving towards the positive plate. Award [1] for: after the plates, a straight line (no force) at an angle to the original direction.
+
+@st 8 Protons and alpha particles in a magnetic field
+A proton moving at $2.4 \times 10^{6}$ m s⁻¹ enters a region of uniform magnetic field of 0.30 T, moving perpendicular to the field.
+(a) Explain why the proton moves in a circular path at constant speed. [2]
+(b) Calculate the radius of the path. [2]
+(c) The proton enters at the straight edge of the field region and leaves after a semicircle. Calculate the time it spends in the field. [2]
+(d) An alpha particle (mass $6.64 \times 10^{-27}$ kg, charge $+2e$) enters the field at the same point with the same velocity. Calculate the radius of its path and state whether it curves the same way as the proton. [2]
+= (a) Award [1] for: the force $qvB$ is perpendicular to the velocity, so no work is done and the speed is constant. Award [1] for: the force has constant magnitude and is always directed towards a fixed centre, so it acts as a centripetal force.
+(b) Award [1] for: $r = \dfrac{mv}{qB} = \dfrac{1.67\times10^{-27}\times2.4\times10^{6}}{1.60\times10^{-19}\times0.30}$. Award [1] for: $r = 0.084$ m.
+(c) Award [1] for: $t = \dfrac{T}{2} = \dfrac{\pi m}{qB}$ (or $\dfrac{\pi r}{v}$). Award [1] for: $t = 1.1\times10^{-7}$ s.
+(d) Award [1] for: $r = \dfrac{6.64\times10^{-27}\times2.4\times10^{6}}{3.20\times10^{-19}\times0.30} = 0.17$ m. Award [1] for: yes, it curves the same way (both are positive).
+
+@st 8 Separating neon ions
+A beam of singly charged neon ions of masses 20 u and 22 u passes first through a velocity selector, in which an electric field of $4.8 \times 10^{3}$ V m⁻¹ is perpendicular to a magnetic field of 0.024 T. The selected ions then enter a region containing only a uniform magnetic field of 0.15 T, perpendicular to their velocity, and travel through a semicircle before hitting a detector plate. Take 1 u $= 1.66 \times 10^{-27}$ kg.
+(a) Show that ions leaving the selector undeflected have speed $v = \dfrac{E}{B}$. [2]
+(b) Calculate the speed of the selected ions. [1]
+(c) Calculate the radius of the path of each type of ion in the 0.15 T field. [3]
+(d) Determine the distance between the points where the two types of ion hit the detector plate. [2]
+= (a) Award [1] for: undeflected means the resultant force is zero, so the electric force $qE$ balances the magnetic force $qvB$. Award [1] for: $qE = qvB \Rightarrow v = \dfrac{E}{B}$ (independent of $q$ and $m$).
+(b) Award [1] for: $v = \dfrac{4.8\times10^{3}}{0.024} = 2.0\times10^{5}$ m s⁻¹.
+(c) Award [1] for: $r = \dfrac{mv}{qB}$. Award [1] for: 20 u: $r = \dfrac{20\times1.66\times10^{-27}\times2.0\times10^{5}}{1.60\times10^{-19}\times0.15} = 0.277$ m. Award [1] for: 22 u: $r = 0.304$ m. ECF from (b).
+(d) Award [1] for: the ions land a diameter ($2r$) from the entry point, so the separation is $2(r_{22} - r_{20})$. Award [1] for: $= 0.055$ m (5.5 cm). ECF from (c).
+
+@st 7 Measuring the speed of electrons with a magnetic field
+A beam of electrons, accelerated from rest through a potential difference $V$, moves in a circle of radius 4.0 cm in a uniform magnetic field of 0.80 mT.
+(a) Calculate the speed of the electrons. [2]
+(b) Determine the accelerating potential difference $V$. [2]
+(c) The accelerating potential difference is doubled. Determine the new radius of the circle. [2]
+(d) State why the electrons' speed is the same all the way round the circle. [1]
+= (a) Award [1] for: $v = \dfrac{eBr}{m_e} = \dfrac{1.60\times10^{-19}\times0.80\times10^{-3}\times0.040}{9.11\times10^{-31}}$. Award [1] for: $v = 5.6\times10^{6}$ m s⁻¹.
+(b) Award [1] for: $eV = \tfrac12 m_e v^2$. Award [1] for: $V = 90$ V. ECF from (a).
+(c) Award [1] for: $v \propto \sqrt V$, so $v$ increases by a factor $\sqrt2$, and $r \propto v$. Award [1] for: $r = 4.0\sqrt2 = 5.7$ cm.
+(d) Award [1] for: the magnetic force is perpendicular to the velocity and does no work.
+
+@st 8 Stopping an electron with an electric field
+An electron moving at $4.0 \times 10^{6}$ m s⁻¹ enters a region of uniform electric field of strength 500 V m⁻¹. The field points in the same direction as the electron's velocity.
+(a) State the direction of the electric force on the electron. [1]
+(b) Calculate the magnitude of the electron's acceleration. [2]
+(c) Calculate the distance the electron travels before it momentarily stops. [2]
+(d) Calculate the time from entering the field until the electron returns to its entry point. [2]
+(e) Show that the gravitational force on the electron is negligible. [1]
+= (a) Award [1] for: opposite to its velocity (opposite to the field, since the electron is negative).
+(b) Award [1] for: $a = \dfrac{eE}{m_e} = \dfrac{1.60\times10^{-19}\times500}{9.11\times10^{-31}}$. Award [1] for: $a = 8.8\times10^{13}$ m s⁻².
+(c) Award [1] for: $d = \dfrac{v^2}{2a}$. Award [1] for: $d = 0.091$ m. Accept the energy method $eEd = \tfrac12 m_e v^2$.
+(d) Award [1] for: time to stop $= \dfrac{v}{a} = 4.6\times10^{-8}$ s, and the motion back is symmetric. Award [1] for: total $t = 9.1\times10^{-8}$ s.
+(e) Award [1] for: $\dfrac{m_e g}{eE} = \dfrac{9.11\times10^{-31}\times9.81}{8.0\times10^{-17}} \approx 10^{-13}$, so gravity is negligible.

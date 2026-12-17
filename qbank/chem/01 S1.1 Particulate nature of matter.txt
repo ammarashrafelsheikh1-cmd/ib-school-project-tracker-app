@@ -1,0 +1,261 @@
+title: S1.1 Introduction to the particulate nature of matter
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions written for the current syllabus (first exams 2025), not past-paper questions. Section A is Paper 1A style, Sections B and C are Paper 1B and Paper 2 style. Use the data booklet where needed.
+intro: Elements contain one type of atom; compounds contain atoms of different elements chemically bonded in a fixed ratio; mixtures contain substances that are not chemically combined and can be separated by physical methods.
+intro: Homogeneous mixtures have uniform composition and one phase; heterogeneous mixtures do not.
+intro: Separation techniques: filtration, evaporation, crystallization, distillation, fractional distillation, paper chromatography, solvent extraction, magnetism.
+intro: Kinetic molecular theory: temperature in kelvin is proportional to the average kinetic energy of the particles. $T/\text{K} = t/^\circ\text{C} + 273.15$
+intro: Changes of state (melting, freezing, vaporization, condensation, sublimation, deposition) involve energy changes but no change in temperature while the change is happening.
+
+@mc
+Which substance is a compound?
+A. Bronze
+B. Air
+C. Sodium chloride
+D. Ozone
+= C | Sodium chloride contains Na and Cl chemically bonded in a fixed 1 : 1 ratio. Bronze and air are mixtures; ozone, {{O3}}, is an element (one type of atom).
+
+@mc
+Which statement describes a heterogeneous mixture?
+A. It has a uniform composition throughout.
+B. It contains components in a fixed ratio by mass.
+C. Its components are in more than one phase or are visibly distinguishable.
+D. It cannot be separated by physical methods.
+= C | A heterogeneous mixture (e.g. sand in water) has non-uniform composition, often more than one phase. A describes a homogeneous mixture; B describes a compound.
+
+@mc
+Which technique is most suitable for obtaining pure water from seawater?
+A. Filtration
+B. Crystallization
+C. Paper chromatography
+D. Distillation
+= D | Dissolved salts cannot be removed by filtration. Distillation boils off the water and condenses it, leaving the salts behind.
+
+@mc
+Which technique separates ethanol (boiling point 78 °C) from water?
+A. Simple distillation
+B. Fractional distillation
+C. Filtration
+D. Evaporation
+= B | The boiling points are close (78 °C and 100 °C) and the liquids are miscible, so a fractionating column is needed to give repeated vaporization–condensation cycles.
+
+@mc
+What is 25 °C in kelvin?
+A. −248 K
+B. 25 K
+C. 248 K
+D. 298 K
+= D | $T = 25 + 273 = 298\ \text{K}$.
+
+@mc
+The temperature of a gas sample is increased from 200 K to 400 K. What happens to the average kinetic energy of the particles?
+A. It stays the same.
+B. It doubles.
+C. It increases by a factor of 4.
+D. It increases by a factor of $\sqrt{2}$.
+= B | Average kinetic energy is directly proportional to absolute temperature. Doubling T in kelvin doubles the average kinetic energy. (Average *speed* increases by $\sqrt{2}$, which is option D's trap.)
+
+@mc
+Which change of state is sublimation?
+A. Solid to liquid
+B. Liquid to gas
+C. Solid to gas
+D. Gas to solid
+= C | Sublimation goes directly from solid to gas (e.g. solid {{CO2}}, iodine). Gas to solid is deposition.
+
+@mc
+Which process is exothermic?
+A. Melting
+B. Boiling
+C. Sublimation
+D. Condensation
+= D | When a gas condenses, new intermolecular attractions form and energy is released. The other three require energy to overcome attractions.
+
+@mc
+A pure solid is heated at a constant rate. Its temperature stays constant for a few minutes. What is happening during this time?
+A. The average kinetic energy of the particles is increasing.
+B. The substance is decomposing.
+C. The particles are losing energy to the surroundings.
+D. Energy is being used to overcome attractions between particles.
+= D | During a change of state the energy supplied increases potential energy (separating particles), not kinetic energy, so temperature stays constant.
+
+@mc
+Which diagram description represents a mixture of two elements?
+A. Identical molecules each made of two different atoms
+B. Separate single atoms of one kind and separate diatomic molecules of another kind
+C. Identical diatomic molecules of one kind only
+D. Identical single atoms of one kind only
+= B | Two different elements (one monatomic, one diatomic) not bonded to each other = mixture of elements. A is a compound; C and D are single elements.
+
+@mc
+Which pair of substances could be separated by filtration?
+A. Sand and water
+B. Salt and water
+C. Ethanol and water
+D. Two dyes in ink
+= A | Sand is insoluble and is trapped by the filter paper. Salt dissolves; ethanol and water are miscible; dyes need chromatography.
+
+@mc
+Paper chromatography separates the dyes in an ink mainly because the dyes differ in their
+A. boiling points.
+B. densities.
+C. relative attraction to the stationary and mobile phases.
+D. particle sizes.
+= C | Components distribute between the paper (stationary phase) and solvent (mobile phase) to different extents, so they travel different distances.
+
+@mc
+In a chromatogram, a spot travels 3.6 cm and the solvent front travels 9.0 cm. What is the $R_F$ value?
+A. 0.25
+B. 0.40
+C. 2.5
+D. 5.4
+= B | $R_F = 3.6/9.0 = 0.40$. $R_F$ is always between 0 and 1.
+
+@mc
+Which property is the same for all particles in a sample of a gas at a fixed temperature?
+A. Speed
+B. Kinetic energy
+C. Mass, if the gas is a pure substance
+D. Direction of motion
+= C | In a pure gas every particle has the same mass. Speeds and kinetic energies vary (Maxwell–Boltzmann distribution); only the average is fixed at a given T.
+
+@mc
+Which statement about absolute zero is correct?
+A. It is 0 °C.
+B. It is the temperature at which particles would have minimum kinetic energy.
+C. It is the freezing point of hydrogen.
+D. It is 273 K.
+= B | 0 K (−273.15 °C) is the lowest possible temperature, where particles have minimum kinetic energy.
+
+@mc
+Which is a homogeneous mixture?
+A. Brass
+B. Muddy water
+C. Oil and water
+D. Granite
+= A | Brass is an alloy (solid solution) of copper and zinc with uniform composition.
+
+@mc
+Which process is used to obtain copper(II) sulfate crystals from its aqueous solution?
+A. Heating to evaporate some water, then cooling to crystallize
+B. Filtration followed by distillation
+C. Fractional distillation
+D. Paper chromatography
+= A | Concentrate the solution by evaporation, then cool; crystals form and can be filtered and dried. Evaporating to dryness can decompose hydrated salts.
+
+@mc
+Iodine is shaken with a mixture of water and hexane. The hexane layer turns purple. Which technique does this illustrate?
+A. Solvent extraction
+B. Distillation
+C. Crystallization
+D. Sublimation
+= A | Iodine (non-polar) is more soluble in hexane than in water, so it transfers into the hexane layer. Separating the layers is solvent extraction.
+
+@mc
+The melting point of a sample of an organic solid is lower than the literature value and melts over a range of 4 °C. What is the most likely reason?
+A. The sample is pure.
+B. The sample is impure.
+C. The thermometer reads too high.
+D. The sample was heated too slowly.
+= B | Impurities lower the melting point and broaden the melting range. A pure substance melts sharply at a fixed temperature.
+
+@mc
+Which correctly describes the particles in a liquid compared with a gas at the same temperature?
+A. Closer together, with stronger attractions and the same average kinetic energy
+B. Further apart, with weaker attractions
+C. Closer together, with higher average kinetic energy
+D. In fixed positions, vibrating
+= A | At the same temperature the average kinetic energy is the same. Liquid particles are close and attract strongly but can still move past one another.
+
+@sa 2
+Distinguish between an element and a compound.
+= An element contains only one type of atom (same atomic number) [1]. A compound contains two or more different elements chemically bonded in a fixed ratio [1].
+
+@sa 3
+State the changes in (i) the arrangement and (ii) the motion of particles when a solid melts, and (iii) why the temperature stays constant while it melts.
+= (i) From a regular, closely packed lattice to a close but irregular arrangement [1]. (ii) From vibrating about fixed positions to moving past one another (translational motion) [1]. (iii) The energy supplied overcomes attractions between particles (increases potential energy) instead of increasing kinetic energy [1].
+
+@sa 2
+Convert (a) −40 °C and (b) 350 K to the other temperature scale.
+= (a) $-40 + 273 = 233$ K [1]. (b) $350 - 273 = 77$ °C [1].
+
+@sa 3
+A mixture contains sand, salt and iron filings. Outline how you would obtain a pure dry sample of each.
+= Use a magnet to remove the iron filings [1]. Add water to the remainder, stir to dissolve the salt, then filter: the sand is the residue, which is washed and dried [1]. Evaporate/crystallize the filtrate to obtain the salt [1].
+
+@sa 2
+Explain why the boiling point of a liquid is a better test of purity than its colour.
+= Pure substances have fixed, characteristic boiling points (at a given pressure) [1]; impurities change the boiling point/cause boiling over a range, whereas colour may not change detectably with small amounts of impurity [1].
+
+@sa 3
+In a chromatography experiment the solvent front moves 8.0 cm. Spot X moves 2.0 cm and spot Y moves 6.4 cm. Calculate the $R_F$ values and explain which substance is more strongly attracted to the stationary phase.
+= $R_F(X) = 2.0/8.0 = 0.25$; $R_F(Y) = 6.4/8.0 = 0.80$ [1]. X [1]: it moves the shorter distance, so it spends more time adsorbed on/attracted to the stationary phase relative to the mobile phase [1].
+
+@sa 2
+Explain, in terms of particles, why a gas fills its container and can be compressed.
+= Gas particles move rapidly and randomly in all directions with negligible attractions, so they spread to fill the container [1]. There are large spaces between particles, so they can be pushed closer together [1].
+
+@sa 2
+Explain why a hot-air balloon is used as an example that kinetic energy depends on absolute temperature, not Celsius temperature. (Hint: compare 10 °C and 20 °C.)
+= Going from 10 °C to 20 °C does not double the kinetic energy [1]; in kelvin this is 283 K to 293 K, an increase of only about 3.5%, because average kinetic energy is proportional to absolute temperature [1].
+
+@sa 3
+Sketch and label a heating curve for water from −20 °C to 120 °C, showing where melting and boiling occur. State which plateau is longer and why.
+= Rising line to 0 °C, horizontal plateau at 0 °C labelled melting, rising line to 100 °C, horizontal plateau at 100 °C labelled boiling, rising line to 120 °C [2]. The boiling plateau is longer because much more energy is needed to separate particles completely (enthalpy of vaporization is larger than enthalpy of fusion) [1].
+
+@sa 2
+Suggest why solid carbon dioxide ("dry ice") is used to keep food cold instead of water ice.
+= It sublimes (at −78 °C at atmospheric pressure) so it is much colder than ice [1] and leaves no liquid to wet the food [1].
+
+@st 7 Separating a mixture of liquids
+A mixture contains two miscible liquids: propanone (boiling point 56 °C) and water (boiling point 100 °C).
+(a) State why filtration cannot separate the mixture. [1]
+(b) Describe how fractional distillation separates the mixture, including the role of the fractionating column. [3]
+(c) The thermometer reading stays at 56 °C for several minutes, then rises. Explain this observation. [2]
+(d) State one test to show that the final distillate is pure propanone. [1]
+= (a) Both are liquids/miscible; no solid to trap [1].
+(b) Mixture is heated; vapour rises up the column [1]; the column has a temperature gradient and a large surface area, so vapour repeatedly condenses and re-vaporizes [1]; the more volatile propanone reaches the top, is condensed in the condenser and collected, while water returns to the flask [1].
+(c) While propanone distils, the vapour at the top is (almost) pure propanone, so temperature stays at its boiling point [1]; when it has all distilled, the temperature rises towards 100 °C as water vapour reaches the thermometer [1].
+(d) It boils at exactly 56 °C (sharp, at standard pressure) / compare with literature boiling point [1].
+
+@st 6 Kinetic molecular theory
+A sealed container holds nitrogen gas at 27 °C.
+(a) Convert 27 °C into kelvin. [1]
+(b) The temperature is raised to 327 °C. Determine the factor by which the average kinetic energy of the molecules changes. [2]
+(c) Explain, in terms of particle collisions, why the pressure increases when the temperature is raised. [2]
+(d) State one assumption of the kinetic molecular theory for gases. [1]
+= (a) 300 K [1].
+(b) 327 °C = 600 K [1]; average kinetic energy doubles (factor of 2) [1].
+(c) Particles move faster, so collide with the walls more frequently [1] and with greater force/momentum change per collision [1].
+(d) Any one: particles have negligible volume; no intermolecular forces (except during collisions); collisions are elastic; particles move randomly in straight lines between collisions [1].
+
+@st 6 Classifying matter
+Consider these substances: argon, steel, glucose, sea water, mercury, carbon dioxide.
+(a) Identify two elements, two compounds and two mixtures from the list. [3]
+(b) Steel and sea water are both homogeneous. Explain what this means. [1]
+(c) Outline why the composition of sea water can vary but the composition of carbon dioxide cannot. [2]
+= (a) Elements: argon, mercury [1]. Compounds: glucose, carbon dioxide [1]. Mixtures: steel, sea water [1].
+(b) Uniform composition/single phase throughout; components not distinguishable [1].
+(c) Sea water is a mixture: components are not bonded, so any proportions are possible [1]; carbon dioxide is a compound with atoms bonded in a fixed 1 : 2 ratio of C : O [1].
+
+@st 5 Cooling curve of stearic acid
+Liquid stearic acid at 80 °C is allowed to cool. Its temperature is recorded every 30 s. It stays at 69 °C for 4 minutes, then continues to fall.
+(a) State the melting point of stearic acid. [1]
+(b) Explain why the temperature remains constant at 69 °C even though the sample is losing energy. [2]
+(c) Predict how the cooling curve would differ if the stearic acid were impure. [1]
+(d) Suggest why the sample may briefly fall below 69 °C before rising back to it. [1]
+= (a) 69 °C [1].
+(b) Freezing is exothermic: attractions form as particles join the lattice, releasing energy [1] that balances the energy lost to the surroundings, so the average kinetic energy (temperature) stays constant [1].
+(c) It would freeze at a lower temperature and over a range (sloping plateau, not flat) [1].
+(d) Supercooling: crystallization needs nucleation sites, so the liquid briefly cools below its freezing point before crystals start to form [1].
+
+@st 5 Paper chromatography of food dyes
+A student spots food colouring E and three known dyes P, Q and R on a pencil baseline. After running, E shows two spots, one level with P and one level with R.
+(a) Explain why the baseline is drawn in pencil, not ink. [1]
+(b) State why the baseline must be above the solvent level. [1]
+(c) Deduce what the student can conclude about E. [2]
+(d) Suggest why a spot that stays on the baseline might still be a dye. [1]
+= (a) Ink would dissolve and separate in the solvent, interfering with the results; graphite does not dissolve [1].
+(b) Otherwise the samples would dissolve into the solvent reservoir instead of moving up the paper [1].
+(c) E is a mixture of (at least) two dyes [1]; it contains P and R but not Q [1].
+(d) It is insoluble in this solvent (choose a different solvent) [1].

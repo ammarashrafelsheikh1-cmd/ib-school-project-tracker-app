@@ -1,0 +1,300 @@
+title: Sampling, data presentation and descriptive statistics
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 4.1–4.3: populations and samples, sampling techniques and bias, outliers, frequency tables, histograms, cumulative frequency, box plots, measures of central tendency and dispersion, grouped-data estimates and the effect of linear changes to data. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given. Quartiles of raw data use the median of each half (the median itself is excluded when $n$ is odd); standard deviation means the population value $\sigma$ as given by a GDC. Give inexact answers to 3 s.f.
+intro: Sampling: simple random (every sample of size $n$ equally likely), systematic (every $k$th item after a random start), stratified (sizes proportional to the strata), quota (fixed numbers from each group, not chosen at random), convenience (whoever is easiest to reach).
+intro: An outlier is a value more than $1.5\times\text{IQR}$ below $Q_1$ or above $Q_3$.
+intro: Mean $\overline{x}=\dfrac{\sum f x}{n}$; variance $\sigma^2=\dfrac{\sum f(x-\overline{x})^2}{n}=\dfrac{\sum f x^2}{n}-\overline{x}^2$. For grouped data use mid-interval values.
+intro: If every value is changed to $ax+b$, the mean and median become $a\overline{x}+b$, while the standard deviation, range and IQR are multiplied by $|a|$ and the variance by $a^2$.
+intro: Histograms with unequal class widths plot frequency density $=\dfrac{\text{frequency}}{\text{class width}}$.
+
+@mc
+A library has an alphabetical list of its 3600 members. A librarian chooses a random number from 1 to 30, selects that member, and then selects every 30th member on the list after it. Which sampling technique is this?
+A. Simple random sampling
+B. Systematic sampling
+C. Stratified sampling
+D. Quota sampling
+= B | Choosing every 30th member after a random start is systematic sampling. It is not simple random sampling, because two members who are next to each other on the list can never both be chosen, so not every sample of 120 is equally likely. There are no subgroups with proportional sizes (stratified), and the choice is not left to the interviewer to fill fixed numbers (quota).
+
+@mc
+At the entrance of a sports centre, an interviewer asks people to answer a survey until she has replies from exactly 25 adults under 40 and 25 adults aged 40 or over. Which sampling technique is this?
+A. Convenience sampling
+B. Stratified sampling
+C. Simple random sampling
+D. Quota sampling
+= D | Fixed numbers are required from each group but the people within each group are not chosen at random, which is quota sampling. Stratified sampling would choose people at random from each age group in proportion to its size, and it would need a list (sampling frame) of the whole population. Convenience sampling has no target numbers for groups, and simple random sampling gives every person an equal chance of selection.
+
+@mc
+[No calculator] A data set has mean $15$ and standard deviation $4$. Every value is multiplied by $3$ and then $5$ is subtracted. What is the variance of the new data set?
+A. $12$
+B. $48$
+C. $139$
+D. $144$
+= D | The new standard deviation is $3\times4=12$, so the new variance is $12^2=144$; subtracting $5$ has no effect on spread. $12$ is the new standard deviation, not the variance, $48$ multiplies the variance $16$ by $3$ instead of $3^2$, and $139$ wrongly subtracts $5$ from the variance.
+
+@mc
+[No calculator] A data set has lower quartile $18$ and upper quartile $30$. Which of the following values would be an outlier?
+A. $-2$
+B. $3$
+C. $44$
+D. $47$
+= A | $\text{IQR}=12$, so values below $18-1.5\times12=0$ or above $30+1.5\times12=48$ are outliers. Only $-2$ lies outside these limits. $3$, $44$ and $47$ would be outliers only if the fences were placed $1\times\text{IQR}$ from the quartiles (at $6$ and $42$).
+
+@mc
+[No calculator] The table shows the waiting times $t$ minutes of 30 patients at a clinic.
+| Time $t$ (min) | $0\le t<10$ | $10\le t<20$ | $20\le t<30$ | $30\le t<40$ |
+|---|---|---|---|---|
+| Frequency | 4 | 9 | 12 | 5 |
+What is an estimate of the mean waiting time?
+A. $7.5$ min
+B. $16$ min
+C. $21$ min
+D. $26$ min
+= C | Using mid-interval values $5,15,25,35$: $\dfrac{4(5)+9(15)+12(25)+5(35)}{30}=\dfrac{630}{30}=21$ min. $16$ uses the lower class boundaries and $26$ the upper boundaries; $7.5$ is the mean of the frequencies, which is not a time at all.
+
+@mc
+Which measure of spread is least affected by a single extremely large value in a data set?
+A. The range
+B. The interquartile range
+C. The standard deviation
+D. The variance
+= B | The interquartile range depends only on the middle half of the ordered data, so one extreme value hardly changes it. The range uses the largest value directly, and the standard deviation and variance both include the squared deviation of the extreme value, which can be very large.
+
+@mc
+[Calculator] Twelve values have mean $7.5$. A thirteenth value, $20$, is added to the data set. What is the new mean, correct to 3 significant figures?
+A. $8.46$
+B. $9.04$
+C. $9.17$
+D. $13.8$
+= A | The original total is $12\times7.5=90$, so the new mean is $\dfrac{90+20}{13}=8.46$. $9.17$ divides the new total by $12$ instead of $13$, $9.04$ adds $\tfrac{20}{13}$ to the old mean without allowing for the extra value in the denominator, and $13.8$ averages $7.5$ and $20$ as if they had equal weight.
+
+@mc
+[No calculator] A box-and-whisker plot has minimum $3$, lower quartile $8$, median $11$, upper quartile $17$ and maximum $40$. Values above which number are outliers?
+A. $25.5$
+B. $26$
+C. $30.5$
+D. $34$
+= C | $\text{IQR}=17-8=9$, so the upper fence is $17+1.5\times9=30.5$ (and the maximum $40$ is therefore an outlier). $26$ adds only one IQR, $25.5$ is $1.5\times Q_3$, and $34$ is $2\times Q_3$.
+
+@sa 4
+A company has 264 production staff, 156 sales staff and 60 administrative staff. A stratified sample of 40 employees is to be chosen by department.
+(a) Find the number of employees chosen from each department. [3]
+(b) State one advantage of a stratified sample over a simple random sample here. [1]
+= (a) Total staff $=480$ [M1 for using $\dfrac{40}{480}=\dfrac1{12}$ of each department]. Production $\dfrac{264}{12}=22$ [A1]; sales $13$ and administration $5$ [A1].
+(b) Each department is represented in proportion to its size, so the sample reflects the structure of the company (a simple random sample might, by chance, contain no administrative staff) [R1].
+
+@sa 5
+[Calculator] The six values $3,\ 7,\ x,\ 10,\ 13,\ 2x$ have mean $9.5$, where $x>0$.
+(a) Find $x$. [2]
+(b) Find the median of the six values. [1]
+(c) Find the standard deviation of the six values. [2]
+= (a) $\dfrac{33+3x}{6}=9.5$ [M1], so $3x=24$, $x=8$ [A1].
+(b) Ordered data $3,7,8,10,13,16$: median $=\dfrac{8+10}{2}=9$ [A1].
+(c) $\sigma=\sqrt{\dfrac{\sum(x-9.5)^2}{6}}$ [M1] $=4.19$ [A1] (exact value $\sqrt{\tfrac{105.5}{6}}$).
+
+@sa 4
+[Calculator] The daily maximum temperatures at a coastal town over one month had mean $18.4\ ^\circ\text{C}$ and standard deviation $3.5\ ^\circ\text{C}$. The temperatures are converted to degrees Fahrenheit using $F=1.8C+32$.
+(a) Find the mean of the temperatures in $^\circ\text{F}$. [1]
+(b) Find the variance of the temperatures in $^\circ\text{F}$. [3]
+= (a) $1.8(18.4)+32=65.12\ ^\circ\text{F}$ ($65.1$) [A1].
+(b) New standard deviation $=1.8\times3.5$ [M1] $=6.3$ [A1]; variance $=6.3^2=39.69$ ($39.7$) [A1]. Do not award the final A1 for adding 32 to any measure of spread.
+
+@sa 3
+[No calculator] In a class test, 18 students in group P had a mean score of $64$. When the scores of the 12 students in group Q were included, the mean score of all 30 students was $66.8$. Find the mean score of group Q.
+= Total for all 30 students $=30\times66.8=2004$ [M1]; total for P $=18\times64=1152$ [M1]; mean of Q $=\dfrac{2004-1152}{12}=\dfrac{852}{12}=71$ [A1].
+
+@sa 5
+[Calculator] The cumulative frequency table shows the masses $m$ kg of 120 parcels.
+| Mass $m$ (kg) | $m\le1$ | $m\le2$ | $m\le3$ | $m\le4$ | $m\le5$ | $m\le6$ |
+|---|---|---|---|---|---|---|
+| Cumulative frequency | 14 | 41 | 77 | 102 | 114 | 120 |
+(a) Find the number of parcels with $2<m\le3$. [1]
+(b) Find the percentage of parcels with mass greater than $4$ kg. [2]
+(c) Assuming the masses are spread evenly within each class, estimate the median mass. [2]
+= (a) $77-41=36$ [A1].
+(b) $120-102=18$ parcels [M1]; $\dfrac{18}{120}=15\%$ [A1].
+(c) The median is the $60$th mass, which lies in $2<m\le3$ [M1]; $2+\dfrac{60-41}{36}\times1=2.53$ kg [A1]. Accept a value read from a correctly drawn cumulative frequency curve in $[2.5,2.6]$.
+
+@sa 4
+[No calculator] The lengths, in cm, of a sample of fish have five-number summary: minimum $12$, $Q_1=31$, median $38$, $Q_3=45$, maximum $72$. Determine whether the minimum and the maximum are outliers. Justify your answer.
+= $\text{IQR}=45-31=14$ [A1]; $1.5\times14=21$, so the fences are $31-21=10$ and $45+21=66$ [M1A1]. $12>10$ so the minimum is not an outlier, but $72>66$ so the maximum is an outlier [R1].
+
+@sa 3
+[No calculator] For a sample of 20 values, $\sum x=340$ and $\sum x^2=6100$. Find the mean and the standard deviation of the values.
+= $\overline{x}=\dfrac{340}{20}=17$ [A1]; $\sigma^2=\dfrac{6100}{20}-17^2=305-289=16$ [M1]; $\sigma=4$ [A1].
+
+@sa 4
+[Calculator] The heights $h$ cm of 50 plants in a greenhouse are shown.
+| Height $h$ (cm) | $140\le h<150$ | $150\le h<160$ | $160\le h<170$ | $170\le h<180$ | $180\le h<190$ |
+|---|---|---|---|---|---|
+| Frequency | 5 | 12 | 18 | 11 | 4 |
+(a) Write down the modal class. [1]
+(b) Find estimates of the mean and the standard deviation of the heights. [3]
+= (a) $160\le h<170$ [A1].
+(b) Using mid-interval values $145,155,\dots,185$ [M1]: $\overline{x}\approx164.4$ cm [A1]; $\sigma\approx10.8$ cm [A1].
+
+@sa 3
+A gym wants to know whether its members would like longer opening hours. The manager hands out questionnaires to everyone who uses the gym between 06:00 and 07:00 on one Monday.
+(a) Name this sampling technique. [1]
+(b) Explain why the sample is likely to be biased, and suggest a better method. [2]
+= (a) Convenience sampling [A1].
+(b) Members who already come very early are more likely to favour longer hours (and members who never train at that time cannot be chosen), so the sample is not representative [R1]. Better: choose members at random from the full membership list, for example a simple random or stratified sample [A1].
+
+@sa 4
+A shop has a numbered list of 840 customers. A systematic sample of 35 customers is to be chosen.
+(a) Find the sampling interval. [1]
+(b) The random starting number is 17. Write down the numbers of the first three customers chosen and of the last customer chosen. [3]
+= (a) $\dfrac{840}{35}=24$ [A1].
+(b) $17,\ 41,\ 65$ [A1A1] (A1 for 17, 41; A1 for 65); last customer $17+34\times24=833$ [A1].
+
+@sa 5
+[No calculator] The number of siblings of 30 students is recorded, where $k$ is a positive integer.
+| Number of siblings | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| Frequency | 6 | 10 | 9 | $k$ | 2 |
+The mean number of siblings is $1.5$.
+(a) Find the value of $k$. [3]
+(b) Find the median number of siblings. [2]
+= (a) $6+10+9+k+2=30$ gives $k=3$ [A1]. Check with the mean: $\dfrac{10+18+3k+8}{30}=1.5$ [M1], $36+3k=45$, $k=3$ [A1]. Award full marks for either method fully shown, with consistent working.
+(b) The median is the mean of the $15$th and $16$th values [M1]; cumulative frequencies $6,16,\dots$, so both are $1$ and the median is $1$ [A1].
+
+@sa 4
+(AHL) A data set of $n$ values has mean $\overline{x}$ and variance $\sigma^2$, where $\sigma>0$. A new value equal to $\overline{x}$ is added. Show that the mean is unchanged and that the variance becomes $\dfrac{n}{n+1}\sigma^2$.
+= New mean $=\dfrac{n\overline{x}+\overline{x}}{n+1}=\overline{x}$ [M1A1]. The sum of squared deviations about $\overline{x}$ is $n\sigma^2+0$ [M1], so the new variance is $\dfrac{n\sigma^2}{n+1}$ [A1] AG.
+
+@sa 4
+[No calculator] A histogram of times $t$ seconds uses unequal class widths. The frequency densities are shown.
+| Time $t$ (s) | $0\le t<5$ | $5\le t<10$ | $10\le t<20$ | $20\le t<40$ |
+|---|---|---|---|---|
+| Frequency density | 2.4 | 4.0 | 3.1 | 0.9 |
+(a) Find the total number of times recorded. [2]
+(b) Assuming times are spread evenly within each class, estimate the number of times greater than $15$ s. [2]
+= (a) Frequencies $=$ density $\times$ width: $12,\ 20,\ 31,\ 18$ [M1]; total $81$ [A1].
+(b) Half of the $10\le t<20$ class, $15.5$, plus $18$ [M1] $=33.5$, so about $33$ or $34$ times [A1].
+
+@sa 3
+For each situation, state the sampling technique used.
+(a) A town council numbers all 5200 households and uses a random number generator to choose 100 of them. [1]
+(b) A farm splits its orchard into apple, pear and plum trees and randomly selects trees from each type in proportion to the number of trees of that type. [1]
+(c) A student surveys the first 20 classmates who arrive at school. [1]
+= (a) Simple random sampling [A1].
+(b) Stratified sampling [A1].
+(c) Convenience sampling [A1].
+
+@sa 4
+[No calculator] The ages of the members of a choir have median $34$ years, interquartile range $18$ years, mean $36.5$ years and standard deviation $12.4$ years. Find these four statistics for the same members exactly five years later.
+= The mean and median increase by $5$: median $39$ [A1], mean $41.5$ [A1]. Adding a constant does not change spread: IQR $18$ [A1], standard deviation $12.4$ [A1].
+
+@st 11 Reaction times of two groups
+A psychologist measures the reaction times, in milliseconds, of two groups of 15 volunteers. The times are listed in order.
+| Group | Reaction times (ms) |
+|---|---|
+| A | 212, 225, 231, 238, 240, 244, 249, 252, 255, 261, 266, 270, 278, 285, 342 |
+| B | 198, 205, 219, 222, 228, 230, 233, 236, 241, 243, 247, 250, 254, 259, 266 |
+(a) Find the median and the quartiles of group A. [3]
+(b) Show that $342$ is an outlier in group A. [2]
+(c) For group B, the quartiles are $222$ and $250$ and the median is $236$. Compare the reaction times of the two groups. [2]
+(d) [Calculator] Find the mean and standard deviation of group A, and the mean and standard deviation of group A when $342$ is removed. [3]
+(e) Hence state which of the mean or the median better represents a typical time in group A, giving a reason. [1]
+= (a) Median $=8$th value $=252$ [A1]; $Q_1=238$ [A1]; $Q_3=270$ [A1].
+(b) $\text{IQR}=32$, upper fence $=270+1.5\times32=318$ [M1]; $342>318$ so $342$ is an outlier [R1] AG.
+(c) Group A has the higher median ($252$ against $236$), so A is typically slower [R1]; A also has the larger IQR ($32$ against $28$) and an outlier, so A is more variable [R1].
+(d) Mean $256.5$ (exact $256.53\dots$), $\sigma=29.8$ [A1]; without $342$: mean $250.4$ (exact $250.43\dots$) [A1], $\sigma=19.9$ [A1].
+(e) The median, because the mean (and standard deviation) are pulled up noticeably by the single outlier [R1].
+
+@st 10 Delivery times of an online shop
+The times $t$ minutes taken to deliver 120 orders are recorded.
+| Time $t$ (min) | $0\le t<10$ | $10\le t<20$ | $20\le t<30$ | $30\le t<40$ | $40\le t<50$ | $50\le t<60$ |
+|---|---|---|---|---|---|---|
+| Frequency | 8 | 22 | 37 | 30 | 15 | 8 |
+(a) Write down the cumulative frequencies for $t<10,\ t<20,\ \dots,\ t<60$. [1]
+(b) Assuming times are spread evenly within each class, estimate the median and the interquartile range. [4]
+(c) [Calculator] Estimate the mean and the standard deviation of the times. [3]
+(d) The shop promises delivery in under 45 minutes. Estimate the percentage of orders that break this promise. [2]
+= (a) $8,\ 30,\ 67,\ 97,\ 112,\ 120$ [A1].
+(b) Median at position $60$: $20+\dfrac{60-30}{37}\times10=28.1$ min [M1A1]. $Q_1$ at position $30$: $20$; $Q_3$ at position $90$: $30+\dfrac{90-67}{30}\times10=37.7$ [M1]; $\text{IQR}\approx17.7$ min [A1]. Accept values read from an accurate cumulative frequency curve.
+(c) Mid-interval values $5,15,\dots,55$ [M1]; mean $\approx28.8$ min [A1]; $\sigma\approx12.9$ min [A1].
+(d) About half of the $40\le t<50$ class plus the last class: $7.5+8=15.5$ orders [M1]; $\dfrac{15.5}{120}\approx12.9\%$ (accept $13\%$) [A1].
+
+@st 10 Scaling examination marks
+In an examination marked out of 100, the raw marks had mean $52$ and standard deviation $16$. The marks are scaled using $y=ax+b$, with $a>0$, so that the scaled marks have mean $65$ and standard deviation $12$.
+(a) Find $a$ and $b$. [4]
+(b) Find the scaled mark of a student whose raw mark was $80$. [1]
+(c) The raw marks had median $49$ and interquartile range $20$. Find the median and the interquartile range of the scaled marks. [2]
+(d) Show that no student's scaled mark equals their raw mark. [3]
+= (a) $16a=12$ [M1], $a=0.75$ [A1]; $0.75(52)+b=65$ [M1], $b=26$ [A1].
+(b) $0.75(80)+26=86$ [A1].
+(c) Median $0.75(49)+26=62.75$ [A1]; IQR $0.75\times20=15$ [A1].
+(d) $x=0.75x+26$ [M1] gives $x=104$ [A1]; this is above the maximum possible raw mark of 100, so no student can have equal raw and scaled marks [R1] AG.
+
+@st 10 Water use survey in a town
+A town has 6000 households: 1840 in the North district, 2960 in Central and 1200 in South. The council wants a stratified sample of 150 households by district.
+(a) Find the number of households sampled from each district. [3]
+(b) A councillor suggests asking the first 150 households whose members visit the town hall. Give two reasons why this sample may not be representative. [2]
+(c) In South, the households are listed and a systematic sample is used. Find the sampling interval and describe how the sample is chosen. [2]
+(d) The mean weekly water use per household in the samples was $2.8\ \text{m}^3$ in North, $2.1\ \text{m}^3$ in Central and $3.4\ \text{m}^3$ in South. Estimate the mean weekly water use per household for the whole town. [3]
+= (a) $\dfrac{150}{6000}=\dfrac1{40}$ [M1]; North $46$, Central $74$ [A1]; South $30$ [A1].
+(b) Any two of: it is a convenience sample, not random [R1]; households that visit the town hall (for example, to complain or because they live nearby) may differ from others [R1]; the districts would not be represented in proportion [R1]. Max [2].
+(c) Interval $\dfrac{1200}{30}=40$ [A1]; choose a random start from 1 to 40, then take every 40th household on the list [R1].
+(d) Weighted mean $=\dfrac{1840(2.8)+2960(2.1)+1200(3.4)}{6000}$ [M1A1] $=2.57\ \text{m}^3$ [A1]. A simple average of the three means ($2.77$) earns [M0A0A0].
+
+@st 10 (AHL) Combining two laboratories' data
+Two laboratories measure the same quantity, $x$, on different samples.
+| Laboratory | $n$ | $\sum x$ | $\sum x^2$ |
+|---|---|---|---|
+| 1 | 12 | 486 | 19950 |
+| 2 | 18 | 783 | 34380 |
+(a) Find the mean and the standard deviation of the measurements from laboratory 1. [3]
+(b) Find the mean and the standard deviation of the measurements from laboratory 2. [2]
+(c) Find the mean and the standard deviation of all 30 measurements combined. [3]
+(d) Explain why the combined standard deviation is greater than both individual standard deviations. [2]
+= (a) $\overline{x}_1=40.5$ [A1]; $\sigma_1^2=\dfrac{19950}{12}-40.5^2=22.25$ [M1]; $\sigma_1=4.72$ [A1].
+(b) $\overline{x}_2=43.5$ [A1]; $\sigma_2^2=\dfrac{34380}{18}-43.5^2=17.75$, $\sigma_2=4.21$ [A1].
+(c) $\overline{x}=\dfrac{1269}{30}=42.3$ [A1]; $\sigma^2=\dfrac{54330}{30}-42.3^2=21.71$ [M1]; $\sigma=4.66$ [A1].
+(d) The combined data spread about the overall mean $42.3$; the two laboratory means differ ($40.5$ and $43.5$) [R1], so the gap between the group means adds extra spread on top of the spread within each group [R1].
+
+@st 9 Five positive integers
+Five positive integers have a unique mode of $9$, a median of $8$, a mean of $6.8$ and a range of $8$.
+(a) Find the five integers, explaining your reasoning. [5]
+(b) A sixth positive integer is added and the mean becomes $7.5$. Find the sixth integer and the new median. [3]
+(c) [Calculator] Find the standard deviation of the six integers. [1]
+= (a) Ordered values $a\le b\le8\le d\le e$ (median is the third value) [M1]. The mode is $9$, which must appear at least twice, and only the 4th and 5th values can be $9$, so $d=e=9$ [R1]. Range $8$ gives $a=9-8=1$ [A1]. Sum $=5\times6.8=34$, so $b=34-1-8-18=7$ [M1]. Integers $1,7,8,9,9$ [A1].
+(b) New total $6\times7.5=45$, sixth integer $11$ [A1]; ordered data $1,7,8,9,9,11$ [M1], median $8.5$ [A1].
+(c) $\sigma=3.15$ [A1].
+
+@st 12 (AHL) Paper 3 style: the best single number to represent data
+Let $x_1,x_2,\dots,x_n$ be data with mean $\overline{x}$ and variance $\sigma^2$. Define $S(a)=\sum_{i=1}^{n}(x_i-a)^2$ and $T(a)=\sum_{i=1}^{n}|x_i-a|$.
+(a) Show that $S(a)=na^2-2a\sum x_i+\sum x_i^2$. [2]
+(b) Hence show that $S(a)$ is least when $a=\overline{x}$, and that its least value is $n\sigma^2$. [4]
+(c) For the data $2,\ 5,\ 6,\ 11,\ 21$, find $\overline{x}$, $T(\overline{x})$ and $T(6)$. [3]
+(d) For these data, explain why moving $a$ a small amount $h>0$ to the right of $6$ increases $T(a)$, and hence suggest which statistic minimises $T(a)$. [3]
+= (a) $(x_i-a)^2=x_i^2-2ax_i+a^2$ [M1]; summing over $i$ gives the result [A1] AG.
+(b) $S'(a)=2na-2\sum x_i=0$ [M1] gives $a=\dfrac{\sum x_i}{n}=\overline{x}$ [A1]; $S''(a)=2n>0$ so this is a minimum [R1]. $S(\overline{x})=\sum(x_i-\overline{x})^2=n\sigma^2$ [A1].
+(c) $\overline{x}=9$ [A1]; $T(9)=7+4+3+2+12=28$ [A1]; $T(6)=4+1+0+5+15=25$ [A1].
+(d) For $0<h<5$, the distances to the three values $2,5,6$ each increase by $h$ and those to $11,21$ each decrease by $h$ [M1], so $T(6+h)=T(6)+3h-2h=T(6)+h>T(6)$ [A1] (similarly moving left increases $T$). This suggests $T$ is minimised by the median [R1].
+
+@st 8 Masses of apples
+The masses $m$ grams of the apples picked from one tree are summarised by a histogram. The frequency densities are given.
+| Mass $m$ (g) | $80\le m<100$ | $100\le m<110$ | $110\le m<120$ | $120\le m<140$ | $140\le m<180$ |
+|---|---|---|---|---|---|
+| Frequency density | 0.6 | 2.8 | 3.5 | 1.25 | 0.25 |
+(a) Find the frequency of each class and the total number of apples. [2]
+(b) Write down the modal class. [1]
+(c) [Calculator] Estimate the mean mass. [2]
+(d) Estimate the number of apples with mass at least $130$ g. [2]
+(e) Explain why the class $140\le m<180$ has a short bar even though it contains 10 apples. [1]
+= (a) $12,\ 28,\ 35,\ 25,\ 10$ [A1]; total $110$ [A1].
+(b) $110\le m<120$ [A1].
+(c) Mid-interval values $90,105,115,130,160$ [M1]; mean $\approx117$ g ($117.2$) [A1].
+(d) Half of the $120\le m<140$ class, $12.5$, plus $10$ [M1] $\approx22$ or $23$ apples [A1].
+(e) The bar's area, not its height, represents frequency; the class is $40$ g wide, so its frequency density is low [R1].
+
+@st 8 Planning a festival survey
+Organisers of a music festival want the views of 80 visitors. Ticket records show that 45% of visitors are aged 18–25, 35% are aged 26–40 and 20% are over 40.
+(a) A quota sample is used. Find the number of visitors in each age group. [2]
+(b) Describe how a quota sample differs from a stratified sample. [2]
+(c) The interviewers choose visitors queueing for food near the main stage. Suggest one source of bias. [1]
+(d) The ticket records list the name of every visitor and their age group. Describe how a stratified sample of 80 could be chosen, and give one disadvantage of doing so. [3]
+= (a) $0.45\times80=36$, $0.35\times80=28$ [M1]; $36,\ 28,\ 16$ [A1].
+(b) In both, numbers are fixed for each group [R1]; in a stratified sample the members of each group are selected at random from a list, whereas in a quota sample the interviewer chooses anyone who fits the group until the quota is filled [R1].
+(c) For example: visitors near the main stage or buying food may like different acts or have more money than others, so their views are not typical [R1].
+(d) Number the visitors within each age group and use random numbers to select $36$, $28$ and $16$ from the respective lists [M1R1]. Disadvantage: the chosen people must then be found among thousands of visitors, which is slow or costly (or some may be unavailable) [R1].

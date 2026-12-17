@@ -1,0 +1,359 @@
+title: Costs and revenues
+subject: IB Business Management SL · Original question bank
+note: Original practice questions for 3.3 Costs and revenues. All businesses, people and figures are invented. Costs are assumed to behave in a straight line within the range of output shown unless the question says otherwise. Each 10-mark part has expected points and a brief level guide.
+intro: Fixed costs do not change with the level of output in the short run (rent, salaries, insurance); variable costs change in direct proportion to output (raw materials, packaging, piece-rate pay).
+intro: Semi-variable costs have a fixed element and a variable element, e.g. a phone contract with a monthly fee plus a charge per call, or basic pay plus commission.
+intro: Direct costs can be traced to a specific product, service or department; indirect costs (overheads) are shared across the whole business and cannot be traced to one product.
+intro: Total cost = total fixed costs + total variable costs; total variable costs = variable cost per unit × quantity.
+intro: Total revenue = price × quantity sold; total revenue from all revenue streams = the sum of the revenue from each stream; profit = total revenue − total cost.
+intro: Revenue streams are the different ways a business earns income, e.g. product sales, subscriptions, advertising, sponsorship, licensing, commission, merchandise and hire charges.
+
+@mc
+Cabra Taxis runs a fleet of six cars. Which of its costs is semi-variable?
+A. A driver paid a basic weekly wage plus 12% of the fares collected
+B. The annual insurance premium for each of the six cars
+C. The fuel used, which depends on the kilometres driven
+D. The monthly rent for the office where bookings are taken
+= A | Pay made up of a fixed basic wage plus a commission that rises with fares has both a fixed and a variable element, so it is semi-variable. Insurance and rent do not change with the number of journeys (fixed), while fuel varies directly with distance driven (variable).
+
+@mc
+At an output of 4 000 units per month, Tessaro Tiles has total costs of \$52 000, of which \$20 000 are fixed costs. What is the variable cost per unit?
+A. \$5
+B. \$8
+C. \$13
+D. \$18
+= B | Total variable costs = \$52 000 − \$20 000 = \$32 000, so the variable cost per unit is \$32 000 ÷ 4 000 = \$8. \$5 is the fixed cost per unit, \$13 is the total cost per unit, and \$18 wrongly adds the fixed cost per unit to the total cost per unit.
+
+@mc
+In May, Peak Form Gym had 420 members paying a subscription of \$35 a month. It also sold 160 personal-training sessions at \$40 each and earned \$2 900 from its juice bar. What was the gym's total revenue in May?
+A. \$17 600
+B. \$21 100
+C. \$24 000
+D. \$43 500
+= C | Total revenue = (420 × \$35) + (160 × \$40) + \$2 900 = \$14 700 + \$6 400 + \$2 900 = \$24 000. \$21 100 leaves out the juice bar, \$17 600 leaves out personal training, and \$43 500 wrongly multiplies the total number of members and sessions by the sum of the two prices.
+
+@mc
+Ashgrove Furniture makes tables, chairs and sofas in one factory. Which of the following is an indirect cost?
+A. Timber used only for making the tables
+B. Wages of upholsterers who work only on sofas
+C. Varnish applied to the finished chairs
+D. Salary of the accountant who works for the whole firm
+= D | The accountant's work supports the whole business and cannot be traced to one product, so it is an overhead (indirect cost). The timber, the upholsterers' wages and the varnish can each be traced to a single product line, so they are direct costs.
+
+@mc
+Linden Print doubles its monthly output of brochures. Assuming no change in input prices or capacity, which statement is correct?
+A. Total variable costs double
+B. Total fixed costs double
+C. Variable cost per unit doubles
+D. Total costs double
+= A | Variable costs change in direct proportion to output, so doubling output doubles total variable costs. Fixed costs stay the same, so total costs rise by less than double, and the variable cost per unit is unchanged.
+
+@mc
+Vela Candles sells 1 800 candles a month at \$25 each. Its fixed costs are \$14 000 a month and its variable cost is \$13 per candle. What is its monthly profit?
+A. \$7 600
+B. \$21 600
+C. \$31 000
+D. \$45 000
+= A | Total revenue = 1 800 × \$25 = \$45 000; total cost = \$14 000 + (1 800 × \$13) = \$37 400; profit = \$7 600. \$21 600 ignores the fixed costs, \$31 000 ignores the variable costs, and \$45 000 is the total revenue, not the profit.
+
+@mc
+Brightwater Laundry's electricity contract has a standing charge of \$250 a month plus \$0.18 per kWh used. In March it used 6 400 kWh. What was its electricity bill for March?
+A. \$1 152
+B. \$1 402
+C. \$2 752
+D. \$4 152
+= B | Bill = \$250 + (6 400 × \$0.18) = \$250 + \$1 152 = \$1 402. \$1 152 leaves out the fixed standing charge, \$2 752 treats the \$250 as a charge per 1 000 kWh, and \$4 152 adds a full year of standing charges (12 × \$250) to one month's usage.
+
+@mc
+Echo Hollow, a podcast network, earns revenue from advertising, listener memberships and live shows. Advertising earned \$288 000, which was 45% of total revenue, and memberships earned \$211 200. What was the network's total revenue?
+A. \$469 333
+B. \$499 200
+C. \$523 636
+D. \$640 000
+= D | If \$288 000 is 45% of total revenue, total revenue = \$288 000 ÷ 0.45 = \$640 000 (live shows therefore earned \$140 800). \$499 200 adds only the two streams named, \$523 636 divides by 55% instead of 45%, and \$469 333 wrongly treats the membership figure as the 45% share.
+
+@mc
+Which change would increase a chocolate maker's total variable costs but leave its total fixed costs unchanged?
+A. A higher premium for its fire insurance
+B. A rise in the rent of its factory unit
+C. A rise in the world price of cocoa beans
+D. A pay rise for its salaried quality manager
+= C | Cocoa is a raw material used in proportion to output, so a higher cocoa price raises variable costs. Rent, insurance and a salary do not depend on the number of bars made, so increases in them raise fixed costs instead.
+
+@sa 2
+Define the term direct cost.
+= A cost that can be clearly identified with, or traced to, a particular product, service or department [1], e.g. the raw materials used to make that product [1].
+
+@sa 4
+Distinguish between direct costs and indirect costs for Quayside Print, a firm that prints books and posters. Use one example of each.
+= Direct costs can be traced to a specific product [1], e.g. the paper and ink used for a particular book order [1].
+Indirect costs (overheads) are shared across the whole business and cannot be traced to one product [1], e.g. the rent of the print works or the salary of the office manager [1].
+Accept any valid examples relevant to a printing firm.
+
+@sa 4
+Classify each of the following costs for Crumb and Co, a bakery, as fixed, variable or semi-variable.
+(i) Flour and butter used in baking
+(ii) The lease on the bakery's oven
+(iii) A mobile phone contract with a monthly fee plus a charge for each call
+(iv) The boxes used to pack each cake sold
+= Award [1] for each correct classification:
+(i) Variable: the amount used rises with the number of items baked [1].
+(ii) Fixed: the lease payment is the same whatever the output [1].
+(iii) Semi-variable: a fixed monthly fee plus a variable usage charge [1].
+(iv) Variable: one box is used per cake sold [1].
+
+@sa 4
+Casa Lumen is a boutique hotel with 24 rooms. In June (30 nights) the average occupancy rate was 75% and each occupied room earned \$140 per night. Variable costs (cleaning, laundry, toiletries) are \$32 per occupied room per night and fixed costs are \$41 000 per month. Calculate the hotel's profit for June.
+= Occupied room-nights = 24 × 30 × 75% = 540 [1].
+Total revenue = 540 × \$140 = \$75 600 [1].
+Total cost = \$41 000 + (540 × \$32) = \$41 000 + \$17 280 = \$58 280 [1].
+Profit = \$75 600 − \$58 280 = \$17 320 [1]. ECF throughout.
+
+@sa 3
+Ruben is a sales representative for Kestrel Solar. He is paid a basic salary of \$1 800 a month plus commission of 3% of the value of the sales he makes.
+(i) Calculate Ruben's pay in a month in which his sales were \$64 000. [1]
+(ii) In April Ruben was paid \$4 410. Calculate the value of his sales in April. [2]
+= (i) \$1 800 + (3% × \$64 000) = \$1 800 + \$1 920 = \$3 720 [1].
+(ii) Commission = \$4 410 − \$1 800 = \$2 610 [1]; sales = \$2 610 ÷ 0.03 = \$87 000 [1].
+
+@sa 3
+The organisers of the Saltmarsh Music Festival expect the following revenue.
+| Revenue stream | Detail |
+|---|---|
+| Ticket sales | 12 000 tickets at \$85 each |
+| Food stall pitch fees | 40 stalls at \$1 500 each |
+| Sponsorship | \$180 000 from a single sponsor |
+| Merchandise | 3 400 items at \$22 each |
+Calculate the festival's total revenue and the percentage of it that comes from ticket sales.
+= Ticket revenue = \$1 020 000; pitch fees = \$60 000; merchandise = \$74 800 [1].
+Total revenue = \$1 020 000 + \$60 000 + \$180 000 + \$74 800 = \$1 334 800 [1].
+Ticket share = \$1 020 000 ÷ \$1 334 800 × 100 = 76.4% [1]. ECF from total.
+
+@sa 4
+Riverside Zoo is a not-for-profit organisation whose main revenue stream is entry tickets. Explain two other revenue streams the zoo could develop.
+= Award [1] for identifying each stream and [1] for explaining it in the zoo's context, up to [4]:
+- Animal adoption or membership schemes: visitors pay an annual fee to "adopt" an animal or for unlimited entry, giving regular income outside the busy season [2].
+- Corporate sponsorship of enclosures: local firms pay to have their name on an enclosure in return for publicity [2].
+- Catering and merchandise: cafés and gift shops earn extra revenue from visitors already on site [2].
+- Hiring out venues for events such as weddings or conferences in the evenings, using facilities when the zoo is closed [2].
+- Donations and grants for conservation work [2].
+
+@sa 4
+Explain, with examples, why labour costs may be a fixed cost for one business but a variable cost for another.
+= Labour is a fixed cost when workers receive a salary or a set weekly wage that does not depend on output [1], e.g. a law firm's salaried administrators are paid the same whatever the number of cases [1].
+Labour is a variable cost when workers are paid per unit produced or per job (piece rate) or only for hours actually needed [1], e.g. a clothing workshop paying machinists per garment sewn, so total wages rise with output [1].
+Accept labour on a basic wage plus commission or overtime as semi-variable if explained.
+
+@sa 4
+Fenwick Ceramics makes two product lines. Its indirect costs of \$60 000 a year are shared between the lines as shown.
+| | Mugs (\$) | Vases (\$) |
+|---|---|---|
+| Sales revenue | 150 000 | 90 000 |
+| Direct costs | 85 000 | 62 000 |
+| Share of indirect costs | 36 000 | 24 000 |
+Calculate the profit made by each product line and by the business as a whole.
+= Mugs: \$150 000 − \$85 000 − \$36 000 [1] = \$29 000 [1].
+Vases: \$90 000 − \$62 000 − \$24 000 = \$4 000 [1].
+Total profit = \$29 000 + \$4 000 = \$33 000 (or \$240 000 − \$147 000 − \$60 000) [1].
+
+@sa 3
+The table shows the total costs of Arlo Bottling at three levels of monthly output.
+| Output (bottles) | Total cost (\$) |
+|---|---|
+| 500 | 13 500 |
+| 1 000 | 17 000 |
+| 1 500 | 20 500 |
+Deduce Arlo's variable cost per bottle and its monthly fixed costs.
+= Each extra 500 bottles adds \$3 500 to total cost [1], so the variable cost per bottle = \$3 500 ÷ 500 = \$7 [1].
+Fixed costs = \$13 500 − (500 × \$7) = \$10 000 [1]. ECF from the variable cost per bottle.
+
+@sa 4
+Glenmoor Granola has fixed costs of \$30 000 a month and a variable cost of \$6 per box.
+(i) Calculate the total cost per box at outputs of 2 000 boxes and 4 000 boxes. [2]
+(ii) Explain why doubling output does not double Glenmoor's total costs. [2]
+= (i) At 2 000 boxes: (\$30 000 + \$12 000) ÷ 2 000 = \$21 per box [1]. At 4 000 boxes: (\$30 000 + \$24 000) ÷ 4 000 = \$13.50 per box [1].
+(ii) Only the variable costs double (from \$12 000 to \$24 000) [1]; the fixed costs of \$30 000 stay the same, so they are spread over more boxes and total cost rises by less than double (from \$42 000 to \$54 000) [1].
+
+@sa 3
+Moss and Fern, a garden centre, sells 5 000 bags of compost a month at \$40 each. It raises the price by 10% and monthly sales fall by 15%. Calculate the change in monthly total revenue from compost.
+= Original total revenue = 5 000 × \$40 = \$200 000 [1].
+New total revenue = (5 000 × 0.85) × (\$40 × 1.10) = 4 250 × \$44 = \$187 000 [1].
+Total revenue falls by \$13 000 (6.5%) [1].
+
+@st 10 Harbour Kayaks: a summer month
+Harbour Kayaks rents sea kayaks to tourists for \$38 per rental. Its costs are shown below.
+| Cost | Detail |
+|---|---|
+| Rent of boathouse | \$2 400 per month |
+| Insurance | \$650 per month |
+| Manager's salary | \$3 200 per month |
+| Cleaning and a waterproof bag for each rental | \$6 per rental |
+| Online booking app | \$180 per month plus \$0.80 per booking |
+In July Harbour Kayaks made 1 150 rentals, each booked through the app.
+(a) Define the term semi-variable cost. [2]
+(b) (i) Calculate the total cost for July. [3]
+(ii) Calculate the profit for July. [1]
+(c) In November Harbour Kayaks expects only 140 rentals. Explain why its profit per rental will be much lower in November than in July. [4]
+= (a) A cost that is made up of a fixed element, paid whatever the level of output [1], and a variable element that changes with output, e.g. the booking app [1].
+(b) (i) Fixed costs = \$2 400 + \$650 + \$3 200 = \$6 250 [1]; variable costs = 1 150 × \$6 = \$6 900 [1]; app = \$180 + (1 150 × \$0.80) = \$1 100 [1]; total cost = \$14 250.
+(ii) Profit = (1 150 × \$38) − \$14 250 = \$43 700 − \$14 250 = \$29 450 [1]. ECF from (i).
+(c) Fixed costs (\$6 250 plus the app's \$180) must still be paid in November even though few kayaks are rented [1]; in July they are spread over 1 150 rentals (about \$5.59 each) but in November over only 140 rentals (about \$46 each) [1]. Each rental still brings in \$38 and costs about \$6.80 in variable costs [1], so the fixed costs per rental are far higher and Harbour Kayaks is likely to make a loss in November (revenue \$5 320 against costs of about \$7 382) [1].
+
+@st 20 Loomhouse: should the café go?
+Loomhouse is a co-working space. Its monthly revenue and costs are shown below.
+| Revenue stream | Detail |
+|---|---|
+| Desk memberships | 85 members at \$220 per month |
+| Private offices | 6 offices at \$1 150 per month |
+| Meeting-room hire | 140 hours at \$35 per hour (3 meeting rooms) |
+| Café sales | \$5 300 |
+| Monthly cost | \$ |
+|---|---|
+| Rent of building | 14 000 |
+| Staff (excluding barista) | 7 300 |
+| Barista's wages | 2 200 |
+| Café food and drink | 2 120 |
+| Utilities and internet | 2 600 |
+| Cleaning | 1 400 |
+The manager, Dara, proposes closing the café and converting its space into two extra meeting rooms. The conversion would cost \$24 000. Dara expects each new room to be hired for 90 hours a month at \$35 per hour, with extra costs of \$600 a month in total for cleaning and equipment. Members have said in surveys that the café is one of the things they like most about Loomhouse.
+(a) Define the term revenue stream. [2]
+(b) Calculate Loomhouse's:
+(i) total monthly revenue; [2]
+(ii) monthly profit. [2]
+(c) Explain, using examples from Loomhouse, the difference between direct and indirect costs of the café. [4]
+(d) Recommend whether Loomhouse should replace the café with two extra meeting rooms. [10]
+= (a) A source of income for a business [1], i.e. a specific way it earns revenue, such as membership fees or room hire [1].
+(b) (i) \$18 700 + \$6 900 + \$4 900 + \$5 300 [1] = \$35 800 [1].
+(ii) Total costs = \$29 620 [1]; profit = \$35 800 − \$29 620 = \$6 180 [1]. ECF from (i).
+(c) Direct costs of the café can be traced to it alone [1], e.g. the barista's wages and the food and drink sold (\$4 320 a month) [1]. Indirect costs are shared by the whole building [1], e.g. rent, utilities and cleaning, which would still be paid if the café closed [1].
+(d) Expected points:
+- The café earns \$5 300 but has direct costs of \$4 320, so it adds only \$980 a month to profit.
+- Two new rooms at the expected usage would earn 2 × 90 × \$35 = \$6 300 a month, or \$5 700 after the extra \$600 of costs, an improvement of \$4 720 a month; the \$24 000 conversion would be recovered in about 5 months.
+- However, the forecast looks optimistic: the existing three rooms are booked for only 140 hours a month in total (about 47 hours each), so 90 hours for each new room is unlikely unless demand is unmet. At 47 hours each, extra revenue would be only about \$3 270 a month.
+- The café is valued by members; losing it could reduce membership renewals, and each lost member costs \$220 a month, so losing just a few members would wipe out the gain.
+- Alternatives: keep the café but improve its margin (prices, a cheaper menu), or convert only part of the space, or test demand first by tracking refused meeting-room bookings.
+Conclusion: e.g. do not convert yet, because current meeting-room demand does not support the forecast and the café supports the core membership revenue stream; collect booking data first. Accept a justified recommendation to convert if the candidate argues that demand evidence exists.
+Level guide: 9–10 = balanced use of the calculations and the case (including the utilisation of existing rooms), clear justified recommendation; 7–8 = balanced with some use of data; 5–6 = both sides analysed with limited data or weak justification; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Inkwell Prints: pricing a large order
+Inkwell Prints prints designs on T-shirts. Its fixed costs are \$5 600 a month. Each T-shirt costs \$3.00 for the blank shirt, \$0.70 for ink and \$0.50 for packaging. A school asks for a quote for 2 000 shirts in a month in which Inkwell has no other orders. Inkwell normally charges \$12 per shirt for orders of a few hundred.
+(a) Define the term variable cost. [2]
+(b) Calculate:
+(i) the total cost of producing 1 500 shirts in a month; [2]
+(ii) the total cost per shirt at outputs of 500 and 2 000 shirts. [2]
+(c) Explain why Inkwell could offer the school a lower price per shirt than \$12 and still make a profit. [4]
+= (a) A cost that changes in direct proportion to the level of output [1], e.g. the blank shirts, ink and packaging used for each T-shirt [1].
+(b) (i) Variable cost per shirt = \$4.20; total cost = \$5 600 + (1 500 × \$4.20) [1] = \$11 900 [1].
+(ii) At 500: (\$5 600 + \$2 100) ÷ 500 = \$15.40 [1]; at 2 000: (\$5 600 + \$8 400) ÷ 2 000 = \$7.00 [1].
+(c) The fixed costs of \$5 600 are spread over many more shirts in a large order [1], so the cost per shirt falls from \$15.40 at 500 shirts to \$7.00 at 2 000 [1]. Any price above \$7.00 per shirt covers all costs for the month [1]; e.g. a price of \$10 would give a profit of 2 000 × (\$10 − \$7) = \$6 000 while making the quote attractive to the school [1].
+
+@st 10 Corrie Couriers: choosing a van contract
+Corrie Couriers, a sole trader, must rent a van for the year and choose one of two contracts. The contract cannot be changed during the year.
+- Contract X: \$900 per month with unlimited kilometres.
+- Contract Y: \$350 per month plus \$0.22 per kilometre driven.
+The owner expects to drive 1 800 km a month in the five quiet months and 3 200 km a month in the other seven months.
+(a) State, with a reason, whether each contract is a fixed or a semi-variable cost for Corrie Couriers. [2]
+(b) (i) Calculate the monthly cost of Contract Y at 1 800 km and at 3 200 km. [2]
+(ii) Calculate the number of kilometres a month at which the two contracts cost the same. [2]
+(c) Explain which contract Corrie Couriers should choose. [4]
+= (a) Contract X is fixed: \$900 is paid whatever the distance driven [1]. Contract Y is semi-variable: a fixed \$350 plus a charge that varies with kilometres [1].
+(b) (i) 1 800 km: \$350 + \$396 = \$746 [1]; 3 200 km: \$350 + \$704 = \$1 054 [1].
+(ii) \$350 + \$0.22 × km = \$900, so km = \$550 ÷ \$0.22 [1] = 2 500 km [1].
+(c) Annual cost of X = 12 × \$900 = \$10 800 [1]. Annual cost of Y = (5 × \$746) + (7 × \$1 054) = \$3 730 + \$7 378 = \$11 108 [1]. X is cheaper by \$308 a year, because in seven months the distance driven is above 2 500 km [1]; X also gives certainty if the busy months turn out busier, but Y would be better if demand is lower than expected [1]. ECF from (b).
+
+@st 20 Calder Furniture: should shelving be dropped?
+Calder Furniture makes tables, chairs and shelving in one workshop. Indirect costs of \$90 000 a year (rent, the workshop manager's salary, insurance and administration) are shared equally between the three lines.
+| | Tables (\$) | Chairs (\$) | Shelving (\$) |
+|---|---|---|---|
+| Sales revenue | 240 000 | 180 000 | 95 000 |
+| Direct costs | 150 000 | 118 000 | 78 000 |
+The finance director wants to stop making shelving because it "makes a loss". If shelving is dropped, indirect costs would fall by only \$6 000 a year. Shelving sales have grown by about 15% a year for three years, and many customers who buy tables also buy matching shelving.
+(a) Define the term indirect cost. [2]
+(b) Calculate the profit or loss of each product line and the total profit of Calder Furniture. [4]
+(c) Explain why dropping shelving could reduce Calder's total profit. [4]
+(d) Recommend whether Calder Furniture should stop making shelving. [10]
+= (a) A cost that cannot be traced to one particular product [1] because it is shared by the whole business, e.g. rent or administration (an overhead) [1].
+(b) Each line is charged \$30 000 of indirect costs [1]. Tables: \$240 000 − \$150 000 − \$30 000 = \$60 000 profit; Chairs: \$180 000 − \$118 000 − \$30 000 = \$32 000 profit [1]; Shelving: \$95 000 − \$78 000 − \$30 000 = −\$13 000 (a loss) [1]. Total profit = \$79 000 [1].
+(c) Shelving earns \$17 000 more than its direct costs, which helps pay the shared overheads [1]. If it is dropped, \$84 000 of indirect costs remain and must be covered by tables and chairs alone [1]. New profit = \$90 000 + \$62 000 − \$84 000 = \$68 000 [1], so total profit falls by \$11 000 [1].
+(d) Expected points:
+- The "loss" on shelving is created by the equal sharing of overheads; most of these costs would not disappear, so dropping shelving cuts profit from \$79 000 to \$68 000.
+- Shelving is growing at about 15% a year, so its surplus over direct costs is likely to rise.
+- Shelving supports table sales (complementary products); losing it may reduce table and chair revenue as well.
+- On the other hand, shelving's direct costs are 82% of its revenue (tables 63%, chairs 66%), so it is the least profitable line; Calder could raise its price or cut its direct costs.
+- The workshop space and staff time could be used for a more profitable product, if one exists; this opportunity is not quantified.
+- The method of sharing overheads equally is arbitrary; sharing by revenue would give shelving about \$16 600 of overheads and show a small profit.
+Conclusion: e.g. keep shelving and work on its margin, because dropping it would reduce profit by \$11 000 and harm sales of tables. Accept a justified alternative conclusion.
+Level guide: 9–10 = balanced, uses the calculations and the case, clear justified recommendation; 7–8 = balanced with some use of data; 5–6 = analysis with limited data or weak justification; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Port Carran FC: relying on broadcasting
+Port Carran FC is a professional football club. Its revenue for the latest season is shown below.
+| Revenue stream | \$m |
+|---|---|
+| Matchday tickets | 1.8 |
+| Broadcasting rights | 4.2 |
+| Sponsorship | 1.5 |
+| Merchandise | 0.9 |
+| Catering | 0.6 |
+(a) Define the term total revenue. [2]
+(b) Calculate the club's total revenue and the percentage of it that comes from (i) broadcasting and (ii) matchday tickets. [4]
+(c) Explain two risks for Port Carran FC of relying heavily on broadcasting revenue. [4]
+= (a) The total income a business receives from selling its goods and services in a period [1], i.e. price × quantity sold, summed across all revenue streams [1].
+(b) Total revenue = \$9.0m [1]. (i) Broadcasting = 4.2 ÷ 9.0 × 100 [1] = 46.7% [1]. (ii) Matchday tickets = 1.8 ÷ 9.0 × 100 = 20.0% [1]. ECF from total.
+(c) Award [2] for each risk explained, up to [4]:
+- Broadcasting income usually depends on the league the club plays in; if the club is relegated, nearly half of its revenue could fall sharply [2].
+- Contracts are negotiated centrally and renewed every few years; a lower deal would hit revenue that the club cannot control [2].
+- High reliance on one stream means fixed costs such as players' wages may become unaffordable if that stream falls, causing losses [2].
+
+@st 10 Hollins Farm: pricing ice cream for a target profit
+Hollins Farm makes ice cream in 500 ml tubs and sells it through its farm shop and local delis. Monthly fixed costs are \$7 200 and the variable cost is \$1.85 per tub. The owner expects to sell 6 000 tubs a month and wants a profit of \$9 000 a month.
+(a) Outline the difference between fixed costs and variable costs. [2]
+(b) Calculate:
+(i) the total cost of producing 6 000 tubs in a month; [2]
+(ii) the price per tub needed to earn the target profit. [2]
+(c) Explain two reasons why charging this price may not give Hollins Farm the target profit. [4]
+= (a) Fixed costs do not change with output, e.g. the farm shop's rent [1]; variable costs rise in direct proportion to output, e.g. milk and tubs [1].
+(b) (i) \$7 200 + (6 000 × \$1.85) = \$7 200 + \$11 100 [1] = \$18 300 [1].
+(ii) Required revenue = \$18 300 + \$9 000 = \$27 300 [1]; price = \$27 300 ÷ 6 000 = \$4.55 [1]. ECF from (i).
+(c) Award [2] for each reason explained, up to [4]:
+- The calculation assumes 6 000 tubs are sold; if \$4.55 is higher than competitors' prices, fewer tubs may be sold and revenue will fall short [2].
+- Sales of ice cream are seasonal, so monthly sales are unlikely to be 6 000 every month [2].
+- Costs may change, e.g. a rise in the price of milk raises the variable cost per tub [2].
+- Delis buy at a wholesale price below the shop price, so the average price received may be lower than \$4.55 [2].
+
+@st 10 Mirela's: salaries or commission?
+Mirela owns a hair salon with four stylists, each paid a salary of \$2 600 a month. She is considering paying the stylists instead a commission of 40% of the revenue each of them brings in, with no basic salary. In a quiet month the salon's revenue is about \$22 000 and in a busy month about \$31 000.
+(a) Define the term fixed cost. [2]
+(b) Calculate the monthly labour cost under the commission scheme in a quiet month and in a busy month, and compare each with the cost of the current salaries. [4]
+(c) Explain one advantage and one disadvantage for the salon of changing stylists' pay from a fixed cost to a variable cost. [4]
+= (a) A cost that does not change with the level of output or sales in the short run [1], e.g. rent or salaries [1].
+(b) Salaries = 4 × \$2 600 = \$10 400 [1]. Quiet month: 40% × \$22 000 = \$8 800 [1], which is \$1 600 less than salaries. Busy month: 40% × \$31 000 = \$12 400 [1], which is \$2 000 more than salaries [1].
+(c) Advantage: labour costs fall automatically when revenue is low [1], protecting the salon's profit and cash in quiet months [1]. Accept: stylists are motivated to attract more clients.
+Disadvantage: stylists' income becomes uncertain, so some may leave or refuse the change [1]; also, in busy months the salon pays more than now, reducing its profit [1].
+
+@st 20 Sunfold Promotions: a concert deal
+Sunfold Promotions is planning an outdoor concert in a park with a capacity of 3 500. Tickets will cost \$42. Sunfold also receives a commission of \$3 for each person attending from merchandise sales. The ticketing platform charges 6% of the ticket price for every ticket sold.
+| Cost | \$ |
+|---|---|
+| Park hire | 18 000 |
+| Headline act fee | 45 000 |
+| Support acts | 6 000 |
+| Marketing | 9 000 |
+| Security | 2 500 plus \$0.80 per person attending |
+Sunfold expects to sell 3 000 tickets, but sales are uncertain because the concert is outdoors and the weather forecast cannot be known when the deal is signed. The headline act's agent has offered an alternative deal: a fee of \$20 000 plus 20% of ticket revenue, instead of the fixed \$45 000.
+(a) Identify two revenue streams for Sunfold from the concert. [2]
+(b) Calculate the total cost and the profit if 3 000 tickets are sold under the fixed-fee deal. [4]
+(c) Calculate the profit if only 2 200 tickets are sold under the fixed-fee deal, and explain why profit falls proportionately much more than attendance. [4]
+(d) Evaluate whether Sunfold should accept the alternative deal. [10]
+= (a) Ticket sales [1] and commission on merchandise sales [1].
+(b) Fixed costs = \$18 000 + \$45 000 + \$6 000 + \$9 000 + \$2 500 = \$80 500 [1]. Variable costs per person = \$0.80 + (6% × \$42 = \$2.52) = \$3.32, so 3 000 × \$3.32 = \$9 960 [1]. Total cost = \$90 460 [1]. Revenue = 3 000 × (\$42 + \$3) = \$135 000, so profit = \$44 540 [1].
+(c) Revenue = 2 200 × \$45 = \$99 000; total cost = \$80 500 + (2 200 × \$3.32) = \$87 804 [1]; profit = \$11 196 [1]. Attendance falls by about 27% but profit falls by about 75% [1] because most costs (\$80 500) are fixed and must be paid whatever the attendance, so lost revenue comes straight off profit [1].
+(d) Expected points:
+- At 3 000 tickets the alternative fee is \$20 000 + 20% × \$126 000 = \$45 200, so profit falls slightly to \$44 340 (\$200 less).
+- At 2 200 tickets the alternative fee is \$38 480, so profit rises to \$17 716 (\$6 520 more than the fixed deal).
+- At 1 500 tickets (e.g. bad weather) the fixed deal gives a loss of \$17 980; the alternative gives a smaller loss of \$5 580.
+- At a sell-out of 3 500 tickets the fixed deal earns \$65 380 and the alternative \$60 980, so Sunfold gives up \$4 400 of profit.
+- The alternative converts part of a fixed cost into a variable cost, sharing risk with the act; given that an outdoor event cannot predict attendance, this lowers the chance of a large loss.
+- The act also has an incentive to promote the concert, which may raise ticket sales.
+- Sunfold's ability to absorb a loss (its cash reserves) and the reliability of its 3 000 forecast are not known.
+Conclusion: e.g. accept the alternative, because the cost is small if the concert sells well and the protection is large if it does not. Accept a justified case for the fixed deal if the candidate argues that demand is reliable (e.g. advance sales).
+Level guide: 9–10 = balanced, uses calculations at several attendance levels and the context, clear justified judgement; 7–8 = balanced with some use of data; 5–6 = both deals analysed with limited data or weak judgement; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.

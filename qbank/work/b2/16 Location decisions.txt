@@ -1,0 +1,216 @@
+title: Location decisions
+subject: IB Business Management SL · Original question bank
+note: Unit 5.4: reasons for location decisions, quantitative and qualitative factors, and outsourcing, offshoring, insourcing and reshoring. All organisations, people and places are invented.
+intro: Location decisions aim to minimise costs and maximise revenue over the long term; they are costly to reverse.
+intro: Quantitative factors can be measured in numbers: land and building costs, labour costs, transport costs, government grants and taxes, market size.
+intro: Qualitative factors are hard to measure: quality of life for staff, local infrastructure and culture, political stability, attitudes of the local community, ethical and environmental concerns.
+intro: Outsourcing: using an external firm to carry out an activity previously done in-house. Offshoring: moving an activity (in-house or outsourced) to another country. Insourcing: bringing an outsourced activity back in-house. Reshoring: bringing an offshored activity back to the home country.
+
+@mc
+Which of the following is a **qualitative** factor in a firm's choice of location?
+A. The monthly rent of a warehouse
+B. The average wage rate in the region
+C. Local residents' attitudes to a new factory
+D. The size of a government relocation grant
+= C | Community attitudes cannot easily be measured in money terms, so they are a qualitative factor. Rent, wage rates and the value of a grant can all be expressed as numbers and are quantitative factors.
+
+@mc
+Valdor Toys stops manufacturing in its home country of Ardenia and moves production to its own new factory in another country. What is this?
+A. Outsourcing
+B. Offshoring
+C. Insourcing
+D. Reshoring
+= B | Moving production abroad while keeping it inside the firm is offshoring. Outsourcing means giving an activity to an external firm, insourcing brings an outsourced activity back in-house, and reshoring brings offshored activity back to the home country.
+
+@mc
+Marrow Telecom had used an overseas call centre run by another company. It now opens its own call centre in its home country and employs the advisers directly. Which terms best describe this change?
+A. Offshoring and outsourcing
+B. Outsourcing and reshoring
+C. Insourcing and offshoring
+D. Insourcing and reshoring
+= D | Bringing the activity back from an external provider into the firm is insourcing, and bringing it back from abroad to the home country is reshoring. Outsourcing and offshoring describe movements in the opposite direction.
+
+@mc
+Fenwick Steel needs large quantities of heavy iron ore, which loses much of its weight during processing. Where is Fenwick most likely to locate its steelworks?
+A. Close to its main source of raw materials
+B. In the centre of the largest city in the country
+C. Close to its customers in another continent
+D. Wherever office rents are lowest
+= A | When raw materials are bulky and lose weight during processing, it is cheaper to process them near the source and transport the lighter finished product. City-centre sites are expensive, distant customers add transport costs for heavy inputs, and office rent is not the main cost for a steelworks.
+
+@mc
+Delmont Bakeries makes fresh bread that must reach shops within hours of baking. Which location factor is most important?
+A. Low corporation tax rates abroad
+B. Access to a deep-water port
+C. Availability of a large site for expansion
+D. Closeness to its market
+= D | Fresh bread is perishable and bulky relative to its value, so it must be made close to the shops that sell it. Foreign tax rates and port access matter for firms that export, and site size is secondary to speed of delivery here.
+
+@mc
+Kesley Garments plans to offshore its sewing to Sorvia, where wages are 70% lower. Which is the most likely risk?
+A. Higher labour costs per garment
+B. Less control over quality and labour standards
+C. A rise in transport costs within its home country
+D. Reduced access to cheap labour
+= B | Production far away, often in a different legal and cultural environment, is harder to monitor, so quality problems and poor labour standards may damage Kesley's reputation. Offshoring to Sorvia lowers labour costs and increases access to cheap labour, and domestic transport costs are not the main risk.
+
+@mc
+Brennan Engineering compares two possible sites. Annual costs are shown below.
+| Cost | Site X | Site Y |
+|---|---|---|
+| Rent | \$180 000 | \$95 000 |
+| Labour | \$1 200 000 | \$1 450 000 |
+| Transport | \$340 000 | \$210 000 |
+Which statement is correct?
+A. Site X is cheaper by \$35 000 a year.
+B. Site Y is cheaper by \$35 000 a year.
+C. Site X is cheaper by \$215 000 a year.
+D. Site Y is cheaper by \$215 000 a year.
+= A | Site X totals \$1 720 000 and Site Y totals \$1 755 000, so Site X is cheaper by \$35 000. Looking only at rent and transport (where Site Y saves \$215 000) ignores Site Y's much higher labour costs.
+
+@mc
+Which is the main reason a business might outsource its payroll processing?
+A. To gain direct control over every payroll decision
+B. To reduce costs by using a specialist provider
+C. To increase the number of staff it employs
+D. To move its head office to another country
+= B | Specialist payroll firms gain economies of scale and expertise, so they can often do the work more cheaply and accurately, letting the business focus on its core activities. Outsourcing reduces direct control and the number of employees, and it does not require moving the head office.
+
+@mc
+After several years of offshoring, Ardel Electronics reshores its production. Which development would most likely explain this decision?
+A. Wages in its home country fall sharply relative to those abroad.
+B. Shipping costs fall and delivery times become shorter.
+C. Foreign suppliers become more reliable.
+D. Its home government cuts taxes on imported goods.
+= A | If home-country wages fall relative to foreign wages, the cost advantage of offshoring shrinks, making reshoring attractive. Cheaper, faster shipping, more reliable foreign suppliers and lower import taxes all make offshoring more, not less, attractive.
+
+@mc
+Corvin Motors receives a government grant of \$8 million to build a factory in a region with high unemployment. Which type of location factor is the grant?
+A. A qualitative factor linked to infrastructure
+B. A qualitative factor linked to political stability
+C. A quantitative factor linked to government incentives
+D. A quantitative factor linked to the size of the market
+= C | A grant has a measurable money value and is offered by the government to attract firms, so it is a quantitative factor linked to government incentives. It is not about infrastructure or political stability, and it does not change the size of Corvin's market.
+
+@mc
+Pelham Books moves its customer-service centre to Varnia, but the centre is run by a Varnian service company rather than by Pelham staff. Which description is correct?
+A. Insourcing only
+B. Reshoring only
+C. Offshoring only
+D. Both outsourcing and offshoring
+= D | The activity moves to another country (offshoring) and is carried out by an external firm (outsourcing), so both terms apply. Insourcing and reshoring describe bringing activities back in-house or back home.
+
+@sa 2
+Define *offshoring*.
+= Markscheme: Relocating a business activity (such as production or customer service) [1] to another country, whether it is carried out by the firm itself or by an external provider [1].
+
+@sa 2
+Distinguish between outsourcing and insourcing.
+= Markscheme: Outsourcing is transferring an activity previously carried out within the business to an external provider [1]; insourcing is bringing an activity previously done by an external provider back in-house [1].
+
+@sa 2
+Outline **one** reason why a firm might reshore its production.
+= Markscheme: Award [1] for a reason and [1] for development. For example: rising wages and shipping costs abroad have reduced the cost advantage of offshoring [1], while producing at home gives faster delivery and better quality control [1]. Accept consumer preference for locally made goods, supply-chain risks or government incentives.
+
+@sa 4
+Explain **two** qualitative factors a hotel chain should consider when choosing a location for a new hotel.
+= Markscheme: Award [1] for each factor and [1] for development in context, up to [4]. For example:
+- Local attractions and the image of the area [1]: a scenic or safe area attracts guests and supports higher room rates [1].
+- Local infrastructure [1]: good roads, airports and public transport make it easy for guests and staff to reach the hotel [1].
+- Attitudes of the local community and planning authorities [1]: opposition could delay building [1].
+- Political stability [1] if the hotel is abroad [1].
+
+@sa 4
+Explain **two** disadvantages of outsourcing a firm's IT support.
+= Markscheme: Award [1] for each disadvantage and [1] for development, up to [4]. For example:
+- Loss of control over quality and response times [1]: problems may take longer to fix, disrupting operations [1].
+- Data security risks [1]: an external provider has access to sensitive customer and company data [1].
+- Possible redundancies and lower morale among in-house staff [1].
+- Dependence on the provider [1], which may raise prices when the contract is renewed [1].
+
+@sa 3
+Rinaldi Shoes makes 50 000 pairs of shoes a year at a unit cost of \$42 in its home country. In Kovenia the production cost would be \$29 a pair, plus \$6 shipping a pair and an import duty of 5% of the production cost. Calculate the annual saving from offshoring production to Kovenia.
+= Markscheme: Import duty = 5% × \$29 = \$1.45; offshore cost per pair = \$29 + \$6 + \$1.45 = \$36.45 [1]; saving per pair = \$42 − \$36.45 = \$5.55 [1]; annual saving = 50 000 × \$5.55 = \$277 500 [1]. ECF.
+
+@sa 4
+Explain why location decisions are usually long-term and difficult to reverse.
+= Markscheme: Award up to [4]. For example: location usually involves large capital investment in land, buildings and equipment [1], which cannot easily be sold or moved without loss [1]. Moving also brings relocation costs (redundancy, recruitment, training) [1] and may disrupt customers and suppliers, so firms must consider factors expected over many years [1].
+
+@sa 2
+Identify **two** quantitative factors that affect the location of a supermarket.
+= Markscheme: Award [1] for each of two valid factors, e.g. cost of land or rent; local wage rates; size of the local population/market; transport costs for deliveries; local business taxes; government grants. Max [2].
+
+@sa 4
+Explain **two** advantages of offshoring production for a toy manufacturer.
+= Markscheme: Award [1] for each advantage and [1] for development, up to [4]. For example:
+- Lower labour costs [1], reducing unit costs so the firm can cut prices or raise profit margins [1].
+- Access to new markets [1]: producing abroad may bring the firm closer to growing overseas customers and avoid import tariffs [1].
+- Access to specialist suppliers or skills clustered in the overseas region [1].
+
+@sa 4
+Explain **two** reasons why a firm might decide to insource an activity it had previously outsourced.
+= Markscheme: Award [1] for each reason and [1] for development, up to [4]. For example:
+- Poor quality or reliability from the provider [1], which damaged customer service or the brand [1].
+- Rising contract costs [1], so doing the work in-house became cheaper [1].
+- The activity has become strategically important or involves sensitive data [1], so direct control is needed [1].
+
+@sa 2
+Outline **one** reason why a software firm might locate its offices close to a university.
+= Markscheme: Access to a supply of skilled graduates and researchers [1], reducing recruitment costs and helping the firm innovate (e.g. through joint research projects) [1]. Accept other valid reasons.
+
+@st 15 Alder Sports Clothing
+Alder Sports Clothing (ASC) designs and makes running clothing in its home country of Brevaria. Its 140 machinists are paid an average of \$2 900 a month. A consultant has suggested two options:
+| Option | Description | Estimated annual saving |
+|---|---|---|
+| 1 | Offshore production to ASC's own new factory in Zandor, where wages are 65% lower | \$2.6 million |
+| 2 | Outsource production to an established manufacturer in Zandor | \$3.1 million |
+ASC's brand is built on "made in Brevaria" and high quality. Recent news reports have accused some Zandor factories of unsafe working conditions. Shipping from Zandor takes five weeks, compared with three days within Brevaria.
+(a) Define *outsourcing*. [2]
+(b) Explain **two** quantitative factors ASC should consider before moving production. [4]
+(c) Evaluate whether ASC should move production to Zandor. [9]
+= (a) Transferring a business activity that was carried out internally [1] to an external organisation (a third-party provider) [1].
+(b) Award [1] for each factor and [1] for development in context, up to [4]. For example:
+- Labour costs [1]: wages 65% lower than the \$2 900 a month paid in Brevaria could save millions a year [1].
+- Transport costs [1]: shipping from Zandor adds cost and stock-holding costs during five-week transit [1].
+- Set-up and redundancy costs [1]: building a factory and paying 140 machinists redundancy reduce the first-year saving [1].
+(c) For moving:
+- Large savings (\$2.6m or \$3.1m a year); lower prices or higher margins; outsourcing needs no investment in a factory.
+Against:
+- Loss of "made in Brevaria" brand identity; customers may be unwilling to pay premium prices.
+- Ethical and reputational risk from unsafe conditions; less control especially with outsourcing.
+- Five-week shipping reduces flexibility and responsiveness to fashion trends; more stock.
+- 140 redundancies: social impact, morale and redundancy costs.
+Option comparison: Option 1 gives more control over quality and labour standards but lower savings; Option 2 gives higher savings but more risk.
+Conclusion: justified, e.g. keep premium ranges in Brevaria and offshore basic lines to ASC's own factory.
+Level guide: [1–3] limited, descriptive; [4–6] some analysis with use of the case; [7–9] balanced, well-applied evaluation with a substantiated conclusion.
+
+@st 12 Morland Data Centres
+Morland Data Centres (MDC) wants to build a new data centre. It uses a weighted scoring method to compare two sites. Each factor is scored from 1 (poor) to 5 (excellent).
+| Factor | Weight | Site P score | Site Q score |
+|---|---|---|---|
+| Electricity cost | 0.40 | 3 | 4 |
+| Internet connection speed | 0.35 | 4 | 2 |
+| Local climate (cooling cost) | 0.25 | 2 | 5 |
+(a) Calculate the weighted score for each site and state which site the method favours. [4]
+(b) Explain **two** limitations of using a weighted scoring method for a location decision. [4]
+(c) Explain **one** qualitative factor MDC should consider that is not in the table. [4]
+= (a) Site P = 3 × 0.40 + 4 × 0.35 + 2 × 0.25 = 1.2 + 1.4 + 0.5 = 3.10 [1][1]; Site Q = 4 × 0.40 + 2 × 0.35 + 5 × 0.25 = 1.6 + 0.7 + 1.25 = 3.55 [1]; Site Q is favoured [1]. ECF.
+(b) Award [1] for each limitation and [1] for development, up to [4]. For example:
+- Weights and scores are subjective [1]: a manager could choose weights that favour a preferred site [1].
+- Factors left out of the table may be decisive [1], e.g. political stability or availability of skilled staff [1].
+- Scores hide size of differences [1], e.g. a score of 2 for internet speed may be unacceptable for a data centre [1].
+(c) Award [1] for identifying a factor and up to [3] for explanation in context. For example: local community attitudes [1]: data centres use large amounts of electricity and water and may face local opposition [1], causing planning delays [1] and reputational damage [1]. Accept availability of skilled staff, political stability or environmental regulation.
+
+@st 8 Nordby Furniture
+Nordby Furniture outsourced the making of its sofa frames to a supplier in the country of Ostavia five years ago. Recently, shipping costs from Ostavia have doubled, delivery times have become unreliable and customers have complained about weak frames. Nordby is considering reshoring frame production to its own workshop at home, which would cost \$600 000 to equip.
+(a) Explain **one** reason why Nordby originally outsourced frame production. [2]
+(b) Discuss whether Nordby should bring frame production back to its own home workshop. [6]
+= (a) To reduce costs [1]: the Ostavian supplier had lower labour costs and specialist expertise, so frames were cheaper than making them in-house [1]. Accept focus on core activities.
+(b) For reshoring/insourcing:
+- Better control of quality, answering complaints about weak frames; protects Nordby's reputation.
+- Shorter, more reliable delivery; lower stock levels; no exposure to doubled shipping costs.
+- Possible marketing benefit of locally made products; lower transport emissions.
+Against:
+- \$600 000 investment and higher labour costs at home; need to recruit and train skilled staff.
+- Loss of supplier's expertise; alternative of finding a better supplier abroad or at home.
+Conclusion: justified judgement. Award [1–2] for limited, one-sided points; [3–4] for some balanced analysis using the case; [5–6] for balanced, well-applied analysis with a substantiated conclusion.

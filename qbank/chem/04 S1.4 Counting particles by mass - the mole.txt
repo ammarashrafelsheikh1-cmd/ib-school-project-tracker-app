@@ -1,0 +1,498 @@
+title: S1.4 Counting particles by mass: the mole
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Use $N_A$ = 6.02 × 10²³ mol⁻¹ and relative atomic masses from the data booklet (H 1.01, C 12.01, N 14.01, O 16.00, Na 22.99, Mg 24.31, Al 26.98, S 32.07, Cl 35.45, K 39.10, Ca 40.08, Fe 55.85, Cu 63.55, Ba 137.33).
+intro: $n = \dfrac{m}{M}$; number of particles $N = n \times N_A$.
+intro: Concentration $c = \dfrac{n}{V}$ with V in dm³ (1 dm³ = 1000 cm³). Mass concentration in g dm⁻³ = c × M. ppm = mass of solute per million parts by mass (for dilute aqueous solutions, 1 ppm ≈ 1 mg dm⁻³).
+intro: Dilution: $c_1V_1 = c_2V_2$.
+intro: Empirical formula: simplest whole-number ratio of atoms. Molecular formula = (empirical formula)ₙ, where n = M ÷ M(empirical formula).
+intro: Avogadro's law: equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules.
+
+@mc
+How many atoms are in 0.500 mol of water, {{H2O}}?
+A. 3.01 × 10²³
+B. 6.02 × 10²³
+C. 9.03 × 10²³
+D. 1.81 × 10²⁴
+= C | Each molecule has 3 atoms: $0.500 \times 3 \times 6.02\times10^{23} = 9.03\times10^{23}$.
+
+@mc
+What is the molar mass of calcium nitrate, {{Ca(NO3)2}}?
+A. 102.09 g mol⁻¹
+B. 132.10 g mol⁻¹
+C. 148.10 g mol⁻¹
+D. 164.10 g mol⁻¹
+= D | 40.08 + 2(14.01) + 6(16.00) = 164.10 g mol⁻¹. Forgetting to multiply the bracket by 2 gives 102.09.
+
+@mc
+What is the mass of 0.250 mol of calcium carbonate, {{CaCO3}}?
+A. 4.00 g
+B. 25.0 g
+C. 100 g
+D. 400 g
+= B | M = 100.09 g mol⁻¹; m = nM = 0.250 × 100.09 = 25.0 g.
+
+@mc
+Which sample contains the greatest number of atoms?
+A. 1.0 g of hydrogen gas, {{H2}}
+B. 1.0 g of helium, {{He}}
+C. 1.0 g of methane, {{CH4}}
+D. 1.0 g of lithium, {{Li}}
+= A | Amounts of atoms: {{H2}} (1.0/2.02) × 2 = 0.99 mol; He 0.25 mol; {{CH4}} (1.0/16.05) × 5 = 0.31 mol; Li 0.14 mol.
+
+@mc
+What is the percentage by mass of nitrogen in ammonium nitrate, {{NH4NO3}}?
+A. 17.5%
+B. 26.4%
+C. 35.0%
+D. 46.6%
+= C | Two N atoms per formula unit: 2(14.01)/80.06 × 100 = 35.0%. Using only one N gives 17.5%.
+
+@mc
+A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass. What is its empirical formula?
+A. CHO
+B. {{CH2O}}
+C. {{C2H4O}}
+D. {{CH3O}}
+= B | Amounts per 100 g: C 3.33, H 6.6, O 3.33. Ratio 1 : 2 : 1.
+
+@mc
+A hydrocarbon has the empirical formula {{CH2}} and a molar mass of 56 g mol⁻¹. What is its molecular formula?
+A. {{C4H8}}
+B. {{C3H6}}
+C. {{C2H4}}
+D. {{C5H10}}
+= A | M({{CH2}}) = 14.03; 56 ÷ 14 = 4, so ({{CH2}})₄ = {{C4H8}}.
+
+@mc
+2.92 g of sodium chloride is dissolved in water to make 200 cm³ of solution. What is the concentration?
+A. 0.0146 mol dm⁻³
+B. 0.0500 mol dm⁻³
+C. 0.250 mol dm⁻³
+D. 14.6 mol dm⁻³
+= C | n = 2.92/58.44 = 0.0500 mol; c = 0.0500/0.200 = 0.250 mol dm⁻³.
+
+@mc
+25.0 cm³ of 2.00 mol dm⁻³ hydrochloric acid is diluted to 500 cm³ with water. What is the new concentration?
+A. 0.0500 mol dm⁻³
+B. 0.100 mol dm⁻³
+C. 0.200 mol dm⁻³
+D. 40.0 mol dm⁻³
+= B | $c_2 = c_1V_1/V_2 = 2.00 \times 25.0/500 = 0.100$ mol dm⁻³.
+
+@mc
+What amount of chloride ions is in 50.0 cm³ of 0.200 mol dm⁻³ magnesium chloride, {{MgCl2}}, solution?
+A. 0.0100 mol
+B. 0.0200 mol
+C. 0.0400 mol
+D. 10.0 mol
+= B | n({{MgCl2}}) = 0.200 × 0.0500 = 0.0100 mol; each formula unit gives 2 {{Cl-}}, so 0.0200 mol.
+
+@mc
+What is the mass of one molecule of water?
+A. 1.80 × 10⁻²³ g
+B. 2.99 × 10⁻²³ g
+C. 3.34 × 10⁻²² g
+D. 1.08 × 10²⁵ g
+= B | $18.02/6.02\times10^{23} = 2.99\times10^{-23}$ g.
+
+@mc
+How many oxygen atoms are in 0.100 mol of aluminium sulfate, {{Al2(SO4)3}}?
+A. 1.20 × 10²³
+B. 2.41 × 10²³
+C. 3.61 × 10²³
+D. 7.22 × 10²³
+= D | Each formula unit has 3 × 4 = 12 O atoms: 0.100 × 12 × 6.02 × 10²³ = 7.22 × 10²³.
+
+@mc
+A 1.00 kg sample of waste water from a battery factory contains 0.050 g of lead. What is the lead concentration in ppm?
+A. 0.050 ppm
+B. 0.50 ppm
+C. 5.0 ppm
+D. 50 ppm
+= D | ppm = (0.050 g / 1000 g) × 10⁶ = 50 ppm.
+
+@mc
+What is the molar mass of hydrated copper(II) sulfate, {{CuSO4.5H2O}}?
+A. 159.62 g mol⁻¹
+B. 177.64 g mol⁻¹
+C. 249.72 g mol⁻¹
+D. 258.72 g mol⁻¹
+= C | 159.62 + 5(18.02) = 249.72 g mol⁻¹. Adding only one water gives 177.64.
+
+@mc
+2.70 g of aluminium reacts completely with 2.40 g of oxygen. What is the empirical formula of the oxide?
+A. AlO
+B. {{Al2O3}}
+C. {{AlO2}}
+D. {{Al2O}}
+= B | n(Al) = 2.70/26.98 = 0.100; n(O) = 2.40/16.00 = 0.150. Ratio 2 : 3.
+
+@mc
+What is the SI unit for amount of substance?
+A. Mole
+B. Gram
+C. Kilogram
+D. Molar mass
+= A | Amount of substance, n, is measured in moles. Mass is measured in grams/kilograms.
+
+@mc
+Which solution has the highest total concentration of ions?
+A. 0.10 mol dm⁻³ {{Na2SO4}}
+B. 0.15 mol dm⁻³ {{NaCl}}
+C. 0.20 mol dm⁻³ {{KNO3}}
+D. 0.12 mol dm⁻³ {{AlCl3}}
+= D | Ion concentrations: 0.30, 0.30, 0.40 and 0.48 mol dm⁻³ ({{AlCl3}} gives four ions per formula unit).
+
+@mc
+Which pair of compounds have the same empirical formula?
+A. {{CH4}} and {{C2H6}}
+B. {{C2H4}} and {{C2H6}}
+C. {{C2H2}} and {{C6H6}}
+D. {{H2O}} and {{H2O2}}
+= C | Both simplify to CH. The others have different ratios of atoms.
+
+@mc
+What is the percentage by mass of water in {{CuSO4.5H2O}}?
+A. 36.1%
+B. 56.4%
+C. 63.9%
+D. 90.1%
+= A | 5(18.02)/249.72 × 100 = 36.1%. Dividing by the mass of anhydrous {{CuSO4}} gives 56.4%; 63.9% is the percentage of {{CuSO4}}.
+
+@mc
+How many moles of atoms are in 9.00 g of water?
+A. 0.500 mol
+B. 1.00 mol
+C. 1.50 mol
+D. 3.00 mol
+= C | n({{H2O}}) = 9.00/18.02 = 0.4995 mol; × 3 atoms = 1.50 mol.
+
+@mc
+Relative atomic mass is defined relative to which standard?
+A. The mass of a hydrogen atom
+B. One-sixteenth of the mass of an oxygen-16 atom
+C. The mass of a proton
+D. One-twelfth of the mass of a carbon-12 atom
+= D | $A_r$ = average mass of an atom of the element ÷ (1/12 × mass of one carbon-12 atom).
+
+@mc
+10.0 cm³ of 0.250 mol dm⁻³ copper(II) sulfate solution is diluted to 0.0500 mol dm⁻³. What volume of water must be added?
+A. 2.0 cm³
+B. 40.0 cm³
+C. 50.0 cm³
+D. 60.0 cm³
+= B | Final volume = 0.250 × 10.0/0.0500 = 50.0 cm³. Water added = 50.0 − 10.0 = 40.0 cm³.
+
+@mc
+100 cm³ of 0.10 mol dm⁻³ NaCl is mixed with 100 cm³ of 0.30 mol dm⁻³ NaCl. What is the concentration of the mixture?
+A. 0.20 mol dm⁻³
+B. 0.40 mol dm⁻³
+C. 0.10 mol dm⁻³
+D. 0.15 mol dm⁻³
+= A | Total n = 0.010 + 0.030 = 0.040 mol in 0.200 dm³: 0.20 mol dm⁻³.
+
+@mc
+Equal masses of oxygen, {{O2}}, and sulfur dioxide, {{SO2}}, are compared. What is the ratio of the number of {{SO2}} molecules to the number of {{O2}} molecules?
+A. 1 : 2
+B. 1 : 1
+C. 2 : 1
+D. 4 : 1
+= A | M({{SO2}}) = 64.07 and M({{O2}}) = 32.00. For equal masses, the gas with twice the molar mass has half the number of molecules.
+
+@mc
+At the same temperature and pressure, which gas sample contains the same number of atoms as 2.0 dm³ of methane, {{CH4}}?
+A. 2.0 dm³ of argon
+B. 5.0 dm³ of neon
+C. 10.0 dm³ of helium
+D. 2.0 dm³ of ammonia, {{NH3}}
+= C | The number of atoms is proportional to (volume × atoms per molecule): {{CH4}} 2.0 × 5 = 10; Ar 2.0; Ne 5.0; He 10.0; {{NH3}} 2.0 × 4 = 8.
+
+@mc
+What volume of 0.500 mol dm⁻³ sodium hydroxide solution contains 0.0250 mol of NaOH?
+A. 12.5 cm³
+B. 20.0 cm³
+C. 50.0 cm³
+D. 500 cm³
+= C | V = n/c = 0.0250/0.500 = 0.0500 dm³ = 50.0 cm³.
+
+@mc
+What is the concentration, in mol dm⁻³, of a sodium hydroxide solution containing 4.00 g dm⁻³?
+A. 0.100
+B. 0.400
+C. 10.0
+D. 160
+= A | c = 4.00 g dm⁻³ ÷ 40.00 g mol⁻¹ = 0.100 mol dm⁻³.
+
+@mc
+Which statement about the Avogadro constant is correct?
+A. It is the number of particles in one mole of a substance.
+B. It is the number of atoms in 1 g of hydrogen.
+C. It is the mass of one mole of carbon-12.
+D. It has the unit g mol⁻¹.
+= A | $N_A$ = 6.02 × 10²³ mol⁻¹, the number of specified particles in one mole. Its unit is mol⁻¹.
+
+@mc
+What is the total number of ions in 1.00 mol of calcium chloride, {{CaCl2}}?
+A. 3.01 × 10²³
+B. 6.02 × 10²³
+C. 1.20 × 10²⁴
+D. 1.81 × 10²⁴
+= D | Each formula unit gives one {{Ca^2+}} and two {{Cl-}}: 3 × 6.02 × 10²³ = 1.81 × 10²⁴.
+
+@mc
+A hydrated salt {{MgSO4.xH2O}} loses 1.26 g of water on heating, leaving 1.20 g of anhydrous {{MgSO4}}. What is the value of x?
+A. 5
+B. 6
+C. 7
+D. 10
+= C | n({{MgSO4}}) = 1.20/120.38 = 0.00997; n({{H2O}}) = 1.26/18.02 = 0.0699. Ratio 0.0699/0.00997 = 7.0.
+
+@mc
+Complete combustion of a hydrocarbon produces 8.80 g of {{CO2}} and 4.50 g of {{H2O}}. What is its empirical formula?
+A. {{CH2}}
+B. {{CH3}}
+C. {{C2H5}}
+D. {{C3H8}}
+= C | n(C) = 8.80/44.01 = 0.200; n(H) = 2 × 4.50/18.02 = 0.499. Ratio 1 : 2.5 = 2 : 5.
+
+@mc
+What is the mass of sodium in 10.0 g of sodium chloride?
+A. 2.30 g
+B. 3.93 g
+C. 5.00 g
+D. 6.07 g
+= B | Fraction of Na = 22.99/58.44 = 0.393; 0.393 × 10.0 = 3.93 g.
+
+@mc
+Which quantity has the same value for 1 mol of oxygen gas and 1 mol of nitrogen gas?
+A. Number of molecules
+B. Number of electrons
+C. Density at room temperature
+D. Mass
+= A | One mole of any substance contains $N_A$ particles. Masses differ (32.00 g and 28.02 g), so densities differ; {{O2}} has 16 electrons per molecule, {{N2}} 14.
+
+@mc
+The molecular formula of glucose is {{C6H12O6}}. What is its empirical formula?
+A. {{CH2O}}
+B. {{C2H4O2}}
+C. {{C3H6O3}}
+D. {{C6H12O6}}
+= A | Divide each subscript by the highest common factor, 6.
+
+@mc
+A solution of potassium manganate(VII) is to be prepared by dissolving solid in water. Which piece of apparatus gives a solution of the most accurately known volume?
+A. Beaker
+B. Conical flask
+C. Measuring cylinder
+D. Volumetric flask
+= D | A volumetric (graduated) flask is calibrated to contain one exact volume, e.g. 250.0 ± 0.3 cm³.
+
+@mc
+An element X forms molecules {{X2}}. 0.150 mol of {{X2}} has a mass of 10.65 g. What is X?
+A. Oxygen
+B. Fluorine
+C. Bromine
+D. Chlorine
+= D | M({{X2}}) = 10.65/0.150 = 71.0 g mol⁻¹, so $A_r$(X) = 35.5, chlorine.
+
+@mc
+How many hydrogen atoms are present in 0.250 mol of ammonium sulfate, {{(NH4)2SO4}}?
+A. 6.02 × 10²³
+B. 1.20 × 10²⁴
+C. 2.41 × 10²⁴
+D. 4.82 × 10²³
+= B | Each formula unit contains 2 × 4 = 8 H atoms: 0.250 × 8 × 6.02 × 10²³ = 1.20 × 10²⁴.
+
+@mc
+Which change would double the amount of solute in a solution?
+A. Doubling the volume by adding water
+B. Halving the volume by evaporating water
+C. Diluting it to half its concentration
+D. Mixing it with an equal volume of the same solution
+= D | Adding the same volume of the same solution doubles both n and V, so c is unchanged but n doubles. Adding or removing water does not change n.
+
+@sa 1
+Calculate the amount, in mol, in 12.5 g of calcium carbonate, {{CaCO3}}.
+= n = 12.5/100.09 = 0.125 mol [1].
+
+@sa 2
+Calculate the mass of 0.0350 mol of magnesium hydroxide, {{Mg(OH)2}}.
+= M = 24.31 + 2(16.00 + 1.01) = 58.33 g mol⁻¹ [1]; m = 0.0350 × 58.33 = 2.04 g [1].
+
+@sa 2
+Calculate the number of molecules in 3.20 g of sulfur dioxide, {{SO2}}.
+= n = 3.20/64.07 = 0.0499 mol [1]; N = 0.0499 × 6.02 × 10²³ = 3.01 × 10²² [1].
+
+@sa 2
+A hydrocarbon contains 85.6% carbon by mass. Determine its empirical formula.
+= C: 85.6/12.01 = 7.13; H: 14.4/1.01 = 14.3 [1]. Ratio 1 : 2, so {{CH2}} [1].
+
+@sa 3
+A compound contains 24.3% C, 4.1% H and 71.6% Cl by mass. Its molar mass is 99.0 g mol⁻¹. Determine its empirical and molecular formulas.
+= C 24.3/12.01 = 2.02; H 4.1/1.01 = 4.1; Cl 71.6/35.45 = 2.02 [1]. Empirical formula {{CH2Cl}} [1]. M({{CH2Cl}}) = 49.5, 99.0/49.5 = 2, so {{C2H4Cl2}} [1].
+
+@sa 2
+Calculate the mass of potassium manganate(VII), {{KMnO4}}, needed to prepare 250.0 cm³ of a 0.0500 mol dm⁻³ solution.
+= n = 0.0500 × 0.2500 = 0.0125 mol [1]; m = 0.0125 × 158.04 = 1.98 g [1].
+
+@sa 2
+Calculate the volume of 18.0 mol dm⁻³ sulfuric acid needed to make 1.00 dm³ of 0.500 mol dm⁻³ sulfuric acid.
+= $V_1 = c_2V_2/c_1 = 0.500 \times 1.00/18.0$ [1] = 0.0278 dm³ = 27.8 cm³ [1].
+
+@sa 2
+Calculate the percentage by mass of nitrogen in urea, {{CO(NH2)2}}.
+= M = 60.07 g mol⁻¹ [1]; 2(14.01)/60.07 × 100 = 46.6% [1].
+
+@sa 3
+1.222 g of hydrated barium chloride, {{BaCl2.xH2O}}, is heated to constant mass. The anhydrous residue has a mass of 1.042 g. Determine the value of x.
+= n({{BaCl2}}) = 1.042/208.23 = 0.00500 mol [1]; mass of water = 0.180 g, n = 0.180/18.02 = 0.00999 mol [1]; x = 0.00999/0.00500 = 2 [1].
+
+@sa 2
+Fluoride is added to drinking water at 0.70 ppm. Calculate the mass of fluoride ions in 2.0 dm³ of this water, assuming its density is 1.00 g cm⁻³.
+= 2.0 dm³ has a mass of 2000 g [1]; mass of fluoride = 0.70 × 2000/10⁶ = 1.4 × 10⁻³ g (1.4 mg) [1].
+
+@sa 2
+Define the terms (a) the mole and (b) molar mass.
+= (a) The amount of substance containing 6.02 × 10²³ ($N_A$) specified particles [1]. (b) The mass of one mole of a substance, in g mol⁻¹ [1].
+
+@sa 2
+Explain why 1.00 dm³ of hydrogen and 1.00 dm³ of chlorine at the same temperature and pressure have different masses even though they contain the same number of molecules.
+= Avogadro's law: equal volumes of gases at the same T and p contain the same number of molecules [1]; but each {{Cl2}} molecule (M = 70.90) is about 35 times heavier than an {{H2}} molecule (M = 2.02) [1].
+
+@sa 1
+Calculate the mass, in g, of one atom of gold ($A_r$ = 196.97).
+= $196.97/6.02\times10^{23} = 3.27\times10^{-22}$ g [1].
+
+@sa 3
+0.290 g of an organic compound containing C, H and O was burned completely, giving 0.660 g of {{CO2}} and 0.270 g of {{H2O}}. Determine its empirical formula.
+= n(C) = 0.660/44.01 = 0.0150 mol, mass 0.180 g; n(H) = 2 × 0.270/18.02 = 0.0300 mol, mass 0.0303 g [1]. Mass of O = 0.290 − 0.180 − 0.0303 = 0.0797 g, n(O) = 0.00498 mol [1]. Ratio 3 : 6 : 1, {{C3H6O}} [1].
+
+@sa 1
+Calculate the concentration of sulfate ions in 0.050 mol dm⁻³ aluminium sulfate, {{Al2(SO4)3}}, solution.
+= 3 × 0.050 = 0.15 mol dm⁻³ [1].
+
+@sa 1
+A compound has the empirical formula CH and a molar mass of 78.1 g mol⁻¹. Deduce its molecular formula.
+= M(CH) = 13.02; 78.1/13.02 = 6, so {{C6H6}} [1].
+
+@sa 2
+Calculate the amount of water molecules in 1.00 dm³ of water, given that the density of water is 1.00 g cm⁻³.
+= Mass = 1000 g [1]; n = 1000/18.02 = 55.5 mol [1].
+
+@sa 2
+1.271 g of a metal M reacts with oxygen to form 1.591 g of an oxide with the formula MO. Determine the relative atomic mass of M and identify it.
+= Mass of O = 0.320 g, n(O) = 0.0200 mol = n(M) [1]. $A_r$ = 1.271/0.0200 = 63.6, copper [1].
+
+@sa 2
+State the difference between the empirical formula and the molecular formula of a compound, using ethane, {{C2H6}}, as an example.
+= Empirical formula: the simplest whole-number ratio of atoms of each element, {{CH3}} [1]. Molecular formula: the actual number of atoms of each element in one molecule, {{C2H6}} [1].
+
+@sa 2
+Explain why the concentration of a solution does not change when part of it is poured into another container.
+= Concentration is the amount of solute per unit volume [1]; the solution is uniform/homogeneous, so the portion removed has the same ratio of solute to volume [1].
+
+@st 9 Water of crystallization
+A student determines the formula of hydrated sodium carbonate, {{Na2CO3.xH2O}}, by heating it in a crucible.
+Mass of empty crucible = 20.123 g. Mass of crucible + hydrated salt = 22.983 g. Mass of crucible + residue after heating to constant mass = 21.183 g.
+(a) Calculate the mass of water lost. [1]
+(b) Calculate the amount of anhydrous sodium carbonate in the residue. [2]
+(c) Determine the value of x. [2]
+(d) Explain why the student heats the crucible to constant mass. [2]
+(e) Predict, with a reason, the effect on the value of x if some solid spat out of the crucible during heating. [2]
+= (a) 22.983 − 21.183 = 1.800 g [1].
+(b) Mass of {{Na2CO3}} = 21.183 − 20.123 = 1.060 g [1]; n = 1.060/105.99 = 0.0100 mol [1].
+(c) n({{H2O}}) = 1.800/18.02 = 0.0999 mol [1]; x = 0.0999/0.0100 = 10 [1].
+(d) To make sure all the water of crystallization has been removed [1]; if the mass is still falling, the reaction is incomplete and x would be too low [1].
+(e) x would be too high [1]: the mass lost would be too large, so the calculated mass of water is too large (and the residue too small) [1].
+
+@st 8 Combustion analysis
+An ester containing only C, H and O is analysed. Complete combustion of 1.76 g of the ester produces 3.52 g of {{CO2}} and 1.44 g of {{H2O}}. Its mass spectrum shows a molecular ion at m/z = 88.
+(a) Calculate the mass of carbon and the mass of hydrogen in the sample. [2]
+(b) Calculate the mass of oxygen in the sample. [1]
+(c) Determine the empirical formula of the ester. [2]
+(d) Determine the molecular formula. [1]
+(e) Explain why the mass of oxygen cannot be found from the mass of {{CO2}} and {{H2O}} produced. [2]
+= (a) C: 3.52 × 12.01/44.01 = 0.961 g [1]; H: 1.44 × 2.02/18.02 = 0.161 g [1].
+(b) 1.76 − 0.961 − 0.161 = 0.638 g [1].
+(c) n: C 0.0800, H 0.160, O 0.0399 [1]; ratio 2 : 4 : 1, {{C2H4O}} [1].
+(d) M({{C2H4O}}) = 44.06; 88/44 = 2, so {{C4H8O2}} [1].
+(e) Some of the oxygen in the products comes from the {{O2}} used for combustion [1], so the oxygen in the products is not all from the compound; it is found by difference [1].
+
+@st 8 Making a standard solution
+A student makes 250.0 cm³ of 0.100 mol dm⁻³ sodium carbonate solution.
+(a) Calculate the mass of anhydrous sodium carbonate, {{Na2CO3}}, needed. [2]
+(b) Outline the steps the student should follow to make the solution accurately. [3]
+(c) 10.0 cm³ of this solution is diluted to 100.0 cm³. Calculate the concentration of sodium ions in the diluted solution. [2]
+(d) State why a pipette, not a measuring cylinder, is used to measure the 10.0 cm³. [1]
+= (a) n = 0.100 × 0.2500 = 0.0250 mol [1]; m = 0.0250 × 105.99 = 2.65 g [1].
+(b) Weigh the solid accurately (weighing by difference) and dissolve it in a small volume of distilled water in a beaker [1]; transfer the solution to a 250.0 cm³ volumetric flask, rinsing the beaker and adding the washings [1]; make up to the mark with distilled water (bottom of meniscus on the line) and invert to mix [1].
+(c) {{Na2CO3}} concentration = 0.0100 mol dm⁻³ [1]; [{{Na+}}] = 2 × 0.0100 = 0.0200 mol dm⁻³ [1].
+(d) A pipette has a much smaller uncertainty (higher precision) [1].
+
+@st 7 Fertilisers
+A farmer compares three nitrogen fertilisers: ammonium nitrate, {{NH4NO3}}, ammonium sulfate, {{(NH4)2SO4}}, and urea, {{CO(NH2)2}}.
+(a) Calculate the percentage by mass of nitrogen in ammonium sulfate. [2]
+(b) Ammonium nitrate is 35.0% N and urea is 46.6% N. Identify which fertiliser supplies the most nitrogen per kilogram. [1]
+(c) Calculate the mass of urea needed to supply 10.0 kg of nitrogen. [2]
+(d) Suggest one reason, other than nitrogen content, why a farmer might choose ammonium sulfate. [1]
+(e) Calculate the amount, in mol, of nitrogen atoms in 1.00 kg of urea. [1]
+= (a) M = 132.17 g mol⁻¹ [1]; 2(14.01)/132.17 × 100 = 21.2% [1].
+(b) Urea [1].
+(c) 10.0/0.466 [1] = 21.4 kg [1].
+(d) It also supplies sulfur/it acidifies alkaline soil/it is cheaper or less hazardous to store (any one) [1].
+(e) n(urea) = 1000/60.07 = 16.6 mol, so N atoms = 33.3 mol [1].
+
+@st 6 Iron tablets
+An iron supplement tablet contains 200 mg of hydrated iron(II) sulfate, {{FeSO4.7H2O}}.
+(a) Calculate the molar mass of {{FeSO4.7H2O}}. [1]
+(b) Calculate the mass of iron in one tablet. [2]
+(c) Calculate the number of iron(II) ions in one tablet. [2]
+(d) Suggest why the label gives the mass of iron rather than the mass of the compound. [1]
+= (a) 55.85 + 32.07 + 4(16.00) + 7(18.02) = 278.06 g mol⁻¹ [1].
+(b) 200 × 55.85/278.06 [1] = 40.2 mg [1].
+(c) n = 0.200/278.06 = 7.19 × 10⁻⁴ mol [1]; × 6.02 × 10²³ = 4.33 × 10²⁰ [1].
+(d) The body needs iron, not the whole compound; different supplements use different compounds, so mass of iron allows comparison [1].
+
+@st 6 Nitrate in drinking water
+The maximum allowed nitrate concentration in drinking water in many countries is 50 ppm (50 mg dm⁻³). A 500 cm³ sample of well water contains 0.0225 g of nitrate ions, {{NO3-}}.
+(a) Calculate the nitrate concentration in ppm (mg dm⁻³). [2]
+(b) State whether the water is within the limit. [1]
+(c) Calculate the nitrate concentration in mol dm⁻³. [2]
+(d) Suggest one source of nitrate in well water. [1]
+= (a) 22.5 mg in 0.500 dm³ [1] = 45.0 mg dm⁻³ = 45.0 ppm [1].
+(b) Yes, 45.0 < 50 [1].
+(c) M({{NO3-}}) = 62.01 g mol⁻¹ [1]; 0.0450/62.01 = 7.26 × 10⁻⁴ mol dm⁻³ [1].
+(d) Run-off of nitrogen fertiliser from farmland/animal waste/sewage [1].
+
+@st 7 Magnesium oxide
+A student heats 0.240 g of magnesium ribbon in a crucible with a lid, lifting the lid from time to time. The product has a mass of 0.398 g.
+(a) Calculate the mass of oxygen that combined with the magnesium. [1]
+(b) Determine the empirical formula of magnesium oxide from these data. [2]
+(c) Explain why the lid is lifted from time to time but not removed. [2]
+(d) Some magnesium reacts with nitrogen in the air to form magnesium nitride, {{Mg3N2}}. State the effect this has on the mass of product, compared with that expected if only MgO formed. [1]
+(e) Suggest one other source of error in this experiment. [1]
+= (a) 0.398 − 0.240 = 0.158 g [1].
+(b) n(Mg) = 0.240/24.31 = 0.00987; n(O) = 0.158/16.00 = 0.00988 [1]; ratio 1 : 1, MgO [1].
+(c) Lifting it lets oxygen/air in so the magnesium can burn completely [1]; keeping it on prevents loss of the white MgO smoke [1].
+(d) Lower mass of product (the same Mg gains less mass as {{Mg3N2}} than as MgO) [1].
+(e) Incomplete combustion of the magnesium/oxide coating on the ribbon before the experiment/loss of smoke (any one) [1].
+
+@st 6 Volumes of reacting gases
+20 cm³ of a gaseous hydrocarbon, {{C_xH_y}}, is mixed with 150 cm³ of oxygen (an excess) and burned completely. After cooling to room temperature, the volume of gas is 110 cm³. The gas is passed through sodium hydroxide solution, which absorbs {{CO2}}, and 50 cm³ of gas remains. All volumes are measured at the same temperature and pressure.
+(a) State the volume of carbon dioxide produced and of oxygen used. [2]
+(b) Use Avogadro's law to deduce the formula of the hydrocarbon. [3]
+(c) State why the volume of water is not counted in the 110 cm³. [1]
+= (a) {{CO2}} = 110 − 50 = 60 cm³ [1]; {{O2}} used = 150 − 50 = 100 cm³ [1].
+(b) Volume ratio hydrocarbon : {{CO2}} = 20 : 60, so x = 3 [1]; {{C_xH_y}} + (x + y/4){{O2}}: 20(x + y/4) = 100, so x + y/4 = 5 [1]; y = 8, {{C3H8}} [1].
+(c) At room temperature the water condenses to a liquid, whose volume is negligible [1].
+
+@st 6 Preparing calibration standards
+A student has a stock solution of 0.100 mol dm⁻³ copper(II) sulfate and wants to prepare standard solutions for a colorimeter.
+(a) Calculate the mass of {{CuSO4.5H2O}} needed to make 250.0 cm³ of the stock solution. [2]
+(b) Calculate the volume of stock needed to make 50.0 cm³ of 0.0400 mol dm⁻³ solution. [1]
+(c) The student makes a serial dilution, diluting the stock by a factor of 10 three times. State the concentration of the final solution. [1]
+(d) Suggest why serial dilution is used to make very dilute solutions rather than a single dilution. [2]
+= (a) n = 0.100 × 0.2500 = 0.0250 mol [1]; m = 0.0250 × 249.72 = 6.24 g [1].
+(b) 0.0400 × 50.0/0.100 = 20.0 cm³ [1].
+(c) 1.00 × 10⁻⁴ mol dm⁻³ [1].
+(d) A single 1000-fold dilution would need a tiny volume of stock (e.g. 0.05 cm³) [1], which cannot be measured accurately, so the percentage uncertainty would be very large [1].

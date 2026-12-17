@@ -1,0 +1,238 @@
+title: A.2 Momentum and impulse
+subject: IB Physics HL · Original question bank
+note: Linear momentum, Newton's second law in terms of momentum, impulse and force–time data, conservation of momentum, elastic and inelastic collisions and explosions, in one and two dimensions. Take g = 9.81 m s⁻² and c = 3.00 × 10⁸ m s⁻¹.
+intro: Linear momentum $p = mv$ is a vector. Newton's second law in general form: $F = \dfrac{\Delta p}{\Delta t}$ (resultant force = rate of change of momentum).
+intro: Impulse $J = F\Delta t = \Delta p$; on a force–time graph the impulse is the area under the curve.
+intro: In an isolated system (no external resultant force) the total momentum is conserved in every collision and explosion; this follows from Newton's third law.
+intro: Elastic collision: total kinetic energy is also conserved. Inelastic collision: kinetic energy is lost (to internal energy, sound, deformation); it is lost to the greatest extent when the bodies stick together. In an explosion kinetic energy is gained from stored energy.
+intro: Kinetic energy and momentum are linked by $E_k = \dfrac{p^2}{2m}$.
+
+@mc
+A ball of mass 0.0600 kg is at rest when it is hit by a bat. The force on the ball rises linearly from zero to 1200 N and then falls linearly back to zero; the contact lasts 4.00 ms in total. What is the speed of the ball as it leaves the bat?
+A. 2.40 m s⁻¹
+B. 20.0 m s⁻¹
+C. 40.0 m s⁻¹
+D. 80.0 m s⁻¹
+= C | The impulse is the area of the triangular force–time graph: $\tfrac{1}{2}(1200)(4.00\times10^{-3}) = 2.40$ N s, so $v = 2.40/0.0600 = 40.0$ m s⁻¹. 80.0 m s⁻¹ uses the peak force for the whole contact time (rectangle instead of triangle), 20.0 m s⁻¹ halves the area twice, and 2.40 is the impulse in N s, not a speed.
+
+@mc
+A ball of mass 0.150 kg travelling at 12.0 m s⁻¹ hits a wall at right angles. The wall exerts an average force of 126 N on the ball for 0.0250 s. What is the speed of the ball as it rebounds?
+A. 9.0 m s⁻¹
+B. 12.0 m s⁻¹
+C. 21.0 m s⁻¹
+D. 33.0 m s⁻¹
+= A | The impulse is $126 \times 0.0250 = 3.15$ N s, so the change in velocity is 3.15/0.150 = 21.0 m s⁻¹ directed away from the wall. Starting from −12.0 m s⁻¹, the final velocity is +9.0 m s⁻¹. 21.0 m s⁻¹ forgets that the ball first has to be stopped, 33.0 m s⁻¹ adds the change to the initial speed, and 12.0 m s⁻¹ assumes a perfectly elastic rebound.
+
+@mc
+Why does an inflated airbag reduce the risk of injury to a driver in a collision?
+A. It increases the time taken for the driver to stop.
+B. It reduces the impulse exerted on the driver.
+C. It reduces the driver's change of momentum.
+D. It increases the driver's kinetic energy lost to heat.
+= A | The driver's change of momentum (from the same speed to rest) is the same with or without the airbag, so the impulse $F\Delta t$ is also the same. The airbag increases the stopping time and so reduces the average force $F = \Delta p/\Delta t$. The kinetic energy to be removed is also unchanged; the airbag spreads its transfer over a longer distance and a larger area.
+
+@mc
+A trolley of mass 1.00 kg moving at 3.00 m s⁻¹ collides with a stationary trolley of mass 2.00 kg and they stick together. What fraction of the initial kinetic energy is transferred to other forms in the collision?
+A. 0.333
+B. 0.500
+C. 0.667
+D. 1.00
+= C | Momentum: $1.00 \times 3.00 = 3.00 v$, so $v = 1.00$ m s⁻¹. Kinetic energy falls from 4.50 J to 1.50 J, so the fraction lost is 3.00/4.50 = 0.667. 0.333 is the fraction remaining, 0.500 assumes the speed halves, and 1.00 would require the trolleys to stop, which would violate conservation of momentum.
+
+@mc
+A firework shell is momentarily at rest at the top of its flight when it explodes into two fragments of mass 0.300 kg and 0.600 kg, which move off in opposite horizontal directions. What is $\dfrac{\text{kinetic energy of the 0.600 kg fragment}}{\text{kinetic energy of the 0.300 kg fragment}}$ just after the explosion?
+A. 0.25
+B. 0.50
+C. 2.0
+D. 4.0
+= B | The fragments have equal and opposite momenta, so with $E_k = p^2/2m$ the kinetic energy is inversely proportional to the mass: 0.300/0.600 = 0.50. 2.0 is the inverted ratio (or the mass ratio), 0.25 squares the mass ratio, and 4.0 squares the speed ratio without multiplying by the mass ratio.
+
+@mc
+A glider on a level air track collides head-on with an identical glider at rest. The collision is perfectly elastic. What happens immediately after the collision?
+A. Both gliders move on together at half the initial speed.
+B. Both gliders move forwards at the initial speed.
+C. The first glider rebounds at half the initial speed.
+D. The first glider stops and the second moves at the initial speed.
+= D | For equal masses, momentum conservation gives $v_1 + v_2 = u$ and kinetic energy conservation gives $v_1^2 + v_2^2 = u^2$; the only solution other than "no collision" is $v_1 = 0$, $v_2 = u$. Moving on together at $u/2$ conserves momentum but loses half the kinetic energy (perfectly inelastic). Both moving at $u$ doubles the momentum, and a rebound at $u/2$ would need the second glider to move at $1.5u$, which gains energy.
+
+@mc
+A helicopter of mass 1500 kg hovers by pushing air vertically downwards. The air starts from rest and leaves the rotor at 20.0 m s⁻¹. What mass of air must be pushed down each second?
+A. 75.0 kg
+B. 736 kg
+C. 1470 kg
+D. 14700 kg
+= B | Hovering requires an upward force equal to the weight, $1500 \times 9.81 = 1.47\times10^4$ N, which equals the rate of change of momentum of the air: $\dfrac{\Delta m}{\Delta t} v$. So $\dfrac{\Delta m}{\Delta t} = 1.47\times10^4/20.0 = 736$ kg s⁻¹. 1470 kg comes from equating the weight to the rate of supplying kinetic energy divided by speed (an extra factor of 2), 75.0 kg ignores $g$, and 14700 kg is the weight in newtons.
+
+@mc
+A puck of mass 0.400 kg moving east at 5.00 m s⁻¹ is struck so that it moves north at 5.00 m s⁻¹. What is the magnitude of the impulse on the puck?
+A. 0 N s
+B. 2.00 N s
+C. 2.83 N s
+D. 4.00 N s
+= C | Impulse = change of momentum, a vector: $\Delta \vec{p} = \vec{p}_N - \vec{p}_E$, with magnitude $\sqrt{2.00^2 + 2.00^2} = 2.83$ N s. Zero subtracts the magnitudes of momentum (the speed is unchanged, the velocity is not), 2.00 N s takes only one component, and 4.00 N s adds the magnitudes as if the puck had reversed.
+
+@mc
+An astronaut of mass 85.0 kg, including her suit, floats at rest 5.00 m from her spacecraft. She throws a wrench of mass 1.50 kg directly away from the craft at 6.00 m s⁻¹ relative to the craft. How long does she take to reach the craft?
+A. 0.833 s
+B. 47.2 s
+C. 48.1 s
+D. 94.4 s
+= B | Total momentum stays zero: $85.0 v = 1.50 \times 6.00$, so $v = 0.106$ m s⁻¹ towards the craft and $t = 5.00/0.106 = 47.2$ s. 48.1 s includes the wrench in the astronaut's mass after the throw, 94.4 s halves the speed as if using average speed during uniform acceleration, and 0.833 s is the time for the wrench to travel 5.00 m.
+
+@mc
+A ball falls, hits the floor and bounces back up. Which quantity is the same just before and just after the bounce?
+A. The total momentum of the ball and the Earth
+B. The momentum of the ball
+C. The kinetic energy of the ball
+D. The total kinetic energy of the ball and the Earth
+= A | The ball and Earth together form an isolated system during the brief impact, so their total momentum is conserved; the Earth gains an undetectably small velocity. The ball's own momentum reverses direction, so it is not conserved. Kinetic energy is conserved only in a perfectly elastic bounce; a real bounce transfers some energy to internal energy and sound.
+
+@mc
+A car of mass 1200 kg moving north at 15.0 m s⁻¹ collides at a junction with a van of mass 1800 kg moving east at 10.0 m s⁻¹. The vehicles lock together. What is their speed immediately after the collision?
+A. 6.00 m s⁻¹
+B. 8.49 m s⁻¹
+C. 12.0 m s⁻¹
+D. 12.5 m s⁻¹
+= B | Each vehicle has momentum $1.80 \times 10^4$ kg m s⁻¹ and the two are perpendicular, so the total is $1.80\times10^4\sqrt{2} = 2.55\times10^4$ kg m s⁻¹. Speed = $2.55\times10^4/3000 = 8.49$ m s⁻¹ (north-east). 12.0 m s⁻¹ adds the momenta as scalars, 6.00 m s⁻¹ uses one momentum only, and 12.5 m s⁻¹ is the mean of the speeds.
+
+@mc
+A graph of the momentum of a body against time is a straight line sloping downwards that starts at a positive value. Which statement is correct?
+A. The resultant force on the body is zero.
+B. The acceleration of the body increases in magnitude.
+C. The kinetic energy of the body stays constant.
+D. The resultant force is constant and opposite to the initial velocity.
+= D | The gradient of a momentum–time graph is the resultant force. A constant negative gradient means a constant force directed opposite to the initial (positive) motion. A zero force would give a horizontal line; the kinetic energy changes because the speed changes; and a constant gradient means a constant, not increasing, acceleration.
+
+@sa 2
+Define (a) linear momentum and (b) impulse.
+= (a) Linear momentum is the product of a body's mass and its velocity, $p = mv$ (a vector in the direction of the velocity) [1].
+(b) Impulse is the product of a force and the time for which it acts, $F\Delta t$; it equals the change in momentum it produces [1].
+
+@sa 3
+Two trolleys collide on a level track. Friction and air resistance are negligible. Use Newton's second and third laws to show that the total momentum of the two trolleys is conserved.
+= Award [1] for: by Newton's third law the forces the trolleys exert on each other are equal and opposite, $F_{AB} = -F_{BA}$, at every instant.
+Award [1] for: the forces act for the same time $\Delta t$, so by Newton's second law the changes of momentum are $\Delta p_A = F_{BA}\Delta t$ and $\Delta p_B = F_{AB}\Delta t$.
+Award [1] for: so $\Delta p_A = -\Delta p_B$, the total change is zero and the total momentum is unchanged (there is no external resultant force).
+
+@sa 3
+A glider of mass 0.200 kg moving at 0.600 m s⁻¹ collides with a stationary glider of mass 0.300 kg. After the collision the first glider moves back at 0.120 m s⁻¹.
+(a) Calculate the velocity of the second glider after the collision. [2]
+(b) Determine whether the collision is elastic. [1]
+= (a) $0.200(0.600) = 0.200(-0.120) + 0.300v$ [1]; $v = 0.480$ m s⁻¹ in the original direction [1]. Award [1] max for 0.320 m s⁻¹ (sign of the rebound ignored).
+(b) Kinetic energy before = 0.0360 J; after = 0.00144 + 0.0346 = 0.0360 J, so kinetic energy is conserved and the collision is elastic [1]. ECF from (a).
+
+@sa 3
+A fire hose delivers 18.0 kg of water per second from its nozzle at a speed of 25.0 m s⁻¹. Calculate the force the firefighter must exert to hold the nozzle still, and explain why this force is needed.
+= Award [1] for: the water gains momentum at a rate $\dfrac{\Delta m}{\Delta t}v = 18.0 \times 25.0$.
+Award [1] for: force = 450 N.
+Award [1] for: the nozzle exerts a forward force on the water; by Newton's third law the water pushes back on the nozzle with 450 N, so the firefighter must push forwards with an equal force for the nozzle to stay in equilibrium.
+
+@sa 3
+Two balls of the same mass are thrown at the same speed at a wooden block standing upright on a table. One is a rubber ball that bounces back; the other is a ball of soft clay that sticks to the block. Explain which ball is more likely to knock the block over.
+= Award [1] for: the rubber ball reverses its velocity, so its change in momentum is larger (up to twice) than that of the clay, which only stops.
+Award [1] for: the impulse on the ball equals the impulse on the block (equal and opposite, Newton's third law).
+Award [1] for: so the rubber ball gives the block a larger impulse/momentum and is more likely to knock it over.
+
+@sa 3
+A tennis ball of mass 0.0580 kg arrives at a racket at 20.0 m s⁻¹. The force exerted by the racket increases linearly from zero to 480 N in 2.00 ms, stays at 480 N for 1.00 ms and then decreases linearly to zero in 3.00 ms. The force acts opposite to the ball's initial velocity. Determine the speed of the ball as it leaves the racket.
+= Award [1] for the impulse as the area: $0.48 + 0.48 + 0.72 = 1.68$ N s.
+Award [1] for: $1.68 = 0.0580(v + 20.0)$, i.e. the ball's initial momentum of 1.16 N s must be reversed.
+Award [1] for $v = 8.97$ m s⁻¹ (accept 8.96–8.97 m s⁻¹). Award [1] max for 49.0 m s⁻¹ (initial direction ignored).
+
+@sa 2
+Explain why a rifle recoils when it fires a bullet, and why the recoil speed is smaller when the rifle is held firmly against the shooter's shoulder.
+= Award [1] for: the total momentum is zero before firing, so the forward momentum of the bullet (and gases) must be matched by an equal backward momentum of the rifle.
+Award [1] for: when held firmly, the rifle and shooter move together, so the same backward momentum is shared by a much larger mass, giving a smaller recoil speed.
+
+@st 8 Collision on an air track
+A student investigates a collision on a level air track. Glider A (mass 0.250 kg) moves towards glider B (mass 0.150 kg), which is at rest. Each glider carries a card of length 10.0 cm that passes through light gates. Magnets on the gliders repel, so they do not touch.
+| | time for card to pass a light gate / s |
+|---|---|
+| A before the collision | 0.125 |
+| A after the collision | 0.500 |
+| B after the collision | 0.105 |
+After the collision both gliders move in the original direction of A.
+(a) Calculate the speeds of A before the collision and of B after the collision. [2]
+(b) Calculate the total momentum before and after the collision. [2]
+(c) Determine whether the interaction is elastic. [2]
+(d) Suggest one reason why the total momentum after the collision appears smaller than before. [1]
+(e) Outline how the student could check that the air track is level. [1]
+= (a) A: 0.100/0.125 = 0.800 m s⁻¹ [1]; B: 0.100/0.105 = 0.952 m s⁻¹ [1].
+(b) Before: 0.250 × 0.800 = 0.200 kg m s⁻¹ [1]; after: 0.250 × 0.200 + 0.150 × 0.952 = 0.193 kg m s⁻¹ [1].
+(c) Kinetic energy before = 0.0800 J; after = 0.0050 + 0.0680 = 0.0730 J [1]; about 9% of the kinetic energy is lost, so it is not perfectly elastic (only approximately) [1]. ECF from (a).
+(d) Any one: residual friction/air resistance slows the gliders between the gates and the collision; the track is not perfectly level; the cards are not exactly 10.0 cm long [1].
+(e) Place a glider on the track with the air on: it should remain at rest (or move at constant speed through two gates) [1].
+
+@st 8 Crumple zones
+A car of mass 1100 kg travelling at 14.0 m s⁻¹ crashes into a rigid barrier and comes to rest in 0.120 s. The front of the car is designed to crumple during the collision.
+(a) Calculate the magnitude of the impulse on the car. [1]
+(b) Calculate the average force exerted by the barrier on the car. [1]
+(c) Assuming uniform deceleration, calculate the distance through which the car crumples. [2]
+(d) A passenger of mass 65.0 kg is held by a seat belt that stretches slightly so that she stops in 0.250 s. Calculate the average force on her as a multiple of her weight. [2]
+(e) Explain, with reference to momentum, why crumple zones reduce injuries. [2]
+= (a) $J = \Delta p = 1100 \times 14.0 = 1.54\times10^4$ N s [1].
+(b) $F = 1.54\times10^4/0.120 = 1.28\times10^5$ N [1].
+(c) $s = \tfrac{(u+v)}{2}t = 7.00 \times 0.120$ [1] $= 0.840$ m [1].
+(d) $F = 65.0 \times 14.0/0.250 = 3.64\times10^3$ N [1]; $3640/(65.0 \times 9.81) = 5.7$ times her weight [1].
+(e) The change of momentum of the occupants is fixed by the initial speed [1]; crumpling increases the time over which this change happens, so the average force $\Delta p/\Delta t$ (and deceleration) is smaller [1].
+
+@st 9 Ballistic pendulum
+A bullet of mass 12.0 g is fired horizontally into a wooden block of mass 2.50 kg that hangs at rest from long light strings. The bullet becomes embedded and the block swings upwards, rising through a vertical height of 0.180 m.
+(a) Calculate the speed of the block and bullet immediately after the impact. [2]
+(b) Determine the speed of the bullet just before the impact. [2]
+(c) Calculate the fraction of the bullet's kinetic energy that is not transferred to kinetic energy of the block and bullet. [2]
+(d) Explain why momentum conservation is used for the impact but energy conservation for the swing. [2]
+(e) State one form into which the lost kinetic energy is transferred. [1]
+= (a) $\tfrac{1}{2}v^2 = gh$ [1]; $v = \sqrt{2 \times 9.81 \times 0.180} = 1.88$ m s⁻¹ [1].
+(b) $0.0120u = 2.512 \times 1.88$ [1]; $u = 393$ m s⁻¹ [1]. Accept 392–394 m s⁻¹; ECF from (a).
+(c) Fraction kept $= \dfrac{\tfrac{1}{2}(2.512)(1.88)^2}{\tfrac{1}{2}(0.0120)(393)^2} = 0.0048$ [1]; fraction lost $= 0.995$ (99.5%) [1]. Accept $M/(m+M)$.
+(d) The impact is inelastic so kinetic energy is not conserved, but there is no horizontal external force during the very short impact, so momentum is conserved [1]. During the swing the tension and gravity act (an external force), so momentum changes, but no energy is dissipated, so kinetic energy is converted to gravitational potential energy [1].
+(e) Any one: internal energy (heating) of the bullet and wood; work done deforming the wood/bullet; sound [1].
+
+@st 8 Collision of ice pucks
+On a frictionless ice surface puck A, of mass 0.160 kg and moving at 4.00 m s⁻¹ along the x-direction, strikes an identical stationary puck B off-centre. After the collision A moves at 2.00 m s⁻¹ at 60.0° to the x-direction (on the positive y side).
+(a) Calculate the x-component of the velocity of B after the collision. [2]
+(b) Calculate the y-component of the velocity of B after the collision. [1]
+(c) Determine the speed of B and the angle its velocity makes with the x-direction. [2]
+(d) Show that the collision is elastic. [2]
+(e) State the angle between the velocities of A and B after the collision. [1]
+= (a) x: $0.160(4.00) = 0.160(2.00\cos 60.0^\circ) + 0.160v_x$ [1]; $v_x = 3.00$ m s⁻¹ [1].
+(b) y: $0 = 2.00\sin 60.0^\circ + v_y$, so $v_y = -1.73$ m s⁻¹ [1].
+(c) Speed $= \sqrt{3.00^2 + 1.73^2} = 3.46$ m s⁻¹ [1]; $\tan^{-1}(1.73/3.00) = 30.0^\circ$ below (on the negative y side of) the x-direction [1].
+(d) $E_k$ before $= \tfrac{1}{2}(0.160)(4.00)^2 = 1.28$ J [1]; after $= \tfrac{1}{2}(0.160)(2.00^2 + 3.46^2) = 1.28$ J, so kinetic energy is conserved [1].
+(e) 90° [1].
+
+@st 10 A probe leaves its spacecraft
+A spacecraft of total mass 1500 kg is in deep space, far from any planet.
+(a) Its engine ejects exhaust gas at 0.800 kg s⁻¹ with a speed of 2400 m s⁻¹ relative to the spacecraft.
+(i) Calculate the thrust on the spacecraft. [2]
+(ii) Calculate the initial acceleration of the spacecraft. [1]
+(iii) Explain why the acceleration increases while the engine runs at a constant rate. [1]
+(b) Later, with the engine off, the spacecraft moves at 250 m s⁻¹. A spring mechanism pushes a probe of mass 300 kg backwards so that, immediately afterwards, the probe moves forwards at 240 m s⁻¹.
+(i) Calculate the velocity of the remaining 1200 kg spacecraft. [2]
+(ii) Determine the energy released by the spring. [2]
+(iii) State and explain how the velocity of the centre of mass of the spacecraft and probe changes. [2]
+= (a) (i) Thrust = rate of change of momentum of the gas $= 0.800 \times 2400$ [1] $= 1920$ N [1].
+(ii) $a = 1920/1500 = 1.28$ m s⁻² [1].
+(iii) The thrust is constant but the mass of the spacecraft decreases as fuel is used, so $a = F/m$ increases [1].
+(b) (i) $1500 \times 250 = 300 \times 240 + 1200v$ [1]; $v = 253$ m s⁻¹ (252.5 m s⁻¹) forwards [1].
+(ii) $E_k$ after $= \tfrac{1}{2}(300)(240)^2 + \tfrac{1}{2}(1200)(252.5)^2 = 4.689775\times10^7$ J and $E_k$ before $= \tfrac{1}{2}(1500)(250)^2 = 4.6875\times10^7$ J [1]; energy released = difference $= 1.88\times10^4$ J [1]. (The values must be kept unrounded because the difference is small. Accept the equivalent calculation in the centre-of-mass frame: $\tfrac{1}{2}(300)(10.0)^2 + \tfrac{1}{2}(1200)(2.50)^2 = 1.88\times10^4$ J.)
+(iii) It is unchanged at 250 m s⁻¹ [1], because the spring forces are internal, so there is no external force and the total momentum is constant [1].
+
+@st 9 A bounce on a force plate
+A ball of mass 0.0570 kg is dropped from rest from a height of 1.50 m onto a force plate, which records the force on the ball every 1.00 ms during the contact.
+| t / ms | 0 | 1.00 | 2.00 | 3.00 | 4.00 | 5.00 | 6.00 | 7.00 |
+|---|---|---|---|---|---|---|---|---|
+| F / N | 0 | 45 | 105 | 150 | 135 | 80 | 25 | 0 |
+(a) Calculate the speed of the ball just before it hits the plate. [1]
+(b) Estimate the impulse exerted on the ball by the plate. [2]
+(c) Determine the speed with which the ball leaves the plate. [2]
+(d) Calculate the height to which the ball rebounds. [1]
+(e) Calculate the fraction of the ball's kinetic energy that is lost in the bounce. [2]
+(f) Explain why the weight of the ball can be ignored during the contact. [1]
+= (a) $v = \sqrt{2 \times 9.81 \times 1.50} = 5.42$ m s⁻¹ [1].
+(b) Area under the graph using trapezia (strips 1.00 ms wide): $(45 + 105 + 150 + 135 + 80 + 25) \times 1.00\times10^{-3}$ [1] $= 0.540$ N s [1].
+(c) $0.540 = 0.0570(v + 5.42)$ [1]; $v = 4.05$ m s⁻¹ [1]. ECF from (a) and (b).
+(d) $h = 4.05^2/(2 \times 9.81) = 0.836$ m [1]. Accept 0.83–0.84 m.
+(e) $1 - (4.05/5.42)^2$ [1] $= 0.44$ [1]. Accept $1 - h/1.50$.
+(f) Its impulse during contact, $0.0570 \times 9.81 \times 0.00700 = 0.0039$ N s, is less than 1% of the impulse from the plate (the peak force is about 270 times the weight) [1].

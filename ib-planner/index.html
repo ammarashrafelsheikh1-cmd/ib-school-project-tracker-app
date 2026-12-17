@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IB planner</title>
+<meta name="claude:search" content="A personal IB Diploma planner that follows up on what is due. It tracks deadlines, syllabus topics with spaced review, internal assessment projects, a class and project log, TOK, the Extended Essay and CAS, and has Claude mark practice answers, mocks and drafts against IB markschemes, including photos of handwritten work. It looks like a printed student planner with coloured subject tabs and a grid of syllabus progress.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<script id="hd" type="text/plain"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IB planner</title>
+<meta name="claude:search" content="A personal IB Diploma planner that follows up on what is due. It tracks deadlines, syllabus topics with spaced review, internal assessment projects, a class and project log, TOK, the Extended Essay and CAS, and has Claude mark practice answers, mocks and drafts against IB markschemes, including photos of handwritten work. It looks like a printed student planner with coloured subject tabs and a grid of syllabus progress.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap"></script>
+<style id="css">
+/* VOICE everyday: a study tool that nags kindly and stays clear
+   IDEA a printed student planner: cobalt cover band, coloured subject tabs, ruled pages
+   PICTURE the syllabus grid: one row per subject, one cell per topic, filled as you finish and ringed when a review is due
+   COLOUR white paper, ink #15161c, cobalt #2340d8 cover, coral #f0523f for overdue, six subject hues
+   TYPE Archivo 800 display, Barlow Condensed for dates and numbers, Inter for text
+   LAYOUT cover band with exam countdown; tabs; Today = grid left + due list right, stacking below 900px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1220);--paper:light-dark(#f4f6fc,#171b2e);--ink:light-dark(#15161c,#eceef6);--mute:light-dark(#5b6075,#a3a9c2);--rule:light-dark(#dde1ee,#2a3050);--cob:#2340d8;--cobd:light-dark(#2340d8,#1a2a8f);--cor:light-dark(#d93a27,#ff7563);--ok:light-dark(#1f8a5b,#4fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+h2{font-size:24px;margin-bottom:12px}
+h3{font-size:18px;margin-bottom:8px}
+.num{font-family:"Barlow Condensed",Archivo,sans-serif;font-weight:700;font-variant-numeric:tabular-nums}
+.cover{background:var(--cobd);color:#fff;padding:22px max(4vw,16px) 0}
+.cv{max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 32px}
+.cover h1{font-size:clamp(34px,5vw,48px);font-weight:800}
+.cover p{margin:4px 0 0;color:#d5dcff}
+.stats{display:flex;gap:28px;flex-wrap:wrap}
+.stat b{display:block;font-size:clamp(34px,5vw,46px);line-height:1}
+.stat span{font-size:13px;color:#d5dcff}
+nav{max-width:1240px;margin:18px auto 0;display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px 10px 0 0;font-weight:600;min-height:44px;display:flex;align-items:center}
+nav a[aria-current]{background:var(--bg);color:var(--ink)}
+nav a:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+main{max-width:1240px;margin:0 auto;padding:24px max(4vw,16px) 64px}
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:18px}
+.panel+.panel{margin-top:20px}
+.note{font-size:13px;color:var(--mute);margin:6px 0 0}
+.grid{display:grid;gap:10px}
+.gr{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:10px;align-items:center}
+.gr a{color:var(--ink);font-weight:600;font-size:14px;text-decoration:none;display:flex;align-items:center;gap:8px}
+.gr a i{width:12px;height:12px;border-radius:3px;flex:none}
+.cells{display:flex;flex-wrap:wrap;gap:4px}
+.cell{width:24px;height:24px;border-radius:5px;border:2px solid var(--c);background:transparent;padding:0;cursor:pointer;position:relative}
+.cell[data-s="1"]{background:repeating-linear-gradient(135deg,var(--c) 0 3px,transparent 3px 6px)}
+.cell[data-s="2"],.cell[data-s="3"]{background:var(--c)}
+.cell[data-s="3"]::after{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--bg)}
+.cell.due{outline:3px solid var(--cor);outline-offset:1px}
+.cell:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:14px}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend .cell{width:16px;height:16px;--c:var(--mute);cursor:default}
+.due-list{list-style:none;margin:0;padding:0}
+.due-list li{display:grid;grid-template-columns:4.2em minmax(0,1fr) auto;gap:12px;padding:10px 0;border-top:1px solid var(--rule);align-items:start}
+.due-list li:first-child{border-top:0}
+.dt{font-size:22px;line-height:1;text-align:right;white-space:nowrap}
+.dt small{display:block;font-size:13px;font-family:Inter,sans-serif;font-weight:500;color:var(--mute)}
+.late .dt{color:var(--cor)}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:13px;color:var(--mute)}
+.tag i{width:9px;height:9px;border-radius:2px}
+.it{font-weight:500}
+.ex{font-size:12px;color:var(--mute);border:1px solid var(--rule);border-radius:6px;padding:0 5px;margin-left:6px}
+button,.btn{font:600 15px Inter,sans-serif;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+button.pri{background:var(--cob);color:#fff;border-color:var(--cob)}
+button.sm{min-height:36px;padding:4px 10px;font-size:14px}
+button:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--cob);outline-offset:2px}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:9px;padding:9px 10px;min-height:44px;width:100%}
+textarea{min-height:84px;resize:vertical}
+label{font-size:14px;font-weight:600;display:block;margin-bottom:4px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.row>*{flex:1 1 150px}
+.row>button{flex:0 0 auto}
+.chk{display:flex;gap:10px;align-items:center;padding:6px 0;font-weight:500;font-size:15px;margin:0}
+.chk input{width:22px;height:22px;min-height:0;flex:none}
+.alert{border-left:6px solid var(--cor);background:color-mix(in srgb,var(--cor) 9%,var(--bg));padding:14px 16px;border-radius:10px;margin-bottom:20px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
+.alert.calm{border-color:var(--cob);background:color-mix(in srgb,var(--cob) 8%,var(--bg))}
+.tabs2{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.tabs2 a{padding:8px 14px;border-radius:999px;border:2px solid var(--c);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;min-height:40px;display:flex;align-items:center}
+.tabs2 a[aria-current]{background:var(--c);color:#fff}
+.shead{border-top:10px solid var(--c);padding-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:end;margin-bottom:20px}
+.shead h2{font-size:clamp(28px,4vw,40px);margin:0}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--rule);vertical-align:middle}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.r,th.r{text-align:right;white-space:nowrap}
+td input{min-height:38px;padding:6px 8px;width:5em}
+td select{min-height:38px;padding:4px 6px;width:auto}
+.big{font-size:44px;line-height:1}
+.meter{height:10px;border-radius:5px;background:var(--rule);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--c,var(--cob))}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr) 10.5em;gap:10px;align-items:center;padding:6px 0;border-top:1px dashed var(--rule)}
+.steps li input[type=date]{min-height:38px;padding:4px 6px}
+.steps li.done span{text-decoration:line-through;color:var(--mute)}
+.log{list-style:none;margin:0;padding:0}
+.log li{display:grid;grid-template-columns:5.6em minmax(0,1fr) auto;gap:12px;padding:10px 0;border-top:1px solid var(--rule)}
+.log .num{font-size:18px;color:var(--mute);white-space:nowrap}
+.x{border:0;background:none;color:var(--mute);min-height:36px;padding:0 8px}
+.crit{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;font-size:14px;margin:8px 0}
+.lo{display:grid;grid-template-columns:2em minmax(0,1fr) 5em;gap:10px;align-items:center;font-size:14px;padding:5px 0}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:600;color:#fff;background:var(--c,var(--cob))}
+dialog{border:0;border-radius:16px;padding:0;max-width:min(680px,94vw);width:100%;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgb(10 14 40 / .55)}
+dialog form{padding:22px}
+.empty{color:var(--mute);font-size:15px;padding:10px 0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media(max-width:700px){.two{grid-template-columns:minmax(0,1fr)}.gr{grid-template-columns:minmax(0,1fr)}.steps li{grid-template-columns:auto minmax(0,1fr)}.steps li input[type=date]{grid-column:2}}
+@media(prefers-reduced-motion:no-preference){.cell{transition:transform .15s}.cell:hover{transform:scale(1.15)}}
+.mkres{border-top:8px solid var(--c)}
+.mkhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 16px;margin-bottom:12px}
+.score{font-size:clamp(40px,6vw,56px);line-height:1;text-align:right;white-space:nowrap;color:var(--c,var(--ink))}
+.score small{display:block;font:500 14px Inter,sans-serif;color:var(--mute);margin-top:4px}
+.fb{line-height:1.6;overflow-wrap:anywhere}
+.fb h3{margin:20px 0 8px}
+.fb p{margin:0 0 10px}
+.fb ul,.fb ol{margin:0 0 10px;padding-inline-start:22px}
+.fb li{margin:3px 0}
+.fb table{font-size:14px;margin:4px 0 14px}
+.fb th,.fb td{vertical-align:top}
+.fb code{font-size:14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:0 4px}
+.think{display:flex;align-items:center;gap:10px;color:var(--mute);padding:16px 0}
+.think i{width:12px;height:12px;border-radius:50%;background:var(--c,var(--cob));flex:none}
+@keyframes pulse{50%{transform:scale(.55);opacity:.45}}
+@media(prefers-reduced-motion:no-preference){.think i{animation:pulse 1.2s ease-in-out infinite}}
+.drop{display:block;border:2px dashed var(--rule);border-radius:12px;padding:16px;text-align:center;cursor:pointer;margin:0}
+.drop.on,.drop:hover{border-color:var(--cob)}
+.drop:focus-within{outline:3px solid var(--cob);outline-offset:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.thumbs figure{margin:0;position:relative;width:84px;height:108px;border-radius:8px;overflow:hidden;border:1px solid var(--rule);background:var(--bg)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.thumbs figcaption{position:absolute;left:0;bottom:0;background:rgb(0 0 0 / .6);color:#fff;font-size:13px;padding:0 6px;border-top-right-radius:6px}
+.thumbs button{position:absolute;top:3px;right:3px;min-height:36px;width:36px;padding:0;justify-content:center;border-radius:50%}
+details summary{cursor:pointer;font-weight:600;font-size:14px;padding:10px 0}
+.qa{border-top:1px solid var(--rule);padding-top:12px;margin-top:12px}
+.qa .q{font-weight:600;margin:0 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.tips{margin:0;padding-inline-start:20px;font-size:15px}.tips li{margin:0 0 8px}
+</style>
+<script id="state" type="application/json">{"v":1,"savedAt":1796994679683,"lastCheck":"","exam":"2028-05-01","subjects":[{"id":"math","name":"Math AA","level":"HL","color":"#2340d8","folder":"DRIVE_ID_REMOVED","mine":"DRIVE_ID_REMOVED","tracker":"DRIVE_ID_REMOVED","grade":"","comps":[["Paper 1 (no calculator)",30,90,110],["Paper 2 (calculator)",30,88,110],["Paper 3 (problem solving)",20,47,55],["IA exploration",20,18,20]],"ia":{"k":"math","title":"","rq":"","notes":"","steps":[{"t":"Topic chosen","done":false,"due":""},{"t":"Outline approved","done":false,"due":""},{"t":"Maths worked out","done":false,"due":""},{"t":"Draft handed in","done":false,"due":""},{"t":"Teacher feedback read","done":false,"due":""},{"t":"Final submitted","done":false,"due":""}]},"topics":[{"c":"1","t":"Sequences, series and proof","s":0,"n":0,"last":""},{"c":"2","t":"Functions","s":0,"n":0,"last":""},{"c":"3","t":"Equations and complex numbers","s":0,"n":0,"last":""},{"c":"4","t":"Differential calculus","s":0,"n":0,"last":""},{"c":"5","t":"Statistics","s":0,"n":0,"last":""},{"c":"6","t":"Trigonometry and 3D","s":0,"n":0,"last":""},{"c":"7","t":"Integration, exponents and logs","s":0,"n":0,"last":""},{"c":"8","t":"Applications of calculus","s":0,"n":0,"last":""},{"c":"9","t":"Vectors","s":0,"n":0,"last":""},{"c":"10","t":"Complex numbers (polar)","s":0,"n":0,"last":""},{"c":"11","t":"Probability","s":0,"n":0,"last":""}]},{"id":"phys","name":"Physics","level":"HL","color":"#e2611b","folder":"DRIVE_ID_REMOVED","mine":"DRIVE_ID_REMOVED","tracker":"DRIVE_ID_REMOVED","grade":"","comps":[["Paper 1 (MCQ + data)",36,36,60],["Paper 2 (long answer)",44,71,90],["IA investigation",20,22,24]],"ia":{"k":"sci","title":"","rq":"","notes":"","steps":[{"t":"Topic and research question agreed","done":false,"due":""},{"t":"Method planned and piloted","done":false,"due":""},{"t":"Data collected","done":false,"due":""},{"t":"Data processed and analysed","done":false,"due":""},{"t":"Draft handed in","done":false,"due":""},{"t":"Teacher feedback read","done":false,"due":""},{"t":"Final report submitted","done":false,"due":""}]},"topics":[{"c":"A.1","t":"Kinematics","s":0,"n":0,"last":""},{"c":"A.2","t":"Forces and momentum","s":0,"n":0,"last":""},{"c":"A.3","t":"Work, energy and power","s":0,"n":0,"last":""},{"c":"A.4","t":"Rigid body mechanics","s":0,"n":0,"last":""},{"c":"A.5","t":"Galilean and special relativity","s":0,"n":0,"last":""},{"c":"B.1","t":"Thermal energy transfers","s":0,"n":0,"last":""},{"c":"B.2","t":"Greenhouse effect","s":0,"n":0,"last":""},{"c":"B.3","t":"Gas laws","s":0,"n":0,"last":""},{"c":"B.4","t":"Thermodynamics","s":0,"n":0,"last":""},{"c":"B.5","t":"Current and circuits","s":0,"n":0,"last":""},{"c":"C.1","t":"Simple harmonic motion","s":0,"n":0,"last":""},{"c":"C.2","t":"Wave model","s":0,"n":0,"last":""},{"c":"C.3","t":"Wave phenomena","s":0,"n":0,"last":""},{"c":"C.4","t":"Standing waves and resonance","s":0,"n":0,"last":""},{"c":"C.5","t":"Doppler effect","s":0,"n":0,"last":""},{"c":"D.1","t":"Gravitational fields","s":0,"n":0,"last":""},{"c":"D.2","t":"Electric and magnetic fields","s":0,"n":0,"last":""},{"c":"D.3","t":"Motion in electromagnetic fields","s":0,"n":0,"last":""},{"c":"D.4","t":"Induction","s":0,"n":0,"last":""},{"c":"E.1","t":"Structure of the atom","s":0,"n":0,"last":""},{"c":"E.2","t":"Quantum physics","s":0,"n":0,"last":""},{"c":"E.3","t":"Radioactive decay","s":0,"n":0,"last":""},{"c":"E.4","t":"Fission","s":0,"n":0,"last":""},{"c":"E.5","t":"Fusion and stars","s":0,"n":0,"last":""}]},{"id":"chem","name":"Chemistry","level":"SL","color":"#0e9f8f","folder":"DRIVE_ID_REMOVED","mine":"DRIVE_ID_REMOVED","tracker":"DRIVE_ID_REMOVED","grade":"","comps":[["Paper 1 (MCQ + data)",36,50,55],["Paper 2 (long answer)",44,46,50],["IA investigation",20,24,24]],"ia":{"k":"sci","title":"","rq":"","notes":"","steps":[{"t":"Topic and research question agreed","done":false,"due":""},{"t":"Method planned and piloted","done":false,"due":""},{"t":"Data collected","done":false,"due":""},{"t":"Data processed and analysed","done":false,"due":""},{"t":"Draft handed in","done":false,"due":""},{"t":"Teacher feedback read","done":false,"due":""},{"t":"Final report submitted","done":false,"due":""}]},"topics":[{"c":"S1.1","t":"Particulate nature of matter","s":0,"n":0,"last":""},{"c":"S1.2","t":"The nuclear atom","s":0,"n":0,"last":""},{"c":"S1.3","t":"Electron configurations","s":0,"n":0,"last":""},{"c":"S1.4","t":"The mole","s":0,"n":0,"last":""},{"c":"S1.5","t":"Ideal gases","s":0,"n":0,"last":""},{"c":"S2.1","t":"The ionic model","s":0,"n":0,"last":""},{"c":"S2.2","t":"The covalent model","s":0,"n":0,"last":""},{"c":"S2.3","t":"The metallic model","s":0,"n":0,"last":""},{"c":"S2.4","t":"From models to materials","s":0,"n":0,"last":""},{"c":"S3.1","t":"The periodic table","s":0,"n":0,"last":""},{"c":"S3.2","t":"Organic compounds","s":0,"n":0,"last":""},{"c":"R1.1","t":"Measuring enthalpy changes","s":0,"n":0,"last":""},{"c":"R1.2","t":"Energy cycles in reactions","s":0,"n":0,"last":""},{"c":"R1.3","t":"Energy from fuels","s":0,"n":0,"last":""},{"c":"R2.1","t":"How much? Amount of change","s":0,"n":0,"last":""},{"c":"R2.2","t":"How fast? Rates","s":0,"n":0,"last":""},{"c":"R2.3","t":"How far? Equilibrium","s":0,"n":0,"last":""},{"c":"R3.1","t":"Proton transfer","s":0,"n":0,"last":""},{"c":"R3.2","t":"Electron transfer","s":0,"n":0,"last":""},{"c":"R3.3","t":"Electron sharing","s":0,"n":0,"last":""},{"c":"R3.4","t":"Electron-pair sharing","s":0,"n":0,"last":""}]},{"id":"bm","name":"Business Management","level":"SL","color":"#c0267a","folder":"DRIVE_ID_REMOVED","mine":"DRIVE_ID_REMOVED","tracker":"","grade":"","comps":[["Paper 1 (case study)",35,"",""],["Paper 2 (quantitative)",35,"",""],["IA research project",30,"",""]],"ia":{"k":"bm","title":"","rq":"","notes":"","steps":[{"t":"Organisation, issue and key concept chosen","done":false,"due":""},{"t":"3 to 5 supporting documents found","done":false,"due":""},{"t":"Tools picked (SWOT, ratios, etc.)","done":false,"due":""},{"t":"Draft handed in","done":false,"due":""},{"t":"Teacher feedback read","done":false,"due":""},{"t":"Final submitted","done":false,"due":""}]},"topics":[{"c":"1.1","t":"Intro to business management","s":0,"n":0,"last":""},{"c":"1.2","t":"Types of business entities","s":0,"n":0,"last":""},{"c":"1.3","t":"Business objectives","s":0,"n":0,"last":""},{"c":"1.4","t":"Stakeholders","s":0,"n":0,"last":""},{"c":"1.5","t":"Growth and evolution","s":0,"n":0,"last":""},{"c":"1.6","t":"Multinational companies","s":0,"n":0,"last":""},{"c":"2.1","t":"Intro to HR management","s":0,"n":0,"last":""},{"c":"2.2","t":"Organizational structure","s":0,"n":0,"last":""},{"c":"2.3","t":"Leadership and management","s":0,"n":0,"last":""},{"c":"2.4","t":"Motivation and demotivation","s":0,"n":0,"last":""},{"c":"2.6","t":"Communication","s":0,"n":0,"last":""},{"c":"3.1","t":"Intro to finance","s":0,"n":0,"last":""},{"c":"3.2","t":"Sources of finance","s":0,"n":0,"last":""},{"c":"3.3","t":"Costs and revenues","s":0,"n":0,"last":""},{"c":"3.4","t":"Final accounts","s":0,"n":0,"last":""},{"c":"3.5","t":"Profitability and liquidity ratios","s":0,"n":0,"last":""},{"c":"3.7","t":"Cash flow","s":0,"n":0,"last":""},{"c":"3.8","t":"Investment appraisal","s":0,"n":0,"last":""},{"c":"4.1","t":"Intro to marketing","s":0,"n":0,"last":""},{"c":"4.2","t":"Marketing planning","s":0,"n":0,"last":""},{"c":"4.4","t":"Market research","s":0,"n":0,"last":""},{"c":"4.5","t":"The seven Ps","s":0,"n":0,"last":""},{"c":"4.6","t":"International marketing","s":0,"n":0,"last":""},{"c":"5.1","t":"Intro to operations","s":0,"n":0,"last":""},{"c":"5.2","t":"Operations methods","s":0,"n":0,"last":""},{"c":"5.4","t":"Location","s":0,"n":0,"last":""},{"c":"5.5","t":"Break-even analysis","s":0,"n":0,"last":""}]},{"id":"eng","name":"English A: Lang & Lit","level":"HL","color":"#7a4fd0","folder":"DRIVE_ID_REMOVED","mine":"DRIVE_ID_REMOVED","tracker":"","grade":"","comps":[["Paper 1 (guided analysis)",35,"",""],["Paper 2 (comparative essay)",25,"",""],["Individual oral",20,"",""],["HL essay",20,"",""]],"ia":{"k":"io","title":"","rq":"","notes":"","steps":[{"t":"Global issue chosen","done":false,"due":""},{"t":"Two extracts picked (40 lines each)","done":false,"due":""},{"t":"Outline of up to 10 bullet points","done":false,"due":""},{"t":"Practice run","done":false,"due":""},{"t":"Oral done","done":false,"due":""},{"t":"HL essay: line of inquiry chosen","done":false,"due":""},{"t":"HL essay submitted (1,200 to 1,500 words)","done":false,"due":""}]},"topics":[{"c":"RWT","t":"Readers, writers and texts","s":0,"n":0,"last":""},{"c":"TS","t":"Time and space","s":0,"n":0,"last":""},{"c":"IC","t":"Intertextuality: connecting texts","s":0,"n":0,"last":""},{"c":"P1","t":"Paper 1 practice: non-literary analysis","s":0,"n":0,"last":""},{"c":"P2","t":"Paper 2 works prepared","s":0,"n":0,"last":""},{"c":"DR","t":"Drama text studied","s":0,"n":0,"last":""}]},{"id":"ara","name":"Arabic A","level":"SL","color":"#b38600","folder":"DRIVE_ID_REMOVED","mine":"DRIVE_ID_REMOVED","tracker":"","grade":"","comps":[["Paper 1",35,"",""],["Paper 2",35,"",""],["Individual oral",30,"",""]],"ia":{"k":"io","title":"","rq":"","notes":"","steps":[{"t":"Global issue chosen","done":false,"due":""},{"t":"Two extracts picked (40 lines each)","done":false,"due":""},{"t":"Outline of up to 10 bullet points","done":false,"due":""},{"t":"Practice run","done":false,"due":""},{"t":"Oral done","done":false,"due":""}]},"topics":[{"c":"RWT","t":"Readers, writers and texts","s":0,"n":0,"last":""},{"c":"TS","t":"Time and space","s":0,"n":0,"last":""},{"c":"IC","t":"Intertextuality: connecting texts","s":0,"n":0,"last":""},{"c":"P1","t":"Paper 1 practice","s":0,"n":0,"last":""},{"c":"P2","t":"Paper 2 works prepared","s":0,"n":0,"last":""}]}],"tasks":[{"id":"8hnn93b","t":"Log Physics A.1 to A.4 marks in the past-paper tracker","sub":"phys","due":"2026-12-13","done":false,"ex":true},{"id":"byf8jd1","t":"Pick a Math IA topic shortlist (3 ideas)","sub":"math","due":"2026-12-20","done":false,"ex":true},{"id":"fbzypi9","t":"Draft TOK exhibition prompt and first object","sub":"core","due":"2026-12-27","done":false,"ex":true}],"log":[{"id":"yp5sajy","d":"2026-12-10","sub":"phys","t":"Made classified past-paper packs for every topic (A.1 to E.5) and original question banks for C.4 to E.5. All in My Work."},{"id":"qyt00ei","d":"2026-12-10","sub":"math","t":"Set up question banks for topics 1 to 5 and the Oxford/Haese folder."},{"id":"zk9lzca","d":"2026-12-10","sub":"chem","t":"Classified papers for S1.1 to S1.5 and R2.1, plus a question bank including old-syllabus Option C."},{"id":"ednral9","d":"2026-12-10","sub":"bm","t":"Question banks written for Units 1 to 4 (intro, HR, finance, marketing)."},{"id":"blyeg34","d":"2026-12-09","sub":"all","t":"Built subject trackers (syllabus, past papers, mistake log, grade predictor) for Math, Physics and Chemistry."},{"id":"0o7dnxk","d":"2026-12-08","sub":"other","t":"MUN: position papers and opening speeches folder for the Historical Security Council."}],"tok":{"grade":"","prompt":"","objs":["","",""],"title":"","ex":[{"t":"Choose one of the 35 IA prompts","done":false,"due":""},{"t":"Find 3 objects with a real context","done":false,"due":""},{"t":"Write up to 950 words","done":false,"due":""},{"t":"Exhibition submitted","done":false,"due":""}],"es":[{"t":"Prescribed titles released: pick one","done":false,"due":""},{"t":"Plan and outline","done":false,"due":""},{"t":"Draft to teacher","done":false,"due":""},{"t":"Final essay, max 1,600 words","done":false,"due":""}]},"ee":{"grade":"","sub":"","rq":"","sup":"","words":"","refl":[false,false,false],"steps":[{"t":"Subject and supervisor chosen","done":false,"due":""},{"t":"Research question agreed","done":false,"due":""},{"t":"First reflection session","done":false,"due":""},{"t":"Research and notes","done":false,"due":""},{"t":"Interim reflection session","done":false,"due":""},{"t":"Full draft to supervisor","done":false,"due":""},{"t":"Final essay (max 4,000 words)","done":false,"due":""},{"t":"Final reflection (viva voce)","done":false,"due":""}]},"cas":{"project":"","inter":[false,false,false],"entries":[]},"marks":[]}</script>
+</head>
+<body>
+<header class="cover">
+  <div class="cv">
+    <div><h1>IB planner</h1><p id="sub">Deadlines, projects, syllabus and core in one place.</p></div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <nav id="nav"></nav>
+</header>
+<main id="app"><p>Loading your planner…</p></main>
+<dialog id="dlg"></dialog>
+<script id="main">
+{
+const D=(s)=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const ymd=(d)=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const TODAY=ymd(new Date());
+const addD=(s,n)=>{const d=D(s);d.setDate(d.getDate()+n);return ymd(d)};
+const diff=(a,b)=>Math.round((D(a)-D(b))/864e5);
+const esc=(v)=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid=()=>Math.random().toString(36).slice(2,9);
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmt=(s)=>{const d=D(s);return d.getDate()+' '+MON[d.getMonth()]};
+const GF='https://drive.google.com/drive/folders/',GS='https://docs.google.com/spreadsheets/d/',GD='https://drive.google.com/file/d/';
+const ST=['Not started','Learning','Done','Revised'];
+const GAP=[3,7,14,30,60];
+
+const IA={
+ sci:{name:'Scientific investigation',desc:'Up to 3,000 words. Can be done in a group of up to 3, but the report is yours alone.',crit:[['Research design',6],['Data analysis',6],['Conclusion',6],['Evaluation',6]],steps:['Topic and research question agreed','Method planned and piloted','Data collected','Data processed and analysed','Draft handed in','Teacher feedback read','Final report submitted']},
+ math:{name:'Mathematical exploration',desc:'12 to 20 pages on a topic you choose, with your own maths in it.',crit:[['A Presentation',4],['B Mathematical communication',4],['C Personal engagement',3],['D Reflection',3],['E Use of mathematics',6]],steps:['Topic chosen','Outline approved','Maths worked out','Draft handed in','Teacher feedback read','Final submitted']},
+ bm:{name:'Business research project',desc:'A real business issue looked at through one key concept (change, creativity, ethics or sustainability). Up to 1,800 words, backed by 3 to 5 supporting documents.',crit:[],steps:['Organisation, issue and key concept chosen','3 to 5 supporting documents found','Tools picked (SWOT, ratios, etc.)','Draft handed in','Teacher feedback read','Final submitted']},
+ io:{name:'Individual oral',desc:'15 minutes: 10 on how a global issue appears in one literary extract and one other text, then 5 of teacher questions. 40 marks.',crit:[['A Knowledge, understanding, interpretation',10],['B Analysis and evaluation',10],['C Focus and organisation',10],['D Language',10]],steps:['Global issue chosen','Two extracts picked (40 lines each)','Outline of up to 10 bullet points','Practice run','Oral done']}
+};
+const PHYS={'A.1':'DRIVE_ID_REMOVED','B.3':'DRIVE_ID_REMOVED','B.4':'DRIVE_ID_REMOVED','B.5':'DRIVE_ID_REMOVED','C.1':'DRIVE_ID_REMOVED','C.2':'DRIVE_ID_REMOVED','C.3':'DRIVE_ID_REMOVED','C.4':'DRIVE_ID_REMOVED','C.5':'DRIVE_ID_REMOVED','D.1':'DRIVE_ID_REMOVED','D.2':'DRIVE_ID_REMOVED','D.3':'DRIVE_ID_REMOVED','D.4':'DRIVE_ID_REMOVED','E.1':'DRIVE_ID_REMOVED','E.2':'DRIVE_ID_REMOVED','E.3':'DRIVE_ID_REMOVED','E.4':'DRIVE_ID_REMOVED','E.5':'DRIVE_ID_REMOVED'};
+const T=(list,done={})=>list.map(([c,t])=>({c,t,s:done[c]??0,n:0,last:''}));
+const steps=(k)=>IA[k].steps.map(t=>({t,done:false,due:''}));
+
+function seed(){
+ return {v:1,savedAt:0,lastCheck:'',exam:'2028-05-01',
+ subjects:[
+  {id:'math',name:'Math AA',level:'HL',color:'#2340d8',folder:'DRIVE_ID_REMOVED',mine:'DRIVE_ID_REMOVED',tracker:'DRIVE_ID_REMOVED',grade:'',
+   comps:[['Paper 1 (no calculator)',30,90,110],['Paper 2 (calculator)',30,88,110],['Paper 3 (problem solving)',20,47,55],['IA exploration',20,18,20]],
+   ia:{k:'math',title:'',rq:'',notes:'',steps:steps('math')},
+   topics:T([['1','Sequences, series and proof'],['2','Functions'],['3','Equations and complex numbers'],['4','Differential calculus'],['5','Statistics'],['6','Trigonometry and 3D'],['7','Integration, exponents and logs'],['8','Applications of calculus'],['9','Vectors'],['10','Complex numbers (polar)'],['11','Probability']])},
+  {id:'phys',name:'Physics',level:'HL',color:'#e2611b',folder:'DRIVE_ID_REMOVED',mine:'DRIVE_ID_REMOVED',tracker:'DRIVE_ID_REMOVED',grade:'',
+   comps:[['Paper 1 (MCQ + data)',36,36,60],['Paper 2 (long answer)',44,71,90],['IA investigation',20,22,24]],
+   ia:{k:'sci',title:'',rq:'',notes:'',steps:steps('sci')},
+   topics:T([['A.1','Kinematics'],['A.2','Forces and momentum'],['A.3','Work, energy and power'],['A.4','Rigid body mechanics'],['A.5','Galilean and special relativity'],['B.1','Thermal energy transfers'],['B.2','Greenhouse effect'],['B.3','Gas laws'],['B.4','Thermodynamics'],['B.5','Current and circuits'],['C.1','Simple harmonic motion'],['C.2','Wave model'],['C.3','Wave phenomena'],['C.4','Standing waves and resonance'],['C.5','Doppler effect'],['D.1','Gravitational fields'],['D.2','Electric and magnetic fields'],['D.3','Motion in electromagnetic fields'],['D.4','Induction'],['E.1','Structure of the atom'],['E.2','Quantum physics'],['E.3','Radioactive decay'],['E.4','Fission'],['E.5','Fusion and stars']],{'A.1':2,'A.2':2,'A.3':2,'A.4':2,'A.5':1})},
+  {id:'chem',name:'Chemistry',level:'SL',color:'#0e9f8f',folder:'DRIVE_ID_REMOVED',mine:'DRIVE_ID_REMOVED',tracker:'DRIVE_ID_REMOVED',grade:'',
+   comps:[['Paper 1 (MCQ + data)',36,50,55],['Paper 2 (long answer)',44,46,50],['IA investigation',20,24,24]],
+   ia:{k:'sci',title:'',rq:'',notes:'',steps:steps('sci')},
+   topics:T([['S1.1','Particulate nature of matter'],['S1.2','The nuclear atom'],['S1.3','Electron configurations'],['S1.4','The mole'],['S1.5','Ideal gases'],['S2.1','The ionic model'],['S2.2','The covalent model'],['S2.3','The metallic model'],['S2.4','From models to materials'],['S3.1','The periodic table'],['S3.2','Organic compounds'],['R1.1','Measuring enthalpy changes'],['R1.2','Energy cycles in reactions'],['R1.3','Energy from fuels'],['R2.1','How much? Amount of change'],['R2.2','How fast? Rates'],['R2.3','How far? Equilibrium'],['R3.1','Proton transfer'],['R3.2','Electron transfer'],['R3.3','Electron sharing'],['R3.4','Electron-pair sharing']])},
+  {id:'bm',name:'Business Management',level:'SL',color:'#c0267a',folder:'DRIVE_ID_REMOVED',mine:'DRIVE_ID_REMOVED',tracker:'',grade:'',
+   comps:[['Paper 1 (case study)',35,'',''],['Paper 2 (quantitative)',35,'',''],['IA research project',30,'','']],
+   ia:{k:'bm',title:'',rq:'',notes:'',steps:steps('bm')},
+   topics:T([['1.1','Intro to business management'],['1.2','Types of business entities'],['1.3','Business objectives'],['1.4','Stakeholders'],['1.5','Growth and evolution'],['1.6','Multinational companies'],['2.1','Intro to HR management'],['2.2','Organizational structure'],['2.3','Leadership and management'],['2.4','Motivation and demotivation'],['2.6','Communication'],['3.1','Intro to finance'],['3.2','Sources of finance'],['3.3','Costs and revenues'],['3.4','Final accounts'],['3.5','Profitability and liquidity ratios'],['3.7','Cash flow'],['3.8','Investment appraisal'],['4.1','Intro to marketing'],['4.2','Marketing planning'],['4.4','Market research'],['4.5','The seven Ps'],['4.6','International marketing'],['5.1','Intro to operations'],['5.2','Operations methods'],['5.4','Location'],['5.5','Break-even analysis']])},
+  {id:'eng',name:'English A: Lang & Lit',level:'HL',color:'#7a4fd0',folder:'DRIVE_ID_REMOVED',mine:'DRIVE_ID_REMOVED',tracker:'',grade:'',
+   comps:[['Paper 1 (guided analysis)',35,'',''],['Paper 2 (comparative essay)',25,'',''],['Individual oral',20,'',''],['HL essay',20,'','']],
+   ia:{k:'io',title:'',rq:'',notes:'',steps:steps('io').concat([{t:'HL essay: line of inquiry chosen',done:false,due:''},{t:'HL essay submitted (1,200 to 1,500 words)',done:false,due:''}])},
+   topics:T([['RWT','Readers, writers and texts'],['TS','Time and space'],['IC','Intertextuality: connecting texts'],['P1','Paper 1 practice: non-literary analysis'],['P2','Paper 2 works prepared'],['DR','Drama text studied']])},
+  {id:'ara',name:'Arabic A',level:'SL',color:'#b38600',folder:'DRIVE_ID_REMOVED',mine:'DRIVE_ID_REMOVED',tracker:'',grade:'',
+   comps:[['Paper 1',35,'',''],['Paper 2',35,'',''],['Individual oral',30,'','']],
+   ia:{k:'io',title:'',rq:'',notes:'',steps:steps('io')},
+   topics:T([['RWT','Readers, writers and texts'],['TS','Time and space'],['IC','Intertextuality: connecting texts'],['P1','Paper 1 practice'],['P2','Paper 2 works prepared']])}
+ ],
+ tasks:[
+  {id:uid(),t:'Log Physics A.1 to A.4 marks in the past-paper tracker',sub:'phys',due:addD(TODAY,2),done:false,ex:true},
+  {id:uid(),t:'Pick a Math IA topic shortlist (3 ideas)',sub:'math',due:addD(TODAY,9),done:false,ex:true},
+  {id:uid(),t:'Draft TOK exhibition prompt and first object',sub:'core',due:addD(TODAY,16),done:false,ex:true}
+ ],
+ log:[
+  {id:uid(),d:'2026-12-10',sub:'phys',t:'Made classified past-paper packs for every topic (A.1 to E.5) and original question banks for C.4 to E.5. All in My Work.'},
+  {id:uid(),d:'2026-12-10',sub:'math',t:'Set up question banks for topics 1 to 5 and the Oxford/Haese folder.'},
+  {id:uid(),d:'2026-12-10',sub:'chem',t:'Classified papers for S1.1 to S1.5 and R2.1, plus a question bank including old-syllabus Option C.'},
+  {id:uid(),d:'2026-12-10',sub:'bm',t:'Question banks written for Units 1 to 4 (intro, HR, finance, marketing).'},
+  {id:uid(),d:'2026-12-09',sub:'all',t:'Built subject trackers (syllabus, past papers, mistake log, grade predictor) for Math, Physics and Chemistry.'},
+  {id:uid(),d:'2026-12-08',sub:'other',t:'MUN: position papers and opening speeches folder for the Historical Security Council.'}
+ ],
+ tok:{grade:'',prompt:'',objs:['','',''],title:'',ex:[['Choose one of the 35 IA prompts'],['Find 3 objects with a real context'],['Write up to 950 words'],['Exhibition submitted']].map(([t])=>({t,done:false,due:''})),es:[['Prescribed titles released: pick one'],['Plan and outline'],['Draft to teacher'],['Final essay, max 1,600 words']].map(([t])=>({t,done:false,due:''}))},
+ ee:{grade:'',sub:'',rq:'',sup:'',words:'',refl:[false,false,false],steps:[['Subject and supervisor chosen'],['Research question agreed'],['First reflection session'],['Research and notes'],['Interim reflection session'],['Full draft to supervisor'],['Final essay (max 4,000 words)'],['Final reflection (viva voce)']].map(([t])=>({t,done:false,due:''}))},
+ cas:{project:'',inter:[false,false,false],entries:[]},
+ marks:[]
+ };
+}
+
+let S,art=null,timer=null,saving=false,mkBusy=false;
+try{S=JSON.parse(document.getElementById('state').textContent)}catch(e){S=null}
+try{const l=JSON.parse(localStorage.getItem('ibp-state')||'null');if(l&&(!S||l.savedAt>S.savedAt))S=l}catch(e){}
+if(!S)S=seed();
+if(!Array.isArray(S.marks))S.marks=[];
+const SUB=(id)=>S.subjects.find(s=>s.id===id);
+const subName=(id)=>id==='core'?'Core':id==='all'?'All subjects':id==='other'?'Other':(SUB(id)?SUB(id).name:'');
+const subCol=(id)=>SUB(id)?.color||'var(--cob)';
+
+function buildDoc(){
+ const css=document.getElementById('css').textContent,js=document.getElementById('main').textContent;
+ const json=JSON.stringify(S).replace(/</g,'\\u003c');
+ const head=document.getElementById('hd').textContent;
+ return '<!DOCTYPE html>\n<html lang="en">\n<head>\n'+head+'\n<script id="hd" type="text/plain">'+head+'<\/script>\n'+'<style id="css">'+css+'</style>\n<script id="state" type="application/json">'+json+'<\/script>\n</head>\n<body>\n'+BODY+'\n<script id="main">'+js+'<\/script>\n</body>\n</html>';
+}
+const BODY='<header class="cover">\n  <div class="cv">\n    <div><h1>IB planner</h1><p id="sub">Deadlines, projects, syllabus and core in one place.</p></div>\n    <div class="stats" id="stats"></div>\n  </div>\n  <nav id="nav"></nav>\n</header>\n<main id="app"><p>Loading your planner…</p></main>\n<dialog id="dlg"></dialog>';
+
+function save(){
+ S.savedAt=Date.now();
+ try{localStorage.setItem('ibp-state',JSON.stringify(S))}catch(e){}
+ clearTimeout(timer);
+ timer=setTimeout(async()=>{
+  if(!art)return;
+  if(mkBusy){save();return}
+  const a=document.activeElement;if(a&&(a.tagName==='TEXTAREA'||(a.tagName==='INPUT'&&/text|search|^$/.test(a.type)))){save();return}
+  try{sessionStorage.setItem('ibp-scroll',String(scrollY));sessionStorage.setItem('ibp-hash',location.hash)}catch(e){}
+  try{await art.publish(buildDoc())}catch(e){const st=document.getElementById('savest');if(st)st.textContent=/conflict/.test(String(e))?'Another tab saved first; reloading.':'Saved on this device only.'}
+ },1500);
+ const st=document.getElementById('savest');if(st)st.textContent='Saving…';
+}
+
+function nextReview(t){if(t.s<2)return null;if(!t.last)return TODAY;return addD(t.last,GAP[Math.min(t.n,4)])}
+function pct(s){let w=0,g=0;for(const[,wt,a,b]of s.comps){if(a!==''&&b!==''&&+b>0){w+=+wt;g+=wt*a/b}}return w?g/w*100:null}
+function topicsDue(){const out=[];for(const s of S.subjects)for(const t of s.topics){const n=nextReview(t);if(n&&n<=TODAY)out.push({s,t,n})}return out}
+function allDue(){
+ const items=[];
+ for(const k of S.tasks)if(!k.done)items.push({d:k.due,t:k.t,sub:k.sub,ex:k.ex,kind:'task',id:k.id});
+ for(const s of S.subjects)for(const[i,st]of s.ia.steps.entries())if(!st.done&&st.due)items.push({d:st.due,t:IA[s.ia.k].name+': '+st.t,sub:s.id,kind:'ia',id:s.id+':'+i});
+ for(const[nm,arr]of[['TOK exhibition',S.tok.ex],['TOK essay',S.tok.es],['EE',S.ee.steps]])for(const st of arr)if(!st.done&&st.due)items.push({d:st.due,t:nm+': '+st.t,sub:'core',kind:'core'});
+ return items.filter(x=>x.d).sort((a,b)=>a.d<b.d?-1:1);
+}
+function quiet(){return S.subjects.filter(s=>{const l=S.log.filter(e=>e.sub===s.id).map(e=>e.d).sort().pop();return !l||diff(TODAY,l)>=10})}
+const MATRIX={A:{A:3,B:3,C:2,D:2},B:{A:3,B:2,C:2,D:1},C:{A:2,B:2,C:1,D:0},D:{A:2,B:1,C:0,D:0}};
+function points(){const g=S.subjects.map(s=>+s.grade||0);if(g.some(x=>!x))return null;let c=0;const a=S.tok.grade,b=S.ee.grade;if(a&&b){if(a==='E'||b==='E')return 'fail';c=MATRIX[a][b]}return g.reduce((x,y)=>x+y,0)+c}
+
+function header(){
+ const ex=diff(S.exam,TODAY),due=allDue(),late=due.filter(x=>x.d<TODAY).length,p=points();
+ document.getElementById('stats').innerHTML=
+  `<div class="stat"><b class="num">${ex>0?ex:0}</b><span>days to May exams</span></div>`+
+  `<div class="stat"><b class="num">${late}</b><span>overdue</span></div>`+
+  `<div class="stat"><b class="num">${p===null?'–':p==='fail'?'E':p}</b><span>${p===null?'set predicted grades':'predicted points /45'}</span></div>`;
+ const v=view();
+ document.getElementById('nav').innerHTML=[['today','Today'],['subjects','Subjects'],['mark','Mark my work'],['core','TOK, EE, CAS'],['log','Project log']].map(([h,n])=>`<a href="#${h}"${v.main===h?' aria-current="page"':''}>${n}</a>`).join('');
+}
+function view(){const h=location.hash.slice(1)||'today';let m=h.match(/^s-(\w+)$/);if(m)return{main:'subjects',sub:m[1]};m=h.match(/^mark-(\w+)$/);if(m)return{main:'mark',sub:m[1]};return{main:['today','subjects','mark','core','log'].includes(h)?h:'today'}}
+
+function gridHTML(){
+ const dueSet=new Set(topicsDue().map(x=>x.s.id+x.t.c));
+ return S.subjects.map(s=>`<div class="gr" style="--c:${s.color}"><a href="#s-${s.id}"><i style="background:${s.color}"></i>${esc(s.name)} ${esc(s.level)}</a><div class="cells">${s.topics.map((t,i)=>`<button class="cell${dueSet.has(s.id+t.c)?' due':''}" data-s="${t.s}" data-cyc="${s.id}:${i}" title="${esc(t.c+' '+t.t+' · '+ST[t.s])}" aria-label="${esc(t.c+' '+t.t+', '+ST[t.s]+'. Click to change')}"></button>`).join('')}</div></div>`).join('');
+}
+function dueLi(x){
+ const late=x.d<TODAY,dd=diff(x.d,TODAY);
+ const when=late?(-dd)+'d late':dd===0?'today':dd===1?'tomorrow':'in '+dd+'d';
+ return `<li class="${late?'late':''}"><div class="dt num">${fmt(x.d)}<small>${when}</small></div><div><div class="it">${esc(x.t)}${x.ex?'<span class="ex">example</span>':''}</div><span class="tag"><i style="background:${subCol(x.sub)}"></i>${esc(subName(x.sub))}</span></div><div>${x.kind==='task'?`<button class="sm" data-done="${x.id}">Done</button>`:''}</div></li>`;
+}
+function today(){
+ const due=allDue(),soon=due.filter(x=>diff(x.d,TODAY)<=21),later=due.length-soon.length,rev=topicsDue(),q=quiet();
+ const ck=S.lastCheck?diff(TODAY,S.lastCheck):null;
+ const done=S.subjects.reduce((a,s)=>a+s.topics.filter(t=>t.s>=2).length,0),all=S.subjects.reduce((a,s)=>a+s.topics.length,0);
+ return `${ck===null||ck>=7?`<div class="alert"><div><b>Weekly check-in ${ck===null?'not done yet':'was '+ck+' days ago'}.</b> Write down what you did in each subject this week. It goes into your project log.</div><button class="pri" id="ckbtn">Start check-in</button></div>`:`<div class="alert calm"><div>Checked in ${ck===0?'today':ck+' days ago'}. Next check-in due ${fmt(addD(S.lastCheck,7))}.</div><button id="ckbtn">Check in again</button></div>`}
+ <div class="cols">
+  <div>
+   <section class="panel"><h2>Syllabus map</h2><p class="note" style="margin:-6px 0 14px">${done} of ${all} topics done. Click a square to move it along; open a subject for details.</p>
+    <div class="grid">${gridHTML()}</div>
+    <div class="legend"><span><i class="cell" data-s="0"></i>Not started</span><span><i class="cell" data-s="1"></i>Learning</span><span><i class="cell" data-s="2"></i>Done</span><span><i class="cell" data-s="3"></i>Revised</span><span><i class="cell due" data-s="2"></i>Review due</span></div>
+   </section>
+   <section class="panel"><h2>Reviews due (${rev.length})</h2>${rev.length?`<ul class="due-list">${rev.slice(0,10).map(({s,t,n})=>`<li><div class="dt num">${esc(t.c)}</div><div><div class="it">${esc(t.t)}</div><span class="tag"><i style="background:${s.color}"></i>${esc(s.name)} · ${t.last?'last reviewed '+fmt(t.last):'never reviewed since done'}</span></div><div><button class="sm" data-rev="${s.id}:${s.topics.indexOf(t)}">Reviewed</button></div></li>`).join('')}</ul>${rev.length>10?`<p class="note">And ${rev.length-10} more in the subject pages.</p>`:''}`:'<p class="empty">Nothing to review today. Finished topics come back after 3, 7, 14, 30 and 60 days.</p>'}</section>
+  </div>
+  <div>
+   <section class="panel"><h2>Due in the next 3 weeks</h2>${soon.length?`<ul class="due-list">${soon.map(dueLi).join('')}</ul>`:'<p class="empty">Nothing due. Add deadlines below or give your IA steps dates.</p>'}${later?`<p class="note">${later} more after that.</p>`:''}
+    <form id="addtask" style="margin-top:14px;border-top:1px solid var(--rule);padding-top:14px"><h3>Add a deadline</h3><div class="row"><div style="flex-basis:100%"><label for="nt">What</label><input id="nt" required placeholder="Chemistry IA draft"></div><div><label for="ns">Subject</label><select id="ns">${S.subjects.map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join('')}<option value="core">Core</option><option value="other">Other</option></select></div><div><label for="nd">Due</label><input id="nd" type="date" required value="${addD(TODAY,7)}"></div><button class="pri">Add</button></div></form>
+    ${S.tasks.some(t=>t.ex)?'<p class="note">Items marked example are placeholders: tick them off or delete them on the Project log tab.</p>':''}
+   </section>
+   <section class="panel"><h2>Gone quiet</h2>${q.length?`<p class="note" style="margin-top:-4px">No log entry in 10+ days:</p><div class="links" style="margin-top:10px">${q.map(s=>`<a class="btn" href="#s-${s.id}" style="border-color:${s.color}">${esc(s.name)}</a>`).join('')}</div>`:'<p class="empty">Every subject has a log entry from the last 10 days.</p>'}</section>
+  </div>
+ </div>`;
+}
+function subjects(id){
+ const s=SUB(id)||S.subjects[0];const p=pct(s),ia=IA[s.ia.k];
+ const done=s.topics.filter(t=>t.s>=2).length;
+ const lg=S.log.filter(e=>e.sub===s.id).sort((a,b)=>a.d<b.d?1:-1);
+ return `<div class="tabs2">${S.subjects.map(x=>`<a href="#s-${x.id}" style="--c:${x.color}"${x.id===s.id?' aria-current="page"':''}>${esc(x.name)}</a>`).join('')}</div>
+ <div class="shead" style="--c:${s.color}"><div><h2>${esc(s.name)} ${esc(s.level)}</h2><p class="note">${done} of ${s.topics.length} topics done</p></div>
+  <div class="links"><a class="btn" href="${GF+s.folder}">Drive folder</a><a class="btn" href="${GF+s.mine}">My Work</a>${s.tracker?`<a class="btn" href="${GS+s.tracker}">Tracker sheet</a>`:''}<a class="btn" href="#mark-${s.id}">Mark my work</a></div></div>
+ <div class="cols">
+  <div>
+   <section class="panel"><h2>Topics</h2><div class="scroll"><table><thead><tr><th>Code</th><th>Topic</th><th>Status</th><th class="r">Next review</th><th></th></tr></thead><tbody>${s.topics.map((t,i)=>{const n=nextReview(t);return `<tr><td class="num">${esc(t.c)}</td><td>${esc(t.t)}${s.id==='phys'&&PHYS[t.c]?` <a href="${GD+PHYS[t.c]}" style="font-size:13px">practice pack</a>`:''}</td><td><select data-ts="${i}" aria-label="Status of ${esc(t.t)}">${ST.map((x,j)=>`<option value="${j}"${j===t.s?' selected':''}>${x}</option>`).join('')}</select></td><td class="r num"${n&&n<=TODAY?' style="color:var(--cor)"':''}>${n?(n<=TODAY?'due':fmt(n)):''}</td><td>${t.s>=2?`<button class="sm" data-rev="${s.id}:${i}">Reviewed</button>`:''}</td></tr>`}).join('')}</tbody></table></div></section>
+   <section class="panel"><h2>What we did</h2><form id="addlog" data-sub="${s.id}"><div class="row"><div style="flex-basis:100%"><label for="lt">New entry</label><textarea id="lt" required placeholder="Class project, lab, presentation, homework, feedback…"></textarea></div><div><label for="ld">Date</label><input id="ld" type="date" value="${TODAY}"></div><button class="pri">Add to log</button></div></form>
+    ${lg.length?`<ul class="log" style="margin-top:12px">${lg.map(e=>`<li><span class="num">${fmt(e.d)}</span><span>${esc(e.t)}</span><button class="x" data-dellog="${e.id}" aria-label="Delete entry">✕</button></li>`).join('')}</ul>`:'<p class="empty">No entries yet for this subject.</p>'}</section>
+  </div>
+  <div>
+   <section class="panel" style="--c:${s.color}"><h2>Internal assessment</h2><p style="margin:0 0 4px;font-weight:600">${ia.name}</p><p class="note" style="margin:0 0 12px">${ia.desc}</p>
+    <label for="iat">Title or topic</label><input id="iat" data-ia="title" value="${esc(s.ia.title)}" placeholder="Not chosen yet">
+    <label for="iarq" style="margin-top:10px">${s.ia.k==='io'?'Global issue':'Research question'}</label><input id="iarq" data-ia="rq" value="${esc(s.ia.rq)}" placeholder="Not chosen yet">
+    <div class="meter" style="margin:16px 0 6px"><i style="width:${s.ia.steps.filter(x=>x.done).length/s.ia.steps.length*100}%"></i></div><p class="note" style="margin:0 0 8px">${s.ia.steps.filter(x=>x.done).length} of ${s.ia.steps.length} steps done. Give each step a date and it shows up on Today.</p>
+    <ul class="steps">${s.ia.steps.map((x,i)=>`<li class="${x.done?'done':''}"><input type="checkbox" data-step="${i}" aria-label="${esc(x.t)} done"${x.done?' checked':''} style="width:22px;height:22px;min-height:0"><span>${esc(x.t)}</span><input type="date" data-stepd="${i}" value="${esc(x.due)}" aria-label="Due date for ${esc(x.t)}"></li>`).join('')}</ul>
+    ${ia.crit.length?`<h3 style="margin-top:16px">Marked on</h3><div class="crit">${ia.crit.map(([n,m])=>`<span>${n}</span><span class="num">${m}</span>`).join('')}</div>`:''}
+    <label for="ian" style="margin-top:12px">Notes and feedback</label><textarea id="ian" data-ia="notes" placeholder="Teacher comments, sources, ideas">${esc(s.ia.notes)}</textarea>
+   </section>
+   <section class="panel"><h2>Marks and prediction</h2><div class="scroll"><table><thead><tr><th>Component</th><th class="r">Weight</th><th class="r">Got</th><th class="r">Out of</th></tr></thead><tbody>${s.comps.map((c,i)=>`<tr><td>${esc(c[0])}</td><td class="r num">${c[1]}%</td><td class="r"><input inputmode="decimal" data-cm="${i}:2" value="${esc(c[2])}" aria-label="${esc(c[0])} marks"></td><td class="r"><input inputmode="decimal" data-cm="${i}:3" value="${esc(c[3])}" aria-label="${esc(c[0])} out of"></td></tr>`).join('')}</tbody></table></div>
+    <div class="row" style="margin-top:14px;align-items:center"><div><span class="big num">${p===null?'–':p.toFixed(1)+'%'}</span><p class="note" style="margin:0">weighted from the marks above${s.tracker?', copied from your tracker sheet':''}</p></div><div><label for="pg">Predicted grade</label><select id="pg" data-grade="1"><option value="">Not set</option>${[7,6,5,4,3,2,1].map(g=>`<option${String(g)===String(s.grade)?' selected':''}>${g}</option>`).join('')}</select></div></div>
+    <p class="note">Grade boundaries change each session, so set the grade from your teacher's boundaries.</p>
+   </section>
+  </div>
+ </div>`;
+}
+function stepList(arr,key){return `<ul class="steps">${arr.map((x,i)=>`<li class="${x.done?'done':''}"><input type="checkbox" data-cs="${key}:${i}" aria-label="${esc(x.t)} done"${x.done?' checked':''} style="width:22px;height:22px;min-height:0"><span>${esc(x.t)}</span><input type="date" data-csd="${key}:${i}" value="${esc(x.due)}" aria-label="Due date"></li>`).join('')}</ul>`}
+const LOS=['Identify own strengths and develop areas for growth','Show that challenges were undertaken, developing new skills','Show how to initiate and plan a CAS experience','Show commitment to and perseverance in CAS experiences','Show the skills and benefits of working collaboratively','Show engagement with issues of global significance','Recognise and consider the ethics of choices and actions'];
+function core(){
+ const c=S.cas,lo=LOS.map((_,i)=>c.entries.filter(e=>e.lo.includes(i)).length),str={C:0,A:0,S:0};for(const e of c.entries)str[e.s]++;
+ const grades=['','A','B','C','D','E'];
+ const p=S.tok.grade&&S.ee.grade?(S.tok.grade==='E'||S.ee.grade==='E'?'Failing condition':MATRIX[S.tok.grade][S.ee.grade]+' bonus points'):'Set both grades to see bonus points';
+ return `<div class="cols">
+ <div>
+  <section class="panel"><h2>Theory of Knowledge</h2><p class="note" style="margin-top:-6px">Exhibition: 3 objects and one IA prompt, up to 950 words, a third of the TOK grade. Essay: one prescribed title, up to 1,600 words, two thirds.</p>
+   <h3 style="margin-top:14px">Exhibition</h3><label for="tp">IA prompt</label><input id="tp" data-core="tok.prompt" value="${esc(S.tok.prompt)}" placeholder="e.g. What counts as knowledge?">
+   <div class="row" style="margin-top:10px">${S.tok.objs.map((o,i)=>`<div><label for="to${i}">Object ${i+1}</label><input id="to${i}" data-obj="${i}" value="${esc(o)}"></div>`).join('')}</div>
+   <div style="margin-top:10px">${stepList(S.tok.ex,'tok.ex')}</div>
+   <h3 style="margin-top:18px">Essay</h3><label for="tt">Prescribed title</label><input id="tt" data-core="tok.title" value="${esc(S.tok.title)}" placeholder="Released by the IB each session">
+   <div style="margin-top:10px">${stepList(S.tok.es,'tok.es')}</div>
+  </section>
+  <section class="panel"><h2>Extended Essay</h2><p class="note" style="margin-top:-6px">Up to 4,000 words with three reflection sessions with your supervisor.</p>
+   <div class="row" style="margin-top:10px"><div><label for="es">Subject</label><input id="es" data-core="ee.sub" value="${esc(S.ee.sub)}"></div><div><label for="esp">Supervisor</label><input id="esp" data-core="ee.sup" value="${esc(S.ee.sup)}"></div><div><label for="ew">Words so far</label><input id="ew" inputmode="numeric" data-core="ee.words" value="${esc(S.ee.words)}"></div></div>
+   <label for="erq" style="margin-top:10px">Research question</label><input id="erq" data-core="ee.rq" value="${esc(S.ee.rq)}">
+   ${S.ee.words?`<div class="meter" style="margin:12px 0 4px"><i style="width:${Math.min(100,S.ee.words/40)}%;${S.ee.words>4000?'background:var(--cor)':''}"></i></div><p class="note" style="margin:0">${(+S.ee.words).toLocaleString()} of 4,000 words</p>`:''}
+   <div style="margin-top:10px">${stepList(S.ee.steps,'ee.steps')}</div>
+  </section>
+ </div>
+ <div>
+  <section class="panel"><h2>Core points</h2><div class="row"><div><label for="tg">TOK grade</label><select id="tg" data-core="tok.grade">${grades.map(g=>`<option value="${g}"${g===S.tok.grade?' selected':''}>${g||'Not set'}</option>`).join('')}</select></div><div><label for="eg">EE grade</label><select id="eg" data-core="ee.grade">${grades.map(g=>`<option value="${g}"${g===S.ee.grade?' selected':''}>${g||'Not set'}</option>`).join('')}</select></div></div><p style="margin:12px 0 0;font-weight:600">${p}</p><p class="note">An E in either TOK or the EE means no diploma.</p></section>
+  <section class="panel"><h2>CAS</h2><p class="note" style="margin-top:-6px">About 18 months of creativity, activity and service, at least one CAS project, three interviews with your coordinator, and evidence for all 7 learning outcomes.</p>
+   <div class="row" style="margin:12px 0"><div class="stat"><b class="num big" style="color:#c0267a">${str.C}</b><span class="note">Creativity</span></div><div class="stat"><b class="num big" style="color:#e2611b">${str.A}</b><span class="note">Activity</span></div><div class="stat"><b class="num big" style="color:#0e9f8f">${str.S}</b><span class="note">Service</span></div></div>
+   ${LOS.map((l,i)=>`<div class="lo"><span class="num">LO${i+1}</span><span>${l}</span><div class="meter"><i style="width:${Math.min(100,lo[i]*50)}%;${lo[i]?'':'background:transparent'}"></i></div></div>`).join('')}
+   <label for="cp" style="margin-top:12px">CAS project</label><input id="cp" data-core="cas.project" value="${esc(c.project)}" placeholder="Not chosen yet">
+   <div style="margin-top:8px">${['First interview','Second interview','Final interview'].map((t,i)=>`<label class="chk"><input type="checkbox" data-int="${i}"${c.inter[i]?' checked':''}>${t}</label>`).join('')}</div>
+   <form id="addcas" style="border-top:1px solid var(--rule);margin-top:12px;padding-top:12px"><h3>Log an experience</h3><div class="row"><div style="flex-basis:100%"><label for="ct">What you did</label><input id="ct" required></div><div><label for="cs">Strand</label><select id="cs"><option value="C">Creativity</option><option value="A">Activity</option><option value="S">Service</option></select></div><div><label for="cd">Date</label><input id="cd" type="date" value="${TODAY}"></div></div>
+    <label for="cr" style="margin-top:10px">Reflection</label><textarea id="cr" placeholder="What happened, what you learned, what you'd change"></textarea>
+    <fieldset style="border:0;padding:0;margin:10px 0"><legend style="font-size:14px;font-weight:600">Learning outcomes shown</legend><div class="row">${LOS.map((_,i)=>`<label class="chk" style="flex:0 0 auto"><input type="checkbox" name="lo" value="${i}">LO${i+1}</label>`).join('')}</div></fieldset>
+    <button class="pri">Save experience</button></form>
+   ${c.entries.length?`<ul class="log" style="margin-top:12px">${c.entries.slice().sort((a,b)=>a.d<b.d?1:-1).map(e=>`<li><span class="num">${fmt(e.d)}</span><span><span class="pill" style="--c:${e.s==='C'?'#c0267a':e.s==='A'?'#e2611b':'#0e9f8f'}">${e.s}</span> <b>${esc(e.t)}</b>${e.r?'<br>'+esc(e.r):''}${e.lo.length?'<br><span class="note">'+e.lo.map(i=>'LO'+(i+1)).join(', ')+'</span>':''}</span><button class="x" data-delcas="${e.id}" aria-label="Delete">✕</button></li>`).join('')}</ul>`:'<p class="empty">No CAS experiences logged yet. MUN could count if your coordinator agrees.</p>'}
+  </section>
+ </div></div>`;
+}
+function logView(){
+ const lg=S.log.slice().sort((a,b)=>a.d<b.d?1:-1),tasks=S.tasks.slice().sort((a,b)=>(a.done-b.done)||(a.due<b.due?-1:1));
+ return `<div class="cols"><section class="panel"><h2>Project log</h2><p class="note" style="margin-top:-6px">Everything you've done, newest first. The first entries come from your Drive activity.</p>
+  <form id="addlog" data-sub=""><div class="row"><div style="flex-basis:100%"><label for="lt">New entry</label><textarea id="lt" required></textarea></div><div><label for="ls">Subject</label><select id="ls">${S.subjects.map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join('')}<option value="core">Core</option><option value="other">Other</option></select></div><div><label for="ld">Date</label><input id="ld" type="date" value="${TODAY}"></div><button class="pri">Add</button></div></form>
+  <ul class="log" style="margin-top:12px">${lg.map(e=>`<li><span class="num">${fmt(e.d)}</span><span><span class="tag"><i style="background:${subCol(e.sub)}"></i>${esc(subName(e.sub))}</span><br>${esc(e.t)}</span><button class="x" data-dellog="${e.id}" aria-label="Delete entry">✕</button></li>`).join('')}</ul></section>
+  <section class="panel"><h2>All deadlines</h2>${tasks.length?`<ul class="log">${tasks.map(k=>`<li style="${k.done?'opacity:.55':''}"><span class="num">${fmt(k.due)}</span><span>${esc(k.t)}${k.ex?'<span class="ex">example</span>':''}<br><span class="tag"><i style="background:${subCol(k.sub)}"></i>${esc(subName(k.sub))}${k.done?' · done':''}</span></span><span>${k.done?`<button class="sm" data-undo="${k.id}">Undo</button>`:`<button class="sm" data-done="${k.id}">Done</button>`}<button class="x" data-deltask="${k.id}" aria-label="Delete">✕</button></span></li>`).join('')}</ul>`:'<p class="empty">No deadlines yet.</p>'}
+  <label for="exd" style="margin-top:16px">First exam date</label><input id="exd" type="date" data-core="exam" value="${esc(S.exam)}"><p class="note">Set to your school's May exam timetable.</p>
+  <p class="note" id="savest">${art?'Changes save to this page.':'Changes save in this browser.'}</p></section></div>`;
+}
+
+/* Mark my work: Claude marks answers, mocks and drafts against IB markschemes and criteria */
+const MKK={q:'One question',mock:'Whole paper or mock',p1:'Paper 1 analysis',p2:'Paper 2 essay',hle:'HL essay draft',io:'Individual oral outline or script'};
+const mkKinds=(id)=>id==='eng'?['q','p1','p2','hle','io']:id==='ara'?['q','p1','p2','io']:['q','mock','ia'];
+const kindLabel=(sub,k)=>k==='ia'?((IA[SUB(sub)?.ia.k]||{}).name||'IA')+' draft':MKK[k]||'Work';
+const mkFam=(id)=>id==='eng'||id==='ara'?'lit':id==='phys'||id==='chem'?'sci':id;
+const RUB={
+ 'math:ia':'Mark against the exploration criteria with the HL descriptors: A Presentation /4, B Mathematical communication /4, C Personal engagement /3, D Reflection /3, E Use of mathematics /6. Total /20.',
+ 'sci:ia':'Mark against the internal assessment criteria: Research design /6, Data analysis /6, Conclusion /6, Evaluation /6. Total /24.',
+ 'bm:ia':'Mark against the business research project criteria in the current guide (first assessment 2024), naming each criterion and its maximum.',
+ 'lit:p1':'A guided analysis of one non-literary text: A Understanding and interpretation /5, B Analysis and evaluation /5, C Focus and organization /5, D Language /5. Total /20.',
+ 'lit:p2':'A comparative essay on two literary works: A Knowledge, understanding and interpretation /10, B Analysis and evaluation /10, C Focus and organization /5, D Language /5. Total /30.',
+ 'lit:hle':'An HL essay of 1,200 to 1,500 words: A Knowledge, understanding and interpretation /5, B Analysis and evaluation /5, C Focus, organization and development /5, D Language /5. Total /20.',
+ 'lit:io':'Individual oral: A Knowledge, understanding and interpretation /10, B Analysis and evaluation /10, C Focus and organization /10, D Language /10. Total /40. Mark the outline or script by what the oral it plans would earn: about 10 minutes on how one global issue is presented in an extract from a literary work and an extract from a non-literary body of work, then 5 minutes of teacher questions.'
+};
+const CONV={
+ math:'IB conventions: M marks for method, A marks for accuracy (normally only after the M mark), R marks for reasoning, AG where the answer is given (no marks for writing it). Apply follow-through (FT) after an error unless the question became easier. Answers to 3 significant figures unless the question says otherwise, exact where asked; on "show that" questions every step must be written.',
+ sci:'IB conventions: one mark per marking point, wording with the same meaning accepted (OWTTE), errors carried forward (ECF) rather than penalised twice, units and sensible significant figures checked, and in explanations the science must be stated, not implied.',
+ bm:'IB conventions: match the command term (define, outline, describe, explain, analyse, compare, discuss, evaluate, recommend), reward application to the case or data over textbook theory, and require working for calculations. For extended answers (about 10 marks) use the markbands 0, 1-2, 3-4, 5-6, 7-8 and 9-10, and say which band and why.',
+ lit:'Mark with the IB band descriptors. For each criterion give the band, the mark and one or two short quotations from the student work as evidence. Reward analysis of how choices of language, structure, image and form create meaning over summary or feature-spotting.'
+};
+const HD={en:['Mark breakdown','Part | Marks | Why','Where marks were lost','Full-mark version','What to practise next'],ar:['توزيع الدرجات','الجزء | الدرجة | السبب','أين فُقدت الدرجات','الإجابة الكاملة','ماذا تتدرّب عليه بعد ذلك']};
+const MKPL={full:'Show me a full-mark answer',why:'Explain my biggest mistake',sim:'Give me a similar question to try'};
+const MKP={
+ full:'Write a full-mark answer to the original question, the way a top student would write it in the exam, with a short note after each part on why it earns its marks.',
+ why:'Explain my biggest mistake step by step, then give me one short exercise to check that I have fixed it, with its answer at the very end.',
+ sim:'Write one new practice question of the same type, topic and difficulty, with a different context and different numbers, for me to try. Use exactly this format, with nothing before it:\nQUESTION:\n(the question, with the marks for each part in square brackets)\nMARKSCHEME:\n(the full markscheme)\nTOTAL: (total marks)'
+};
+const NOSAMPLE='Marking needs the planner to be open in Claude (claude.ai or the Claude app), where it can ask Claude.';
+let photos=[],photoEntry='',live=null,liveQ=null,ctl=null,tick=null,smp=null,lim=null,smpDone=false,mkMem=null;
+let cur=(()=>{try{return sessionStorage.getItem('ibp-mk-open')||''}catch(e){return ''}})();
+if(!S.marks.some(x=>x.id===cur))cur=S.marks[0]?.id||'';
+try{const h=sessionStorage.getItem('ibp-hash');sessionStorage.removeItem('ibp-hash');if(h&&h.length>1&&!location.hash)history.replaceState(null,'',h)}catch(e){}
+const setCur=(id)=>{cur=id;try{sessionStorage.setItem('ibp-mk-open',id)}catch(e){}};
+function mkDraft(){let d=mkMem;try{d=JSON.parse(localStorage.getItem('ibp-mk-draft')||'null')||d}catch(e){}d=Object.assign({sub:'math',kind:'q',topic:'',q:'',ms:'',ans:'',marks:'',tier:'complex',log:true},d||{});if(!SUB(d.sub))d.sub='math';if(!mkKinds(d.sub).includes(d.kind))d.kind='q';return d}
+function mkKeep(d){mkMem=d;try{localStorage.setItem('ibp-mk-draft',JSON.stringify(d))}catch(e){}}
+function mkForm(){const g=(id)=>document.getElementById(id);if(!g('mkform'))return null;return {sub:g('mksub').value,kind:g('mkkind').value,topic:g('mktop').value,q:g('mkq').value,ms:g('mkms').value,ans:g('mka').value,marks:g('mkmk').value,tier:g('mkt').value,log:g('mklog').checked}}
+const kindOpts=(s,k)=>mkKinds(s).map(x=>`<option value="${x}"${x===k?' selected':''}>${esc(kindLabel(s,x))}</option>`).join('');
+const topOpts=(s,c)=>'<option value="">Not linked</option>'+SUB(s).topics.map(t=>`<option value="${esc(t.c)}"${t.c===c?' selected':''}>${esc(t.c+' '+t.t)}</option>`).join('');
+const parseScore=(t)=>{const m=String(t||'').match(/SCORE:?\**\s*([\d.]+)\s*\/\s*([\d.]+)/i);return m&&+m[2]>0&&isFinite(+m[1])?{got:+m[1],out:+m[2]}:null};
+const strip=(t)=>String(t||'').replace(/^[ \t*#]*SCORE:[^\n]*\n?/im,'');
+const mkTitle=(m)=>{const l=(m.q||'').split('\n').map(x=>x.trim()).find(Boolean);return l?(l.length>70?l.slice(0,68)+'…':l):kindLabel(m.sub,m.kind)+(m.ph?` (${m.ph} photo${m.ph>1?'s':''})`:'')};
+const thinkMsg=()=>`Reading your work… ${Math.round((Date.now()-(live?live.t0:Date.now()))/1000)} s. Careful marking can take up to 2 minutes.`;
+function md(t){
+ const out=[];let ls=null,tb=null;
+ const inl=(x)=>esc(x).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/`([^`]+)`/g,'<code>$1</code>').replace(/&lt;br\s*\/?&gt;/gi,'<br>');
+ const close=()=>{if(ls){out.push(`<${ls.t}>${ls.i.join('')}</${ls.t}>`);ls=null}if(tb){out.push('<div class="scroll"><table>'+tb.map((r,i)=>'<tr>'+r.map(c=>i?`<td>${inl(c)}</td>`:`<th>${inl(c)}</th>`).join('')+'</tr>').join('')+'</table></div>');tb=null}};
+ for(const raw of String(t||'').split('\n')){
+  const l=raw.replace(/\s+$/,'');let m;
+  if(/^\s*\|/.test(l)){if(ls)close();const c=l.trim().replace(/^\|/,'').replace(/\|$/,'').split('|').map(x=>x.trim());if(!c.every(x=>/^:?-{2,}:?$/.test(x)))(tb=tb||[]).push(c);continue}
+  if(tb)close();
+  if(m=l.match(/^\s*#{1,4}\s+(.*)/)){close();out.push(`<h3>${inl(m[1])}</h3>`)}
+  else if(m=l.match(/^\s*[-*•]\s+(.*)/)){if(!ls||ls.t!=='ul'){close();ls={t:'ul',i:[]}}ls.i.push(`<li>${inl(m[1])}</li>`)}
+  else if(m=l.match(/^\s*\d+[.)]\s+(.*)/)){if(!ls||ls.t!=='ol'){close();ls={t:'ol',i:[]}}ls.i.push(`<li>${inl(m[1])}</li>`)}
+  else if(!l.trim())close();
+  else{close();out.push(`<p>${inl(l)}</p>`)}
+ }
+ close();return out.join('');
+}
+function idb(op,val){return new Promise((ok,no)=>{if(!window.indexedDB)return no(0);const r=indexedDB.open('ibp-mk',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onerror=()=>no(r.error);r.onsuccess=()=>{const db=r.result,t=db.transaction('kv',op==='get'?'readonly':'readwrite'),st=t.objectStore('kv'),q=op==='get'?st.get('ph'):op==='del'?st.delete('ph'):st.put(val,'ph');t.oncomplete=()=>{db.close();ok(q.result)};t.onerror=()=>{db.close();no(t.error)}}})}
+const storePh=()=>idb(photos.length?'put':'del',{list:photos.map(p=>({blob:p.blob,name:p.name})),entry:photoEntry}).catch(()=>{});
+function phHTML(){
+ if(!smpDone)return '<p class="note">Checking whether photos can be sent from here…</p>';
+ if(!lim?.images)return `<p class="note">${smp?'Photos cannot be sent to Claude from this view, so type your answer above.':''}</p>`;
+ const L=lim.images;
+ return `<label class="drop" id="mkdrop" for="mkph">Add photos of your work, or drop or paste them here<span class="note" style="display:block;font-weight:500">Up to ${L.maxCount} photos, one page each</span><input id="mkph" class="vh" type="file" multiple accept="${esc(L.mediaTypes.join(','))}"></label>${photos.length?`<div class="thumbs">${photos.map((p,i)=>`<figure><img src="${esc(p.url)}" alt="Photo ${i+1}"><figcaption>${i+1}</figcaption><button type="button" data-mkrm="${i}" aria-label="Remove photo ${i+1}">✕</button></figure>`).join('')}</div>`:''}`;
+}
+function drawPh(){const w=document.getElementById('mkphw');if(w)w.innerHTML=phHTML()}
+function addPhotos(files){
+ const L=lim?.images;if(!L)return;const msg=[];
+ for(const f of files){
+  if(photos.length>=L.maxCount){msg.push(`You can add up to ${L.maxCount} photos at a time.`);break}
+  if(!L.mediaTypes.includes(f.type)){msg.push(`${f.name||'That file'} is not a JPEG, PNG or WebP photo.`);continue}
+  if(f.size>L.maxInputBytes){msg.push(`${f.name||'That photo'} is too large.`);continue}
+  photos.push({blob:f,name:f.name||'photo',url:URL.createObjectURL(f)});
+ }
+ photoEntry='';storePh();drawPh();const n=document.getElementById('mknote');if(n)n.textContent=msg.join(' ');
+}
+function rmPhoto(i){const p=photos[i];if(!p)return;URL.revokeObjectURL(p.url);photos.splice(i,1);photoEntry='';storePh();drawPh()}
+function clearPhotos(){for(const p of photos)URL.revokeObjectURL(p.url);photos=[];photoEntry='';storePh()}
+async function prepImgs(list,max){
+ const out=[];let split=false;
+ for(let i=0;i<list.length&&out.length<max;i++){
+  const f=list[i].blob,spare=max-out.length-(list.length-i-1);let done=false;
+  if(spare>=2&&window.createImageBitmap){try{const bm=await createImageBitmap(f),w=bm.width,h=bm.height;if(w*h>2.6e6&&h>w*1.15){const hh=Math.round(h*.56);for(const y of [0,h-hh]){const c=document.createElement('canvas');c.width=w;c.height=hh;c.getContext('2d').drawImage(bm,0,y,w,hh,0,0,w,hh);const b=await new Promise(r=>c.toBlob(r,'image/jpeg',.9));if(b)out.push(b)}split=done=true}if(bm.close)bm.close()}catch(e){}}
+  if(!done)out.push(f);
+ }
+ return {imgs:out,split};
+}
+function mkPrompt(m,nImg,split){
+ const s=SUB(m.sub),fam=mkFam(m.sub),ar=m.sub==='ara',h=HD[ar?'ar':'en'],mock=m.kind==='mock';
+ return [
+  `You are an experienced IB Diploma examiner and teacher for ${s.name} ${s.level}. Mark this student's work strictly and fairly, the way an IB examiner applying the markscheme would, then show the student how to gain the marks they lost.`,
+  `Task: ${kindLabel(m.sub,m.kind)}.`,RUB[fam+':'+m.kind]||'',
+  mock?'This is a whole paper: mark every question, give each one its own row in the breakdown table, and total them.':'',
+  CONV[fam]||'',
+  m.marks?`Marks available: ${m.marks}.`:'Marks available: not given, so take them from the question, the markscheme or the criteria.',
+  m.ms?'Use the markscheme below. If the student uses a different valid method, credit it as an examiner would.':'No markscheme was given: first work out what a full-mark answer must contain, then mark against that.',
+  nImg?`${nImg} image${nImg>1?'s are':' is'} attached, in order${split?'; tall pages were split into top and bottom halves that overlap a little, so do not read the overlapping lines twice':''}. They may show the question, a markscheme and the student's handwritten work: work out which is which. If any part is unreadable, say which part and do not guess what it says.`:'',
+  m.ph&&!nImg?'The student\'s photos were read for the first marking.':'',
+  '\nQUESTION:\n'+(m.q||(m.ph?'(in the photos)':'(not given)')),
+  m.ms?'\nMARKSCHEME:\n'+m.ms:'',
+  '\nSTUDENT\'S WORK:\n'+(m.ans||(m.ph?'(in the photos)':'(not given)')),
+  '\nWrite any maths in plain text with Unicode symbols (x², √, π, ≤, ∫, →, Δ, fractions as (2x+1)/(x−3)); do not use LaTeX.',
+  ar?'Write all the feedback in Modern Standard Arabic, keeping the SCORE line exactly as shown, with Western digits.':'',
+  `Reply in Markdown in this format, with nothing before the first line:\nSCORE: (marks awarded)/(marks available)\n## ${h[0]}\nA table with the columns ${h[1]}, one row per marking point, question part or criterion.\n## ${h[2]}\nBullet points: each mark lost, the line or sentence that lost it, and why.\n## ${h[3]}\nThe corrected working or a model answer${mock?' for the questions where marks were lost':''}${fam==='lit'?' (for an essay or oral: a stronger thesis and one rewritten paragraph)':''}, written the way it should be written in the exam.\n## ${h[4]}\nTwo or three specific things to practise.`,
+  `Award a mark only for what is actually on the page. Keep the reply under ${mock?'1,300':'700'} words.`
+ ].filter(Boolean).join('\n');
+}
+function errCopy(e){const c=e&&e.code;return c==='cancelled'?'Stopped.':c==='not_granted'?'Claude was not allowed on this page. Reload the page and choose Allow to use marking.':c==='rate_limited'?(e.reason==='usage_limit'?'You have reached your Claude usage limit. Try again when it resets.':'Too many requests at once. Wait a minute, then try again.'):c==='session_expired'?'Sign in to Claude again, then try again.':c==='image_rejected'?'A photo could not be read. Use JPEG, PNG or WebP photos, one page each.':c==='images_unavailable'?'Photos cannot be sent from this view. Type your answer instead.':c==='prompt_too_large'?'That is too much at once. Mark one question or one section at a time.':c==='refused'?'Claude would not mark this. Check what you pasted and try again.':c==='empty_completion'?'No feedback came back. Try again with less at once.':['sampling_disabled','not_declared','capability_disabled','capability_removed'].includes(c)?'Marking is not available in this view.':'The connection dropped before the marking finished. Try again.'}
+function mkSave(m,text,lower,cut){
+ const sc=parseScore(text),pc=sc?sc.got/sc.out*100:null;
+ const e={id:uid(),d:TODAY,sub:m.sub,kind:m.kind,topic:m.topic,title:mkTitle(m),got:sc?sc.got:null,out:sc?sc.out:null,q:m.q,ms:m.ms,ans:m.ans,marks:m.marks,ph:m.ph,tier:m.tier,fb:text.slice(0,12000),chat:[],lower:!!lower,cut:!!cut};
+ if(pc!==null&&pc<60&&m.topic){const t=SUB(m.sub).topics.find(x=>x.c===m.topic);if(t&&t.s>=2){t.last='';e.rev=t.c+' '+t.t}}
+ if(m.log)S.log.push({id:uid(),d:TODAY,sub:m.sub,t:'Marked practice: '+e.title+(sc?` (${sc.got}/${sc.out}, ${Math.round(pc)}%)`:'')});
+ S.marks=[e,...S.marks].slice(0,30);
+ S.marks.forEach((x,i)=>{if(i>=6&&x.ans!==undefined){delete x.q;delete x.ms;delete x.ans;x.chat=[];x.fb=String(x.fb||'').slice(0,6000)}});
+ return e;
+}
+const scHTML=(t)=>{const s=parseScore(t);return s?`${esc(s.got)}/${esc(s.out)}<small>${Math.round(s.got/s.out*100)}%</small>`:''};
+const mtHTML=(t)=>{const s=parseScore(t);return s?`<div class="meter" style="margin-bottom:16px"><i style="width:${Math.max(0,Math.min(100,s.got/s.out*100))}%"></i></div>`:''};
+const simParse=(a)=>{const s=String(a||'').replace(/\*\*\s*(QUESTION|MARKSCHEME|TOTAL)\s*:?\s*\*\*\s*:?/gi,'$1:');const m=s.match(/QUESTION:\s*([\s\S]*?)\n[ \t#]*MARKSCHEME:\s*([\s\S]*?)(?:\n[ \t#]*TOTAL:\s*([\d.]+)[^\n]*)?\s*$/i);return m?{q:m[1].trim(),ms:m[2].trim(),t:m[3]||''}:null};
+function qaHTML(c,i,e,dir){
+ let body=md(c.a);
+ if(c.k==='sim'){const p=simParse(c.a);if(p)body=md(p.q)+`<details style="margin:8px 0"><summary>Markscheme${p.t?` (${esc(p.t)} marks)`:''}: open it after you try</summary>${md(p.ms)}</details><button type="button" class="sm" data-mkuse="${e.id}:${i}">Answer this one</button>`}
+ return `<div class="qa"><p class="q">${esc(c.k?MKPL[c.k]:c.q)}</p><div class="fb" dir="${dir}">${body}</div></div>`;
+}
+function resExtras(e,dir){
+ const lq=liveQ&&liveQ.id===e.id?liveQ:null;
+ return `${e.rev?`<p class="note"><b>${esc(e.rev)}</b> is back on your review list because this scored under 60%.</p>`:''}${e.lower?'<p class="note">Marked by a faster model than the one you picked, because your plan does not include it here.</p>':''}${e.cut?'<p class="note">The feedback was cut short. Mark fewer questions at a time to get all of it.</p>':''}
+ ${e.ans!==undefined?`<div class="row" style="margin-top:14px"><button type="button" data-mkedit="${e.id}">Edit your answer and mark again</button></div>`:''}
+ <h3 style="margin-top:24px">Ask about this marking</h3>
+ ${(e.chat||[]).map((c,i)=>qaHTML(c,i,e,dir)).join('')}
+ ${lq?`<div class="qa"><p class="q">${esc(lq.k?MKPL[lq.k]:lq.q)}</p><div class="fb" id="mkqa" dir="${dir}">${lq.text?md(lq.text):lq.err?'':'<div class="think"><i></i><span>Thinking…</span></div>'}</div>${lq.err?`<div class="alert"><span>${esc(lq.err)}</span></div>`:'<button type="button" data-mkstop="1">Stop</button>'}</div>`:''}
+ <div class="chips">${Object.keys(MKPL).map(k=>`<button type="button" class="sm" data-mkp="${k}">${MKPL[k]}</button>`).join('')}</div>
+ <form id="mkask"><label for="mkfq">Or ask your own question</label><textarea id="mkfq" dir="auto" style="min-height:64px" placeholder="Why did I lose the mark in part (b)?"></textarea><div class="row" style="margin-top:8px"><button class="pri">Ask</button></div></form>`;
+}
+function mkResHTML(){
+ const e=live?null:S.marks.find(x=>x.id===cur);
+ if(!live&&!e)return '<section class="panel" id="mkres"><h2>Feedback</h2><p class="empty">Your mark and feedback appear here. Careful marking takes from about 20 seconds to 2 minutes, longer for a whole mock with photos.</p></section>';
+ const x=live||e,s=SUB(x.sub)||S.subjects[0],dir=x.sub==='ara'?'rtl':'ltr',txt=live?live.text:e.fb;
+ return `<section class="panel mkres" id="mkres" style="--c:${s.color}"><div class="mkhead"><div><h2>${live&&!live.err?'Marking':'Feedback'}</h2><p class="note" style="margin:0">${esc(s.name)} · ${esc(kindLabel(x.sub,x.kind))}${e?' · '+fmt(e.d):''}<br>${esc(x.title)}</p></div><div class="score num" id="mksc">${scHTML(txt)}</div></div><div id="mkmt">${mtHTML(txt)}</div>
+ ${live&&live.err?`<div class="alert"><span>${esc(live.err)}</span><button type="button" data-mk="dismiss">Close</button></div>`:''}
+ <div class="fb" id="mkfb" dir="${dir}">${live&&!live.text&&!live.err?`<div class="think"><i></i><span id="mkthink">${thinkMsg()}</span></div>`:md(strip(txt))}</div>
+ ${live&&!live.err?'<button type="button" data-mkstop="1">Stop</button>':''}${e?resExtras(e,dir):''}</section>`;
+}
+function drawRes(){const r=document.getElementById('mkres');if(r)r.outerHTML=mkResHTML()}
+function drawLive(){if(!live)return;const fb=document.getElementById('mkfb');if(!fb)return;fb.innerHTML=md(strip(live.text));const a=document.getElementById('mksc'),b=document.getElementById('mkmt');if(a)a.innerHTML=scHTML(live.text);if(b)b.innerHTML=mtHTML(live.text)}
+function mkHist(){
+ if(!S.marks.length)return '<p class="empty">Nothing marked yet. Scores collect here so you can see which subjects need work.</p>';
+ const by=S.subjects.map(s=>{const L=S.marks.filter(e=>e.sub===s.id&&e.out>0);return L.length?{s,n:L.length,a:Math.round(L.reduce((t,e)=>t+e.got/e.out,0)/L.length*100)}:null}).filter(Boolean);
+ return (by.length?`<table><thead><tr><th>Subject</th><th class="r">Marked</th><th class="r">Average</th></tr></thead><tbody>${by.map(x=>`<tr><td><span class="tag"><i style="background:${x.s.color}"></i>${esc(x.s.name)}</span></td><td class="r num">${x.n}</td><td class="r num">${x.a}%</td></tr>`).join('')}</tbody></table>`:'')+
+ `<ul class="log" style="margin-top:12px">${S.marks.map(e=>`<li><span class="num">${fmt(e.d)}</span><span><span class="tag"><i style="background:${subCol(e.sub)}"></i>${esc(subName(e.sub))}</span><br><b>${esc(e.title)}</b>${e.out?` <span class="num">${esc(e.got)}/${esc(e.out)}</span>`:''}<br><button type="button" class="sm" data-mkopen="${e.id}"${e.id===cur?' aria-current="true"':''}>${e.id===cur?'Showing':'Open feedback'}</button></span><button type="button" class="x" data-mkdel="${e.id}" aria-label="Delete this marking">✕</button></li>`).join('')}</ul>`;
+}
+function drawHist(){const h=document.getElementById('mkhist');if(h)h.innerHTML='<h2>Marked so far</h2>'+mkHist()}
+async function mkRun(){
+ if(mkBusy)return;const f=mkForm();if(!f)return;mkKeep(f);
+ const note=document.getElementById('mknote'),go=document.getElementById('mkgo');
+ mkBusy=true;if(go)go.disabled=true;
+ const stop=(msg)=>{mkBusy=false;if(go)go.disabled=false;if(note)note.textContent=msg||''};
+ if(!smpDone&&note)note.textContent='Connecting to Claude…';
+ const sm=await smpP;
+ if(!sm)return stop(NOSAMPLE);
+ const usePh=!!(photos.length&&lim?.images);
+ const m={...f,q:f.q.trim().slice(0,15000),ms:f.ms.trim().slice(0,15000),ans:f.ans.trim().slice(0,40000),marks:f.marks.trim().slice(0,12),ph:usePh?photos.length:0};
+ if(!m.ans&&!m.ph){stop('Type your answer or add photos of it first.');document.getElementById('mka')?.focus();return}
+ if(note)note.textContent='';
+ const c=ctl=new AbortController(),tier=lim?.modelTiers&&!lim.modelTiers.includes(m.tier)?'default':m.tier;
+ live={sub:m.sub,kind:m.kind,title:mkTitle(m),text:'',t0:Date.now()};liveQ=null;drawRes();
+ document.getElementById('mkres')?.scrollIntoView({behavior:'smooth',block:'start'});
+ tick=setInterval(()=>{const el=document.getElementById('mkthink');if(el&&live)el.textContent=thinkMsg()},1000);
+ try{
+  let imgs=[],split=false;
+  if(m.ph){try{({imgs,split}=await prepImgs(photos,lim.images.maxCount))}catch(x){imgs=photos.map(p=>p.blob)}}
+  const r=await sm(mkPrompt(m,imgs.length,split),{signal:c.signal,cache:false,modelTier:tier,...(imgs.length?{images:imgs}:{}),onText:({text})=>{if(live){live.text=text;drawLive()}}});
+  const e=mkSave(m,r.text,r.modelTierApplied&&r.modelTierApplied!==tier,r.truncated);
+  live=null;setCur(e.id);if(m.ph){photoEntry=e.id;storePh()}
+  save();drawRes();drawHist();
+ }catch(err){if(live){live.err=errCopy(err);live.text=err&&err.text||'';drawRes()}}
+ finally{mkBusy=false;clearInterval(tick);const g=document.getElementById('mkgo');if(g)g.disabled=false}
+}
+function mkTurns(e,msg){
+ const t=[{role:'user',content:mkPrompt(e,0,false)},{role:'assistant',content:e.fb}];
+ for(const c of (e.chat||[]).slice(-4))t.push({role:'user',content:c.k?MKP[c.k]:c.q},{role:'assistant',content:c.a});
+ t.push({role:'user',content:msg});return t;
+}
+async function mkAsk(k,txt){
+ const e=S.marks.find(x=>x.id===cur);if(mkBusy||!e||(!k&&!txt))return;
+ mkBusy=true;const sm=await smpP;if(!sm){mkBusy=false;return}
+ const usePh=!!(photoEntry===e.id&&photos.length&&lim?.images),c=ctl=new AbortController();
+ const want=e.tier||'complex',tier=lim?.modelTiers&&!lim.modelTiers.includes(want)?'default':want;
+ const msg=(k?MKP[k]:txt)+(e.sub==='ara'?(k==='sim'?'\nWrite it in Modern Standard Arabic, but keep the labels QUESTION:, MARKSCHEME: and TOTAL: in English.':'\nReply in Modern Standard Arabic.'):'')+(usePh?'\n(The same photos are attached again with this message.)':'')+'\nWrite any maths in plain text with Unicode symbols, not LaTeX.';
+ liveQ={id:e.id,k,q:txt,text:''};drawRes();
+ try{
+  let imgs=[];if(usePh){try{imgs=(await prepImgs(photos,lim.images.maxCount)).imgs}catch(x){imgs=photos.map(p=>p.blob)}}
+  const r=await sm(mkTurns(e,msg),{signal:c.signal,cache:false,modelTier:tier,...(imgs.length?{images:imgs}:{}),onText:({text})=>{if(liveQ){liveQ.text=text;const el=document.getElementById('mkqa');if(el)el.innerHTML=md(text)}}});
+  e.chat=[...(e.chat||[]),{k,q:txt,a:r.text.slice(0,8000)}].slice(-6);liveQ=null;save();drawRes();
+ }catch(err){if(liveQ){liveQ.err=errCopy(err);liveQ.text=err&&err.text||'';drawRes()}}
+ finally{mkBusy=false}
+}
+const mkFocus=()=>{const f=document.getElementById('mkform');if(f){f.scrollIntoView({behavior:'smooth',block:'start'});document.getElementById('mka')?.focus({preventScroll:true})}};
+function mkUse(v){const[id,i]=v.split(':'),e=S.marks.find(x=>x.id===id),c=e?.chat?.[+i],p=c&&simParse(c.a);if(!p)return;mkKeep({...mkDraft(),sub:e.sub,kind:e.kind,topic:e.topic||'',q:p.q,ms:p.ms,marks:p.t,ans:''});clearPhotos();render();mkFocus()}
+function mkEdit(id){const e=S.marks.find(x=>x.id===id);if(!e||e.ans===undefined)return;mkKeep({...mkDraft(),sub:e.sub,kind:e.kind,topic:e.topic||'',q:e.q||'',ms:e.ms||'',marks:e.marks||'',ans:e.ans||''});render();mkFocus()}
+function mkClear(){mkKeep({...mkDraft(),topic:'',q:'',ms:'',ans:'',marks:''});clearPhotos();render()}
+function markView(){
+ const d=mkDraft();
+ return `<div class="cols"><div>
+ <section class="panel"><h2>Mark my work</h2><p class="note" style="margin:-6px 0 16px">Claude marks a question, a mock or a draft the way an IB examiner would, against your markscheme if you have one, then shows you how to get the marks you missed.</p>
+ <form id="mkform">
+  <div class="row"><div><label for="mksub">Subject</label><select id="mksub">${S.subjects.map(x=>`<option value="${x.id}"${x.id===d.sub?' selected':''}>${esc(x.name)}</option>`).join('')}</select></div><div><label for="mkkind">What is it?</label><select id="mkkind">${kindOpts(d.sub,d.kind)}</select></div><div><label for="mktop">Topic</label><select id="mktop">${topOpts(d.sub,d.topic)}</select></div></div>
+  <label for="mkq" style="margin-top:14px">Question or task</label><textarea id="mkq" dir="auto" placeholder="Paste it here, or leave it empty if it is in your photos">${esc(d.q)}</textarea>
+  <details${d.ms?' open':''}><summary>Markscheme (optional, but the marking is much closer to the real thing with one)</summary><textarea id="mkms" dir="auto" placeholder="Paste it from the answers at the back of your question bank, or from a past-paper markscheme">${esc(d.ms)}</textarea></details>
+  <label for="mka" style="margin-top:14px">Your answer</label><textarea id="mka" dir="auto" style="min-height:190px" placeholder="Type your working or your essay, or add photos of it below">${esc(d.ans)}</textarea>
+  <div id="mkphw" style="margin-top:12px">${phHTML()}</div>
+  <div class="row" style="margin-top:14px"><div><label for="mkmk">Marks available</label><input id="mkmk" inputmode="decimal" value="${esc(d.marks)}" placeholder="e.g. 7"></div><div><label for="mkt">Marking</label><select id="mkt"><option value="complex"${d.tier!=='default'?' selected':''}>Careful (slower)</option><option value="default"${d.tier==='default'?' selected':''}>Faster</option></select></div></div>
+  <label class="chk" style="margin-top:8px"><input type="checkbox" id="mklog"${d.log!==false?' checked':''}>Add the result to my project log</label>
+  <div class="row" style="margin-top:10px"><button class="pri" id="mkgo"${mkBusy?' disabled':''}>Mark it</button><button type="button" data-mk="clear">Clear form</button></div>
+  <p class="note" id="mknote" role="status"></p><p class="note" id="mkavail">${smpDone&&!smp?esc(NOSAMPLE):''}</p>
+ </form></section>
+ ${mkResHTML()}
+ </div><div>
+ <section class="panel" id="mkhist"><h2>Marked so far</h2>${mkHist()}</section>
+ <section class="panel"><h2>Getting a fair mark</h2><ul class="tips">
+  <li>Photograph one page at a time, flat and in good light, with the whole page in the frame. Tall pages are split in two before sending so small handwriting stays readable.</li>
+  <li>Paste or photograph the markscheme too. Every question in your original question banks has one in the answers section.</li>
+  <li>For a whole mock, include the question paper pages or paste the questions, and choose "Whole paper or mock".</li>
+  <li>Pick a topic and a score under 60% puts that topic back on your review list.</li>
+  <li>Claude can misread handwriting or misjudge a mark. Ask about any mark that looks wrong, and check with your teacher before anything that counts.</li>
+  <li>Each marking uses your own Claude usage.</li>
+ </ul></section>
+ </div></div>`;
+}
+document.addEventListener('input',e=>{if(e.target.closest?.('#mkform')){const f=mkForm();if(f)mkKeep(f)}});
+document.addEventListener('change',e=>{const t=e.target;if(!t.closest?.('#mkform'))return;if(t.id==='mkph'){const fs=[...(t.files||[])];t.value='';addPhotos(fs);return}if(t.id==='mksub'){document.getElementById('mkkind').innerHTML=kindOpts(t.value,'');document.getElementById('mktop').innerHTML=topOpts(t.value,'')}const f=mkForm();if(f)mkKeep(f)});
+document.addEventListener('dragover',e=>{const z=e.target.closest?.('#mkdrop');if(z){e.preventDefault();z.classList.add('on')}});
+document.addEventListener('dragleave',e=>{const z=e.target.closest?.('#mkdrop');if(z)z.classList.remove('on')});
+document.addEventListener('drop',e=>{const z=e.target.closest?.('#mkdrop');if(z){e.preventDefault();z.classList.remove('on');addPhotos([...(e.dataTransfer?.files||[])])}});
+document.addEventListener('paste',e=>{if(!e.target.closest?.('#mkform')||!lim?.images)return;const fs=[...(e.clipboardData?.files||[])].filter(f=>f.type.startsWith('image/'));if(fs.length){e.preventDefault();addPhotos(fs)}});
+idb('get').then(v=>{if(v&&v.list&&v.list.length&&!photos.length){photos=v.list.filter(p=>p&&p.blob).map(p=>({blob:p.blob,name:p.name,url:URL.createObjectURL(p.blob)}));photoEntry=v.entry||'';drawPh()}}).catch(()=>{});
+const smpP=(async()=>{try{smp=window.claude?.use?await window.claude.use('sample'):null}catch(e){smp=null}if(smp){try{lim=await smp.limits()}catch(e){lim=null}}smpDone=true;drawPh();const a=document.getElementById('mkavail');if(a)a.textContent=smp?'':NOSAMPLE;return smp})();
+
+function render(){
+ const v0=view();if(v0.main==='mark'&&v0.sub){if(SUB(v0.sub)){const d=mkDraft();if(d.sub!==v0.sub)mkKeep({...d,sub:v0.sub,kind:'q',topic:''})}try{history.replaceState(null,'','#mark')}catch(e){}}
+ header();const v=view(),app=document.getElementById('app');
+ app.innerHTML=v.main==='today'?today():v.main==='subjects'?subjects(v.sub||S.subjects[0].id):v.main==='mark'?markView():v.main==='core'?core():logView();
+}
+function setPath(path,val){const p=path.split('.');let o=S;while(p.length>1)o=o[p.shift()];o[p[0]]=val}
+
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button,[data-cyc]');if(!b)return;const d=b.dataset;
+ if(d.cyc){const[s,i]=d.cyc.split(':');const t=SUB(s).topics[+i];t.s=(t.s+1)%4;if(t.s===0){t.n=0;t.last=''}save();render()}
+ else if(d.rev){const[s,i]=d.rev.split(':');const t=SUB(s).topics[+i];t.n++;t.last=TODAY;if(t.s===2&&t.n>=2)t.s=3;save();render()}
+ else if(d.done||d.undo){const k=S.tasks.find(x=>x.id===(d.done||d.undo));k.done=!!d.done;save();render()}
+ else if(d.deltask){S.tasks=S.tasks.filter(x=>x.id!==d.deltask);save();render()}
+ else if(d.dellog){S.log=S.log.filter(x=>x.id!==d.dellog);save();render()}
+ else if(d.delcas){S.cas.entries=S.cas.entries.filter(x=>x.id!==d.delcas);save();render()}
+ else if(d.mk==='clear')mkClear();
+ else if(d.mk==='dismiss'){live=null;drawRes()}
+ else if(d.mkrm!==undefined)rmPhoto(+d.mkrm);
+ else if(d.mkstop!==undefined){if(ctl)ctl.abort()}
+ else if(d.mkopen){setCur(d.mkopen);if(live&&live.err)live=null;drawRes();drawHist();document.getElementById('mkres')?.scrollIntoView({behavior:'smooth',block:'start'})}
+ else if(d.mkdel){S.marks=S.marks.filter(x=>x.id!==d.mkdel);if(cur===d.mkdel)setCur(S.marks[0]?.id||'');save();render()}
+ else if(d.mkp)mkAsk(d.mkp,'');
+ else if(d.mkuse)mkUse(d.mkuse);
+ else if(d.mkedit)mkEdit(d.mkedit);
+ else if(b.id==='ckbtn')openCheck();
+});
+document.addEventListener('change',e=>{
+ const el=e.target,d=el.dataset,v=view(),s=SUB(v.sub||S.subjects[0].id);
+ if(d.ts!==undefined){const t=s.topics[+d.ts];t.s=+el.value;if(t.s<2){t.n=0;t.last=''}}
+ else if(d.ia)s.ia[d.ia]=el.value;
+ else if(d.step!==undefined)s.ia.steps[+d.step].done=el.checked;
+ else if(d.stepd!==undefined)s.ia.steps[+d.stepd].due=el.value;
+ else if(d.cm){const[i,j]=d.cm.split(':');s.comps[+i][+j]=el.value.trim()===''?'':+el.value}
+ else if(d.grade)s.grade=el.value;
+ else if(d.core)setPath(d.core,el.value);
+ else if(d.obj!==undefined)S.tok.objs[+d.obj]=el.value;
+ else if(d.cs){const[k,i]=d.cs.split(':');k.split('.').reduce((o,x)=>o[x],S)[+i].done=el.checked}
+ else if(d.csd){const[k,i]=d.csd.split(':');k.split('.').reduce((o,x)=>o[x],S)[+i].due=el.value}
+ else if(d.int!==undefined)S.cas.inter[+d.int]=el.checked;
+ else return;
+ save();render();
+});
+document.addEventListener('submit',e=>{
+ e.preventDefault();const f=e.target,q=(id)=>document.getElementById(id);
+ if(f.id==='addtask'){S.tasks.push({id:uid(),t:q('nt').value.trim(),sub:q('ns').value,due:q('nd').value,done:false})}
+ else if(f.id==='addlog'){S.log.push({id:uid(),d:q('ld').value||TODAY,sub:f.dataset.sub||q('ls').value,t:q('lt').value.trim()})}
+ else if(f.id==='addcas'){S.cas.entries.push({id:uid(),d:q('cd').value||TODAY,s:q('cs').value,t:q('ct').value.trim(),r:q('cr').value.trim(),lo:[...f.querySelectorAll('[name=lo]:checked')].map(x=>+x.value)})}
+ else if(f.id==='mkform'){mkRun();return}
+ else if(f.id==='mkask'){const v=q('mkfq').value.trim();if(v)mkAsk('',v.slice(0,4000));return}
+ else if(f.id==='ckform'){for(const s of [...S.subjects,{id:'core'}]){const v=q('ck-'+s.id).value.trim();if(v)S.log.push({id:uid(),d:TODAY,sub:s.id,t:v})}S.lastCheck=TODAY;document.getElementById('dlg').close()}
+ else return;
+ save();render();
+});
+function openCheck(){
+ const dl=document.getElementById('dlg');
+ dl.innerHTML=`<form id="ckform"><h2>Weekly check-in</h2><p class="note" style="margin-top:-4px">One or two lines each: projects, labs, presentations, homework, feedback. Leave a box empty if nothing happened.</p>${[...S.subjects,{id:'core',name:'TOK, EE, CAS',color:'var(--cob)'}].map(s=>`<label for="ck-${s.id}" style="margin-top:12px;display:flex;align-items:center;gap:8px"><i style="width:10px;height:10px;border-radius:2px;background:${s.color}"></i>${esc(s.name)}</label><textarea id="ck-${s.id}" style="min-height:60px"></textarea>`).join('')}<div class="row" style="margin-top:16px;justify-content:flex-end"><button type="button" id="ckx">Cancel</button><button class="pri">Save check-in</button></div></form>`;
+ dl.showModal();document.getElementById('ckx').onclick=()=>dl.close();
+}
+addEventListener('hashchange',()=>{render();scrollTo(0,0)});
+render();
+try{const y=+sessionStorage.getItem('ibp-scroll');if(y){scrollTo(0,y);sessionStorage.removeItem('ibp-scroll')}}catch(e){}
+(async()=>{try{art=window.claude?.use?await window.claude.use('artifact'):null}catch(e){art=null}const st=document.getElementById('savest');if(st)st.textContent=art?'Changes save to this page.':'Changes save in this browser.'})();
+}
+</script>
+</body>
+</html>

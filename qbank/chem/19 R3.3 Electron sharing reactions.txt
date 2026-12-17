@@ -1,0 +1,154 @@
+title: R3.3 Electron sharing reactions
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. A dot (•) shows an unpaired electron.
+intro: A radical is a species with an unpaired electron. Radicals are very reactive.
+intro: Homolytic fission: a covalent bond breaks and each atom takes one electron of the shared pair, forming two radicals. It needs energy, often from UV light or heat: {{Cl2 -> 2Cl^.}}
+intro: Alkanes react with halogens in UV light by radical substitution. Initiation forms radicals; propagation steps use one radical and make another (chain reaction); termination steps join two radicals.
+intro: Radical substitution gives a mixture of products, because further substitution can happen and radicals can combine in different ways.
+
+@mc
+What is a radical?
+A. A species with an unpaired electron
+B. A negatively charged ion
+C. A molecule with a double bond
+D. A positive ion with a full outer shell
+= A | e.g. Cl• has seven valence electrons, one of them unpaired.
+
+@mc
+Which equation shows homolytic fission?
+A. {{Cl2 -> Cl+ + Cl-}}
+B. {{HCl -> H+ + Cl-}}
+C. {{Cl2 -> 2Cl^.}}
+D. {{Cl- -> Cl^. + e-}}
+= C | The bond breaks evenly, and each chlorine atom keeps one electron.
+
+@mc
+What is needed for the reaction between methane and chlorine to begin?
+A. A catalyst of iron
+B. Aqueous sodium hydroxide
+C. Ultraviolet light
+D. A temperature below 0 °C
+= C | UV light provides the energy to break the Cl–Cl bond homolytically.
+
+@mc
+Why is the Cl–Cl bond broken in initiation rather than a C–H bond in methane?
+A. The Cl–Cl bond is weaker.
+B. The C–H bond is polar.
+C. Chlorine is a gas.
+D. Methane has no lone pairs.
+= A | Cl–Cl (242 kJ mol⁻¹) is much weaker than C–H (414 kJ mol⁻¹), so UV light breaks it.
+
+@mc
+Which is a propagation step in the chlorination of methane?
+A. {{Cl2 -> 2Cl^.}}
+B. {{CH4 + Cl^. -> CH3^. + HCl}}
+C. {{CH3^. + Cl^. -> CH3Cl}}
+D. {{CH3^. + CH3^. -> C2H6}}
+= B | A radical reacts with a molecule and produces another radical, so the chain continues.
+
+@mc
+Which is a termination step?
+A. {{Cl2 -> 2Cl^.}}
+B. {{CH3^. + Cl2 -> CH3Cl + Cl^.}}
+C. {{CH4 + Cl^. -> CH3^. + HCl}}
+D. {{Cl^. + Cl^. -> Cl2}}
+= D | Two radicals combine, removing radicals from the reaction.
+
+@mc
+Why is ethane sometimes found among the products of the reaction between methane and chlorine?
+A. Ethane is formed in an initiation step.
+B. Ethane is an impurity in chlorine.
+C. Methane is converted to ethane by UV light.
+D. Two methyl radicals combine in a termination step.
+= D | {{CH3^. + CH3^. -> C2H6}}.
+
+@mc
+Why does the reaction of methane with excess chlorine produce a mixture of products?
+A. Chlorine radicals can substitute further H atoms in chloromethane, forming {{CH2Cl2}}, {{CHCl3}} and {{CCl4}}.
+B. Methane is unstable.
+C. Chlorine forms ions in solution.
+D. The reaction is reversible.
+= A | Chloromethane still has C–H bonds that Cl• can attack.
+
+@mc
+How many monochlorinated products are possible when propane reacts with chlorine in UV light?
+A. 1
+B. 2
+C. 3
+D. 4
+= B | 1-chloropropane and 2-chloropropane: propane has two different H environments.
+
+@mc
+Which statement about propagation steps is correct?
+A. They use up all the radicals.
+B. They consume one radical and produce another, so the chain continues.
+C. They require UV light each time.
+D. They are only in the initiation stage.
+= B | This is why a small amount of UV can produce a large amount of product.
+
+@mc
+Chlorofluorocarbons (CFCs) damage the ozone layer. Which radical is released from a CFC by UV light in the stratosphere?
+A. {{F^.}}
+B. {{Cl^.}}
+C. {{O^.}}
+D. {{H^.}}
+= B | The C–Cl bond is weaker than C–F, so UV light breaks it to release Cl•, which catalyses the breakdown of ozone.
+
+@sa 2
+Define homolytic fission and explain why it produces radicals.
+= Breaking of a covalent bond where each atom takes one of the two shared electrons [1]; each fragment then has an unpaired electron, so it is a radical [1].
+
+@sa 3
+Write equations for the initiation, two propagation steps and one termination step in the reaction of ethane with bromine in UV light.
+= Initiation: {{Br2 -> 2Br^.}} [1]. Propagation: {{C2H6 + Br^. -> C2H5^. + HBr}} and {{C2H5^. + Br2 -> C2H5Br + Br^.}} [1]. Termination: e.g. {{C2H5^. + Br^. -> C2H5Br}} / {{2Br^. -> Br2}} / {{2C2H5^. -> C4H10}} [1].
+
+@sa 2
+Explain why alkanes are generally unreactive but do react with halogens in UV light.
+= Alkanes contain only strong, non-polar C–C and C–H bonds, so they are not attacked by most reagents [1]; UV light produces very reactive halogen radicals, which can remove an H atom from the alkane [1].
+
+@sa 2
+Suggest why the chlorination of methane is not a good way to make pure chloromethane.
+= Further substitution gives {{CH2Cl2}}, {{CHCl3}} and {{CCl4}} [1]; termination steps also give other products such as ethane, so the mixture must be separated, and the yield is low [1].
+
+@sa 2
+Explain the term chain reaction as applied to radical substitution.
+= Each propagation step uses one radical and produces another [1]; so the sequence repeats many times from a single initiation event until termination removes the radicals [1].
+
+@sa 2
+State how an excess of methane affects the products of the chlorination of methane, and explain.
+= Mainly chloromethane, {{CH3Cl}}, is formed [1]; a Cl• radical is much more likely to collide with a {{CH4}} molecule than with a {{CH3Cl}} molecule, so further substitution is reduced [1].
+
+@st 7 Bromination of cyclohexane
+Cyclohexane reacts with bromine in sunlight. The orange colour of bromine fades.
+(a) Name the type of reaction and the mechanism. [1]
+(b) Write an equation for the initiation step. [1]
+(c) Write equations for two propagation steps forming bromocyclohexane. [2]
+(d) Write an equation for one termination step that forms an organic product other than bromocyclohexane. [1]
+(e) Explain why the reaction does not happen in the dark at room temperature. [2]
+= (a) Substitution by radical (free-radical) mechanism [1].
+(b) {{Br2 -> 2Br^.}} [1].
+(c) {{C6H12 + Br^. -> C6H11^. + HBr}} [1]; {{C6H11^. + Br2 -> C6H11Br + Br^.}} [1].
+(d) {{2C6H11^. -> C12H22}} (bicyclohexyl) [1].
+(e) Energy is needed to break the Br–Br bond homolytically to start the reaction [1]; without UV light there is not enough energy, so no radicals form [1].
+
+@st 6 Ozone and radicals
+In the stratosphere, CFCs such as {{CCl2F2}} are broken down by UV light.
+(a) Write an equation for the formation of a chlorine radical from {{CCl2F2}}. [1]
+(b) Explain why a C–Cl bond breaks rather than a C–F bond. [1]
+(c) The following steps occur: {{Cl^. + O3 -> ClO^. + O2}} and {{ClO^. + O -> Cl^. + O2}}. Write the overall equation. [1]
+(d) Explain why one chlorine radical can destroy many ozone molecules. [2]
+(e) Suggest why replacing CFCs with hydrofluorocarbons (HFCs) reduces ozone depletion. [1]
+= (a) {{CCl2F2 -> CClF2^. + Cl^.}} [1].
+(b) The C–Cl bond is weaker than the C–F bond [1].
+(c) {{O3 + O -> 2O2}} [1].
+(d) The chlorine radical is regenerated in the second step [1], so it acts as a catalyst and the cycle repeats many times (chain reaction) [1].
+(e) HFCs contain no chlorine; C–F and C–H bonds are too strong to be broken by UV light, so no Cl• forms [1].
+
+@st 5 Mixture of products
+2-methylpropane reacts with chlorine in UV light.
+(a) Draw the structures of the two possible monochlorinated products. [2]
+(b) Deduce the ratio of H atoms that can be substituted to give each product. [1]
+(c) Suggest why the product mixture is difficult to separate. [2]
+= (a) 1-chloro-2-methylpropane, {{(CH3)2CHCH2Cl}} [1]; 2-chloro-2-methylpropane, {{(CH3)3CCl}} [1].
+(b) 9 : 1 (nine H atoms on the methyl groups, one on the central C) [1].
+(c) The isomers have similar structures and similar boiling points [1], and further substitution gives di- and trichloro products, so many compounds are present [1].

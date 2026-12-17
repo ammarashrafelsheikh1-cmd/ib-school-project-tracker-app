@@ -1,0 +1,395 @@
+title: Concepts, areas of exploration and critical lenses
+subject: IB English A: Language and Literature HL · Course framework
+note: The course is built on three areas of exploration and seven key concepts, and the individual oral is built on a global issue. These questions check that you can use the framework to think about texts, not only name its parts. The source text is original and its city and people are invented.
+intro: Areas of exploration: Readers, writers and texts (how meaning is made); Time and space (contexts of production and reception); Intertextuality: connecting texts (how texts relate to and transform each other).
+intro: Seven key concepts: identity, culture, creativity, communication, perspective, transformation, representation.
+intro: Global issues for the individual oral: wide significance, transnational, felt in everyday local contexts. Five fields of inquiry: culture, identity and community; beliefs, values and education; politics, power and justice; art, creativity and the imagination; science, technology and the environment.
+intro: Critical lenses (feminist, Marxist, postcolonial, ecocritical, reader-response) are ways of asking questions, not labels to attach.
+
+@text Text 1: Social media post by a city tourism board
+[Image: a sunlit market street. In the foreground a smiling young couple in sunglasses share a plate of grilled corn. The stallholders behind them are out of focus. A small logo in the corner reads "Visit Brennick".]
+Discover the REAL Brennick!
+Our historic market quarter has been the beating heart of the city for 300 years. Wander, taste and lose yourself in the authentic flavours of the old town: your new favourite weekend is waiting.
+#VisitBrennick #AuthenticBrennick #HiddenGem
+Comments (2 of 214)
+**m.osei_corn:** Some of us have been feeding this city for forty years. Nice to be the blur in the background.
+**visitbrennick:** Thanks for everything you do, Mo! Come and see the market this weekend, everyone!
+
+@mc
+What are the three areas of exploration in IB English A: Language and Literature?
+A. Readers, writers and texts; Time and space; Intertextuality: connecting texts
+B. Identity, culture and creativity
+C. Paper 1, Paper 2 and the individual oral
+D. Language, literature and performance
+= A | The areas of exploration organise the course; the seven concepts, such as identity and culture, run across all three. The assessment components are a separate matter.
+
+@mc
+Which area of exploration focuses most on how texts are shaped by, and read differently in, particular historical and cultural contexts?
+A. Readers, writers and texts
+B. Time and space
+C. Intertextuality: connecting texts
+D. Creativity and representation
+= B | Time and space asks how contexts of production and reception affect meaning, for example how A Doll's House was received in 1879 and how it is read now.
+
+@mc
+A unit compares a fairy tale with a modern advertisement that borrows its imagery, and with a novel that retells the tale from the wolf's point of view. Which area of exploration does this unit mainly serve?
+A. Readers, writers and texts
+B. Time and space
+C. Intertextuality: connecting texts
+D. None, since advertisements cannot be compared with literature
+= C | The unit is built on relationships between texts: borrowing, retelling and transformation. The course explicitly invites comparison of literary and non-literary texts.
+
+@mc
+Which question belongs most naturally to the area "Readers, writers and texts"?
+A. How do texts adapt and transform other texts?
+B. How is meaning constructed and negotiated between a writer, a text and its readers?
+C. How did the Vietnam War affect American publishing in the 1970s?
+D. Which texts were written in the same decade as A Doll's House?
+= B | This area examines the nature of texts and how meaning is made and interpreted. The other questions point towards intertextuality or towards time and space.
+
+@mc
+Which of the following is NOT one of the seven key concepts of the course?
+A. Representation
+B. Transformation
+C. Perspective
+D. Morality
+= D | The seven concepts are identity, culture, creativity, communication, perspective, transformation and representation. Morality can still be a theme or part of a global issue.
+
+@mc
+A news report about a coastal flood describes residents only through statistics and shows no individual faces. Which concept is most directly raised?
+A. Communication: whether the report reached its readers quickly
+B. Creativity: how original the report's language is
+C. Transformation: how the flood changed the coastline
+D. Representation: how people and events are portrayed, and what that portrayal includes or leaves out
+= D | Representation asks how texts construct versions of reality. Reducing people to numbers can create distance, which is a choice worth analysing.
+
+@mc
+A playwright writes a sequel in which Nora returns to the Helmer house fifteen years after leaving. Which concept is most clearly at work?
+A. Identity, since Nora keeps the same name in both plays
+B. Communication, since both plays are written as dialogue
+C. Culture, since both plays are set in the same country
+D. Transformation, since one text reworks and responds to another
+= D | Lucas Hnath's A Doll's House, Part 2 (2017) does exactly this. Transformation also covers the ways texts can change their readers.
+
+@mc
+Which statement best describes the concept of perspective in the course?
+A. It refers only to whether a text uses the first or the third person.
+B. It concerns the positions from which texts are written and read, shaped by culture, experience and values, and how texts present different viewpoints.
+C. It means the single correct interpretation that the author intended.
+D. It refers only to visual depth in photographs and paintings.
+= B | Perspective is broader than grammatical point of view: it includes the writer's, the characters' and the reader's positions.
+
+@mc
+What is meant by a text's "context of reception"?
+A. The circumstances in which the text was written
+B. The publishing house where the text was first printed
+C. The circumstances in which a text is read or viewed, which shape how audiences interpret it
+D. The fictional setting in which the story takes place
+= C | Context of production concerns when, where, by whom and why a text was made; reception concerns who reads it, when and how. A Doll's House has had very different receptions since 1879.
+
+@mc
+Roland Barthes's essay "The Death of the Author" (1967) is associated with which idea?
+A. Authors should remain anonymous so that readers are not influenced by their reputations.
+B. Biography is the most reliable guide to a text's meaning.
+C. A text's meaning is not fixed by the author's intentions; it is produced in the act of reading.
+D. Texts lose their meaning once their authors have died.
+= C | The idea gives weight to the reader's role. In practice, IB essays balance evidence from the text with awareness of context and possible purposes.
+
+@mc
+A student writes: "O'Brien obviously meant the pebble to stand for his own first love, because he must have had a girlfriend at college." What is the main problem?
+A. The claim rests on guesswork about the author's private life and intentions rather than on evidence in the text.
+B. The student should not discuss symbols in a Paper 2 essay.
+C. The pebble does not appear in The Things They Carried.
+D. The student should have quoted the pebble's exact weight.
+= A | Relying on assumed intentions is sometimes called the intentional fallacy. A stronger claim would analyse what the pebble does in the story: what Martha writes about where she found it, and how Cross uses it in his fantasies.
+
+@mc
+Two students read "On the Rainy River". One, whose brother is a soldier, finds the narrator selfish; the other, whose family fled conscription, finds him brave. What does this illustrate?
+A. One of the students must have misread the story.
+B. Readers' own contexts and experiences shape their interpretations, and both readings can be supported by the text.
+C. Texts have no meaning beyond what each reader brings to them.
+D. Only the author can decide which reading is correct.
+= B | Reader-response approaches study how meaning is made in reading. In an exam, any interpretation must still be supported with evidence from the text.
+
+@mc
+How does the course define a "text"?
+A. Only printed works of literature
+B. Anything that can be read or interpreted for meaning, including images, films, speeches, advertisements and websites, as well as literary works
+C. Only written documents longer than one page
+D. Only texts originally written in English
+= B | The broad definition allows the study of non-literary texts such as infographics or social media posts alongside literary works.
+
+@mc
+What is a non-literary "body of work" for the individual oral?
+A. A single advertisement chosen at random from a magazine
+B. A group of non-literary texts by the same author or from the same source, such as a photographer's series or an organisation's campaign
+C. All of the literary works studied in the course
+D. The student's own learner portfolio
+= B | The extract chosen for the oral comes from a body of work, so the student can show how it fits a larger pattern of choices.
+
+@mc
+Which description best matches the IB's criteria for a global issue in the individual oral?
+A. An issue that has wide significance, is transnational and has an impact felt in everyday local contexts
+B. Any topic that interests the student, however local
+C. A historical event that took place at least fifty years ago
+D. A theme that appears in only one of the two texts
+= A | A global issue must be present in both the literary extract and the non-literary extract, and it should be focused enough to analyse in ten minutes.
+
+@mc
+Which of the following is one of the five fields of inquiry suggested for global issues?
+A. Economics, trade and globalisation
+B. Language, translation and meaning
+C. History, memory and war
+D. Politics, power and justice
+= D | The five fields are culture, identity and community; beliefs, values and education; politics, power and justice; art, creativity and the imagination; and science, technology and the environment.
+
+@mc
+A climate campaign poster shows a melting ice sculpture of an apple with the caption "The new fall." Which intertextual technique is it using?
+A. Translation of a religious poem into a visual image
+B. Parody of a specific scientific report on climate change
+C. Allusion to the biblical story of the Fall, suggesting a moral failure with lasting consequences
+D. Adaptation of a novel about the environment into a poster
+= C | Allusion brings another text's associations into a new one. Readers who recognise the reference gain a layer of meaning about guilt and loss.
+
+@mc
+What is the main difference between parody and pastiche?
+A. There is no real difference; the terms are interchangeable.
+B. Parody is always written in verse; pastiche is always in prose.
+C. Pastiche mocks its source, while parody praises it.
+D. Parody imitates a style or text in order to mock or criticise it; pastiche imitates or combines styles, usually as tribute or play rather than mockery.
+= D | Both rely on the audience recognising the source. The purpose and tone of the imitation distinguish them.
+
+@mc
+A film relocates a Victorian novel to a modern housing estate and changes its ending to criticise the original's view of class. This is best described as what?
+A. A faithful adaptation
+B. An appropriation that reworks the source to make a new argument
+C. A translation
+D. Plagiarism
+= B | Appropriation takes a source in a new direction, often challenging it; adaptation more often transfers a work to a new form or medium while keeping its meaning largely intact.
+
+@mc
+Why do different English translations of A Doll's House give different wording, for example for Torvald's pet names?
+A. Because Ibsen himself wrote several different versions in English
+B. Because the original text of the play has been lost
+C. Because translators are required to change a fixed share of the words
+D. Because translators make interpretive choices about tone, register and cultural equivalents, so every translation is also a reading
+= D | Translation is a form of transformation. In essays, quote the translation you studied and avoid building a whole argument on one translated word.
+
+@mc
+The "male gaze", a term introduced by the film theorist Laura Mulvey in 1975, describes what?
+A. Any image that includes a man
+B. A way of framing women in visual texts as objects to be looked at from a heterosexual male viewpoint
+C. A camera technique for close-ups of men's eyes
+D. The tendency of male critics to review films harshly
+= B | The idea is useful for analysing advertisements, films and photographs. Torvald's possessive admiration of Nora after the tarantella offers a literary parallel.
+
+@mc
+In textual analysis, what does "ideology" mean?
+A. The dictionary definitions of a text's key words
+B. The number of separate ideas a text contains
+C. The political party that the author supports
+D. The set of beliefs and values, often presented as natural or common sense, that a text expresses or assumes
+= D | Texts can reinforce or challenge ideologies. Torvald's speeches assume a natural order of husband and wife that Nora finally questions.
+
+@mc
+An advertisement for cleaning products shows only women cleaning and smiling, while men relax on a sofa. Which concept and term apply most directly?
+A. Transformation, through a change of scene
+B. Creativity, through original imagery
+C. Communication, through a clear slogan
+D. Representation, through gender stereotyping
+= D | A stereotype is a simplified, generalised representation of a group. Analysis should show how the text's choices construct it.
+
+@mc
+Which reading of A Doll's House is most clearly a feminist reading?
+A. An analysis of how the single room and the props create a realist illusion
+B. An analysis of how Krogstad's and Kristine's money troubles reflect class and economic power
+C. An analysis of how the play exposes the legal, economic and domestic limits placed on Nora as a woman, and her claim to selfhood
+D. An analysis of how audiences in different countries have responded to the ending
+= C | Critical lenses ask different questions of the same text: the alternatives describe Marxist, formalist and reception-based readings. Ibsen himself said in 1898 that his aim was a description of humanity, so critics still debate how the play should be classified.
+
+@mc
+A Marxist reading of A Doll's House would most likely focus on what?
+A. Money, debt, class and work: Krogstad's position at the bank, Nora's secret copying, Kristine's need for a job and Torvald's concern with status
+B. Nora's development as a woman claiming her own identity
+C. The way the single setting creates a sense of confinement
+D. How the play's reception changed after its first performances
+= A | A Marxist lens examines how economic power and class shape relationships, showing that the Helmer marriage is also an economic arrangement.
+
+@mc
+Which question would a postcolonial reading of a text most likely ask?
+A. How does the text show conflict between social classes?
+B. How does the text present the relationship between men and women?
+C. How does the text represent colonised or occupied peoples and places, and whose voices are silenced or given authority?
+D. How does the text represent the natural environment?
+= C | In The Things They Carried, such a reading might ask how Vietnamese people are represented, often through the American narrator's imagination, as in "The Man I Killed".
+
+@mc
+An ecocritical reading of a poem about a river is most likely to focus on what?
+A. How the poem represents the relationship between humans and the natural world, and what attitudes to nature it promotes
+B. How the poet's childhood experiences shaped the poem
+C. How the poem's rhyme scheme and metre work
+D. How critics received the poem in its first year
+= A | Ecocriticism links naturally to the field of inquiry "science, technology and the environment".
+
+@mc
+What is the learner portfolio in this course?
+A. A formally assessed coursework essay sent to the IB for marking
+B. A collection of the student's reflections, explorations and responses throughout the course, which supports the assessments but is not itself marked
+C. A list of past exam questions with model answers
+D. A record of the student's attendance and grades
+= B | The portfolio is where students build connections between texts and concepts, which later feed into the individual oral, the HL essay and both papers.
+
+@mc
+Which sentence best applies the concept of identity to The Things They Carried?
+A. "Identity matters in the book only because the narrator shares the author's name."
+B. "The book shows the soldiers' identities through their names and ranks, which the title story lists."
+C. "The soldiers' identities are shaped by what they carry: objects such as Kiowa's New Testament and moccasins express who they are, while fear and reputation shape who they feel they must appear to be."
+D. "Identity is not relevant to the book, which is about war rather than individual people."
+= C | Applying a concept means showing how it works through specific textual choices, not just naming it or limiting it to one surface detail.
+
+@mc
+For an early German production of A Doll's House, Ibsen reluctantly wrote an alternative ending in which Nora stays for her children. Which area of exploration does this fact most clearly illuminate?
+A. Time and space, since it shows how a text's context of reception can put pressure on its meaning
+B. Intertextuality, since the alternative ending is a parody of the original
+C. Readers, writers and texts, since it reveals Nora's true character
+D. None, since alternative endings are irrelevant to analysis
+= A | The episode shows how audiences' values, here about motherhood and marriage, affected the play's presentation. Ibsen himself condemned the change.
+
+@mc
+Stories in The Things They Carried often refer to one another; "Notes", for example, comments on "Speaking of Courage". How is this internal connection best described?
+A. A deus ex machina that resolves the plot
+B. Plagiarism, since O'Brien repeats his own material
+C. Intertextuality within a single work, which makes readers reread earlier stories in a new light
+D. A translation from memoir into fiction
+= C | The cycle's self-references make storytelling one of its subjects. O'Brien had also written about his war experience in an earlier memoir, If I Die in a Combat Zone (1973), which invites further comparison.
+
+@mc
+Which question best explores the concept of communication in a text?
+A. How does the text create meaning between writer and audience, and what might be lost, misread or left unsaid?
+B. How does the text change when it is adapted for a new medium?
+C. How does the text show the values of a particular society?
+D. How original is the text's use of language and form?
+= A | In both Paper 2 works, failed communication is central: Nora and Torvald's first serious conversation comes at the very end, and Norman Bowker cannot tell his story. The other questions fit transformation, culture and creativity.
+
+@mc
+Which statement best fits the concept of creativity in the course?
+A. Creativity is found in literary works but not in non-literary texts such as advertisements.
+B. Creativity concerns only how closely a text follows the conventions of its form.
+C. Creativity means the author's life experiences, which explain the text.
+D. Creativity concerns the originality and imagination of writers, and also the creative work readers do in interpreting texts.
+= D | An advertisement can be highly creative; so can a reader's original interpretation supported by evidence.
+
+@mc
+How might the concept of culture be explored through A Doll's House?
+A. By analysing how the play reflects and questions the values of nineteenth-century middle-class society about marriage, money and respectability
+B. By tracing how the play has been adapted into later films and sequels
+C. By analysing how the dialogue communicates subtext between characters
+D. By examining the originality of Ibsen's realist staging
+= A | Culture concerns shared values and practices. The play both depicts these values (Torvald's respectability) and challenges them (Nora's final choice). The other approaches fit transformation, communication and creativity.
+
+@mc
+In Text 1, the stallholders are out of focus behind the tourists. Which concept does this choice most directly raise?
+A. Transformation: the market has changed over 300 years
+B. Creativity: the photographer has used an unusual camera
+C. Representation: the post makes visitors the subject and turns the people who work in the market into background
+D. Communication: the logo tells viewers who posted the image
+= C | What a text puts in focus, and what it blurs, constructs a version of the market. The stallholder's comment ("the blur in the background") makes the same point from inside the text.
+
+@mc
+What is ironic about the hashtag #AuthenticBrennick in Text 1?
+A. The post claims authenticity while presenting the market through tourists and blurring the local people whose work makes it authentic.
+B. The hashtag is spelled incorrectly.
+C. The post admits that the market is not historic.
+D. The hashtag is aimed at stallholders rather than visitors.
+= A | The word "authentic" sells local character, but the image centres outsiders. This gap between claim and representation is the text's central tension.
+
+@mc
+How does the tourism board's reply to the stallholder in Text 1 function?
+A. It apologises and promises to change future images.
+B. It answers the criticism with warm, promotional language that turns a complaint about representation back into an invitation to visit.
+C. It deletes the stallholder's comment.
+D. It agrees that stallholders are unimportant.
+= B | The reply's friendly register ("Thanks for everything you do, Mo!") acknowledges him personally while sidestepping his point, a common strategy in organisational communication.
+
+@sa 2
+Explain how the meaning of A Doll's House has changed for audiences over time.
+= In 1879 the ending shocked audiences by showing a wife and mother leaving her family; the alternative German ending shows how strongly some resisted it [1]. Today the play is often read as a broader drama about identity and autonomy, and audiences may question Torvald more readily than Nora, so the shock has moved from the act of leaving to what the marriage reveals [1].
+
+@sa 3
+Choose one of the seven key concepts and explain how it applies to The Things They Carried, with evidence.
+= Award up to [3]: a concept named and briefly defined [1]; relevant evidence from the book [1]; analysis showing how the evidence develops the concept [1]. E.g. representation: the book questions whether war can be represented truthfully at all; "Good Form" admits invention and argues that "story-truth" can be truer than "happening-truth", so the book represents the feeling of war rather than its facts.
+
+@sa 2
+Using original examples, explain the difference between allusion and parody.
+= Allusion is a brief reference that borrows another text's associations, e.g. calling a failed tech launch "a digital Titanic" [1]. Parody imitates a text or style at length in order to mock or criticise it, e.g. a fake perfume advert in breathless luxury language selling the smell of a crowded bus [1].
+
+@sa 2
+Explain how reading a work in translation raises questions about meaning.
+= Every translation involves choices about wording, tone and cultural equivalents, so the reader meets the work through a translator's interpretation [1]. Arguments that depend on a single word or on sound effects should be made carefully, and comparing translations can reveal ambiguities in the original [1].
+
+@sa 3
+State the three criteria for a global issue, and test the issue "the pressure to conform to social expectations" against them.
+= Award up to [3]: wide significance: social conformity affects people in all societies [1]; transnational: it is not limited to one country or culture [1]; felt in everyday local contexts: e.g. in families, schools and workplaces, as in Nora's household or the narrator's hometown [1]. The issue may need narrowing for the oral, e.g. "the pressure on individuals to conform to gender roles".
+
+@sa 2
+As a learner-portfolio exercise, formulate a focused global issue that connects A Doll's House to a non-literary body of work, and name a suitable body of work. (In the assessment itself, a work used for Paper 2 cannot also be used in the individual oral.)
+= Award [1] for a focused issue, e.g. "how domestic roles limit women's independence" or "how money shapes power within relationships"; [1] for a suitable body of work, e.g. a series of mid-century household-appliance advertisements, or a photographer's series on unpaid domestic labour.
+
+@sa 2
+Explain why the course defines "text" broadly.
+= Meaning is made in many forms (images, speeches, adverts, websites, films), so a broad definition lets students analyse the language and visual choices that shape everyday life [1]. It also allows comparison between literary and non-literary texts, for example in the individual oral or in Paper 1 [1].
+
+@sa 2
+Explain how intertextuality can create meaning both for readers who recognise the source and for those who do not.
+= Readers who recognise the source gain an extra layer of meaning, such as irony or contrast, from comparing the two texts [1]. Readers who do not recognise it can still respond to the text on its own terms, but miss part of its effect, so intertextuality also shapes who the text includes as its ideal audience [1].
+
+@sa 2
+Explain the context of production of The Things They Carried and one way it affects meaning.
+= O'Brien published the book in 1990, about twenty years after his own service in Vietnam, writing for an American public still divided over the war [1]. The distance makes memory, retelling and the reliability of stories central to the book, and it frames the war through the guilt and reflection of a middle-aged narrator [1].
+
+@sa 3
+Explain how a feminist reading and a Marxist reading of A Doll's House might differ.
+= Award up to [3]: a feminist reading focuses on gender: Nora's confinement as wife and mother, Torvald's diminutive names, her claim to be "a human being" [1]; a Marxist reading focuses on money and class: debt, the bank, Krogstad's dismissal, Kristine's need for work, the marriage as an economic arrangement [1]; the readings overlap (Nora's lack of legal and financial independence) but ask different questions of the same evidence [1].
+
+@sa 2
+Explain the difference between "perspective" as a key concept and "point of view" as a narrative term.
+= Point of view is the grammatical position of the narration (first, second or third person, limited or omniscient) [1]. Perspective is wider: the values, experiences and cultural positions from which a text is written and read, which may differ even within one point of view [1].
+
+@sa 2
+Explain how a reader's own context might shape their response to Nora leaving her children.
+= A reader who sees motherhood as a sacred duty may judge Nora harshly, as some early audiences did [1]. A reader who values individual autonomy, or who knows the legal limits on nineteenth-century wives, may see her departure as necessary; both responses must still be tested against the text [1].
+
+@sa 2
+Explain one way the learner portfolio can help with the assessments.
+= Award [2] for a developed point, e.g. notes linking texts to concepts and global issues can become the starting point for an individual oral or HL essay [1]; regular short analyses build the habits of close reading needed for Paper 1 and record evidence (quotations, key moments) for Paper 2 [1].
+
+@sa 2
+Using an original example, explain how representation and power are connected in non-literary texts.
+= Award [1] for an original example, e.g. a news site that always pictures protesters as masked and police as calm [1] for explaining that whoever controls representation shapes how audiences understand events and groups, so the choices can reinforce existing power or challenge it.
+
+@st 10 Applying concepts to Text 1
+(a) Explain how the image in Text 1 positions the viewer. [2]
+(b) Apply the concept of representation to Text 1, with two pieces of evidence. [3]
+(c) Apply the concept of perspective to Text 1, using the comments. [3]
+(d) Suggest a global issue that Text 1 could support in an individual oral, and explain why. [2]
+= (a) The viewer is invited to identify with the smiling couple in the foreground, imagining themselves as the visitors [1]; the blurred stallholders become scenery, so the viewer looks past them [1].
+(b) Award up to [3]: the focus on the tourists and the blurring of the workers [1]; "authentic flavours" and "#AuthenticBrennick" claim local character while showing outsiders [1]; "300 years" and "historic" turn the market's history into a selling point while its present workers are not named [1].
+(c) Award up to [3]: the post speaks from the tourism board's perspective, which treats the city as a product [1]; the stallholder's comment offers a different perspective, that of a worker who has "been feeding this city for forty years" [1]; the board's reply reabsorbs his perspective into promotion, showing whose view controls the text [1].
+(d) Award [2] for a focused, valid issue with justification, e.g. "the commercialisation of local cultures through tourism" [1], which is transnational and felt locally by residents whose neighbourhoods are marketed to outsiders [1].
+
+@st 8 Connecting texts across the course
+In a learner-portfolio exploration, a student connects A Doll's House with a body of non-literary work: a series of magazine advertisements for household products.
+(a) Identify a global issue that links them and explain why it qualifies. [2]
+(b) Explain two key concepts that could guide the comparison, with an example from each text type for each concept. [4]
+(c) Name the area of exploration this connection belongs to most clearly, and explain why. [2]
+= (a) Award [1] for a focused issue, e.g. "how domestic roles shape women's identities" or "the idealisation of the home"; [1] for showing that it has wide significance, crosses national boundaries and is felt in everyday life.
+(b) Award [2] per concept ([1] for each text type), e.g.: identity: Nora's role as "doll-wife" / adverts that define a woman through a spotless kitchen; representation: Torvald's image of the ideal wife / the advertisements' smiling housewife; culture: nineteenth-century respectability / consumer culture's promise of a perfect home.
+(c) Award [1] for "Intertextuality: connecting texts" (texts in dialogue across forms) or "Time and space" (changing ideas of domestic life across periods) and [1] for a justification linked to the student's focus.
+
+@st 8 Critical lenses and The Things They Carried
+(a) Explain what a feminist reading might say about the presentation of Martha and Mary Anne Bell. [3]
+(b) Explain what a postcolonial reading might say about the representation of Vietnamese people. [3]
+(c) Evaluate the usefulness of critical lenses for a Paper 2 essay. [2]
+= (a) Award up to [3]: Martha exists mainly as an object of Cross's fantasy, known through his projections [1]; Mary Anne challenges the idea that war belongs to men, yet her story is told by men and ends in a mythic, almost monstrous image [1]; the book may expose male fantasy about women rather than simply repeat it, which is open to debate [1].
+(b) Award up to [3]: Vietnamese characters rarely speak for themselves [1]; in "The Man I Killed" the narrator imagines the young man's life, which humanises him but also projects the narrator's own fears onto him [1]; the old farmer in "Field Trip" is seen from outside, so the book arguably stays within an American perspective while showing awareness of its limits [1].
+(c) Award up to [2]: lenses can sharpen questions and lead to original interpretations [1], but in Paper 2 they should support close analysis of the works and the question rather than replace it with theory [1].

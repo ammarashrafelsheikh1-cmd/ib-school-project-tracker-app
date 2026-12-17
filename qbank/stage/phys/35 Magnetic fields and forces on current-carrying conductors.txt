@@ -1,0 +1,198 @@
+title: D.2–D.3 Magnetic fields and forces on current-carrying conductors
+subject: IB Physics HL · Original question bank
+note: Original practice questions on magnetic field patterns of straight wires, coils and solenoids, the force on a current-carrying conductor $F = BIL\sin\theta$ and the force between parallel conductors. Data booklet values: μ₀ = 4π × 10⁻⁷ T m A⁻¹, g = 9.81 m s⁻². Directions use axes $x$, $y$, $z$ forming a right-handed set where stated.
+intro: Field lines around a long straight wire are concentric circles in planes perpendicular to the wire; their direction is given by the right-hand grip rule (thumb along the current, fingers curl with the field).
+intro: Inside a long solenoid the field is uniform and parallel to the axis; outside, the pattern resembles that of a bar magnet. A flat circular coil has a field along its axis at its centre.
+intro: Force on a current-carrying conductor: $F = BIL\sin\theta$, where $\theta$ is the angle between the conductor and the field; the force is perpendicular to both (left-hand rule, or $\vec F = I\vec L\times\vec B$).
+intro: Force per unit length between two long parallel conductors: $\dfrac{F}{L} = \mu_0\dfrac{I_1 I_2}{2\pi r}$; currents in the same direction attract, opposite directions repel.
+intro: 1 T = 1 N A⁻¹ m⁻¹.
+
+@mc
+Which describes the magnetic field lines around a long straight wire carrying a steady current?
+A. Straight lines parallel to the wire, equally spaced
+B. Straight lines pointing radially away from the wire
+C. Concentric circles around the wire, equally spaced at all distances
+D. Concentric circles around the wire, further apart at greater distances
+= D | The field lines are circles centred on the wire in planes perpendicular to it. The field weakens with distance from the wire, so the circles are drawn further apart further out. Radial lines describe the electric field of a charged wire, not the magnetic field of a current.
+
+@mc
+A long straight wire passes vertically through a horizontal card. The current in the wire flows upwards. Which describes the magnetic field lines on the card, seen from above?
+A. Circles centred on the wire, directed anticlockwise
+B. Circles centred on the wire, directed clockwise
+C. Straight lines pointing away from the wire in all directions
+D. Straight lines pointing towards the wire from all directions
+= A | By the right-hand grip rule, with the thumb pointing up along the current, the fingers curl anticlockwise when viewed from above. Clockwise would be the pattern for a downward current; magnetic field lines around a wire are closed loops, never radial.
+
+@mc
+Which describes the magnetic field of a long solenoid carrying a steady current?
+A. Inside: zero; outside: concentric circles around the solenoid
+B. Inside: uniform and perpendicular to the axis; outside: zero
+C. Inside: radial from the axis; outside: similar to a bar magnet
+D. Inside: uniform and parallel to the axis; outside: similar to a bar magnet
+= D | Inside a long solenoid the field lines are straight, parallel to the axis and equally spaced (uniform). Outside, the lines loop from one end to the other, like the field of a bar magnet, with the ends acting as poles. The fields of individual turns reinforce along the axis, so the inside field is not zero.
+
+@mc
+A flat circular coil lies in a vertical plane and carries a steady current. What is the direction of the magnetic field at the centre of the coil?
+A. Vertical, in the plane of the coil
+B. Horizontal, in the plane of the coil
+C. Perpendicular to the plane of the coil
+D. Tangential to the wire of the coil
+= C | Each small piece of the coil produces a field that, at the centre, points along the axis of the coil; these contributions add, giving a field perpendicular to the plane of the coil. Its sense (which side) is given by the right-hand grip rule applied to the coil.
+
+@mc
+A straight wire of length 0.25 m carries a current of 3.0 A in a uniform magnetic field of 0.040 T. The wire makes an angle of $30^\circ$ with the field. What is the magnitude of the force on the wire?
+A. 0.015 N
+B. 0.026 N
+C. 0.030 N
+D. 1.5 N
+= A | $F = BIL\sin\theta = 0.040\times3.0\times0.25\times\sin30^\circ = 0.015$ N. 0.026 N uses $\cos30^\circ$, 0.030 N ignores the angle, and 1.5 N uses the length in centimetres.
+
+@mc
+A straight wire lies along the $x$-axis and carries a current in the $+x$ direction. A uniform magnetic field points in the $+y$ direction. What is the direction of the magnetic force on the wire?
+A. $+y$
+B. $-x$
+C. $+z$
+D. $-z$
+= C | $\vec F = I\vec L\times\vec B$ and $\hat x\times\hat y = +\hat z$, so the force is in the $+z$ direction, perpendicular to both the wire and the field. $-z$ results from reversing the order of the vectors (or using the wrong hand); the force is never along the field or along the wire.
+
+@mc
+A straight wire carrying a current is placed in a uniform magnetic field. In which orientation is the magnetic force on the wire zero?
+A. Wire parallel to the field
+B. Wire perpendicular to the field
+C. Wire at $45^\circ$ to the field
+D. Wire at $60^\circ$ to the field
+= A | $F = BIL\sin\theta$ is zero only when $\theta = 0^\circ$ or $180^\circ$, i.e. when the wire is parallel (or antiparallel) to the field. The force is greatest when the wire is perpendicular to the field.
+
+@mc
+Which is the tesla expressed in SI base units?
+A. kg s⁻¹ A⁻¹
+B. kg m s⁻² A⁻¹
+C. kg s⁻² A⁻¹
+D. kg m² s⁻² A⁻¹
+= C | From $F = BIL$, 1 T = 1 N A⁻¹ m⁻¹ = (kg m s⁻²) A⁻¹ m⁻¹ = kg s⁻² A⁻¹. kg m s⁻² A⁻¹ forgets to divide by the metre, and kg m² s⁻² A⁻¹ multiplies by it instead.
+
+@mc
+Two long parallel wires carry currents. Which statement about the forces between them is correct?
+A. Currents in the same direction repel; the larger current feels the larger force.
+B. Currents in the same direction attract; the larger current feels the larger force.
+C. Currents in opposite directions attract; the forces on the two wires are equal in size.
+D. Currents in the same direction attract; the forces on the two wires are equal in size.
+= D | Parallel currents (same direction) attract and antiparallel currents repel. The forces on the two wires are a Newton's third law pair, so they have equal magnitudes, $\mu_0\dfrac{I_1I_2}{2\pi r}$ per unit length, whatever the sizes of the individual currents.
+
+@mc
+Two long parallel wires 0.040 m apart carry currents of 8.0 A and 5.0 A. What is the force per unit length between them?
+A. $1.0 \times 10^{-4}$ N m⁻¹
+B. $2.0 \times 10^{-4}$ N m⁻¹
+C. $1.3 \times 10^{-3}$ N m⁻¹
+D. $5.0 \times 10^{-3}$ N m⁻¹
+= B | $\dfrac{F}{L} = \dfrac{4\pi\times10^{-7}\times8.0\times5.0}{2\pi\times0.040} = 2.0\times10^{-4}$ N m⁻¹. $1.0\times10^{-4}$ uses $4\pi$ in the denominator, $1.3\times10^{-3}$ omits the $2\pi$, and $5.0\times10^{-3}$ divides by $r^2$.
+
+@mc
+Wire X carries a current $2I$ and the parallel wire Y carries a current $I$. The magnitude of the magnetic force per unit length on Y is $f$. What is the magnitude of the force per unit length on X?
+A. $\dfrac{f}{2}$
+B. $f$
+C. $2f$
+D. $4f$
+= B | The forces form a Newton's third law pair, and $\dfrac{F}{L} = \mu_0\dfrac{I_1I_2}{2\pi r}$ contains the product of both currents symmetrically. X has a larger current but sits in the weaker field of Y, and the two effects exactly balance.
+
+@mc
+A horizontal copper rod with a mass per unit length of 0.020 kg m⁻¹ lies perpendicular to a horizontal uniform magnetic field of 0.50 T. What current in the rod makes the magnetic force equal to its weight?
+A. 0.040 A
+B. 0.39 A
+C. 2.5 A
+D. 25 A
+= B | $BIL = mg$ gives $I = \dfrac{(m/L)g}{B} = \dfrac{0.020\times9.81}{0.50} = 0.39$ A. 0.040 A omits $g$ (uses mass instead of weight), 25 A inverts $\dfrac{m/L}{B}$, and 2.5 A inverts the full expression.
+
+@sa 3
+Describe the magnetic field pattern around a long straight current-carrying wire, and explain how the direction of the field can be determined.
+= Award [1] for: concentric circles centred on the wire, in planes perpendicular to the wire. Award [1] for: the circles get further apart with distance from the wire (the field is weaker further away). Award [1] for: right-hand grip rule: with the thumb along the conventional current, the curled fingers give the direction of the field lines.
+
+@sa 3
+Describe the magnetic field inside and outside a long current-carrying solenoid, and state the effect on the field inside of doubling the current.
+= Award [1] for: inside: uniform, with straight parallel equally spaced lines along the axis. Award [1] for: outside: similar to a bar magnet, with lines emerging from one end (north) and returning to the other (south); weak along the sides. Award [1] for: doubling the current doubles the field strength inside (the pattern is unchanged).
+
+@sa 2
+A wire of length 0.50 m carries a current of 4.0 A in a uniform field of 0.060 T. The force on the wire is 0.060 N. Determine the angle between the wire and the field.
+= Award [1] for: $\sin\theta = \dfrac{F}{BIL} = \dfrac{0.060}{0.060\times4.0\times0.50} = 0.50$. Award [1] for: $\theta = 30^\circ$ (accept $150^\circ$).
+
+@sa 3
+Explain, in terms of magnetic fields, why two long parallel wires carrying currents in the same direction attract each other.
+= Award [1] for: each wire is in the magnetic field of the other; the field of wire 1 at wire 2 is perpendicular to wire 2 (circles around wire 1). Award [1] for: a current-carrying conductor in a perpendicular magnetic field experiences a force $BIL$, perpendicular to both the field and the current. Award [1] for: applying the grip rule and the force rule (or $\vec F = I\vec L\times\vec B$) shows that this force on wire 2 points towards wire 1, and by symmetry (or Newton's third law) the force on wire 1 points towards wire 2.
+
+@sa 2
+Two long parallel overhead cables 0.50 m apart carry currents of 1500 A in opposite directions during a fault. Calculate the force per unit length between them and state whether they attract or repel.
+= Award [1] for: $\dfrac{F}{L} = \dfrac{4\pi\times10^{-7}\times1500\times1500}{2\pi\times0.50} = 0.90$ N m⁻¹. Award [1] for: they repel (opposite currents).
+
+@sa 3
+A rectangular coil of wire carrying a current lies in a uniform magnetic field, with two of its sides perpendicular to the field and the other two sides parallel to it. Explain why the coil experiences a turning effect but no resultant force.
+= Award [1] for: the two sides parallel to the field experience no force ($\sin\theta = 0$). Award [1] for: the two sides perpendicular to the field carry current in opposite directions, so they experience equal and opposite forces $BIL$. Award [1] for: these forces act along different lines, so they form a couple: the resultant force is zero but there is a turning effect (the principle of an electric motor).
+
+@sa 2
+Define the tesla.
+= Award [1] for: the magnetic field strength (flux density) in which a conductor of length 1 m, carrying a current of 1 A perpendicular to the field, experiences a force of 1 N. Award [1] for the equivalent relation $1\ \text{T} = 1\ \text{N A}^{-1}\ \text{m}^{-1}$ (from $B = \dfrac{F}{IL}$ with $\theta = 90^\circ$). Award [1 max] for a bare unit equation with no description.
+
+@sa 2
+A vertical wire carries a current upwards. A uniform horizontal magnetic field points due north. Determine the direction of the magnetic force on the wire.
+= Award [1] for: correct use of a rule, e.g. $\vec F = I\vec L\times\vec B$ with up $\times$ north, or the left-hand rule with the field north and current up. Award [1] for: the force is due west (horizontal).
+
+@st 8 A current balance
+A U-shaped wire frame is fixed to the pan of a top-pan balance so that a horizontal section of the wire, 0.050 m long, lies between the poles of a magnet perpendicular to a uniform horizontal field $B$. The balance is zeroed with no current. The increase in the balance reading $\Delta m$ is recorded for different currents $I$.
+| $I$ / A | $\Delta m$ / g |
+|---|---|
+| 0.50 | 0.15 |
+| 1.00 | 0.31 |
+| 1.50 | 0.46 |
+| 2.00 | 0.61 |
+| 2.50 | 0.77 |
+(a) Explain why the balance reading changes when there is a current in the wire. [2]
+(b) The gradient of the graph of $\Delta m$ against $I$ is 0.306 g A⁻¹. Determine $B$. [3]
+(c) Explain why the graph is expected to pass through the origin. [1]
+(d) The current is reversed. State and explain the effect on the balance reading. [2]
+= (a) Award [1] for: the horizontal section of wire is perpendicular to the field, so it experiences a vertical magnetic force $F = BIL$. Award [1] for: the frame is fixed to the pan, so this force (here directed downwards) adds to the force on the pan; the reading increases by $\dfrac{BIL}{g}$.
+(b) Award [1] for: $\Delta m\,g = BIL$, so the gradient $= \dfrac{BL}{g}$. Award [1] for: $B = \dfrac{0.306\times10^{-3}\times9.81}{0.050}$. Award [1] for: $B = 0.060$ T. Do not award the final mark if grams are not converted to kilograms.
+(c) Award [1] for: $F = BIL$ is proportional to $I$, so zero current gives zero force (and the balance was zeroed).
+(d) Award [1] for: the reading decreases (becomes negative) by the same amount for each current. Award [1] for: the force reverses direction because it depends on the direction of the current.
+
+@st 8 Parallel conductors in a laboratory rig
+Two long straight parallel wires A and B are 6.0 cm apart. Wire A carries 12 A and wire B carries 4.0 A in the opposite direction.
+(a) Calculate the force per unit length on wire B. [2]
+(b) State whether the wires attract or repel. [1]
+(c) Calculate the force on a 2.5 m length of wire B. [1]
+(d) Compare the force on 2.5 m of wire A with your answer to (c), and explain. [2]
+(e) The separation of the wires is halved and both currents are doubled. Determine the factor by which the force per unit length changes. [2]
+= (a) Award [1] for: $\dfrac{F}{L} = \dfrac{4\pi\times10^{-7}\times12\times4.0}{2\pi\times0.060}$. Award [1] for: $1.6\times10^{-4}$ N m⁻¹.
+(b) Award [1] for: repel (opposite currents).
+(c) Award [1] for: $F = 1.6\times10^{-4}\times2.5 = 4.0\times10^{-4}$ N. ECF.
+(d) Award [1] for: equal magnitude ($4.0\times10^{-4}$ N), opposite direction. Award [1] for: Newton's third law pair / the formula is symmetric in $I_1$ and $I_2$.
+(e) Award [1] for: $\dfrac{F}{L} \propto \dfrac{I_1I_2}{r}$, so the factor is $\dfrac{2\times2}{0.5}$. Award [1] for: 8 times larger.
+
+@st 7 A rod on horizontal rails
+A copper rod of mass 0.030 kg rests across two parallel horizontal metal rails 0.12 m apart. A uniform vertical magnetic field of 0.25 T acts over the rails. A current of 6.0 A flows along the rod between the rails.
+(a) Calculate the magnetic force on the rod. [2]
+(b) Calculate the initial acceleration of the rod, ignoring friction. [1]
+(c) Describe the direction of this force relative to the rod, the rails and the field. [1]
+(d) The rails are now tilted so that they slope at an angle $\theta$ to the horizontal, with the field still vertical and the current direction chosen so that the force pushes the rod up the slope. Determine the angle at which the rod stays at rest, ignoring friction. [3]
+= (a) Award [1] for: $F = BIL = 0.25\times6.0\times0.12$. Award [1] for: $F = 0.18$ N.
+(b) Award [1] for: $a = \dfrac{0.18}{0.030} = 6.0$ m s⁻². ECF.
+(c) Award [1] for: horizontal, along the rails (perpendicular to both the rod and the vertical field).
+(d) Award [1] for: the magnetic force is still horizontal, and its component along the slope is $BIL\cos\theta$. Award [1] for: equilibrium along the slope: $BIL\cos\theta = mg\sin\theta$, so $\tan\theta = \dfrac{BIL}{mg} = \dfrac{0.18}{0.030\times9.81}$. Award [1] for: $\theta = 31^\circ$.
+
+@st 8 Inside a solenoid
+A long solenoid carries a steady current. A small plotting compass is moved around it and a short straight wire is placed inside it.
+(a) Describe the magnetic field pattern inside and outside the solenoid. [3]
+(b) State two changes to the solenoid, other than increasing the current, that would increase the field strength inside it. [2]
+(c) The short wire is placed along the axis of the solenoid with a current in it. State and explain the force on the wire. [1]
+(d) The wire is now placed perpendicular to the axis, with a 0.040 m length inside the solenoid, where the field strength is 0.012 T. The current in the wire is 3.0 A. Calculate the force on the wire. [2]
+= (a) Award [1] for: inside, uniform field: parallel, equally spaced lines along the axis. Award [1] for: outside, a pattern like a bar magnet, with lines leaving one end and returning to the other. Award [1] for: field direction given by the right-hand grip rule (fingers along the current in the turns, thumb points to the north end).
+(b) Award [1] each for any two: more turns per unit length (wind the coil more tightly); place an iron core inside; (accept) use more turns in the same length.
+(c) Award [1] for: zero, since the wire is parallel to the field ($\sin\theta = 0$).
+(d) Award [1] for: $F = BIL = 0.012\times3.0\times0.040$. Award [1] for: $F = 1.4\times10^{-3}$ N.
+
+@st 7 Three parallel wires
+Three long parallel wires P, Q and R lie in the same plane, with Q midway between P and R. The distance between neighbouring wires is 0.10 m. Each wire carries a current of 10 A in the same direction.
+(a) Explain why the resultant magnetic force on wire Q is zero. [2]
+(b) Calculate the resultant force per unit length on wire P and state its direction. [3]
+(c) The current in R is reversed. Determine the resultant force per unit length on wire Q. [2]
+= (a) Award [1] for: Q is attracted towards P and towards R (all currents in the same direction). Award [1] for: the forces are equal in magnitude (equal currents, equal distances) and opposite in direction, so they cancel.
+(b) Award [1] for: force per unit length from Q: $\dfrac{4\pi\times10^{-7}\times10\times10}{2\pi\times0.10} = 2.0\times10^{-4}$ N m⁻¹; from R: $\dfrac{4\pi\times10^{-7}\times100}{2\pi\times0.20} = 1.0\times10^{-4}$ N m⁻¹. Award [1] for: both attractive and in the same direction, so the total is $3.0\times10^{-4}$ N m⁻¹. Award [1] for: directed towards Q (and R).
+(c) Award [1] for: P now attracts Q towards P and R repels Q, also towards P, each $2.0\times10^{-4}$ N m⁻¹. Award [1] for: resultant $4.0\times10^{-4}$ N m⁻¹ towards P.

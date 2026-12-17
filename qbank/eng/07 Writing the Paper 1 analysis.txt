@@ -1,0 +1,388 @@
+title: Writing the Paper 1 analysis
+subject: IB English A: Language and Literature HL · Paper 1 technique and assessment criteria
+note: HL Paper 1: two unseen non-literary texts, one analysis of each, 2 hours 15 minutes. Each analysis is marked out of 20: A understanding and interpretation (5), B analysis and evaluation (5), C focus and organisation (5), D language (5).
+intro: Introduction: a short hook linked to the guiding question, the text's title, type, source, audience and purpose, then a clear thesis built on rich ideas.
+intro: Body paragraph: topic sentence (guiding-question wording + rich idea) → embedded references → named authorial choices → effect on the reader → implications → evaluation → link.
+intro: The "magic sentence": Writer + verb + technique + purpose + idea, e.g. "Adair juxtaposes the shop's polite notice with the scale of the loss to expose how easily communities accept decline."
+intro: Conclusion: restate the thesis in fresh words, synthesise and end on the wider implication. No new evidence.
+
+@mc
+What is the format of Paper 1 at HL in English A: Language and Literature?
+A. Two unseen non-literary texts, with a separate guided analysis of each, in 2 hours 15 minutes
+B. One unseen literary text, 1 hour 15 minutes
+C. A comparative essay on two literary works, 1 hour 45 minutes
+D. A 15-minute individual oral
+= A | HL candidates analyse both texts, writing two separate analyses (not a comparison). SL candidates choose one of two texts and have 1 hour 15 minutes.
+
+@mc
+How many marks is each Paper 1 analysis worth, and how are they divided?
+A. 30 marks: A 10, B 10, C 5, D 5
+B. 20 marks: four criteria worth 5 marks each
+C. 40 marks: four criteria worth 10 marks each
+D. 25 marks: A 10, B 5, C 5, D 5
+= B | Each Paper 1 analysis is marked out of 20 using criteria A-D at 5 marks each. Paper 2 is out of 30 (A 10, B 10, C 5, D 5) and the IO out of 40.
+
+@mc
+Paper 1 Criterion A (understanding and interpretation) mainly rewards
+A. the number of literary terms used.
+B. a convincing, insightful interpretation of the text, including its implications, supported by well-chosen references.
+C. accurate spelling only.
+D. a summary of the whole text.
+= B | Criterion A asks how well you understand the text and draw conclusions, including subtleties and what lies beneath the surface, with references to support them.
+
+@mc
+Paper 1 Criterion B (analysis and evaluation) mainly rewards
+A. analysing and evaluating how the writer's choices of language, technique, style and structure shape meaning.
+B. retelling the content of the text in order.
+C. biographical facts about the writer.
+D. the length of the response.
+= A | Criterion B is about the "how": naming choices, explaining their effects and judging their effectiveness for the text's purpose and audience.
+
+@mc
+Paper 1 Criterion C (focus and organisation) mainly rewards
+A. a coherent, focused structure with a clear line of argument and well-integrated references.
+B. using as many quotations as possible.
+C. using first-person pronouns.
+D. writing in bullet points.
+= A | Criterion C looks for a controlled argument: focused topic sentences, logical progression, smooth transitions and evidence integrated into the writing.
+
+@mc
+Which thesis statement is strongest for the guiding question "How does the writer use humour to criticise online shopping?"
+A. "Through ironic understatement and comic exaggeration, the writer exposes online shopping as a convenience that quietly erodes community, inviting readers to laugh at, and then reconsider, their own habits."
+B. "This text is about online shopping and it is funny."
+C. "The writer uses many techniques such as hyperbole, irony and repetition."
+D. "In this essay I will talk about humour."
+= A | It answers the guiding question, names methods briefly, states rich ideas (convenience eroding community) and sets up an arguable interpretation. Lists of techniques or announcements of intent are weak.
+
+@mc
+Which topic sentence is strongest for a paragraph about the opening of an opinion column?
+A. "In paragraph one there is a rhetorical question."
+B. "The writer opens by framing the closure as a loss the town has been trained to minimise, using ironic repetition to mock the polite language that disguises it."
+C. "The first paragraph is very interesting and effective."
+D. "Rhetorical questions are often used in persuasive writing."
+= B | A strong topic sentence locates the paragraph in the text, states a rich idea linked to the guiding question and signals the method to be analysed.
+
+@mc
+Which sentence integrates a quotation most effectively?
+A. "By insisting that 'a bookshop is not a warehouse with a till', the writer rejects a purely commercial definition of the shop."
+B. "The writer says this. 'A bookshop is not a warehouse with a till.' This is a metaphor."
+C. "Quote: 'a bookshop is not a warehouse with a till'."
+D. "'A bookshop is not a warehouse with a till' (paragraph 3)."
+= A | The quotation is short, embedded grammatically in the writer's own sentence and immediately interpreted. "Dropped" quotations interrupt the argument.
+
+@mc
+Which sentence is an example of "feature spotting" rather than analysis?
+A. "The writer uses alliteration in 'bold, bright' and a simile in paragraph two."
+B. "The plosive alliteration of 'bold, bright' gives the slogan a confident, punchy rhythm that suits a brand selling durability."
+C. "The simile 'like a pressed flower' turns a receipt into a treasured memento, revealing how formative the encounter was."
+D. "By delaying the main clause, the writer builds suspense around the volunteers' arrival."
+= A | Naming techniques without explaining their effect or purpose earns little under Criterion B. The other options link the choice to its effect.
+
+@mc
+Which sentence best discusses an implication?
+A. "The writer uses a statistic."
+B. "The council report is mentioned."
+C. "This paragraph is about the council."
+D. "Although not explicitly stated, the reader can infer that the council values efficiency over the people who depend on the service."
+= D | Implications go beneath the surface: what the text suggests without saying it. Phrases such as "the reader can infer" signal interpretive insight (Criterion A).
+
+@mc
+Which sentence evaluates an authorial choice rather than simply analysing it?
+A. "The writer uses an anecdote."
+B. "The anecdote is about the writer's childhood."
+C. "The anecdote is particularly effective for a local readership because it turns an abstract economic trend into a shared memory, although it risks seeming nostalgic to younger readers."
+D. "Anecdotes are personal stories."
+= C | Evaluation judges how well a choice works for this audience and purpose, and a balanced evaluation can note limitations.
+
+@mc
+Which sentence follows the "magic sentence" pattern (writer + verb + technique + purpose + idea)?
+A. "There is imagery in the text."
+B. "Okoro employs present-tense narration to immerse readers in the night journey, suggesting that the route's value can only be understood from the inside."
+C. "The text is effective."
+D. "I think the imagery is good."
+= B | The sentence names the writer, a precise verb ("employs"), a technique (present-tense narration), a purpose (immerse readers) and an idea (the route's value must be experienced).
+
+@mc
+Which opening hook is most appropriate for an analysis of a campaign poster about workplace mental health?
+A. "Since the dawn of time, humans have had feelings."
+B. "In workplaces built around deadlines and dashboards, it is no secret that the people behind the screens are easily overlooked."
+C. "This is a poster. I will analyse it."
+D. "Mental health is a big topic that everyone knows about."
+= B | A good hook is short, thoughtful and linked to the text's central idea, without clichés ("Since the dawn of time") or announcements.
+
+@mc
+What is the main risk of organising a Paper 1 response chronologically, following the text from beginning to end?
+A. It is not allowed in the exam.
+B. It can slide into summary unless each paragraph is anchored to a rich idea and analysis rather than to the order of events.
+C. It always produces the highest marks.
+D. It prevents the use of quotations.
+= B | A chronological (linear) structure can work well, especially for texts that shift in tone, but each section must still be driven by an argument, not by retelling.
+
+@mc
+In the HL Paper 1 (2 hours 15 minutes, two texts), which approach to timing is most sensible?
+A. Divide the time roughly equally, with about 15-20 minutes per text for reading, annotating and planning before writing.
+B. Spend 2 hours on the first text and 15 minutes on the second.
+C. Start writing immediately without reading the texts.
+D. Read both texts for an hour before writing anything.
+= A | Both analyses carry equal marks. Planning time improves focus and organisation, and running out of time on the second text is costly.
+
+@mc
+Why is quoting long passages from the text usually a weakness?
+A. Examiners cannot read long quotations.
+B. It makes the response too formal.
+C. Long quotations are not allowed.
+D. It wastes time and shows less precise selection; short, well-chosen quotations show sharper analysis.
+= D | Precise, embedded references show that you know exactly which words create the effect. Long quotations often replace analysis instead of supporting it.
+
+@mc
+Which sentence analyses rather than summarises?
+A. "Then the writer talks about her grandfather."
+B. "The text describes a drought and a farmer's family."
+C. "By opening with her grandfather's 'cracked' hands, the speaker grounds her argument in inherited, physical knowledge of the land, quietly foreshadowing the drought."
+D. "The speech is given at a conference."
+= C | Summary tells what happens; analysis explains how and why choices create meaning. The verbs "grounds" and "foreshadowing" signal analysis.
+
+@mc
+How should a Paper 1 candidate approach the guiding question?
+A. Ignore it completely, because it is irrelevant.
+B. Copy it out as the first line of the response.
+C. Treat it as a way into the text that can focus the analysis; most strong responses use its key words in the thesis and topic sentences while still offering a personal interpretation.
+D. Answer it in one sentence and then write about something else.
+= C | The guiding question gives a focus (often on a formal or technical feature). Using its wording builds Criterion C focus, but the analysis should go beyond the question's surface.
+
+@mc
+Which tense is conventionally used when analysing what a text does?
+A. Past tense: "The writer used irony."
+B. Conditional: "The writer would use irony."
+C. Future tense: "The writer will use irony."
+D. Present tense: "The writer uses irony."
+= D | Texts are treated as always present (the "literary present"). Consistent present tense also improves clarity for Criterion D.
+
+@mc
+How should a candidate refer to the writer of a text in Paper 1?
+A. By first name only ("Ruth uses...")
+B. By surname or as "the writer" or "the speaker" ("Adair uses...")
+C. As "the author guy"
+D. As "they" only, never naming the writer
+= B | Surname or a role ("the writer", "the speaker", "the designer") keeps an academic register. First names sound overly familiar.
+
+@mc
+Which conclusion sentence is strongest?
+A. "In conclusion, the text uses many techniques."
+B. "To sum up, I enjoyed this text."
+C. "Ultimately, the column's quiet fury lies less in the closing of one shop than in what its closure reveals: a town that has exchanged its meeting places for convenience, almost without noticing."
+D. "Also, there is a metaphor in paragraph three that I forgot to mention."
+= C | A strong conclusion synthesises and lifts the argument to its wider implication. It does not introduce new evidence or restate the techniques mechanically.
+
+@mc
+Which transition between body paragraphs is most effective?
+A. "Next, I will talk about paragraph four."
+B. "Furthermore, there is another technique."
+C. "Also."
+D. "If the opening exposes the town's complacency, the closing paragraphs try to shake readers out of it."
+= D | Idea-based transitions show how the argument develops; they link the rich idea of one paragraph to the next rather than simply adding.
+
+@mc
+A candidate identifies a text as a "news report" when it is clearly an opinion column. What is the most serious consequence?
+A. There is no consequence.
+B. The response will be marked as SL.
+C. The handwriting mark will be reduced.
+D. The misunderstanding of purpose may distort the analysis, for example by treating deliberate bias as a failure of objectivity, which affects Criteria A and B.
+= D | Text type and purpose frame every judgement about effect. Misreading them leads to misinterpretation.
+
+@mc
+Which verb most precisely analyses a writer's choice?
+A. "shows"
+B. "says"
+C. "undermines"
+D. "has"
+= C | Precise analytical verbs (undermines, evokes, foregrounds, subverts, reinforces) describe exactly what a choice does. "Shows" and "says" are vague when overused.
+
+@mc
+A candidate writes: "The writer probably wrote this because her own bookshop closed when she was young." Why is this weak?
+A. It is too short.
+B. It names the writer.
+C. It uses the present tense.
+D. It speculates about biography beyond the text instead of analysing the evidence on the page.
+= D | Paper 1 analysis should be grounded in the text. Unsupported biographical guesses do not earn credit and can distract from analysis.
+
+@mc
+For an advertisement, which sentence best analyses the interplay between image and text?
+A. "The image is of a mountain. The text says 'Go further'."
+B. "The words are in white."
+C. "The climber's tiny figure against the vast summit gives the slogan 'Go further' a literal and aspirational dimension, implying the brand enables ordinary people to achieve the extraordinary."
+D. "There is a picture and some writing."
+= C | Interplay means explaining how the visual and verbal elements combine to create a meaning neither has alone.
+
+@mc
+Which phrase introduces a balanced evaluation?
+A. "While the statistics lend the leaflet credibility, their small font and lack of a source date may limit their persuasive force for a sceptical reader."
+B. "This is the best technique ever used."
+C. "The statistics are bad."
+D. "Statistics are numbers."
+= A | Balanced evaluation weighs strengths against limitations for a specific audience. This kind of nuance is rewarded at the top of Criterion B.
+
+@mc
+Why should candidates generally avoid first-person phrases such as "I think" in Paper 1?
+A. They are grammatically incorrect.
+B. They weaken the academic register; the interpretation should be presented through confident claims supported by evidence.
+C. Examiners subtract marks for every "I".
+D. They are only allowed in conclusions.
+= B | An impersonal, confident register ("The writer suggests...", "Readers can infer...") sounds more authoritative. Personal response is shown through the quality of interpretation, not pronouns.
+
+@mc
+Which sentence best addresses the author-audience relationship?
+A. "The text has an audience."
+B. "The writer wrote the text for readers."
+C. "The audience is people."
+D. "By addressing readers as fellow commuters ('you know the feeling'), the writer creates complicity, positioning them to share her frustration before she proposes a solution."
+= D | Explaining how readers are positioned (as allies, targets, consumers or witnesses) is a powerful way to analyse effect and purpose.
+
+@mc
+Which of these is the best example of a "rich idea" to build a body paragraph around?
+A. "Metaphors"
+B. "Paragraph two"
+C. "The tension between tourism as economic lifeline and as a form of dependence"
+D. "Short sentences"
+= C | A rich idea is a meaningful claim about the text's concerns. Techniques then become evidence for it. Paragraphs built on techniques alone tend to become lists.
+
+@sa 2
+Rewrite this weak topic sentence so that it states a rich idea and links to the guiding question ("How does the writer convey the impact of the drought?"): "In paragraph four the writer uses statistics."
+= Award [2] for a topic sentence with a rich idea, guiding-question wording and a signalled method, e.g. "The writer conveys the drought's impact as both economic and personal, setting stark statistics such as 'ninety-four days' against her father's humiliating queue for a permit." Award [1] if it improves focus but lacks a clear rich idea.
+
+@sa 2
+Improve this thesis: "The writer uses lots of techniques to persuade the reader to recycle."
+= Award [2] for a thesis that is specific about purpose and rich ideas and only briefly mentions methods, e.g. "By turning household waste into a visible, personal cost and offering simple, upbeat solutions, the leaflet reframes recycling as an easy act of self-interest that also serves the wider community." Award [1] for a partial improvement.
+
+@sa 2
+Turn this feature-spotting sentence into analysis: "There is a metaphor in the headline 'The fridge that eats your money'."
+= Award [2] for naming the technique precisely and explaining effect and purpose, e.g. "The headline personifies the fridge as a greedy consumer, turning food waste into a theft from the reader's wallet, which makes an environmental issue feel like a personal financial loss." Award [1] for explaining the effect without purpose.
+
+@sa 2
+Write a sentence that discusses an implication of this quotation from a hotel website: "a beach no one else has walked on".
+= Award [2] for a clear implication beyond the surface, e.g. "Although not explicitly stated, the phrase implies that the island's inhabitants do not count as 'anyone', erasing local people from their own landscape to sell the fantasy of discovery." Award [1] for a weaker inference.
+
+@sa 2
+Write an evaluative sentence about the use of a celebrity endorsement in an advertisement for running shoes.
+= Award [2] for a judgement of effectiveness for an audience with a reason, ideally balanced, e.g. "The champion's endorsement lends the shoes instant credibility among aspiring athletes, although casual joggers may find an elite athlete harder to identify with than an ordinary runner." Award [1] for a judgement without reason.
+
+@sa 3
+Identify three weaknesses in this paragraph from a student's Paper 1 response: "In the text there is a lot of persuasive language. The writer uses a rhetorical question, 'How long could you survive without clean water?' This makes the reader think. There is also a statistic. I think this is very effective."
+= Any three, [1] each:
+- No topic sentence stating a rich idea or linking to a guiding question.
+- Vague effect ("makes the reader think") with no specific explanation.
+- The statistic is mentioned without quotation or analysis.
+- First person ("I think") and a vague evaluation ("very effective") with no reason.
+- The quotation is dropped in rather than embedded.
+- No discussion of implications or the author-audience relationship.
+
+@sa 2
+Explain how a candidate can avoid summary when following a text chronologically.
+= Begin each paragraph with an analytical topic sentence that states a rich idea about that section, not what happens in it [1]. Select only the references that prove that idea and explain how each choice works, using analytical verbs rather than narrative verbs such as "then" and "next" [1].
+
+@sa 3
+Write an introduction (three sentences) for an analysis of this text: an open letter by a sixteen-year-old to the CEO of a social media company about addictive design, published on a youth news website. The guiding question is "How does the writer use a personal voice to make her argument persuasive?"
+= Award [1] each for:
+- A brief, relevant hook, e.g. "When an algorithm knows a teenager better than her parents do, the question of who is responsible becomes urgent."
+- Text type, writer, source, audience and purpose, e.g. "In this open letter, published on a youth news website, sixteen-year-old Isla M. addresses the CEO of Glimmer and, through him, a public of parents and young users."
+- A clear thesis responding to the guiding question, e.g. "Through candid confession, controlled irony and practical demands, she turns her personal experience into a persuasive case that the company's design choices, not just individual weakness, must change."
+
+@sa 2
+Explain how a "rich idea" paragraph differs from a "technique" paragraph, and why the former usually scores higher.
+= A technique paragraph is organised around one device (for example "Imagery"), whereas a rich-idea paragraph is organised around an interpretation of the text's meaning, with several techniques as evidence [1]. Rich-idea paragraphs keep the focus on meaning and purpose (Criteria A and C) and produce analysis rather than lists, so they usually score higher [1].
+
+@sa 2
+Rewrite this sentence so the quotation is embedded smoothly: "The writer says something about the bus. 'The bus is a lit room moving through the dark.' This is a metaphor."
+= Award [2] for grammatical embedding plus interpretation, e.g. "Describing the bus as 'a lit room moving through the dark', the writer presents it as a moving refuge in an indifferent city." Award [1] if the quotation is embedded but not interpreted.
+
+@sa 2
+Write a "magic sentence" (writer + verb + technique + purpose + idea) about this line from a speech: "We are not the problem. We are the people who will fix it."
+= Award [2] for a sentence containing all five elements, e.g. "Ferreira deploys antithesis in her closing lines to reverse the stereotype of farmers as wasteful, presenting them instead as indispensable agents of change." Award [1] if one element is missing.
+
+@sa 2
+Rewrite this sentence in an appropriate academic register: "The ad is kinda trying to make people feel bad so they buy stuff."
+= Award [2] for a precise, formal rewrite, e.g. "The advertisement seeks to provoke guilt in its audience, encouraging consumption as a means of relieving it." Award [1] for improved register that still contains vague wording.
+
+@sa 2
+Explain what is meant by a "subtlety" or "nuance" in a Paper 1 text, with an example.
+= A subtlety is a less obvious layer of meaning, such as an ambiguity, a tension or a shift that a surface reading misses [1]. Valid example, e.g. a resort website that praises "untouched" nature while advertising Wi-Fi and butlers, revealing that its "paradise" depends on the modern comforts it claims to escape [1].
+
+@sa 2
+Write two idea-based transitions that could link a paragraph on a text's humorous opening to a paragraph on its serious ending.
+= Award [1] for each valid transition that links ideas, e.g. "Yet the comedy is a carefully laid foundation: once readers trust the blogger's voice, she turns to a sincere reflection on belonging." / "If the early jokes invite laughter at the narrator's mishaps, the final image asks readers to take her loneliness seriously."
+
+@sa 2
+Explain why analysing how a text positions its reader can strengthen a Paper 1 response.
+= It shows understanding of the author-audience relationship, which is central to how non-literary texts achieve their purpose [1]. It turns description into analysis of effect, for example explaining that inclusive "we" makes readers complicit or allied, which is valued under Criterion B [1].
+
+@sa 3
+A guiding question asks: "How does the text use visual elements to create a sense of urgency?" Plan three body paragraphs, each with a rich idea (use an invented poster about wildfire risk as your text).
+= Award [1] per paragraph with a rich idea and visual evidence, e.g.:
+- Danger made immediate: a red-orange colour palette and a close-up of flames near a child's swing suggest that the threat is close to home.
+- Time running out: a clock graphic or countdown and bold typography ("72 HOURS") press the viewer to act.
+- Action is possible: the call-to-action panel uses calm blue and clear icons, shifting from alarm to agency.
+
+@sa 2
+Explain how a candidate should approach a text whose purpose seems ambiguous (for example, a blog post that is both humorous and critical).
+= Acknowledge the multiple purposes explicitly in the thesis rather than choosing one artificially [1]. Analyse how the purposes interact, for example how humour makes the criticism more palatable, which shows sophisticated understanding (Criterion A) [1].
+
+@sa 2
+Explain the difference between "effect" and "purpose" when analysing an authorial choice.
+= Effect is what the choice does to the reader (for example creating tension, sympathy or amusement) [1]. Purpose is why the writer wants that effect, linked to the text's overall aim (for example to persuade readers to donate or to criticise a policy); strong analysis connects the two [1].
+
+@sa 2
+List two practical strategies for annotating a text during the planning time.
+= Any two, [1] each: write rich ideas or big themes in one margin and pin features to references in the other; highlight or underline short quotations rather than whole sentences; mark shifts in tone or structure with arrows; note the audience, purpose and text type at the top; group annotations into three or four rich ideas that become paragraphs.
+
+@sa 2
+Explain why ending a body paragraph with a link to the thesis helps Criterion C.
+= It shows how the paragraph's point advances the overall argument, which keeps the response focused [1]. It creates coherence between paragraphs and stops the response from becoming a series of separate observations [1].
+
+@st 8 Assessing a sample paragraph
+Read this paragraph from a student's analysis of a charity advertisement (guiding question: "How does the advertisement use image and text to persuade the viewer to volunteer?").
+"The advertisement tries to make the viewer feel sad. There is an old man sitting at a table and there is an empty chair. The empty chair is a symbol. The text says 'Be the other chair.' This is an imperative. Also, there is a statistic which says '1 in 4'. This is logos. Overall, the advertisement is effective."
+(a) Identify two strengths of the paragraph. [2]
+(b) Identify three weaknesses. [3]
+(c) Rewrite the opening two sentences to improve focus and analysis. [3]
+= (a) Any two, [1] each: it identifies relevant features (symbol, imperative, statistic); it uses accurate terminology (imperative, logos); it refers to both image and text; the quotations are accurate.
+(b) Any three, [1] each: no clear rich idea or guiding-question focus in the topic sentence; features are labelled without explaining effects ("This is a symbol"); no discussion of the interplay between image and text; vague evaluation ("effective") with no reason; list-like sentences with "Also" and weak transitions; no implications or audience positioning.
+(c) Award up to [3] for a rewrite with a rich idea and guiding-question wording [1], embedded visual evidence [1] and analysis of effect or interplay [1], e.g. "The advertisement persuades viewers to volunteer by making loneliness visible as an absence: the empty, neatly pushed-in chair opposite the elderly man becomes a symbol of the companion he has lost, which the imperative 'Be the other chair' then invites the viewer to replace."
+
+@st 8 Planning a response
+Read the short text below, a leaflet inserted into a library book.
+"Overdue? So is your imagination. Libraries lend more than books: they lend quiet, warmth, Wi-Fi, a desk for homework and a person who knows where everything is. All free. All yours. But only if you use them. Visit this month and bring a friend who has never had a library card. We will have one ready."
+Guiding question: How does the leaflet attempt to change readers' view of libraries?
+(a) Identify the audience and purpose. [2]
+(b) Write a thesis statement. [2]
+(c) Outline two body paragraphs with a rich idea and two references each. [4]
+= (a) Audience: current library borrowers who found the leaflet in a book, possibly lapsed users, who are encouraged to bring non-users [1]. Purpose: to broaden the image of libraries from book stores to community spaces, and to increase membership and visits [1].
+(b) Award [2] for a clear thesis, e.g. "Through playful wordplay and an expanding list of what libraries 'lend', the leaflet redefines the library as a free, welcoming community resource and turns readers into its recruiters." Award [1] for a partial thesis.
+(c) Award up to [2] per paragraph (rich idea [1], two relevant references [1]), e.g.:
+- Redefining the library: the pun "Overdue? So is your imagination", and the list "quiet, warmth, Wi-Fi, a desk... a person".
+- Inclusivity and ownership: "All free. All yours." (anaphora, minor sentences); "bring a friend who has never had a library card"; "We will have one ready".
+
+@st 8 Comparing thesis statements
+A guiding question asks: "How does the writer present the experience of migration in this memoir extract?" Two students write these theses.
+Thesis X: "The writer uses imagery, contrast and a flashback to show migration."
+Thesis Y: "Through the comic image of a mother learning English from cereal boxes and the narrator's later, guilty recognition of what she lost, the extract presents migration as an experience of hidden courage and quiet loss, one that a child can only understand in hindsight."
+(a) Explain two reasons why Thesis Y is stronger. [4]
+(b) Suggest how Thesis Y could shape the structure of the essay. [2]
+(c) Identify one possible risk in Thesis Y and how to manage it. [2]
+= (a) Any two, [2] each ([1] for the reason, [1] for its explanation):
+- Thesis Y makes an arguable interpretation (migration as hidden courage and loss), not a list of techniques.
+- It answers the guiding question's "how" through specific textual moments rather than generic labels.
+- It signals a development (the comic → the guilty → recognition in hindsight), which gives the essay direction.
+- Thesis X is vague ("show migration") and gives no rich ideas.
+(b) The thesis suggests a three-part, broadly chronological structure: (1) the mother's comic and courageous learning; (2) the narrator's shame and the hidden loss of her career; (3) recognition in hindsight and the ending [1]. Each part has a rich idea, so paragraphs analyse rather than retell [1].
+(c) Risk: it is long and could become unwieldy, or it could lead to summarising the narrative order [1]. Management: keep topic sentences analytical and focused on the rich ideas, and trim the thesis to its key claims if time is short [1].
+
+@st 8 Introductions and conclusions
+A student analyses a satirical article about a smart fridge (guiding question: "How does the writer use humour to criticise smart technology?").
+Student's introduction: "Technology is everywhere nowadays. This text is a satirical article. It is funny and has a lot of techniques. I will analyse them."
+Student's conclusion: "In conclusion, the text uses humour, hyperbole and irony. Also it uses quotations. It is a good text."
+(a) Identify two weaknesses of the introduction. [2]
+(b) Rewrite the introduction in no more than three sentences. [3]
+(c) Rewrite the conclusion so that it synthesises the argument and ends on a wider implication. [3]
+= (a) Any two, [1] each: a clichéd, generic hook; no title, source or audience; no thesis or rich idea; the announcement "I will analyse"; vague evaluation ("funny", "a lot of techniques").
+(b) Award [1] each for: a focused hook; text-type and context information; a thesis that answers the guiding question. Example: "As household appliances grow 'smarter', it is worth asking whom their intelligence serves. In this article from a satirical news website, a fridge files a formal complaint about its owners' snacking. By reporting this absurd scenario in a deadpan journalistic style, the writer exaggerates the surveillance and data sharing built into smart devices to expose how quietly they erode privacy and autonomy."
+(c) Award up to [3]: restated thesis in fresh words [1]; synthesis of how the humour works [1]; a wider implication [1]. Example: "Ultimately, the article's comedy depends on how believable its absurdity has become. By letting a fridge judge, report and restrict its owners, the writer suggests that the real danger of smart technology is not malfunction but obedience to whoever owns the data, and that readers may already be living in the early chapters of this joke."

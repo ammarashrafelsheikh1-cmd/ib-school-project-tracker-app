@@ -1,0 +1,501 @@
+title: R1.1–R1.2 Enthalpy changes and energy cycles
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Questions marked (HL) go beyond the SL syllabus. Use c(water) = 4.18 J g⁻¹ K⁻¹, assume dilute solutions have the density and specific heat capacity of water. Bond enthalpies (kJ mol⁻¹) are given in each question; use those values.
+intro: Exothermic: energy released to the surroundings, ΔH negative, products lower in enthalpy, temperature of surroundings rises. Endothermic: ΔH positive.
+intro: Calorimetry: $q = mc\Delta T$ (m = mass of the substance being heated, usually water); $\Delta H = -\dfrac{q}{n}$ (in kJ mol⁻¹, with n of the limiting reactant).
+intro: Bond breaking is endothermic and bond making is exothermic: $\Delta H = \sum(\text{bonds broken}) - \sum(\text{bonds formed})$. Average bond enthalpies apply to gaseous species, so results are approximate.
+intro: Hess's law: the enthalpy change for a reaction is independent of the route. Reversing an equation changes the sign of ΔH; multiplying an equation multiplies ΔH.
+intro: Standard conditions: 100 kPa, solutions at 1 mol dm⁻³, usually 298 K; ΔH⦵.
+
+@mc
+Which statement describes an exothermic reaction?
+A. Energy is released to the surroundings and ΔH is negative.
+B. Energy is absorbed from the surroundings and ΔH is positive.
+C. The products have more enthalpy than the reactants.
+D. The temperature of the surroundings falls.
+= A | Exothermic reactions transfer energy to the surroundings, so the products are lower in enthalpy and the surroundings warm up.
+
+@mc
+Which process is endothermic?
+A. Combustion of methane
+B. Freezing of water
+C. Evaporation of ethanol
+D. Neutralization of HCl by NaOH
+= C | Separating molecules in a liquid to form a gas requires energy to overcome intermolecular forces.
+
+@mc
+50.0 cm³ of 1.00 mol dm⁻³ HCl is mixed with 50.0 cm³ of 1.00 mol dm⁻³ NaOH. The temperature rises by 6.8 °C. What is the enthalpy change of neutralization?
+A. −28.4 kJ mol⁻¹
+B. −56.8 kJ mol⁻¹
+C. −2.84 kJ mol⁻¹
+D. −114 kJ mol⁻¹
+= B | q = 100 × 4.18 × 6.8 = 2842 J; n({{H2O}}) = 0.0500 mol; ΔH = −2.842/0.0500 = −56.8 kJ mol⁻¹. Using only 50 g of water gives the −28.4 value.
+
+@mc
+What is the energy needed to heat 200 g of water from 25 °C to 75 °C?
+A. 20.9 kJ
+B. 41.8 kJ
+C. 62.7 kJ
+D. 418 kJ
+= B | q = 200 × 4.18 × 50 = 41 800 J = 41.8 kJ.
+
+@mc
+Which correctly describes bond breaking and bond making?
+A. Both are exothermic.
+B. Both are endothermic.
+C. Bond breaking is endothermic; bond making is exothermic.
+D. Bond breaking is exothermic; bond making is endothermic.
+= C | Energy must be supplied to separate bonded atoms; the same amount is released when the bond forms.
+
+@mc
+Use the bond enthalpies (kJ mol⁻¹) H–H 436, Cl–Cl 242 and H–Cl 431 to calculate ΔH for {{H2(g) + Cl2(g) -> 2HCl(g)}}.
+A. −247 kJ
+B. +247 kJ
+C. −184 kJ
+D. +184 kJ
+= C | Broken: 436 + 242 = 678. Formed: 2 × 431 = 862. ΔH = 678 − 862 = −184 kJ.
+
+@mc
+Given: {{C(s) + O2(g) -> CO2(g)}} ΔH = −394 kJ and {{CO(g) + 1/2O2(g) -> CO2(g)}} ΔH = −283 kJ. What is ΔH for {{C(s) + 1/2O2(g) -> CO(g)}}?
+A. −677 kJ
+B. +677 kJ
+C. +111 kJ
+D. −111 kJ
+= D | Route via {{CO2}}: −394 − (−283) = −111 kJ.
+
+@mc
+Why are enthalpy changes calculated from average bond enthalpies only approximate?
+A. Bond enthalpies are measured at high temperature.
+B. The actual strength of a bond depends on the molecule it is in.
+C. Bond enthalpies do not include double bonds.
+D. They are only accurate for solids.
+= B | Average values come from many compounds. They also assume all species are gaseous.
+
+@mc
+In an energy profile for an exothermic reaction, which is correct?
+A. The products are higher than the reactants.
+B. There is no energy barrier.
+C. The activation energy is the difference between reactants and products.
+D. The reactants are higher than the products, and ΔH is the difference between them.
+= D | For an exothermic reaction the products lie below the reactants. The activation energy is measured from the reactants to the top of the barrier.
+
+@mc
+A student measures the temperature change when ethanol in a spirit burner heats water. The value of ΔH obtained is much less negative than the literature value. What is the most likely reason?
+A. Heat was lost to the surroundings.
+B. The thermometer was too precise.
+C. Too much ethanol was burned.
+D. The water was heated too slowly.
+= A | Energy escapes to the air and apparatus, so the temperature rise is smaller than it should be. Incomplete combustion also contributes.
+
+@mc
+Given: {{N2(g) + 2O2(g) -> 2NO2(g)}} ΔH = +66 kJ and {{N2(g) + 2O2(g) -> N2O4(g)}} ΔH = +9 kJ. What is ΔH for {{2NO2(g) -> N2O4(g)}}?
+A. +75 kJ
+B. +57 kJ
+C. −57 kJ
+D. −75 kJ
+= C | Reverse the first (−66) and add the second (+9): −57 kJ.
+
+@mc
+What is the unit of specific heat capacity?
+A. J g⁻¹ K⁻¹
+B. J K⁻¹
+C. J
+D. J mol⁻¹
+= A | Specific heat capacity is the energy needed to raise the temperature of 1 g of a substance by 1 K.
+
+@mc
+When 4.00 g of ammonium nitrate dissolves in 50.0 g of water, the temperature falls by 5.6 °C. What is the enthalpy change of solution? ($M$ = 80.06 g mol⁻¹)
+A. −23.4 kJ mol⁻¹
+B. +1.17 kJ mol⁻¹
+C. +23.4 kJ mol⁻¹
+D. +4.68 kJ mol⁻¹
+= C | q = 50.0 × 4.18 × 5.6 = 1170 J; n = 0.0500 mol; the temperature fell, so ΔH is positive: +23.4 kJ mol⁻¹.
+
+@mc
+Use the bond enthalpies (kJ mol⁻¹) N≡N 945, H–H 436 and N–H 391 to calculate ΔH for {{N2(g) + 3H2(g) -> 2NH3(g)}}.
+A. −1100 kJ
+B. +93 kJ
+C. −93 kJ
+D. +1100 kJ
+= C | Broken: 945 + 3(436) = 2253. Formed: 6(391) = 2346. ΔH = −93 kJ.
+
+@mc
+Which statement about standard conditions is correct?
+A. Pressure 101.3 kPa and temperature 0 °C
+B. Pressure 100 kPa, with any temperature stated (usually 298 K), and solutions at 1 mol dm⁻³
+C. Temperature 273 K and solutions at 0.1 mol dm⁻³
+D. Pressure 1 kPa and temperature 298 K
+= B | Standard state uses 100 kPa and 1 mol dm⁻³. The temperature should be specified; data are usually given at 298 K.
+
+@mc
+The enthalpy of combustion of graphite is −393.5 kJ mol⁻¹ and of diamond is −395.4 kJ mol⁻¹. What is ΔH for {{C(graphite) -> C(diamond)}}?
+A. +1.9 kJ mol⁻¹
+B. −1.9 kJ mol⁻¹
+C. −788.9 kJ mol⁻¹
+D. +788.9 kJ mol⁻¹
+= A | Burn graphite (−393.5), then reverse the burning of diamond (+395.4): +1.9 kJ mol⁻¹.
+
+@mc
+For {{C(graphite) -> C(diamond)}}, ΔH = +1.9 kJ mol⁻¹. Which form of carbon is more energetically stable?
+A. Diamond, because it has more enthalpy
+B. They are equally stable.
+C. Diamond, because it is harder
+D. Graphite, because it has lower enthalpy
+= D | Graphite is lower in enthalpy by 1.9 kJ mol⁻¹. Diamond does not change into graphite at room temperature because the activation energy is very high.
+
+@mc
+In a calorimetry experiment, 0.0250 mol of acid is neutralized in 100 g of solution, ΔH = −57 kJ mol⁻¹. What temperature rise is expected?
+A. 1.4 °C
+B. 3.4 °C
+C. 5.7 °C
+D. 13.6 °C
+= B | q = 0.0250 × 57 000 = 1425 J; ΔT = 1425/(100 × 4.18) = 3.4 °C.
+
+@mc
+Use the bond enthalpies (kJ mol⁻¹) C=C 614, C–C 346, H–H 436 and C–H 414 to calculate ΔH for {{C2H4(g) + H2(g) -> C2H6(g)}}.
+A. −124 kJ
+B. +124 kJ
+C. −290 kJ
+D. +290 kJ
+= A | Broken: C=C (614) + H–H (436) = 1050. Formed: C–C (346) + 2 C–H (828) = 1174. ΔH = −124 kJ.
+
+@mc
+Which change makes the experimental value of ΔH for a reaction in solution in a polystyrene cup more accurate?
+A. Using a glass beaker instead of a polystyrene cup
+B. Adding a lid and extrapolating the temperature–time graph back to the time of mixing
+C. Using more concentrated solutions with a less precise thermometer
+D. Stirring only at the start
+= B | A lid reduces heat loss. Extrapolation estimates the maximum temperature as if mixing and reaction were instantaneous, correcting for cooling.
+
+@mc
+Given {{2H2(g) + O2(g) -> 2H2O(l)}} ΔH = −572 kJ and {{H2O(l) -> H2O(g)}} ΔH = +44 kJ, what is ΔH for {{H2(g) + 1/2O2(g) -> H2O(g)}}?
+A. −616 kJ
+B. −528 kJ
+C. −330 kJ
+D. −242 kJ
+= D | Halve the first equation (−286) and add the evaporation (+44): −242 kJ.
+
+@mc
+Which is the best definition of bond enthalpy?
+A. The energy released when one mole of bonds is formed in solids
+B. The energy needed to melt one mole of a covalent substance
+C. The energy needed to break all the bonds in one mole of a compound
+D. The energy needed to break one mole of a given bond in gaseous molecules
+= D | Bond enthalpy refers to breaking a mole of a particular bond, with all species in the gas phase.
+
+@mc
+Why is the enthalpy of neutralization of any strong acid with any strong base about −57 kJ per mole of water?
+A. The reaction is always {{H+(aq) + OH-(aq) -> H2O(l)}}.
+B. All strong acids have the same molar mass.
+C. All salts have the same lattice enthalpy.
+D. Strong acids do not ionize.
+= A | The other ions are spectators, so the same reaction takes place each time.
+
+@mc
+Which statement about a reaction with ΔH = −120 kJ mol⁻¹ is correct?
+A. The bonds in the products are stronger overall than those in the reactants.
+B. The bonds in the products are weaker overall than those in the reactants.
+C. The reaction must be fast.
+D. The reaction absorbs 120 kJ per mole.
+= A | More energy is released forming the product bonds than is used to break the reactant bonds. ΔH says nothing about rate.
+
+@mc
+Use the bond enthalpies (kJ mol⁻¹) C=C 614, Br–Br 193, C–C 346 and C–Br 285 to calculate ΔH for {{C2H4(g) + Br2(g) -> C2H4Br2(g)}}.
+A. −109 kJ
+B. +109 kJ
+C. −176 kJ
+D. +176 kJ
+= A | Broken: 614 + 193 = 807. Formed: C–C (346) + 2 C–Br (570) = 916. The C–H bonds are unchanged. ΔH = −109 kJ.
+
+@mc
+Given: {{S(s) + O2(g) -> SO2(g)}} ΔH = −297 kJ and {{2SO2(g) + O2(g) -> 2SO3(g)}} ΔH = −198 kJ. What is ΔH for {{S(s) + 3/2O2(g) -> SO3(g)}}?
+A. −495 kJ
+B. +99 kJ
+C. −198 kJ
+D. −396 kJ
+= D | −297 + ½(−198) = −396 kJ.
+
+@mc
+What is the main reason that a temperature rise in a calorimetry experiment would be lower than expected?
+A. The thermometer was read too quickly.
+B. The reactants were in excess.
+C. The specific heat capacity of water is too high.
+D. Heat was lost to the surroundings.
+= D | Losses to the air and the container reduce the measured temperature rise.
+
+@mc
+For the reaction {{2H2O2(aq) -> 2H2O(l) + O2(g)}}, ΔH = −196 kJ. What is ΔH for the decomposition of 0.500 mol of {{H2O2}}?
+A. −392 kJ
+B. −196 kJ
+C. −98 kJ
+D. −49 kJ
+= D | −196 kJ is for 2 mol; 0.500 mol releases 196 × 0.500/2 = 49 kJ.
+
+@mc
+A reaction has ΔH = +50 kJ mol⁻¹. What is ΔH for the reverse reaction?
+A. +50 kJ mol⁻¹
+B. It cannot be found without more data.
+C. 0
+D. −50 kJ mol⁻¹
+= D | The reverse reaction has the same size of enthalpy change with the opposite sign.
+
+@mc
+Which mixture would give the largest temperature rise when mixed? (All solutions start at the same temperature.)
+A. 25 cm³ of 1.0 mol dm⁻³ HCl + 25 cm³ of 1.0 mol dm⁻³ NaOH
+B. 50 cm³ of 1.0 mol dm⁻³ HCl + 50 cm³ of 1.0 mol dm⁻³ NaOH
+C. 25 cm³ of 2.0 mol dm⁻³ HCl + 25 cm³ of 2.0 mol dm⁻³ NaOH
+D. 50 cm³ of 0.5 mol dm⁻³ HCl + 50 cm³ of 0.5 mol dm⁻³ NaOH
+= C | ΔT = n × 57 000/(m × 4.18). Mixtures A and B have the same n per gram of solution; C doubles the amount of water formed per gram, so it doubles ΔT.
+
+@mc
+Which statement about Hess's law is correct?
+A. It only applies to exothermic reactions.
+B. The enthalpy change depends on the route taken.
+C. The overall enthalpy change is the same whatever route is taken, provided the start and end states are the same.
+D. It cannot be applied to reactions that do not happen in one step.
+= C | Enthalpy is a state function, so Hess's law can find ΔH for reactions that are hard to measure directly.
+
+@mc
+Use the bond enthalpies (kJ mol⁻¹) C–H 414, O=O 498, C=O 804 and O–H 463 to calculate ΔH for {{CH4(g) + 2O2(g) -> CO2(g) + 2H2O(g)}}.
+A. −890 kJ
+B. −808 kJ
+C. +808 kJ
+D. −2652 kJ
+= B | Broken: 4(414) + 2(498) = 2652. Formed: 2(804) + 4(463) = 3460. ΔH = −808 kJ. (The value from formation data is −802 kJ with gaseous water.)
+
+@mc
+Which is a valid reason why the bond enthalpy value of ΔH for methane combustion differs from the experimental value of −890 kJ mol⁻¹?
+A. Methane has no C–H bonds.
+B. The experimental value forms liquid water, and the bond enthalpy calculation assumes gaseous water.
+C. The bond enthalpy of O=O is zero.
+D. The experiment was not done at standard pressure.
+= B | Condensation of water releases more energy. The bond enthalpies are also averages.
+
+@mc
+In an endothermic reaction, the temperature of the reaction mixture:
+A. rises, because energy is released.
+B. rises, then falls.
+C. stays the same.
+D. falls, because energy is absorbed from the surroundings (including the solution).
+= D | The solution and container act as the surroundings, and they lose energy to the reacting system.
+
+@mc
+Use the bond enthalpies (kJ mol⁻¹) H–H 436, F–F 159. ΔH for {{H2(g) + F2(g) -> 2HF(g)}} is −542 kJ. What is the H–F bond enthalpy?
+A. 271 kJ mol⁻¹
+B. 568.5 kJ mol⁻¹
+C. 1137 kJ mol⁻¹
+D. 106.5 kJ mol⁻¹
+= B | −542 = (436 + 159) − 2x, so 2x = 1137 and x = 568.5 kJ mol⁻¹.
+
+@mc
+A student uses 100 cm³ of water instead of the 50 cm³ in the method when measuring the enthalpy of solution of a salt (same mass of salt). How do the temperature change and the calculated ΔH compare?
+A. ΔT halves; ΔH halves.
+B. ΔT doubles; ΔH doubles.
+C. ΔT halves; ΔH is about the same.
+D. ΔT is unchanged; ΔH doubles.
+= C | The same energy is shared between twice the mass of water, so ΔT halves; q = mcΔT is unchanged, so ΔH is unchanged.
+
+@mc
+Which statement about the enthalpy of reaction for {{H2O(g) -> H2O(l)}} is correct?
+A. It is negative because intermolecular forces form.
+B. It is positive because bonds are broken.
+C. It is zero because no chemical bonds change.
+D. It is positive because the water gains energy.
+= A | Condensation is exothermic: hydrogen bonds and other intermolecular attractions form, releasing energy.
+
+@mc
+For which equation is ΔH equal to the standard enthalpy of combustion of ethanol?
+A. {{C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)}}
+B. {{2C2H5OH(l) + 6O2(g) -> 4CO2(g) + 6H2O(l)}}
+C. {{C2H5OH(g) + 3O2(g) -> 2CO2(g) + 3H2O(g)}}
+D. {{C2H5OH(l) + 2O2(g) -> 2CO(g) + 3H2O(l)}}
+= A | One mole of the substance burns completely in oxygen under standard conditions, with products in their standard states (water as a liquid).
+
+@mc
+A 0.120 g sample of magnesium reacts with excess hydrochloric acid in 50.0 cm³ of solution. The temperature rises by 11.0 °C. What is ΔH per mole of Mg?
+A. −2.30 kJ mol⁻¹
+B. −233 kJ mol⁻¹
+C. −466 kJ mol⁻¹
+D. −932 kJ mol⁻¹
+= C | q = 50.0 × 4.18 × 11.0 = 2299 J; n(Mg) = 0.120/24.31 = 0.00494 mol; ΔH = −2.299/0.00494 = −466 kJ mol⁻¹.
+
+@mc
+(HL) Given the standard enthalpies of formation (kJ mol⁻¹) {{CO2(g)}} −394, {{H2O(l)}} −286 and {{C2H6(g)}} −84, what is the enthalpy of combustion of ethane, {{C2H6(g) + 7/2O2(g) -> 2CO2(g) + 3H2O(l)}}?
+A. −1560 kJ mol⁻¹
+B. −764 kJ mol⁻¹
+C. −596 kJ mol⁻¹
+D. −1728 kJ mol⁻¹
+= A | ΔH = Σ ΔHf(products) − Σ ΔHf(reactants) = [2(−394) + 3(−286)] − (−84) = −1646 + 84 = −1562 ≈ −1560 kJ mol⁻¹.
+
+@mc
+Which pair of conditions defines the standard state of an element?
+A. Its gaseous form at 298 K
+B. Its most stable form at 100 kPa
+C. Its liquid form at 273 K
+D. Its atoms in the gas phase
+= B | e.g. carbon as graphite, oxygen as {{O2(g)}}, bromine as {{Br2(l)}} at 100 kPa (and the stated temperature, usually 298 K).
+
+@mc
+Use the bond enthalpies (kJ mol⁻¹) C–H 414, C–C 346, C–O 358, O–H 463, O=O 498, C=O 804 to calculate ΔH for the combustion of gaseous ethanol: {{C2H5OH(g) + 3O2(g) -> 2CO2(g) + 3H2O(g)}}.
+A. −4731 kJ
+B. −1367 kJ
+C. −1263 kJ
+D. +1263 kJ
+= C | Broken: 5(414) + 346 + 358 + 463 + 3(498) = 4731. Formed: 4(804) + 6(463) = 5994. ΔH = −1263 kJ.
+
+@sa 2
+Define the term enthalpy change of reaction and state the sign of ΔH for an exothermic reaction.
+= The heat energy transferred between a system and its surroundings at constant pressure [1]; negative [1].
+
+@sa 3
+In an experiment, 1.50 g of propan-1-ol ($M$ = 60.11 g mol⁻¹) burns and heats 200 g of water from 21.0 °C to 52.5 °C. Calculate the enthalpy of combustion.
+= q = 200 × 4.18 × 31.5 = 26 334 J = 26.3 kJ [1]; n = 1.50/60.11 = 0.0250 mol [1]; ΔH = −26.3/0.0250 = −1055 kJ mol⁻¹ (−1.06 × 10³) [1].
+
+@sa 2
+State two assumptions made when calculating ΔH of neutralization from a calorimetry experiment in a polystyrene cup.
+= The solution has the density (1.00 g cm⁻³) and specific heat capacity (4.18 J g⁻¹ K⁻¹) of water [1]; no heat is lost to the surroundings/the cup absorbs negligible heat [1].
+
+@sa 2
+Draw an energy profile for an endothermic reaction, labelling ΔH and the activation energy.
+= Products above reactants; ΔH arrow upwards from reactants to products [1]; activation energy from reactants to the top of the curve [1].
+
+@sa 3
+Calculate ΔH for {{C3H8(g) + 5O2(g) -> 3CO2(g) + 4H2O(g)}} using bond enthalpies (kJ mol⁻¹): C–H 414, C–C 346, O=O 498, C=O 804, O–H 463.
+= Broken: 8(414) + 2(346) + 5(498) = 6494 [1]. Formed: 6(804) + 8(463) = 8528 [1]. ΔH = −2034 kJ [1].
+
+@sa 3
+Given the equations: {{C2H4(g) + 3O2(g) -> 2CO2(g) + 2H2O(l)}} ΔH = −1411 kJ; {{H2(g) + 1/2O2(g) -> H2O(l)}} ΔH = −286 kJ; {{C2H6(g) + 7/2O2(g) -> 2CO2(g) + 3H2O(l)}} ΔH = −1560 kJ. Calculate ΔH for {{C2H4(g) + H2(g) -> C2H6(g)}}.
+= Add the first two and reverse the third [1]: −1411 + (−286) + 1560 [1] = −137 kJ [1].
+
+@sa 2
+Explain why the enthalpy change of neutralization of ethanoic acid with sodium hydroxide is less exothermic than that of hydrochloric acid with sodium hydroxide.
+= Ethanoic acid is a weak acid and is only partly ionized [1]; some energy is used to ionize it (break the O–H bond) as it reacts, so less energy is released overall [1].
+
+@sa 2
+Explain, in terms of bonds, why the reaction {{N2 + O2 -> 2NO}} is endothermic.
+= The N≡N and O=O bonds are very strong and need a lot of energy to break [1]; the energy released forming two N=O bonds is less than the energy needed to break them [1].
+
+@sa 2
+2.80 g of potassium hydroxide ($M$ = 56.11 g mol⁻¹) dissolves in 100 cm³ of water, raising the temperature by 6.9 °C. Calculate the enthalpy change of solution.
+= q = 100 × 4.18 × 6.9 = 2884 J [1]; n = 0.0499 mol, ΔH = −2.884/0.0499 = −57.8 kJ mol⁻¹ [1].
+
+@sa 2
+Explain why a temperature–time graph is plotted and extrapolated in a calorimetry experiment.
+= The reaction takes time while heat is lost to the surroundings, so the measured maximum is too low [1]; extrapolating the cooling line back to the time of mixing estimates the temperature rise if there were no heat loss [1].
+
+@sa 2
+Given {{Fe2O3(s) + 3CO(g) -> 2Fe(s) + 3CO2(g)}} ΔH = −25 kJ and {{3Fe2O3(s) + CO(g) -> 2Fe3O4(s) + CO2(g)}} ΔH = −47 kJ, calculate ΔH for {{2Fe3O4(s) + 8CO(g) -> 6Fe(s) + 8CO2(g)}}.
+= Multiply the first by 3 (−75) and reverse the second (+47) [1]; ΔH = −75 + 47 = −28 kJ [1].
+
+@sa 2
+Explain why the bond enthalpy of Cl–Cl (242 kJ mol⁻¹) is quoted as a positive value.
+= Bond enthalpy is the energy needed to break a mole of bonds [1]; breaking bonds always requires energy (endothermic) [1].
+
+@sa 2
+Methanol burns: {{CH3OH(g) + 3/2O2(g) -> CO2(g) + 2H2O(g)}}. Use bond enthalpies (kJ mol⁻¹) C–H 414, C–O 358, O–H 463, O=O 498, C=O 804 to calculate ΔH.
+= Broken: 3(414) + 358 + 463 + 1.5(498) = 2810 [1]; formed: 2(804) + 4(463) = 3460; ΔH = −650 kJ [1].
+
+@sa 2
+Suggest why the experimental enthalpy of combustion of a fuel measured with a spirit burner is usually far less exothermic than the data booklet value.
+= Heat is lost to the surroundings/the air, the can and the burner rather than heating the water [1]; incomplete combustion produces CO and soot, which releases less energy [1].
+
+@sa 2
+State Hess's law and explain why it is useful.
+= The total enthalpy change for a reaction is independent of the route, if the initial and final conditions are the same [1]. It allows ΔH to be found for reactions that cannot be measured directly, e.g. too slow or with side reactions [1].
+
+@sa 2
+Explain why the reaction {{CaCO3(s) -> CaO(s) + CO2(g)}} cannot easily be studied by direct calorimetry, and suggest how its ΔH could be found.
+= It needs a very high temperature, so the temperature change cannot be measured in a calorimeter [1]; measure ΔH for the reactions of {{CaCO3}} and CaO with hydrochloric acid and use a Hess cycle [1].
+
+@sa 2
+A 10.0 g iron block (c = 0.449 J g⁻¹ K⁻¹) absorbs 449 J. Calculate its temperature rise.
+= ΔT = q/(mc) = 449/(10.0 × 0.449) [1] = 100 K (100 °C) [1].
+
+@sa 2
+Explain why diamond does not turn into graphite at room temperature, even though graphite is lower in enthalpy.
+= The conversion has a very high activation energy [1]; the strong C–C bonds must be broken, so the rate at room temperature is negligible (diamond is kinetically stable) [1].
+
+@sa 2
+(HL) The standard enthalpies of formation (kJ mol⁻¹) are: {{NH3(g)}} −46, {{NO(g)}} +90, {{H2O(g)}} −242. Calculate ΔH for {{4NH3(g) + 5O2(g) -> 4NO(g) + 6H2O(g)}}.
+= ΔH = [4(90) + 6(−242)] − [4(−46) + 0] [1] = (360 − 1452) + 184 = −908 kJ [1].
+
+@sa 2
+The temperature of a reaction mixture falls when the reactants are mixed. State and explain the sign of ΔH.
+= Positive/endothermic [1]: the system absorbs energy from the surroundings, which include the solution, so the solution cools [1].
+
+@sa 2
+Explain why reactions involving the formation of gaseous {{H2O}} are less exothermic than those forming liquid {{H2O}}.
+= Condensing water vapour to liquid releases energy (intermolecular forces/hydrogen bonds form) [1]; this extra energy is not released if the water remains as a gas [1].
+
+@sa 1
+State why the enthalpy of formation of an element in its standard state is zero.
+= No change occurs when an element in its standard state is "formed" from itself [1].
+
+@st 10 Enthalpy of combustion of hexane
+A student burns hexane, {{C6H14}}, in a spirit burner under a copper can containing 150 g of water. The mass of hexane burned is 0.250 g and the temperature of the water rises by 16.0 °C.
+(a) Calculate the heat absorbed by the water. [1]
+(b) Calculate the amount of hexane burned. [1]
+(c) Calculate the enthalpy of combustion of hexane. [2]
+(d) The literature value is −4163 kJ mol⁻¹. Calculate the percentage error. [1]
+(e) Suggest two reasons for the difference and one improvement for each. [4]
+(f) State why copper is used for the can. [1]
+= (a) q = 150 × 4.18 × 16.0 = 10 032 J [1].
+(b) n = 0.250/86.20 = 0.00290 mol [1].
+(c) ΔH = −10.03/0.00290 [1] = −3460 kJ mol⁻¹ [1].
+(d) (4163 − 3460)/4163 × 100 = 17% [1].
+(e) Heat lost to the surroundings [1]; use a draught shield/insulate the can/put a lid on it [1]. Incomplete combustion of hexane (soot seen) [1]; ensure a good supply of oxygen/use a smaller flame or a bomb calorimeter [1].
+(f) It is a good thermal conductor, so heat is transferred to the water quickly [1].
+
+@st 9 Displacement reaction calorimetry
+A student adds excess zinc powder to 50.0 cm³ of 0.200 mol dm⁻³ copper(II) sulfate solution in a polystyrene cup. The temperature is recorded every 30 s. The extrapolated temperature rise is 10.2 °C.
+(a) Write an ionic equation for the reaction. [1]
+(b) Calculate the heat released. [1]
+(c) Calculate ΔH for the reaction per mole of {{Cu^2+}}. [2]
+(d) Explain why the zinc must be in excess. [1]
+(e) Explain why the student extrapolates the temperature–time graph. [2]
+(f) State and explain the effect on ΔT if the volume of copper(II) sulfate were doubled at the same concentration. [2]
+= (a) {{Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s)}} [1].
+(b) q = 50.0 × 4.18 × 10.2 = 2132 J [1].
+(c) n({{Cu^2+}}) = 0.200 × 0.0500 = 0.0100 mol [1]; ΔH = −2.132/0.0100 = −213 kJ mol⁻¹ [1].
+(d) So that all the copper(II) ions react and the amount reacting is known from the solution [1].
+(e) The reaction is not instantaneous and heat is lost while it occurs [1]; extrapolation estimates the maximum temperature that would be reached with no heat loss [1].
+(f) ΔT stays the same [1]: twice the amount reacts, releasing twice the energy, but it heats twice the mass of solution [1].
+
+@st 8 Bond enthalpies and the Haber process
+{{N2(g) + 3H2(g) <=> 2NH3(g)}}. Bond enthalpies (kJ mol⁻¹): N≡N 945, H–H 436, N–H 391.
+(a) Calculate ΔH for the reaction using bond enthalpies. [2]
+(b) The value from formation data is −92 kJ. Suggest why the two values are close but not identical. [1]
+(c) Draw an energy profile for the reaction, labelling ΔH and the activation energy. [2]
+(d) Explain why a high temperature is needed for this reaction even though it is exothermic. [2]
+(e) State which bond is the hardest to break and why this matters. [1]
+= (a) Broken: 945 + 1308 = 2253; formed: 2346 [1]; ΔH = −93 kJ [1].
+(b) Bond enthalpies are averages taken from many compounds; the N–H bonds in {{NH3}} differ slightly from the average [1].
+(c) Products below reactants with ΔH arrow downward [1]; activation energy from reactants to the peak [1].
+(d) The activation energy is high (N≡N bond is very strong) [1]; at higher temperature more molecules have energy ≥ Ea, giving an acceptable rate [1].
+(e) N≡N, 945 kJ mol⁻¹: it makes the activation energy high/nitrogen very unreactive [1].
+
+@st 8 Hess cycle for a hydration reaction
+Anhydrous copper(II) sulfate reacts with water: {{CuSO4(s) + 5H2O(l) -> CuSO4.5H2O(s)}}. ΔH for this reaction cannot be measured directly. A student measures:
+Reaction 1: {{CuSO4(s) + aq -> CuSO4(aq)}} ΔH₁ = −66.5 kJ mol⁻¹
+Reaction 2: {{CuSO4.5H2O(s) + aq -> CuSO4(aq)}} ΔH₂ = +11.7 kJ mol⁻¹
+(a) Draw a Hess cycle linking the three reactions. [2]
+(b) Calculate ΔH for the hydration reaction. [2]
+(c) Suggest why the hydration reaction cannot be measured directly. [2]
+(d) In reaction 1, 3.99 g of {{CuSO4}} is dissolved in 50.0 g of water. Calculate the expected temperature rise. [2]
+= (a) Anhydrous {{CuSO4}} + water → hydrated salt on top; both arrows down to {{CuSO4(aq)}} [1]; ΔH₁ and ΔH₂ correctly labelled [1].
+(b) ΔH = ΔH₁ − ΔH₂ [1] = −66.5 − 11.7 = −78.2 kJ mol⁻¹ [1].
+(c) It is hard to add exactly 5 mol of water and have it absorbed completely [1]; the solid would partly dissolve/the reaction is slow and the temperature change is hard to measure accurately [1].
+(d) n = 3.99/159.62 = 0.0250 mol; q = 0.0250 × 66 500 = 1663 J [1]; ΔT = 1663/(50.0 × 4.18) = 7.96 °C [1].
+
+@st 7 Energy and bonding
+Hydrogen burns in oxygen: {{2H2(g) + O2(g) -> 2H2O(g)}}. Bond enthalpies (kJ mol⁻¹): H–H 436, O=O 498, O–H 463.
+(a) Calculate the energy needed to break the bonds in the reactants. [1]
+(b) Calculate the energy released forming the bonds in the products. [1]
+(c) Calculate ΔH for the reaction and per mole of water formed. [2]
+(d) Explain why hydrogen is proposed as a fuel for vehicles. [2]
+(e) Suggest why a mixture of hydrogen and oxygen does not react until a spark is applied. [1]
+= (a) 2(436) + 498 = 1370 kJ [1].
+(b) 4(463) = 1852 kJ [1].
+(c) −482 kJ [1]; −241 kJ mol⁻¹ of water [1].
+(d) It releases a lot of energy per gram [1] and the only product is water, so no {{CO2}} is produced at the point of use [1].
+(e) The activation energy is high; the spark supplies energy to break the first bonds [1].

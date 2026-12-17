@@ -1,0 +1,208 @@
+title: Exam technique: command terms and case study answers
+subject: IB Business Management SL · Original question bank
+note: Exam skills for Business Management, using marketing examples: IB command terms, structuring [2]-, [4]- and [10]-mark answers, analysis versus evaluation, applying answers to the case study, the key concepts (change, creativity, ethics, sustainability), and marking weak and strong sample answers. All organizations, places and data are invented.
+intro: Define: give the precise meaning of a term. State or identify: a brief answer, no explanation. Outline: a brief account. Describe: a detailed account. Explain: a detailed account including reasons or causes.
+intro: Analyse: break down to bring out the essential elements and how they link. Examine: consider an argument to uncover its assumptions and interrelationships. Discuss: a balanced review of a range of arguments, with a supported conclusion.
+intro: Evaluate: weigh up strengths and limitations and reach a judgement. To what extent: consider the merits of an argument and conclude how far it holds. Recommend: advise a course of action with supporting reasons. Justify: give valid reasons or evidence.
+intro: A good "explain" point for [4] marks: point, then explanation (why or how), then application to the case, for each of two points.
+intro: A good [10]-mark answer: define key terms briefly, analyse arguments on both sides using case evidence and data, weigh them, and finish with a justified conclusion that answers the question.
+intro: The four key concepts are change, creativity, ethics and sustainability; link them to the case only where they genuinely fit.
+
+@mc
+A question asks students to "Define the term *market share*" for [2] marks. What does the command term "define" require?
+A. A detailed account of how market share is calculated and used
+B. The precise meaning of the term, without needing an example
+C. A judgement about whether market share is a useful measure
+D. A list of the factors that cause a firm's market share to change
+= B | "Define" asks for the precise meaning of the term; an example may support but cannot replace it. A detailed account would be "describe", a judgement would be "evaluate", and listing factors would answer a different question.
+
+@mc
+Which statement best describes what the command term "explain" requires?
+A. A detailed account including the reasons or causes
+B. A brief answer, such as a name or a single figure, with no reasoning
+C. A balanced review of arguments on both sides leading to a conclusion
+D. A course of action supported by evidence and suitable reasons
+= A | "Explain" requires a detailed account including reasons or causes (how or why). A brief answer with no reasoning matches "state", a balanced review with a conclusion matches "discuss", and a supported course of action matches "recommend".
+
+@mc
+Which command term requires students to weigh up strengths and limitations and reach a judgement?
+A. Outline
+B. Describe
+C. Evaluate
+D. Analyse
+= C | "Evaluate" means making an appraisal by weighing up strengths and limitations, which needs a judgement. "Outline" and "describe" ask for brief or detailed accounts, and "analyse" breaks an issue into its elements and links without necessarily reaching a judgement.
+
+@mc
+Which of the following is a list of the four key concepts in the current IB Business Management course?
+A. Change, culture, globalization and strategy
+B. Change, creativity, ethics and sustainability
+C. Creativity, innovation, globalization and ethics
+D. Ethics, strategy, sustainability and culture
+= B | The four key concepts are change, creativity, ethics and sustainability. Culture, globalization, innovation and strategy were concepts in the previous course and are not among the current four.
+
+@mc
+A [10]-mark question asks students to discuss whether Kelso Cosmetics should use social media influencers. Which sentence is the best example of evaluation rather than analysis?
+A. Influencers can reach Kelso's young target market quickly, which could raise brand awareness and sales
+B. Influencer marketing is a form of promotion that uses well-known people on social media to promote a product
+C. Although influencers reach young buyers, the risk of a scandal matters more here, as Kelso's brand rests on trust
+D. A disadvantage of influencers is that their fees can be high, which would increase Kelso's promotional costs
+= C | The third sentence weighs one argument against another and judges which matters more in Kelso's situation, which is evaluation. The awareness and cost sentences analyse one side each (cause and effect), and the definition shows knowledge only.
+
+@mc
+A case study states that Pallas Shoes' sales fell by 12% after a rival opened nearby. Which sentence in an answer shows the best application to the case?
+A. Competition often reduces a firm's sales because customers have more choice
+B. Rivals can make it harder for a business to keep its loyal customers
+C. Pallas's 12% fall in sales suggests the rival is taking its customers
+D. A fall in sales may be caused by many internal and external factors
+= C | Using the case's own figure and naming the business ties the point to the situation, which is application. The other sentences are true in general but could be written about any firm, so they show knowledge without application.
+
+@mc
+A question asks students to "Explain two advantages of market research for Fjord Kayaks [4]". Which approach is most likely to earn full marks?
+A. Listing four advantages of market research in single sentences
+B. Writing one advantage in detail, with a long example from the case
+C. Defining market research and then giving a conclusion about its value
+D. Stating two advantages, explaining each, and linking each to Fjord Kayaks
+= D | A [4]-mark "explain two" question usually awards [1] for each advantage and [1] for each explanation applied to the case, so two developed, applied points are needed. A list lacks explanation, one point can earn at most half the marks, and a definition with a conclusion does not answer the question set.
+
+@mc
+Which student answer would most likely earn 2 out of 2 marks for "Define the term *penetration pricing*"?
+A. Setting a low launch price to gain market share quickly, often raising it later
+B. When a firm uses a low price, for example a new café selling coffee at \$1
+C. A pricing strategy used by businesses that want to compete with their rivals
+D. Charging customers a low price so that they buy more of the product than before
+= A | A full definition includes the low initial price and its purpose (gaining share quickly), with the later price rise as extra detail. "A low price" with an example is only partial; competing with rivals is too vague, as it fits several strategies; and buying more at a lower price describes demand, not the strategy.
+
+@mc
+Which conclusion to a [10]-mark question on whether Morrow Tea should enter a new market is most likely to reach the top level?
+A. In conclusion, there are advantages and disadvantages, so it depends on the situation
+B. In conclusion, Morrow should enter the market because there are more advantages
+C. In conclusion, entering is risky but often successful, so firms should be careful
+D. In conclusion, Morrow should enter, since 40% growth outweighs the price risk
+= D | A top-level conclusion answers the question, uses case evidence and explains why one side outweighs the other; adding a condition (for example testing demand first) can strengthen it further. "It depends" without saying on what, counting advantages, and a generic statement about all firms are not justified judgements.
+
+@mc
+A question says: "Calculate the market growth of the smoothie market from 2024 to 2025 [2]". The market was \$40m in 2024 and \$46m in 2025. Which answer would earn full marks?
+A. 15%, because the market grew between the two years
+B. (46 − 40) ÷ 40 × 100 = 15%
+C. (46 − 40) ÷ 46 × 100 = 13.0%
+D. \$6m, the increase in the size of the market
+= B | Correct working and the correct answer (15%) earn both marks. A bare answer with a vague reason shows no valid working, so it risks losing marks if wrong; dividing by the 2025 value gives the wrong percentage; and \$6m is the absolute increase, not the growth rate.
+
+@sa 2
+Outline the difference between analysis and evaluation in a Business Management answer.
+= Analysis breaks an issue into parts and explains causes and effects, for example how a price cut could raise sales and affect profit [1]; evaluation weighs these arguments against each other, judges their relative importance and reaches a supported conclusion [1].
+
+@sa 2
+A student wrote: "Market share is when a business has a big part of the market, like Lantern Foods with lots of shops." Explain what mark (out of 2) this definition is likely to receive.
+= [0] or at most [1]: the answer is vague ("a big part of the market") and relies on an example [1]; it does not state that market share is a firm's sales as a percentage of total market sales, which is needed for full marks [1]. Accept an answer that awards [1] for the idea of a "part of the market" if the reasoning is clear.
+
+@sa 2
+Outline what a justified conclusion in a [10]-mark answer should contain.
+= A clear answer to the question set (for example "yes, Calder should..."), based on the arguments made [1], with reasons why the deciding factors outweigh the others in this case, possibly with conditions or short- and long-term considerations [1].
+
+@sa 2
+A student calculated the growth in sales of a product from \$50 000 to \$60 000 as "(60 000 − 50 000) ÷ 60 000 × 100 = 16.7%". Identify the error and give the correct answer.
+= The student divided by the new value (\$60 000) instead of the original value (\$50 000) [1]; correct growth = 10 000 ÷ 50 000 × 100 = 20% [1].
+
+@sa 4
+Question: "Explain two disadvantages for Ravel Bakery of using above-the-line promotion [4]." Ravel is a single small bakery in a village. A student wrote: "1. It is expensive. 2. Television adverts are seen by lots of people, so Ravel can reach many customers." Explain how many marks this answer would receive and how it could be improved.
+= Marking, up to [2]: "It is expensive" identifies a disadvantage but does not explain it or apply it to Ravel, so it earns [1] for identification only [1]; the second point is an advantage, not a disadvantage, so it earns no marks, giving [1] out of [4] in total [1].
+Improvement, up to [2]: explain why cost matters for Ravel, for example that a small village bakery has a limited budget and TV costs could exceed its annual profit [1]; replace the second point with a real disadvantage, such as wasted coverage, because most viewers live too far away to visit a village bakery [1].
+
+@sa 4
+Explain why applying an answer to the case study is important, using an example from a case in which Hollin Juice has a 6% market share and plans to launch a sugar-free range.
+= Up to [2] for importance: markschemes reward knowledge applied to the specific organization [1]; generic answers that could be written about any business usually cannot reach the higher mark bands [1].
+Up to [2] for an applied example: for example, rather than "a new product can increase market share", write "a sugar-free range could help Hollin grow from its 6% share by attracting health-conscious customers" [1], linked to evidence or data from the case [1].
+
+@sa 4
+Explain two reasons why many [10]-mark answers do not reach the top level.
+= Award [1] for each reason and [1] for its explanation, up to [4]. For example:
+- One-sided answers: only advantages are considered, so there is no balance to weigh.
+- Lack of application: points are generic and do not use the case or its data.
+- Description instead of analysis: theory is described but its effects are not explained.
+- Weak conclusions: "it depends" or a summary that repeats points without a supported judgement.
+- Misreading the command term or the question (for example discussing another option).
+
+@sa 4
+Explain how the key concept of ethics could be used in a [10]-mark answer about whether an airline should introduce dynamic pricing.
+= Up to [4], for example: ethics concerns whether a decision is morally right, not only profitable [1]; dynamic pricing may charge very high fares to passengers who must travel urgently, which could be seen as exploiting them [1]; use of personal data to set prices raises fairness and privacy questions [1]; the answer could weigh higher revenue against reputational damage and conclude whether price caps would make the policy acceptable [1].
+
+@sa 4
+Explain how the key concept of creativity could be linked to a question on promotion for a small business with a limited budget.
+= Up to [4], for example: creativity means generating new ideas or new ways of doing things [1]; a small business cannot afford television advertising, so creative low-cost methods such as guerrilla marketing or shareable social media content can reach customers [1]; creative ideas can differentiate the business and gain word of mouth [1]; but creativity carries risk, because unusual campaigns may be misunderstood or break rules, which can be weighed in an evaluation [1].
+
+@sa 4
+A student is answering: "Examine the importance of packaging for Sorrel Teas, which sells premium loose-leaf tea as gifts." Explain how the command term "examine" should shape the answer, and give one example of a point that would meet it.
+= Up to [2] for the command term: "examine" asks the student to consider an argument or concept in a way that uncovers its assumptions and interrelationships [1], so the answer should go beyond listing functions of packaging and explore how far packaging matters and how it links with other parts of the marketing mix [1].
+Up to [2] for an applied example: for example, packaging is likely to be very important for Sorrel because gift buyers judge quality before tasting, so attractive tins support the premium price [1]; but this assumes buyers choose mainly on appearance, and if repeat buyers buy for taste, the quality of the tea and the brand's reputation may matter more [1].
+
+@st 12 Marking a 10-mark answer: Orla Soap
+Orla Soap is a small business in the town of Kelvane that makes handmade soap from natural ingredients. Its soaps sell for \$8, compared with \$3 for supermarket soap. Orla's sales have grown by 25% a year through farmers' markets and its website. The owner is considering selling through a national chain of gift shops, which would want a 40% discount on the retail price.
+Exam question: "Discuss whether Orla Soap should sell its products through the national chain of gift shops. (10 marks)"
+A student wrote:
+"Distribution is how a product gets to customers. A good thing about the gift shops is that Orla would sell more soap. This is because there are lots of shops. Another good thing is more people would know about Orla. A bad thing is the discount. Shops always want discounts and this means less money. In conclusion, there are good and bad things, so Orla should think carefully about whether to do it."
+(a) Identify two strengths of the student's answer. [2]
+(b) Explain two weaknesses of the student's answer. [4]
+(c) Write an improved conclusion for this question that would be likely to reach the top level. [3]
+(d) Calculate the price per bar that Orla would receive from the gift shops, and outline how this figure could strengthen the answer. [3]
+= (a) Any two, [1] each: it defines distribution; it gives points on both sides (sales and awareness against the discount); it identifies the discount, which is a key issue in the case; it attempts a conclusion.
+(b) Award [1] for each weakness and [1] for its explanation, up to [4]: little application, as the answer barely uses case data (25% growth, \$8 price, 40% discount); points are asserted, not analysed (for example why less money matters for a small business's profit margin); "shops always want discounts" is a generalisation; the conclusion makes no judgement and does not answer the question.
+(c) Up to [3]: a clear decision [1]; justified by weighing case evidence, for example that a 40% discount still leaves \$4.80, well above supermarket prices, while national exposure could build on 25% annual growth [1]; with a condition or consideration, for example that Orla must check production capacity and keep its own website sales to protect margins [1]. Accept a justified "no" conclusion.
+(d) \$8 × (1 − 0.40) = \$4.80 per bar [1]. Outline up to [2]: it turns the vague "less money" into a precise loss of \$3.20 per bar [1], which can be compared with costs to judge whether selling through the gift shops is still profitable [1].
+
+@st 12 Two answers compared: Pinecrest Cinema
+Pinecrest Cinema is an independent cinema in the town of Halloway. A new multiplex has opened 5 km away. Pinecrest has started offering \$5 tickets on Tuesdays and a student discount of 30%.
+Exam question: "Explain two reasons why Pinecrest Cinema uses price discrimination. (4 marks)"
+Answer X: "Price discrimination is charging different prices to different groups. It helps a business compete. It also increases revenue."
+Answer Y: "First, students are price-sensitive, and the new multiplex is only 5 km away, so a 30% discount may attract students who would otherwise go to the multiplex. Second, Tuesday screenings are probably quiet, so \$5 tickets fill seats that would otherwise be empty; as most costs of a screening are fixed, the extra ticket revenue adds to profit."
+(a) State the mark out of 4 you would give Answer X, and justify your mark. [3]
+(b) State the mark out of 4 you would give Answer Y, and justify your mark. [3]
+(c) Identify the features of Answer Y that are examples of application. [2]
+(d) Explain how Answer X could be improved without making it much longer. [4]
+= (a) 1 or 2 marks out of 4 [1]. Justification up to [2]: it identifies two reasons (competing, increasing revenue) [1] but explains neither and does not refer to Pinecrest; the definition earns no marks because it was not asked for [1].
+(b) 4 marks out of 4 [1]. Justification up to [2]: two distinct reasons are identified (attracting price-sensitive students from the multiplex; filling quiet Tuesday screenings) [1], and each is explained with cause and effect and applied to Pinecrest [1].
+(c) Any two, [1] each: reference to the multiplex 5 km away; the 30% student discount; the \$5 Tuesday tickets; the idea that a cinema's costs per screening are mostly fixed, linked to Pinecrest's empty seats.
+(d) Up to [4]: remove the unnecessary definition [1]; add "because" to explain each reason, for example why a lower price helps compete (price-sensitive customers) [1]; link each reason to Pinecrest, such as the nearby multiplex and the \$5 Tuesday tickets [1]; show the effect on revenue or profit, such as filling empty seats [1].
+
+@st 12 Planning a 10-mark answer: Brannock Bikes
+Brannock Bikes makes premium road bikes in the region of Escol. Its market share fell from 18% to 14% over two years as cheaper online brands entered the market. The marketing director proposes cutting prices by 20%. The founder wants to keep prices and instead invest \$500 000 in a lighter carbon-frame model, arguing that "Brannock is about creativity and craftsmanship, not cheap bikes". Brannock's customers are mainly experienced cyclists aged 35–60 who value performance. Its profit margin is 15%.
+Exam question: "Recommend whether Brannock Bikes should cut its prices by 20% or invest in a new carbon-frame model. (10 marks)"
+(a) Outline what the command term "recommend" requires in this question. [2]
+(b) Identify two pieces of evidence from the case that support the founder's view, and two that support the marketing director's view. [4]
+(c) Explain why a 20% price cut could be a serious risk for Brannock, using the profit margin. [3]
+(d) Explain how the key concept of creativity could be used in the answer. [3]
+= (a) Choose one course of action (price cut or new model) [1] and support it with reasons and evidence from the case, explaining why it is better than the alternative [1].
+(b) Founder, any two, [1] each: customers are experienced cyclists who value performance; Brannock is a premium brand built on craftsmanship; a new model could differentiate Brannock from cheaper online brands. Director, any two, [1] each: market share fell from 18% to 14%; cheaper online brands are attracting customers; a price cut could act quickly, while new model development takes time and costs \$500 000.
+(c) Up to [3]: a 15% profit margin means profit is \$15 per \$100 of sales [1]; a 20% price cut with unchanged costs would turn a \$15 profit into a \$5 loss for every \$100 of original sales (costs of \$85 against revenue of \$80) [1]; sales would need to rise substantially just to stay profitable, and the cut may damage the premium image [1].
+(d) Up to [3]: creativity refers to new ideas, products or processes [1]; a lighter carbon frame is a creative response that competes on innovation rather than price [1]; the answer could evaluate whether creativity will win back performance-focused customers, given its cost and the time to market [1].
+
+@st 12 Key concepts in context: Tallow & Twine
+Tallow & Twine makes scented candles in the city of Mardale and sells them through 120 independent gift shops. Its candles are made from paraffin wax, a by-product of oil. A survey of 400 customers found that 58% would prefer candles made from plant-based wax, but only 22% would pay more than \$2 extra. Plant-based wax would increase the cost of each candle by \$1.60. Tallow & Twine's main rival has just launched a plant-based range with recyclable glass jars and a jar-return scheme.
+Exam question: "Discuss whether Tallow & Twine should switch to plant-based wax. (10 marks)"
+(a) Calculate the number of surveyed customers who would pay more than \$2 extra for plant-based candles. [2]
+(b) Explain how the key concept of sustainability applies to this decision. [4]
+(c) Explain how the key concept of change applies to this decision. [2]
+(d) A student writes: "Tallow & Twine should switch because sustainability is important." Explain why this conclusion is weak and suggest how it could be improved. [4]
+= (a) 22% × 400 [1] = 88 customers [1].
+(b) Up to [4]: sustainability concerns meeting present needs without harming future generations or the environment [1]; paraffin wax comes from oil, a non-renewable resource, while plant-based wax is renewable [1]; switching could improve the brand's image with the 58% who prefer plant-based wax [1]; but sustainability also includes long-term financial viability, and the extra \$1.60 per candle could reduce margins if customers will not pay more [1].
+(c) Up to [2]: the market is changing as customer preferences and competitors move towards greener products [1]; Tallow & Twine may need to adapt to stay competitive, although change brings costs and risks [1].
+(d) Up to [2] for weaknesses: the conclusion is generic and could apply to any business [1]; it does not weigh the cost (\$1.60 per candle) against the evidence of demand or answer the counter-arguments [1].
+Up to [2] for improvement: use case evidence, for example that 58% prefer plant-based wax but only 22% would pay over \$2, so Tallow & Twine could switch but absorb part of the \$1.60 cost [1]; add conditions or a time frame, for example switching a best-selling range first to test demand and respond to the rival [1].
+
+@st 12 Quantitative answers: Gallow Gaming
+Gallow Gaming sells gaming headsets. A student answered the following questions using the data given.
+| Year | Market size (\$m) | Gallow's sales (\$m) |
+|---|---|---|
+| 2024 | 80 | 12 |
+| 2025 | 100 | 14 |
+Question 1: "Calculate Gallow's market share in 2025. (2 marks)" Student's answer: "14 ÷ 80 × 100 = 17.5%."
+Question 2: "Calculate the growth of the market from 2024 to 2025. (2 marks)" Student's answer: "25"
+Question 3: "Comment on Gallow's performance. (2 marks)" Student's answer: "Gallow is doing well because sales went up."
+(a) Identify the error in the answer to Question 1 and give the correct answer. [2]
+(b) Explain how many marks the answer to Question 2 is likely to earn. [2]
+(c) Calculate Gallow's market share in 2024 and the growth in Gallow's sales from 2024 to 2025. [3]
+(d) Write an improved answer to Question 3 using your results. [5]
+= (a) The student used the 2024 market size (\$80m) instead of the 2025 market size [1]; correct share = 14 ÷ 100 × 100 = 14% [1].
+(b) Probably 1 mark out of 2, or 2 marks if the markscheme accepts a correct answer without working [1]: the number is correct, but there is no working and no % sign, so if it had been wrong no method marks could be given; good practice is (100 − 80) ÷ 80 × 100 = 25% [1].
+(c) 2024 share = 12 ÷ 80 × 100 = 15% [1]; sales growth = (14 − 12) ÷ 12 × 100 [1] = 16.7% [1].
+(d) Up to [5]: Gallow's sales rose by 16.7% [1], but the market grew by 25% [1], so Gallow's market share fell from 15% to 14% [1]; this means rivals are growing faster and Gallow is losing competitiveness despite higher sales [1]; Gallow may need to review its marketing mix (for example promotion or new products) to keep up with the market [1].

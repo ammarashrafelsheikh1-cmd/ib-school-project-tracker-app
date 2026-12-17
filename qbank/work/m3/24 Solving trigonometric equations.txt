@@ -1,0 +1,240 @@
+title: Solving trigonometric equations
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 3.8 and AHL 3.10: solving trigonometric equations in a finite interval, graphically and analytically, including equations that become quadratic in $\sin x$ or $\cos x$ and equations that need identities; questions marked (AHL) use reciprocal ratios, compound angle identities or the double angle identity for tan. Angles are in radians unless stated. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given.
+intro: Find one solution (exact value or GDC), then use symmetry: $\sin x=k$ gives $x$ and $\pi-x$; $\cos x=k$ gives $x$ and $2\pi-x$ (or $-x$); $\tan x=k$ gives $x$ and $x+\pi$. Then add multiples of the period.
+intro: For $\sin(bx+c)=k$ with $a\leq x\leq b'$, first find the interval for the new variable $u=bx+c$, solve for $u$ in that interval, then convert back.
+intro: Use $\sin^2x+\cos^2x=1$ or $\cos2x=1-2\sin^2x=2\cos^2x-1$ to turn an equation into a quadratic in one function; reject roots outside $[-1,1]$ for $\sin$ and $\cos$.
+intro: Never divide by an expression such as $\sin x$ that can be zero: factorise instead, or you lose solutions.
+intro: (AHL) Use $1+\tan^2x=\sec^2x$, $1+\cot^2x=\csc^2x$, the compound angle identities and $\tan2x=\dfrac{2\tan x}{1-\tan^2x}$; check that every solution keeps all terms defined.
+
+@mc
+[Calculator] How many solutions does the equation $\sin(2x)=0.3$ have for $0\leq x\leq2\pi$?
+A. $2$
+B. $3$
+C. $4$
+D. $8$
+= C | Let $u=2x$, so $0\leq u\leq4\pi$, two full periods of $\sin u$. Each period gives two solutions of $\sin u=0.3$, so there are $4$ solutions. $2$ ignores the change of interval, $3$ miscounts the second period, and $8$ doubles twice (treating $4\pi$ as four periods).
+
+@mc
+[No calculator] Which set contains all the solutions of $2\cos x+\sqrt3=0$ for $0\leq x\leq2\pi$?
+A. $\left\{\dfrac{5\pi}{6},\ \dfrac{7\pi}{6}\right\}$
+B. $\left\{\dfrac{\pi}{6},\ \dfrac{11\pi}{6}\right\}$
+C. $\left\{\dfrac{7\pi}{6},\ \dfrac{11\pi}{6}\right\}$
+D. $\left\{\dfrac{2\pi}{3},\ \dfrac{4\pi}{3}\right\}$
+= A | $\cos x=-\tfrac{\sqrt3}{2}$, which is negative, so $x$ is in the second or third quadrant with reference angle $\tfrac{\pi}{6}$: $x=\tfrac{5\pi}{6}$ or $\tfrac{7\pi}{6}$. $\left\{\tfrac{\pi}{6},\tfrac{11\pi}{6}\right\}$ solves $\cos x=+\tfrac{\sqrt3}{2}$, $\left\{\tfrac{7\pi}{6},\tfrac{11\pi}{6}\right\}$ uses the quadrants where sine is negative, and $\left\{\tfrac{2\pi}{3},\tfrac{4\pi}{3}\right\}$ solves $\cos x=-\tfrac12$.
+
+@mc
+[No calculator] What is the sum of the solutions of $\tan x=-1$ for $0\leq x\leq2\pi$?
+A. $\dfrac{\pi}{2}$
+B. $\pi$
+C. $\dfrac{5\pi}{2}$
+D. $3\pi$
+= C | $\tan x=-1$ in the second and fourth quadrants: $x=\tfrac{3\pi}{4}$ and $x=\tfrac{7\pi}{4}$ (which differ by the period $\pi$), with sum $\tfrac{5\pi}{2}$. $\tfrac{\pi}{2}$ adds the principal value $-\tfrac{\pi}{4}$, which is outside the interval, $\pi$ assumes the sine-type symmetry $x$ and $\pi-x$, and $3\pi$ uses the third and fourth quadrants, $\tfrac{5\pi}{4}+\tfrac{7\pi}{4}$.
+
+@mc
+[No calculator] How many solutions does $2\sin^2x-\sin x-1=0$ have for $0\leq x<2\pi$?
+A. $2$
+B. $3$
+C. $4$
+D. $6$
+= B | $(2\sin x+1)(\sin x-1)=0$, so $\sin x=1$, giving only $x=\tfrac{\pi}{2}$, or $\sin x=-\tfrac12$, giving $x=\tfrac{7\pi}{6}$ and $\tfrac{11\pi}{6}$: $3$ solutions. $4$ assumes each root of the quadratic gives two angles, but $\sin x=1$ gives only one; $2$ counts only the roots of the quadratic, and $6$ counts three angles for each root.
+
+@mc
+Which of these equations has **no** real solutions?
+A. $\sin x\cos x=0.4$
+B. $\tan x=50$
+C. $2\sin^2x=1.9$
+D. $\sin x+\cos x=1.5$
+= D | $(\sin x+\cos x)^2=1+\sin2x\leq2$, so $\sin x+\cos x\leq\sqrt2\approx1.41<1.5$: no solutions. $\sin x\cos x=0.4$ means $\sin2x=0.8$, which has solutions; $\tan x$ takes every real value; and $2\sin^2x=1.9$ gives $\sin x=\pm\sqrt{0.95}$, which lies in $[-1,1]$.
+
+@mc
+(AHL) [No calculator] Which set contains all the solutions of $\sec^2x=4$ for $0\leq x\leq\pi$?
+A. $\left\{\dfrac{\pi}{3}\right\}$
+B. $\left\{\dfrac{\pi}{6},\ \dfrac{5\pi}{6}\right\}$
+C. $\left\{\dfrac{\pi}{3},\ \dfrac{5\pi}{3}\right\}$
+D. $\left\{\dfrac{\pi}{3},\ \dfrac{2\pi}{3}\right\}$
+= D | $\cos^2x=\tfrac14$, so $\cos x=\pm\tfrac12$, giving $x=\tfrac{\pi}{3}$ and $x=\tfrac{2\pi}{3}$ in $[0,\pi]$. $\left\{\tfrac{\pi}{3}\right\}$ forgets the negative square root, $\left\{\tfrac{\pi}{6},\tfrac{5\pi}{6}\right\}$ solves $\sin x=\tfrac12$ (treating $\sec$ as the reciprocal of $\sin$), and $\tfrac{5\pi}{3}$ lies outside the interval.
+
+@sa 4
+[No calculator] Solve $2\sin\left(x+\dfrac{\pi}{6}\right)=1$ for $0\leq x\leq2\pi$.
+= $\sin\left(x+\tfrac{\pi}{6}\right)=\tfrac12$, with $\tfrac{\pi}{6}\leq x+\tfrac{\pi}{6}\leq\tfrac{13\pi}{6}$ M1
+$x+\tfrac{\pi}{6}=\tfrac{\pi}{6},\ \tfrac{5\pi}{6},\ \tfrac{13\pi}{6}$ A1A1
+$x=0,\ \dfrac{2\pi}{3},\ 2\pi$ A1
+
+@sa 5
+[No calculator] Solve $\cos2x=\cos x$ for $0\leq x\leq2\pi$.
+= $2\cos^2x-1=\cos x$ M1
+$2\cos^2x-\cos x-1=0\Rightarrow(2\cos x+1)(\cos x-1)=0$ M1A1
+$\cos x=1$: $x=0,\ 2\pi$ A1
+$\cos x=-\tfrac12$: $x=\dfrac{2\pi}{3},\ \dfrac{4\pi}{3}$ A1
+
+@sa 5
+[No calculator] Solve $\sin2x=\sin x$ for $0\leq x\leq\pi$.
+= $2\sin x\cos x-\sin x=0$ M1
+$\sin x(2\cos x-1)=0$ M1
+$\sin x=0$: $x=0,\ \pi$ A1
+$\cos x=\tfrac12$: $x=\dfrac{\pi}{3}$ A1
+All three solutions given, with none extra A1
+Note: candidates who divide by $\sin x$ lose the solutions $0$ and $\pi$ and can score at most M1M0A0A1A0.
+
+@sa 6
+[Calculator] Solve $3\sin^2x+5\cos x=4$ for $0\leq x\leq2\pi$.
+= $3(1-\cos^2x)+5\cos x-4=0$ M1
+$3\cos^2x-5\cos x+1=0$ A1
+$\cos x=\dfrac{5\pm\sqrt{13}}{6}$ M1
+$\cos x=1.434$ is impossible R1, so $\cos x=0.2324$
+$x=1.34$ A1 or $x=4.95$ A1
+
+@sa 4
+[No calculator] Solve $\tan2x=\sqrt3$ for $-\pi\leq x\leq\pi$.
+= $2x=\tfrac{\pi}{3}+k\pi$, with $-2\pi\leq2x\leq2\pi$ M1
+$2x=-\tfrac{5\pi}{3},\ -\tfrac{2\pi}{3},\ \tfrac{\pi}{3},\ \tfrac{4\pi}{3}$ A1
+$x=-\dfrac{5\pi}{6},\ -\dfrac{\pi}{3},\ \dfrac{\pi}{6},\ \dfrac{2\pi}{3}$ A1A1
+Award A1 for two correct values and A1 for the other two with no extras.
+
+@sa 4
+[Calculator] Solve $4\cos\left(\dfrac{x}{2}\right)=3$ for $0\leq x\leq4\pi$.
+= $\cos\dfrac{x}{2}=0.75$, with $0\leq\dfrac{x}{2}\leq2\pi$ M1
+$\dfrac{x}{2}=0.7227$ or $2\pi-0.7227=5.5605$ A1
+$x=1.45$ A1 or $x=11.1$ A1
+
+@sa 5
+(AHL) [No calculator] Solve $2\tan^2x-3\sec x=0$ for $0\leq x\leq2\pi$.
+= $2(\sec^2x-1)-3\sec x=0$ M1
+$2\sec^2x-3\sec x-2=0\Rightarrow(2\sec x+1)(\sec x-2)=0$ A1
+$\sec x=-\tfrac12$ is impossible since $|\sec x|\geq1$ R1
+$\sec x=2\Rightarrow\cos x=\tfrac12$ M1
+$x=\dfrac{\pi}{3},\ \dfrac{5\pi}{3}$ A1
+
+@sa 5
+(AHL) [No calculator] Solve $\cot x=2\cos x$ for $0<x<\pi$.
+= $\dfrac{\cos x}{\sin x}=2\cos x\Rightarrow\cos x=2\sin x\cos x$ (since $\sin x\neq0$ on this interval) M1
+$\cos x(1-2\sin x)=0$ M1
+$\cos x=0$: $x=\dfrac{\pi}{2}$ A1
+$\sin x=\tfrac12$: $x=\dfrac{\pi}{6},\ \dfrac{5\pi}{6}$ A1A1
+
+@sa 5
+(AHL) [No calculator] Solve $\sin x+\sqrt3\cos x=1$ for $0\leq x\leq2\pi$.
+= $\sin x+\sqrt3\cos x=2\left(\tfrac12\sin x+\tfrac{\sqrt3}{2}\cos x\right)=2\sin\left(x+\tfrac{\pi}{3}\right)$ M1A1
+$\sin\left(x+\tfrac{\pi}{3}\right)=\tfrac12$, with $\tfrac{\pi}{3}\leq x+\tfrac{\pi}{3}\leq\tfrac{7\pi}{3}$ M1
+$x+\tfrac{\pi}{3}=\tfrac{5\pi}{6}$ or $\tfrac{13\pi}{6}$
+$x=\dfrac{\pi}{2}$ A1 or $x=\dfrac{11\pi}{6}$ A1
+
+@sa 5
+(AHL) [No calculator] Solve $\tan2x=3\tan x$ for $0\leq x\leq\pi$.
+= Let $t=\tan x$: $\dfrac{2t}{1-t^2}=3t$ M1
+$2t=3t-3t^3\Rightarrow t(3t^2-1)=0$ M1
+$t=0$: $x=0,\ \pi$ A1
+$t=\pm\tfrac{1}{\sqrt3}$: $x=\dfrac{\pi}{6},\ \dfrac{5\pi}{6}$ A1
+$x=\tfrac{\pi}{2}$ is not a solution because $\tan x$ is undefined there R1
+
+@sa 4
+[No calculator] The graph of $y=3\sin x+1$ for $0\leq x\leq2\pi$ is considered. Find the set of values of $k$ for which the equation $3\sin x+1=k$ has exactly two solutions in this interval.
+= The graph starts at $(0,1)$, rises to a maximum $(\tfrac{\pi}{2},4)$, falls to a minimum $(\tfrac{3\pi}{2},-2)$ and returns to $(2\pi,1)$ M1
+$k=4$ and $k=-2$ give one solution each R1
+$k=1$ gives three solutions ($x=0,\ \pi,\ 2\pi$) R1
+$-2<k<4,\ k\neq1$ A1
+
+@st 11 A quadratic in sine
+[No calculator] Let $f(x)=2\cos^2x+3\sin x$, for $0\leq x\leq2\pi$.
+(a) Show that $f(x)=-2\sin^2x+3\sin x+2$. [1]
+(b) Solve the equation $f(x)=3$. [4]
+(c) By writing $s=\sin x$, find the maximum value of $f$, and state the value of $\sin x$ at which it occurs. [3]
+(d) Find the minimum value of $f$ and the value of $x$ at which it occurs. [3]
+= (a) $2(1-\sin^2x)+3\sin x=-2\sin^2x+3\sin x+2$ A1 AG
+(b) $2\sin^2x-3\sin x+1=0$ M1
+$(2\sin x-1)(\sin x-1)=0$ A1
+$\sin x=1$: $x=\dfrac{\pi}{2}$; $\sin x=\tfrac12$: $x=\dfrac{\pi}{6},\ \dfrac{5\pi}{6}$ A1A1
+(c) $g(s)=-2s^2+3s+2$ has its vertex at $s=\dfrac{3}{4}$, which lies in $[-1,1]$ M1A1
+Maximum $=-2\times\tfrac{9}{16}+\tfrac94+2=\dfrac{25}{8}$ A1
+(d) On $-1\leq s\leq1$ the quadratic is least at the end point further from the vertex, $s=-1$ M1
+$f=-2-3+2=-3$ A1 at $x=\dfrac{3\pi}{2}$ A1
+
+@st 10 Two seats on a wheel
+[Calculator] Two seats $P$ and $Q$ are fixed to the rim of a wheel that turns at a constant rate. Their heights above the ground, in metres, $t$ seconds after the wheel starts turning, are $h_P(t)=10-8\cos\left(\dfrac{\pi t}{15}\right)$ and $h_Q(t)=10-8\sin\left(\dfrac{\pi t}{15}\right)$, for $0\leq t\leq30$.
+(a) Find the time for one revolution of the wheel. [1]
+(b) Find the times at which the two seats are at the same height, and the heights at those times. [5]
+(c) Find the total time in one revolution for which seat $P$ is more than $15$ m above the ground. [4]
+= (a) $\dfrac{2\pi}{\pi/15}=30$ s A1
+(b) $\cos\dfrac{\pi t}{15}=\sin\dfrac{\pi t}{15}\Rightarrow\tan\dfrac{\pi t}{15}=1$ M1A1
+$\dfrac{\pi t}{15}=\dfrac{\pi}{4}$ or $\dfrac{5\pi}{4}$, so $t=3.75$ s or $t=18.75$ s A1
+Heights $10-8\cos\tfrac{\pi}{4}=4.34$ m A1 and $10-8\cos\tfrac{5\pi}{4}=15.7$ m A1
+(c) $\cos\dfrac{\pi t}{15}<-\dfrac58$ M1
+$t=10.72$ and $t=19.28$ A1A1
+$8.55$ s A1
+
+@st 9 Substitution in a double-angle equation
+[No calculator]
+(a) Show that the equation $\cos2x+3\sin x=2$ can be written as $2\sin^2x-3\sin x+1=0$. [2]
+(b) Hence solve $\cos2x+3\sin x=2$ for $0\leq x\leq2\pi$. [4]
+(c) Hence solve $\cos4\theta+3\sin2\theta=2$ for $0\leq\theta\leq\pi$. [3]
+= (a) $1-2\sin^2x+3\sin x=2$ M1
+$2\sin^2x-3\sin x+1=0$ A1 AG
+(b) $(2\sin x-1)(\sin x-1)=0$ M1
+$\sin x=\tfrac12$: $x=\dfrac{\pi}{6},\ \dfrac{5\pi}{6}$ A1A1
+$\sin x=1$: $x=\dfrac{\pi}{2}$ A1
+(c) Put $x=2\theta$; $0\leq\theta\leq\pi$ gives $0\leq x\leq2\pi$, the same interval as (b) M1
+$2\theta=\tfrac{\pi}{6},\ \tfrac{\pi}{2},\ \tfrac{5\pi}{6}$ A1
+$\theta=\dfrac{\pi}{12},\ \dfrac{\pi}{4},\ \dfrac{5\pi}{12}$ A1
+
+@st 10 Equations with compound angles
+(AHL) [No calculator]
+(a) Show that $\sin\left(x+\dfrac{\pi}{3}\right)+\sin\left(x-\dfrac{\pi}{3}\right)=\sin x$. [3]
+(b) Hence solve $\sin\left(x+\dfrac{\pi}{3}\right)+\sin\left(x-\dfrac{\pi}{3}\right)=\cos x$ for $0\leq x\leq2\pi$. [3]
+(c) Show that $\cos\left(x+\dfrac{\pi}{6}\right)-\cos\left(x-\dfrac{\pi}{6}\right)=-\sin x$. [2]
+(d) Hence solve $\cos\left(x+\dfrac{\pi}{6}\right)-\cos\left(x-\dfrac{\pi}{6}\right)=\sin^2x$ for $0\leq x\leq2\pi$. [2]
+= (a) $\sin x\cos\tfrac{\pi}{3}+\cos x\sin\tfrac{\pi}{3}+\sin x\cos\tfrac{\pi}{3}-\cos x\sin\tfrac{\pi}{3}$ M1A1
+$=2\sin x\times\tfrac12=\sin x$ A1 AG
+(b) $\sin x=\cos x\Rightarrow\tan x=1$ ($\cos x=0$ is not a solution, since then $\sin x=\pm1\neq0$) M1R1
+$x=\dfrac{\pi}{4},\ \dfrac{5\pi}{4}$ A1
+(c) $\left(\cos x\cos\tfrac{\pi}{6}-\sin x\sin\tfrac{\pi}{6}\right)-\left(\cos x\cos\tfrac{\pi}{6}+\sin x\sin\tfrac{\pi}{6}\right)$ M1
+$=-2\sin x\times\tfrac12=-\sin x$ A1 AG
+(d) $-\sin x=\sin^2x\Rightarrow\sin x(\sin x+1)=0$ M1
+$x=0,\ \pi,\ \dfrac{3\pi}{2},\ 2\pi$ A1
+
+@st 9 Where one graph is above another
+Let $f(x)=3\sin2x$ and $g(x)=2\cos x$, for $0\leq x\leq\pi$.
+(a) Show that $f(x)-g(x)=2\cos x(3\sin x-1)$. [2]
+(b) [Calculator] Hence find the $x$-coordinates of the points where the graphs of $f$ and $g$ meet, giving non-exact answers to 3 s.f. [4]
+(c) Hence find the set of values of $x$ for which $f(x)>g(x)$. [3]
+= (a) $3\sin2x-2\cos x=6\sin x\cos x-2\cos x$ M1 $=2\cos x(3\sin x-1)$ A1 AG
+(b) $\cos x=0$: $x=\dfrac{\pi}{2}$ A1
+$\sin x=\tfrac13$ M1: $x=0.340$ A1 or $x=\pi-0.340=2.80$ A1
+(c) Sign analysis of the two factors on each interval M1
+$0.340<x<\dfrac{\pi}{2}$ A1 and $2.80<x\leq\pi$ A1
+(Both factors are positive on the first interval and both negative on the second.)
+
+@st 10 A greenhouse thermostat
+The temperature in a greenhouse, $T^\circ$C, $t$ hours after midnight, is modelled by $T(t)=18-6\cos\left(\dfrac{\pi t}{12}\right)$, for $0\leq t<24$.
+(a) Write down the minimum temperature and the time at which it occurs. [2]
+(b) [No calculator] A heater is switched on whenever $T<15$. Find the times between which the heater is on, and the total time for which it is on each day. [4]
+(c) [Calculator] A vent opens whenever $T>22$. Find the length of time for which the vent is open each day. [4]
+= (a) $12^\circ$C A1 at midnight ($t=0$) A1
+(b) $18-6\cos\dfrac{\pi t}{12}<15\Rightarrow\cos\dfrac{\pi t}{12}>\dfrac12$ M1
+$\dfrac{\pi t}{12}<\dfrac{\pi}{3}$ or $\dfrac{\pi t}{12}>\dfrac{5\pi}{3}$ A1
+$0\leq t<4$ and $20<t<24$, i.e. from 8 pm until 4 am A1
+$8$ hours A1
+(c) $\cos\dfrac{\pi t}{12}<-\dfrac23$ M1
+$t=8.79$ and $t=15.21$ A1A1
+$6.43$ hours A1
+
+@st 16 Investigation: counting and adding solutions
+[No calculator] Let $k$ be a positive integer, and consider the equation $\sin(kx)=\dfrac12$ for $0\leq x<2\pi$.
+(a) For $k=1$, find the solutions and their sum. [2]
+(b) For $k=2$, find all the solutions and show that their sum is $3\pi$. [3]
+(c) For $k=3$, find the number of solutions and their sum. [3]
+(d) Conjecture, in terms of $k$, the number of solutions and their sum. [2]
+(e) Prove both of your conjectures. [6]
+= (a) $x=\dfrac{\pi}{6},\ \dfrac{5\pi}{6}$ A1; sum $=\pi$ A1
+(b) $0\leq2x<4\pi$: $2x=\tfrac{\pi}{6},\tfrac{5\pi}{6},\tfrac{13\pi}{6},\tfrac{17\pi}{6}$ M1
+$x=\tfrac{\pi}{12},\tfrac{5\pi}{12},\tfrac{13\pi}{12},\tfrac{17\pi}{12}$ A1
+Sum $=\dfrac{36\pi}{12}=3\pi$ A1 AG
+(c) $0\leq3x<6\pi$ gives $6$ solutions A1: $x=\tfrac{\pi}{18},\tfrac{5\pi}{18},\tfrac{13\pi}{18},\tfrac{17\pi}{18},\tfrac{25\pi}{18},\tfrac{29\pi}{18}$ A1
+Sum $=\dfrac{90\pi}{18}=5\pi$ A1
+(d) $2k$ solutions A1 with sum $(2k-1)\pi$ A1
+(e) $u=kx$ runs over $0\leq u<2k\pi$, which is $k$ complete periods of $\sin u$ M1
+Each period contains exactly two solutions, so there are $2k$ solutions R1
+$u=\tfrac{\pi}{6}+2m\pi$ and $u=\tfrac{5\pi}{6}+2m\pi$ for $m=0,1,\ldots,k-1$ A1
+Sum of the $u$-values $=k\left(\tfrac{\pi}{6}+\tfrac{5\pi}{6}\right)+2\times2\pi(0+1+\cdots+(k-1))$ M1
+$=k\pi+2\pi k(k-1)$ A1
+Dividing by $k$: sum of the $x$-values $=\pi+2\pi(k-1)=(2k-1)\pi$ A1 AG

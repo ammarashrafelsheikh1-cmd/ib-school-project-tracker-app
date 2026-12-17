@@ -1,0 +1,250 @@
+title: C.2 Wave model
+subject: IB Physics HL · Original question bank
+note: Original practice questions on C.2 (transverse and longitudinal travelling waves, wave speed, sound and electromagnetic waves, displacement–distance and displacement–time representations). Take the speed of light in a vacuum c = 3.00 × 10⁸ m s⁻¹ (data booklet). Graphs are described in words or tables.
+intro: A travelling wave transfers energy (and information) without a net transfer of the medium.
+intro: Transverse wave: the particles oscillate perpendicular to the direction of energy transfer. Longitudinal wave: the particles oscillate parallel to it, forming compressions and rarefactions.
+intro: $v = f\lambda$ and $f = \dfrac{1}{T}$. When a wave enters a new medium its frequency is unchanged; its speed and wavelength change.
+intro: A displacement–distance graph is a "snapshot" of the whole wave at one instant (it gives the wavelength); a displacement–time graph follows one particle (it gives the period).
+intro: Sound is a longitudinal mechanical wave and needs a medium. All electromagnetic waves are transverse and travel at $c$ in a vacuum.
+
+@mc
+Which statement describes a longitudinal wave?
+A. The particles of the medium oscillate parallel to the direction in which the wave transfers energy.
+B. The particles of the medium move along with the wave, carrying energy from the source to the receiver.
+C. The particles of the medium oscillate perpendicular to the direction in which the wave transfers energy.
+D. The particles of the medium oscillate in circles whose radius increases with the distance from the source.
+= A | In a longitudinal wave the oscillations are parallel to the direction of energy transfer, producing compressions and rarefactions. Perpendicular oscillation describes a transverse wave, and in any travelling wave the particles oscillate about fixed positions rather than travelling with the wave.
+
+@mc
+Which of the following is a longitudinal wave?
+A. A sound wave travelling through the air in a corridor
+B. A microwave signal travelling between two antennas
+C. A ripple travelling across the surface of a garden pond
+D. A pulse sent along a stretched rope by flicking one end sideways
+= A | Sound in air consists of compressions and rarefactions, with air molecules oscillating along the direction of travel. Microwaves are electromagnetic and therefore transverse; the sideways pulse on a rope is transverse; surface ripples on water are mainly transverse (the water particles move up and down as well as back and forth).
+
+@mc
+A wave on a stretched string has a frequency of 25 Hz and a wavelength of 0.48 m. What is the speed of the wave?
+A. 0.019 m s⁻¹
+B. 6.0 m s⁻¹
+C. 12 m s⁻¹
+D. 52 m s⁻¹
+= C | $v = f\lambda = 25 \times 0.48 = 12$ m s⁻¹. Dividing the wavelength by the frequency gives 0.019 m s⁻¹, dividing the frequency by the wavelength gives 52 m s⁻¹, and 6.0 m s⁻¹ uses half the wavelength.
+
+@mc
+A radio wave in a vacuum has a wavelength of 3.2 m. What is its frequency?
+A. 1.1 × 10⁻⁸ Hz
+B. 4.7 × 10⁷ Hz
+C. 9.4 × 10⁷ Hz
+D. 9.6 × 10⁸ Hz
+= C | $f = c/\lambda = 3.00 \times 10^8 / 3.2 = 9.4 \times 10^7$ Hz. Inverting the ratio gives $1.1 \times 10^{-8}$ Hz, multiplying gives $9.6 \times 10^8$ Hz, and $4.7 \times 10^7$ Hz is half the correct value.
+
+@mc
+A sound wave passes from air into water, where sound travels faster. What happens to the frequency and the wavelength of the wave?
+A. The frequency is unchanged and the wavelength decreases.
+B. The frequency is unchanged and the wavelength increases.
+C. The frequency increases and the wavelength is unchanged.
+D. The frequency decreases and the wavelength increases.
+= B | The frequency is set by the source, so it does not change at a boundary. Since $v = f\lambda$ and $v$ increases, the wavelength must increase. A change of frequency would mean that wavefronts are created or destroyed at the boundary.
+
+@mc
+A sound of frequency 850 Hz travels through air at 340 m s⁻¹. What is the distance between the centre of a compression and the centre of the nearest rarefaction?
+A. 0.10 m
+B. 0.20 m
+C. 0.40 m
+D. 0.80 m
+= B | $\lambda = v/f = 340/850 = 0.40$ m. A compression and the adjacent rarefaction are half a wavelength apart, so the distance is 0.20 m. The value 0.40 m is the distance between two compressions, 0.10 m is a quarter of a wavelength, and 0.80 m is two wavelengths.
+
+@mc
+A displacement–time graph for one particle in a travelling wave shows successive maxima at $t$ = 0.010 s and $t$ = 0.050 s. The wave speed is 3.2 m s⁻¹. What is the wavelength?
+A. 0.032 m
+B. 0.13 m
+C. 0.16 m
+D. 80 m
+= B | The period is the time between successive maxima, $T = 0.050 - 0.010 = 0.040$ s, so $\lambda = vT = 3.2 \times 0.040 = 0.13$ m (0.128 m). Using the time of the first maximum gives 0.032 m, using the time of the second maximum gives 0.16 m, and $v/T$ gives 80 m.
+
+@mc
+A transverse wave travels to the right along a rope. At one instant a particle P on the rope has zero displacement, and the nearest crest is a short distance to the left of P. What is the motion of P at this instant?
+A. It is moving upwards at its maximum speed.
+B. It is moving downwards at its maximum speed.
+C. It is at rest and about to move upwards.
+D. It is moving to the right at the wave speed.
+= A | The crest is moving towards P, so P is about to rise to a crest: it is moving upwards. A particle at zero displacement in a wave moves at its maximum speed. Particles in a transverse wave oscillate perpendicular to the direction of travel, so they do not move to the right with the wave; a particle is momentarily at rest only at a crest or trough.
+
+@mc
+Which list gives regions of the electromagnetic spectrum in order of increasing wavelength?
+A. Ultraviolet, visible, X-ray, infrared
+B. Visible, ultraviolet, microwave, radio
+C. X-ray, infrared, ultraviolet, radio
+D. Gamma ray, ultraviolet, infrared, microwave
+= D | In order of increasing wavelength: gamma, X-ray, ultraviolet, visible, infrared, microwave, radio. The other lists misplace X-rays (shorter than ultraviolet), ultraviolet (shorter than infrared) or visible light (longer than ultraviolet).
+
+@mc
+A longitudinal wave travels through a gas. Which describes the air molecules at the centre of a compression at one instant?
+A. They have maximum displacement and the pressure is at a maximum.
+B. They have maximum displacement and the pressure is at the average value.
+C. They have zero displacement and the pressure is at the average value.
+D. They have zero displacement and the pressure is at a maximum.
+= D | Molecules on either side of a compression are displaced towards its centre, so the molecules at the centre itself have zero displacement while the pressure there is greatest. Points of maximum displacement are midway between a compression and a rarefaction, where the pressure has its average value. Confusing pressure with displacement is the error in the other combinations.
+
+@mc
+Ultrasound used in a medical scan has a wavelength of 0.77 mm in soft tissue, where its speed is 1540 m s⁻¹. What is its frequency?
+A. 5.0 × 10⁻⁷ Hz
+B. 1.2 Hz
+C. 2.0 × 10³ Hz
+D. 2.0 × 10⁶ Hz
+= D | $f = v/\lambda = 1540 / (0.77 \times 10^{-3}) = 2.0 \times 10^6$ Hz. Forgetting to convert millimetres to metres gives $2.0 \times 10^3$ Hz, multiplying instead of dividing gives 1.2 Hz, and $\lambda/v$ gives $5.0 \times 10^{-7}$ Hz.
+
+@mc
+Which statement about sound waves and light waves is correct?
+A. Sound needs a medium, while light can travel through a vacuum.
+B. Both need a medium, but light travels faster through it.
+C. Both are transverse, but only light can be polarized.
+D. Light needs a medium, while sound can travel through a vacuum.
+= A | Sound is a mechanical wave: it is passed on by the particles of a medium, so it cannot cross a vacuum. Light is an electromagnetic wave and needs no medium. Sound in gases is longitudinal, not transverse.
+
+@mc
+Two points on a travelling wave are 0.15 m apart along the direction of travel. The wavelength is 0.60 m. What is the phase difference between the oscillations at the two points?
+A. $\dfrac{\pi}{4}$ rad
+B. $\dfrac{\pi}{2}$ rad
+C. $\pi$ rad
+D. $4\pi$ rad
+= B | The separation is $0.15/0.60 = 0.25$ of a wavelength, and one wavelength corresponds to $2\pi$ rad, so the phase difference is $0.25 \times 2\pi = \pi/2$ rad. $\pi$ rad would need half a wavelength, $\pi/4$ rad uses $\pi$ instead of $2\pi$ for a full wavelength, and $4\pi$ rad comes from inverting the ratio.
+
+@mc
+A student sends waves along a slinky spring by moving one end back and forth along the axis of the spring. She doubles the frequency of her hand movement without changing the tension in the spring. What happens to the wave?
+A. The speed doubles and the wavelength is unchanged.
+B. The speed doubles and the wavelength doubles.
+C. The speed is unchanged and the wavelength halves.
+D. The speed is unchanged and the wavelength doubles.
+= C | The wave speed depends on the properties of the spring (its tension and mass per unit length), not on the source, so it stays the same. From $\lambda = v/f$, doubling $f$ halves $\lambda$. The other options wrongly let the source change the wave speed or make $\lambda$ proportional to $f$.
+
+@sa 2
+Distinguish between a transverse wave and a longitudinal wave, giving one example of each.
+= Transverse: the oscillations of the medium are perpendicular to the direction of energy transfer; longitudinal: the oscillations are parallel to the direction of energy transfer [1]. Examples, one of each: transverse — any electromagnetic wave, a wave on a string, an S-wave in an earthquake; longitudinal — sound, a P-wave in an earthquake, compressions on a slinky [1].
+
+@sa 3
+A wave travels along a rope. The distance between adjacent crests is 1.2 m. An observer starts a stopwatch as one crest passes a post and stops it as the sixteenth crest passes the same post; the reading is 6.0 s. Calculate the speed of the wave.
+= 15 complete cycles pass in 6.0 s (not 16), so $T = 6.0/15 = 0.40$ s or $f = 2.5$ Hz [1]. $\lambda = 1.2$ m [1]. $v = f\lambda = 2.5 \times 1.2 = 3.0$ m s⁻¹ [1]. Award [2 max] for 3.2 m s⁻¹ (using 16 cycles).
+
+@sa 2
+Explain why sound cannot travel through a vacuum, whereas light can.
+= Sound is a mechanical wave: energy is passed on by the oscillation of particles of a medium (via collisions or forces between neighbouring particles), and a vacuum has no particles [1]. Light is an electromagnetic wave: oscillating electric and magnetic fields that sustain each other and need no medium [1].
+
+@sa 3
+During a storm, a walker hears thunder 4.5 s after seeing a lightning flash. The speed of sound in air is 340 m s⁻¹.
+(a) Estimate the distance from the walker to the lightning. [2]
+(b) Justify why the travel time of the light can be ignored. [1]
+= (a) $d = vt = 340 \times 4.5$ [1] $= 1.5 \times 10^3$ m (1530 m) [1].
+(b) The light takes $1530 / (3.00 \times 10^8) \approx 5 \times 10^{-6}$ s, which is negligible compared with 4.5 s [1].
+
+@sa 3
+A table gives the displacement $y$ of particles along a string at one instant, against their distance $x$ from one end.
+| $x$ / cm | 0 | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 |
+|---|---|---|---|---|---|---|---|---|---|
+| $y$ / mm | 0 | 3.0 | 0 | −3.0 | 0 | 3.0 | 0 | −3.0 | 0 |
+The frequency of the wave is 40 Hz. Determine the amplitude, the wavelength and the speed of the wave.
+= Amplitude = 3.0 mm [1]. Wavelength = 20 cm (the pattern repeats every 20 cm) [1]. $v = f\lambda = 40 \times 0.20 = 8.0$ m s⁻¹ [1]. ECF for the speed from a wrong wavelength.
+
+@sa 3
+An earthquake produces P-waves (longitudinal) that travel at 7.8 km s⁻¹ and S-waves (transverse) that travel at 4.5 km s⁻¹. A seismometer records the first S-wave 32 s after the first P-wave. Determine the distance from the seismometer to the source of the earthquake.
+= Time difference: $\dfrac{d}{4.5} - \dfrac{d}{7.8} = 32$ (with $d$ in km) [1]. $d\left(\dfrac{1}{4.5} - \dfrac{1}{7.8}\right) = 32$, so $d = 32/0.0940$ [1] $= 340$ km ($3.4 \times 10^5$ m) [1]. Award [1 max] for using a single speed with 32 s.
+
+@sa 2
+A microwave oven produces electromagnetic waves of frequency 2.45 GHz.
+(a) Calculate the wavelength of these microwaves in air (take the speed as $c$). [1]
+(b) State one property that these microwaves share with all other electromagnetic waves. [1]
+= (a) $\lambda = c/f = 3.00 \times 10^8 / 2.45 \times 10^9 = 0.122$ m [1].
+(b) Any one: they are transverse; they travel at $c$ in a vacuum; they need no medium; they consist of oscillating electric and magnetic fields; they can be polarized [1].
+
+@sa 3
+A wave travels along a long spring. Outline what information about the wave can be obtained from (a) a displacement–distance graph and (b) a displacement–time graph, and state what extra information is needed to find the wave speed from (b) alone.
+= (a) A displacement–distance graph shows the positions of all particles at one instant: it gives the amplitude and the wavelength [1].
+(b) A displacement–time graph follows one particle: it gives the amplitude and the period (hence the frequency) [1].
+To find the speed from (b) the wavelength (or the distance travelled by a crest in a known time) is also needed, then $v = \lambda/T$ [1].
+
+@sa 2
+Explain how a travelling wave on a rope can transfer energy from one end to the other although no part of the rope moves along the rope.
+= Each section of rope oscillates about its fixed equilibrium position, so there is no net movement of material along the rope [1]. Each section exerts forces on (does work on) the next section, so the energy of oscillation is passed along from section to section [1].
+
+@sa 2
+A light wave of frequency $5.0 \times 10^{14}$ Hz passes from air into glass, where its speed is $2.0 \times 10^8$ m s⁻¹. Calculate its wavelength in the glass and state its frequency in the glass.
+= $\lambda = v/f = 2.0 \times 10^8 / 5.0 \times 10^{14} = 4.0 \times 10^{-7}$ m (400 nm) [1]. The frequency is unchanged: $5.0 \times 10^{14}$ Hz [1].
+
+@st 8 Speed of sound with two microphones
+Two microphones are connected to the two inputs of an oscilloscope. A loudspeaker emits a continuous note of frequency 1000 Hz, and both microphones are placed in line with it. Microphone 1 stays fixed. Microphone 2 starts level with microphone 1, where the two traces are in phase, and is moved directly away from the loudspeaker. The traces are next in phase each time microphone 2 has moved a further whole wavelength. The student records that the traces have come back into phase 5 times when microphone 2 has moved 1.72 m. The uncertainty in this distance is ±0.02 m and the frequency of the signal generator is accurate to ±1%.
+(a) Explain why the traces come back into phase each time microphone 2 is moved by one wavelength. [2]
+(b) Calculate the wavelength and the speed of sound. [3]
+(c) Determine the absolute uncertainty in the speed of sound. [2]
+(d) Suggest why the student moved the microphone through five wavelengths rather than one. [1]
+= (a) The phase of the oscillation at a point depends on its distance from the source; moving one wavelength further adds a phase lag of $2\pi$ [1]. A phase difference of $2\pi$ is equivalent to no phase difference, so the traces are in phase again [1].
+(b) $\lambda = 1.72/5 = 0.344$ m [1]. $v = f\lambda$ [1] $= 1000 \times 0.344 = 344$ m s⁻¹ [1].
+(c) Percentage uncertainty $= \dfrac{0.02}{1.72} \times 100 + 1 = 1.2\% + 1\% = 2.2\%$ [1]. $\Delta v = 0.022 \times 344 \approx 7$ m s⁻¹, so $v = (344 \pm 7)$ m s⁻¹ [1]. Accept ±8 m s⁻¹.
+(d) The absolute uncertainty in the distance is the same for a larger distance, so the percentage uncertainty in $\lambda$ is about five times smaller [1].
+
+@st 8 Waves in a ripple tank
+A vibrating bar dips into the water of a ripple tank at a frequency of 12 Hz and produces straight wavefronts. A photograph shows that the distance from the 1st to the 11th bright line (wavefront) is 0.18 m.
+(a) Determine the wavelength of the water waves. [1]
+(b) Calculate the speed of the waves. [2]
+(c) The waves then pass over a region of shallower water, where their speed falls to 0.15 m s⁻¹. State, with a reason, what happens to the frequency of the waves. [1]
+(d) Calculate the wavelength in the shallow region. [2]
+(e) A small piece of cork floats on the water. Describe the motion of the cork as the waves pass it, and explain what this shows about energy transfer by waves. [2]
+= (a) There are 10 wavelengths between the 1st and 11th lines: $\lambda = 0.18/10 = 0.018$ m [1].
+(b) $v = f\lambda = 12 \times 0.018$ [1] $= 0.22$ m s⁻¹ (0.216 m s⁻¹) [1].
+(c) It stays at 12 Hz, because the frequency is fixed by the source (the same number of waves must leave the boundary per second as arrive at it) [1].
+(d) $\lambda = v/f = 0.15/12$ [1] $= 0.0125$ m (12.5 mm) [1].
+(e) The cork bobs up and down (oscillates) about a fixed position and is not carried along with the waves [1]. Energy is transferred by the wave without net transfer of the water (medium) [1].
+
+@st 9 Longitudinal waves on a slinky
+A long slinky spring lies on a smooth floor. A student moves one end of it back and forth along its length, making 4.0 complete oscillations per second. The centres of adjacent compressions are 0.65 m apart.
+(a) Describe the motion of one coil of the slinky as the wave passes. [2]
+(b) Calculate the speed of the wave. [2]
+(c) At one instant, coil X is at the centre of a compression and coil Y is at the centre of the next rarefaction. State (i) the distance between X and Y and (ii) the phase difference between their oscillations. [2]
+(d) The student now makes 8.0 oscillations per second, with the tension in the slinky unchanged. Determine the new distance between adjacent compressions. [2]
+(e) State one way in which the wave on the slinky differs from a sound wave in air, apart from the medium. [1]
+= (a) The coil oscillates back and forth about its equilibrium position [1], parallel to the length of the slinky (the direction of travel of the wave), at 4.0 Hz [1].
+(b) $v = f\lambda = 4.0 \times 0.65$ [1] $= 2.6$ m s⁻¹ [1].
+(c) (i) Half a wavelength, 0.33 m (0.325 m) [1]. (ii) $\pi$ rad (180°) [1].
+(d) The speed is unchanged because it depends on the slinky, not the source [1]. $\lambda = 2.6/8.0 = 0.33$ m (0.325 m) [1].
+(e) Any one valid difference: much lower speed; much lower frequency, below the range of hearing; the slinky wave is confined to one dimension while sound spreads out in three dimensions [1].
+
+@st 8 Radio and sound from a concert
+A concert is broadcast live by a radio station on a frequency of 98.5 MHz. A listener at home 42 km from the concert hall hears it on the radio. A member of the audience sits 34 m from the stage. The speed of sound in air is 340 m s⁻¹.
+(a) Calculate the wavelength of the radio waves. [2]
+(b) State two differences between radio waves and sound waves. [2]
+(c) The microphone on the stage is 1.0 m from the singer. Determine who hears a note from the singer first, the listener at home or the member of the audience, ignoring any processing delays. Show your working. [3]
+(d) Name one region of the electromagnetic spectrum whose waves have a shorter wavelength than visible light. [1]
+= (a) $\lambda = c/f = 3.00 \times 10^8 / 98.5 \times 10^6$ [1] $= 3.05$ m [1].
+(b) Any two: radio waves are transverse, sound waves are longitudinal; radio waves are electromagnetic and need no medium, sound is mechanical and needs one; radio waves travel at $3.00 \times 10^8$ m s⁻¹, sound at about 340 m s⁻¹ in air [1] [1].
+(c) Home listener: sound to the microphone takes $1.0/340 = 2.9 \times 10^{-3}$ s and the radio signal takes $42 \times 10^3 / 3.00 \times 10^8 = 1.4 \times 10^{-4}$ s, total about $3.1 \times 10^{-3}$ s [1]. Audience member: $34/340 = 0.10$ s [1]. The listener at home hears the note first (about 0.1 s earlier) [1].
+(d) Any one: ultraviolet; X-rays; gamma rays [1].
+
+@st 9 A wave on a string from two representations
+A wave travels in the $+x$ direction along a string. Two sets of observations are made.
+- At $t = 0$ there are crests at $x = 0$ and $x = 0.80$ m with a single trough midway between them. The amplitude is 12 mm.
+- The particle at $x = 0$ has maximum positive displacement at $t = 0$, maximum negative displacement at $t = 0.025$ s and maximum positive displacement again at $t = 0.050$ s.
+(a) State the wavelength and the period of the wave. [2]
+(b) Calculate the speed of the wave. [1]
+(c) Determine the phase difference between the oscillations of the particles at $x = 0$ and $x = 0.20$ m. [2]
+(d) State and explain the direction of motion of the particle at $x = 0.20$ m at $t = 0$. [2]
+(e) Calculate the distance travelled by a crest in 0.12 s. [1]
+(f) Explain why the particles at $x = 0$ and $x = 0.80$ m always have the same displacement. [1]
+= (a) $\lambda = 0.80$ m [1]. $T = 0.050$ s [1].
+(b) $v = \lambda/T = 0.80/0.050 = 16$ m s⁻¹ [1].
+(c) 0.20 m is a quarter of a wavelength [1], so the phase difference is $\pi/2$ rad (90°) [1].
+(d) At $t = 0$ the particle at $x = 0.20$ m has zero displacement and the crest at $x = 0$ is moving towards it [1], so it is moving upwards (in the positive displacement direction) at its maximum speed [1].
+(e) $d = vt = 16 \times 0.12 = 1.9$ m (1.92 m) [1]. ECF from (b).
+(f) They are exactly one wavelength apart, so they oscillate in phase (phase difference $2\pi$) [1].
+
+@st 8 Ultrasound depth finding
+An ultrasound probe emits short pulses of frequency 3.5 MHz into soft tissue, where the speed of sound is 1540 m s⁻¹. An echo from the surface of a bone is detected 65 μs after the pulse is emitted.
+(a) Calculate the wavelength of the ultrasound in the soft tissue. [2]
+(b) Determine the depth of the bone surface below the probe. [2]
+(c) Part of the pulse enters the bone, where the speed of sound is 4080 m s⁻¹. Calculate the wavelength in the bone. [2]
+(d) Explain why the frequency of the ultrasound is the same in the bone as in the tissue. [1]
+(e) Suggest why a higher frequency allows smaller structures to be distinguished. [1]
+= (a) $\lambda = v/f = 1540 / 3.5 \times 10^6$ [1] $= 4.4 \times 10^{-4}$ m (0.44 mm) [1].
+(b) The pulse travels to the bone and back: $2d = vt = 1540 \times 65 \times 10^{-6}$ [1], so $d = 0.050$ m (5.0 cm) [1]. Award [1 max] for 0.10 m.
+(c) $\lambda = 4080 / 3.5 \times 10^6$ [1] $= 1.2 \times 10^{-3}$ m (1.17 mm) [1].
+(d) The frequency is fixed by the source: the oscillations at the boundary drive the bone at the same rate as they arrive [1].
+(e) A higher frequency means a shorter wavelength, and detail smaller than about one wavelength cannot be resolved [1].

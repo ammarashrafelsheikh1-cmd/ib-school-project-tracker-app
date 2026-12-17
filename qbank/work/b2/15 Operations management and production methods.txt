@@ -1,0 +1,220 @@
+title: Operations management and production methods
+subject: IB Business Management SL · Original question bank
+note: Units 5.1 and 5.2: the role of operations management, its links with other business functions, ecological, social and economic sustainability in operations, and job, batch, mass/flow production and mass customisation. All organisations, people and places are invented.
+intro: Operations management turns inputs (land, labour, capital, enterprise, materials) into outputs (goods and services) efficiently, to the right quality and on time. It is linked to marketing (what and how much to produce), finance (budgets, investment) and HRM (staff numbers and skills).
+intro: Sustainable operations balance three dimensions: ecological (resource use, emissions, waste), social (fair treatment of workers and communities) and economic (long-term viability and profitability).
+intro: Job production: one-off, unique products made to individual customer requirements. Batch production: groups of identical products made together, then the process is changed for the next batch.
+intro: Mass (flow) production: large volumes of standardised products made continuously, often on a production line, with low unit costs. Mass customisation: combining the low unit costs of mass production with features tailored to each customer (e.g. choosing options online).
+
+@mc
+Which activity is the clearest example of operations management at a bakery chain?
+A. Designing a social media campaign for a new loaf
+B. Negotiating a bank loan to open three new shops
+C. Scheduling ovens and bakers to meet daily output
+D. Interviewing applicants for a new store manager post
+= C | Operations management is about turning inputs into outputs efficiently and on time, so scheduling ovens and bakers to meet the daily output is an operations task. The campaign is marketing, the loan is finance, and interviewing is human resource management.
+
+@mc
+Halberg Shipyards builds one cruise ship at a time, each designed to an individual customer's specification. Which production method does it use?
+A. Job production
+B. Batch production
+C. Mass production
+D. Mass customisation
+= A | Each ship is a unique, one-off product made to the customer's specification, which is job production. Batch production makes groups of identical items, mass production makes large volumes of standardised items, and mass customisation adds individual options to a mass-produced product.
+
+@mc
+Rosenthal Bakery bakes 600 white loaves, then cleans the mixers and bakes 400 rye loaves, then 300 seeded loaves. Which production method is this?
+A. Job production
+B. Mass production
+C. Batch production
+D. Flow production
+= C | Groups of identical products are made together, and the process changes between groups, which is batch production. Each loaf is not unique (not job production), and the bakery does not make one standardised product continuously (mass or flow production).
+
+@mc
+Velocity Trainers lets online customers choose the colours, sole type and a printed name for their running shoes, which are then made in a highly automated factory and delivered within a week. Which production method is this?
+A. Job production
+B. Batch production
+C. Flow production
+D. Mass customisation
+= D | Using automated, high-volume production while letting each customer tailor the product is mass customisation. Job production makes unique items by hand at high cost, batch production makes groups of identical items, and flow production makes one standardised product continuously.
+
+@mc
+What is the main advantage of mass production compared with job production?
+A. Products can be tailored to each customer's requirements.
+B. Workers find the work more varied and satisfying.
+C. Lower unit costs from economies of scale.
+D. It requires lower investment in machinery and equipment.
+= C | Producing large volumes of standardised products spreads fixed costs and allows specialisation, so average costs are low. Tailoring to individual customers and varied work are features of job production, and mass production usually needs higher, not lower, capital investment.
+
+@mc
+Which of the following is the clearest example of **social** sustainability in operations?
+A. A clothing factory pays its workers a living wage.
+B. A brewery cuts its water use per litre of beer by 30%.
+C. A furniture firm uses wood only from certified sustainable forests.
+D. A car plant raises its profit margin by reducing production costs.
+= A | Social sustainability concerns the fair treatment of workers and communities, such as paying a living wage. Cutting water use and certified timber are ecological sustainability, and higher profit margins relate to economic sustainability.
+
+@mc
+A drinks manufacturer's marketing department forecasts a 25% rise in demand next summer. Which operations decision does this most directly affect?
+A. The price charged for each drink
+B. The production capacity and staffing
+C. The theme of the advertising campaign
+D. The dividend paid to shareholders
+= B | Operations must plan capacity, materials and staff to meet forecast demand, so a forecast rise directly affects how much it must be able to produce. Price and advertising are marketing decisions, and dividends are a finance decision.
+
+@mc
+A batch producer of paints notices that its machines are idle for several hours each week while they are cleaned between colours. Which disadvantage of batch production does this show?
+A. Products cannot be varied to meet different customer needs.
+B. Workers become bored because they repeat a single task.
+C. Unit costs are very high because each product is unique.
+D. Downtime between batches reduces productive capacity.
+= D | In batch production machines must be reset or cleaned between batches, and this downtime is lost production time. Batch production does allow variety, unique products are a feature of job production, and boredom from a single repeated task is linked more with mass production.
+
+@mc
+Which statement best describes **economic** sustainability in operations?
+A. Production methods that reduce greenhouse gas emissions
+B. Operations that stay profitable in the long term
+C. Operations that support the well-being of local communities
+D. Production methods that use only renewable raw materials
+= B | Economic sustainability means the business can keep operating profitably over the long term without harming its future. Reducing emissions and using renewable materials are ecological sustainability, and supporting community well-being is social sustainability.
+
+@mc
+Bellweather Tailors makes made-to-measure suits. Which is the most likely disadvantage of this production method?
+A. Products cannot meet individual customer needs.
+B. High unit costs and long production times
+C. Workers need few skills to complete each suit.
+D. Large stocks of finished goods must be stored.
+= B | Made-to-measure suits are job production, which uses skilled labour and individual attention, so each item is expensive and slow to make. Job production does meet individual needs, requires highly skilled workers and is made to order, so little finished stock is held.
+
+@mc
+Which pair correctly matches a product with the production method most likely to be used?
+A. A made-to-order wedding cake: mass production
+B. A national newspaper's daily print run: job production
+C. Weekly runs of different flavours of ice cream: batch production
+D. A one-off bridge across a river: flow production
+= C | Ice cream made in runs of one flavour, then another, is batch production. A wedding cake made to order and a one-off bridge are job production, and a daily print run of hundreds of thousands of identical newspapers is mass (flow) production.
+
+@mc
+Tarn Valley Cement fits filters to its kiln chimneys, cutting dust emissions by 80%. The filters cost \$2 million, and the plant's profit falls for two years. Which statement best describes this decision?
+A. It improves ecological sustainability at a short-term economic cost.
+B. It improves economic sustainability at a social cost.
+C. It improves social sustainability but harms ecological sustainability.
+D. It has no effect on sustainability because profit falls.
+= A | Reducing dust emissions improves ecological sustainability (and may help local residents' health), but the cost lowers profit in the short term, a trade-off with economic sustainability. Falling profit is an economic cost, not a gain, and the filters help rather than harm the environment.
+
+@sa 2
+Define *operations management*.
+= Markscheme: The management of the process of converting inputs (resources) into outputs (goods and services) [1] efficiently, to the required quality and at the right time [1].
+
+@sa 2
+Define *mass customisation*.
+= Markscheme: A production method that combines the efficiency/low unit costs of mass production [1] with the ability to tailor products to individual customers' requirements (e.g. chosen features or personalisation) [1].
+
+@sa 2
+Outline **one** link between operations management and human resource management.
+= Markscheme: Operations decisions determine the number and skills of workers needed [1], e.g. introducing automated flow production requires retraining or redundancy, so HR must plan recruitment, training or dismissal accordingly [1]. Accept other valid links.
+
+@sa 4
+Explain **two** advantages of batch production for a small bakery.
+= Markscheme: Award [1] for each advantage and [1] for development in context, up to [4]. For example:
+- Variety [1]: the bakery can produce several types of bread and cakes using the same ovens, meeting different customer tastes [1].
+- Lower unit costs than job production [1]: equipment and ingredients are used for many identical items at once, spreading costs [1].
+- Flexibility [1]: batch sizes can be changed to match daily demand, reducing waste of perishable products [1].
+
+@sa 4
+Explain **two** disadvantages of flow (mass) production.
+= Markscheme: Award [1] for each disadvantage and [1] for development, up to [4]. For example:
+- High initial investment in machinery and production lines [1], which raises fixed costs and risk if demand falls [1].
+- Inflexibility [1]: the line is designed for one standardised product, so changing the product is slow and costly [1].
+- Repetitive work may demotivate workers [1], causing absence or labour turnover [1].
+- A breakdown at one stage can stop the whole line [1].
+
+@sa 4
+Explain **two** ways in which a hotel could make its operations more ecologically sustainable.
+= Markscheme: Award [1] for each method and [1] for development in context, up to [4]. For example:
+- Reduce energy use [1]: key-card switches turn off lights and air conditioning when rooms are empty, cutting emissions and costs [1].
+- Reduce water and laundry use [1]: guests can choose to reuse towels and sheets [1].
+- Reduce waste [1]: refillable toiletry dispensers replace single-use plastic bottles; food waste is composted [1].
+- Source locally [1] to reduce transport emissions [1].
+
+@sa 4
+Explain **one** conflict that might arise between the economic and ecological dimensions of sustainability in a mining company's operations.
+= Markscheme: Award up to [4]: Identifies the conflict, e.g. reducing pollution/restoring land after mining [1] requires costly filtration and rehabilitation [1], which raises costs and reduces profit or competitiveness, threatening economic sustainability [1]; however, long-term economic viability may depend on licences, reputation or avoiding fines, so the dimensions may also be complementary [1].
+
+@sa 2
+Outline **one** reason why a firm might move from batch production to flow production.
+= Markscheme: A rise in demand for a standardised product to high and stable levels [1], so continuous production lowers unit costs through economies of scale and removes downtime between batches [1].
+
+@sa 2
+Identify **two** inputs used by a restaurant in its operations.
+= Markscheme: Award [1] for each of two valid inputs, e.g. ingredients (raw materials); chefs and waiting staff (labour); kitchen equipment (capital); premises (land); the owner's ideas and risk-taking (enterprise). Max [2].
+
+@sa 4
+Explain **two** reasons why a business might adopt mass customisation rather than mass production.
+= Markscheme: Award [1] for each reason and [1] for development, up to [4]. For example:
+- Consumers increasingly want personalised products [1], so tailoring features can increase sales and customer loyalty [1].
+- Higher prices and added value [1]: customers are often willing to pay a premium for personalisation [1].
+- Made to order reduces stock [1], lowering storage costs and the risk of unsold goods [1].
+
+@st 16 Oriel Guitars
+Oriel Guitars (OG) is a partnership in the town of Lindvale. Its four luthiers (guitar makers) build about 120 handmade acoustic guitars a year, each to a customer's choice of woods, shape and decoration. Prices start at \$4 800, and customers wait up to nine months.
+OG receives many enquiries from students and beginners who cannot afford its prices. One partner, Sami Okonkwo, proposes a second range: a standard model made in batches of 50 in a new workshop with computer-controlled cutting machines. It would sell for \$650 through music shops. The new workshop and machines would cost \$380 000. The other partners fear that the new range could damage OG's reputation for craftsmanship.
+(a) Identify the production method OG currently uses. [1]
+(b) Explain **two** disadvantages of OG's current production method. [4]
+(c) Explain **one** link between the proposed batch production and OG's finance function. [3]
+(d) Discuss whether OG should introduce the batch-produced standard range. [8]
+= (a) Job production [1].
+(b) Award [1] for each disadvantage and [1] for development in context, up to [4]. For example:
+- High unit costs and prices [1]: skilled luthiers spend many hours on each guitar, so prices start at \$4 800, excluding students and beginners [1].
+- Limited capacity and long waiting times [1]: only about 120 guitars a year and waits of up to nine months may lose customers to rivals [1].
+- Dependence on a few highly skilled workers [1].
+(c) The \$380 000 investment in the workshop and machines must be financed [1], e.g. through partners' capital or a bank loan, adding interest costs [1]; finance must also budget for working capital, as materials for batches of 50 are bought before guitars are sold [1].
+(d) For:
+- New market segment (students and beginners); higher volume; lower unit costs from batch production and machines; spreads risk.
+- Revenue from music shops; may introduce customers who later buy handmade guitars.
+Against:
+- \$380 000 investment and risk; need to sell many guitars at \$650 to recover it.
+- Brand dilution: reputation for craftsmanship may suffer; existing customers may value exclusivity.
+- New skills needed (machine operation); management time diverted from handmade guitars.
+Conclusion: justified, e.g. proceed under a separate brand name, or start with outsourced production to test demand.
+Level guide: [1–2] limited; [3–4] some analysis, one-sided; [5–6] balanced analysis using the case; [7–8] balanced, well-applied analysis with a substantiated conclusion.
+
+@st 18 Greenvale Dairy
+Greenvale Dairy (GD) produces milk, yoghurt and cheese in the region of Ostmark. Its operations director has collected the following data:
+| Indicator | 2023 | 2025 |
+|---|---|---|
+| Water used per litre of milk processed | 3.2 litres | 2.6 litres |
+| Plastic packaging per year | 410 tonnes | 450 tonnes |
+| Average hourly wage compared with regional average | 96% | 104% |
+| Net profit margin | 6.1% | 3.8% |
+GD has invested in water recycling and pays above regional wages, but profit margins have fallen as supermarkets demand lower prices. A major supermarket customer now wants all suppliers to switch to recyclable packaging, which would raise GD's packaging costs by 12%.
+(a) Using the data, outline **one** improvement in ecological sustainability and **one** in social sustainability at GD. [4]
+(b) Explain why GD's economic sustainability may be at risk. [4]
+(c) Evaluate whether GD should switch to recyclable packaging. [10]
+= (a) Ecological: water use per litre of milk fell from 3.2 to 2.6 litres (about 19%) [1], reducing pressure on water resources [1]. Social: wages rose from 96% to 104% of the regional average [1], improving workers' living standards and fairness [1].
+(b) Net profit margin fell from 6.1% to 3.8% [1] because supermarkets demand lower prices while GD pays higher wages and invested in recycling [1]; if margins keep falling, GD may not be able to fund investment or survive [1]; dependence on powerful supermarket buyers increases risk [1].
+(c) For switching:
+- Keeps a major customer; losing it would threaten economic sustainability.
+- Reduces ecological impact of 450 tonnes of plastic (which rose); improves reputation with consumers.
+- Possible future legislation on packaging; first-mover advantage.
+Against:
+- 12% rise in packaging costs further squeezes a 3.8% margin.
+- Supermarkets may refuse higher prices.
+- Recyclable packaging is only beneficial if it is actually recycled.
+Conclusion: justified, e.g. switch, but negotiate a price increase or longer contract with the supermarket, and seek savings elsewhere (e.g. lighter packaging).
+Level guide: [1–2] limited; [3–4] some analysis, one-sided; [5–6] analysis of both sides with some use of the data; [7–8] balanced, well-applied analysis with a conclusion; [9–10] balanced, insightful evaluation using the data, with a substantiated judgement.
+
+@st 10 Brightpath Bicycles
+Brightpath Bicycles makes 90 000 identical city bicycles a year on a flow production line. Sales have fallen because customers increasingly want bicycles in their own choice of colour, frame size and accessories. A consultant suggests a move to mass customisation, with customers ordering online and the factory producing each bicycle to order using flexible robots.
+(a) Define *flow production*. [2]
+(b) Explain **two** advantages of mass customisation for Brightpath. [4]
+(c) Explain **two** operational challenges Brightpath may face in moving to mass customisation. [4]
+= (a) The continuous production of large volumes of a standardised product [1], where each unit moves from one stage of production to the next without stopping, often on a production line [1].
+(b) Award [1] for each advantage and [1] for development, up to [4]. For example:
+- Meets customer demand for individual features [1], which may reverse falling sales and allow higher prices [1].
+- Keeps low unit costs of automated, high-volume production [1].
+- Made to order, so less stock of unsold bicycles [1].
+(c) Award [1] for each challenge and [1] for development, up to [4]. For example:
+- Investment in flexible robots and an online ordering system [1], raising fixed costs and risk [1].
+- Complex scheduling and supply of many different parts and colours [1], which may cause delays [1].
+- Retraining workers for new processes [1].

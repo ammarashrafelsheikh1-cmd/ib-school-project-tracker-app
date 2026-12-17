@@ -1,0 +1,349 @@
+title: S1.3 Electron configurations
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Questions marked (HL) go beyond the SL syllabus. Use h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, $N_A$ = 6.02 × 10²³ mol⁻¹.
+intro: An emission line is produced when an electron falls from a higher to a lower energy level and emits a photon: $\Delta E = hf = hc/\lambda$.
+intro: Hydrogen: transitions to n = 1 give the UV series, to n = 2 the visible series. Lines converge (get closer together) at higher energy because the levels get closer together.
+intro: Main level n holds $2n^2$ electrons. Sublevels: s (1 orbital), p (3), d (5), f (7). Each orbital holds 2 electrons of opposite spin (Pauli).
+intro: Aufbau order: 1s 2s 2p 3s 3p 4s 3d 4p. Hund's rule: electrons occupy orbitals of a sublevel singly, with parallel spins, before pairing.
+intro: Exceptions: Cr [Ar]3d⁵4s¹ and Cu [Ar]3d¹⁰4s¹. Transition metals lose 4s electrons before 3d electrons when forming ions.
+
+@mc
+What is the full electron configuration of a sulfur atom?
+A. 1s² 2s² 2p⁶ 3s² 3p⁴
+B. 1s² 2s² 2p⁶ 3s² 3p⁶
+C. 1s² 2s² 2p⁶ 3p⁶
+D. 1s² 2s² 2p⁸ 3s² 3p²
+= A | Sulfur has 16 electrons. Filling 1s, 2s, 2p, 3s and then 3p leaves 4 electrons in 3p. A p sublevel can hold at most 6, so 2p⁸ is impossible.
+
+@mc
+What is the maximum number of electrons in the n = 3 main energy level?
+A. 8
+B. 9
+C. 18
+D. 32
+= C | $2n^2 = 2(3)^2 = 18$: 3s (2) + 3p (6) + 3d (10). Nine is the number of orbitals, not electrons.
+
+@mc
+How many orbitals are there in a d sublevel?
+A. 1
+B. 3
+C. 5
+D. 10
+= C | A d sublevel has five orbitals, holding up to 10 electrons.
+
+@mc
+What is the condensed electron configuration of iron, Fe?
+A. [Ar] 3d⁸
+B. [Ar] 3d⁶ 4s²
+C. [Ar] 4s² 4p⁶
+D. [Ar] 3d⁵ 4s¹ 4p²
+= B | Fe has 26 electrons, 8 more than argon. 4s fills before 3d, giving 4s² and then 3d⁶.
+
+@mc
+What is the electron configuration of the {{Fe^3+}} ion?
+A. [Ar] 3d⁵
+B. [Ar] 3d³ 4s²
+C. [Ar] 3d⁶ 4s²
+D. [Ar] 3d⁴ 4s¹
+= A | Iron loses its two 4s electrons first and then one 3d electron: 3d⁶4s² becomes 3d⁵.
+
+@mc
+Which atom has the electron configuration [Ar] 3d¹⁰ 4s¹?
+A. Potassium
+B. Zinc
+C. Gallium
+D. Copper
+= D | 18 + 10 + 1 = 29 electrons, copper. Copper is one of the two exceptions in the first row: a full 3d sublevel is more stable than 3d⁹4s².
+
+@mc
+How many unpaired electrons are there in a ground-state nitrogen atom?
+A. 1
+B. 2
+C. 3
+D. 5
+= C | 1s² 2s² 2p³. By Hund's rule the three 2p electrons occupy separate 2p orbitals with parallel spins.
+
+@mc
+Which statement describes Hund's rule?
+A. Each orbital can hold a maximum of two electrons with opposite spins.
+B. Electrons fill the lowest energy sublevel first.
+C. Electrons in the same atom cannot have the same energy.
+D. Electrons occupy degenerate orbitals singly, with parallel spins, before pairing.
+= D | Two electrons per orbital with opposite spins is the Pauli exclusion principle; filling the lowest sublevel first is the Aufbau principle; electrons in the same sublevel can have the same energy.
+
+@mc
+Which electron transition in a hydrogen atom emits the photon of highest energy?
+A. n = 2 → n = 1
+B. n = 3 → n = 2
+C. n = 5 → n = 2
+D. n = 6 → n = 3
+= A | Energy levels get closer together as n increases, so the gap from 2 to 1 is larger than the whole gap from ∞ to 2. Any transition ending at n = 1 emits more energy than one ending at n = 2 or 3.
+
+@mc
+In which region of the electromagnetic spectrum are the lines produced when electrons in hydrogen fall to the n = 2 level?
+A. Infrared
+B. X-ray
+C. Ultraviolet
+D. Visible
+= D | Transitions to n = 2 give the visible (Balmer) series. Those to n = 1 are in the UV; those to n = 3 are in the IR.
+
+@mc
+What happens to the lines in the hydrogen emission spectrum as their frequency increases?
+A. They become further apart.
+B. They become brighter.
+C. They stay equally spaced.
+D. They become closer together.
+= D | The energy levels converge at higher n, so the energy differences, and the lines, converge at high frequency.
+
+@mc
+Which statement about a line emission spectrum is correct?
+A. It contains all wavelengths of visible light.
+B. It is produced when electrons move from lower to higher energy levels.
+C. It shows that electrons in atoms have only certain allowed energies.
+D. It is the same for every element.
+= C | Only specific wavelengths appear, so only specific energy differences exist. Emission happens when electrons fall to lower levels; each element has its own pattern.
+
+@mc
+What is the relationship between the energy, frequency and wavelength of electromagnetic radiation?
+A. Higher energy means higher frequency and longer wavelength.
+B. Higher energy means lower frequency and shorter wavelength.
+C. Higher energy means higher frequency and shorter wavelength.
+D. Energy depends only on the intensity of the radiation.
+= C | $E = hf$ and $c = f\lambda$: energy is proportional to frequency and inversely proportional to wavelength.
+
+@mc
+Which sublevel is filled immediately after 4s?
+A. 3d
+B. 4p
+C. 4d
+D. 5s
+= A | Aufbau order: …3p, 4s, 3d, 4p. The 3d sublevel is slightly higher in energy than 4s in atoms of K and Ca.
+
+@mc
+Which species has the electron configuration 1s² 2s² 2p⁶?
+A. {{Na}}
+B. {{F}}
+C. {{Ne+}}
+D. {{O^2-}}
+= D | {{O^2-}} has 8 + 2 = 10 electrons. Na has 11, F has 9 and {{Ne+}} has 9.
+
+@mc
+How many electrons are in p orbitals in a chlorine atom?
+A. 5
+B. 6
+C. 10
+D. 11
+= D | 1s² 2s² 2p⁶ 3s² 3p⁵: 6 electrons in 2p plus 5 in 3p.
+
+@mc
+What is the electron configuration of {{Cu^2+}}?
+A. [Ar] 3d⁹
+B. [Ar] 3d⁷ 4s²
+C. [Ar] 3d⁸ 4s¹
+D. [Ar] 3d¹⁰ 4s¹
+= A | Cu is [Ar]3d¹⁰4s¹. It loses the 4s electron and then one 3d electron.
+
+@mc
+Which element has the most unpaired electrons in its ground state?
+A. Fe
+B. Mn
+C. Ni
+D. Cr
+= D | Cr [Ar]3d⁵4s¹ has 6 unpaired electrons. Mn (3d⁵4s²) has 5, Fe (3d⁶4s²) has 4 and Ni (3d⁸4s²) has 2.
+
+@mc
+Which orbital diagram for the 2p sublevel of a ground-state oxygen atom is correct?
+A. ↑↓ ↑↓ ( )
+B. ↑↓ ↑ ↑
+C. ↑↓ ↑↓ ↑↓
+D. ↑↓ ↑ ↓
+= B | Oxygen has four 2p electrons. Hund's rule: one pair and two singly occupied orbitals with parallel spins. In D the single electrons have opposite spins, which is not the ground state. Six arrows would mean six electrons.
+
+@mc
+What is the shape of an s orbital and of a p orbital?
+A. s: spherical; p: dumbbell
+B. s: dumbbell; p: spherical
+C. s: spherical; p: spherical
+D. s: dumbbell; p: four-lobed
+= A | s orbitals are spherical; each p orbital has two lobes (dumbbell) along one axis.
+
+@mc
+How many electrons does a bromine atom have in its outer main energy level?
+A. 5
+B. 7
+C. 17
+D. 35
+= B | Br: [Ar]3d¹⁰4s²4p⁵. The outer level is n = 4, with 4s² 4p⁵ = 7 electrons. The 3d electrons belong to n = 3.
+
+@mc
+Which pair of species have the same electron configuration?
+A. {{Mn^2+}} and {{Fe^3+}}
+B. {{Cr^3+}} and {{V^3+}}
+C. {{Cu+}} and {{Ni^2+}}
+D. {{Fe^2+}} and {{Co^2+}}
+= A | Both are [Ar]3d⁵. {{Cr^3+}} is 3d³ and {{V^3+}} 3d²; {{Cu+}} 3d¹⁰ and {{Ni^2+}} 3d⁸; {{Fe^2+}} 3d⁶ and {{Co^2+}} 3d⁷.
+
+@mc
+Electrons in excited hydrogen atoms fall from n = 4 to lower levels. How many different spectral lines can be produced?
+A. 3
+B. 4
+C. 6
+D. 10
+= C | Possible transitions: 4→3, 4→2, 4→1, 3→2, 3→1, 2→1. Six lines.
+
+@mc
+What does the convergence limit in the hydrogen UV series correspond to?
+A. An electron moving from n = 1 to n = 2
+B. An electron moving from n = ∞ to n = 1
+C. An electron moving from n = 2 to n = 1
+D. The splitting of a hydrogen molecule into atoms
+= B | At the convergence limit the electron falls from n = ∞ (outside the atom) to n = 1. The energy of this transition equals the ionization energy of hydrogen.
+
+@mc
+What is the total number of atomic orbitals in the n = 4 main energy level?
+A. 4
+B. 8
+C. 16
+D. 32
+= C | $n^2$ = 16: one 4s, three 4p, five 4d and seven 4f orbitals. They hold 32 electrons.
+
+@mc
+Which element in period 4 has three unpaired 4p electrons?
+A. Gallium
+B. Arsenic
+C. Selenium
+D. Vanadium
+= B | As: [Ar]3d¹⁰4s²4p³. The three 4p electrons occupy separate orbitals. Vanadium has three unpaired electrons too, but they are 3d electrons.
+
+@mc
+An atom has the configuration 1s² 2s² 2p⁶ 3s¹ 3p¹. What can be concluded?
+A. The atom is magnesium in its ground state.
+B. The atom is magnesium in an excited state.
+C. The atom is aluminium in its ground state.
+D. The configuration is impossible.
+= B | 12 electrons is magnesium. In the ground state it would be 3s²; one electron has been promoted to 3p, so it is excited.
+
+@mc
+Sodium street lamps emit yellow light of wavelength 589 nm. What is the energy of one photon of this light?
+A. 1.17 × 10⁻³⁰ J
+B. 3.38 × 10⁻¹⁹ J
+C. 3.38 × 10⁻¹⁰ J
+D. 2.03 × 10⁻¹⁹ J
+= B | $E = hc/\lambda = (6.63\times10^{-34})(3.00\times10^{8})/(589\times10^{-9}) = 3.38\times10^{-19}$ J. Forgetting to convert nm to m gives the 10⁻¹⁰ answer.
+
+@sa 3
+Write the full electron configurations of (a) a phosphorus atom, (b) a calcium ion, {{Ca^2+}}, (c) a vanadium atom.
+= (a) 1s² 2s² 2p⁶ 3s² 3p³ [1]. (b) 1s² 2s² 2p⁶ 3s² 3p⁶ [1]. (c) 1s² 2s² 2p⁶ 3s² 3p⁶ 3d³ 4s² (or …4s² 3d³) [1].
+
+@sa 2
+Draw the orbital diagram (arrows in boxes) for the valence electrons of a ground-state carbon atom and state how many unpaired electrons it has.
+= 2s: ↑↓; 2p: ↑ ↑ in two separate boxes with parallel spins, third box empty [1]. Two unpaired electrons [1].
+
+@sa 2
+State the condensed electron configuration of chromium and explain why it differs from the configuration predicted by the Aufbau principle.
+= [Ar] 3d⁵ 4s¹ [1]. A half-filled 3d sublevel is more stable; 3d and 4s are close in energy, so having six singly occupied orbitals gives lower overall energy than 3d⁴4s² [1].
+
+@sa 2
+Explain why the {{Zn^2+}} ion has the configuration [Ar] 3d¹⁰ and not [Ar] 3d⁸ 4s².
+= Zn is [Ar]3d¹⁰4s² [1]. When the atom forms an ion, the 4s electrons are removed first because, once 3d is occupied, the 4s electrons are in the outer shell/higher in energy [1].
+
+@sa 3
+Distinguish between a continuous spectrum and a line spectrum, and state which is produced by excited hydrogen atoms.
+= Continuous spectrum: all wavelengths/frequencies present within a range, with no gaps [1]. Line spectrum: only specific/discrete wavelengths, as separate lines on a dark background [1]. Hydrogen produces a line spectrum [1].
+
+@sa 3
+Explain how the line emission spectrum of hydrogen provides evidence for energy levels in atoms.
+= Each line has a fixed frequency/energy [1]; it is produced by an electron falling from a higher to a lower energy level, emitting a photon equal to the energy difference [1]; only discrete lines appear, so electrons can only have certain fixed energies (energy is quantized) [1].
+
+@sa 2
+Explain why the lines in the visible region of the hydrogen spectrum converge at higher frequencies.
+= The energy levels get closer together as n increases [1]; so the energy differences between successive transitions to n = 2 become smaller, and the lines get closer together at higher frequency/energy [1].
+
+@sa 2
+The red line in the hydrogen spectrum has a wavelength of 656 nm. Calculate the energy, in J, of one photon of this light.
+= $E = hc/\lambda = \dfrac{(6.63\times10^{-34})(3.00\times10^{8})}{656\times10^{-9}}$ [1] $= 3.03\times10^{-19}$ J [1].
+
+@sa 2
+State the number of (a) orbitals in a 4f sublevel and (b) electrons that can occupy the n = 2 main energy level.
+= (a) 7 [1]. (b) 8 [1].
+
+@sa 2
+Two elements in period 3 have atoms with exactly two unpaired electrons in the ground state. Identify both elements and give their configurations.
+= Silicon, [Ne] 3s² 3p² [1]. Sulfur, [Ne] 3s² 3p⁴ [1].
+
+@sa 3
+Deduce the condensed electron configurations of {{Co}}, {{Co^2+}} and {{Co^3+}}.
+= Co: [Ar] 3d⁷ 4s² [1]. {{Co^2+}}: [Ar] 3d⁷ [1]. {{Co^3+}}: [Ar] 3d⁶ [1].
+
+@sa 2
+Outline the difference between an orbital and a sublevel.
+= An orbital is a region of space where there is a high probability of finding an electron, holding at most two electrons [1]. A sublevel is a group of orbitals of the same type and energy within a main level, e.g. the three 2p orbitals [1].
+
+@sa 2
+Explain why two electrons in the same orbital must have opposite spins.
+= Pauli exclusion principle: no two electrons in an atom can have the same set of quantum numbers/identical states [1]. Two electrons in one orbital share n, sublevel and orbital, so they must differ in spin [1].
+
+@sa 2
+(HL) The convergence limit of the UV series of hydrogen is at a wavelength of 91.2 nm. Calculate the first ionization energy of hydrogen in kJ mol⁻¹.
+= $E = hc/\lambda = 2.18\times10^{-18}$ J per atom [1]. $\times N_A$ and ÷ 1000: 1310 kJ mol⁻¹ (1313 accepted) [1].
+
+@sa 2
+An element has the configuration [Kr] 5s² 4d¹⁰ 5p². Identify the element and state its period and group.
+= 36 + 2 + 10 + 2 = 50: tin (Sn) [1]. Period 5, group 14 [1].
+
+@st 8 The hydrogen spectrum
+The diagram of the visible emission spectrum of hydrogen shows four lines at 410, 434, 486 and 656 nm.
+(a) State the colour of the 656 nm line. [1]
+(b) Identify the lower energy level involved in all four transitions. [1]
+(c) Deduce the upper energy level for the 656 nm line, giving a reason. [2]
+(d) Calculate the frequency of the 486 nm line. [2]
+(e) Predict, with a reason, where the next line after 410 nm would appear. [2]
+= (a) Red [1].
+(b) n = 2 [1].
+(c) n = 3 [1]: it is the lowest-energy (longest-wavelength) line, so it comes from the smallest possible energy drop to n = 2 [1].
+(d) $f = c/\lambda = 3.00\times10^{8}/486\times10^{-9}$ [1] $= 6.17\times10^{14}$ s⁻¹ [1].
+(e) At a slightly shorter wavelength than 410 nm (about 397 nm), very close to it [1]; the lines converge because the higher levels are closer together [1].
+
+@st 7 Chromium and copper
+Chromium and copper are both first-row transition elements whose configurations do not follow the simple Aufbau pattern.
+(a) Write the condensed electron configuration of a copper atom. [1]
+(b) State the number of unpaired electrons in a chromium atom. [1]
+(c) Write the configurations of {{Cu+}} and {{Cu^2+}}. [2]
+(d) (HL) Suggest, with reference to their configurations, why {{Cu+}} compounds are usually colourless while {{Cu^2+}} compounds are coloured. [2]
+(e) State which sublevel of a chromium atom is half-filled. [1]
+= (a) [Ar] 3d¹⁰ 4s¹ [1].
+(b) 6 [1].
+(c) {{Cu+}}: [Ar] 3d¹⁰ [1]; {{Cu^2+}}: [Ar] 3d⁹ [1].
+(d) {{Cu+}} has a full 3d sublevel, so no d–d electron transitions are possible [1]; {{Cu^2+}} has a partially filled 3d sublevel, so electrons can move between split d orbitals by absorbing visible light [1].
+(e) 3d (and also 4s) [1].
+
+@st 7 Building up configurations
+Element Q is in period 4. Its atom has five 3d electrons and two 4s electrons.
+(a) Identify Q. [1]
+(b) Draw the orbital diagram for the 3d and 4s electrons of Q. [2]
+(c) State the electron configuration of the $\text{Q}^{2+}$ ion. [1]
+(d) Compare the number of unpaired electrons in Q and in $\text{Q}^{2+}$. [1]
+(e) Explain why $\text{Q}^{2+}$ ions are particularly stable. [2]
+= (a) Manganese, Mn [1].
+(b) 3d: five boxes each with one ↑ (parallel spins) [1]; 4s: one box with ↑↓ [1].
+(c) [Ar] 3d⁵ [1].
+(d) Both have 5 unpaired electrons [1].
+(e) The 3d sublevel is exactly half-filled [1]; this arrangement has symmetrical electron distribution/minimal repulsion between paired electrons, so it is lower in energy [1].
+
+@st 6 Excited atoms
+A sample of lithium vapour is heated in a flame and emits a red line at 671 nm.
+(a) Describe what happens to electrons in lithium atoms as the vapour is heated and then emits light. [2]
+(b) Calculate the energy, in kJ mol⁻¹, corresponding to this line. [2]
+(c) Explain why the flame colour of lithium is different from that of sodium. [2]
+= (a) Electrons absorb energy and are promoted to higher energy levels (excited state) [1]; they fall back to lower levels, emitting photons whose energy equals the energy gap [1].
+(b) $E = hc/\lambda = 2.96\times10^{-19}$ J per photon [1]; × $N_A$ ÷ 1000 = 178 kJ mol⁻¹ [1].
+(c) The two elements have different nuclear charges/electron arrangements, so different energy gaps between levels [1]; different energy differences give photons of different wavelengths/colours [1].
+
+@st 5 Electron configuration rules
+A student writes the following for a nitrogen atom: 1s² 2s² 2p_x² 2p_y¹.
+(a) Identify the rule the student has broken and state it. [2]
+(b) Write the correct orbital diagram for the 2p electrons. [1]
+(c) A second student writes the configuration of potassium as 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹. State why this is incorrect for the ground state. [2]
+= (a) Hund's rule [1]: electrons occupy each orbital of a sublevel singly, with parallel spins, before any pairing [1].
+(b) $2p_x^1\,2p_y^1\,2p_z^1$, three singly occupied boxes with parallel spins [1].
+(c) In potassium the 4s sublevel is lower in energy than 3d [1], so the 19th electron goes into 4s: [Ar]4s¹ [1].

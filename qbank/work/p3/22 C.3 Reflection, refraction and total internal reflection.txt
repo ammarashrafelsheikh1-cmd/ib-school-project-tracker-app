@@ -1,0 +1,227 @@
+title: C.3 Reflection, refraction and total internal reflection
+subject: IB Physics HL · Original question bank
+note: Original practice questions on the wave-phenomena part of C.3 dealing with wavefronts and rays, reflection, refraction, Snell's law, refractive index, critical angle and total internal reflection. Take c = 3.00 × 10⁸ m s⁻¹ (data booklet) and the refractive index of air as 1.00. Angles are measured from the normal unless stated otherwise.
+intro: A wavefront joins points that are in phase; rays show the direction of energy transfer and are perpendicular to the wavefronts.
+intro: Reflection: angle of incidence = angle of reflection, both measured from the normal.
+intro: Snell's law: $\dfrac{n_1}{n_2} = \dfrac{\sin\theta_2}{\sin\theta_1} = \dfrac{v_2}{v_1}$, with refractive index $n = \dfrac{c}{v}$.
+intro: Total internal reflection happens when a wave meets a boundary with a medium of lower refractive index (higher wave speed) at an angle of incidence greater than the critical angle $\theta_c$, where $\sin\theta_c = \dfrac{n_2}{n_1}$.
+intro: Crossing a boundary changes the speed and wavelength but not the frequency.
+
+@mc
+Which statement about wavefronts and rays is correct?
+A. Rays are perpendicular to the wavefronts and join points that oscillate in phase.
+B. Rays are parallel to the wavefronts and show the direction of energy transfer.
+C. Rays are perpendicular to the wavefronts and show the direction of energy transfer.
+D. Rays are parallel to the wavefronts and join points that oscillate in phase.
+= C | Wavefronts join points that are in phase; rays are drawn perpendicular to them and show the direction in which the wave carries energy. Joining in-phase points is the property of a wavefront, not a ray.
+
+@mc
+A ray of light strikes a plane mirror. The ray makes an angle of 25° with the surface of the mirror. What is the angle of reflection?
+A. 25°
+B. 50°
+C. 65°
+D. 130°
+= C | Angles of incidence and reflection are measured from the normal, so the angle of incidence is $90° - 25° = 65°$ and the angle of reflection is also 65°. Using the angle to the surface gives 25°, and 50° and 130° are the angles between the incident and reflected rays for the two wrong readings of the angle.
+
+@mc
+Light in air strikes the flat surface of a glass block of refractive index 1.52 at an angle of incidence of 40°. What is the angle of refraction?
+A. 25.0°
+B. 26.3°
+C. 65.0°
+D. 77.7°
+= A | $\sin\theta_2 = \sin 40°/1.52 = 0.423$, so $\theta_2 = 25.0°$. Dividing the angle itself by 1.52 gives 26.3°, multiplying $\sin 40°$ by 1.52 gives 77.7°, and 65.0° is the angle between the refracted ray and the surface.
+
+@mc
+The speed of light in a liquid is $2.25 \times 10^8$ m s⁻¹. What is the refractive index of the liquid?
+A. 0.750
+B. 1.33
+C. 2.25
+D. 6.75
+= B | $n = c/v = 3.00 \times 10^8 / 2.25 \times 10^8 = 1.33$. The ratio $v/c$ gives 0.750, which is impossible for a material, while 2.25 and 6.75 come from using the speed alone or multiplying the two speeds' leading figures.
+
+@mc
+What is the critical angle for light travelling in water (refractive index 1.33) towards a boundary with air?
+A. 36.9°
+B. 41.2°
+C. 48.8°
+D. 53.1°
+= C | $\sin\theta_c = 1/1.33 = 0.752$, so $\theta_c = 48.8°$. 41.2° is the complement of the critical angle, while 53.1° and 36.9° come from using the tangent instead of the sine.
+
+@mc
+Under which conditions does total internal reflection occur?
+A. The wave travels towards a medium of higher refractive index and the angle of incidence is larger than the critical angle.
+B. The wave travels towards a medium of lower refractive index and the angle of incidence is smaller than the critical angle.
+C. The wave travels towards a medium of higher refractive index and the angle of incidence is smaller than the critical angle.
+D. The wave travels towards a medium of lower refractive index and the angle of incidence is larger than the critical angle.
+= D | Total internal reflection requires the wave to be travelling into a slower medium (lower refractive index) at more than the critical angle. Going into a medium of higher refractive index the ray bends towards the normal, so a refracted ray always exists, and below the critical angle part of the wave is refracted out.
+
+@mc
+Light of wavelength 600 nm in air enters glass of refractive index 1.50. What is the wavelength of the light in the glass?
+A. 267 nm
+B. 400 nm
+C. 600 nm
+D. 900 nm
+= B | The frequency is unchanged and the speed falls by a factor 1.50, so $\lambda = 600/1.50 = 400$ nm. Multiplying by 1.50 gives 900 nm; 600 nm assumes the wavelength does not change; 267 nm divides by $1.50^2$.
+
+@mc
+A ray of light in water (refractive index 1.33) strikes the water surface at an angle of incidence of 30°. What is the angle between the emerging ray and the normal in the air?
+A. 22.1°
+B. 41.7°
+C. 48.3°
+D. 60.0°
+= B | $1.33 \sin 30° = 1.00 \sin\theta$, so $\sin\theta = 0.665$ and $\theta = 41.7°$. Dividing $\sin 30°$ by 1.33 gives 22.1° (bending towards the normal, which is wrong for a ray going into air), 48.3° is the angle to the surface, and 60.0° is the complement of the angle of incidence.
+
+@mc
+What is the critical angle for light in glass of refractive index 1.50 at a boundary with water of refractive index 1.33?
+A. 27.5°
+B. 41.8°
+C. 48.8°
+D. 62.5°
+= D | $\sin\theta_c = n_2/n_1 = 1.33/1.50 = 0.887$, so $\theta_c = 62.5°$. 41.8° is the critical angle for glass and air, 48.8° is for water and air, and 27.5° is the complement of the correct answer.
+
+@mc
+Why is the core of an optical fibre surrounded by a cladding of lower refractive index?
+A. So that light travels faster in the core than in the cladding and reaches the end of the fibre sooner.
+B. So that light can be totally internally reflected at the core–cladding boundary while the core surface is protected.
+C. So that light entering the cladding is refracted back towards the axis and keeps its original direction.
+D. So that light is absorbed in the cladding whenever it meets the core–cladding boundary at a small angle.
+= B | Total internal reflection needs the outer medium to have a lower refractive index than the core. The cladding keeps scratches, dirt and contact with other fibres away from the reflecting surface, so the reflection stays total. Light is slower, not faster, in the core, which has the higher refractive index.
+
+@mc
+Straight water waves pass obliquely from deep water into shallow water, where they travel more slowly. Which describes what happens?
+A. The wavelength decreases and the rays bend towards the normal.
+B. The wavelength increases and the rays bend towards the normal.
+C. The wavelength decreases and the rays bend away from the normal.
+D. The wavelength is unchanged and the rays bend towards the normal.
+= A | The frequency is unchanged, so a lower speed means a shorter wavelength ($\lambda = v/f$). Entering a slower medium, the waves bend towards the normal, just as light does entering glass. The other combinations reverse the bending or the change in wavelength.
+
+@mc
+A ray of light travels inside a glass block of refractive index 1.50 and strikes a glass–air surface at an angle of incidence of 45°. What happens at the surface?
+A. The ray is totally internally reflected, because 45° is greater than the critical angle of about 42°.
+B. The ray is refracted into the air at 45°, because the angle of incidence is less than 90°.
+C. The ray is refracted into the air at about 28°, because light bends towards the normal at the boundary.
+D. The ray is refracted along the surface, because 45° is equal to the critical angle for glass.
+= A | The critical angle is $\sin^{-1}(1/1.50) = 41.8°$. Since 45° exceeds this, there is no refracted ray and all the light is reflected. A ray leaving glass bends away from the normal, not towards it, and the critical angle is 41.8°, not 45°.
+
+@mc
+Light travels from medium X into medium Y. The angle of incidence in X is 30° and the angle of refraction in Y is 45°. Which statement is correct?
+A. Y has a higher refractive index than X and light is faster in Y.
+B. Y has a lower refractive index than X and light is slower in Y.
+C. Y has a higher refractive index than X and light is slower in Y.
+D. Y has a lower refractive index than X and light is faster in Y.
+= D | The ray bends away from the normal, so Y is optically less dense: $n_Y < n_X$, and since $v = c/n$ light is faster in Y. Each other option either reverses the refractive indices or links a higher refractive index with a higher speed.
+
+@mc
+In an experiment, light passes from air into a transparent plastic. The angle of incidence is 55° and the angle of refraction is 33°. What is the refractive index of the plastic?
+A. 0.665
+B. 1.46
+C. 1.50
+D. 1.67
+= C | $n = \sin 55°/\sin 33° = 0.819/0.545 = 1.50$. Taking the ratio of the angles gives 1.67, inverting the ratio of the sines gives 0.665 (less than 1, impossible), and the ratio of the cosines of the two angles gives 1.46.
+
+@sa 2
+State what is meant by the refractive index of a material and explain why it cannot be less than 1.
+= The refractive index is the ratio of the speed of light in a vacuum to the speed of light in the material, $n = c/v$ [1]. Light cannot travel faster in a material than in a vacuum, so $v \leq c$ and $n \geq 1$ [1].
+
+@sa 3
+A ray of light in air strikes the surface of a liquid at an angle of incidence of 50°. The angle of refraction is 32°.
+(a) Calculate the refractive index of the liquid. [2]
+(b) Calculate the speed of light in the liquid. [1]
+= (a) $n = \dfrac{\sin 50°}{\sin 32°}$ [1] $= 1.45$ [1].
+(b) $v = c/n = 3.00 \times 10^8 / 1.45 = 2.08 \times 10^8$ m s⁻¹ [1]. ECF from (a).
+
+@sa 3
+Explain, in terms of wavefronts, why a wave changes direction when it crosses a boundary between two media at an angle.
+= The wavefronts meet the boundary at an angle, so one end of each wavefront crosses into the new medium before the other end [1]. The part in the new medium travels at a different speed (for example more slowly) while the rest continues at the original speed [1]. The wavefront therefore turns (its parts cover different distances in the same time), so the direction of travel, which is perpendicular to the wavefronts, changes [1].
+
+@sa 2
+A type of flint glass has a refractive index of 1.58.
+(a) Calculate the critical angle for light travelling from this glass towards air. [1]
+(b) State the two conditions needed for total internal reflection. [1]
+= (a) $\theta_c = \sin^{-1}(1/1.58) = 39.3°$ [1].
+(b) Light must travel towards a medium of lower refractive index AND meet the boundary at an angle of incidence greater than the critical angle (both needed) [1].
+
+@sa 3
+In a ripple tank, straight waves travel at 0.30 m s⁻¹ in deep water. They cross a straight boundary into shallow water, where their speed is 0.20 m s⁻¹. The angle between the wave direction and the normal to the boundary in the deep water is 40°.
+(a) Calculate the angle between the wave direction and the normal in the shallow water. [2]
+(b) Calculate the ratio $\dfrac{\lambda_{\text{shallow}}}{\lambda_{\text{deep}}}$. [1]
+= (a) $\dfrac{\sin\theta_2}{\sin 40°} = \dfrac{0.20}{0.30}$ [1], so $\theta_2 = 25.4°$ [1].
+(b) The frequency is unchanged, so $\lambda_{\text{shallow}}/\lambda_{\text{deep}} = 0.20/0.30 = 0.67$ [1].
+
+@sa 2
+A ray of light travels upwards through water (refractive index 1.33) and meets the water surface at an angle of incidence of 55°. Determine whether any of the light passes into the air.
+= Critical angle $= \sin^{-1}(1/1.33) = 48.8°$ [1]. 55° is greater than 48.8°, so the light is totally internally reflected and none passes into the air [1]. Accept the alternative: $1.33 \sin 55° = 1.09 > 1$, so no angle of refraction exists [1], hence total internal reflection [1].
+
+@sa 3
+A ray passes from glass of refractive index 1.50 into a transparent liquid. The angle of incidence in the glass is 50° and the angle of refraction in the liquid is 60°.
+(a) Calculate the refractive index of the liquid. [2]
+(b) State whether light travels faster in the glass or in the liquid. [1]
+= (a) $1.50 \sin 50° = n \sin 60°$ [1], so $n = 1.33$ [1].
+(b) In the liquid, since it has the lower refractive index (the ray bends away from the normal) [1].
+
+@sa 2
+A small lamp emits light equally in all directions. Describe the shape of the wavefronts and the directions of the rays (a) close to the lamp and (b) at a very large distance from the lamp.
+= (a) Close to the lamp the wavefronts are spherical (circles in a two-dimensional diagram) centred on the lamp, and the rays point radially outwards [1].
+(b) Far away a small section of each wavefront is approximately plane (straight), and the rays are approximately parallel [1].
+
+@sa 2
+A light ray strikes a plane mirror at an angle of incidence of 20°. The mirror is then rotated by 10° so that the angle of incidence increases. Calculate the angle through which the reflected ray turns.
+= Before: angle between incident and reflected ray $= 2 \times 20° = 40°$; after: $2 \times 30° = 60°$ [1]. The reflected ray turns through 20° (twice the rotation of the mirror) [1].
+
+@st 10 Refractive index with a semicircular block
+A student directs a narrow beam of light at the centre of the flat face of a semicircular acrylic block, so that the light enters the block through the flat face and leaves through the curved face without further bending. She measures the angle of incidence $i$ in air and the angle of refraction $r$ in the block.
+| $i$ / ° | 10 | 20 | 30 | 40 | 50 | 60 |
+|---|---|---|---|---|---|---|
+| $r$ / ° | 7 | 13 | 20 | 26 | 31 | 36 |
+| $\sin r$ | 0.122 | 0.225 | 0.342 | 0.438 | 0.515 | 0.588 |
+| $\sin i$ | 0.174 | 0.342 | 0.500 | 0.643 | 0.766 | 0.866 |
+(a) Explain why the light leaving the block through the curved face does not change direction. [1]
+(b) State the graph the student should plot to obtain a straight line through the origin, and how she obtains the refractive index from it. [2]
+(c) A line of best fit through the data has a gradient of 1.48. State the refractive index and calculate the speed of light in the acrylic. [2]
+(d) The protractor can be read to ±1°. Suggest why the value of $r$ = 7° contributes least reliably to the result. [2]
+(e) The student reverses the block so that the light enters through the curved face and strikes the flat face from inside the acrylic. Predict the angle at which total internal reflection first occurs, and describe what she would observe as the angle of incidence increases past this value. [3]
+= (a) The light travels along a radius, so it meets the curved surface along the normal (angle of incidence 0°) [1].
+(b) Plot $\sin i$ (y-axis) against $\sin r$ (x-axis) [1]; the gradient equals the refractive index $n$ [1]. Accept $\sin r$ against $\sin i$ with $n = 1/\text{gradient}$.
+(c) $n = 1.48$ [1]; $v = c/n = 3.00 \times 10^8/1.48 = 2.03 \times 10^8$ m s⁻¹ [1].
+(d) The absolute uncertainty of ±1° is a much larger fraction of 7° (about 14%) than of 36° (about 3%) [1], so the ratio $\sin i / \sin r$ for this point has the largest percentage uncertainty (it gives 1.42, the most different from the mean) [1].
+(e) $\theta_c = \sin^{-1}(1/1.48) = 42.5°$ [1]. Below this angle a refracted ray emerges along with a weak reflected ray; as the angle approaches 42.5° the refracted ray grazes the surface and becomes fainter while the reflection becomes brighter [1]; above 42.5° there is no refracted ray and all the light is reflected back into the block [1].
+
+@st 9 Light in an optical fibre
+A step-index optical fibre has a core of refractive index 1.50 and a cladding of refractive index 1.40. The fibre is straight and 1.0 km long.
+(a) Calculate the critical angle at the core–cladding boundary. [2]
+(b) A ray enters the flat end of the fibre from air at an angle $\alpha$ to the axis. Determine the largest value of $\alpha$ for which the ray is totally internally reflected at the core–cladding boundary. [3]
+(c) A ray travelling along the axis and a ray reflected at the critical angle enter the fibre at the same instant. Show that the time difference between them at the far end is about $0.36\ \mu\text{s}$. [3]
+(d) Suggest one way in which the time difference in (c) could be reduced. [1]
+= (a) $\sin\theta_c = 1.40/1.50$ [1], $\theta_c = 69.0°$ [1].
+(b) At the critical angle the ray makes $90° - 69.0° = 21.0°$ with the axis inside the core [1]. At the end face: $1.00 \sin\alpha = 1.50 \sin 21.0°$ [1], so $\alpha = 32.6°$ [1].
+(c) Axial ray: $t_1 = \dfrac{L n}{c} = \dfrac{1000 \times 1.50}{3.00 \times 10^8} = 5.00\ \mu\text{s}$ [1]. The zig-zag ray travels a path $L/\sin\theta_c$ (or $L/\cos 21.0°$) $= 1071$ m [1], taking $5.36\ \mu\text{s}$, so the difference is about $0.36\ \mu\text{s}$ [1].
+(d) Any one: make the refractive indices of core and cladding closer; use a narrower (monomode) core; restrict the angles at which light enters the fibre [1].
+
+@st 8 Lamp at the bottom of a pool
+A small lamp lies on the bottom of a swimming pool 2.0 m below the surface of still water. The refractive index of water is 1.33. Seen from above, light from the lamp leaves the water only through a bright circle on the surface.
+(a) Explain why light leaves the water only through a circle. [2]
+(b) Calculate the radius of the circle. [3]
+(c) A ray from the lamp reaches the surface at a point 1.5 m horizontally from the point directly above the lamp. Calculate the angle between this ray and the vertical after it enters the air. [3]
+= (a) Rays reaching the surface beyond a certain distance meet it at angles of incidence greater than the critical angle [1], so they are totally internally reflected; only rays inside a cone of half-angle $\theta_c$ escape, which meet the surface inside a circle [1].
+(b) $\theta_c = \sin^{-1}(1/1.33) = 48.8°$ [1]. $r = 2.0 \tan 48.8°$ [1] $= 2.3$ m (2.28 m) [1].
+(c) Angle of incidence: $\tan^{-1}(1.5/2.0) = 36.9°$ [1]. $1.33 \sin 36.9° = \sin\theta$ [1], $\theta = 52.9°$ [1].
+
+@st 7 Prism periscope
+A periscope uses two right-angled isosceles glass prisms (angles 90°, 45°, 45°) of refractive index 1.50. Light enters one short face of each prism along the normal and strikes the long face (hypotenuse) from inside the glass.
+(a) State the angle of incidence at the hypotenuse. [1]
+(b) Show that the light is totally internally reflected at the hypotenuse when the prism is in air, and state the angle through which the light is turned. [3]
+(c) The periscope floods, so that the hypotenuse of each prism is in contact with water of refractive index 1.33. Determine whether the periscope still works by total internal reflection. [3]
+= (a) 45° [1].
+(b) $\theta_c = \sin^{-1}(1/1.50) = 41.8°$ [1]. 45° > 41.8°, so the light is totally internally reflected [1]. The light is turned through 90° [1].
+(c) New critical angle $= \sin^{-1}(1.33/1.50) = 62.5°$ [1]. 45° is now less than the critical angle [1], so most of the light is refracted into the water and the periscope no longer works by total internal reflection (only a weak partial reflection remains) [1].
+
+@st 8 Waves at a sloping beach
+Straight ocean waves of period 8.0 s approach a straight shoreline. In deep water offshore their wavelength is 120 m. Closer to the shore the water is shallower and the wave speed is 9.0 m s⁻¹. In the deep water the wavefronts make an angle of 40° with the line of the shore.
+(a) Calculate the wave speed in the deep water. [1]
+(b) Calculate the wavelength in the shallower water. [2]
+(c) Determine the angle between the wavefronts and the shoreline in the shallower water. [3]
+(d) Use your answer to (c) to explain why waves tend to arrive almost parallel to a beach. [2]
+= (a) $v = \lambda/T = 120/8.0 = 15$ m s⁻¹ [1].
+(b) The period is unchanged [1], so $\lambda = vT = 9.0 \times 8.0 = 72$ m [1].
+(c) The angle between the wavefronts and the boundary equals the angle between the rays and the normal [1]. $\sin\theta_2 = \dfrac{9.0}{15}\sin 40°$ [1], $\theta_2 = 22.7°$ [1].
+(d) As the water gets shallower the speed keeps decreasing, so the waves keep bending towards the normal [1]; the angle between the wavefronts and the shore therefore keeps decreasing until the wavefronts are nearly parallel to the shore [1].

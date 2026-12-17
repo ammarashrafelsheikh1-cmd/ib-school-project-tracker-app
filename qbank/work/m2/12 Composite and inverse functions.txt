@@ -1,0 +1,299 @@
+title: Composite and inverse functions
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 2.5 (composite functions, inverse functions, restricting a domain, the graph of an inverse as a reflection in y = x) and AHL 2.14 (self-inverse functions). Questions marked (AHL) go beyond SL. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given.
+intro: $(f\circ g)(x)=f(g(x))$: apply $g$ first, then $f$. In general $f\circ g\neq g\circ f$.
+intro: The domain of $f\circ g$ contains the values of $x$ in the domain of $g$ for which $g(x)$ lies in the domain of $f$.
+intro: $f^{-1}$ exists only if $f$ is one-to-one; then $(f\circ f^{-1})(x)=(f^{-1}\circ f)(x)=x$. The domain of $f^{-1}$ is the range of $f$, and the range of $f^{-1}$ is the domain of $f$.
+intro: To find $f^{-1}$: write $y=f(x)$, make $x$ the subject, then swap $x$ and $y$. The graph of $y=f^{-1}(x)$ is the reflection of $y=f(x)$ in the line $y=x$.
+intro: A function that is not one-to-one (e.g. a quadratic) can be given an inverse by restricting its domain, for example to one side of its vertex.
+intro: (AHL) $f$ is self-inverse when $f(f(x))=x$ for all $x$ in its domain, i.e. $f^{-1}=f$; its graph is symmetric about $y=x$.
+
+@mc
+[No calculator] Let $f(x)=3x-1$ and $g(x)=x^2+2$. Find $(g\circ f)(2)$.
+A. $11$
+B. $17$
+C. $27$
+D. $30$
+= C | $f(2)=5$ is applied first, then $g(5)=25+2=27$. $17$ is $(f\circ g)(2)=f(6)$, the composition in the wrong order; $30$ multiplies $f(2)\times g(2)$; $11$ adds $f(2)+g(2)$.
+
+@mc
+[No calculator] Let $f(x)=\dfrac{2x+1}{x-3}$, $x\neq3$. Find $f^{-1}(x)$.
+A. $\dfrac{x-3}{2x+1}$
+B. $\dfrac{2x-1}{x+3}$
+C. $\dfrac{3x-1}{x-2}$
+D. $\dfrac{3x+1}{x-2}$
+= D | From $y=\dfrac{2x+1}{x-3}$: $xy-3y=2x+1$, so $x(y-2)=3y+1$ and $x=\dfrac{3y+1}{y-2}$; swapping gives $f^{-1}(x)=\dfrac{3x+1}{x-2}$. The reciprocal $\dfrac{x-3}{2x+1}$ confuses $f^{-1}$ with $\dfrac1f$; $\dfrac{3x-1}{x-2}$ has a sign slip when collecting terms; $\dfrac{2x-1}{x+3}$ just changes the signs in $f$.
+
+@mc
+The function $f(x)=x^2+4x$ is defined for $x\geq k$. Find the least value of $k$ for which $f$ has an inverse function.
+A. $-4$
+B. $-2$
+C. $0$
+D. $2$
+= B | $f(x)=(x+2)^2-4$ has its vertex at $x=-2$, so $f$ is one-to-one on $x\geq-2$ but not on any larger interval of the form $x\geq k$. $-4$ is a zero of $f$ (on $x\geq-4$ the values between $-4$ and $0$ are taken twice); $0$ and $2$ give inverses but are not the least such values; $2$ also comes from the sign slip $x=-\tfrac{b}{2a}=2$.
+
+@mc
+[No calculator] Let $f(x)=2x+5$. The function $g$ is such that $(f\circ g)(x)=6x-1$. Find $g(x)$.
+A. $3x-3$
+B. $3x+2$
+C. $6x-6$
+D. $12x+3$
+= A | $f(g(x))=2g(x)+5=6x-1$, so $g(x)=\dfrac{6x-6}{2}=3x-3$. $12x+3$ is $f(6x-1)$, composing the wrong way round; $6x-6$ forgets to divide by $2$; $3x+2$ divides $6x-1$ by $2$ and adds $5$ instead of subtracting it first.
+
+@mc
+Let $f(x)=\sqrt{x}$, $x\geq0$, and $g(x)=9-x^2$, $x\in\mathbb{R}$. What is the largest possible domain of $f\circ g$?
+A. $-3\leq x\leq3$
+B. $x\leq9$
+C. $x\geq0$
+D. $x\leq-3$ or $x\geq3$
+= A | $f(g(x))=\sqrt{9-x^2}$ needs $g(x)\geq0$, i.e. $x^2\leq9$, so $-3\leq x\leq3$. $x\leq9$ treats the condition as $9-x\geq0$; $x\geq0$ is the domain of $f$ only; $x\leq-3$ or $x\geq3$ solves $9-x^2\leq0$ (the inequality reversed).
+
+@mc
+The function $f$ is one-to-one and $f(3)=8$. Which point must lie on the graph of $y=2f^{-1}(x)$?
+A. $(3,\ 16)$
+B. $(6,\ 8)$
+C. $(8,\ 6)$
+D. $(16,\ 3)$
+= C | $f(3)=8$ means $f^{-1}(8)=3$, so when $x=8$, $y=2\times3=6$. $(3,16)$ belongs to $y=2f(x)$; $(6,8)$ doubles the wrong coordinate after reflecting; $(16,3)$ belongs to $y=f^{-1}\left(\tfrac{x}{2}\right)$, a horizontal stretch.
+
+@mc
+(AHL) Which of the following functions is self-inverse?
+A. $f(x)=\dfrac{1}{x+1},\ x\neq-1$
+B. $f(x)=\dfrac{2x+3}{x+2},\ x\neq-2$
+C. $f(x)=\dfrac{x}{2}+2$
+D. $f(x)=\dfrac{2x+3}{x-2},\ x\neq2$
+= D | For $f(x)=\dfrac{2x+3}{x-2}$: $f(f(x))=\dfrac{2\cdot\frac{2x+3}{x-2}+3}{\frac{2x+3}{x-2}-2}=\dfrac{7x}{7}=x$. (In general $\dfrac{ax+b}{cx+d}$ is self-inverse when $d=-a$.) With $+2$ in the denominator, $f(0)=1.5$ but $f(1.5)=\tfrac{12}{7}\neq0$; $\dfrac{1}{x+1}$ has inverse $\dfrac1x-1$; $\dfrac x2+2$ has inverse $2x-4$.
+
+@sa 6
+[No calculator] Let $f(x)=2x-3$ and $g(x)=x^2+1$.
+(a) Find $(f\circ g)(x)$ and $(g\circ f)(x)$. [3]
+(b) Solve $(f\circ g)(x)=(g\circ f)(x)$, giving your answers in exact form. [3]
+= (a) $(f\circ g)(x)=2(x^2+1)-3=2x^2-1$ A1
+$(g\circ f)(x)=(2x-3)^2+1$ M1 $=4x^2-12x+10$ A1
+(b) $2x^2-1=4x^2-12x+10\Rightarrow2x^2-12x+11=0$ M1
+$x=\dfrac{12\pm\sqrt{144-88}}{4}$ A1
+$x=3\pm\dfrac{\sqrt{14}}{2}$ A1 (accept $\dfrac{6\pm\sqrt{14}}{2}$)
+
+@sa 5
+[No calculator] Let $f(x)=3+\ln(2x-1)$, $x>\tfrac12$.
+(a) Find $f^{-1}(x)$. [3]
+(b) Write down the domain and the range of $f^{-1}$. [2]
+= (a) $y-3=\ln(2x-1)\Rightarrow2x-1=\mathrm{e}^{y-3}$ M1A1
+$f^{-1}(x)=\dfrac{\mathrm{e}^{x-3}+1}{2}$ A1
+(b) Domain $x\in\mathbb{R}$ (the range of $f$) A1
+Range $f^{-1}(x)>\tfrac12$ (the domain of $f$) A1
+
+@sa 7
+[No calculator] Let $f(x)=x^2-6x+11$, $x\geq3$.
+(a) Find $f^{-1}(x)$ and state its domain. [4]
+(b) Solve $f(x)=f^{-1}(x)$. [3]
+= (a) $f(x)=(x-3)^2+2$ M1
+$y-2=(x-3)^2\Rightarrow x=3+\sqrt{y-2}$ (positive root since $x\geq3$) M1R1
+$f^{-1}(x)=3+\sqrt{x-2}$, $x\geq2$ A1
+(b) $f$ is increasing, so the graphs meet on $y=x$: $x^2-6x+11=x$ M1
+$x^2-7x+11=0\Rightarrow x=\dfrac{7\pm\sqrt5}{2}$ A1
+Only $x=\dfrac{7+\sqrt5}{2}\ (\approx4.62)$ satisfies $x\geq3$ A1
+
+@sa 5
+The functions $f$ and $g$ are defined on the set $\{1,2,3,4,5\}$ by the table.
+| $x$ | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| $f(x)$ | 3 | 5 | 4 | 1 | 2 |
+| $g(x)$ | 2 | 4 | 1 | 5 | 3 |
+(a) Find $f(g(2))$ and $(g\circ f)(2)$. [2]
+(b) Find $(f\circ f)(1)$. [1]
+(c) Find $g^{-1}(1)$ and $(f^{-1}\circ g)(4)$. [2]
+= (a) $f(g(2))=f(4)=1$ A1; $g(f(2))=g(5)=3$ A1
+(b) $f(f(1))=f(3)=4$ A1
+(c) $g(3)=1$, so $g^{-1}(1)=3$ A1
+$g(4)=5$ and $f(2)=5$, so $(f^{-1}\circ g)(4)=f^{-1}(5)=2$ A1
+
+@sa 3
+[No calculator] Let $f(x)=ax+3$ and $g(x)=2x-1$, where $a$ is a constant. Find the value of $a$ for which $(f\circ g)(x)=(g\circ f)(x)$ for all $x$.
+= $(f\circ g)(x)=a(2x-1)+3=2ax-a+3$ and $(g\circ f)(x)=2(ax+3)-1=2ax+5$ M1A1
+Equating constant terms: $-a+3=5$, so $a=-2$ A1
+
+@sa 5
+[No calculator] Let $h(x)=\sqrt{x+4}-1$, $x\geq-4$.
+(a) Write down the range of $h$. [1]
+(b) Find $h^{-1}(x)$, stating its domain and range. [4]
+= (a) $h(x)\geq-1$ A1
+(b) $y+1=\sqrt{x+4}\Rightarrow x=(y+1)^2-4$ M1A1
+$h^{-1}(x)=(x+1)^2-4$ A1
+Domain $x\geq-1$, range $h^{-1}(x)\geq-4$ A1
+
+@sa 4
+(AHL) [No calculator] Let $f(x)=\dfrac{3x-5}{x-3}$, $x\neq3$.
+(a) Show that $f$ is self-inverse. [3]
+(b) State the geometrical property of the graph of $f$ that follows from (a). [1]
+= (a) $f(f(x))=\dfrac{3\left(\frac{3x-5}{x-3}\right)-5}{\frac{3x-5}{x-3}-3}$ M1
+$=\dfrac{9x-15-5x+15}{3x-5-3x+9}$ (multiplying through by $x-3$) A1
+$=\dfrac{4x}{4}=x$, so $f^{-1}=f$ A1 AG
+(b) The graph is symmetric about the line $y=x$ (its reflection in $y=x$ is itself) A1
+
+@sa 5
+[No calculator] Let $f(x)=\dfrac{1}{x-2}$, $x\neq2$, and $g(x)=x^2+1$, $x\in\mathbb{R}$.
+(a) Find $(f\circ g)(x)$ and state the largest possible domain of $f\circ g$. [2]
+(b) Find the range of $f\circ g$. [3]
+= (a) $(f\circ g)(x)=\dfrac{1}{x^2-1}$ A1, domain $x\neq\pm1$ A1
+(b) $x^2-1\geq-1$, with $x^2-1\neq0$ M1
+For $-1<x<1$: $-1\leq x^2-1<0$, so $(f\circ g)(x)\leq-1$ A1
+For $|x|>1$, $x^2-1$ takes all positive values, so $(f\circ g)(x)>0$; range $y\leq-1$ or $y>0$ A1
+
+@sa 5
+[No calculator] Let $f(x)=2x+1$ and write $f^n$ for $f$ composed with itself $n$ times, so $f^2=f\circ f$.
+(a) Find $f^2(x)$ and $f^3(x)$. [2]
+(b) Show that $f^n(x)=2^n(x+1)-1$ satisfies $f^{n+1}(x)=f\left(f^n(x)\right)$. [2]
+(c) Hence solve $f^{5}(x)=95$. [1]
+= (a) $f^2(x)=2(2x+1)+1=4x+3$ A1; $f^3(x)=2(4x+3)+1=8x+7$ A1
+(b) $f\left(f^n(x)\right)=2\left[2^n(x+1)-1\right]+1$ M1
+$=2^{n+1}(x+1)-1$, which is the formula with $n+1$ in place of $n$ A1 AG
+(c) $32(x+1)-1=95\Rightarrow x=2$ A1
+
+@sa 5
+[No calculator] Let $f(x)=x^3+x+1$, $x\in\mathbb{R}$. The function $f$ is increasing, so $f^{-1}$ exists.
+(a) Find $f^{-1}(11)$. [1]
+(b) Find the value of $x$ for which $f^{-1}(x)=1.5$. [2]
+(c) Find the coordinates of the point where the graphs of $y=f(x)$ and $y=f^{-1}(x)$ meet. [2]
+= (a) $f(2)=8+2+1=11$, so $f^{-1}(11)=2$ A1
+(b) $x=f(1.5)$ M1 $=3.375+1.5+1=5.875$ A1
+(c) For an increasing function the graphs meet on $y=x$: $x^3+x+1=x\Rightarrow x^3=-1$ M1
+$(-1,\ -1)$ A1
+
+@sa 4
+[No calculator] A temperature of $C$ degrees Celsius is $F(C)=1.8C+32$ degrees Fahrenheit.
+(a) Find $F^{-1}(x)$ and interpret $F^{-1}(212)$. [3]
+(b) Find the temperature that has the same value on both scales. [1]
+= (a) $y=1.8x+32\Rightarrow x=\dfrac{y-32}{1.8}$, so $F^{-1}(x)=\dfrac{x-32}{1.8}$ M1A1
+$F^{-1}(212)=100$: 212 °F is 100 °C (the boiling point of water at sea level) A1
+(b) $1.8x+32=x\Rightarrow x=-40$, i.e. $-40^\circ$ A1
+
+@sa 5
+[No calculator] Let $f(x)=x^2-4x$, $x\leq a$.
+(a) Find the largest value of $a$ for which $f^{-1}$ exists. [1]
+(b) For this value of $a$, find $f^{-1}(x)$ and state its domain. [4]
+= (a) The vertex of $y=x^2-4x$ is at $x=2$, so $a=2$ A1
+(b) $y=(x-2)^2-4\Rightarrow(x-2)^2=y+4$ M1
+$x-2=-\sqrt{y+4}$ (negative root because $x\leq2$) R1
+$f^{-1}(x)=2-\sqrt{x+4}$ A1, domain $x\geq-4$ A1
+
+@st 10 Coupons and discounts
+[No calculator] In a sale, a shop takes 20% off the marked price. A customer also has a coupon worth \$10. For a marked price of $x$ dollars, the discount and the coupon are modelled by $d(x)=0.8x$ and $c(x)=x-10$.
+(a) Find $d(150)$ and $c(150)$. [2]
+(b) Find $(c\circ d)(x)$ and $(d\circ c)(x)$, and describe in words what each represents. [2]
+(c) Determine which order the customer should ask for, and how much this saves. [2]
+(d) After the discount and the coupon (in the better order), sales tax of 10% is added, modelled by $t(x)=1.1x$. Find the final bill for an item with marked price \$120. [1]
+(e) Let $B(x)=(t\circ c\circ d)(x)$. Find $B^{-1}(x)$, and hence find the marked price of an item for which the final bill is \$72.60. [3]
+= (a) $d(150)=120$ A1; $c(150)=140$ A1
+(b) $(c\circ d)(x)=0.8x-10$: discount first, then coupon; $(d\circ c)(x)=0.8(x-10)=0.8x-8$: coupon first, then discount A1A1
+(c) $0.8x-10<0.8x-8$ for every $x$, so apply the discount first, then the coupon R1; saving \$2 A1
+(d) $1.1(0.8\times120-10)=1.1\times86=94.60$, so \$94.60 A1
+(e) $B(x)=1.1(0.8x-10)=0.88x-11$ M1
+$B^{-1}(x)=\dfrac{x+11}{0.88}$ A1
+$B^{-1}(72.6)=\dfrac{83.6}{0.88}=95$, so \$95 A1
+
+@st 9 A linear-looking composite
+[No calculator] Let $f(x)=x^2-1$, $x\in\mathbb{R}$, and $g(x)=\sqrt{x+3}$, $x\geq-3$.
+(a) Find $(g\circ f)(x)$, and state its domain and range. [3]
+(b) Show that $(f\circ g)(x)=x+2$ and state its domain and range. [3]
+(c) Explain why the graph of $y=(f\circ g)(x)$ is not the whole line $y=x+2$. [1]
+(d) Solve $(g\circ f)(x)=3$. [2]
+= (a) $(g\circ f)(x)=\sqrt{x^2-1+3}=\sqrt{x^2+2}$ A1
+Domain $x\in\mathbb{R}$ (since $x^2+2>0$) A1; range $(g\circ f)(x)\geq\sqrt2$ A1
+(b) $(f\circ g)(x)=\left(\sqrt{x+3}\right)^2-1=x+3-1=x+2$ A1 AG
+Domain $x\geq-3$ (the domain of $g$) A1; range $(f\circ g)(x)\geq-1$ A1
+(c) Only inputs $x\geq-3$ are allowed, so the graph is the half-line starting at $(-3,-1)$ R1
+(d) $x^2+2=9$ M1, $x=\pm\sqrt7$ A1
+
+@st 11 A rational function and its inverse
+[No calculator] Let $f(x)=\dfrac{4x-1}{x+2}$, $x\neq-2$.
+(a) Write down the equations of the vertical and horizontal asymptotes of the graph of $f$. [2]
+(b) Find $f^{-1}(x)$ and state its domain. [4]
+(c) Write down the equations of the asymptotes of the graph of $f^{-1}$, and explain how they relate to those in part (a). [2]
+(d) Solve $f(x)=x$, and describe how the graph of $f$ meets the line $y=x$. [3]
+= (a) $x=-2$ A1; $y=4$ A1
+(b) $y(x+2)=4x-1\Rightarrow xy-4x=-1-2y$ M1
+$x(y-4)=-(2y+1)$ A1
+$f^{-1}(x)=\dfrac{2x+1}{4-x}$ A1, $x\neq4$ A1
+(c) $x=4$ and $y=-2$ A1; they are the reflections of the asymptotes of $f$ in $y=x$ (vertical and horizontal swap) R1
+(d) $4x-1=x^2+2x\Rightarrow x^2-2x+1=0$ M1
+$(x-1)^2=0$, so $x=1$ A1
+A repeated root: the graph of $f$ touches the line $y=x$ at $(1,1)$ without crossing it R1
+
+@st 17 Investigation: self-inverse functions
+(AHL) [No calculator] A function $f$ is self-inverse if $f(f(x))=x$ for every $x$ in its domain.
+(a) Show that $f(x)=\dfrac6x$, $x\neq0$, is self-inverse, and state what this means for its graph. [2]
+(b) Let $f(x)=\dfrac{ax+b}{cx+d}$, where $ad-bc\neq0$. Show that $f(f(x))=\dfrac{(a^2+bc)x+b(a+d)}{c(a+d)x+bc+d^2}$. [3]
+(c) Hence show that if $d=-a$ then $f$ is self-inverse. [2]
+(d) Show that $f(f(x))=x$ for all $x$ is equivalent to $(a+d)\left(cx^2+(d-a)x-b\right)=0$ for all $x$. Deduce that if $a+d\neq0$, then $f$ is the identity function $f(x)=x$. [4]
+(e) The function $g(x)=\dfrac{px-7}{3x+4}$ is self-inverse and is not the identity. Find $p$, and show that the graph of $g$ never meets the line $y=x$. [3]
+(f) Show that $h(x)=\sqrt{9-x^2}$, $0\leq x\leq3$, is self-inverse, and describe its graph. [3]
+= (a) $f(f(x))=\dfrac{6}{6/x}=x$ A1; the graph is symmetric about $y=x$ A1
+(b) $f(f(x))=\dfrac{a\frac{ax+b}{cx+d}+b}{c\frac{ax+b}{cx+d}+d}$ M1
+Numerator $\times(cx+d)$: $a(ax+b)+b(cx+d)=(a^2+bc)x+b(a+d)$ A1
+Denominator $\times(cx+d)$: $c(ax+b)+d(cx+d)=c(a+d)x+bc+d^2$ A1 AG
+(c) With $a+d=0$: $f(f(x))=\dfrac{(a^2+bc)x}{bc+d^2}$ M1
+$d^2=a^2$, so this is $\dfrac{(a^2+bc)x}{a^2+bc}=x$ ($a^2+bc=-(ad-bc)\neq0$) A1 AG
+(d) $(a^2+bc)x+b(a+d)=x\left[c(a+d)x+bc+d^2\right]$ M1
+$c(a+d)x^2+(d^2-a^2)x-b(a+d)=0$, and $d^2-a^2=(d-a)(a+d)$, giving $(a+d)\left(cx^2+(d-a)x-b\right)=0$ A1
+If $a+d\neq0$, the quadratic $cx^2+(d-a)x-b$ is zero for all $x$, so $c=0$, $d=a$, $b=0$ R1
+Then $f(x)=\dfrac{ax}{a}=x$, the identity A1
+(e) $p=-4$ (since $d=-a$ requires $4=-p$) A1
+$g(x)=x\Rightarrow-4x-7=3x^2+4x\Rightarrow3x^2+8x+7=0$ M1
+$\Delta=64-84=-20<0$, so there are no real solutions and the graph never meets $y=x$ A1
+(f) $h(h(x))=\sqrt{9-(9-x^2)}=\sqrt{x^2}=x$ because $x\geq0$ M1A1
+The graph is a quarter of the circle $x^2+y^2=9$ in the first quadrant, which is symmetric about $y=x$ A1
+
+@st 9 Ice-cream sales on a hot day
+[Calculator] On a summer day the temperature, in °C, at time $h$ hours after midnight is modelled by $T(h)=30-0.5(h-14)^2$, for $8\leq h\leq20$. The number of ice creams sold per hour at a beach kiosk is modelled by $S(T)=12T-150$.
+(a) Find the temperature at 10:00 and the number of ice creams sold per hour at that time. [2]
+(b) Find an expression for $(S\circ T)(h)$ and explain what it represents. [2]
+(c) Find the maximum number of ice creams sold per hour and the time at which this occurs. [2]
+(d) Find the times during the day when more than 150 ice creams are sold per hour. Give your answers to the nearest minute. [3]
+= (a) $T(10)=30-0.5\times16=22$ °C A1; $S(22)=264-150=114$ per hour A1
+(b) $(S\circ T)(h)=12\left(30-0.5(h-14)^2\right)-150=210-6(h-14)^2$ A1
+It gives the hourly ice-cream sales at time $h$ hours after midnight A1
+(c) Maximum $210$ per hour A1 at 14:00 A1
+(d) $210-6(h-14)^2>150\Rightarrow(h-14)^2<10$ M1
+$14-\sqrt{10}<h<14+\sqrt{10}$, i.e. $10.838<h<17.162$ A1
+From about 10:50 to 17:10 A1
+
+@st 10 A function of order three
+[No calculator] Let $f(x)=\dfrac{1}{1-x}$, $x\neq1$.
+(a) Show that $(f\circ f)(x)=\dfrac{x-1}{x}$, and state the values of $x$ for which it is defined. [3]
+(b) Show that $(f\circ f\circ f)(x)=x$. [2]
+(c) Hence write down $f^{-1}(x)$. [1]
+(d) Write $f^n$ for $f$ composed with itself $n$ times. Find $f^{2027}(2)$. [3]
+(e) Explain why $f$ is not self-inverse. [1]
+= (a) $f(f(x))=\dfrac{1}{1-\frac{1}{1-x}}$ M1 $=\dfrac{1-x}{1-x-1}=\dfrac{1-x}{-x}=\dfrac{x-1}{x}$ A1
+Defined for $x\neq0$ and $x\neq1$ A1
+(b) $f\left(\dfrac{x-1}{x}\right)=\dfrac{1}{1-\frac{x-1}{x}}$ M1 $=\dfrac{x}{x-(x-1)}=x$ A1 AG
+(c) $f\circ(f\circ f)$ is the identity, so $f^{-1}=f\circ f$: $f^{-1}(x)=\dfrac{x-1}{x}$ A1
+(d) The compositions repeat with period 3, and $2027=3\times675+2$ M1A1
+$f^{2027}(2)=f^2(2)=\dfrac{2-1}{2}=\dfrac12$ A1
+(e) $f(f(2))=\tfrac12\neq2$ (equivalently $f^{-1}\neq f$) R1
+
+@st 8 A spreading oil slick
+[Calculator] An oil slick spreads as a circle. Its radius, in metres, $t$ minutes after a leak begins is modelled by $r(t)=2t+1$, and the area of a circle of radius $r$ is $A(r)=\pi r^2$.
+(a) Find an expression for $(A\circ r)(t)$ and find the area after 3 minutes. [3]
+(b) Find the time at which the area reaches 500 m². [2]
+(c) Find the inverse of $A\circ r$, for $t\geq0$, and explain what it gives in context. [3]
+= (a) $(A\circ r)(t)=\pi(2t+1)^2$ A1
+$(A\circ r)(3)=49\pi$ M1 $=154$ m² A1
+(b) $\pi(2t+1)^2=500\Rightarrow2t+1=\sqrt{\dfrac{500}{\pi}}=12.6$ M1
+$t=5.81$ minutes A1
+(c) $y=\pi(2t+1)^2\Rightarrow t=\dfrac12\left(\sqrt{\dfrac{y}{\pi}}-1\right)$ M1, so $(A\circ r)^{-1}(x)=\dfrac12\left(\sqrt{\dfrac{x}{\pi}}-1\right)$, $x\geq\pi$ A1
+It gives the time, in minutes, at which the slick has area $x$ m² A1
+
+@st 9 Inverse of a piecewise linear function
+[No calculator] The graph of $y=f(x)$ consists of two line segments: from $(-2,-3)$ to $(1,0)$, and from $(1,0)$ to $(4,6)$.
+(a) Write down the domain and range of $f$. [2]
+(b) Write $f(x)$ as a piecewise function. [2]
+(c) Find $f^{-1}(x)$ as a piecewise function, stating its domain. [3]
+(d) Solve $f(x)=f^{-1}(x)$. [2]
+= (a) Domain $-2\leq x\leq4$ A1; range $-3\leq y\leq6$ A1
+(b) $f(x)=\begin{cases}x-1, & -2\leq x\leq1\\ 2x-2, & 1<x\leq4\end{cases}$ A1A1
+(c) Reflecting each piece in $y=x$ (the end points become $(-3,-2)$, $(0,1)$, $(6,4)$) M1
+$f^{-1}(x)=\begin{cases}x+1, & -3\leq x\leq0\\ \dfrac{x+2}{2}, & 0<x\leq6\end{cases}$ A1A1
+(d) $f$ is increasing, so intersections lie on $y=x$: $x-1=x$ has no solution and $2x-2=x$ gives $x=2$ M1
+$x=2$ (the point $(2,2)$) A1

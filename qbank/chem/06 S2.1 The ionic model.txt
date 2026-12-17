@@ -1,0 +1,343 @@
+title: S2.1 The ionic model
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Lattice enthalpy values given in questions are for comparison only.
+intro: Metals lose electrons to form cations; non-metals gain electrons to form anions. Main-group ions usually have a noble-gas configuration: group 1 → 1+, group 2 → 2+, group 13 → 3+, group 15 → 3−, group 16 → 2−, group 17 → 1−. Transition elements can form more than one ion.
+intro: An ionic bond is the electrostatic attraction between oppositely charged ions. Ionic compounds form a 3D lattice, not molecules; formulas show the simplest ratio of ions.
+intro: Polyatomic ions: ammonium {{NH4+}}, hydroxide {{OH-}}, nitrate {{NO3-}}, hydrogencarbonate {{HCO3-}}, carbonate {{CO3^2-}}, sulfate {{SO4^2-}}, phosphate {{PO4^3-}}.
+intro: Lattice enthalpy (energy needed to separate one mole of a solid ionic compound into gaseous ions) is larger for ions with higher charges and smaller radii.
+intro: Properties: high melting points, low volatility, conduct when molten or dissolved (mobile ions) but not when solid, often soluble in water but not in non-polar solvents, brittle.
+
+@mc
+What is the formula of aluminium sulfate?
+A. AlSO₄
+B. {{Al(SO4)3}}
+C. {{Al3(SO4)2}}
+D. {{Al2(SO4)3}}
+= D | {{Al^3+}} and {{SO4^2-}}: two 3+ ions (6+) balance three 2− ions (6−).
+
+@mc
+Which statement describes an ionic bond?
+A. A shared pair of electrons between two non-metal atoms
+B. The electrostatic attraction between oppositely charged ions
+C. The attraction between a lattice of cations and delocalized electrons
+D. The attraction between a dipole and an ion
+= B | Ionic bonding is the electrostatic attraction between cations and anions. Attraction between cations and delocalized electrons is metallic bonding.
+
+@mc
+Which ion has the same electron configuration as argon?
+A. {{Na+}}
+B. {{S^2-}}
+C. {{Al^3+}}
+D. {{F-}}
+= B | {{S^2-}}: 16 + 2 = 18 electrons, 1s²2s²2p⁶3s²3p⁶. {{Na+}}, {{F-}} and {{Al^3+}} have the neon configuration.
+
+@mc
+What is the charge on the ion formed by an element in group 15?
+A. 3−
+B. 5+
+C. 3+
+D. 5−
+= A | Group 15 atoms have five valence electrons and gain three to reach a noble-gas configuration.
+
+@mc
+Which compound has the formula {{X2Y3}}, where X and Y are main-group elements?
+A. Aluminium oxide
+B. Magnesium nitride
+C. Calcium chloride
+D. Sodium sulfide
+= A | {{Al^3+}} and {{O^2-}} give {{Al2O3}}. Magnesium nitride is {{Mg3N2}}, calcium chloride {{CaCl2}} and sodium sulfide {{Na2S}}.
+
+@mc
+What is the formula of ammonium phosphate?
+A. {{NH4PO4}}
+B. {{(NH4)2PO4}}
+C. {{(NH4)3PO4}}
+D. {{NH4(PO4)3}}
+= C | Three {{NH4+}} ions balance one {{PO4^3-}}.
+
+@mc
+Why does solid sodium chloride not conduct electricity?
+A. It has no charged particles.
+B. Its ions are held in fixed positions in the lattice.
+C. Its electrons are held in covalent bonds.
+D. Its ions are too large to move.
+= B | Conduction needs mobile charged particles. The ions are present but cannot move in the solid; they can when molten or dissolved.
+
+@mc
+Which compound is expected to have the highest lattice enthalpy?
+A. MgO
+B. KBr
+C. NaCl
+D. NaF
+= A | {{Mg^2+}} and {{O^2-}} are doubly charged and small, so the electrostatic attraction is much stronger than in compounds of singly charged ions.
+
+@mc
+Which compound would have the lowest melting point?
+A. LiF
+B. CaO
+C. NaCl
+D. KI
+= D | {{K+}} and {{I-}} are large singly charged ions, so the attractions between them are the weakest of these compounds.
+
+@mc
+Which property is typical of ionic compounds?
+A. They are malleable.
+B. They are brittle.
+C. They conduct electricity when solid.
+D. They dissolve readily in hexane.
+= B | A small shift brings ions of the same charge next to each other; the repulsion splits the crystal. Ionic compounds are generally insoluble in non-polar solvents.
+
+@mc
+What is the name of the compound {{Fe2O3}}?
+A. Iron(II) oxide
+B. Diiron trioxide
+C. Iron(VI) oxide
+D. Iron(III) oxide
+= D | Three {{O^2-}} (6−) are balanced by two iron ions, so each is {{Fe^3+}}.
+
+@mc
+What is the formula of copper(II) hydrogencarbonate?
+A. {{CuHCO3}}
+B. {{Cu2HCO3}}
+C. {{Cu(HCO3)2}}
+D. {{CuCO3}}
+= C | {{Cu^2+}} needs two {{HCO3-}} ions. {{CuCO3}} is copper(II) carbonate.
+
+@mc
+Element X has the electron configuration 1s² 2s² 2p⁶ 3s² 3p⁶ 4s². Element Y has the configuration 1s² 2s² 2p⁵. What is the formula of the compound formed between X and Y?
+A. XY
+B. {{X2Y3}}
+C. {{X2Y}}
+D. {{XY2}}
+= D | X is calcium, which forms {{X^2+}}; Y is fluorine, which forms {{Y-}}. {{CaF2}}.
+
+@mc
+Which statement about the structure of solid sodium chloride is correct?
+A. It consists of NaCl molecules.
+B. The ions are arranged randomly.
+C. Each {{Na+}} ion is bonded to one {{Cl-}} ion.
+D. Each {{Na+}} ion is surrounded by six {{Cl-}} ions.
+= D | NaCl has a regular lattice where each ion has six nearest neighbours of opposite charge (6:6 coordination). There are no discrete molecules.
+
+@mc
+Why is magnesium oxide used to line furnaces?
+A. It is a good electrical conductor.
+B. It has a very high melting point.
+C. It is soluble in water.
+D. It is malleable.
+= B | The strong attractions between {{Mg^2+}} and {{O^2-}} give MgO a melting point of about 2850 °C.
+
+@mc
+Which pair of elements is most likely to form an ionic compound?
+A. Carbon and oxygen
+B. Potassium and bromine
+C. Nitrogen and hydrogen
+D. Sulfur and chlorine
+= B | A reactive metal and a reactive non-metal. The other pairs are both non-metals and form covalent bonds.
+
+@mc
+Which statement explains why sodium chloride dissolves in water?
+A. Water molecules break the covalent bonds in NaCl.
+B. Water is non-polar, like NaCl.
+C. Sodium chloride reacts with water to form sodium hydroxide.
+D. Water molecules are attracted to the ions: partial negative O atoms to {{Na+}} and partial positive H atoms to {{Cl-}}.
+= D | The polar water molecules surround (hydrate) the ions. The energy released helps overcome the lattice enthalpy.
+
+@mc
+What is the formula of the compound formed between {{Ba^2+}} and {{NO3-}}?
+A. {{BaNO3}}
+B. {{Ba2NO3}}
+C. {{Ba(NO3)2}}
+D. {{Ba2(NO3)3}}
+= C | One {{Ba^2+}} ion needs two {{NO3-}} ions.
+
+@mc
+How many electrons does a calcium atom lose when it forms an ion?
+A. 1
+B. 2
+C. 3
+D. 4
+= B | Calcium is in group 2 and loses its two 4s electrons to form {{Ca^2+}}.
+
+@mc
+In which compound are the cation and anion isoelectronic (same number of electrons)?
+A. KCl
+B. NaCl
+C. LiBr
+D. MgS
+= A | {{K+}} and {{Cl-}} both have 18 electrons. In NaCl: 10 and 18; LiBr: 2 and 36; MgS: 10 and 18.
+
+@mc
+Which ionic compound would conduct electricity?
+A. Molten potassium iodide
+B. Solid sodium chloride
+C. Solid magnesium oxide
+D. Calcium fluoride crystals
+= A | When molten, the ions are free to move and carry charge.
+
+@mc
+Which change would increase the lattice enthalpy of an ionic compound?
+A. Increasing the radius of the anion
+B. Increasing the radius of the cation
+C. Decreasing the charge on the cation
+D. Increasing the charges on both ions
+= D | Attraction increases with charge and decreases with distance between ion centres.
+
+@mc
+Which list is in order of increasing lattice enthalpy?
+A. KCl < NaCl < MgO
+B. MgO < NaCl < KCl
+C. NaCl < KCl < MgO
+D. NaCl < MgO < KCl
+= A | KCl (larger {{K+}}) < NaCl < MgO (2+ and 2− ions).
+
+@mc
+Element X is in group 2 and element Y is in group 16. What type of bonding and formula are expected?
+A. Covalent, {{XY2}}
+B. Ionic, {{X2Y}}
+C. Ionic, XY
+D. Ionic, {{XY2}}
+= C | X forms {{X^2+}} and Y forms {{Y^2-}}, so the ratio is 1 : 1.
+
+@mc
+Which formula is correct?
+A. {{KSO4}}
+B. {{Na2PO4}}
+C. {{(NH4)2CO3}}
+D. {{MgOH}}
+= C | {{NH4+}} and {{CO3^2-}}: two ammonium ions per carbonate ion. The others should be {{K2SO4}}, {{Na3PO4}} and {{Mg(OH)2}}.
+
+@mc
+Why do ionic compounds have low volatility?
+A. Strong electrostatic attractions between ions in the lattice need a lot of energy to overcome.
+B. Their molecules are large.
+C. They contain covalent bonds within the ions.
+D. They are always solids at all temperatures.
+= A | Vaporization needs all the ionic attractions to be overcome, so ionic compounds have high boiling points and low volatility.
+
+@mc
+The ion {{X^3+}} has 23 electrons. Which element is X?
+A. Vanadium
+B. Chromium
+C. Iron
+D. Manganese
+= C | The atom lost three electrons, so it has 23 + 3 = 26 electrons and 26 protons: iron. Vanadium (23) is the trap.
+
+@sa 2
+Describe how a magnesium atom and two chlorine atoms form magnesium chloride.
+= The Mg atom loses/transfers its two 3s electrons, one to each Cl atom [1]; forming {{Mg^2+}} and two {{Cl-}} ions with noble-gas configurations, held together by electrostatic attraction [1].
+
+@sa 3
+Write the formulas of (a) potassium oxide, (b) calcium nitrate, (c) iron(II) hydroxide.
+= (a) {{K2O}} [1]. (b) {{Ca(NO3)2}} [1]. (c) {{Fe(OH)2}} [1].
+
+@sa 2
+Explain why ionic compounds conduct electricity when molten but not when solid.
+= Conduction requires mobile charged particles [1]. In the solid the ions are fixed in the lattice; when molten the lattice breaks down and the ions can move [1].
+
+@sa 2
+Explain why ionic compounds are brittle.
+= A force can shift one layer of ions relative to the next [1]; ions of like charge then come next to each other and repel, so the crystal splits/cleaves [1].
+
+@sa 2
+The melting points of NaF and MgO are 993 °C and 2852 °C. Explain the difference.
+= Mg²⁺ and O²⁻ have double the charges of Na⁺ and F⁻ (and Mg²⁺ is smaller) [1]; so the electrostatic attraction/lattice enthalpy is much greater and more energy is needed to separate the ions [1].
+
+@sa 2
+Deduce the formula and name of the ionic compound formed between lithium and nitrogen.
+= {{Li3N}} [1]; lithium nitride [1].
+
+@sa 2
+State the charges on the ions in {{Cr2(SO4)3}} and name the compound.
+= Sulfate is 2−; three sulfates give 6−, so each Cr is 3+ [1]. Chromium(III) sulfate [1].
+
+@sa 2
+Predict, with a reason, whether sodium chloride or potassium chloride has the higher lattice enthalpy.
+= NaCl [1]; {{Na+}} is smaller than {{K+}} (same charge), so the ions are closer together and the attraction is stronger [1].
+
+@sa 2
+Explain why sodium forms {{Na+}} and not {{Na^2+}}.
+= Removing one electron gives the stable [Ne] configuration [1]; removing a second electron would mean taking an electron from the inner (n = 2) level, which is much closer to the nucleus and needs far more energy [1].
+
+@sa 2
+Explain why sodium chloride is soluble in water but insoluble in hexane.
+= Water is polar: its partial charges are attracted to the ions, and the energy released by hydrating the ions compensates for breaking the lattice [1]. Hexane is non-polar, so it cannot form strong attractions with ions [1].
+
+@sa 2
+Outline why the formula of an ionic compound is an empirical formula.
+= Ionic compounds do not form molecules; they are continuous lattices of ions [1]; the formula only gives the simplest ratio of the ions [1].
+
+@sa 2
+The following lattice enthalpies are in kJ mol⁻¹: LiF 1049, NaF 930, KF 829. Explain the trend.
+= The cation radius increases from {{Li+}} to {{K+}} (charges the same) [1]; the distance between ion centres increases, so the electrostatic attraction and the lattice enthalpy decrease [1].
+
+@sa 3
+Write the formulas of the ions present in (a) ammonium sulfate and (b) sodium hydrogencarbonate, and give the formula of each compound.
+= (a) {{NH4+}} and {{SO4^2-}} [1]; {{(NH4)2SO4}} [1]. (b) {{Na+}} and {{HCO3-}}; {{NaHCO3}} [1].
+
+@st 8 Ionic compounds of period 3
+The table shows the melting points of some compounds.
+| Compound | NaCl | {{MgCl2}} | MgO | {{Al2O3}} |
+| Melting point / °C | 801 | 714 | 2852 | 2072 |
+(a) Deduce the charges on the ions in MgO and {{Al2O3}}. [2]
+(b) Explain why MgO has a much higher melting point than NaCl. [2]
+(c) Suggest why {{MgCl2}} has a lower melting point than NaCl even though {{Mg^2+}} has a higher charge than {{Na+}}. [2]
+(d) State a use of MgO that depends on its high melting point. [1]
+(e) Molten {{Al2O3}} conducts electricity. State the particles that carry the current. [1]
+= (a) MgO: {{Mg^2+}} and {{O^2-}} [1]; {{Al2O3}}: {{Al^3+}} and {{O^2-}} [1].
+(b) Both ions in MgO are doubly charged (and small) [1]; stronger electrostatic attraction/higher lattice enthalpy, so more energy is needed to separate the ions [1].
+(c) The small, highly charged {{Mg^2+}} distorts/polarizes the large {{Cl-}} electron cloud [1], giving the bonding partial covalent character and a layer structure with weaker forces between layers [1].
+(d) Lining furnaces/refractory bricks [1].
+(e) Mobile {{Al^3+}} and {{O^2-}} ions [1].
+
+@st 7 Electron transfer
+Potassium reacts with sulfur to form potassium sulfide.
+(a) Write the electron configurations of a potassium atom and a sulfur atom. [2]
+(b) Describe, in terms of electron transfer, how potassium sulfide forms. [2]
+(c) State the formula of potassium sulfide. [1]
+(d) State the configuration shared by both ions in the product. [1]
+(e) Write a balanced equation for the reaction, including state symbols. [1]
+= (a) K: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ [1]; S: 1s² 2s² 2p⁶ 3s² 3p⁴ [1].
+(b) Each of two K atoms loses one electron, forming {{K+}} [1]; the S atom gains two electrons, forming {{S^2-}} [1].
+(c) {{K2S}} [1].
+(d) [Ar]/1s² 2s² 2p⁶ 3s² 3p⁶ [1].
+(e) {{2K(s) + S(s) -> K2S(s)}} [1].
+
+@st 7 Testing an unknown solid
+A white crystalline solid, Z, melts at 770 °C. It does not conduct electricity when solid but conducts when molten. It dissolves in water but not in cyclohexane.
+(a) Deduce the type of bonding in Z, using two pieces of evidence. [2]
+(b) Explain why Z conducts when molten. [1]
+(c) An aqueous solution of Z gives a lilac flame test and a white precipitate with silver nitrate solution. Suggest the identity of Z. [1]
+(d) Explain why Z does not dissolve in cyclohexane. [2]
+(e) Predict whether Z would conduct electricity in aqueous solution. [1]
+= (a) Ionic [1]: high melting point and conducts when molten but not when solid (or dissolves in water but not in a non-polar solvent) [1].
+(b) The ions are free to move and carry charge [1].
+(c) Potassium chloride, KCl [1].
+(d) Cyclohexane is non-polar [1]; it cannot form attractions with the ions strong enough to overcome the lattice enthalpy [1].
+(e) Yes, the ions are mobile in solution [1].
+
+@st 6 Lattice enthalpy and ion size
+Lattice enthalpies (kJ mol⁻¹): NaCl 790, NaBr 754, NaI 705, MgO 3791.
+(a) Define lattice enthalpy. [2]
+(b) Explain the trend from NaCl to NaI. [2]
+(c) Explain why the lattice enthalpy of MgO is about five times that of NaCl. [2]
+= (a) The enthalpy change when one mole of a solid ionic compound is separated into its gaseous ions [1], under standard conditions [1].
+(b) The anion radius increases from {{Cl-}} to {{I-}}, so the distance between ion centres increases [1]; the electrostatic attraction decreases, so less energy is needed [1].
+(c) The product of the charges is 4 times larger (2 × 2 compared with 1 × 1) [1]; {{Mg^2+}} and {{O^2-}} are also smaller than {{Na+}} and {{Cl-}}, so the ions are closer [1].
+
+@st 6 Naming and formulas
+(a) Write the formula of each compound: (i) zinc nitrate (ii) calcium phosphate (iii) copper(I) oxide. [3]
+(b) Name: (i) {{FeCl3}} (ii) {{NH4HCO3}}. [2]
+(c) Explain why the name of {{FeCl3}} includes a Roman numeral but the name of NaCl does not. [1]
+= (a) (i) {{Zn(NO3)2}} [1]; (ii) {{Ca3(PO4)2}} [1]; (iii) {{Cu2O}} [1].
+(b) (i) iron(III) chloride [1]; (ii) ammonium hydrogencarbonate [1].
+(c) Iron can form more than one ion ({{Fe^2+}} and {{Fe^3+}}), so the charge must be stated; sodium only forms {{Na+}} [1].
+
+@st 6 Hydration
+When sodium chloride dissolves in water, the lattice is broken up and the ions become hydrated.
+(a) Draw a diagram showing how water molecules arrange themselves around a {{Na+}} ion and around a {{Cl-}} ion. [2]
+(b) Explain why the arrangement is different for the two ions. [2]
+(c) Suggest why magnesium oxide is far less soluble in water than sodium chloride. [2]
+= (a) Around {{Na+}}: water molecules with O atoms (δ−) pointing towards the ion [1]; around {{Cl-}}: H atoms (δ+) pointing towards the ion [1].
+(b) Water is polar: O is δ− and H is δ+ [1]; each end is attracted to the ion of opposite charge [1].
+(c) MgO has a very large lattice enthalpy (2+/2− ions) [1]; the energy released on hydration is not enough to overcome it [1].

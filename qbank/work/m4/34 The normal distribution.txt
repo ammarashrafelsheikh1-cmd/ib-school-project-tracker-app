@@ -1,0 +1,250 @@
+title: The normal distribution
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 4.9 and 4.12 and AHL 4.12: properties of the normal distribution, standardisation, probabilities and inverse normal calculations, and (AHL) finding an unknown mean or standard deviation. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given. $X\sim\mathrm{N}(\mu,\sigma^2)$ gives the variance, not the standard deviation. Give probabilities to 3 s.f.
+intro: The normal curve is symmetric about $\mu$; about 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
+intro: Standardising: if $X\sim\mathrm{N}(\mu,\sigma^2)$ then $Z=\dfrac{X-\mu}{\sigma}\sim\mathrm{N}(0,1)$.
+intro: Inverse normal: to find $k$ with $\mathrm{P}(X<k)=p$, use $k=\mu+z\sigma$, where $\mathrm{P}(Z<z)=p$.
+intro: (AHL) An unknown $\mu$ or $\sigma$ is found by standardising a known probability: $\dfrac{x-\mu}{\sigma}=z$; two conditions give two simultaneous equations.
+
+@mc
+[No calculator] $X\sim\mathrm{N}(50,\ 4^2)$. Which value is closest to $\mathrm{P}(46<X<54)$?
+A. $0.159$
+B. $0.341$
+C. $0.683$
+D. $0.954$
+= C | $46$ and $54$ are one standard deviation either side of the mean, and about 68% of a normal distribution lies within one standard deviation. $0.341$ is only one half of this interval, $0.159$ is the tail above $54$, and $0.954$ is the proportion within two standard deviations.
+
+@mc
+[No calculator] $X\sim\mathrm{N}(72,\ 9)$. Find the standardised value of $x=78$.
+A. $0.667$
+B. $2$
+C. $6$
+D. $8.67$
+= B | Here $\sigma^2=9$, so $\sigma=3$ and $z=\dfrac{78-72}{3}=2$. $0.667$ divides by the variance $9$ instead of the standard deviation, $6$ forgets to divide at all, and $8.67$ is $\tfrac{78}{9}$.
+
+@mc
+[Calculator] $X\sim\mathrm{N}(120,\ 15^2)$. Find $\mathrm{P}(X>140)$.
+A. $0.0912$
+B. $0.182$
+C. $0.409$
+D. $0.909$
+= A | $\mathrm{P}(X>140)=\mathrm{P}(Z>1.333)=0.0912$. $0.909$ is $\mathrm{P}(X<140)$, $0.409$ is $\mathrm{P}(120<X<140)$, and $0.182$ adds both tails, which gives $\mathrm{P}(|X-120|>20)$.
+
+@mc
+[Calculator] $X\sim\mathrm{N}(30,\ 5^2)$. Find $k$ such that $\mathrm{P}(X<k)=0.9$.
+A. $23.6$
+B. $31.3$
+C. $34.5$
+D. $36.4$
+= D | $k=30+1.2816\times5=36.4$. $23.6$ uses $z=-1.2816$, which is the 10th percentile, $31.3$ forgets to multiply $z$ by $\sigma$, and $34.5$ adds $0.9\times5$, treating the probability as a $z$-value.
+
+@mc
+[No calculator] $X\sim\mathrm{N}(\mu,\ \sigma^2)$ and $\mathrm{P}(X<\mu-a)=0.12$ for some $a>0$. Find $\mathrm{P}(|X-\mu|>a)$.
+A. $0.24$
+B. $0.38$
+C. $0.76$
+D. $0.88$
+= A | By symmetry $\mathrm{P}(X>\mu+a)=0.12$ as well, so $\mathrm{P}(|X-\mu|>a)=0.12+0.12=0.24$. $0.76$ is $\mathrm{P}(|X-\mu|<a)$, $0.88$ is $\mathrm{P}(X>\mu-a)$, and $0.38$ is $0.5-0.12$, the probability for one side only.
+
+@mc
+[Calculator] (AHL) $X\sim\mathrm{N}(40,\ \sigma^2)$ and $\mathrm{P}(X<46)=0.8$. Find $\sigma$.
+A. $5.05$
+B. $6.00$
+C. $7.13$
+D. $7.50$
+= C | $\dfrac{46-40}{\sigma}=0.8416$, so $\sigma=\dfrac{6}{0.8416}=7.13$. $5.05$ multiplies $6$ by $0.8416$ instead of dividing, $7.50$ divides by the probability $0.8$, and $6.00$ assumes $46$ is exactly one standard deviation above the mean.
+
+@mc
+Two normal distributions have the same mean, but the second has a larger standard deviation. How does the curve of the second compare with the first?
+A. It is shifted to the right
+B. It is taller and narrower
+C. It encloses a larger total area
+D. It is lower and more spread out
+= D | A larger $\sigma$ spreads the values further from the same mean, and since the total area must stay equal to 1 the peak must be lower. The centre does not move because the means are equal, and every probability density curve has total area 1.
+
+@mc
+[Calculator] (AHL) $X\sim\mathrm{N}(\mu,\ 4^2)$ and $\mathrm{P}(X>20)=0.15$. Find $\mu$.
+A. $3.42$
+B. $15.9$
+C. $19.4$
+D. $24.1$
+= B | $\mathrm{P}(X<20)=0.85$ gives $\dfrac{20-\mu}{4}=1.0364$, so $\mu=20-4.146=15.9$. $24.1$ adds $4.146$ instead of subtracting it, $3.42$ multiplies $z$ by the variance $16$, and $19.4$ subtracts $0.15\times4$, treating the probability as a $z$-value.
+
+@sa 5
+[Calculator] The heights of adults in a town are modelled by $X\sim\mathrm{N}(165,\ 8^2)$ cm.
+(a) Find $\mathrm{P}(150<X<175)$. [2]
+(b) In a group of 500 adults from the town, estimate how many have heights between $150$ cm and $175$ cm. [1]
+(c) Find the probability that a randomly chosen adult is taller than $185$ cm. [2]
+= (a) $0.864$ [M1A1].
+(b) $500\times0.86395\approx432$ [A1].
+(c) $\mathrm{P}(X>185)=0.00621$ [M1A1].
+
+@sa 3
+[Calculator] The times taken to complete a puzzle are normally distributed with mean $62$ s and standard deviation $7.5$ s. The slowest 5% of solvers are asked to try again. Find the time above which a solver tries again.
+= $\mathrm{P}(T>t)=0.05$, so $\mathrm{P}(T<t)=0.95$ [M1]; $t=62+1.6449(7.5)$ [M1] $=74.3$ s [A1].
+
+@sa 6
+[Calculator] (AHL) The masses of a large batch of melons are normally distributed. 10% have mass less than $30$ hg and 20% have mass greater than $60$ hg. Find the mean and standard deviation of the masses.
+= $\dfrac{30-\mu}{\sigma}=-1.2816$ [M1A1]; $\dfrac{60-\mu}{\sigma}=0.8416$ [A1]; subtracting, $\dfrac{30}{\sigma}=2.1232$ [M1]; $\sigma=14.1$ hg [A1]; $\mu=30+1.2816(14.13)=48.1$ hg [A1].
+
+@sa 4
+[Calculator] Male student heights are modelled as $\mathrm{N}(172,\ 6.5^2)$ cm. A student is known to be taller than $170$ cm. Find the probability that he is taller than $180$ cm.
+= $\mathrm{P}(X>180\mid X>170)=\dfrac{\mathrm{P}(X>180)}{\mathrm{P}(X>170)}$ [M1]; $\mathrm{P}(X>180)=0.1092$ [A1]; $\mathrm{P}(X>170)=0.6208$ [A1]; answer $0.176$ [A1].
+
+@sa 5
+[Calculator] The masses of loaves from a bakery are distributed $\mathrm{N}(250,\ 6^2)$ g. A loaf is "heavy" if its mass exceeds $260$ g.
+(a) Find the probability that a loaf is heavy. [2]
+(b) A customer buys 10 loaves. Find the probability that at least 2 are heavy. [3]
+= (a) $\mathrm{P}(X>260)=0.0478$ [M1A1].
+(b) $Y\sim\mathrm{B}(10,\ 0.047790)$ [M1]; $\mathrm{P}(Y\ge2)=1-\mathrm{P}(Y\le1)$ [M1] $=0.0796$ [A1].
+
+@sa 4
+[Calculator] $X\sim\mathrm{N}(\mu,\ \sigma^2)$.
+(a) Find the lower and upper quartiles of $X$ in terms of $\mu$ and $\sigma$. [2]
+(b) Hence show that the interquartile range is approximately $1.35\sigma$. [1]
+(c) Use this result to decide whether $X\sim\mathrm{N}(40,\ 10^2)$ has any values that count as outliers by the $1.5\times\text{IQR}$ rule, and find the probability that a value is an outlier. [1]
+= (a) $Q_1=\mu-0.6745\sigma$, $Q_3=\mu+0.6745\sigma$ [A1A1].
+(b) $\text{IQR}=1.349\sigma\approx1.35\sigma$ [A1] AG.
+(c) Fences at $\mu\pm(0.6745+2.0235)\sigma=\mu\pm2.698\sigma$; $\mathrm{P}(\text{outlier})=2\,\mathrm{P}(Z>2.698)=0.00698$ [A1]. (The answer does not depend on $\mu$ or $\sigma$.)
+
+@sa 3
+[No calculator] $X\sim\mathrm{N}(\mu,\ \sigma^2)$ and $\mathrm{P}(X>\mu+k)=0.2$, where $k>0$.
+(a) Find $\mathrm{P}(\mu-k<X<\mu+k)$. [2]
+(b) Find $\mathrm{P}(X<\mu+k\mid X>\mu-k)$. [1]
+= (a) By symmetry $\mathrm{P}(X<\mu-k)=0.2$ [M1]; $1-0.4=0.6$ [A1].
+(b) $\dfrac{0.6}{0.8}=0.75$ [A1].
+
+@sa 3
+Maya scored $78$ in a history test where scores had mean $64$ and standard deviation $9$. She scored $71$ in a physics test where scores had mean $58$ and standard deviation $6$. Determine, with a reason, in which test she performed better relative to the other students.
+= History: $z=\dfrac{78-64}{9}=1.56$ [A1]; physics: $z=\dfrac{71-58}{6}=2.17$ [A1]; physics, because her standardised score is higher [R1].
+
+@sa 4
+[Calculator] (AHL) A machine fills packets of rice with a mean mass of $500$ g. The masses are normally distributed and 2% of packets contain less than $490$ g. Find the standard deviation of the masses.
+= $\mathrm{P}(X<490)=0.02$ [M1]; $\dfrac{490-500}{\sigma}=-2.0537$ [M1A1]; $\sigma=4.87$ g [A1].
+
+@sa 4
+[Calculator] (AHL) A bottling machine has standard deviation $4$ ml, which cannot be changed, but its mean can be set. The label says $500$ ml. Find the least mean setting for which no more than 1% of bottles contain less than $500$ ml.
+= $\mathrm{P}(X<500)\le0.01$ [M1]; $\dfrac{500-\mu}{4}\le-2.3263$ [M1A1]; $\mu\ge509.3$ ml, so the least setting is $509.3$ ml (rounding down to 509 would not meet the requirement) [A1].
+
+@sa 3
+The waiting times at a post office have mean $3$ minutes and standard deviation $4$ minutes. Explain why a normal distribution is not a suitable model for these times.
+= Times cannot be negative [R1]; under $\mathrm{N}(3,4^2)$, $\mathrm{P}(T<0)=\mathrm{P}(Z<-0.75)\approx0.227$, a large probability of impossible values [R1]; the distribution is likely to be positively skewed, not symmetric [R1].
+
+@sa 3
+[Calculator] The lengths of a species of lizard are normally distributed with mean $48$ mm and standard deviation $11$ mm.
+(a) Find the 70th percentile of the lengths. [2]
+(b) Find the proportion of lizards whose lengths lie between the 30th and 70th percentiles. [1]
+= (a) $48+0.5244(11)$ [M1] $=53.8$ mm [A1].
+(b) $0.7-0.3=0.4$ [A1].
+
+@sa 5
+[Calculator] Two machines cut metal rods with nominal length $20$ mm. Rods are accepted if their length lies between $19.7$ mm and $20.3$ mm. Machine P gives lengths $\mathrm{N}(20.05,\ 0.12^2)$ and machine Q gives lengths $\mathrm{N}(20.00,\ 0.16^2)$.
+(a) Find the proportion of acceptable rods from each machine. [4]
+(b) State which machine is better. [1]
+= (a) P: $\mathrm{P}(19.7<X<20.3)$ [M1] $=0.980$ [A1]; Q: $\mathrm{P}(19.7<Y<20.3)=0.939$ [M1A1].
+(b) Machine P (larger proportion accepted, despite its mean being off-centre) [A1].
+
+@sa 3
+[Calculator] The masses of adults using a lift are modelled by $\mathrm{N}(70,\ 9^2)$ kg. Three adults are chosen independently at random. Find the probability that all three have mass greater than $80$ kg.
+= $\mathrm{P}(X>80)=0.13326$ [M1A1]; $0.13326^3=0.00237$ [A1].
+
+@sa 4
+[Calculator] (AHL) $X\sim\mathrm{N}(\mu,\ \sigma^2)$ and $\mathrm{P}(X<\mu+2)=0.9$.
+(a) Find $\sigma$. [2]
+(b) Find $\mathrm{P}(X>\mu-1)$. [2]
+= (a) $\dfrac{2}{\sigma}=1.2816$ [M1], $\sigma=1.56$ [A1].
+(b) $\mathrm{P}\left(Z>-\dfrac{1}{1.5606}\right)=\mathrm{P}(Z>-0.6408)$ [M1] $=0.739$ [A1].
+
+@st 12 Grading apples
+The masses of apples from an orchard are normally distributed with mean $150$ g and standard deviation $12$ g. Apples are graded small (under $135$ g), medium ($135$ to $165$ g) or large (over $165$ g).
+(a) Find the probability that an apple is small. [2]
+(b) Write down the probability that an apple is large, giving a reason. [2]
+(c) Small, medium and large apples sell for $0.20$, $0.35$ and $0.50$ euros respectively. Show that the expected selling price of an apple is $0.35$ euros. [3]
+(d) An apple is not small. Find the probability that it is large. [2]
+(e) The heaviest 3% of apples are sold as "premium". Find the least mass of a premium apple. [3]
+= (a) $\mathrm{P}(X<135)=\mathrm{P}(Z<-1.25)$ [M1] $=0.106$ [A1].
+(b) $0.106$ [A1]: $135$ and $165$ are symmetric about the mean $150$ [R1].
+(c) $\mathrm{P}(\text{medium})=1-2(0.10565)=0.78870$ [A1]; $0.2(0.10565)+0.35(0.78870)+0.5(0.10565)$ [M1] $=0.35$ [A1] AG. (Or by symmetry, the prices $0.20$ and $0.50$ average to $0.35$.)
+(d) $\dfrac{0.10565}{1-0.10565}$ [M1] $=0.118$ [A1].
+(e) $\mathrm{P}(X>m)=0.03$ [M1]; $m=150+1.8808(12)$ [M1] $=173$ g ($172.6$) [A1].
+
+@st 10 (AHL) Setting grade boundaries
+In a large examination, 15% of candidates scored more than $80$ marks and 10% scored less than $40$ marks. The scores are modelled by $\mathrm{N}(\mu,\ \sigma^2)$.
+(a) Write down two equations for $\mu$ and $\sigma$. [2]
+(b) Find $\mu$ and $\sigma$. [3]
+(c) The top 40% of candidates receive a merit. Find the least score that receives a merit. [2]
+(d) Find the probability that a candidate scored more than $70$, given that the candidate scored at least $40$. [3]
+= (a) $\dfrac{80-\mu}{\sigma}=1.0364$ [A1]; $\dfrac{40-\mu}{\sigma}=-1.2816$ [A1].
+(b) $\dfrac{40}{\sigma}=2.3180$ [M1]; $\sigma=17.3$ [A1]; $\mu=62.1$ [A1].
+(c) $\mathrm{P}(X<m)=0.6$ [M1]; $m=66.5$, so about $67$ marks [A1].
+(d) $\mathrm{P}(X>70)=0.324$ [A1]; $\dfrac{0.32386}{0.9}$ [M1] $=0.360$ [A1].
+
+@st 11 Filling cans
+A machine fills cans labelled $330$ ml. The volumes are normally distributed with mean $\mu$ ml and standard deviation $3$ ml.
+(a) For $\mu=335$, find the probability that a can contains less than $330$ ml. [2]
+(b) Cans are sold in packs of 6. Find the probability that a pack contains at least one underfilled can. [3]
+(c) (AHL) The company wants only 0.5% of cans to be underfilled. Find the value of $\mu$ needed. [3]
+(d) Explain one advantage and one disadvantage to the company of using this new value of $\mu$. [2]
+(e) State one assumption needed in part (b). [1]
+= (a) $\mathrm{P}(X<330)=\mathrm{P}(Z<-1.667)$ [M1] $=0.0478$ [A1].
+(b) $1-(1-0.047790)^6$ [M1A1] $=0.255$ [A1].
+(c) $\dfrac{330-\mu}{3}=-2.5758$ [M1A1]; $\mu=337.7$ ml [A1].
+(d) Advantage: fewer underfilled cans, so fewer complaints or legal problems [R1]; disadvantage: more drink used per can, increasing costs [R1].
+(e) The volumes of cans in a pack are independent [R1].
+
+@st 10 Choosing a route to work
+Juan's journey time by route A is $\mathrm{N}(42,\ 4^2)$ minutes and by route B is $\mathrm{N}(38,\ 9^2)$ minutes.
+(a) Find the probability that the journey takes at most 45 minutes by each route. [3]
+(b) Find the probability that the journey takes at most 50 minutes by each route. [2]
+(c) Juan has 45 minutes before a meeting. Which route should he choose? [1]
+(d) On another day he has 50 minutes. Which route should he choose? Explain why the answer differs from (c). [2]
+(e) Juan uses route A on 20 independent days. Find the expected number of days on which the journey takes more than 50 minutes. [2]
+= (a) A: $0.773$ [M1A1]; B: $0.782$ [A1].
+(b) A: $0.977$ [A1]; B: $0.909$ [A1].
+(c) Route B (slightly higher probability) [A1].
+(d) Route A [A1]; B has the lower mean but a much larger standard deviation, so it is more likely to produce very long journeys; with more time available, reliability matters more than a low mean [R1].
+(e) $20\times(1-0.97725)$ [M1] $=0.455$ [A1].
+
+@st 10 (AHL) Which species?
+A lake contains two species of fish. 70% are species A, with lengths $\mathrm{N}(26,\ 3^2)$ cm, and 30% are species B, with lengths $\mathrm{N}(32,\ 4^2)$ cm. A fish is caught at random.
+(a) Find the probability that a species A fish is longer than $30$ cm, and the same for a species B fish. [2]
+(b) Find the probability that the caught fish is longer than $30$ cm. [3]
+(c) Given that the fish is longer than $30$ cm, find the probability that it is species B. [3]
+(d) Explain why most fish longer than $30$ cm are species B, even though species A is more common. [2]
+= (a) A: $0.0912$ [A1]; B: $0.691$ [A1].
+(b) $0.7(0.091211)+0.3(0.69146)$ [M1A1] $=0.271$ [A1].
+(c) $\dfrac{0.3(0.69146)}{0.27129}$ [M1A1] $=0.765$ [A1].
+(d) Only about 9% of species A exceed 30 cm compared with about 69% of species B [R1]; this large difference outweighs the higher proportion of species A [R1].
+
+@st 10 Paper 3 style: how much lies within $k$ standard deviations?
+For $X\sim\mathrm{N}(\mu,\sigma^2)$ define $f(k)=\mathrm{P}(|X-\mu|<k\sigma)$ for $k>0$.
+(a) Explain why $f(k)$ does not depend on $\mu$ or $\sigma$. [2]
+(b) [Calculator] Find $f(1)$, $f(2)$ and $f(3)$. [2]
+(c) Find the value of $k$ for which $f(k)=0.9$, and the value for which $f(k)=0.99$. [3]
+(d) For any distribution with finite variance, it can be proved that $\mathrm{P}(|X-\mu|<k\sigma)\ge1-\dfrac{1}{k^2}$. Compare this bound with $f(2)$ and comment. [3]
+= (a) $|X-\mu|<k\sigma\iff|Z|<k$ where $Z=\dfrac{X-\mu}{\sigma}\sim\mathrm{N}(0,1)$ [M1]; so $f(k)=\mathrm{P}(-k<Z<k)$, which involves only $k$ [R1].
+(b) $0.683,\ 0.954,\ 0.997$ [A2] (A1 for two correct).
+(c) $\mathrm{P}(Z<k)=0.95$ [M1], $k=1.64$ [A1]; $\mathrm{P}(Z<k)=0.995$, $k=2.58$ [A1].
+(d) The bound gives at least $1-\tfrac14=0.75$ [A1], while the normal value is $0.954$ [R1]; the bound holds for every distribution, so it is much weaker; knowing the distribution is normal gives far more precise information [R1].
+
+@st 9 Rejecting rods
+Rods are produced with lengths $\mathrm{N}(200,\ 0.8^2)$ mm. A rod is rejected if its length is less than $198.5$ mm or more than $201.5$ mm.
+(a) Find the probability that a rod is rejected. [3]
+(b) Each accepted rod makes a profit of 1.20 euros; each rejected rod makes a loss of 0.80 euros. Find the expected profit per rod. [2]
+(c) The machine drifts so that the mean becomes $200.4$ mm, with the same standard deviation. Find the new probability that a rod is rejected. [2]
+(d) Explain why the drift increases the rejection rate even though the mean is still inside the acceptable range. [2]
+= (a) $1-\mathrm{P}(198.5<X<201.5)$ [M1A1] $=0.0608$ [A1].
+(b) $1.20(0.93921)-0.80(0.060793)$ [M1] $=1.08$ euros [A1].
+(c) $1-\mathrm{P}(198.5<X<201.5)$ with $\mu=200.4$: $0.0933$ [M1A1].
+(d) The mean moves closer to the upper limit, so the upper tail gains much more probability than the lower tail loses [R1R1].
+
+@st 9 Battery lifetimes
+The lifetimes of a type of battery are normally distributed with mean $420$ hours and standard deviation $35$ hours.
+(a) Find the probability that a battery lasts more than $500$ hours. [2]
+(b) The manufacturer replaces batteries that fail before the warranty time $w$. Find $w$ so that only 2% of batteries are replaced. [3]
+(c) A battery has already lasted $450$ hours. Find the probability that it lasts more than $480$ hours. [3]
+(d) Comment on the answer to (c) compared with the probability that a new battery lasts more than $30$ hours longer than average. [1]
+= (a) $\mathrm{P}(X>500)=0.0111$ [M1A1].
+(b) $\mathrm{P}(X<w)=0.02$ [M1]; $w=420-2.0537(35)$ [M1] $=348$ hours [A1].
+(c) $\dfrac{\mathrm{P}(X>480)}{\mathrm{P}(X>450)}$ [M1] $=\dfrac{0.043238}{0.19568}$ [A1] $=0.221$ [A1].
+(d) A new battery lasts more than $450$ hours with probability $0.196$, smaller than $0.221$: a battery that has survived to 450 hours is slightly more likely to last a further 30 hours [R1].

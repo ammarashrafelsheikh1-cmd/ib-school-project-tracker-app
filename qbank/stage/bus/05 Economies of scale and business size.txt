@@ -1,0 +1,238 @@
+title: 1.5a Economies of scale and business size
+subject: IB Business Management SL · Original question bank
+note: Original questions for the first part of Unit 1.5 of the current IB Business Management guide (first assessment 2024): economies and diseconomies of scale, reasons to grow and reasons to stay small. SL content only. All businesses, people and places are invented, and amounts are in dollars unless stated. Average cost = total cost ÷ output.
+intro: **Economies of scale** are falls in average (unit) cost as a business increases its scale of operation; **diseconomies of scale** are rises in average cost when a business becomes too large.
+intro: **Internal economies** arise inside one firm as it grows: purchasing (bulk buying), technical (larger, more efficient machinery), financial (cheaper borrowing), managerial (specialist managers), marketing (spreading advertising costs) and risk-bearing (diversification).
+intro: **External economies** arise when the whole industry grows in an area: a pool of skilled labour, specialist suppliers, better infrastructure and shared research. **External diseconomies** include congestion and rising land and labour costs.
+intro: Internal diseconomies come from poor communication, weak coordination and control, and low motivation in very large organizations.
+intro: Reasons to grow include economies of scale, higher market share and market power, spreading risk and survival. Reasons to stay small include personal service, flexibility, niche markets, control by the owner, lower costs and lower risk.
+
+@mc
+Which statement best defines *economies of scale*?
+A. Increases in total revenue as a business sells more units of output
+B. Reductions in total cost as a business cuts its scale of operation
+C. Increases in profit that result from raising the price of a product
+D. Reductions in average cost as a business increases its scale
+= D | Economies of scale are falls in average (unit) cost as the scale of production rises. Total cost normally rises with output, so a fall in total cost from producing less is not an economy of scale, and higher revenue or profit from selling more or raising prices describes revenue, not cost.
+
+@mc
+A supermarket chain negotiates a 12% discount because it orders 50 000 crates of apples a week. Which type of economy of scale is this?
+A. Technical economy
+B. Purchasing economy
+C. Financial economy
+D. External economy
+= B | Buying in bulk gives a large firm bargaining power with suppliers, so it pays a lower price per unit: a purchasing economy. Technical economies come from more efficient production methods, financial economies from cheaper borrowing, and external economies from the growth of the whole industry in an area, not one firm's orders.
+
+@mc
+At an output of 10 000 units a month, Dunmore Plastics has total costs of \$85 000. After expanding, its output is 25 000 units and total costs are \$175 000. By what percentage has average cost fallen?
+A. 17.6%
+B. 21.4%
+C. 51.4%
+D. 105.9%
+= A | Average cost falls from \$85 000 ÷ 10 000 = \$8.50 to \$175 000 ÷ 25 000 = \$7.00, a fall of \$1.50 ÷ \$8.50 × 100 = 17.6%. Dividing \$1.50 by the new average cost of \$7.00 gives 21.4%, and the other two figures compare total costs (\$90 000 ÷ \$175 000 and \$90 000 ÷ \$85 000), which have risen.
+
+@mc
+After a merger, a retailer has 14 layers of management. Instructions from head office take weeks to reach stores and are often misunderstood. What does this illustrate?
+A. An external economy of scale
+B. A managerial economy of scale
+C. An internal diseconomy of scale
+D. An external diseconomy of scale
+= C | Slow, distorted communication through a long chain of command is an internal diseconomy of scale: it arises inside the firm because it has become too large, and it raises average costs. A managerial economy would come from employing specialist managers efficiently, and external economies and diseconomies come from changes in the whole industry or area.
+
+@mc
+Many software firms have set up in the city of Lirenna, so the local university now runs specialist coding courses and several firms offer cloud-hosting services nearby. For a new software firm in Lirenna, these are examples of
+A. external economies of scale.
+B. internal economies of scale.
+C. technical economies of scale.
+D. external diseconomies of scale.
+= A | The benefits come from the growth of the industry in the area (trained labour, specialist suppliers), not from the size of the new firm itself, so they are external economies of scale. Internal and technical economies depend on the firm's own size, and diseconomies would raise, not lower, costs.
+
+@mc
+A bottling company replaces six small filling machines with one large automated line that fills twice as many bottles for the same running cost. Which economy of scale is this?
+A. Purchasing economy
+B. Marketing economy
+C. Risk-bearing economy
+D. Technical economy
+= D | Using larger, more efficient capital equipment that only a large output can justify lowers the cost per unit: a technical economy. Purchasing economies come from bulk buying, marketing economies from spreading promotion costs over more sales, and risk-bearing economies from diversifying products or markets.
+
+@mc
+Which is the strongest reason for a specialist violin-repair workshop to stay small?
+A. Small firms always earn a higher profit margin than large firms.
+B. Its niche market is too small to support a large business.
+C. Small firms can borrow money at lower interest rates.
+D. Its suppliers will offer larger discounts to a small firm.
+= B | A narrow niche (repairing violins for a limited number of musicians) has limited demand, so there is little to gain from expanding. Small firms do not always earn higher margins, they usually pay higher, not lower, interest rates, and bulk-buying discounts go to larger firms.
+
+@mc
+Why can a large company usually borrow money more cheaply than a small company?
+A. Large companies are legally entitled to lower interest rates.
+B. Large companies are not required to repay their loans.
+C. Lenders see large companies as less risky and offer better terms.
+D. Lenders charge interest only on the profit of large companies.
+= C | This is a financial economy of scale: large firms have more assets to offer as security and a longer track record, so lenders see less risk and offer lower interest rates and access to more sources of finance. There is no legal right to lower rates, loans must be repaid, and interest is charged on the amount borrowed.
+
+@mc
+The table shows a firm's total costs at different levels of monthly output.
+| Output (units) | 1 000 | 2 000 | 3 000 | 4 000 |
+|---|---|---|---|---|
+| Total cost (\$) | 20 000 | 34 000 | 45 000 | 64 000 |
+Between which levels of output do diseconomies of scale begin?
+A. Between 1 000 and 2 000 units
+B. Between 2 000 and 3 000 units
+C. Between 3 000 and 4 000 units
+D. Only after 4 000 units
+= C | Average costs are \$20, \$17, \$15 and \$16. Average cost falls until 3 000 units and then rises, so diseconomies of scale begin between 3 000 and 4 000 units. Total cost rises at every step, but that is normal: the test is whether average cost rises.
+
+@mc
+Which is an example of an **external** diseconomy of scale?
+A. Staff in a very large firm feel unimportant to managers, so absenteeism rises sharply.
+B. A firm grows so quickly that managers lose control of costs.
+C. Head office takes so long to decide that a firm misses opportunities.
+D. Rapid growth of an industry in a region pushes up rents and wages there.
+= D | External diseconomies arise outside the firm when an industry becomes concentrated in one area, e.g. higher rents, higher wages from competition for labour and traffic congestion. Low motivation, loss of control and slow decisions are internal diseconomies, caused by the firm's own size.
+
+@sa 2
+Define the term *economies of scale*.
+= Award [1] for a fall in average (unit) cost [1] and [1] for linking it to an increase in the scale of operation (output or size of the business) [1].
+
+@sa 2
+Distinguish between *internal* and *external* economies of scale.
+= Award [1] for internal: cost savings that arise from the growth of the firm itself (e.g. bulk buying). Award [1] for external: cost savings that arise from the growth of the industry in which the firm operates, often in a particular area (e.g. a pool of skilled labour or specialist suppliers).
+
+@sa 4
+Explain **two** internal economies of scale that a large car manufacturer may enjoy.
+= Award [1] for each economy identified and [1] for its explanation in context, ×2, e.g.
+- Purchasing: buying steel, tyres and electronic parts in huge volumes gives bulk discounts.
+- Technical: automated assembly lines and robots lower the cost per car at high output.
+- Financial: easier and cheaper borrowing to fund new models and factories.
+- Marketing: the cost of national advertising campaigns is spread over many cars sold.
+- Managerial: specialist managers (e.g. for logistics) increase efficiency.
+- Risk-bearing: a wide range of models and markets reduces the impact of falling sales of one model.
+
+@sa 4
+Explain **two** causes of internal diseconomies of scale.
+= Award [1] for each cause identified and [1] for its explanation, ×2, e.g.
+- Communication problems: long chains of command and many departments slow down and distort messages, leading to mistakes.
+- Coordination and control: managers find it harder to monitor many sites and staff, so waste and duplication increase.
+- Low motivation: employees in very large firms may feel unimportant, so productivity falls and absenteeism and staff turnover rise.
+- Bureaucracy: more rules and paperwork slow decisions, so opportunities are missed.
+Each cause should be linked to higher average cost or lower efficiency.
+
+@sa 4
+The table shows the monthly costs of Harlan Print at three levels of output.
+| Output (units) | 500 | 1 500 | 3 000 |
+|---|---|---|---|
+| Total cost (\$) | 9 000 | 21 000 | 39 000 |
+(a) Calculate the average cost at each level of output. [2]
+(b) Explain what the results suggest about Harlan Print's scale of operation. [2]
+= (a) \$18.00, \$14.00 and \$13.00 [2]. Award [1] for one or two correct values.
+(b) Award [1] for stating that average cost falls as output rises, showing economies of scale. Award [1] for development, e.g. the fall slows (\$4.00 then only \$1.00 per unit), so further growth may bring smaller savings and diseconomies may eventually set in.
+
+@sa 4
+Explain **two** reasons why some businesses choose to stay small.
+= Award [1] for each reason identified and [1] for its explanation, ×2, e.g.
+- Personal service: owners know customers individually, which builds loyalty and allows higher prices.
+- Control: owners keep control without needing outside investors or many managers.
+- Flexibility: small firms can respond quickly to changes in customer demand.
+- Niche markets: demand is too limited to support a large firm.
+- Lower risk and costs: avoiding the debt and diseconomies that come with growth.
+- Owner's objectives: e.g. work-life balance rather than maximum profit.
+
+@sa 4
+Explain **two** reasons why a business may want to grow.
+= Award [1] for each reason identified and [1] for its explanation, ×2, e.g.
+- To benefit from economies of scale, lowering average costs and making it more competitive.
+- To increase market share and market power, e.g. influence over prices and suppliers.
+- To spread risk by selling more products or in more markets.
+- To survive: larger firms are less likely to be taken over or forced out by competitors.
+- Higher profits, rewards and status for owners and managers.
+
+@sa 2
+Outline **one** external diseconomy of scale that firms in a crowded industrial region may face.
+= Award [1] for identifying an external diseconomy and [1] for explaining how it raises costs, e.g. traffic congestion delays deliveries and increases transport costs; competition for skilled workers pushes up wages; high demand for land raises rents.
+
+@sa 4
+Explain **two** ways in which a small independent bookshop could compete with a large online retailer that benefits from economies of scale.
+= Award [1] for each method identified and [1] for its explanation in context, ×2, e.g.
+- Personal service and expert advice, which an online retailer cannot easily copy.
+- Specializing in a niche (e.g. rare or local-history books) not served by the large firm.
+- Creating an experience: author events, reading groups or a café that build community loyalty.
+- Flexibility: ordering books for individual customers quickly.
+- Joining a buying group with other independent shops to gain purchasing discounts.
+
+@sa 3
+A restaurant buys 18 000 kg of rice a year at \$4.20 per kg. A wholesaler offers an 8% discount if it buys the whole year's supply in one order.
+(a) Calculate the annual saving from the discount. [2]
+(b) State **one** possible disadvantage of buying the whole year's supply in one order. [1]
+= (a) 18 000 × \$4.20 = \$75 600 [1]; 8% × \$75 600 = \$6 048 [1].
+(b) Award [1] for a valid disadvantage, e.g. a large cash outflow at once; storage costs and space; risk of the rice spoiling or being damaged.
+
+@sa 2
+Outline why rapid growth may reduce employee motivation.
+= Award [1] for the cause, e.g. in a larger organization, employees have less contact with senior managers and feel less valued or less involved in decisions. Award [1] for the effect, e.g. lower productivity, higher absenteeism or staff turnover, raising average costs.
+
+@st 16 Brightfield Bakeries
+Brightfield Bakeries makes sourdough loaves in a single bakery in the town of Harrowgate and sells them to cafés and delicatessens. Demand has grown, and the owner, Ines Calder, is considering moving to a larger bakery with new ovens. The table shows estimates of weekly costs at different levels of output in the new bakery.
+| Loaves per week | 4 000 | 8 000 | 12 000 | 16 000 |
+|---|---|---|---|---|
+| Total cost (\$) | 15 000 | 24 000 | 33 000 | 46 400 |
+Ines currently sells about 5 000 loaves a week at an average price of \$4.20. Her customers value the bread's quality and the fact that each loaf is shaped by hand. To sell 16 000 loaves a week she would need to supply two supermarket chains, which have offered to pay only \$3.10 per loaf. Ines would also need to hire a production manager, as she could no longer supervise all the bakers herself.
+(a) Calculate the average cost per loaf at each level of output. [2]
+(b) Explain **two** economies of scale that Brightfield Bakeries may gain in the new bakery. [4]
+(c) Discuss whether Brightfield Bakeries should grow to an output of 16 000 loaves a week. [10]
+= (a) \$3.75, \$3.00, \$2.75 and \$2.90 [2]. Award [1] for two or three correct values.
+(b) Award [1] for each economy identified and [1] for its explanation in context, ×2, e.g. purchasing (bulk buying of flour and packaging); technical (larger ovens bake more loaves per batch, lowering energy and labour cost per loaf); managerial (a specialist production manager); marketing (delivery and promotion costs spread over more loaves).
+(c) Indicative content.
+For growing to 16 000:
+- Higher total sales and contracts with two supermarket chains give a larger, more stable market.
+- Profit per loaf at 16 000 = \$3.10 − \$2.90 = \$0.20 on supermarket sales; at the current price, \$4.20 − \$2.90 = \$1.30 per loaf to cafés.
+Against:
+- Average cost is lowest at 12 000 loaves (\$2.75) and rises to \$2.90 at 16 000, suggesting diseconomies of scale (e.g. loss of Ines's direct supervision).
+- The supermarket price of \$3.10 is low; margins are thin and supermarkets have strong bargaining power; dependence on two large buyers.
+- Hand-shaping and quality, valued by current customers, may suffer at high volumes, damaging the brand.
+Conclusion: a justified judgement, e.g. grow to about 12 000 loaves where average cost is lowest, keep a premium focus, and accept one supermarket contract only if quality can be maintained.
+Level guide: 1–2 generic points; 3–4 one-sided or descriptive, little use of the data; 5–6 both sides with some use of the data, weak conclusion; 7–8 balanced, uses the average costs and prices, partly justified conclusion; 9–10 balanced, well-integrated analysis with a clear, justified conclusion.
+
+@st 10 Tamsin Hale Ceramics
+Tamsin Hale makes hand-thrown ceramic tableware in a small studio in the coastal village of Penwyn. She employs two assistants and sells through her own website, a gallery shop and commissions from restaurants. Each piece is signed, and customers often visit the studio to see their orders being made. Prices are about three times those of factory-made tableware. A home-goods retailer with 300 stores has offered Tamsin a contract to supply 20 000 pieces a year, which would require a larger workshop, ten more staff and a \$250 000 bank loan.
+Tamsin says: "I started the studio to make beautiful things and to have time for my family. I do not want to become a factory manager."
+(a) Outline **two** reasons why Tamsin's business can succeed despite being small. [4]
+(b) Explain **two** reasons why Tamsin may decide to reject the retailer's offer. [4]
+(c) State **two** internal economies of scale Tamsin might gain if she accepted the offer. [2]
+= (a) Award [1] for each reason and [1] for its development in context, ×2, e.g. a niche market for handmade, signed pieces allows premium prices (about three times factory prices); personal service such as studio visits and commissions builds loyalty; low overheads and flexibility to make custom orders.
+(b) Award [1] for each reason identified and [1] for its explanation in context, ×2, e.g.
+- Her personal objectives: work-life balance and creative work rather than managing a factory.
+- Risk: the \$250 000 loan and dependence on one large customer.
+- Loss of exclusivity: mass supply to 300 stores may damage the handmade, premium brand and her prices.
+- Diseconomies: with ten more staff she could lose control of quality.
+(c) Award [1] each for two of: purchasing (bulk buying of clay and glazes); technical (larger kilns or production equipment); financial (easier borrowing); marketing (promotion through the retailer); managerial (hiring specialist staff).
+
+@st 8 Velmont Valley
+Over the last twenty years, more than 40 wine producers have set up in Velmont Valley. A college in the valley now offers courses in wine-making, and several firms supply bottles, corks and labels locally. A regional "Velmont Wine Trail" brings thousands of tourists each year. Recently, however, rents for vineyard land have doubled, harvest workers have become scarce, and narrow roads are often blocked by delivery lorries and tourist coaches.
+(a) Explain **two** external economies of scale that a winery in Velmont Valley enjoys. [4]
+(b) Explain **two** external diseconomies of scale that are now affecting wineries in Velmont Valley. [4]
+= (a) Award [1] for each economy identified and [1] for its explanation in context, ×2, e.g. a pool of skilled labour trained at the local college, reducing training costs; local specialist suppliers of bottles, corks and labels, reducing transport costs and delivery times; joint promotion through the Wine Trail, which attracts customers at little cost to each winery; the valley's reputation adds value to the wine.
+(b) Award [1] for each diseconomy identified and [1] for its explanation in context, ×2, e.g. rising land rents (doubled) increase costs for expanding or new wineries; shortage of harvest workers pushes up wages; congestion on narrow roads delays deliveries and raises transport costs.
+
+@st 14 Harlow Freight
+Harlow Freight is a road-haulage company that has grown from 60 to 900 employees in five years by opening 14 depots across the country. The founder still insists on approving all purchases above \$500 personally. The table shows some recent data.
+| | 2021 | 2025 |
+|---|---|---|
+| Number of depots | 3 | 17 |
+| Deliveries per year (thousands) | 180 | 1 350 |
+| Total costs (\$m) | 9.0 | 75.6 |
+| Staff turnover (% per year) | 8 | 27 |
+Drivers complain that they rarely see a manager and that messages from head office arrive late and are contradictory. Two large customers have complained about lost parcels.
+(a) Calculate the average cost per delivery in 2021 and in 2025. [2]
+(b) Using the data, explain **two** diseconomies of scale at Harlow Freight. [4]
+(c) Recommend **two** actions Harlow Freight could take to reduce its diseconomies of scale. [8]
+= (a) 2021: \$9.0 million ÷ 180 000 = \$50.00 [1]; 2025: \$75.6 million ÷ 1 350 000 = \$56.00 [1].
+(b) Award [1] for each diseconomy identified and [1] for its explanation using the data, ×2, e.g.
+- Poor communication: late, contradictory messages from head office cause errors such as lost parcels; average cost per delivery has risen from \$50 to \$56.
+- Low motivation: drivers rarely see managers; staff turnover rose from 8% to 27%, increasing recruitment and training costs.
+- Weak control and slow decisions: the founder approves all purchases above \$500, creating delays across 17 depots.
+(c) Award up to [4] for each action: [1] for the action, [1]–[2] for how it reduces diseconomies in context, [1] for a limitation or justification, e.g.
+- Delegate authority to depot managers (e.g. raise the purchase limit), speeding up decisions; but requires trained managers and trust from the founder.
+- Improve communication with a single digital system for messages and parcel tracking; costs money and needs staff training.
+- Appoint regional managers and hold regular team meetings to improve supervision and motivation, reducing turnover; adds overhead costs.
+- Introduce recognition or bonus schemes for drivers to reduce turnover.

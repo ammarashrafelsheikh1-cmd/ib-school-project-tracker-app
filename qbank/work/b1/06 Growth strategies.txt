@@ -1,0 +1,235 @@
+title: 1.5b Internal and external growth
+subject: IB Business Management SL · Original question bank
+note: Original questions for the second part of Unit 1.5 of the current IB Business Management guide (first assessment 2024): internal (organic) and external growth, mergers, acquisitions and takeovers, joint ventures, strategic alliances and franchising, with the Ansoff matrix from the toolkit. SL content only. All businesses, people and places are invented, and amounts are in dollars unless stated.
+intro: **Internal (organic) growth**: a business grows using its own resources, e.g. opening new outlets, launching products or increasing capacity. It is slower but lower in risk and keeps control.
+intro: **External (inorganic) growth**: growth by joining with other businesses. A **merger** is an agreed combination of two firms into one; an **acquisition** is buying a controlling interest (over 50% of the shares) in another company; a **takeover** is an acquisition, often hostile, made without the agreement of the target's board.
+intro: A **joint venture** is a new business entity created and jointly owned by two or more firms, which share costs, risks, control and profits. A **strategic alliance** is an agreement to cooperate (e.g. share resources or distribution) while staying independent and without creating a new entity.
+intro: **Franchising**: the franchisor sells the right to use its brand, products and business model to a franchisee in return for an initial fee and royalties (often a percentage of sales).
+intro: Ansoff matrix: market penetration (existing products, existing markets) → product development (new products, existing markets) → market development (existing products, new markets) → diversification (new products, new markets), in rising order of risk.
+
+@mc
+Which of the following is an example of organic growth?
+A. A gym chain opens five new gyms financed from its retained profit.
+B. A gym chain buys 60% of the shares in a rival chain of fitness studios.
+C. A gym chain sells the right to use its brand to independent gym owners.
+D. A gym chain forms a new company with a sportswear firm to run fitness events.
+= A | Organic growth uses the firm's own resources to expand, e.g. opening new outlets funded from retained profit. Buying a controlling stake is an acquisition, selling the right to use the brand is franchising, and setting up a new jointly owned company is a joint venture.
+
+@mc
+Which situation best describes a **hostile takeover**?
+A. Two firms agree to combine and form one new company with a new name.
+B. Two firms set up a new company together to develop a new product.
+C. A firm buys a majority of another company's shares against its board's wishes.
+D. A firm buys a small stake in a supplier to build a closer relationship.
+= C | A hostile takeover occurs when one company gains a controlling interest (over 50% of the shares) in another without the agreement of the target's directors. An agreed combination is a merger, a jointly owned new company is a joint venture, and a small stake does not give control.
+
+@mc
+Two mining companies create a new company, each owning 50%, to develop a copper deposit. Both firms provide engineers and finance, and they will share the profits. What is this form of growth?
+A. A merger
+B. A joint venture
+C. A strategic alliance
+D. A franchise
+= B | A joint venture creates a new, separate business that two or more firms own jointly, sharing costs, risks, control and profits. In a merger the two firms themselves combine into one; a strategic alliance involves cooperation without creating a new entity; franchising sells the right to use a business model.
+
+@mc
+An airline and a hotel group agree that the airline's customers can earn loyalty points at the group's hotels and that each will advertise the other's services. Both firms remain completely independent. What is this arrangement?
+A. A joint venture
+B. An acquisition
+C. A merger
+D. A strategic alliance
+= D | A strategic alliance is an agreement between firms to cooperate for mutual benefit (shared promotion, loyalty schemes) while they remain independent and no new legal entity is formed. A joint venture creates a new jointly owned business, and a merger or an acquisition changes ownership.
+
+@mc
+A franchisee of Pico Pizza pays the franchisor an annual fee of \$15 000 plus a royalty of 6% of sales revenue. This year the franchisee's sales revenue is \$850 000. What is the total paid to the franchisor this year?
+A. \$51 000
+B. \$51 900
+C. \$66 000
+D. \$799 000
+= C | Royalty = 6% × \$850 000 = \$51 000; total = \$51 000 + \$15 000 = \$66 000. \$51 000 leaves out the annual fee, \$51 900 wrongly takes 6% of the sum of revenue and the fee, and \$799 000 is the revenue left after the royalty.
+
+@mc
+A breakfast-cereal producer launches a new granola bar and sells it through the same supermarkets to its existing customers. According to the Ansoff matrix, this is
+A. product development.
+B. market penetration.
+C. market development.
+D. diversification.
+= A | A new product sold in an existing market is product development. Market penetration sells existing products in existing markets, market development takes existing products to new markets, and diversification means new products in new markets.
+
+@mc
+According to the Ansoff matrix, which growth strategy usually carries the highest risk?
+A. Selling more of an existing product to existing customers
+B. Selling a new product in a market that is new to the business
+C. Selling an existing product in a new country
+D. Selling a new version of an existing product to existing customers
+= B | Diversification (a new product in a new market) is the riskiest strategy because the business has experience of neither the product nor the customers. Market penetration is the lowest risk; market development and product development carry moderate risk because one of the two elements is familiar.
+
+@mc
+Which is the main advantage of organic growth compared with growth through acquisitions?
+A. It allows the business to grow much faster than its competitors.
+B. It gives the business immediate access to a rival's customers.
+C. It removes a competitor from the market straight away.
+D. It allows the owners to keep control and avoid culture clashes.
+= D | Growing organically keeps ownership and control with the existing owners, avoids the cost of buying another firm and avoids problems of combining two different corporate cultures. Faster growth, instant access to a rival's customers and removing a competitor are advantages of acquisitions, not of organic growth.
+
+@mc
+Which is the most likely disadvantage of franchising for the **franchisor**?
+A. It must pay royalties to the franchisees each year.
+B. It must finance every new outlet from its own funds.
+C. Poor service by one franchisee can damage the brand.
+D. It cannot expand the brand into other regions.
+= C | The franchisor has less direct control over day-to-day operations, so a franchisee with poor standards can harm the reputation of the whole brand. Royalties are paid by franchisees to the franchisor, franchisees finance their own outlets, and franchising is often used to expand quickly into new regions.
+
+@mc
+A furniture maker that sells only in its home country starts exporting its existing range of chairs to two neighbouring countries. Which Ansoff strategy is this?
+A. Product development
+B. Market development
+C. Market penetration
+D. Diversification
+= B | Selling existing products in new markets (here, new geographical markets) is market development. The chairs are not new products, so it is neither product development nor diversification, and selling in new countries is not penetration of an existing market.
+
+@sa 2
+Define the term *organic growth*.
+= Award [1] for growth achieved by a business using its own resources (internal growth) [1] and [1] for an example or detail, e.g. opening new branches, increasing capacity or launching new products, often financed from retained profit [1].
+
+@sa 2
+Distinguish between a *merger* and a *takeover*.
+= Award [1] for merger: two firms agree to combine to form a single business, often with shared ownership. Award [1] for takeover: one company buys a controlling interest (over 50% of the shares) in another, which may be against the wishes of the target's managers (hostile).
+
+@sa 4
+Explain **two** advantages for an entrepreneur of opening a franchise outlet rather than starting an independent business.
+= Award [1] for each advantage identified and [1] for its explanation, ×2, e.g.
+- An established brand with existing customer awareness, so sales start sooner and the risk of failure is lower.
+- Training and support from the franchisor (operations, marketing), useful for someone with little experience.
+- National advertising paid for by the franchisor.
+- Easier to obtain bank loans because the business model is proven.
+- Access to suppliers and bulk-buying discounts negotiated by the franchisor.
+
+@sa 4
+Explain **two** disadvantages of external growth.
+= Award [1] for each disadvantage identified and [1] for its explanation, ×2, e.g.
+- Culture clash: different ways of working and management styles cause conflict and lower productivity.
+- High cost: buying another firm is expensive and the buyer may overpay, especially in a contested takeover.
+- Redundancies and uncertainty lower staff morale.
+- Diseconomies of scale in the larger combined organization.
+- Regulatory problems: competition authorities may block or set conditions on mergers that reduce competition.
+
+@sa 4
+Explain **two** reasons why a business might enter a joint venture rather than develop a new product on its own.
+= Award [1] for each reason identified and [1] for its explanation, ×2, e.g.
+- Shared costs and risks of an expensive or uncertain project.
+- Access to the partner's expertise, technology or skills that the firm lacks.
+- Access to a new market (e.g. a local partner that understands the country and its regulations).
+- Faster development than going it alone.
+- Each firm stays independent apart from the joint venture.
+
+@sa 2
+Outline **one** difference between a joint venture and a strategic alliance.
+= Award [1] for joint venture: a new, separate business entity is created and jointly owned. Award [1] for strategic alliance: firms cooperate by agreement but no new legal entity is created and they remain fully independent (usually a looser, more flexible arrangement).
+
+@sa 3
+A franchisee of Leaf & Ladle cafés expects sales revenue of \$480 000 this year. Its costs, excluding the royalty, are \$390 000. The franchisor charges a royalty of 7% of sales revenue.
+(a) Calculate the royalty payable. [1]
+(b) Calculate the franchisee's expected profit. [2]
+= (a) 7% × \$480 000 = \$33 600 [1].
+(b) \$480 000 − \$390 000 − \$33 600 [1] = \$56 400 [1]. ECF from (a).
+
+@sa 4
+Explain **two** reasons why a takeover may fail to bring the expected benefits to the acquiring company.
+= Award [1] for each reason identified and [1] for its explanation, ×2, e.g.
+- The buyer overpays, so returns on the investment are low.
+- Culture clash between managers and employees of the two firms.
+- Key staff or customers of the target leave after the takeover.
+- Expected cost savings (economies of scale) are smaller than forecast, or diseconomies arise.
+- Integration of systems, products and brands is more difficult and expensive than expected.
+
+@sa 2
+Outline the meaning of *market penetration* in the Ansoff matrix, using an example.
+= Award [1] for increasing sales of existing products in existing markets (the lowest-risk strategy). Award [1] for a relevant example, e.g. a coffee chain offering loyalty cards or lower prices to attract more of its current type of customer.
+
+@sa 4
+Explain **two** reasons why market development is usually riskier than market penetration.
+= Award [1] for each reason identified and [1] for its explanation, ×2, e.g.
+- Unfamiliar customers: the firm may misunderstand tastes, culture and buying habits in the new market.
+- New competitors who are already established there.
+- Additional costs: market research, distribution, marketing and adapting products.
+- Different laws, regulations and, abroad, exchange-rate risk.
+Market penetration uses existing products and existing customers that the firm already understands.
+
+@sa 4
+Explain **two** advantages of organic growth for a business.
+= Award [1] for each advantage identified and [1] for its explanation, ×2, e.g.
+- Owners keep control; no need to share ownership with other firms or new shareholders.
+- Lower risk: growth is gradual and based on the firm's own strengths and knowledge.
+- Corporate culture is maintained, avoiding culture clashes.
+- Can be financed from retained profit, avoiding debt and interest.
+- Lower cost than buying another firm, with no risk of overpaying.
+
+@st 18 Halvorsen Foods
+Halvorsen Foods is a publicly held company that makes frozen ready meals in the country of Ostrava. The market for frozen meals is worth \$2.4 billion a year. Halvorsen's sales are \$420 million and its rival Pembry Kitchens has sales of \$300 million. Halvorsen has offered to buy 100% of Pembry's shares at a price 35% above their current market value. Pembry's board has rejected the offer, but many Pembry shareholders are interested.
+Halvorsen's managers expect the takeover to bring cost savings of \$25 million a year by combining factories and buying ingredients in bulk. Pembry's strengths are its plant-based meals and its strong brand among younger consumers; Halvorsen's products are mostly traditional meat dishes. Pembry is known for a relaxed, creative culture, while Halvorsen is run with strict cost controls. Ostrava's competition authority investigates any deal that gives a firm more than 25% of a market.
+(a) Define the term *takeover*. [2]
+(b) Calculate the combined market share of Halvorsen and Pembry. [2]
+(c) Explain **two** benefits Halvorsen may gain from the takeover. [4]
+(d) Discuss whether Halvorsen Foods should continue with its attempt to take over Pembry Kitchens. [10]
+= (a) The purchase of a controlling interest (more than 50% of the shares) in another company [1], often without the agreement of the target's board (hostile) [1].
+(b) (\$420 million + \$300 million) ÷ \$2.4 billion × 100 [1] = 30% [1].
+(c) Award [1] for each benefit identified and [1] for its explanation in context, ×2, e.g. cost savings of \$25 million a year from combining factories and bulk buying (economies of scale); access to Pembry's plant-based meals and younger customers (product range and diversification); a larger market share (30%) and more power over supermarkets and suppliers; removing a rival.
+(d) Indicative content.
+For continuing:
+- Fast growth, \$25 million of annual savings, a larger market share and entry into the growing plant-based segment that Halvorsen lacks.
+Against:
+- The 35% premium is expensive and may not be recovered; hostile takeovers often cost more as the bid rises.
+- 30% exceeds the 25% threshold, so the competition authority may block the deal or demand that brands or factories are sold.
+- Culture clash: Pembry's creative culture versus Halvorsen's strict cost controls could cause key staff to leave and damage the brand that young consumers like.
+- Alternatives: organic product development (own plant-based range) or a strategic alliance.
+Conclusion: a justified judgement, e.g. continue only if the price is capped and Halvorsen plans to keep Pembry as a separate brand with its own culture; otherwise develop its own plant-based range organically.
+Level guide: 1–2 generic points; 3–4 one-sided or descriptive, limited use of the case; 5–6 both sides with some use of the case and data, weak conclusion; 7–8 balanced, uses the market share, cost savings, premium and culture issues, partly justified conclusion; 9–10 balanced, well-integrated discussion with a clear, justified conclusion.
+
+@st 18 Zest Bowls
+Zest Bowls runs 12 company-owned restaurants selling healthy salad and grain bowls in the city of Calbrook. Its founder, Ravi Menon, wants to have 100 outlets across the country within five years. He has two options.
+- Option 1: open new company-owned restaurants, financed by retained profit and bank loans. Each costs about \$350 000 to open.
+- Option 2: franchise the brand. Each franchisee would pay \$20 000 a year plus a royalty of 5% of sales revenue. Ravi expects 40 franchised outlets within three years, each with average sales revenue of \$600 000 a year.
+Zest Bowls is popular for its fresh ingredients and friendly staff, and it scores highly in online reviews. Its profit last year was \$1.4 million. Ravi worries that he would lose control of quality with franchising, but his bank has said it will lend only enough for about four new restaurants a year.
+(a) Define the term *franchise*. [2]
+(b) Calculate the expected annual income for Zest Bowls from 40 franchised outlets. [2]
+(c) Explain **two** disadvantages of franchising for Zest Bowls. [4]
+(d) Recommend which option Zest Bowls should choose. [10]
+= (a) An agreement in which a business (franchisor) sells the right to use its brand name, products and business model [1] to another business (franchisee) in return for a fee and/or royalties [1].
+(b) Per outlet: \$20 000 + 5% × \$600 000 = \$50 000 [1]; 40 outlets: \$2 000 000 [1].
+(c) Award [1] for each disadvantage identified and [1] for its explanation in context, ×2, e.g. loss of control over quality of fresh ingredients and service, risking the strong online reviews; Zest receives only fees and royalties, not the full profit of each outlet; franchisees may disagree with Ravi's decisions; finding enough good franchisees; costs of training and monitoring franchisees.
+(d) Indicative content.
+Option 1 (organic, company-owned):
+- Full control of quality, staff and profit; protects the reputation built on fresh food and friendly service.
+- But slow and costly: \$350 000 per outlet; the bank will fund only about four a year, so 100 outlets in five years is unrealistic; debt and risk rise.
+Option 2 (franchising):
+- Fast expansion financed by franchisees; about \$2 million a year income from 40 outlets, more than last year's total profit of \$1.4 million; local franchisees are motivated owners.
+- But loss of control, risk to the brand, need for a strong training and inspection system.
+Conclusion: a justified recommendation, e.g. franchising with strict standards, training and inspections, possibly combined with keeping the 12 company-owned outlets as models; or a slower organic approach if Ravi values control above the five-year target.
+Level guide: 1–2 generic points; 3–4 one-sided, little use of the case; 5–6 both options considered with some use of the data, weak recommendation; 7–8 balanced, uses the data (cost per outlet, bank limit, \$2 million income) and the importance of quality, partly justified recommendation; 9–10 balanced, well-integrated analysis with a clear, justified recommendation.
+
+@st 8 Meridian Sportswear
+Meridian Sportswear designs running clothes and sells them through sports shops in its home country. Its managers are considering four ways to grow:
+- Option W: a loyalty scheme and price promotions to sell more of its running range to existing customers.
+- Option X: a new range of cycling clothing sold through the same sports shops.
+- Option Y: selling its existing running range through sports shops in three neighbouring countries.
+- Option Z: opening fitness studios offering classes to the public.
+(a) Using the Ansoff matrix, identify the growth strategy represented by each option. [4]
+(b) Explain **two** risks for Meridian of choosing Option Z. [4]
+= (a) [1] each: W market penetration; X product development; Y market development; Z diversification.
+(b) Award [1] for each risk identified and [1] for its explanation in context, ×2, e.g. Meridian has no experience of running fitness studios (a service, not clothing); new customers and established gym competitors; high set-up costs for premises and instructors; management attention drawn away from the core clothing business.
+
+@st 10 Kaito Motors and Lumen Cells
+Kaito Motors, a car manufacturer, and Lumen Cells, a battery technology firm, plan to set up Kaito-Lumen Power, a new company owned 50:50, to build a battery factory for electric cars in the country of Estmar. Kaito will provide \$400 million and its manufacturing expertise; Lumen will provide \$400 million and its patented battery technology. Kaito will buy most of the factory's output. Estmar's government is offering tax incentives for clean-energy investments.
+(a) Outline **one** difference between a joint venture and a strategic alliance. [2]
+(b) Explain **two** advantages to Kaito Motors of the joint venture. [4]
+(c) Explain **two** possible problems of the joint venture. [4]
+= (a) Award [1] for joint venture: creates a new separate business jointly owned by the partners (here Kaito-Lumen Power). Award [1] for strategic alliance: cooperation by agreement without a new entity, with partners remaining independent.
+(b) Award [1] for each advantage identified and [1] for its explanation in context, ×2, e.g. access to Lumen's patented battery technology without developing it alone; costs and risks of the \$800 million factory are shared; a secure supply of batteries for its electric cars; benefits from Estmar's tax incentives; faster entry into the electric-car market (supporting sustainability).
+(c) Award [1] for each problem identified and [1] for its explanation in context, ×2, e.g. disagreements over control and decisions with 50:50 ownership, causing deadlock; profits must be shared; risk of Lumen's technology being copied or disputes over patents; clashing cultures between a large manufacturer and a technology firm; dependence on one partner if the other withdraws.
+
+@st 8 Calloway Books
+Calloway Books runs 25 bookshops in the country of Ardena. Sales have fallen as more customers buy online. Calloway has agreed a three-year strategic alliance with Brewline, a coffee-shop chain: Brewline will open cafés inside 15 Calloway bookshops and pay a share of its sales to Calloway, and both firms will run a joint loyalty card. Both businesses will remain independent.
+(a) Explain **two** benefits of the strategic alliance for Calloway Books. [4]
+(b) Explain **two** reasons why a strategic alliance may be more suitable for Calloway Books than a merger with Brewline. [4]
+= (a) Award [1] for each benefit identified and [1] for its explanation in context, ×2, e.g. more customers visit the bookshops and stay longer, increasing book sales; extra income from Brewline's share of café sales; the joint loyalty card encourages repeat visits; Calloway gains a café service without investing in its own café expertise.
+(b) Award [1] for each reason identified and [1] for its explanation in context, ×2, e.g. lower cost and risk, as no shares need to be bought; both firms keep control and their own culture; it is flexible and can end after three years if it does not work; avoids competition-authority checks and the problems of integrating two different businesses.

@@ -1,0 +1,286 @@
+title: Investment appraisal: payback period and average rate of return
+subject: IB Business Management SL · Original question bank
+note: Original practice questions for 3.8 Investment appraisal (SL: payback period and average rate of return; net present value is HL only and is not included). All businesses and figures are invented. Cash flows are assumed to arrive evenly through each year; a residual value, where given, is treated as an extra cash inflow at the end of the final year and is not used in payback calculations unless stated. Each 10-mark part has expected points and a brief level guide.
+intro: Investment appraisal uses forecast net cash flows to judge whether a capital project (machinery, premises, a new product) is worthwhile.
+intro: Payback period: the time taken for cumulative net cash flows to recover the initial cost. For the part-year: months = (amount still to be recovered ÷ net cash flow in that year) × 12.
+intro: Average rate of return (ARR) = ((total returns − capital cost) ÷ years of usage) ÷ capital cost × 100.
+intro: Payback is simple and shows risk and liquidity, but ignores cash flows after payback and profitability; ARR shows profitability over the whole life but ignores the timing of cash flows.
+intro: All forecasts are uncertain; qualitative factors (strategy, staff, environment, ethics, the economy) must also be considered.
+
+@mc
+Wilder Pottery buys a kiln for \$90 000. Its expected net cash flows are \$25 000 in year 1, \$30 000 in year 2, \$40 000 in year 3 and \$40 000 in year 4. What is the payback period?
+A. 2 years 3 months
+B. 2 years 8 months
+C. 2 years 10.5 months
+D. 3 years 0 months
+= C | After two years \$55 000 is recovered, leaving \$35 000; year 3 brings \$40 000, so the part-year is \$35 000 ÷ \$40 000 × 12 = 10.5 months. 2 years 8 months divides the cost by the average annual cash flow, 2 years 3 months divides the cost by year 3's cash flow only, and 3 years rounds up to a whole year.
+
+@mc
+A machine costs \$200 000 and is expected to generate total net returns of \$290 000 over 5 years. What is its average rate of return?
+A. 9.0%
+B. 18.0%
+C. 29.0%
+D. 45.0%
+= A | Average annual profit = (\$290 000 − \$200 000) ÷ 5 = \$18 000, and \$18 000 ÷ \$200 000 × 100 = 9.0%. 45.0% does not divide by the 5 years, 29.0% uses average annual returns without subtracting the cost, and 18.0% divides by half of the cost.
+
+@mc
+What is the main advantage of the payback period method for a small business with limited cash?
+A. It considers all cash flows over the project's life
+B. It shows how quickly the cost is recovered
+C. It measures the overall profitability of the project
+D. It takes account of the timing of all future returns
+= B | Payback shows how soon the initial cost is recovered, which matters to a firm with little cash and reduces exposure to risk. It ignores cash flows after the payback point, so it does not measure overall profitability, and it does not weigh the timing of all returns.
+
+@mc
+Which of the following is a limitation of the average rate of return method?
+A. It ignores the timing of the returns
+B. It ignores all cash flows that occur after payback
+C. It cannot be compared with the interest rate on a loan
+D. It does not take into account the cost of the investment
+= A | ARR averages profit over the whole life, so a project with large early returns and one with large late returns can have the same ARR, even though early returns are less risky. Ignoring cash flows after payback is a limitation of payback; ARR does include the cost and can be compared with interest rates.
+
+@mc
+A project costs \$150 000 and will last 4 years. Its average rate of return is 12%. What are its total net returns over the 4 years?
+A. \$18 000
+B. \$72 000
+C. \$168 000
+D. \$222 000
+= D | Average annual profit = 12% × \$150 000 = \$18 000, so total profit over 4 years = \$72 000 and total returns = \$150 000 + \$72 000 = \$222 000. \$18 000 is one year's profit, \$72 000 is total profit without adding back the cost, and \$168 000 adds only one year's profit to the cost.
+
+@mc
+Which project has the shortest payback period?
+| Project | Cost (\$) | Year 1 (\$) | Year 2 (\$) | Year 3 (\$) |
+|---|---|---|---|---|
+| Pine | 60 000 | 20 000 | 20 000 | 20 000 |
+| Quartz | 80 000 | 30 000 | 30 000 | 30 000 |
+| Reed | 45 000 | 10 000 | 15 000 | 25 000 |
+| Slate | 100 000 | 50 000 | 40 000 | 20 000 |
+A. Pine
+B. Quartz
+C. Reed
+D. Slate
+= D | Paybacks: Pine 3 years; Quartz 2 years 8 months; Reed 2 years 9.6 months; Slate 2 years 6 months (\$10 000 of \$20 000 in year 3). Slate has the largest cost but recovers it fastest because of its high early cash flows; Reed has the lowest cost but its returns come late.
+
+@mc
+Which is a qualitative factor a manufacturer should consider before investing in automated packing machines?
+A. The payback period of the machines
+B. The average rate of return of the machines
+C. The likely effect on staff morale and job security
+D. The forecast annual net cash flows
+= C | Staff morale cannot be measured in money terms, so it is a qualitative factor; replacing workers with machines may cause resistance or redundancies. Payback, ARR and cash flows are quantitative measures.
+
+@mc
+A project costs \$70 000. Its cumulative net cash flow at the end of year 3 is −\$12 000 and its payback period is 3 years 4 months. What is its net cash flow in year 4?
+A. \$12 000
+B. \$36 000
+C. \$48 000
+D. \$144 000
+= B | The remaining \$12 000 is recovered in 4 months, i.e. one-third of year 4, so year 4's net cash flow = \$12 000 × 3 = \$36 000. \$12 000 is only the amount still to be recovered, \$48 000 multiplies it by the 4 months, and \$144 000 multiplies it by 12.
+
+@mc
+A coffee roaster costs \$80 000 and will be used for 4 years. It generates net cash flows of \$25 000 a year and can then be sold for \$8 000. What is its average rate of return?
+A. 6.25%
+B. 8.75%
+C. 31.25%
+D. 35.00%
+= B | Total returns = 4 × \$25 000 + \$8 000 = \$108 000; average annual profit = (\$108 000 − \$80 000) ÷ 4 = \$7 000; ARR = \$7 000 ÷ \$80 000 × 100 = 8.75%. 6.25% leaves out the residual value, 31.25% divides one year's cash flow by the cost, and 35.00% does not divide the profit by the 4 years.
+
+@sa 2
+Define the term investment appraisal.
+= The use of quantitative techniques [1] to assess whether a planned investment in capital (non-current) assets is financially worthwhile, or to compare alternative investments [1].
+
+@sa 2
+Define the term payback period.
+= The length of time it takes for the net cash flows from an investment [1] to repay (recover) its initial cost [1].
+
+@sa 3
+Hartwell Dental buys a scanner for \$64 000. The expected net cash flows are \$15 000 in year 1, \$22 000 in year 2, \$24 000 in year 3 and \$20 000 in year 4. Calculate the payback period, in years and months.
+= Cumulative net cash flow: end of year 1 −\$49 000; year 2 −\$27 000; year 3 −\$3 000 [1].
+Remaining \$3 000 is recovered in year 4: \$3 000 ÷ \$20 000 × 12 = 1.8 months [1].
+Payback = 3 years 1.8 months (accept 3 years 2 months) [1].
+
+@sa 3
+Tannery Row Ltd plans to buy equipment costing \$120 000 that will last 5 years. Forecast net cash flows are \$30 000, \$35 000, \$40 000, \$40 000 and \$35 000. Calculate the average rate of return.
+= Total returns = \$180 000; total profit = \$180 000 − \$120 000 = \$60 000 [1].
+Average annual profit = \$60 000 ÷ 5 = \$12 000 [1].
+ARR = \$12 000 ÷ \$120 000 × 100 = 10.0% [1].
+
+@sa 4
+Explain two advantages of the payback period method of investment appraisal.
+= Award [2] for each advantage explained, up to [4]:
+- It is quick and easy to calculate and understand, so useful for small firms and for screening many projects [2].
+- It focuses on how quickly cash is recovered, which is important for firms with limited cash or cash flow problems [2].
+- It reduces risk, because cash flows in the near future are more predictable than those far ahead; a short payback suits industries with rapid technological change [2].
+
+@sa 4
+Explain two disadvantages of using the average rate of return to appraise an investment.
+= Award [2] for each disadvantage explained, up to [4]:
+- It ignores the timing of cash flows: returns received early are worth more and are less risky than returns received late, but ARR treats them the same [2].
+- It depends on forecasts over the whole life of the project, which become less reliable further into the future [2].
+- It ignores qualitative factors such as the effect on staff, customers or the environment [2].
+
+@sa 3
+Explain three reasons why the forecast net cash flows for a new hotel extension may turn out to be inaccurate.
+= Award [1] for each reason, up to [3]: demand may change, e.g. tourism falls in a recession [1]; costs such as energy and wages may rise more than expected [1]; competitors may open new hotels nearby, reducing room prices or occupancy [1]. Accept: delays in construction; changes in exchange rates affecting foreign visitors.
+
+@sa 4
+Explain two qualitative factors a supermarket chain should consider before investing in self-service checkouts.
+= Award [2] for each factor explained, up to [4]:
+- The effect on employees: fewer cashier jobs may lower morale or cause conflict with unions [2].
+- Customer reactions: some customers, especially older people, may dislike self-service and shop elsewhere [2].
+- Risk of theft at self-service checkouts may increase [2].
+- Fit with corporate strategy and brand image, e.g. a "friendly service" image [2].
+
+@sa 2
+Explain why the payback calculation for a part-year assumes that cash flows arrive evenly through the year, and why this may be unrealistic.
+= The months are found by dividing the amount still to be recovered by the whole year's cash flow, which assumes the same amount is received every month [1]; in practice cash flows may be seasonal or arrive in large lumps, so the true payback may be earlier or later [1].
+
+@sa 4
+Stride Sportswear is comparing two projects, each costing \$100 000 and lasting 4 years.
+| Year | Project X net cash flow (\$) | Project Y net cash flow (\$) |
+|---|---|---|
+| 1 | 40 000 | 20 000 |
+| 2 | 40 000 | 30 000 |
+| 3 | 30 000 | 40 000 |
+| 4 | 20 000 | 60 000 |
+Calculate the payback period and the ARR of each project.
+= Project X: payback = 2 years + (\$20 000 ÷ \$30 000 × 12) = 2 years 8 months [1]; ARR = (\$130 000 − \$100 000) ÷ 4 ÷ \$100 000 × 100 = 7.5% [1].
+Project Y: payback = 3 years + (\$10 000 ÷ \$60 000 × 12) = 3 years 2 months [1]; ARR = (\$150 000 − \$100 000) ÷ 4 ÷ \$100 000 × 100 = 12.5% [1].
+
+@sa 2
+Explain why a business with cash flow problems might choose the project with the shorter payback period even if it has a lower ARR.
+= A short payback means the cash spent is recovered quickly [1], so the business can pay its debts and avoid running out of cash, and is exposed to less risk from uncertain later cash flows [1].
+
+@sa 2
+Gorse Valley Farm invests \$50 000 in a packing machine that will produce net cash flows of \$12 000 a year. Calculate the payback period in years and months.
+= \$50 000 ÷ \$12 000 = 4.17 years [1]; 0.1667 × 12 = 2 months, so payback = 4 years 2 months [1].
+
+@sa 2
+Explain why a business might compare the ARR of a project with the interest rate on a bank loan.
+= If the project is financed by borrowing, its ARR must be higher than the interest rate for the investment to add to profit [1]; the interest rate also shows the return the money could earn if it were saved instead (the opportunity cost) [1].
+
+@sa 2
+Outline one reason why two businesses could reach different decisions about the same investment, even with identical forecasts.
+= Businesses have different objectives, attitudes to risk and financial positions [1], e.g. a firm with little cash may insist on a payback of under 2 years, while a cash-rich firm may accept a longer payback for a higher ARR [1].
+
+@st 10 Kittiwake Couriers: a new van
+Kittiwake Couriers plans to buy an electric van for \$38 000. It expects to use it for 5 years and then sell it for \$6 000. Forecast net cash flows (not including the sale of the van) are shown below.
+| Year | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Net cash flow (\$) | 9 000 | 10 000 | 10 000 | 8 000 | 8 000 |
+(a) Define the term average rate of return. [2]
+(b) Calculate the payback period (ignoring the residual value). [3]
+(c) Calculate the average rate of return (including the residual value). [3]
+(d) State one reason why Kittiwake might buy the van even though its ARR is low. [2]
+= (a) The average annual profit of an investment [1] expressed as a percentage of its initial (capital) cost [1].
+(b) Cumulative: −\$29 000, −\$19 000, −\$9 000, −\$1 000 at the end of year 4 [1]; part-year = \$1 000 ÷ \$8 000 × 12 = 1.5 months [1]; payback = 4 years 1.5 months [1].
+(c) Total returns = \$45 000 + \$6 000 = \$51 000 [1]; average annual profit = (\$51 000 − \$38 000) ÷ 5 = \$2 600 [1]; ARR = \$2 600 ÷ \$38 000 × 100 = 6.84% [1].
+(d) Any one valid reason [2], e.g. an electric van is needed to enter a low-emission zone or to replace a van that is wearing out, so without it Kittiwake would lose business; or it improves the firm's environmental image with customers.
+
+@st 20 Lantern Glassworks: choosing a furnace
+Lantern Glassworks Ltd must replace its furnace and is choosing between two models, each lasting 5 years with no residual value. It can borrow at 8% interest. The glass industry is changing quickly as new energy-saving technology appears.
+| Year | Furnace A net cash flow (\$) | Furnace B net cash flow (\$) |
+|---|---|---|
+| 0 | −240 000 | −300 000 |
+| 1 | 90 000 | 50 000 |
+| 2 | 80 000 | 80 000 |
+| 3 | 70 000 | 100 000 |
+| 4 | 60 000 | 120 000 |
+| 5 | 50 000 | 130 000 |
+Furnace B uses less gas and has lower emissions; Furnace A is a proven design that the workforce already knows how to operate.
+(a) Define the term capital expenditure. [2]
+(b) Calculate the payback period of each furnace. [4]
+(c) Calculate the ARR of each furnace. [4]
+(d) Recommend which furnace Lantern Glassworks should buy. [10]
+= (a) Spending on non-current assets [1] that will be used in the business for more than one year, such as a furnace [1].
+(b) Furnace A: cumulative −\$150 000, −\$70 000, \$0 at the end of year 3, so payback = 3 years [1][1]. Furnace B: cumulative −\$250 000, −\$170 000, −\$70 000, \$50 000; part-year = \$70 000 ÷ \$120 000 × 12 = 7 months [1]; payback = 3 years 7 months [1].
+(c) A: (\$350 000 − \$240 000) ÷ 5 = \$22 000; ARR = 9.2% [1][1]. B: (\$480 000 − \$300 000) ÷ 5 = \$36 000; ARR = 12.0% [1][1].
+(d) Expected points:
+- Furnace B is more profitable over its life (ARR 12.0% vs 9.2%), and both exceed the 8% borrowing cost, but A only just does.
+- Furnace A has the shorter payback (3 years vs 3 years 7 months), so it is less risky and better for liquidity; it costs \$60 000 less.
+- B's returns are concentrated in years 4–5, which are the least certain forecasts; with rapid technological change, later returns may not happen, which strengthens the case for A.
+- However, rapid change also means A, the older design, may become uncompetitive or face rising gas costs and stricter emissions rules, which favours B.
+- Qualitative: B's lower emissions fit environmental expectations and may help win customers; A needs no retraining.
+- Financing: B requires borrowing \$60 000 more; the firm's financial position is not given.
+Conclusion: e.g. Furnace B, because its higher ARR and lower energy use and emissions protect Lantern against rising costs and regulation, provided it can finance the extra \$60 000; or Furnace A if cash is tight and the firm prefers lower risk.
+Level guide: 9–10 = balanced, uses both methods and the context (technology, emissions, finance), clear justified recommendation; 7–8 = balanced with some use of data; 5–6 = both options analysed with limited data or weak justification; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Brookfield Dairy: solar panels
+Brookfield Dairy can install solar panels for \$54 000. They would last 10 years with no residual value and are expected to save \$9 000 a year in electricity costs. Some analysts expect electricity prices to rise, which would increase the annual saving to \$12 000.
+(a) Explain why cost savings can be treated as net cash inflows in investment appraisal. [2]
+(b) Calculate the payback period and the ARR with savings of \$9 000 a year. [4]
+(c) Calculate the payback period and the ARR with savings of \$12 000 a year. [2]
+(d) Explain one non-financial reason for installing the panels. [2]
+= (a) A saving reduces cash outflows that would otherwise be paid [1], so it improves net cash flow by the same amount as extra revenue would [1].
+(b) Payback = \$54 000 ÷ \$9 000 = 6 years [1][1]. ARR = ((\$90 000 − \$54 000) ÷ 10) ÷ \$54 000 × 100 = \$3 600 ÷ \$54 000 × 100 [1] = 6.67% [1].
+(c) Payback = \$54 000 ÷ \$12 000 = 4.5 years = 4 years 6 months [1]; ARR = ((\$120 000 − \$54 000) ÷ 10) ÷ \$54 000 × 100 = 12.2% [1].
+(d) It reduces the dairy's carbon emissions, improving its image with environmentally aware customers and supermarkets [1], and protects the farm against future rises in energy prices or power cuts [1].
+
+@st 10 Ostrava Bistro: a second dining room
+Ostrava Bistro plans to build a second dining room costing \$150 000. The forecast net cash flows are shown below.
+| Year | Net cash flow (\$) | Cumulative net cash flow (\$) |
+|---|---|---|
+| 0 | −150 000 | −150 000 |
+| 1 | 30 000 | ? |
+| 2 | 45 000 | ? |
+| 3 | 55 000 | ? |
+| 4 | 60 000 | ? |
+| 5 | 60 000 | ? |
+(a) Complete the cumulative net cash flow column. [2]
+(b) Calculate the payback period. [2]
+(c) Calculate the ARR. [3]
+(d) The owner's target is a payback of under 3 years. Explain whether the project should go ahead. [3]
+= (a) −\$120 000; −\$75 000; −\$20 000; \$40 000; \$100 000 [2]. Award [1] for at least three correct values.
+(b) 3 years + (\$20 000 ÷ \$60 000 × 12) [1] = 3 years 4 months [1].
+(c) Total profit = \$250 000 − \$150 000 = \$100 000 [1]; average annual profit = \$20 000 [1]; ARR = \$20 000 ÷ \$150 000 × 100 = 13.3% [1].
+(d) It fails the target payback by 4 months [1], but its ARR of 13.3% is healthy and returns continue strongly in years 4–5 [1]; the owner might still go ahead if the bistro has enough cash to wait for payback and the forecasts are reliable, or reject it if limited cash makes a quick payback essential [1].
+
+@st 20 Casa Albarino Hotel: spa or conference centre?
+The owners of Casa Albarino, a hotel in a wine-growing region, have \$400 000 to invest and are considering two projects, each with a life of 6 years and no residual value. Only one can be chosen.
+| Year | Spa net cash flow (\$) | Conference centre net cash flow (\$) |
+|---|---|---|
+| 0 | −400 000 | −250 000 |
+| 1 | 60 000 | 70 000 |
+| 2 | 90 000 | 70 000 |
+| 3 | 110 000 | 70 000 |
+| 4 | 120 000 | 70 000 |
+| 5 | 120 000 | 70 000 |
+| 6 | 120 000 | 70 000 |
+Most of the hotel's guests are couples on wine-tasting holidays. The conference centre forecast depends on contracts with two local companies; the spa would also be open to non-residents.
+(a) State two quantitative methods of investment appraisal available to Casa Albarino. [2]
+(b) Calculate the payback period of each project. [4]
+(c) Calculate the ARR of each project. [4]
+(d) Recommend which project Casa Albarino should choose. [10]
+= (a) Payback period [1]; average rate of return [1].
+(b) Spa: cumulative −\$340 000, −\$250 000, −\$140 000, −\$20 000, \$100 000; payback = 4 years + (\$20 000 ÷ \$120 000 × 12) = 4 years 2 months [1][1]. Conference centre: \$250 000 ÷ \$70 000 = 3.57 years = 3 years 6.9 months (accept 3 years 7 months) [1][1].
+(c) Spa: (\$620 000 − \$400 000) ÷ 6 = \$36 667; ARR = 9.2% [1][1]. Conference centre: (\$420 000 − \$250 000) ÷ 6 = \$28 333; ARR = 11.3% [1][1].
+(d) Expected points:
+- The conference centre is better on both measures: shorter payback and higher ARR, and it costs \$150 000 less, leaving funds for other uses (e.g. \$150 000 could be held as a reserve).
+- However, the spa earns more total profit (\$220 000 vs \$170 000) over 6 years.
+- The conference forecast depends on two companies; losing one contract could sharply reduce returns, so it is risky despite level cash flows.
+- The spa fits the existing market (couples on holiday) and can attract non-residents, possibly raising room occupancy and the hotel's image; its rising cash flows suggest growing demand, but later years are less certain.
+- Conferences may clash with the relaxed holiday image, though they could fill rooms midweek and out of season.
+- Other factors: competition from other spas, the economy, staff skills needed.
+Conclusion: e.g. the conference centre if the contracts can be secured for several years, because it gives better returns for less capital; otherwise the spa, which fits the hotel's market and diversifies revenue. Accept any justified recommendation.
+Level guide: 9–10 = balanced, uses both methods and the context (market fit, risk, contracts), clear justified recommendation; 7–8 = balanced with some use of data; 5–6 = both options analysed with limited data or weak justification; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Thimble and Thread: an online shop
+Thimble and Thread, a fabric shop, plans to spend \$36 000 on an online shop and warehouse software with a life of 4 years and no residual value. The owner's forecast is net cash flows of \$15 000 a year. A more cautious forecast from a consultant is \$9 000 a year, because several established online fabric sellers already exist.
+(a) Calculate the payback period and the ARR using the owner's forecast. [3]
+(b) Calculate the payback period and the ARR using the consultant's forecast. [3]
+(c) Explain why the two forecasts lead to very different conclusions, and what the owner should do. [4]
+= (a) Payback = \$36 000 ÷ \$15 000 = 2.4 years = 2 years 4.8 months [1][1]; ARR = ((\$60 000 − \$36 000) ÷ 4) ÷ \$36 000 × 100 = 16.7% [1].
+(b) Payback = \$36 000 ÷ \$9 000 = 4 years [1], i.e. only at the very end of its life [1]; ARR = (\$36 000 − \$36 000) ÷ 4 ÷ \$36 000 × 100 = 0% [1].
+(c) Investment appraisal results depend entirely on forecast cash flows [1]; under the cautious forecast the project only recovers its cost and earns no profit, so it is not worthwhile [1]. The owner may be over-optimistic about competing with established sellers [1]; she should research demand (e.g. test a small online range) or find ways to cut the cost before committing [1].
+
+@st 10 Merrow Engineering: meeting a target ARR
+Merrow Engineering Ltd only approves investments with an ARR of at least 15% and a payback period of no more than 3 years. A production manager proposes a laser cutter costing \$60 000 with a life of 5 years and no residual value.
+| Year | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Net cash flow (\$) | 24 000 | 24 000 | 24 000 | 20 000 | 13 000 |
+(a) Calculate the minimum total net returns the cutter must generate over 5 years to meet the 15% ARR target. [2]
+(b) Calculate the cutter's payback period and ARR. [4]
+(c) Explain whether Merrow should approve the laser cutter. [4]
+= (a) Required average annual profit = 15% × \$60 000 = \$9 000 [1]; minimum total returns = \$60 000 + (5 × \$9 000) = \$105 000 [1].
+(b) Payback = 2 years + (\$12 000 ÷ \$24 000 × 12) = 2 years 6 months [1][1]. Total returns = \$105 000, so ARR = (\$45 000 ÷ 5) ÷ \$60 000 × 100 [1] = 15.0% [1].
+(c) It meets the payback target comfortably and exactly meets the ARR target [1]; however, any shortfall in the forecasts, e.g. in years 4–5, would take the ARR below 15% [1], so there is no margin for error [1]. Merrow should approve it only if the forecasts are reliable or if qualitative benefits (quality, speed, winning new contracts) support it [1].

@@ -1,0 +1,284 @@
+title: Organisational structure
+subject: IB Business Management SL · Original question bank
+note: Unit 2.2: delegation, span of control, levels of hierarchy, chain of command, bureaucracy, centralisation and decentralisation, delayering, flat, tall and matrix structures, project-based organisation and organisation charts (given here as text or tables). All organisations, people and places are invented.
+intro: Span of control = the number of subordinates who report directly to one manager. Levels of hierarchy = the number of layers of management and staff from the top to the bottom of the organisation.
+intro: Chain of command = the formal route through which instructions pass down (and information passes up) the hierarchy. Delegation = passing authority to make decisions or complete tasks down the hierarchy; the manager remains accountable.
+intro: Tall structures have many levels and narrow spans of control; flat structures have few levels and wide spans. Delayering removes one or more levels, usually layers of middle management.
+intro: Centralisation keeps decision-making authority at the top; decentralisation passes it down to lower levels or to regional or branch managers. Bureaucracy describes heavy reliance on formal rules, procedures and paperwork.
+intro: In a matrix structure staff report to a functional manager and to a project manager at the same time. A project-based organisation forms cross-functional teams around projects and re-forms them when each project ends.
+
+@mc
+At Fennick Logistics, a warehouse manager is directly responsible for 7 shift supervisors, and each supervisor directly supervises 12 warehouse operatives. What is the warehouse manager's span of control?
+A. 7
+B. 12
+C. 19
+D. 84
+= A | Span of control counts only the people who report directly to a manager, so the warehouse manager's span is the 7 supervisors. 12 is each supervisor's span, 19 adds the two spans together, and 84 is the total number of operatives below the manager, who report to the supervisors rather than directly to the manager.
+
+@mc
+The organisation chart of Lowmere Pharmacies is described below. Each regional manager is responsible for the same number of store managers, and each store manager for the same number of pharmacy assistants.
+| Level | Job title | Number of post-holders |
+|---|---|---|
+| 1 | Managing director | 1 |
+| 2 | Regional manager | 3 |
+| 3 | Store manager | 12 |
+| 4 | Pharmacy assistant | 120 |
+How many people work at Lowmere Pharmacies in total?
+A. 18
+B. 120
+C. 135
+D. 136
+= D | Total staff = 1 + 3 + 12 + 120 = 136. Leaving out the managing director gives 135, counting only the bottom level gives 120, and 18 is the sum of the spans of control (3 + 4 + 10 + 1) rather than the number of post-holders.
+
+@mc
+Graystone Insurance has a three-level structure: a chief executive, a layer of team managers and 240 claims handlers. Every team manager has a span of control of 12 claims handlers. How many team managers report to the chief executive?
+A. 12
+B. 20
+C. 21
+D. 2880
+= B | Number of team managers = 240 ÷ 12 = 20, so the chief executive's span of control is 20. 21 wrongly adds the chief executive, 12 confuses the team managers' span with their number, and 2880 multiplies instead of dividing.
+
+@mc
+Which combination of features best describes a tall organisational structure?
+A. Wide spans of control and a short chain of command
+B. Narrow spans of control and a long chain of command
+C. Dual reporting lines to functional and project managers
+D. Decision-making authority held mainly by branch managers
+= B | Tall structures have many levels of hierarchy, so each manager supervises few people (narrow spans) and messages pass through many layers (a long chain of command). Wide spans and short chains describe a flat structure, dual reporting describes a matrix, and authority held by branch managers describes decentralisation, which is about where decisions are taken, not the shape of the hierarchy.
+
+@mc
+At Tessaro Design, a structural engineer reports to the head of engineering for her technical standards and annual appraisal, and also to the leader of a hospital-building project for her day-to-day tasks and deadlines. Which type of organisational structure does Tessaro use?
+A. A tall hierarchical structure
+B. A flat hierarchical structure
+C. A matrix structure
+D. A centralised functional structure
+= C | Reporting to both a functional manager (head of engineering) and a project manager at the same time is the defining feature of a matrix structure. Tall and flat hierarchies, and functional structures, have a single line of command so each employee has one direct manager.
+
+@mc
+Which statement about delegation is correct?
+A. The manager passes authority for a task to a subordinate but remains accountable for the outcome.
+B. The manager passes both authority and accountability for the task permanently to the subordinate.
+C. The subordinate is given the task but must ask the manager before taking any decision about it.
+D. The subordinate chooses which tasks to accept, and the manager has no further role in them.
+= A | Delegation passes authority down the hierarchy, but the manager who delegates is still accountable for the result. Accountability is not transferred away from the manager, a subordinate who must ask before every decision has been given the task without any real authority, and choosing tasks freely with no manager role describes a laissez-faire style rather than delegation.
+
+@mc
+Calloway Retail removes its layer of 14 area managers. Store managers now report directly to four regional directors. Which consequence of this delayering is most likely?
+A. Each regional director's span of control becomes narrower.
+B. The chain of command between head office and stores becomes longer.
+C. Each regional director's workload and span of control increase.
+D. Store managers lose the authority they had before the change.
+= C | Removing a layer means the remaining managers take over the subordinates of the removed managers, so the regional directors' spans of control widen and their workload rises. Spans become wider, not narrower; the chain of command becomes shorter, not longer; and delayering often gives store managers more authority, because there is no longer an area manager above them.
+
+@mc
+Sunvale Burgers is a fast-food chain whose head office sets the menu, recipes, prices and store design for all 300 outlets. What is the main advantage of this degree of centralisation for Sunvale?
+A. Outlet managers are more motivated because they take more decisions.
+B. Each outlet can quickly change its menu to match local tastes.
+C. Customers receive a consistent product and brand experience in every outlet.
+D. Head office managers have a lighter workload and fewer decisions to make.
+= C | Centralised decisions on menu, recipes, prices and design keep the product and brand uniform across all outlets, which is the core of a fast-food chain's offer. More motivated outlet managers and quick local menu changes are benefits of decentralisation, and centralisation increases rather than reduces the decision-making load on head office.
+
+@mc
+Which situation is the clearest sign of excessive bureaucracy in an organisation?
+A. A sales assistant must complete three forms and wait for two signatures before refunding a \$5 item.
+B. A team leader is responsible for 25 call-centre staff working on the same tasks.
+C. A product designer reports both to a department head and to a project leader.
+D. A branch manager decides which local charities the branch will sponsor.
+= A | Bureaucracy is a heavy reliance on formal rules, procedures and paperwork; needing three forms and two signatures for a tiny refund slows a routine decision and is a clear example. A span of 25 is a wide span, dual reporting is a matrix feature, and a branch manager choosing charities is an example of decentralisation.
+
+@mc
+Brennock Architects forms a new team of designers, engineers, a cost specialist and a planning adviser for each building contract it wins. When the building is finished the team is disbanded and its members join new teams. Which form of organisation does this describe?
+A. A flat structure with wide spans of control
+B. A tall structure organised by function
+C. A centralised structure organised by product
+D. A project-based organisation
+= D | Teams built around a single project, drawn from several specialisms and re-formed when the project ends, describe a project-based organisation. A flat or tall structure describes the number of levels, not team formation; a functional structure groups people permanently by specialism, and a centralised product structure keeps decisions at the top and groups staff permanently by product.
+
+@mc
+At Hollin Water Utility, an instruction from the chief executive passes through a director, a senior manager, a department manager and a team supervisor before reaching a field technician. A consultant recommends shortening the chain of command. Which benefit is most likely?
+A. Each manager will have a narrower span of control.
+B. Messages will reach technicians faster and with less distortion.
+C. There will be more opportunities for promotion within the utility.
+D. Managers will be able to supervise each employee more closely.
+= B | A shorter chain of command means fewer layers for a message to pass through, so communication is faster and less likely to be distorted. Shortening the chain normally widens spans of control, reduces the number of promotion steps and makes close supervision harder, so the other three statements describe effects that would be lost, not gained.
+
+@sa 2
+Define *span of control*.
+= Markscheme: Award [1] for a partial definition and [2] for a full definition, for example: the number of subordinates [1] who report directly to one manager or supervisor [1]. Do not award the second mark for "the number of people below a manager", because people at lower levels report to other managers.
+
+@sa 2
+Define *delayering*.
+= Markscheme: The removal of one or more levels of hierarchy from an organisational structure [1], usually layers of middle management, which widens the spans of control of the remaining managers [1].
+
+@sa 2
+Distinguish between centralisation and decentralisation.
+= Markscheme: Centralisation means that decision-making authority is kept by senior managers at the top of the organisation (or at head office) [1]. Decentralisation means that decision-making authority is passed down to lower levels, branches or regions [1].
+
+@sa 2
+Outline what is meant by the *chain of command*.
+= Markscheme: The formal line of authority through which instructions are passed down the hierarchy [1] (and information passed up), showing who reports to whom from the top to the bottom of the organisation [1].
+
+@sa 4
+Explain **two** advantages of a flat organisational structure for a small software company.
+= Markscheme: Award [1] for each advantage identified and [1] for an explanation in context, up to [4]. For example:
+- Faster communication [1]: with few levels between the founders and the programmers, ideas and decisions pass quickly, which matters in a fast-changing software market [1].
+- Wider spans encourage delegation and empowerment [1]: managers cannot supervise every programmer closely, so programmers are trusted to make decisions, which can raise motivation and creativity [1].
+- Lower costs [1]: fewer layers of managers means lower salary costs, which is important for a small company [1].
+Accept other valid advantages, such as closer contact between senior managers and staff.
+
+@sa 4
+Explain **two** disadvantages for employees of working in a matrix structure.
+= Markscheme: Award [1] for each disadvantage identified and [1] for development, up to [4]. For example:
+- Conflicting instructions [1]: the functional manager and the project manager may give competing priorities or deadlines, leaving the employee unsure which to follow [1].
+- Higher workload and stress [1]: employees may have to meet the demands of several projects at once as well as their departmental duties [1].
+- Unclear accountability or appraisal [1]: it may be unclear which manager judges the employee's performance, which may feel unfair [1].
+Accept other valid disadvantages.
+
+@sa 3
+Arkwell Hotels has a managing director, 5 hotel managers who each report to her, 6 department heads in each hotel, and 9 staff reporting to each department head. (a) State the number of levels of hierarchy. (b) Calculate the total number of people employed.
+= Markscheme: (a) 4 levels (managing director, hotel managers, department heads, staff) [1].
+(b) Department heads = 5 × 6 = 30 [1]; staff = 30 × 9 = 270, so total = 1 + 5 + 30 + 270 = 306 [1].
+
+@sa 2
+Peldon Bakeries removes 12 area supervisor posts in a delayering exercise. Each supervisor earned \$46 000 a year, and the firm pays employment on-costs equal to 25% of salary. Calculate the annual saving in employment costs.
+= Markscheme: Cost per supervisor = \$46 000 × 1.25 = \$57 500 [1]; annual saving = 12 × \$57 500 = \$690 000 [1]. Award [1] for \$552 000 (on-costs ignored).
+
+@sa 4
+Explain why a wide span of control may suit a call centre but not a medical research laboratory.
+= Markscheme: Award up to [2] for each side, [4] in total.
+- Call centre: tasks are routine and similar, staff are trained to follow scripts and performance can be monitored by software [1], so one supervisor can manage many staff without loss of control [1].
+- Research laboratory: work is complex, non-routine and high-risk (safety, accuracy of results) [1], so scientists need frequent guidance and checking from a senior researcher, which requires a narrow span [1].
+Accept other valid factors, such as the skill level of staff or the need for close supervision for safety reasons.
+
+@sa 4
+Explain **two** factors that might influence how much a manager delegates.
+= Markscheme: Award [1] for each factor identified and [1] for development, up to [4]. For example:
+- The skills and experience of subordinates [1]: a manager is more willing to delegate to well-trained, trusted staff because the risk of a poor decision is lower [1].
+- The importance or risk of the task [1]: major decisions with high costs or legal consequences are less likely to be delegated than routine tasks [1].
+- The manager's leadership style and workload [1]: an autocratic or overloaded manager may delegate less or more respectively [1].
+- Organisational culture or degree of centralisation [1]: in a centralised firm many decisions must stay with senior managers [1].
+
+@sa 2
+Outline **one** reason why a large government agency may become bureaucratic.
+= Markscheme: Award [1] for a reason and [1] for development. For example: the agency must show that it treats all citizens fairly and uses public money properly [1], so it creates detailed rules, forms and approval steps for every decision, which over time slow it down [1]. Accept other valid reasons, such as size and many levels of hierarchy.
+
+@st 18 Orvalle Furniture
+Orvalle Furniture (OF) makes wooden tables and chairs in the town of Brask. Its production department has a tall structure. Two production managers each manage 4 area supervisors, and every area supervisor oversees 15 machine operators. Supervisors spend much of their time passing on instructions from production managers and collecting output figures.
+Orders have fallen by 9% this year because a rival offers similar furniture at lower prices. The operations director, Tomas Herrold, proposes delayering by removing all 8 area supervisor posts. Each supervisor earns \$52 000 a year, and OF pays on-costs of 20% of salary. Operators would report directly to the production managers, and each production line would choose a "line leader" from among the operators, paid an extra \$2 400 a year.
+Many supervisors have worked at OF for over 15 years and know the machines well. The operators' trade union says the plan is "cost-cutting disguised as empowerment". Herrold argues that the change will speed up decisions on the shop floor.
+(a) Define *levels of hierarchy*. [2]
+(b) (i) Calculate the annual saving in supervisors' employment costs. [2]
+(ii) Calculate the span of control of each production manager after delayering. [2]
+(c) Explain **two** disadvantages for the operators of the wider span of control. [4]
+(d) Discuss whether OF should go ahead with the delayering. [8]
+= (a) The number of layers of authority/management in an organisation's structure [1], from the most senior person at the top to the employees at the bottom [1].
+(b) (i) Cost of one supervisor = \$52 000 × 1.2 = \$62 400 [1]; saving = 8 × \$62 400 = \$499 200 [1]. Award [1] for \$416 000 (on-costs ignored). Accept a net figure if line-leader payments are deducted and clearly explained.
+(ii) Operators per production manager = 4 × 15 = 60 [1]; span of control = 60 operators (accept 60 direct reports, including line leaders) [1].
+(c) Award [1] for each disadvantage and [1] for development in context, up to [4]. For example:
+- Less guidance and support [1]: one manager cannot help 60 operators when machines break down or problems occur, so mistakes or delays may increase [1].
+- Fewer promotion opportunities [1]: with the supervisor level gone, operators have fewer steps to progress, which may demotivate ambitious staff [1].
+- Higher workload and stress [1]: operators and line leaders must take on tasks supervisors did, such as recording output, possibly without much extra pay [1].
+(d) Points for delayering:
+- Saves about \$499 200 a year (less roughly 8 × \$2 400 = \$19 200 for line leaders), helping OF compete on price with its rival.
+- Shorter chain of command; faster decisions on the shop floor; supervisors' role was largely passing on messages.
+- Empowerment of operators and line leaders may raise motivation (Herzberg's motivators, responsibility).
+Points against:
+- Loss of experienced supervisors' knowledge of the machines; possible falls in quality and productivity.
+- A span of 60 is very wide for production work with safety risks; managers may be overloaded.
+- Union opposition and low morale among remaining staff; redundancy costs in the first year; risk of industrial action.
+- Line leaders may lack authority over former colleagues.
+Conclusion: a justified judgement, for example delayering in stages, keeping some supervisors as trainers, or providing training to line leaders.
+Level guide: [1–2] limited, mostly descriptive; [3–4] some analysis of one side; [5–6] balanced analysis using case data; [7–8] balanced, well-applied analysis with a substantiated conclusion.
+
+@st 18 Mirelle Cosmetics
+Mirelle Cosmetics (MC) sells skincare products in five countries. All decisions on product range, pricing and promotion are made at its head office in Calvera. Country managers mainly carry out head office plans and send weekly sales reports.
+Sales results last year:
+| Country | Sales growth | Market share | Customer satisfaction score (out of 10) |
+|---|---|---|---|
+| Calvera (home market) | +6% | 14% | 8.1 |
+| Ostrand | +1% | 5% | 6.4 |
+| Pellia | −4% | 3% | 5.9 |
+| Varnia | +2% | 6% | 6.8 |
+| Lussia | −2% | 4% | 6.0 |
+The Pellia country manager reports that customers there prefer products suited to a hot, humid climate and that local rivals change prices much faster than MC can. The chief executive, Dana Morel, is considering decentralising: country managers would choose product ranges from MC's catalogue, set prices within limits and run their own promotions. The finance director worries about loss of control over costs and the brand.
+(a) Define *decentralisation*. [2]
+(b) Using the data, outline **one** piece of evidence that MC's centralised approach may not suit its overseas markets. [2]
+(c) Explain **two** advantages of centralisation for MC. [4]
+(d) Evaluate the proposal to decentralise decision-making to country managers. [10]
+= (a) Passing decision-making authority [1] away from head office/senior management to lower levels or regional/country managers [1].
+(b) Award [1] for evidence and [1] for interpretation. For example: every overseas market has lower growth, market share and satisfaction than Calvera (e.g. Pellia −4% growth, 5.9 satisfaction) [1], suggesting that products and prices designed at head office do not match local tastes or competition [1].
+(c) Award [1] for each advantage and [1] for development in context, up to [4]. For example:
+- Consistent brand image [1]: one decision-maker for product range and promotion keeps MC's brand identity the same in all five countries [1].
+- Tighter cost control and economies of scale [1]: central buying and a single promotional campaign avoid duplication across countries [1].
+- Decisions made by experienced senior managers who see the whole business [1].
+(d) For decentralisation:
+- Country managers know local needs (e.g. Pellia's hot, humid climate) and can choose suitable products from the catalogue.
+- Faster response to local rivals' price changes.
+- Motivation of country managers through greater responsibility; may improve the weak overseas results.
+- Frees head office to focus on strategy.
+Against:
+- Risk of inconsistent brand image and promotions that conflict with MC's values.
+- Possible loss of cost control and duplication of promotional spending; finance director's concerns.
+- Country managers may lack experience of pricing or marketing decisions; training needed.
+- Calvera is performing well under the current system; the causes of weak overseas results may be other factors (e.g. product formulation, brand awareness).
+Conclusion: a justified judgement, e.g. partial decentralisation with limits ("within limits" on price, catalogue only), pilot in Pellia first, central control over brand guidelines.
+Level guide: [1–2] limited understanding; [3–4] some analysis, one-sided; [5–6] analysis of both sides with some use of the data; [7–8] balanced, well-applied analysis with a conclusion; [9–10] balanced, insightful evaluation using the data, with a substantiated recommendation.
+
+@st 10 Brightwater Engineering Consultants
+Brightwater Engineering Consultants (BEC) employs 180 engineers in four functional departments: civil, electrical, mechanical and environmental engineering. Each engineer reports to a department head. Clients increasingly want single contracts for complete projects, such as a wind farm or a water treatment plant, that need all four types of engineer. At present, departments pass drawings back and forth, and two recent projects finished late because problems were spotted only when work was handed from one department to the next. The managing director plans a matrix structure: engineers would stay in their departments but would also be assigned to project teams led by project managers.
+(a) Define *matrix structure*. [2]
+(b) Explain **two** benefits to BEC of the matrix structure. [4]
+(c) Explain **two** problems BEC may face when introducing the matrix structure. [4]
+= (a) An organisational structure in which employees report to two managers at the same time [1]: a functional (department) manager and a project or product manager, combining functional and project lines of authority [1].
+(b) Award [1] for each benefit and [1] for development in context, up to [4]. For example:
+- Better coordination between specialisms [1]: civil, electrical, mechanical and environmental engineers work together from the start, so problems are spotted early rather than at hand-over, reducing late projects [1].
+- Better client service [1]: a single project manager is the client's main contact for a complete wind farm or treatment plant project [1].
+- Engineers develop wider skills and creativity by working across disciplines [1].
+(c) Award [1] for each problem and [1] for development in context, up to [4]. For example:
+- Conflict between department heads and project managers over engineers' time and priorities [1], which can delay projects or cause stress [1].
+- Higher costs [1]: BEC must employ project managers and spend time on coordination meetings [1].
+- Confusion over accountability and appraisal [1]: engineers may be unsure who assesses their performance [1].
+
+@st 13 Halden Schools Trust
+Halden Schools Trust (HST) runs four secondary schools. Its organisation chart is summarised below.
+| Level | Job title | Number of post-holders | Reports to |
+|---|---|---|---|
+| 1 | Chief executive | 1 | Trust board |
+| 2 | Head teacher | 4 | Chief executive |
+| 3 | Head of department | 32 | Head teacher of own school |
+| 4 | Teacher | 256 | Head of department |
+Each school has the same structure. The trust plans to open two new schools next year with the same structure as the existing ones. Head teachers currently make most decisions for their own school, including buying supplies and choosing exam courses. The chief executive wants to centralise purchasing at trust level to obtain bulk discounts.
+(a) Identify the span of control of a head teacher. [1]
+(b) Calculate the total number of staff currently shown on the chart. [2]
+(c) Calculate the total number of staff and the chief executive's span of control after the two new schools open. [2]
+(d) Explain **one** advantage and **one** disadvantage of centralising purchasing at trust level. [4]
+(e) Outline how the chain of command operates when the chief executive wants to inform all teachers about a new safeguarding policy. [4]
+= (a) 32 ÷ 4 = 8 heads of department, so a span of control of 8 [1].
+(b) 1 + 4 + 32 + 256 [1] = 293 staff [1].
+(c) Each new school adds 1 + 8 + 64 = 73 staff, so the total = 293 + 2 × 73 = 439 [1]; the chief executive's span rises from 4 to 6 [1].
+(d) Advantage [1] with development [1], for example: bulk buying for six schools gives purchasing economies of scale/discounts, lowering costs per student [1]. Disadvantage [1] with development [1], for example: head teachers lose control over supplies, so purchases may not fit each school's needs, slowing decisions and possibly demotivating head teachers [1].
+(e) The policy passes from the chief executive to the four (later six) head teachers [1], then from each head teacher to their heads of department [1], then from heads of department to teachers [1]; there are three steps/four levels, so the message may be delayed or distorted, and feedback passes back up the same route [1]. Accept a valid point that urgent policies may be sent directly to all staff, bypassing the chain.
+
+@st 18 Norvik Post
+Norvik Post (NP) is the government-owned postal service of the small country of Norvik. It has 9 levels of hierarchy, from the chief executive down to delivery staff. Any spending above \$500 must be approved by a regional manager, and changes to delivery routes need the signatures of four managers. Customer surveys rate NP poorly for speed of response to complaints, and a new private parcel firm, SwiftCrate, has taken 18% of the parcel market in two years. SwiftCrate has 4 levels of hierarchy, and its local depot managers can change routes on the same day.
+NP's new chief executive, Ola Brandt, wants to reduce bureaucracy. She proposes removing two levels of middle management, raising the spending limit for local depot managers to \$5 000 and letting depot managers change routes without approval. Some senior managers warn that NP has a legal duty to deliver to every address in Norvik at the same price, including remote islands, and that weaker controls could lead to waste of public money.
+(a) Define *bureaucracy*. [2]
+(b) Outline **two** reasons why NP's structure makes it slow to respond to customers. [4]
+(c) Explain **one** reason why SwiftCrate's structure may give it a competitive advantage in the parcel market. [2]
+(d) Evaluate Ola Brandt's proposals to reduce bureaucracy at NP. [10]
+= (a) An organisation (or way of working) that relies heavily on formal rules, procedures and paperwork [1], often with many levels and approval stages that slow decision-making [1].
+(b) Award [1] for each reason and [1] for development, up to [4]. For example:
+- Nine levels create a long chain of command [1], so complaints and information take a long time to pass up to decision-makers and responses take long to pass back [1].
+- Centralised approval requirements [1]: spending over \$500 and route changes need managers' signatures, so simple problems wait for approval [1].
+(c) SwiftCrate's flat, decentralised structure lets depot managers change routes on the same day [1], so it can respond faster to customers' changing delivery needs and offer quicker, more reliable service than NP [1].
+(d) For the proposals:
+- Shorter chain of command and faster decision-making; better response to complaints.
+- Empowered depot managers can adapt routes to local demand; possible motivation gains.
+- Lower management salary costs; helps NP compete with SwiftCrate, which has already taken 18% of the parcel market.
+Against:
+- NP's legal universal-service duty: local route changes must not cut service to remote islands; some central rules are needed.
+- Risk of waste of public money with a \$5 000 limit; need for accountability as a government-owned body.
+- Removing two levels may overload remaining managers and cause redundancy costs and resistance.
+- Depot managers may lack training for greater authority.
+Conclusion: a justified judgement, e.g. go ahead but with clear guidelines (service standards for remote areas, audit of spending), training, and phased delayering.
+Level guide: [1–2] limited understanding; [3–4] some analysis, one-sided; [5–6] analysis of both sides with some use of the case; [7–8] balanced, well-applied analysis with a conclusion; [9–10] balanced, insightful evaluation using the case, with a substantiated judgement.

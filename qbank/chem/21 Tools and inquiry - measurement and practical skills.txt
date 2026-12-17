@@ -1,0 +1,381 @@
+title: Tools and inquiry: measurement, data and practical skills
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions on the Tools and Inquiry parts of the course (experimental techniques, uncertainties, graphs and investigation design). Useful for Paper 1B and the internal assessment.
+intro: Uncertainty of a reading: analogue scale ± half the smallest division; digital scale ± the last digit. A difference of two readings (e.g. ΔT, a titre) has the sum of both uncertainties.
+intro: Adding/subtracting: add absolute uncertainties. Multiplying/dividing: add percentage uncertainties. Raising to a power n: multiply the percentage uncertainty by n.
+intro: Random errors cause scatter (affect precision) and are reduced by repeats. Systematic errors shift all results in one direction (affect accuracy) and are not reduced by repeats.
+intro: Percentage error = |experimental − accepted| ÷ accepted × 100. If percentage error > percentage uncertainty, systematic errors are likely.
+intro: Variables: independent (changed), dependent (measured), controlled (kept the same). A valid method measures what it claims to; reliable/precise results are repeatable.
+
+@mc
+A thermometer has divisions of 1 °C. What is the uncertainty of a single reading?
+A. ±0.1 °C
+B. ±2 °C
+C. ±1 °C
+D. ±0.5 °C
+= D | For an analogue scale, the uncertainty is half the smallest division.
+
+@mc
+The initial temperature is 21.0 ± 0.5 °C and the final temperature is 28.5 ± 0.5 °C. What is ΔT with its uncertainty?
+A. 7.5 ± 0.5 °C
+B. 7.5 ± 1.0 °C
+C. 7.5 ± 0.25 °C
+D. 49.5 ± 1.0 °C
+= B | For a difference, absolute uncertainties are added: 0.5 + 0.5 = 1.0 °C.
+
+@mc
+What is the percentage uncertainty in a temperature change of 7.5 ± 1.0 °C?
+A. 1.0%
+B. 7.5%
+C. 13%
+D. 75%
+= C | 1.0/7.5 × 100 = 13%.
+
+@mc
+How many significant figures are in 0.004050?
+A. 3
+B. 4
+C. 6
+D. 7
+= B | Leading zeros are not significant; the trailing zero after the decimal point is: 4, 0, 5, 0.
+
+@mc
+Which type of error is reduced by repeating measurements and taking a mean?
+A. Systematic error
+B. Calibration error
+C. Zero error
+D. Random error
+= D | Random errors scatter results above and below the true value, so averaging reduces their effect.
+
+@mc
+A balance always reads 0.02 g too high. What type of error is this?
+A. Random
+B. Parallax
+C. Human
+D. Systematic
+= D | It shifts every reading in the same direction by the same amount (a zero error).
+
+@mc
+A student's experimental value of ΔH is −51.2 kJ mol⁻¹. The literature value is −57.1 kJ mol⁻¹. What is the percentage error?
+A. 5.9%
+B. 10.3%
+C. 11.5%
+D. 89.7%
+= B | |−51.2 − (−57.1)|/57.1 × 100 = 10.3%.
+
+@mc
+What is the meaning of "precise" results?
+A. They are close to each other.
+B. They are close to the true value.
+C. They have no systematic error.
+D. They are recorded to many decimal places.
+= A | Precision is about the spread of repeated results. Accuracy is closeness to the true value.
+
+@mc
+A concentration is calculated from n = 0.0100 mol (±0.8%) and V = 0.2500 dm³ (±0.12%). What is the percentage uncertainty in c?
+A. 0.68%
+B. 0.80%
+C. 0.92%
+D. 0.096%
+= C | For division, add percentage uncertainties: 0.8 + 0.12 = 0.92%.
+
+@mc
+The length of a side of a cube is 2.0 ± 0.1 cm. What is the percentage uncertainty in its volume?
+A. 5%
+B. 10%
+C. 15%
+D. 30%
+= C | Percentage uncertainty in length = 5%; for a cube (power 3), 3 × 5% = 15%.
+
+@mc
+Which variable is the independent variable in an investigation of how temperature affects the rate of reaction of magnesium with acid?
+A. The temperature
+B. The rate of reaction
+C. The mass of magnesium
+D. The concentration of acid
+= A | The independent variable is the one deliberately changed. Rate is dependent; mass and concentration should be controlled.
+
+@mc
+Which piece of apparatus measures 25.00 cm³ of solution most precisely?
+A. 50 cm³ measuring cylinder
+B. 25 cm³ volumetric pipette
+C. 100 cm³ beaker
+D. 25 cm³ conical flask
+= B | A volumetric pipette has an uncertainty of about ±0.06 cm³; a measuring cylinder about ±0.5 cm³.
+
+@mc
+Which technique is used to separate a liquid product from a reaction mixture based on differences in boiling point?
+A. Distillation
+B. Filtration
+C. Recrystallization
+D. Chromatography
+= A | The component with the lower boiling point vaporizes first and is condensed and collected.
+
+@mc
+What is the purpose of heating under reflux?
+A. To heat a reaction mixture for a long time without losing volatile substances
+B. To remove the product as soon as it forms
+C. To dry a solid
+D. To measure a boiling point
+= A | Vapour condenses in the vertical condenser and drips back into the flask.
+
+@mc
+How is the purity of a solid organic product best checked?
+A. Measuring its melting point and comparing it with the literature value
+B. Measuring its density
+C. Dissolving it in water
+D. Weighing it
+= A | Impurities lower the melting point and make it melt over a wider range.
+
+@mc
+In recrystallization, why is the minimum volume of hot solvent used?
+A. So that as much product as possible crystallizes on cooling
+B. To make the crystals larger
+C. To dissolve the impurities
+D. To speed up filtration
+= A | Using excess solvent leaves more product dissolved in the cold solution, lowering the yield.
+
+@mc
+A graph of absorbance against concentration for a set of standard solutions is a straight line through the origin. What is this graph used for?
+A. To find the wavelength of maximum absorbance
+B. To find the molar mass
+C. To find the rate of reaction
+D. As a calibration curve to find the concentration of an unknown solution from its absorbance
+= D | Measure the absorbance of the unknown, then read its concentration from the line.
+
+@mc
+Which statement about a line of best fit is correct?
+A. It must pass through every point.
+B. It must join the first and last points.
+C. It must always pass through the origin.
+D. It should have roughly equal numbers of points on each side, ignoring clear anomalies.
+= D | It shows the trend; it passes through the origin only if theory requires it.
+
+@mc
+A student's calorimetry value for ΔH has a percentage uncertainty of 4% but a percentage error of 18%. What does this suggest?
+A. Random errors explain the difference.
+B. The literature value is wrong.
+C. Systematic errors (such as heat loss) are significant.
+D. The result is very accurate.
+= C | The difference is much bigger than the random uncertainty, so a systematic error such as heat loss is likely.
+
+@mc
+How should a burette reading be recorded?
+A. To the nearest 1 cm³
+B. To the nearest 0.1 cm³
+C. To the nearest 0.05 cm³ (two decimal places)
+D. To the nearest 0.001 cm³
+= C | Burettes are read to ±0.05 cm³, e.g. 23.45 cm³.
+
+@mc
+Why is a white tile placed under the conical flask in a titration?
+A. To insulate the flask
+B. To keep the flask stable
+C. To make the colour change at the end point easier to see
+D. To catch spills of acid
+= C | Against a white background a slight colour change is visible.
+
+@mc
+Which change would improve the accuracy of an enthalpy of combustion experiment using a spirit burner?
+A. Using a glass beaker instead of a copper can
+B. Using a larger flame with more soot
+C. Recording the temperature less often
+D. Using a draught shield and a lid to reduce heat loss
+= D | Reducing heat loss reduces the systematic error.
+
+@mc
+What is the gradient of the line passing through (0.0, 0.10) and (0.50, 0.85)?
+A. 0.75
+B. 1.5
+C. 1.7
+D. 0.67
+= B | (0.85 − 0.10)/(0.50 − 0.0) = 0.75/0.50 = 1.5.
+
+@mc
+A mass is recorded as 25.416 g before and 25.296 g after, each ±0.001 g. What is the mass lost and its percentage uncertainty?
+A. 0.120 ± 0.001 g; 0.8%
+B. 0.120 ± 0.002 g; 1.7%
+C. 0.120 ± 0.002 g; 0.008%
+D. 0.12 ± 0.1 g; 83%
+= B | Absolute uncertainties add for a difference: ±0.002 g; 0.002/0.120 × 100 = 1.7%.
+
+@mc
+Which safety precaution is most important when heating a flammable organic liquid?
+A. Using a Bunsen burner
+B. Using a water bath or electric heating mantle instead of a naked flame
+C. Heating in a sealed container
+D. Heating it as quickly as possible
+= B | Flammable vapours could ignite near a naked flame. A sealed container could explode.
+
+@mc
+In a rate investigation, a student measures the time for a cross to disappear. Why is 1/t plotted rather than t?
+A. 1/t is always smaller.
+B. 1/t is proportional to the rate.
+C. t cannot be measured accurately.
+D. 1/t has no units.
+= B | A fixed amount of product forms in time t, so the average rate is proportional to 1/t.
+
+@mc
+How many significant figures should the answer to 2.5 × 3.142 have?
+A. 1
+B. 2
+C. 3
+D. 4
+= B | When multiplying, the answer has the same number of significant figures as the least precise value (2.5 has two).
+
+@mc
+Which is a systematic error in a titration?
+A. A burette that was rinsed with water instead of the titrant, diluting the titrant
+B. Reading the burette at eye level
+C. Slight variation in judging the end point
+D. Swirling the flask
+= A | Dilution makes every titre too large. Variation in judging the end point is random.
+
+@mc
+A student plots a graph of ln(rate) against 1/T to find the activation energy. Which data processing tool is most appropriate?
+A. A bar chart
+B. A spreadsheet with a linear trend line and its equation
+C. A pie chart
+D. A histogram
+= B | A linear fit gives the gradient, which equals −$E_a$/R. Spreadsheets also allow the uncertainty in the gradient to be estimated.
+
+@mc
+Why should a gas syringe be checked to move freely before an experiment?
+A. To make it airtight
+B. To calibrate the balance
+C. A sticking plunger would give volume readings that lag behind the gas produced
+D. To measure the temperature
+= C | If the plunger sticks, the readings are systematically low and then jump.
+
+@sa 2
+Distinguish between accuracy and precision.
+= Accuracy: how close a measurement (or mean) is to the true/accepted value [1]. Precision: how close repeated measurements are to each other [1].
+
+@sa 2
+Distinguish between random and systematic errors, giving one example of each in a calorimetry experiment.
+= Random: unpredictable variations in either direction, e.g. reading the thermometer scale/fluctuations in temperature readings [1]. Systematic: errors in the same direction every time, e.g. heat loss to the surroundings/thermometer reading too high [1].
+
+@sa 3
+In a neutralization experiment: mass of solution = 50.0 ± 0.5 g, ΔT = 6.8 ± 1.0 °C. Calculate q = mcΔT and its percentage and absolute uncertainty (ignore uncertainty in c).
+= q = 50.0 × 4.18 × 6.8 = 1421 J [1]; % uncertainty = 1.0% + 14.7% = 15.7% [1]; absolute = ±223 J, so q = 1400 ± 200 J [1].
+
+@sa 3
+A titration uses a 25.00 ± 0.06 cm³ pipette, a titre of 23.20 ± 0.10 cm³ and a standard solution of 0.1000 ± 0.0005 mol dm⁻³. Calculate the percentage uncertainty in the concentration calculated from these values.
+= Pipette 0.24%, titre 0.43% [1]; standard 0.50% [1]; total = 1.17% (about 1.2%) [1].
+
+@sa 2
+Explain why the uncertainty of a temperature change is larger than the uncertainty of a single temperature reading.
+= ΔT is the difference of two readings [1]; the absolute uncertainties of both readings are added [1].
+
+@sa 2
+Suggest why it is better to measure a temperature change of 20 °C rather than 5 °C, using the same thermometer.
+= The absolute uncertainty is the same (e.g. ±1 °C) [1]; so the percentage uncertainty is much smaller for the larger change (5% compared with 20%) [1].
+
+@sa 2
+State the uncertainty of a digital balance that reads to 0.01 g, and calculate the percentage uncertainty of a mass of 0.50 g.
+= ±0.01 g [1]; 0.01/0.50 × 100 = 2% [1].
+
+@sa 2
+Outline how to determine the melting point of a solid product and what the result indicates about purity.
+= Put a small sample in a capillary tube in a melting point apparatus and heat slowly near the expected value, recording the range over which it melts [1]. A pure solid melts sharply at the literature value; impurities lower the melting point and broaden the range [1].
+
+@sa 2
+Describe how to carry out vacuum (suction) filtration and state why it is preferred to gravity filtration for collecting crystals.
+= Pour the mixture into a Büchner funnel with filter paper, on a flask connected to a vacuum pump [1]; it is faster and leaves the crystals drier [1].
+
+@sa 2
+State two ways of making a calorimetry experiment more accurate.
+= Use an insulated container (polystyrene cup with a lid) [1]; record the temperature over time and extrapolate to correct for heat loss/use a more precise thermometer or data logger [1].
+
+@sa 2
+Explain the difference between the independent and controlled variables in an investigation, using an example.
+= The independent variable is changed deliberately, e.g. concentration of acid [1]; controlled variables are kept the same so they do not affect the result, e.g. temperature, mass of metal [1].
+
+@sa 2
+Explain why the first (rough) titration result is usually ignored.
+= It is done quickly to find the approximate end point [1]; it usually overshoots, so it is less accurate than later titrations done dropwise near the end point [1].
+
+@sa 2
+Explain how a data logger with a temperature probe can improve a calorimetry experiment.
+= It records the temperature at frequent, regular intervals automatically [1]; this allows a precise temperature–time graph for extrapolation and avoids reading errors/missing the maximum [1].
+
+@sa 2
+The density of a liquid is calculated from mass = 12.45 ± 0.01 g and volume = 5.0 ± 0.1 cm³. Calculate the density with its absolute uncertainty.
+= ρ = 2.49 g cm⁻³; % uncertainty = 0.08% + 2.0% = 2.1% [1]; absolute = ±0.05 g cm⁻³: ρ = 2.49 ± 0.05 g cm⁻³ [1].
+
+@sa 2
+Suggest why the $R_F$ value of a spot measured as 3.6 ± 0.1 cm with a solvent front of 8.0 ± 0.1 cm should be quoted to only two significant figures.
+= $R_F$ = 0.45 with a percentage uncertainty of 2.8% + 1.25% ≈ 4% (±0.02) [1]; so the second decimal place is already uncertain and more figures are not meaningful [1].
+
+@sa 2
+Suggest one reason why a reaction mixture is often cooled in an ice bath before crystals are filtered.
+= The solubility of the product is lower at low temperature [1], so more crystallizes and the yield is higher [1].
+
+@sa 2
+State two features of a good research question for an internal assessment.
+= It names the independent and dependent variables and how they are measured [1]; it is focused and specific (e.g. states the system/range) so it can be answered by experiment [1].
+
+@st 8 Enthalpy of neutralization: uncertainties
+A student mixes 25.0 cm³ of 2.00 mol dm⁻³ HCl with 25.0 cm³ of 2.00 mol dm⁻³ NaOH in a polystyrene cup. Measuring cylinders (±0.5 cm³) are used, and a thermometer (±0.5 °C). The temperature rises from 20.5 °C to 33.5 °C.
+(a) Calculate the temperature change and its absolute uncertainty. [1]
+(b) Calculate ΔH, in kJ mol⁻¹. [2]
+(c) Calculate the total percentage uncertainty in ΔH, considering the volumes and ΔT only. [2]
+(d) The literature value is −57.1 kJ mol⁻¹. Calculate the percentage error and comment on the result. [2]
+(e) Suggest one improvement to reduce the percentage uncertainty. [1]
+= (a) 13.0 ± 1.0 °C [1].
+(b) q = 50.0 × 4.18 × 13.0 = 2717 J; n = 0.0500 mol [1]; ΔH = −54.3 kJ mol⁻¹ [1].
+(c) Mass of solution (50.0 ± 1.0 cm³): 2.0%; amount of acid (25.0 ± 0.5 cm³): 2.0% [1]; ΔT: 1.0/13.0 = 7.7%; total ≈ 12% [1].
+(d) (57.1 − 54.3)/57.1 × 100 = 4.9% [1]; this is less than the uncertainty (about 12%), so the difference can be explained by random errors [1].
+(e) Use a more precise thermometer/data logger, or pipettes/burettes instead of measuring cylinders [1].
+
+@st 7 Designing a rate investigation
+A student wants to investigate how the concentration of hydrochloric acid affects the rate of its reaction with calcium carbonate.
+(a) Identify the independent and dependent variables. [2]
+(b) Identify two variables that must be controlled and explain why. [2]
+(c) Describe how the rate could be measured. [2]
+(d) Suggest why the student should do at least three trials at each concentration. [1]
+= (a) Independent: concentration of HCl [1]; dependent: rate (volume of {{CO2}} per unit time/mass loss per unit time) [1].
+(b) Temperature [1] and size/mass of calcium carbonate pieces (surface area) or volume of acid [1], because each also affects the rate.
+(c) Collect the {{CO2}} in a gas syringe and record the volume at regular time intervals [1]; plot volume against time and find the initial gradient [1].
+(d) To identify anomalous results and calculate a mean, reducing the effect of random errors [1].
+
+@st 7 Graphical analysis
+A student measures the absorbance of copper(II) sulfate solutions of different concentrations.
+| Concentration / mol dm⁻³ | 0.020 | 0.040 | 0.060 | 0.080 | 0.100 |
+| Absorbance | 0.11 | 0.24 | 0.35 | 0.49 | 0.60 |
+(a) Plot the data and draw a line of best fit through the origin. [2]
+(b) Calculate the gradient of your line. [1]
+(c) An unknown solution has an absorbance of 0.42. Determine its concentration. [1]
+(d) Suggest why the line should pass through the origin. [1]
+(e) Suggest one source of random error and one source of systematic error. [2]
+= (a) Correct axes with labels and units, points plotted accurately [1]; straight line of best fit through the origin [1].
+(b) About 6.0 (dm³ mol⁻¹) (e.g. 0.60/0.100) [1].
+(c) About 0.070 mol dm⁻³ [1].
+(d) At zero concentration there is no copper(II) to absorb light (the colorimeter is zeroed with water) [1].
+(e) Random: variations in positioning the cuvette/fingerprints/air bubbles [1]; systematic: colorimeter not zeroed correctly/wrong filter/inaccurate stock concentration [1].
+
+@st 7 Synthesis of an ester
+A student prepares ethyl ethanoate by heating ethanol and ethanoic acid with concentrated sulfuric acid, then separates and purifies the product.
+(a) Explain why the mixture is heated under reflux. [2]
+(b) State how the ester is separated from the reaction mixture. [1]
+(c) The crude product is washed with sodium carbonate solution. Suggest why. [1]
+(d) State a test to show that the product is dry and explain why drying is needed. [2]
+(e) Suggest a safety precaution specific to this preparation. [1]
+= (a) To keep heating for a long time so the reaction (slow, reaching equilibrium) can proceed [1] without losing volatile reactants/products, which condense and return to the flask [1].
+(b) Distillation (collect the fraction boiling at about 77 °C) [1].
+(c) To neutralize/remove acidic impurities (ethanoic acid and sulfuric acid) [1].
+(d) Add anhydrous calcium chloride/magnesium sulfate until it no longer clumps, and the liquid is clear [1]; water would add mass/lower purity and could hydrolyse the ester [1].
+(e) Concentrated sulfuric acid is corrosive: wear gloves and goggles/use no naked flames (flammable ester and ethanol) [1].
+
+@st 6 Evaluating a method
+A student determines the formula of hydrated magnesium sulfate by heating it in an evaporating basin over a Bunsen burner for 2 minutes. The calculated value of x is 5.2, but the accepted value is 7.
+(a) Calculate the percentage error. [1]
+(b) Suggest the main reason for the low result. [1]
+(c) Suggest an improvement to address this. [1]
+(d) Explain why repeating the experiment three times with the same method would not improve the accuracy. [2]
+(e) Suggest why a crucible is more suitable than an evaporating basin. [1]
+= (a) (7 − 5.2)/7 × 100 = 26% [1].
+(b) Not all the water was removed (heating not long enough) [1].
+(c) Heat to constant mass: heat, cool in a desiccator, weigh, and repeat until two masses agree [1].
+(d) The error is systematic [1]; repeating gives results that are wrong in the same direction, so the mean is still too low [1].
+(e) A crucible can be heated more strongly/with a lid to prevent loss of solid by spitting [1].

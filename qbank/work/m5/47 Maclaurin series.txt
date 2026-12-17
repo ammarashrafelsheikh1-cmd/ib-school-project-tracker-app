@@ -1,0 +1,234 @@
+title: Maclaurin series
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: All questions are additional higher level (AHL): deriving Maclaurin series, the standard series, and forming new series by substitution, products, differentiation and integration, and from differential equations; also using series for limits and approximations. Give inexact answers to the accuracy requested, or 3 significant figures. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given.
+intro: $f(x)=f(0)+xf'(0)+\dfrac{x^{2}}{2!}f''(0)+\dfrac{x^{3}}{3!}f'''(0)+\cdots$
+intro: $e^{x}=1+x+\dfrac{x^{2}}{2!}+\dfrac{x^{3}}{3!}+\cdots$, $\sin x=x-\dfrac{x^{3}}{3!}+\dfrac{x^{5}}{5!}-\cdots$, $\cos x=1-\dfrac{x^{2}}{2!}+\dfrac{x^{4}}{4!}-\cdots$
+intro: $\ln(1+x)=x-\dfrac{x^{2}}{2}+\dfrac{x^{3}}{3}-\cdots$ and $\arctan x=x-\dfrac{x^{3}}{3}+\dfrac{x^{5}}{5}-\cdots$, both for $-1<x\leq1$ (the $\arctan$ series also at $x=-1$).
+intro: $(1+x)^{p}=1+px+\dfrac{p(p-1)}{2!}x^{2}+\dfrac{p(p-1)(p-2)}{3!}x^{3}+\cdots$, for $\lvert x\rvert<1$ when $p$ is not a positive integer.
+intro: New series: substitute (e.g. $x^{2}$ for $x$), multiply series and collect terms, or differentiate and integrate term by term. For $y'=f(x,y)$, differentiate repeatedly and evaluate at $x=0$.
+
+@mc
+(AHL) [No calculator] Find the Maclaurin series of $e^{-2x}$ up to and including the term in $x^{3}$.
+A. $1-2x+2x^{2}-\dfrac43x^{3}$
+B. $1-2x+4x^{2}-8x^{3}$
+C. $1-2x+2x^{2}-\dfrac83x^{3}$
+D. $1+2x+2x^{2}+\dfrac43x^{3}$
+= A | Substituting $-2x$ into $e^{u}=1+u+\dfrac{u^{2}}{2}+\dfrac{u^{3}}{6}$ gives $1-2x+\dfrac{4x^{2}}{2}-\dfrac{8x^{3}}{6}=1-2x+2x^{2}-\dfrac43x^{3}$. $1-2x+4x^{2}-8x^{3}$ leaves out the factorials, $-\dfrac83x^{3}$ divides by $3$ instead of $3!$, and the all-positive series is the expansion of $e^{2x}$.
+
+@mc
+(AHL) [No calculator] Find the coefficient of $x^{4}$ in the Maclaurin series of $\cos 2x$.
+A. $-\dfrac{2}{3}$
+B. $\dfrac{1}{24}$
+C. $\dfrac{2}{3}$
+D. $16$
+= C | $\cos u=1-\dfrac{u^{2}}{2}+\dfrac{u^{4}}{24}-\cdots$ with $u=2x$ gives $\dfrac{16x^{4}}{24}=\dfrac23x^{4}$. $\dfrac{1}{24}$ forgets to raise $2$ to the fourth power, $16$ forgets to divide by $4!$, and $-\dfrac23$ has the wrong sign: the $x^{4}$ term of $\cos$ is positive.
+
+@mc
+(AHL) For which set of values of $x$ does the Maclaurin series of $\ln(1+x)$ converge to $\ln(1+x)$?
+A. all real $x$
+B. $-1\leq x\leq1$
+C. $-1<x<1$
+D. $-1<x\leq1$
+= D | The series $x-\dfrac{x^{2}}{2}+\dfrac{x^{3}}{3}-\cdots$ converges for $\lvert x\rvert<1$; at $x=1$ it is the alternating harmonic series, which converges (to $\ln2$), while at $x=-1$ it is $-\left(1+\dfrac12+\dfrac13+\cdots\right)$, which diverges, as it must since $\ln0$ is undefined. Only the series for functions like $e^{x}$, $\sin x$ and $\cos x$ converge for all real $x$.
+
+@mc
+(AHL) [No calculator] Use Maclaurin series to find $\lim\limits_{x\to0}\dfrac{x-\sin x}{x^{3}}$.
+A. $0$
+B. $\dfrac16$
+C. $\dfrac13$
+D. $1$
+= B | $x-\sin x=x-\left(x-\dfrac{x^{3}}{6}+\dfrac{x^{5}}{120}-\cdots\right)=\dfrac{x^{3}}{6}-\cdots$, so the quotient tends to $\dfrac16$. $0$ assumes that $\sin x\approx x$ makes the numerator vanish entirely, $1$ forgets to divide by $3!$, and $\dfrac13$ confuses the coefficient with that of $\tan x$.
+
+@mc
+(AHL) [No calculator] Find the Maclaurin series of $e^{x}\sin x$ up to and including the term in $x^{3}$.
+A. $x+x^{2}+\dfrac{x^{3}}{6}$
+B. $x+x^{2}-\dfrac{x^{3}}{6}$
+C. $x+x^{2}+\dfrac{2x^{3}}{3}$
+D. $x+x^{2}+\dfrac{x^{3}}{3}$
+= D | $\left(1+x+\dfrac{x^{2}}{2}\right)\left(x-\dfrac{x^{3}}{6}\right)$: the $x^{3}$ terms are $\dfrac{x^{3}}{2}-\dfrac{x^{3}}{6}=\dfrac{x^{3}}{3}$. Keeping only $-\dfrac{x^{3}}{6}$ misses the cross term $\dfrac{x^{2}}{2}\times x$, $+\dfrac{x^{3}}{6}$ also has the wrong sign, and $\dfrac{2x^{3}}{3}$ adds $\dfrac{x^{3}}{6}$ instead of subtracting it.
+
+@mc
+(AHL) [No calculator] Which function has the Maclaurin series $x^{2}-\dfrac{x^{4}}{2}+\dfrac{x^{6}}{3}-\cdots$?
+A. $\ln\left(1+x^{2}\right)$
+B. $x\ln(1+x)$
+C. $2\ln(1+x)$
+D. $x^{2}e^{-x^{2}}$
+= A | Substituting $x^{2}$ for $x$ in $\ln(1+x)=x-\dfrac{x^{2}}{2}+\dfrac{x^{3}}{3}-\cdots$ gives exactly $x^{2}-\dfrac{x^{4}}{2}+\dfrac{x^{6}}{3}-\cdots$. Multiplying by $x$ gives $x\ln(1+x)=x^{2}-\dfrac{x^{3}}{2}+\dfrac{x^{4}}{3}-\cdots$, which has odd powers; $2\ln(1+x)=2x-x^{2}+\cdots$ starts with a linear term; and $x^{2}e^{-x^{2}}=x^{2}-x^{4}+\dfrac{x^{6}}{2}-\cdots$ has the factorials of the exponential series instead of the denominators $1,2,3$.
+
+@mc
+(AHL) [No calculator] The series $(1+x)^{1/2}\approx1+\dfrac{x}{2}-\dfrac{x^{2}}{8}$ is used with $x=0.02$ to approximate $\sqrt{1.02}$. Which value is obtained?
+A. $1.00990$
+B. $1.00995$
+C. $1.01000$
+D. $1.01005$
+= B | $1+0.01-\dfrac{0.0004}{8}=1+0.01-0.00005=1.00995$. $1.01000$ uses only the linear term, $1.01005$ adds the $x^{2}$ term instead of subtracting it, and $1.00990$ divides $x^{2}$ by $4$ instead of by $8$.
+
+@sa 5
+(AHL) [No calculator] Let $f(x)=(1+x)^{p}$, where $p\in\mathbb{R}$. By finding $f(0)$, $f'(0)$, $f''(0)$ and $f'''(0)$, show that the Maclaurin series of $f$ begins $1+px+\dfrac{p(p-1)}{2!}x^{2}+\dfrac{p(p-1)(p-2)}{3!}x^{3}$.
+= $f(0)=1$ A1
+$f'(x)=p(1+x)^{p-1}$, $f''(x)=p(p-1)(1+x)^{p-2}$, $f'''(x)=p(p-1)(p-2)(1+x)^{p-3}$ M1A1
+$f'(0)=p$, $f''(0)=p(p-1)$, $f'''(0)=p(p-1)(p-2)$ A1
+Substituting into $f(0)+xf'(0)+\dfrac{x^{2}}{2!}f''(0)+\dfrac{x^{3}}{3!}f'''(0)$ M1 gives the result AG
+
+@sa 5
+(AHL) [Calculator]
+(a) Write down the Maclaurin series of $e^{-x^{2}}$ up to and including the term in $x^{6}$. [2]
+(b) Use your answer to (a) to find an approximate value of $\displaystyle\int_{0}^{0.5}e^{-x^{2}}dx$, giving your answer to $5$ decimal places. [3]
+= (a) Substitute $-x^{2}$ into the series for $e^{x}$ M1: $1-x^{2}+\dfrac{x^{4}}{2}-\dfrac{x^{6}}{6}$ A1
+(b) $\left[x-\dfrac{x^{3}}{3}+\dfrac{x^{5}}{10}-\dfrac{x^{7}}{42}\right]_{0}^{0.5}$ M1A1 $=0.46127$ A1 (the exact value is $0.46128$ to 5 d.p.)
+
+@sa 4
+(AHL) [No calculator] Use the Maclaurin series for $\ln(1+x)$ and $e^{x}$ to find the Maclaurin series of $e^{x}\ln(1+x)$ up to and including the term in $x^{3}$.
+= $\left(1+x+\dfrac{x^{2}}{2}\right)\left(x-\dfrac{x^{2}}{2}+\dfrac{x^{3}}{3}\right)$ M1
+$x^{2}$: $-\dfrac12+1=\dfrac12$ A1; $x^{3}$: $\dfrac13-\dfrac12+\dfrac12=\dfrac13$ A1
+$e^{x}\ln(1+x)=x+\dfrac{x^{2}}{2}+\dfrac{x^{3}}{3}+\cdots$ A1
+
+@sa 5
+(AHL) [No calculator]
+(a) By differentiating the series $\dfrac{1}{1-x}=1+x+x^{2}+x^{3}+\cdots$, find the Maclaurin series of $\dfrac{1}{(1-x)^{2}}$, giving the general term. [2]
+(b) Hence find the exact value of $\displaystyle\sum_{n=1}^{\infty}\dfrac{n}{2^{n}}$. [3]
+= (a) $\dfrac{1}{(1-x)^{2}}=1+2x+3x^{2}+\cdots=\displaystyle\sum_{n=1}^{\infty}nx^{n-1}$ A1A1
+(b) $\displaystyle\sum_{n=1}^{\infty}\dfrac{n}{2^{n}}=\dfrac12\sum_{n=1}^{\infty}n\left(\dfrac12\right)^{n-1}$ M1
+$=\dfrac12\times\dfrac{1}{\left(1-\frac12\right)^{2}}$ A1 (valid since $\left\lvert\frac12\right\rvert<1$) $=2$ A1
+
+@sa 5
+(AHL) [No calculator] Find the Maclaurin series of $\dfrac{1}{\sqrt{4-x}}$ up to and including the term in $x^{2}$, and state the values of $x$ for which the series is valid.
+= $\dfrac{1}{\sqrt{4-x}}=\dfrac12\left(1-\dfrac{x}{4}\right)^{-1/2}$ M1A1
+$\left(1+u\right)^{-1/2}=1-\dfrac{u}{2}+\dfrac38u^{2}$ with $u=-\dfrac{x}{4}$: $\dfrac12\left(1+\dfrac{x}{8}+\dfrac{3x^{2}}{128}\right)$ M1
+$=\dfrac12+\dfrac{x}{16}+\dfrac{3x^{2}}{256}$ A1
+Valid for $\left\lvert\dfrac{x}{4}\right\rvert<1$, i.e. $-4<x<4$ A1
+
+@sa 4
+(AHL) [No calculator] Use Maclaurin series to find $\lim\limits_{x\to0}\dfrac{\sin x-x\cos x}{x^{3}}$.
+= $\sin x=x-\dfrac{x^{3}}{6}+\cdots$ and $x\cos x=x-\dfrac{x^{3}}{2}+\cdots$ M1A1
+Numerator $=\dfrac{x^{3}}{2}-\dfrac{x^{3}}{6}+O\left(x^{5}\right)=\dfrac{x^{3}}{3}+O\left(x^{5}\right)$ A1
+Limit $=\dfrac13$ A1
+
+@sa 6
+(AHL) [No calculator] The function $y$ satisfies $\dfrac{dy}{dx}=x^{2}+y^{2}$, with $y=1$ when $x=0$. Find the Maclaurin series of $y$ up to and including the term in $x^{3}$.
+= $y'(0)=0+1=1$ A1
+$y''=2x+2yy'$ M1, so $y''(0)=2$ A1
+$y'''=2+2\left(y'\right)^{2}+2yy''$ M1, so $y'''(0)=2+2+4=8$ A1
+$y=1+x+x^{2}+\dfrac43x^{3}+\cdots$ A1
+
+@sa 4
+(AHL) [No calculator] By first writing $\cos^{2}x$ in terms of $\cos2x$, find the Maclaurin series of $\cos^{2}x$ up to and including the term in $x^{4}$.
+= $\cos^{2}x=\dfrac12\left(1+\cos2x\right)$ M1
+$\cos2x=1-2x^{2}+\dfrac{2}{3}x^{4}-\cdots$ A1
+$\cos^{2}x=1-x^{2}+\dfrac{x^{4}}{3}-\cdots$ A1A1
+
+@sa 5
+(AHL) [Calculator]
+(a) By integrating the series for $\dfrac{1}{1+t^{2}}$ from $0$ to $x$, show that $\arctan x=x-\dfrac{x^{3}}{3}+\dfrac{x^{5}}{5}-\cdots$. [2]
+(b) Use the first three terms of this series with $x=\dfrac{1}{\sqrt3}$ to find an approximation for $\pi$. [3]
+= (a) $\dfrac{1}{1+t^{2}}=1-t^{2}+t^{4}-\cdots$ (substituting $-t^{2}$ into $\dfrac{1}{1+u}$) M1
+$\displaystyle\int_{0}^{x}\left(1-t^{2}+t^{4}-\cdots\right)dt=x-\dfrac{x^{3}}{3}+\dfrac{x^{5}}{5}-\cdots$, and $\arctan0=0$ A1 AG
+(b) $\arctan\dfrac{1}{\sqrt3}=\dfrac{\pi}{6}$ R1
+$\dfrac{\pi}{6}\approx\dfrac{1}{\sqrt3}\left(1-\dfrac19+\dfrac{1}{45}\right)$ M1; $\pi\approx3.16$ A1 ($3.1562$)
+
+@sa 5
+(AHL) [Calculator]
+(a) Use the series for $\ln(1+x)$ to show that $\ln\left(\dfrac{1+x}{1-x}\right)=2\left(x+\dfrac{x^{3}}{3}+\dfrac{x^{5}}{5}+\cdots\right)$ for $-1<x<1$. [3]
+(b) Hence, using the three terms shown, estimate $\ln2$ to $4$ decimal places. [2]
+= (a) $\ln(1-x)=-x-\dfrac{x^{2}}{2}-\dfrac{x^{3}}{3}-\cdots$ A1
+$\ln(1+x)-\ln(1-x)$ M1: even powers cancel and odd powers double A1, giving the result AG
+(b) $\dfrac{1+x}{1-x}=2$ gives $x=\dfrac13$ M1
+$2\left(\dfrac13+\dfrac{1}{81}+\dfrac{1}{1215}\right)=0.6930$ A1 ($\ln2=0.6931$)
+
+@sa 4
+(AHL) [No calculator] The Maclaurin series of $e^{kx}\cos x$ begins $1+2x+ax^{2}$. Find the values of $k$ and $a$.
+= $\left(1+kx+\dfrac{k^{2}x^{2}}{2}\right)\left(1-\dfrac{x^{2}}{2}\right)$ M1
+$=1+kx+\left(\dfrac{k^{2}}{2}-\dfrac12\right)x^{2}+\cdots$ A1
+$k=2$ A1; $a=\dfrac{4}{2}-\dfrac12=\dfrac32$ A1
+
+@st 10 The series for ln(cos x)
+(AHL) Let $f(x)=\ln(\cos x)$, for $-\dfrac{\pi}{2}<x<\dfrac{\pi}{2}$.
+(a) [No calculator] By finding the first four derivatives of $f$, show that the Maclaurin series of $f$ up to the term in $x^{4}$ is $-\dfrac{x^{2}}{2}-\dfrac{x^{4}}{12}$. [6]
+(b) [No calculator] Hence find the Maclaurin series of $\tan x$ up to the term in $x^{3}$. [2]
+(c) [Calculator] Use the series in (a) to estimate $\ln(\cos0.2)$, and find the absolute error in your estimate. [2]
+= (a) $f'(x)=-\tan x$ A1; $f''(x)=-\sec^{2}x$ A1
+$f'''(x)=-2\sec^{2}x\tan x$ A1; $f^{(4)}(x)=-2\sec^{4}x-4\sec^{2}x\tan^{2}x$ M1A1
+$f(0)=0$, $f'(0)=0$, $f''(0)=-1$, $f'''(0)=0$, $f^{(4)}(0)=-2$, so $f(x)=-\dfrac{x^{2}}{2}-\dfrac{2x^{4}}{24}=-\dfrac{x^{2}}{2}-\dfrac{x^{4}}{12}$ A1 AG
+(b) $\tan x=-f'(x)$; differentiating term by term M1: $\tan x=x+\dfrac{x^{3}}{3}+\cdots$ A1
+(c) $-\dfrac{0.04}{2}-\dfrac{0.0016}{12}=-0.0201333$ A1; true value $-0.0201348$, absolute error $1.4\times10^{-6}$ A1
+
+@st 8 A non-elementary integral
+(AHL) The integral $\displaystyle\int_{0}^{1}\sin\left(x^{2}\right)dx$ cannot be found exactly using elementary functions.
+(a) [No calculator] Find the Maclaurin series of $\sin\left(x^{2}\right)$ up to and including the term in $x^{10}$. [2]
+(b) [No calculator] Hence show that $\displaystyle\int_{0}^{1}\sin\left(x^{2}\right)dx\approx\dfrac13-\dfrac{1}{42}+\dfrac{1}{1320}$, and evaluate this to $5$ decimal places. [3]
+(c) The series in (b) is alternating with terms decreasing in size, so the error is less than the size of the first omitted term. Find this term and hence state an upper bound for the error. [2]
+(d) [Calculator] Compare your answer to (b) with the value from a GDC. [1]
+= (a) $x^{2}-\dfrac{x^{6}}{6}+\dfrac{x^{10}}{120}$ M1A1
+(b) $\left[\dfrac{x^{3}}{3}-\dfrac{x^{7}}{42}+\dfrac{x^{11}}{1320}\right]_{0}^{1}$ M1A1 AG; $=0.31028$ A1
+(c) Next term of $\sin\left(x^{2}\right)$ is $-\dfrac{x^{14}}{5040}$, giving $-\dfrac{1}{15\times5040}$ M1; error $<1.32\times10^{-5}$ A1
+(d) GDC: $0.31027$, a difference of about $1.3\times10^{-5}$, within the bound A1
+
+@st 14 A series solution and the exact solution
+(AHL) [No calculator] The function $y$ satisfies $\dfrac{dy}{dx}=1+2xy$, with $y=0$ when $x=0$.
+(a) Show that $y''(0)=0$ and $y'''(0)=4$. [4]
+(b) Given that $y^{(5)}=8y'''+2xy^{(4)}$, show that $y^{(5)}(0)=32$, and state the value of $y^{(4)}(0)$. [2]
+(c) Hence find the Maclaurin series of $y$ up to and including the term in $x^{5}$. [2]
+(d) Use an integrating factor to show that $y=e^{x^{2}}\displaystyle\int_{0}^{x}e^{-t^{2}}dt$. [3]
+(e) By multiplying suitable series, verify your answer to (c). [3]
+= (a) $y'(0)=1$; $y''=2y+2xy'$ M1, so $y''(0)=0$ A1
+$y'''=2y'+2y'+2xy''=4y'+2xy''$ M1, so $y'''(0)=4$ A1
+(b) $y^{(4)}=6y''+2xy'''$ gives $y^{(4)}(0)=0$ A1; $y^{(5)}(0)=8\times4=32$ A1
+(c) $y=x+\dfrac{4}{3!}x^{3}+\dfrac{32}{5!}x^{5}=x+\dfrac23x^{3}+\dfrac{4}{15}x^{5}$ M1A1
+(d) $\dfrac{dy}{dx}-2xy=1$, $I=e^{-x^{2}}$ M1
+$\dfrac{d}{dx}\left(ye^{-x^{2}}\right)=e^{-x^{2}}$ A1; integrating from $0$ to $x$ with $y(0)=0$: $ye^{-x^{2}}=\displaystyle\int_{0}^{x}e^{-t^{2}}dt$ A1 AG
+(e) $\displaystyle\int_{0}^{x}e^{-t^{2}}dt=x-\dfrac{x^{3}}{3}+\dfrac{x^{5}}{10}-\cdots$ and $e^{x^{2}}=1+x^{2}+\dfrac{x^{4}}{2}+\cdots$ M1
+Product: $x+\left(1-\dfrac13\right)x^{3}+\left(\dfrac{1}{10}-\dfrac13+\dfrac12\right)x^{5}$ A1 $=x+\dfrac23x^{3}+\dfrac{4}{15}x^{5}$, which agrees A1
+
+@st 11 Limits by series
+(AHL) [No calculator]
+(a) Write down the Maclaurin series of $e^{x}$, $\cos x$ and $\ln(1+x)$, each up to the term in $x^{3}$. [2]
+(b) Find $\lim\limits_{x\to0}\dfrac{e^{x}-1-x}{1-\cos x}$. [3]
+(c) Find $\lim\limits_{x\to0}\dfrac{\ln(1+x)-x}{x\sin x}$. [3]
+(d) Given that $\lim\limits_{x\to0}\dfrac{\sin(ax)-ax}{x^{3}}=-36$, find the value of the constant $a$. [3]
+= (a) $e^{x}=1+x+\dfrac{x^{2}}{2}+\dfrac{x^{3}}{6}$, $\cos x=1-\dfrac{x^{2}}{2}$ (no $x^{3}$ term), $\ln(1+x)=x-\dfrac{x^{2}}{2}+\dfrac{x^{3}}{3}$ A2 (A1 for two correct)
+(b) $\dfrac{\frac{x^{2}}{2}+\frac{x^{3}}{6}+\cdots}{\frac{x^{2}}{2}-\frac{x^{4}}{24}+\cdots}$ M1A1; divide by $x^{2}$: limit $=1$ A1
+(c) $\dfrac{-\frac{x^{2}}{2}+\frac{x^{3}}{3}-\cdots}{x^{2}-\frac{x^{4}}{6}+\cdots}$ M1A1; limit $=-\dfrac12$ A1
+(d) $\sin(ax)-ax=-\dfrac{a^{3}x^{3}}{6}+\cdots$ M1, so $-\dfrac{a^{3}}{6}=-36$ A1; $a=6$ A1
+
+@st 8 Estimating a square root
+(AHL)
+(a) [No calculator] Find the Maclaurin series of $(1+x)^{1/2}$ up to and including the term in $x^{3}$. [3]
+(b) State the values of $x$ for which the series is valid. [1]
+(c) [Calculator] By writing $\sqrt{17}=4\left(1+\dfrac{1}{16}\right)^{1/2}$, use your series to estimate $\sqrt{17}$ to $6$ decimal places. [3]
+(d) Explain why $\sqrt{17}$ was not written as $\left(1+16\right)^{1/2}$ before using the series. [1]
+= (a) $1+\dfrac12x+\dfrac{\frac12\left(-\frac12\right)}{2}x^{2}+\dfrac{\frac12\left(-\frac12\right)\left(-\frac32\right)}{6}x^{3}$ M1
+$=1+\dfrac{x}{2}-\dfrac{x^{2}}{8}+\dfrac{x^{3}}{16}$ A1A1
+(b) $-1<x<1$ A1
+(c) $4\left(1+\dfrac{1}{32}-\dfrac{1}{2048}+\dfrac{1}{65536}\right)$ M1A1 $=4.123108$ A1 (true value $4.123106$)
+(d) $x=16$ is outside the interval of validity, so the series would diverge R1
+
+@st 9 A composite series
+(AHL)
+(a) [No calculator] Find the Maclaurin series of $e^{\sin x}$ up to and including the term in $x^{4}$. [5]
+(b) [Calculator] Use your series to estimate $\displaystyle\int_{0}^{0.2}e^{\sin x}dx$ to $5$ decimal places. [2]
+(c) [No calculator] Use your series to find $\lim\limits_{x\to0}\dfrac{e^{\sin x}-1-x}{x^{2}}$. [2]
+= (a) Let $u=\sin x=x-\dfrac{x^{3}}{6}+\cdots$ and use $e^{u}=1+u+\dfrac{u^{2}}{2}+\dfrac{u^{3}}{6}+\dfrac{u^{4}}{24}$ M1
+$u^{2}=x^{2}-\dfrac{x^{4}}{3}+\cdots$, $u^{3}=x^{3}+\cdots$, $u^{4}=x^{4}+\cdots$ A1
+$1+x-\dfrac{x^{3}}{6}+\dfrac{x^{2}}{2}-\dfrac{x^{4}}{6}+\dfrac{x^{3}}{6}+\dfrac{x^{4}}{24}$ M1
+$=1+x+\dfrac{x^{2}}{2}-\dfrac{x^{4}}{8}$ A1A1 (A1 for the cancelling $x^{3}$ terms, A1 for $-\dfrac{x^{4}}{8}$)
+(b) $\left[x+\dfrac{x^{2}}{2}+\dfrac{x^{3}}{6}-\dfrac{x^{5}}{40}\right]_{0}^{0.2}$ M1 $=0.22133$ A1
+(c) $\dfrac{\frac{x^{2}}{2}-\frac{x^{4}}{8}}{x^{2}}$ M1 $\to\dfrac12$ A1
+
+@st 18 Investigation: series for pi
+(AHL) In this investigation you will compare three ways of estimating $\pi$ with Maclaurin series.
+(a) [No calculator] Find the Maclaurin series of $\left(1-x^{2}\right)^{-1/2}$ up to and including the term in $x^{6}$. [3]
+(b) [No calculator] By integrating your answer to (a), show that $\arcsin x\approx x+\dfrac{x^{3}}{6}+\dfrac{3x^{5}}{40}+\dfrac{5x^{7}}{112}$. [3]
+(c) [Calculator] Use (b) with $x=\dfrac12$ to estimate $\pi$, giving your answer to $5$ decimal places. [3]
+(d) [No calculator] Write down the first four terms of the Maclaurin series of $\arctan x$. [2]
+(e) [Calculator] Use these four terms with $x=1$ to estimate $\pi$, and explain why this estimate is poor. [2]
+(f) [No calculator] Use the compound angle formula for $\tan(A+B)$ to show that $\arctan\dfrac12+\arctan\dfrac13=\dfrac{\pi}{4}$. [2]
+(g) [Calculator] Use four terms of the $\arctan$ series for each of $\arctan\dfrac12$ and $\arctan\dfrac13$ to estimate $\pi$, and comment on the three estimates. [3]
+= (a) $(1+u)^{-1/2}=1-\dfrac{u}{2}+\dfrac{3u^{2}}{8}-\dfrac{5u^{3}}{16}$ with $u=-x^{2}$ M1A1
+$1+\dfrac{x^{2}}{2}+\dfrac{3x^{4}}{8}+\dfrac{5x^{6}}{16}$ A1
+(b) $\arcsin x=\displaystyle\int_{0}^{x}\dfrac{dt}{\sqrt{1-t^{2}}}$ M1 $=x+\dfrac{x^{3}}{6}+\dfrac{3x^{5}}{40}+\dfrac{5x^{7}}{112}$ A1A1 (constant $0$ since $\arcsin0=0$) AG
+(c) $\arcsin\dfrac12=\dfrac{\pi}{6}$ R1; $\dfrac{\pi}{6}\approx0.5+\dfrac{1}{48}+\dfrac{3}{1280}+\dfrac{5}{14336}=0.523526$ M1; $\pi\approx3.14116$ A1
+(d) $x-\dfrac{x^{3}}{3}+\dfrac{x^{5}}{5}-\dfrac{x^{7}}{7}$ A2 (A1 for three correct terms)
+(e) $4\left(1-\dfrac13+\dfrac15-\dfrac17\right)=2.895$ A1; at $x=1$ the terms do not get smaller quickly (they decrease like $\dfrac{1}{n}$), so the series converges very slowly R1
+(f) $\tan\left(A+B\right)=\dfrac{\frac12+\frac13}{1-\frac12\times\frac13}$ M1 $=\dfrac{5/6}{5/6}=1$ A1, and $A+B$ lies in $\left]0,\dfrac{\pi}{2}\right[$, so $A+B=\dfrac{\pi}{4}$ AG
+(g) $\arctan\dfrac12\approx0.463467$ and $\arctan\dfrac13\approx0.321745$ A1; $\pi\approx4(0.785213)=3.14085$ A1
+The small values of $x$ make the series converge quickly: the $\arcsin\dfrac12$ and $\arctan\dfrac12+\arctan\dfrac13$ estimates are both within $0.001$ of $\pi$ (errors about $0.0004$ and $0.0007$), while four terms at $x=1$ are far from $\pi$ R1

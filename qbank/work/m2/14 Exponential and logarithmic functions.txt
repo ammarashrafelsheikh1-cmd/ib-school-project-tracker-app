@@ -1,0 +1,278 @@
+title: Exponential and logarithmic functions and models
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 2.9 (exponential and logarithmic functions, their graphs, inverses and models) with equations solved analytically and graphically (SL 2.10). [No calculator] and [Calculator] show whether a GDC is expected. Give inexact answers to 3 significant figures. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given.
+intro: $f(x)=a^x$ ($a>0$, $a\neq1$) has domain $\mathbb{R}$, range $y>0$, horizontal asymptote $y=0$ and passes through $(0,1)$. Note $a^x=\mathrm{e}^{x\ln a}$.
+intro: $f(x)=\log_a x$ is the inverse of $a^x$: domain $x>0$, range $\mathbb{R}$, vertical asymptote $x=0$, passes through $(1,0)$.
+intro: Laws: $\log_a(xy)=\log_a x+\log_a y$, $\log_a\dfrac xy=\log_a x-\log_a y$, $\log_a x^n=n\log_a x$, and $\log_a x=\dfrac{\ln x}{\ln a}$.
+intro: Growth and decay models: $N=N_0\,b^t$ or $N=N_0\,\mathrm{e}^{kt}$ (growth if $k>0$, decay if $k<0$). Doubling time $\dfrac{\ln2}{k}$; half-life $\dfrac{\ln2}{|k|}$.
+intro: A model $T=A+B\mathrm{e}^{-kt}$ ($k>0$) approaches the horizontal asymptote $T=A$.
+intro: Always check that solutions of log equations make every logarithm defined.
+
+@mc
+Let $f(x)=3-2\mathrm{e}^{-x}$, $x\in\mathbb{R}$. What is the range of $f$?
+A. $y>3$
+B. $y>-2$
+C. $y<3$
+D. $y<-2$
+= C | $\mathrm{e}^{-x}$ takes every positive value, so $2\mathrm{e}^{-x}>0$ and $3-2\mathrm{e}^{-x}<3$, with every value below $3$ attained. $y>3$ forgets that the exponential term is subtracted; $y>-2$ and $y<-2$ treat the coefficient $-2$ as the asymptote.
+
+@mc
+Let $f(x)=\ln(x-2)+1$, $x>2$. Find $f^{-1}(x)$.
+A. $\mathrm{e}^{x-1}+2$
+B. $\mathrm{e}^{x+1}-2$
+C. $\mathrm{e}^{x-2}+1$
+D. $\mathrm{e}^{x}+1$
+= A | $y-1=\ln(x-2)$, so $x-2=\mathrm{e}^{y-1}$ and $f^{-1}(x)=\mathrm{e}^{x-1}+2$. $\mathrm{e}^{x+1}-2$ reverses both signs; $\mathrm{e}^{x-2}+1$ swaps the roles of the two constants; $\mathrm{e}^{x}+1$ treats $\ln(x-2)$ as $\ln x-\ln2$ and then mishandles the constants.
+
+@mc
+What is the largest possible domain of $f(x)=\ln(4-x)+\ln(x+1)$?
+A. $x<4$
+B. $x>-1$
+C. $-4<x<1$
+D. $-1<x<4$
+= D | Both logarithms must be defined: $4-x>0$ gives $x<4$ and $x+1>0$ gives $x>-1$, so $-1<x<4$. Each of $x<4$ and $x>-1$ satisfies only one of the conditions; $-4<x<1$ comes from sign slips in both inequalities.
+
+@mc
+[No calculator] Solve $2^{x+1}=5^x$.
+A. $x=\dfrac{\ln5}{\ln2.5}$
+B. $x=\dfrac{\ln2}{\ln2.5}$
+C. $x=\dfrac{\ln2}{\ln3}$
+D. $x=\ln2.5-\ln2$
+= B | Taking natural logarithms: $(x+1)\ln2=x\ln5$, so $x(\ln5-\ln2)=\ln2$ and $x=\dfrac{\ln2}{\ln5-\ln2}=\dfrac{\ln2}{\ln2.5}$. $\dfrac{\ln2}{\ln3}$ comes from writing $\ln5-\ln2$ as $\ln3$; $\dfrac{\ln5}{\ln2.5}$ puts the wrong logarithm in the numerator; $\ln2.5-\ln2$ subtracts instead of dividing.
+
+@mc
+The value of a quantity $Q$ is recorded each year: $Q=80$ when $t=0$, $Q=60$ when $t=1$, $Q=45$ when $t=2$ and $Q=33.75$ when $t=3$. Which model fits these values exactly?
+A. $Q=80(0.75)^t$
+B. $Q=80(1.33)^t$
+C. $Q=80-20t$
+D. $Q=80\mathrm{e}^{-0.75t}$
+= A | Each value is $0.75$ times the one before ($60\div80=45\div60=33.75\div45=0.75$), so $Q=80(0.75)^t$. $80-20t$ fits only the first two values (it gives $40$ at $t=2$); $80(1.33)^t$ uses the reciprocal ratio and grows; $80\mathrm{e}^{-0.75t}$ uses $0.75$ as the exponent rate, giving a ratio of $\mathrm{e}^{-0.75}\approx0.472$.
+
+@mc
+[Calculator] A substance decays according to $A=A_0\mathrm{e}^{-kt}$, where $t$ is in hours. Its half-life is 6 hours. Find $k$.
+A. $0.0833$
+B. $0.116$
+C. $0.167$
+D. $8.66$
+= B | $\tfrac12=\mathrm{e}^{-6k}$, so $k=\dfrac{\ln2}{6}=0.116$. $0.167=\tfrac16$ ignores the logarithm; $0.0833=\tfrac{1}{12}$ halves $\tfrac16$; $8.66=\dfrac{6}{\ln2}$ inverts the fraction.
+
+@mc
+[No calculator] The graph of $y=\log_b x$ passes through the point $\left(8,\ \tfrac32\right)$. Find $b$.
+A. $2$
+B. $2\sqrt2$
+C. $4$
+D. $12$
+= C | $\log_b8=\tfrac32$ means $b^{3/2}=8$, so $b=8^{2/3}=4$. $2\sqrt2=8^{1/2}$ uses the wrong power; $2$ solves $b^3=8$, dropping the denominator of $\tfrac32$; $12=8\times\tfrac32$ multiplies instead of using powers.
+
+@sa 4
+[No calculator] Solve $\log_2x+\log_2(x-2)=3$.
+= $\log_2\left(x(x-2)\right)=3$ M1
+$x^2-2x=8\Rightarrow x^2-2x-8=0$ A1
+$(x-4)(x+2)=0$ A1
+$x=4$ (reject $x=-2$, since $\log_2(-2)$ is undefined) R1
+
+@sa 4
+[No calculator] Solve $\mathrm{e}^{2x}-5\mathrm{e}^x+6=0$, giving your answers in exact form.
+= Let $u=\mathrm{e}^x$: $u^2-5u+6=0$ M1
+$(u-2)(u-3)=0$ A1
+$\mathrm{e}^x=2$ or $\mathrm{e}^x=3$ M1
+$x=\ln2$ or $x=\ln3$ A1
+
+@sa 5
+[No calculator] Let $f(x)=2\mathrm{e}^{x-1}-4$.
+(a) Write down the equation of the horizontal asymptote and the range of $f$. [2]
+(b) Find the exact coordinates of the intercepts of the graph with the axes. [3]
+= (a) $y=-4$ A1; range $f(x)>-4$ A1
+(b) $f(0)=2\mathrm{e}^{-1}-4$, so $\left(0,\ \dfrac2{\mathrm{e}}-4\right)$ A1
+$2\mathrm{e}^{x-1}=4\Rightarrow x-1=\ln2$ M1, so $(1+\ln2,\ 0)$ A1
+
+@sa 4
+[Calculator] An amount of \$5000 is invested in an account where its value after $t$ years is modelled by $V(t)=5000\mathrm{e}^{0.04t}$.
+(a) Find the value of the investment after 8 years. [1]
+(b) Find the exact time taken for the investment to double, and give it to 3 significant figures. [2]
+(c) Find the equivalent annual growth factor $b$ such that $V(t)=5000\,b^t$. [1]
+= (a) $V(8)=5000\mathrm{e}^{0.32}=6885.64$, i.e. \$6885.64 A1 (accept \$6890)
+(b) $\mathrm{e}^{0.04t}=2\Rightarrow t=\dfrac{\ln2}{0.04}$ M1 $=25\ln2=17.3$ years A1
+(c) $b=\mathrm{e}^{0.04}=1.04$ (1.0408…) A1
+
+@sa 4
+[No calculator] Let $f(x)=3^{2x-1}$, $x\in\mathbb{R}$. Find $f^{-1}(x)$, stating its domain.
+= $y=3^{2x-1}\Rightarrow\log_3y=2x-1$ M1A1
+$f^{-1}(x)=\dfrac{1+\log_3x}{2}$ A1
+Domain $x>0$ A1
+
+@sa 4
+[No calculator] (a) Show that $\log_4x=\tfrac12\log_2x$. [2]
+(b) Hence solve $\log_2x+\log_4x=6$. [2]
+= (a) $\log_4x=\dfrac{\log_2x}{\log_24}$ M1 $=\dfrac{\log_2x}{2}$ A1 AG
+(b) $\tfrac32\log_2x=6\Rightarrow\log_2x=4$ M1
+$x=16$ A1
+
+@sa 6
+[Calculator] A cup of coffee is left in a room. Its temperature, in °C, $t$ minutes later is modelled by $T(t)=20+70\mathrm{e}^{-kt}$. After 5 minutes the temperature is 60 °C.
+(a) Write down the initial temperature and the room temperature. [1]
+(b) Find the value of $k$. [2]
+(c) Find the time at which the temperature reaches 30 °C. [3]
+= (a) Initial $90$ °C and room $20$ °C A1
+(b) $60=20+70\mathrm{e}^{-5k}\Rightarrow\mathrm{e}^{-5k}=\tfrac47$ M1
+$k=\tfrac15\ln\tfrac74=0.112$ A1
+(c) $20+70\mathrm{e}^{-kt}=30\Rightarrow\mathrm{e}^{-kt}=\tfrac17$ M1
+$t=\dfrac{\ln7}{k}$ M1 $=17.4$ minutes A1
+
+@sa 4
+[No calculator] The graph of $y=a\cdot b^x$, where $a>0$ and $b>0$, passes through the points $(1,6)$ and $(3,54)$.
+(a) Find the values of $a$ and $b$. [3]
+(b) Find the value of $x$ for which $y=486$. [1]
+= (a) $ab=6$ and $ab^3=54$ M1
+Dividing: $b^2=9$, so $b=3$ ($b>0$) A1, and $a=2$ A1
+(b) $2\cdot3^x=486\Rightarrow3^x=243$, so $x=5$ A1
+
+@sa 4
+[No calculator] (a) Show that the graph of $y=\ln(2x)$ is a vertical translation of the graph of $y=\ln x$, and state the translation. [2]
+(b) Describe a single stretch that also maps the graph of $y=\ln x$ onto the graph of $y=\ln(2x)$. [1]
+(c) Write down the coordinates of the $x$-intercept of $y=\ln(2x)$. [1]
+= (a) $\ln(2x)=\ln2+\ln x$ M1, so the graph is translated by $\ln2$ units vertically upwards A1
+(b) A horizontal stretch with scale factor $\tfrac12$ (parallel to the $x$-axis) A1
+(c) $\left(\tfrac12,\ 0\right)$ A1
+
+@sa 5
+[Calculator] A colony of bacteria doubles every 20 minutes. Its size is modelled by $N(t)=N_0\mathrm{e}^{kt}$, where $t$ is in minutes.
+(a) Find the exact value of $k$. [2]
+(b) Find the time taken for the colony to grow from 500 bacteria to one million bacteria. Give your answer in hours and minutes, to the nearest minute. [3]
+= (a) $2=\mathrm{e}^{20k}$ M1, $k=\dfrac{\ln2}{20}$ A1
+(b) $500\mathrm{e}^{kt}=1\,000\,000\Rightarrow\mathrm{e}^{kt}=2000$ M1
+$t=\dfrac{20\ln2000}{\ln2}=219.3$ minutes A1
+3 hours 39 minutes A1
+
+@sa 4
+[No calculator] Let $f(x)=\ln(x^2-4x+5)$.
+(a) Show that the largest possible domain of $f$ is $\mathbb{R}$. [2]
+(b) Find the range of $f$. [2]
+= (a) $x^2-4x+5=(x-2)^2+1$ M1
+$(x-2)^2+1\geq1>0$ for all $x$, so $f$ is defined for every real $x$ R1
+(b) The argument takes every value $\geq1$, and $\ln$ is increasing M1
+Range $f(x)\geq0$ (minimum $0$ at $x=2$) A1
+
+@sa 5
+[No calculator] Let $f(x)=\mathrm{e}^x$, $x\in\mathbb{R}$, and $g(x)=\ln(x+1)$, $x>-1$.
+(a) Find $(f\circ g)(x)$, stating its domain. [2]
+(b) Find $(g\circ f)(x)$ and its range. [3]
+= (a) $(f\circ g)(x)=\mathrm{e}^{\ln(x+1)}=x+1$ A1, domain $x>-1$ A1
+(b) $(g\circ f)(x)=\ln(\mathrm{e}^x+1)$ A1
+$\mathrm{e}^x+1>1$ takes every value greater than $1$ M1
+Range $(g\circ f)(x)>0$ A1
+
+@st 9 Decay of a radioactive sample
+[Calculator] The mass, in grams, of a radioactive sample $t$ days after it is prepared is $M(t)=200\mathrm{e}^{-kt}$. After 10 days the mass is 160 g.
+(a) Find the exact value of $k$. [2]
+(b) Find the half-life of the substance. [2]
+(c) Show that $M(30)=102.4$ exactly. [2]
+(d) The sample is safe to dispose of when its mass is less than 1 g. Find the number of whole days after which this first happens. [3]
+= (a) $160=200\mathrm{e}^{-10k}\Rightarrow\mathrm{e}^{-10k}=0.8$ M1
+$k=-\dfrac{\ln0.8}{10}=\dfrac{\ln1.25}{10}$ A1 ($=0.0223$)
+(b) $\mathrm{e}^{-kt}=\tfrac12\Rightarrow t=\dfrac{\ln2}{k}$ M1 $=31.1$ days A1
+(c) $M(30)=200\left(\mathrm{e}^{-10k}\right)^3$ M1 $=200\times0.8^3=102.4$ A1 AG
+(d) $200\mathrm{e}^{-kt}<1\Rightarrow t>\dfrac{\ln200}{k}$ M1
+$t>237.4$ A1
+After 238 days A1
+
+@st 10 Two towns
+[Calculator] The population of town A is modelled by $P_A(t)=12\,000(1.03)^t$ and that of town B by $P_B(t)=18\,000(0.98)^t$, where $t$ is the number of years after 1 January 2020.
+(a) State the annual percentage change in each population. [2]
+(b) Find the population of each town on 1 January 2030. [2]
+(c) Find the value of $t$ when the populations are equal. [2]
+(d) Write $P_A(t)$ in the form $12\,000\mathrm{e}^{kt}$, giving $k$ to 3 significant figures. [2]
+(e) Find the year in which the population of town A first exceeds twice the population of town B, according to the models. [2]
+= (a) Town A increases by 3% per year A1; town B decreases by 2% per year A1
+(b) $P_A(10)=16\,100$ (16 127) A1; $P_B(10)=14\,700$ (14 707) A1
+(c) Solving $12\,000(1.03)^t=18\,000(0.98)^t$ M1, $t=8.15$ A1
+(d) $k=\ln1.03$ M1 $=0.0296$ A1
+(e) $12\,000(1.03)^t=36\,000(0.98)^t\Rightarrow\left(\dfrac{1.03}{0.98}\right)^t=3$ M1, $t=22.1$, so during 2042 A1
+
+@st 10 A logarithmic function and its inverse
+[No calculator] except part (e). Let $f(x)=\ln(x+2)-1$, $x>-2$.
+(a) Write down the equation of the vertical asymptote of the graph of $f$. [1]
+(b) Find the exact coordinates of the intercepts of the graph of $f$ with the axes. [2]
+(c) Find $f^{-1}(x)$, and state its domain and range. [3]
+(d) Write down the equation of the asymptote of the graph of $f^{-1}$ and the coordinates of its intercepts with the axes. [2]
+(e) [Calculator] Verify that the point $(-1,-1)$ lies on both graphs, and use technology to show that the graphs have no other common point. [2]
+= (a) $x=-2$ A1
+(b) $\left(0,\ \ln2-1\right)$ A1; $\ln(x+2)=1\Rightarrow(\mathrm{e}-2,\ 0)$ A1
+(c) $y+1=\ln(x+2)\Rightarrow x=\mathrm{e}^{y+1}-2$ M1
+$f^{-1}(x)=\mathrm{e}^{x+1}-2$ A1; domain $x\in\mathbb{R}$, range $f^{-1}(x)>-2$ A1
+(d) $y=-2$; intercepts $\left(\ln2-1,\ 0\right)$ and $(0,\ \mathrm{e}-2)$ A1 (reflections of those in (b)) A1
+(e) $f(-1)=\ln1-1=-1$ and $f^{-1}(-1)=\mathrm{e}^0-2=-1$ A1
+Graphing $y=f(x)-f^{-1}(x)$ (or $y=f(x)-x$) shows a single zero, at $x=-1$, where the graphs touch R1
+
+@st 8 Measuring loudness
+[Calculator] The loudness of a sound, in decibels (dB), is $L=10\log_{10}\left(\dfrac{I}{I_0}\right)$, where $I$ is its intensity in W m⁻² and $I_0=10^{-12}$ W m⁻².
+(a) Find the loudness of a sound of intensity $10^{-5}$ W m⁻². [1]
+(b) Make $I$ the subject of the formula. [2]
+(c) Show that doubling the intensity of a sound increases its loudness by about 3 dB. [3]
+(d) One workshop machine produces 80 dB. Find the loudness when two identical machines run together, assuming their intensities add. [1]
+(e) Find the factor by which the intensity increases when the loudness increases by 20 dB. [1]
+= (a) $L=10\log_{10}(10^7)=70$ dB A1
+(b) $\log_{10}\left(\dfrac I{I_0}\right)=\dfrac L{10}$ M1, $I=I_0\times10^{L/10}$ A1
+(c) New loudness $10\log_{10}\left(\dfrac{2I}{I_0}\right)$ M1 $=10\log_{10}2+10\log_{10}\left(\dfrac I{I_0}\right)$ M1
+Increase $=10\log_{10}2=3.01$ dB A1
+(d) $80+3.01=83.0$ dB A1
+(e) $10^{20/10}=100$ A1
+
+@st 16 Investigation: fitting a cooling model from three readings
+[No calculator] A model $T=A+B\mathrm{e}^{-kt}$, with $k>0$, is to be fitted to three readings taken at equal time intervals $h$: $T_0$ at $t=0$, $T_1$ at $t=h$ and $T_2$ at $t=2h$.
+(a) Let $q=\mathrm{e}^{-kh}$. Show that $T_0-A=B$, $T_1-A=Bq$ and $T_2-A=Bq^2$. [2]
+(b) Deduce that $(T_1-A)^2=(T_0-A)(T_2-A)$, and hence that $A=\dfrac{T_0T_2-T_1^2}{T_0+T_2-2T_1}$. [3]
+(c) The temperatures of a pan of water at 0, 10 and 20 minutes are 90 °C, 60 °C and 45 °C. Find $A$, $B$ and the exact value of $k$. [4]
+(d) Use the model to predict the temperature at 30 minutes, and state the long-term temperature. [2]
+(e) Explain why the readings 70, 55, 40 (at equal intervals) cannot be fitted by a model of this form. [2]
+(f) A cold drink taken out of a fridge has temperatures 50 °F, 60 °F and 66 °F at equal intervals. Find $A$ and $q$, and interpret $A$. [3]
+= (a) At $t=0$: $T_0=A+B$ A1; at $t=h$ and $t=2h$: $\mathrm{e}^{-kh}=q$ and $\mathrm{e}^{-2kh}=q^2$, giving the other two results A1 AG
+(b) $(T_1-A)^2=B^2q^2=B\cdot Bq^2=(T_0-A)(T_2-A)$ R1
+$T_1^2-2AT_1+A^2=T_0T_2-A(T_0+T_2)+A^2$ M1
+$A(T_0+T_2-2T_1)=T_0T_2-T_1^2$, which gives the result A1 AG
+(c) $A=\dfrac{90\times45-60^2}{90+45-120}=\dfrac{450}{15}=30$ M1A1
+$B=90-30=60$; $q=\dfrac{60-30}{60}=\dfrac12$ A1
+$\mathrm{e}^{-10k}=\tfrac12\Rightarrow k=\dfrac{\ln2}{10}$ A1
+(d) $T(30)=30+60\times\left(\tfrac12\right)^3=37.5$ °C A1; long-term temperature $30$ °C A1
+(e) $T_0+T_2-2T_1=70+40-110=0$, so the formula for $A$ involves division by zero M1
+Equal differences mean the readings lie on a straight line, which an exponential model with a finite asymptote cannot fit R1
+(f) $A=\dfrac{50\times66-60^2}{50+66-120}=\dfrac{-300}{-4}=75$ A1
+$B=50-75=-25$ and $q=\dfrac{60-75}{-25}=0.6$ A1 (check: $75-25(0.36)=66$)
+The drink warms towards the room temperature of $75$ °F A1
+
+@st 8 Light under water
+[Calculator] The intensity of light at a depth of $d$ metres in a lake is modelled by $I=I_0\mathrm{e}^{-0.4d}$, where $I_0$ is the intensity at the surface.
+(a) Find the percentage of the surface intensity that reaches a depth of 5 m. [2]
+(b) Find the depth at which the intensity is half the surface intensity. [2]
+(c) A plant needs at least 1% of the surface intensity. Find the greatest depth at which it can grow. [2]
+(d) In a second, clearer lake, 1% of the surface intensity reaches 20 m. Find the constant $c$ in the model $I=I_0\mathrm{e}^{-cd}$ for this lake. [2]
+= (a) $\mathrm{e}^{-2}=0.135$ M1, i.e. 13.5% A1
+(b) $\mathrm{e}^{-0.4d}=0.5\Rightarrow d=\dfrac{\ln2}{0.4}$ M1 $=1.73$ m A1
+(c) $\mathrm{e}^{-0.4d}=0.01\Rightarrow d=\dfrac{\ln100}{0.4}$ M1 $=11.5$ m A1
+(d) $\mathrm{e}^{-20c}=0.01$ M1, $c=\dfrac{\ln100}{20}=0.230$ A1
+
+@st 9 Two exponential curves
+[No calculator] Let $f(x)=2^x$ and $g(x)=8\cdot2^{-x}$.
+(a) Write down the coordinates of the $y$-intercepts of the graphs of $f$ and $g$. [1]
+(b) Find the exact coordinates of the point $P$ where the graphs intersect. [3]
+(c) Find the area of the triangle formed by $P$ and the two $y$-intercepts. [2]
+(d) Show that $g(x)=f(3-x)$, and hence describe the symmetry of the two graphs. [3]
+= (a) $(0,1)$ and $(0,8)$ A1
+(b) $2^x=8\cdot2^{-x}\Rightarrow2^{2x}=8=2^3$ M1
+$x=\tfrac32$ A1, $y=2^{3/2}=2\sqrt2$, so $P\left(\tfrac32,\ 2\sqrt2\right)$ A1
+(c) Base $8-1=7$ on the $y$-axis, height $\tfrac32$ M1; area $=\tfrac12\times7\times\tfrac32=\tfrac{21}{4}$ A1
+(d) $f(3-x)=2^{3-x}=2^3\cdot2^{-x}=g(x)$ A1
+Replacing $x$ by $3-x$ reflects a graph in the line $x=\tfrac32$ M1, so the two graphs are reflections of each other in $x=\tfrac32$ (which passes through $P$) A1
+
+@st 9 Depreciation of a van
+[Calculator] A van costs \$32 000 when new. Model E assumes its value after $t$ years is $E(t)=32\,000\mathrm{e}^{-0.15t}$; model S assumes $S(t)=32\,000-2500t$.
+(a) Find the value of the van after 5 years under each model. [2]
+(b) Find the percentage of its value that the van loses each year under model E. [2]
+(c) Find the time taken for the value to halve under model E. [2]
+(d) Find the value of $t>0$ at which the two models give the same value, and state which model gives the lower value just before that time. [2]
+(e) Explain why model S cannot be used for $t>12.8$. [1]
+= (a) $E(5)=15\,100$ (15 115.73), i.e. \$15 100 A1; $S(5)=19\,500$, i.e. \$19 500 A1
+(b) Annual factor $\mathrm{e}^{-0.15}=0.861$ M1, so it loses 13.9% each year A1
+(c) $\mathrm{e}^{-0.15t}=0.5\Rightarrow t=\dfrac{\ln2}{0.15}$ M1 $=4.62$ years A1
+(d) $t=9.90$ years A1; model E gives the lower value for $0<t<9.90$ A1
+(e) $S(t)<0$ for $t>12.8$, and a value cannot be negative R1

@@ -1,0 +1,277 @@
+title: Partial fractions, the extended binomial theorem and systems of linear equations
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: All questions are additional higher level (AHL): partial fractions with two distinct linear factors, the binomial expansion for fractional and negative indices with its interval of validity, and systems of up to three linear equations. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given; ECF = error carried forward.
+intro: $\dfrac{px+q}{(x-a)(x-b)}\equiv\dfrac{A}{x-a}+\dfrac{B}{x-b}$ for $a\neq b$; find $A$ and $B$ by substituting $x=a$ and $x=b$ into $px+q\equiv A(x-b)+B(x-a)$, or by equating coefficients.
+intro: $(1+x)^{n}=1+nx+\dfrac{n(n-1)}{2!}x^{2}+\dfrac{n(n-1)(n-2)}{3!}x^{3}+\ldots$ for $n\in\mathbb{Q}$; when $n$ is not a non-negative integer the series is infinite and valid only for $\lvert x\rvert<1$.
+intro: $(a+bx)^{n}=a^{n}\left(1+\dfrac bax\right)^{n}$ is valid for $\left\lvert\dfrac{bx}{a}\right\rvert<1$, i.e. $\lvert x\rvert<\left\lvert\dfrac ab\right\rvert$. A sum of two expansions is valid where both are valid.
+intro: A system of three linear equations in three unknowns has a unique solution, no solution, or infinitely many solutions. If the determinant of the coefficient matrix is non-zero the solution is unique; if it is zero, row reduction decides between none and infinitely many.
+intro: Geometrically each equation is a plane: three planes can meet at a point, along a line, or have no common point (e.g. forming a triangular prism, or with parallel planes).
+
+@mc
+(AHL) [No calculator] Express $\dfrac{5x+4}{(x+2)(x-1)}$ in partial fractions.
+A. $\dfrac{3}{x+2}+\dfrac{2}{x-1}$
+B. $\dfrac{2}{x+2}+\dfrac{3}{x-1}$
+C. $\dfrac{-2}{x+2}+\dfrac{3}{x-1}$
+D. $\dfrac{2}{x-2}+\dfrac{3}{x+1}$
+= B | $5x+4\equiv A(x-1)+B(x+2)$. Putting $x=-2$ gives $-6=-3A$, so $A=2$; putting $x=1$ gives $9=3B$, so $B=3$. Swapping the numerators puts each constant over the wrong factor; a numerator of $-2$ comes from a sign slip when dividing $-6$ by $-3$; the denominators $x-2$ and $x+1$ use the roots instead of the factors.
+
+@mc
+(AHL) For which values of $x$ is the binomial expansion of $(1-3x)^{-\frac12}$ valid?
+A. $x<\tfrac13$
+B. $\lvert x\rvert<1$
+C. $\lvert x\rvert<3$
+D. $\lvert x\rvert<\tfrac13$
+= D | The expansion of $(1+u)^{n}$ for $n=-\tfrac12$ is valid for $\lvert u\rvert<1$; here $u=-3x$, so $\lvert3x\rvert<1$, i.e. $\lvert x\rvert<\tfrac13$. $\lvert x\rvert<1$ applies the condition to $x$ instead of to $3x$; $\lvert x\rvert<3$ inverts the factor; $x<\tfrac13$ omits the lower bound, but the series also diverges for $x\leq-\tfrac13$.
+
+@mc
+(AHL) [No calculator] Find the coefficient of $x^{2}$ in the expansion of $(1+2x)^{-3}$.
+A. $-24$
+B. $6$
+C. $24$
+D. $48$
+= C | The term is $\dfrac{(-3)(-4)}{2!}(2x)^{2}=6\times4x^{2}=24x^{2}$. $6$ forgets to square the $2$ in $2x$; $48$ omits the division by $2!$; $-24$ is a sign error, but the product $(-3)(-4)$ is positive.
+
+@mc
+(AHL) Consider the system $x+y+z=1$, $2x+y-z=3$, $3x+2y+kz=4$. Find the value of $k$ for which the system has infinitely many solutions.
+A. $-1$
+B. $0$
+C. $1$
+D. $3$
+= B | The determinant of the coefficient matrix is $1(k+2)-1(2k+3)+1(4-3)=-k$, which is zero only when $k=0$. With $k=0$, the third equation is the sum of the first two (including the constants, $1+3=4$), so the system is consistent with infinitely many solutions. For any other value the determinant is non-zero and the solution is unique.
+
+@mc
+(AHL) A system of three linear equations in the three unknowns $x$, $y$ and $z$ is known to have the two solutions $(1,0,2)$ and $(3,1,0)$. Which statement must be true?
+A. The three planes are parallel to each other.
+B. The system has exactly two solutions.
+C. The coefficient matrix has a non-zero determinant.
+D. The system has infinitely many solutions.
+= D | If two different points satisfy all three equations, every point on the line through them does too, so there are infinitely many solutions. A linear system can never have exactly two solutions. A non-zero determinant would force a unique solution. The planes need not be parallel: three different planes that all contain the line through the two points (like pages of a book) also give these solutions.
+
+@mc
+(AHL) [No calculator] Which expression gives the first two terms of the expansion of $\sqrt{4+x}$ in ascending powers of $x$?
+A. $2+\dfrac x4$
+B. $2+\dfrac x2$
+C. $4+\dfrac x2$
+D. $1+\dfrac x8$
+= A | $\sqrt{4+x}=2\left(1+\dfrac x4\right)^{\frac12}=2\left(1+\dfrac x8+\ldots\right)=2+\dfrac x4+\ldots$ $2+\dfrac x2$ applies $\tfrac12$ to $x$ without first taking out the factor $4$; $4+\dfrac x2$ forgets the square root of $4$; $1+\dfrac x8$ omits the factor $2$ outside the bracket.
+
+@mc
+(AHL) The function $f(x)=\dfrac{1}{(1-x)(1+2x)}$ is expanded as a power series in $x$ using partial fractions. For which values of $x$ is the expansion valid?
+A. $\lvert x\rvert<2$
+B. $\lvert x\rvert<1$
+C. $\lvert x\rvert<\tfrac12$
+D. $\tfrac12<\lvert x\rvert<1$
+= C | The expansion of $(1-x)^{-1}$ needs $\lvert x\rvert<1$ and that of $(1+2x)^{-1}$ needs $\lvert x\rvert<\tfrac12$. The sum is valid only where both are valid, which is the smaller interval $\lvert x\rvert<\tfrac12$. $\lvert x\rvert<1$ takes the larger interval; $\lvert x\rvert<2$ inverts the factor $2$; the interval $\tfrac12<\lvert x\rvert<1$ is where only one of the two series converges.
+
+@sa 4
+(AHL) [No calculator]
+(a) Show that $\dfrac{4}{(x-1)(x+3)}\equiv\dfrac1{x-1}-\dfrac1{x+3}$. [2]
+(b) Hence solve $\dfrac1{x-1}-\dfrac1{x+3}=\dfrac45$. [2]
+= (a) $\dfrac{(x+3)-(x-1)}{(x-1)(x+3)}$ M1 $=\dfrac{4}{(x-1)(x+3)}$ A1 AG
+(b) $(x-1)(x+3)=5\Rightarrow x^{2}+2x-8=0$ M1
+$x=2$ or $x=-4$ A1
+
+@sa 6
+(AHL) [No calculator]
+(a) Find the first four terms in the expansion of $(1-4x)^{\frac12}$ in ascending powers of $x$, and state the values of $x$ for which the expansion is valid. [4]
+(b) By substituting $x=0.01$, find an approximation for $\sqrt6$, correct to 5 significant figures. [2]
+= (a) $1+\tfrac12(-4x)+\dfrac{\frac12\left(-\frac12\right)}{2}(-4x)^{2}+\dfrac{\frac12\left(-\frac12\right)\left(-\frac32\right)}{6}(-4x)^{3}$ M1
+$=1-2x-2x^{2}-4x^{3}$ A2 (A1 for two correct terms after the first)
+Valid for $\lvert x\rvert<\tfrac14$ A1
+(b) $\sqrt{0.96}=\dfrac{\sqrt{96}}{10}=0.4\sqrt6\approx1-0.02-0.0002-0.000004=0.979796$ M1
+$\sqrt6\approx\dfrac{0.979796}{0.4}=2.4495$ A1
+
+@sa 5
+(AHL) [No calculator] Find the first three terms in the expansion of $(8+3x)^{\frac13}$ in ascending powers of $x$, and state the interval of validity.
+= $(8+3x)^{\frac13}=2\left(1+\dfrac{3x}{8}\right)^{\frac13}$ M1
+$=2\left(1+\dfrac13\cdot\dfrac{3x}8+\dfrac{\frac13\left(-\frac23\right)}{2}\left(\dfrac{3x}8\right)^{2}+\ldots\right)$ M1
+$=2+\dfrac x4-\dfrac{x^{2}}{32}+\ldots$ A1A1
+Valid for $\left\lvert\dfrac{3x}8\right\rvert<1$, i.e. $\lvert x\rvert<\dfrac83$ A1
+
+@sa 5
+(AHL) [No calculator] Show that the coefficient of $x^{n}$, $n\geq1$, in the expansion of $\dfrac{1+x}{(1-2x)^{2}}$ is $2^{n-1}(3n+2)$.
+= $(1-2x)^{-2}=\displaystyle\sum_{k=0}^{\infty}(k+1)(2x)^{k}$ M1A1 (from $(1-u)^{-2}=1+2u+3u^{2}+\ldots$)
+Coefficient of $x^{n}$ in $(1+x)(1-2x)^{-2}$: $(n+1)2^{n}+n2^{n-1}$ M1A1
+$=2^{n-1}\left(2n+2+n\right)=2^{n-1}(3n+2)$ A1 AG
+
+@sa 4
+(AHL) [No calculator] Solve the system of equations
+$$x+2y-z=3,\qquad2x-y+3z=6,\qquad3x+y+z=7.$$
+= Eliminate one variable, e.g. $2\times$(1) $-$ (2): $5y-5z=0$, so $y=z$ M1A1
+Substituting in (1): $x+y=3$; in (3): $3x+2y=7$ M1
+$x=1$, $y=2$, $z=2$ A1
+
+@sa 5
+(AHL) [Calculator] A theatre sells adult, child and senior tickets, at prices of $a$, $c$ and $s$ euros, the same on each day. The numbers sold and the takings were:
+|Day|Adult|Child|Senior|Takings (euros)|
+|---|---|---|---|---|
+|Friday|40|25|10|765|
+|Saturday|35|40|12|825.50|
+|Sunday|50|20|18|927|
+(a) Write down a system of three equations in $a$, $c$ and $s$. [2]
+(b) Find the price of each type of ticket. [3]
+= (a) $40a+25c+10s=765$, $35a+40c+12s=825.5$, $50a+20c+18s=927$ A2 (A1 for two correct equations)
+(b) Attempt to solve using technology M1
+$a=12.50$, $c=7.00$, $s=9.00$ euros A2 (A1 for two correct)
+
+@sa 6
+(AHL) [No calculator] Consider the system $kx+y+z=1$, $x+ky+z=1$, $x+y+kz=1$.
+(a) Show that the determinant of the coefficient matrix is $(k-1)^{2}(k+2)$. [2]
+(b) Determine the number of solutions when $k=1$ and when $k=-2$, giving reasons. [4]
+= (a) $k(k^{2}-1)-(k-1)+(1-k)=k^{3}-3k+2$ M1
+$=(k-1)^{2}(k+2)$ A1 AG (e.g. since $k=1$ is a root of $k^{3}-3k+2$)
+(b) $k=1$: all three equations are $x+y+z=1$ R1, so there are infinitely many solutions A1
+$k=-2$: adding the three equations gives $0=3$ R1, which is impossible, so there are no solutions A1
+
+@sa 4
+(AHL) [No calculator] Express $\dfrac{7x-4}{2x^{2}-x-1}$ in partial fractions.
+= $2x^{2}-x-1=(2x+1)(x-1)$ A1
+$7x-4\equiv A(x-1)+B(2x+1)$ M1
+$x=1$: $3=3B$, $B=1$ A1; $x=-\tfrac12$: $-\tfrac{15}{2}=-\tfrac32A$, $A=5$ A1
+$\dfrac{5}{2x+1}+\dfrac{1}{x-1}$
+
+@sa 6
+(AHL) [No calculator] Let $f(x)=\dfrac{1}{(1+x)(1-3x)}$.
+(a) Express $f(x)$ in partial fractions. [2]
+(b) Hence find the coefficient of $x^{3}$ in the expansion of $f(x)$ in ascending powers of $x$. [3]
+(c) State the values of $x$ for which the expansion is valid. [1]
+= (a) $f(x)=\dfrac{1/4}{1+x}+\dfrac{3/4}{1-3x}$ M1A1
+(b) Coefficient of $x^{n}$: $\dfrac14(-1)^{n}+\dfrac34(3)^{n}$ M1A1
+$n=3$: $-\dfrac14+\dfrac{81}{4}=20$ A1
+(c) $\lvert x\rvert<\dfrac13$ A1
+
+@sa 3
+(AHL) [No calculator] Show that the system $x+y-z=1$, $2x-y+z=4$, $4x+y-z=5$ has no solution.
+= $2\times$(first equation) $+$ (second) gives $4x+y-z=6$ M1A1
+This contradicts the third equation $4x+y-z=5$, so the system is inconsistent and has no solution R1
+
+@sa 5
+(AHL) [No calculator] The expansion of $(1+ax)^{n}$ in ascending powers of $x$ begins $1-6x+27x^{2}$, where $n$ is a negative integer.
+(a) Find $n$ and $a$. [4]
+(b) State the values of $x$ for which the expansion is valid. [1]
+= (a) $na=-6$ and $\dfrac{n(n-1)}{2}a^{2}=27$ M1A1
+$\dfrac{n-1}{2n}(na)^{2}=27\Rightarrow18(n-1)=27n\Rightarrow n=-2$ A1; $a=3$ A1
+(b) $\lvert3x\rvert<1$, i.e. $\lvert x\rvert<\dfrac13$ A1
+
+@sa 5
+(AHL) [No calculator] Consider the system $2x+ky=4$, $(k-1)x+3y=6$.
+(a) Find the values of $k$ for which the system does not have a unique solution. [3]
+(b) Show that for each of these values the system has no solution. [2]
+= (a) $\det\begin{pmatrix}2&k\\k-1&3\end{pmatrix}=6-k(k-1)=0$ M1
+$k^{2}-k-6=0\Rightarrow(k-3)(k+2)=0$ A1; $k=3$ or $k=-2$ A1
+(b) $k=3$: $2x+3y=4$ and $2x+3y=6$, which contradict each other R1
+$k=-2$: $x-y=2$ and $-3x+3y=6$, i.e. $x-y=-2$, which also contradict each other R1 (the lines are parallel and distinct)
+
+@st 8 A telescoping sum
+(AHL) [No calculator]
+(a) Express $\dfrac{1}{4r^{2}-1}$ in partial fractions. [2]
+(b) Hence show that $\displaystyle\sum_{r=1}^{n}\dfrac{1}{4r^{2}-1}=\dfrac{n}{2n+1}$. [3]
+(c) Find the value of $\displaystyle\sum_{r=1}^{\infty}\dfrac{1}{4r^{2}-1}$. [1]
+(d) Find the least value of $n$ for which $\displaystyle\sum_{r=1}^{n}\dfrac{1}{4r^{2}-1}>0.499$. [2]
+= (a) $\dfrac{1}{(2r-1)(2r+1)}=\dfrac{1/2}{2r-1}-\dfrac{1/2}{2r+1}$ M1A1
+(b) Sum $=\dfrac12\left(\left(1-\dfrac13\right)+\left(\dfrac13-\dfrac15\right)+\ldots+\left(\dfrac1{2n-1}-\dfrac1{2n+1}\right)\right)$ M1
+Intermediate terms cancel, leaving $\dfrac12\left(1-\dfrac1{2n+1}\right)$ A1
+$=\dfrac12\times\dfrac{2n}{2n+1}=\dfrac n{2n+1}$ A1 AG
+(c) $\dfrac n{2n+1}=\dfrac{1}{2+1/n}\to\dfrac12$ A1
+(d) $1000n>499(2n+1)\Rightarrow2n>499$ M1, $n=250$ A1
+
+@st 11 A system with two parameters
+(AHL) Consider the system of equations
+$$x+2y+z=3,\qquad2x+y-z=0,\qquad x-y+az=b,$$
+where $a,b\in\mathbb{R}$.
+(a) [No calculator] Find the value of $a$ for which the system does not have a unique solution. [3]
+(b) Solve the system when $a=1$ and $b=6$. [2]
+(c) [No calculator] For the value of $a$ found in (a), find the value of $b$ for which the system has infinitely many solutions. [2]
+(d) For these values of $a$ and $b$, find the general solution, in terms of a parameter $\lambda$. [2]
+(e) For the value of $a$ found in (a) and any other value of $b$, describe the geometric arrangement of the three planes, with a reason. [2]
+= (a) $\det=1(a-1)-2(2a+1)+1(-2-1)=-3a-6$ M1A1
+$=0$ when $a=-2$ A1
+(b) $x=2$, $y=-1$, $z=3$ A2 (A1 for two correct values)
+(c) (2) $-$ (1) gives $x-y-2z=-3$ M1, so $b=-3$ A1
+(d) Let $z=\lambda$: $x+2y=3-\lambda$ and $2x+y=\lambda$ M1
+$x=\lambda-1$, $y=2-\lambda$, $z=\lambda$ A1 (accept any equivalent parametrization)
+(e) The system has no solution, so the planes have no common point R1. No two normal vectors $(1,2,1)$, $(2,1,-1)$, $(1,-1,-2)$ are parallel, so no two planes are parallel and each pair meets in a line: the planes form a triangular prism A1
+
+@st 9 Approximating a square root
+(AHL) [No calculator]
+(a) Find the expansions of $(1+x)^{\frac12}$ and $(1-x)^{-\frac12}$ in ascending powers of $x$, up to and including the term in $x^{2}$. [3]
+(b) Hence show that $\sqrt{\dfrac{1+x}{1-x}}\approx1+x+\dfrac{x^{2}}{2}$. [2]
+(c) State the values of $x$ for which the expansion of $\sqrt{\dfrac{1+x}{1-x}}$ is valid. [1]
+(d) By substituting $x=\dfrac17$, show that $\sqrt3\approx\dfrac{196}{113}$. [3]
+= (a) $(1+x)^{\frac12}=1+\dfrac x2-\dfrac{x^{2}}8$ A1; $(1-x)^{-\frac12}=1+\dfrac x2+\dfrac{3x^{2}}{8}$ M1A1
+(b) Product: $1+\dfrac x2+\dfrac x2+\left(\dfrac38+\dfrac14-\dfrac18\right)x^{2}$ M1 $=1+x+\dfrac{x^{2}}2$ A1 AG
+(c) $\lvert x\rvert<1$ A1
+(d) $\sqrt{\dfrac{8/7}{6/7}}=\sqrt{\dfrac43}=\dfrac2{\sqrt3}$ A1
+$\approx1+\dfrac17+\dfrac1{98}=\dfrac{113}{98}$ A1
+$\sqrt3\approx2\times\dfrac{98}{113}=\dfrac{196}{113}$ A1 AG
+
+@st 9 Coefficients from partial fractions
+(AHL) [No calculator] Let $f(x)=\dfrac{4-3x}{(1-2x)(2+x)}$.
+(a) Express $f(x)$ in the form $\dfrac{A}{1-2x}+\dfrac{B}{2+x}$. [3]
+(b) Show that the coefficient of $x^{n}$ in the expansion of $f(x)$ is $2^{n}+\left(-\dfrac12\right)^{n}$. [3]
+(c) Find the first three terms of the expansion. [1]
+(d) State the interval of validity of the expansion, with a reason. [2]
+= (a) $4-3x\equiv A(2+x)+B(1-2x)$ M1
+$x=\tfrac12$: $\tfrac52=\tfrac52A$, $A=1$ A1; $x=-2$: $10=5B$, $B=2$ A1
+(b) $\dfrac{1}{1-2x}=\displaystyle\sum(2x)^{n}$ A1
+$\dfrac{2}{2+x}=\left(1+\dfrac x2\right)^{-1}=\displaystyle\sum\left(-\dfrac x2\right)^{n}$ M1A1, giving the result AG
+(c) $2+\dfrac32x+\dfrac{17}{4}x^{2}$ A1
+(d) Need $\lvert2x\rvert<1$ and $\left\lvert\dfrac x2\right\rvert<1$ R1; both hold when $\lvert x\rvert<\dfrac12$ A1
+
+@st 8 Quadratics through three points
+(AHL) [No calculator] A curve $y=ax^{2}+bx+c$ passes through $(1,4)$ and $(2,9)$.
+(a) Given that it also passes through $(-1,6)$, write down three equations in $a$, $b$ and $c$, and solve them. [4]
+(b) Instead, the third point is $(3,K)$. Find $a$ in terms of $K$. [2]
+(c) Find the value of $K$ for which no quadratic curve passes through all three points, and explain this geometrically. [2]
+= (a) $a+b+c=4$, $4a+2b+c=9$, $a-b+c=6$ A1
+Subtracting: $3a+b=5$ and $2b=-2$ M1
+$b=-1$, $a=2$, $c=3$ A2 (A1 for two correct)
+(b) $9a+3b+c=K$; subtracting $4a+2b+c=9$: $5a+b=K-9$ M1
+With $3a+b=5$: $2a=K-14$, $a=\dfrac K2-7$ A1
+(c) $a=0$ when $K=14$ A1; the points $(1,4)$, $(2,9)$, $(3,14)$ are collinear (gradient $5$), so only the straight line $y=5x-1$ passes through them R1
+
+@st 16 Investigation: central binomial coefficients
+(AHL) [No calculator] Let $(1-x)^{-\frac12}=\displaystyle\sum_{n=0}^{\infty}c_nx^{n}$ for $\lvert x\rvert<1$.
+(a) Show that $c_0=1$, $c_1=\dfrac12$, $c_2=\dfrac38$ and find $c_3$. [3]
+(b) Show that $c_n=\dfrac{1\times3\times5\times\ldots\times(2n-1)}{2^{n}\,n!}$ for $n\geq1$. [3]
+(c) By multiplying the numerator and denominator by $2\times4\times\ldots\times(2n)=2^{n}n!$, show that $c_n=\dfrac{1}{4^{n}}\dbinom{2n}{n}$. [3]
+(d) Check the formula in (c) for $n=3$. [1]
+(e) By considering $(1-x)^{-\frac12}\times(1-x)^{-\frac12}$, show that $\displaystyle\sum_{k=0}^{n}\dbinom{2k}{k}\dbinom{2n-2k}{n-k}=4^{n}$. [4]
+(f) Verify the identity in (e) for $n=2$. [2]
+= (a) $c_1=-\tfrac12\times(-1)=\tfrac12$, $c_2=\dfrac{\left(-\frac12\right)\left(-\frac32\right)}{2}=\dfrac38$ A1A1 (with $c_0=1$)
+$c_3=\dfrac{\left(-\frac12\right)\left(-\frac32\right)\left(-\frac52\right)}{6}\times(-1)^{3}=\dfrac{5}{16}$ A1
+(b) $c_n=\dfrac{\left(-\frac12\right)\left(-\frac32\right)\cdots\left(-\frac{2n-1}{2}\right)}{n!}(-1)^{n}$ M1
+The $n$ minus signs cancel with $(-1)^{n}$ A1, and each factor has denominator $2$, giving $\dfrac{1\times3\times\ldots\times(2n-1)}{2^{n}n!}$ A1 AG
+(c) $1\times3\times\ldots\times(2n-1)\times2\times4\times\ldots\times(2n)=(2n)!$ M1
+$c_n=\dfrac{(2n)!}{2^{n}n!\times2^{n}n!}$ A1 $=\dfrac{1}{4^{n}}\times\dfrac{(2n)!}{n!\,n!}=\dfrac1{4^{n}}\dbinom{2n}n$ A1 AG
+(d) $\dfrac{1}{64}\dbinom63=\dfrac{20}{64}=\dfrac5{16}$ A1
+(e) $(1-x)^{-\frac12}(1-x)^{-\frac12}=(1-x)^{-1}=\displaystyle\sum x^{n}$, so the coefficient of $x^{n}$ is $1$ M1A1
+On the left the coefficient of $x^{n}$ is $\displaystyle\sum_{k=0}^{n}c_kc_{n-k}=\sum_{k=0}^{n}\dfrac{1}{4^{n}}\dbinom{2k}k\dbinom{2n-2k}{n-k}$ M1
+Equating and multiplying by $4^{n}$ gives the result A1 AG
+(f) $n=2$: $1\times6+2\times2+6\times1=16=4^{2}$ A1A1
+
+@st 8 Cube roots by binomial expansion
+(AHL)
+(a) Find the expansion of $(1+x)^{\frac13}$ up to and including the term in $x^{3}$. [2]
+(b) [Calculator] Write $1001^{\frac13}=10(1+0.001)^{\frac13}$ and use (a) to find $1001^{\frac13}$ correct to 8 significant figures. [2]
+(c) Explain why writing $9^{\frac13}=2\left(1+\dfrac18\right)^{\frac13}$ is a better approach than writing $9^{\frac13}=(1+8)^{\frac13}$. [2]
+(d) [Calculator] Use (a) to find an approximation for $9^{\frac13}$, and find its percentage error. [2]
+= (a) $1+\dfrac x3-\dfrac{x^{2}}9+\dfrac{5x^{3}}{81}$ A2 (A1 for three correct terms)
+(b) $10\left(1+0.000333\ldots-0.000000111\ldots\right)$ M1 $=10.003332$ A1 (accept $10.003332$ to 8 s.f.)
+(c) $(1+8)^{\frac13}$ needs $x=8$, outside the interval of validity $\lvert x\rvert<1$, so the series diverges R1; with $x=\tfrac18$ the series converges quickly because the powers of $\tfrac18$ shrink fast R1
+(d) $2\left(1+\dfrac1{24}-\dfrac1{576}+\dfrac5{41472}\right)=2.080102$ A1
+Percentage error $=\dfrac{2.080102-2.080084}{2.080084}\times100\%=0.000885\%$ A1 (accept $0.0009\%$)
+
+@st 10 Mixing three foods
+(AHL) [No calculator] A nutritionist mixes $x$, $y$ and $z$ portions of three foods so that
+$$x+y+z=6,\qquad2x+y+3z=13,\qquad3x+2y+4z=19.$$
+(a) Show that the system does not have a unique solution. [2]
+(b) Find the general solution, using $z=\lambda$. [3]
+(c) In the context, $x$, $y$ and $z$ must be non-negative integers. Find all possible mixtures. [3]
+(d) Portions of the three foods cost $2$, $3$ and $4$ euros respectively. Find the mixture with the lowest cost. [2]
+= (a) The third equation is the sum of the first two (and $6+13=19$) M1, so the system reduces to two equations in three unknowns and has infinitely many solutions R1
+(Accept: the determinant of the coefficient matrix is $0$ and the system is consistent.)
+(b) (2) $-$ (1): $x+2z=7$, so $x=7-2\lambda$ M1A1; $y=6-x-z=\lambda-1$ A1
+(c) $y\geq0\Rightarrow\lambda\geq1$; $x\geq0\Rightarrow\lambda\leq3.5$ M1
+$\lambda\in\{1,2,3\}$: $(5,0,1)$, $(3,1,2)$, $(1,2,3)$ A2 (A1 for two correct)
+(d) Cost $=2(7-2\lambda)+3(\lambda-1)+4\lambda=11+3\lambda$ M1, least when $\lambda=1$: $(5,0,1)$ at $14$ euros A1

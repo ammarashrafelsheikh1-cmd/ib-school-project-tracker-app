@@ -1,0 +1,338 @@
+title: 1.2 Types of business entities
+subject: IB Business Management SL · Original question bank
+note: Original questions for Unit 1.2 of the current IB Business Management guide (first assessment 2024), SL content only, with the business plan from the toolkit. All businesses, people and places are invented, and amounts are in dollars unless stated. 10-mark parts include indicative content and a level guide.
+intro: **Private sector**: businesses owned and run by private individuals, usually to make a profit. **Public sector**: organizations owned and controlled by the government, usually to provide a service.
+intro: **Unlimited liability** (sole traders, most partnerships): the owners are personally responsible for all the debts of the business. **Limited liability** (companies): shareholders can lose only the money they invested.
+intro: A company is **incorporated**: it is a separate legal entity from its owners. Shares in a **privately held company** cannot be sold to the general public; a **publicly held company** can sell shares to the public on a stock exchange.
+intro: For-profit social enterprises (private sector companies, public sector companies and cooperatives) earn revenue by trading but put social and environmental aims first and reinvest most of their surplus.
+intro: Non-governmental organizations (NGOs) are non-profit social enterprises independent of government, financed mainly by donations, grants and fundraising.
+intro: A **business plan** sets out the aims, products, market, marketing plan, operations, staffing and financial forecasts of a venture; lenders and investors use it to judge risk.
+
+@mc
+Rafael runs a garden-design business as a sole trader. The business closes with debts of \$48 000 but its assets can be sold for only \$15 000. What happens to the remaining \$33 000 of debt?
+A. Rafael may have to pay it from his personal assets, such as his savings.
+B. The creditors must write it off because the business has ceased trading.
+C. The debt is shared equally between Rafael and the business's creditors.
+D. The government pays it from a fund that protects small business owners.
+= A | A sole trader has unlimited liability: the owner and the business are legally the same, so creditors can claim the owner's personal assets until the debts are paid. Creditors are not required to write off debts just because trading stops, there is no rule that losses are shared with creditors, and governments do not pay off sole traders' debts.
+
+@mc
+The government of Ostmark owns 100% of Ostmark Rail, which sells tickets and aims to cover its costs. In which sector of the economy does Ostmark Rail operate?
+A. Public sector, because it is owned by the government
+B. Private sector, because it sells a service to customers
+C. Private sector, because it aims to cover its costs
+D. Public sector, because it provides a tertiary service
+= A | Whether an organization is in the public or the private sector depends on who owns and controls it, not on whether it charges customers or tries to cover its costs. Ostmark Rail is government owned, so it is in the public sector. "Tertiary" describes the type of activity, which is a different classification from public and private sectors.
+
+@mc
+Ana, Bo and Carla form a partnership. They invest \$50 000, \$30 000 and \$20 000 respectively and agree to share profits in proportion to the capital invested. Profit for the year is \$84 000. What is Bo's share?
+A. \$16 800
+B. \$25 200
+C. \$28 000
+D. \$42 000
+= B | Bo invested \$30 000 of the \$100 000 total, i.e. 30%, so his share is 0.30 × \$84 000 = \$25 200. An equal three-way split would give \$28 000, \$42 000 is Ana's 50% share and \$16 800 is Carla's 20% share.
+
+@mc
+Which feature applies to a privately held company but **not** to a sole trader?
+A. The owners are personally liable for all business debts.
+B. Shares can be sold to the general public on a stock exchange.
+C. It is a separate legal entity that can sue and be sued.
+D. One person can make every decision without consultation.
+= C | Once incorporated, a privately held company has its own legal identity, separate from its shareholders, so it can own assets, sign contracts, sue and be sued. Shareholders have limited, not unlimited, liability. Selling shares to the public on a stock exchange is a feature of publicly held companies. Quick decisions by one person describe a sole trader.
+
+@mc
+Which is the most likely disadvantage for the founders when their privately held company becomes a publicly held company?
+A. They lose the protection of limited liability for the company's debts.
+B. The company can no longer borrow money from banks or other lenders.
+C. They must share all profits equally with every new shareholder.
+D. The company could be taken over by anyone who buys enough shares.
+= D | Once shares are traded publicly, any investor can buy them, so the founders may lose control and the company becomes open to a hostile takeover. Shareholders in both types of company have limited liability, publicly held companies can still borrow, and dividends are paid per share, not shared equally between shareholders.
+
+@mc
+Before its stock-market flotation, the founders of Corrigan Labs owned 7.2 million of its 8 million shares. The company then issued 4 million new shares to the public. What percentage of the shares do the founders now own?
+A. 33.3%
+B. 40.0%
+C. 60.0%
+D. 90.0%
+= C | After the issue there are 8 + 4 = 12 million shares, and the founders still own 7.2 million: 7.2 ÷ 12 × 100 = 60.0%. The founders' original 90% ignores the new shares, 33.3% is the share held by the new public investors only, and 40.0% is the share held by everyone except the founders.
+
+@mc
+Elsa bought 2 000 shares at \$3 each in Vantor Ltd, a privately held company with 200 000 shares. Vantor goes into liquidation owing creditors \$500 000 more than its assets are worth. What is the most Elsa can lose?
+A. \$2 000
+B. \$5 000
+C. \$6 000
+D. \$500 000
+= C | Shareholders have limited liability: Elsa can lose only the \$6 000 (2 000 × \$3) she invested. \$5 000 is her 1% share of the unpaid debts, which she does not have to pay; \$500 000 assumes unlimited liability; \$2 000 confuses the number of shares with their value.
+
+@mc
+What is the main purpose of a deed of partnership?
+A. To set out the partners' agreed rules, such as profit shares and how disputes are settled
+B. To give the partners limited liability once it has been signed and registered
+C. To allow the partnership to sell shares in the business to the general public
+D. To prove to the tax authorities that the partnership is a separate legal entity
+= A | A deed of partnership is a legal agreement between the partners covering capital contributions, profit and loss shares, roles, voting, admitting new partners and dissolving the partnership. It does not by itself give limited liability or create a separate legal entity, and partnerships cannot sell shares to the public.
+
+@mc
+Which organization is the best example of a cooperative?
+A. A hotel chain owned by thousands of shareholders who each vote according to the number of shares they hold
+B. A railway owned by the government that is run by managers appointed by the transport minister
+C. A charity that relies on donations to provide shelters for homeless people in a large city
+D. A grain store owned by 300 farmers, each with one vote, which shares its surplus among members by use
+= D | A cooperative is owned and controlled by its members on a one-member, one-vote basis, and its surplus is shared according to how much each member uses it. Voting by number of shares describes a company, a donation-funded charity is an NGO, and a government-owned railway is a public sector organization.
+
+@mc
+Which statement best describes a non-governmental organization (NGO)?
+A. A business owned by its workers that shares profits equally among them
+B. A non-profit organization independent of government that pursues social aims
+C. A government agency that provides free public services such as schools
+D. A for-profit company that donates a fixed share of its profits to charity
+= B | An NGO is a non-profit social enterprise that operates independently of government to pursue social, environmental or humanitarian aims, financed mainly by donations, grants and fundraising. A government agency is in the public sector, a worker-owned business is a cooperative, and a company that donates part of its profit is still a for-profit business.
+
+@mc
+Tomasz wants to open a small bicycle café. Which reason best explains why he might choose to operate as a sole trader rather than set up a privately held company?
+A. He wants to protect his house if the café runs up large debts.
+B. He wants to keep the setting-up process simple, quick and cheap.
+C. He wants the business to continue if he becomes seriously ill.
+D. He wants to raise finance by selling shares to many investors.
+= B | Becoming a sole trader requires few legal formalities, so it is quick and cheap to set up, and the owner keeps all profits and full control. Protecting personal assets (limited liability), continuity and selling shares to investors are all advantages of a company, not of a sole trader.
+
+@mc
+Halden Post is a public sector company that delivers letters to every address in the country at the same price, including remote islands where delivery makes a loss. Why is it best described as a social enterprise?
+A. Its revenue comes mainly from donations and government grants.
+B. It is owned by its employees, who share any surplus between them.
+C. It cannot sell shares, so it is not allowed to make any surplus.
+D. It trades to earn revenue but puts a social aim before profit.
+= D | A for-profit social enterprise earns revenue by selling goods or services but its main purpose is social, here a universal postal service, with surpluses reinvested. Reliance on donations and grants describes an NGO, ownership by members describes a cooperative, and social enterprises can make a surplus.
+
+@sa 2
+Define the term *limited liability*.
+= Award [1] for the idea that the owners' (shareholders') responsibility for the debts of the business is restricted [1] to the amount they have invested, so their personal assets cannot be taken to pay business debts [1].
+
+@sa 2
+Define the term *sole trader*.
+= Award [1] for a business owned by one person [1] and [1] for a further feature, e.g. the owner has unlimited liability, keeps all the profit or makes all the decisions; the business is not a separate legal entity. Note that a sole trader may employ staff.
+
+@sa 2
+Outline the difference between the *private sector* and the *public sector*.
+= Award [1] for the private sector: organizations owned and controlled by private individuals or groups, usually aiming to make a profit. Award [1] for the public sector: organizations owned and controlled by the government (central or local), usually aiming to provide a service to the public.
+
+@sa 4
+Explain **two** advantages for a sole trader of taking on a partner.
+= Award [1] for each advantage identified and [1] for its explanation, ×2, e.g.
+- More capital: the partner's investment can fund expansion without borrowing and paying interest.
+- Shared skills and expertise: a partner can bring knowledge the owner lacks, improving decisions.
+- Shared workload and responsibility, allowing cover for holidays or illness.
+- Losses and debts are shared, so the risk for each person is lower (although liability is usually still unlimited).
+Do not accept limited liability as an advantage of an ordinary partnership.
+
+@sa 4
+Explain **two** disadvantages for the owners of a privately held company of converting it into a publicly held company.
+= Award [1] for each disadvantage identified and [1] for its explanation, ×2, e.g.
+- Loss of control: new shareholders can vote, and the original owners may no longer hold a majority.
+- Risk of takeover: anyone can buy shares on the stock exchange, so a rival could gain control.
+- Cost: the flotation is expensive (legal fees, underwriters, marketing the share issue).
+- Disclosure: detailed accounts must be published, so rivals can see financial information.
+- Short-termism: pressure from shareholders for rising dividends and share prices may discourage long-term investment.
+
+@sa 2
+Outline **two** features of a cooperative.
+= Award [1] for each feature, e.g. owned and controlled by its members (workers, customers or producers); each member has one vote whatever their investment; profits or surpluses are shared among members, often in proportion to their use of the cooperative; aims to serve members' interests and social goals rather than to maximize profit; members usually have limited liability.
+
+@sa 4
+Explain **two** reasons why an NGO may find it difficult to finance its activities.
+= Award [1] for each reason identified and [1] for its explanation, ×2, e.g.
+- Reliance on donations, which fall during recessions when people and businesses have less money to give.
+- Competition from many other charities and NGOs for the same donors and grants.
+- Grants from governments or foundations are often short-term or tied to particular projects, making long-term planning hard.
+- An NGO cannot sell shares, and banks may be reluctant to lend because it has no profit to repay loans.
+- Reputational damage (e.g. a scandal at one NGO) can reduce trust and donations across the sector.
+
+@sa 2
+Outline the purpose of a business plan for a new business.
+= Award [1] for the idea that it is a written document setting out the aims of the business and how they will be achieved (products, market, marketing, operations, finance). Award [1] for a purpose, e.g. to persuade banks or investors to provide finance; to help the owner think through risks and plan; to give targets to monitor performance against.
+
+@sa 4
+A bank is considering a loan application from a new business. Explain **two** sections of the business plan that the bank would be most interested in.
+= Award [1] for each section identified and [1] for explaining why it matters to the bank, ×2, e.g.
+- Financial forecasts (cash-flow forecast, projected profit and loss): show whether the business can afford the interest and repayments.
+- Market research and sales forecast: show that demand is real, so the revenue forecast is believable.
+- Details of the owners and management team: their experience and skills affect the chance of success.
+- Finance required and use of funds, including the owners' own investment and any collateral offered, which show commitment and reduce the bank's risk.
+
+@sa 3
+Imani and Jonas are partners in a translation agency. Their deed of partnership says that Imani first receives a salary of \$18 000 for managing the office, and the remaining profit is shared in the ratio 3 : 2 (Imani : Jonas). This year the profit is \$78 000. Calculate the total amount each partner receives.
+= Profit left after the salary: \$78 000 − \$18 000 = \$60 000 [1].
+Imani: \$18 000 + 3/5 × \$60 000 = \$18 000 + \$36 000 = \$54 000 [1].
+Jonas: 2/5 × \$60 000 = \$24 000 [1].
+Award [1] for each partner's correct total if the working is not shown. ECF for the second partner from a wrong remaining profit.
+
+@sa 4
+Explain **two** consequences for its owners of a business being a separate legal entity.
+= Award [1] for each consequence identified and [1] for its explanation, ×2, e.g.
+- Limited liability: the company, not the shareholders, owes its debts, so owners' personal assets are protected.
+- Continuity: the company continues to exist if a shareholder dies or sells shares, so it can make long-term contracts and plans.
+- The company itself owns assets and signs contracts, so owners can transfer ownership simply by selling shares.
+- Legal formalities and costs: the company must be registered, file annual accounts and follow company law.
+
+@sa 3
+Ardley Foods is a publicly held company with 50 million shares. The founding Ardley family owns 13 million of them.
+(a) Calculate the percentage of the shares held by the family. [1]
+(b) Explain whether the family can be sure of controlling the company. [2]
+= (a) 13 ÷ 50 × 100 = 26% [1].
+(b) Award [1] for recognising that 26% is less than a majority (over 50%) of the votes, so the family can be outvoted at a general meeting. Award [1] for further explanation, e.g. the family may still have strong influence if the remaining shares are spread among many small shareholders who rarely vote, or if family members are on the board; a rival could buy shares to challenge them.
+
+@sa 4
+Distinguish between a *for-profit social enterprise* and a *non-governmental organization* (NGO).
+= Award up to [2] for each concept explained:
+- For-profit social enterprise: earns most of its income by trading (selling goods or services) [1] and reinvests surpluses to pursue its social or environmental aims; it may be a private sector company, a public sector company or a cooperative [1].
+- NGO: a non-profit organization independent of government [1], financed mainly by donations, grants and fundraising rather than by trading [1].
+For [4] the difference in how each is financed (trading revenue versus donations) or in ownership must be clear.
+
+@sa 4
+Explain **two** advantages for a small family business of becoming a privately held company rather than staying as a partnership.
+= Award [1] for each advantage identified and [1] for its explanation in context, ×2, e.g.
+- Limited liability, so family members' homes and savings are protected if the business fails, which makes risk-taking easier.
+- Continuity: the business continues if a family member dies or leaves, which suits long-term plans and passing it on to the next generation.
+- Easier to raise finance: shares can be sold to friends, relatives or private investors, and banks may see a company as more established.
+- Control is kept: shares can only be sold with the agreement of the other shareholders, so outsiders cannot buy in.
+
+@st 16 Moreno & Vale Architects
+Lucia Moreno and Daniel Vale have run Moreno & Vale Architects as a partnership in the city of Ravelle for nine years. The practice designs homes, schools and small offices and employs six staff. Last year a client claimed that a design fault had caused water damage to a new school building and sued the partnership for \$900 000. The claim was settled for \$140 000, which the partners paid partly from their own savings because the practice's insurance covered only \$100 000.
+The practice has now been invited to bid for a contract to design a \$30 million hospital wing. Winning it would require three more architects, new design software costing \$85 000 and larger offices. Daniel wants to convert the partnership into a privately held company, Moreno & Vale Ltd. Lucia is worried about the cost and the extra paperwork, and says: "Clients choose us because of our names and our personal service; becoming a company will not change that."
+(a) Define the term *partnership*. [2]
+(b) Explain **two** disadvantages of unlimited liability for Lucia and Daniel. [4]
+(c) Recommend whether Moreno & Vale Architects should become a privately held company. [10]
+= (a) A business owned by two or more people (usually 2–20) [1] who share the capital, decisions, profits and, usually, unlimited liability, often under a deed of partnership [1].
+(b) Award [1] for each disadvantage identified and [1] for its explanation in context, ×2, e.g.
+- Personal assets at risk: the partners had to use their savings for the \$40 000 not covered by insurance; a larger claim on a hospital project could cost them their homes.
+- Joint liability: each partner is liable for debts or claims caused by the other's decisions, so a mistake by one can ruin both.
+- Unlimited liability discourages risk-taking, so the partners may not bid for large, profitable contracts such as the hospital wing.
+(c) Indicative content.
+For converting:
+- Limited liability would protect personal assets if a large claim exceeded insurance, which matters more on a \$30 million hospital project than on small homes.
+- Continuity, and a company may look more credible to large public-sector clients.
+- Selling shares (e.g. to the new senior architects) could fund the \$85 000 software and larger offices, and could help to keep key staff.
+Against converting:
+- Registration costs, annual accounts that must be filed and can be seen by rivals, and more paperwork.
+- Professional negligence claims can still be brought, so good insurance remains essential; banks often ask directors of small companies for personal guarantees, which reduces the benefit of limited liability.
+- Clients value the partners' personal service; the change in legal form does not by itself win the hospital contract.
+Conclusion: a justified recommendation, e.g. convert if the practice bids for the hospital wing, because the scale of risk has changed, while also increasing insurance cover; or stay as a partnership and buy more insurance if the practice keeps to small projects.
+Level guide: 1–2 generic points about legal forms with no use of the case; 3–4 one-sided or descriptive, little use of the case; 5–6 advantages and disadvantages with some use of the case, weak recommendation; 7–8 balanced analysis using the case (claim, insurance gap, hospital contract) with a partly justified recommendation; 9–10 balanced, well-applied analysis with a clear, justified recommendation, possibly with conditions.
+
+@st 18 Kestrel Outdoor Ltd
+Kestrel Outdoor Ltd makes waterproof clothing and camping equipment in the mountain town of Brenmoor. It is a privately held company: the founding Harwick family owns all 10 million shares. Sales have grown quickly in the last five years, and the directors want to open a second factory and expand into three new countries at a total cost of about \$30 million.
+The family has two options. Option 1 is to become a publicly held company by issuing 6 million new shares to the public at \$4.50 each. Option 2 is a 12-year bank loan at an interest rate of 7.5% a year.
+| | 2023 | 2024 | 2025 |
+|---|---|---|---|
+| Revenue (\$m) | 41.0 | 48.5 | 57.2 |
+| Profit for the year (\$m) | 3.1 | 3.9 | 4.6 |
+| Existing loans (\$m) | 6.0 | 9.5 | 12.0 |
+The family is proud that Kestrel pays its factory workers above the local average wage and donates 2% of profit to mountain-rescue charities. Some family members fear that new shareholders would want higher dividends instead.
+(a) Define the term *publicly held company*. [2]
+(b) Calculate the percentage of Kestrel's shares the Harwick family would own after the share issue in Option 1. [2]
+(c) Explain **two** advantages for Kestrel of raising finance through Option 1 rather than Option 2. [4]
+(d) Discuss whether Kestrel Outdoor should become a publicly held company. [10]
+= (a) An incorporated business (with limited liability) [1] whose shares can be sold to the general public and traded on a stock exchange [1].
+(b) Total shares after the issue = 10 + 6 = 16 million [1]; family share = 10 ÷ 16 × 100 = 62.5% [1].
+(c) Award [1] for each advantage identified and [1] for its explanation in context, ×2, e.g.
+- The issue raises 6 million × \$4.50 = \$27 million that never has to be repaid, whereas the loan must be repaid with interest (7.5% a year on a large sum).
+- Kestrel's existing loans have already doubled from \$6.0 million to \$12.0 million; more debt would increase financial risk, while share capital does not.
+- Dividends can be cut in a bad year, but interest must be paid whatever the profit.
+- Being listed raises the company's profile, which may help expansion into new countries.
+(d) Indicative content.
+For becoming a publicly held company:
+- Raises about \$27 million of permanent capital for the factory and new markets without increasing debt; with 62.5% the family keeps majority control.
+- Rising revenue and profit (profit up from \$3.1 million to \$4.6 million) should make the shares attractive.
+- Easier to raise more finance in future; shares can be used to reward staff.
+Against:
+- Flotation is costly and requires published accounts; the \$27 million raised is short of the \$30 million target, so some borrowing may still be needed.
+- New shareholders may push for higher dividends and short-term profit, which could threaten above-average wages and charity donations (an ethics issue); conflict between the family's values and shareholders' interests.
+- Future share issues could reduce the family below 50%, risking loss of control or a takeover.
+- The loan keeps full ownership; interest of about 7.5% may be affordable given rising profits, although it adds to existing debt.
+Conclusion: a justified judgement, e.g. float, because the scale of expansion and the existing debt make equity finance more suitable, and 62.5% keeps control; or use a smaller loan and expand more slowly to protect the family's ethical values.
+Level guide: 1–2 generic points; 3–4 one-sided or mainly descriptive, limited use of the data; 5–6 points on both sides with some use of the case, weak conclusion; 7–8 balanced, uses the data (share percentage, debt trend, profits) and the ethical issues, partly justified conclusion; 9–10 balanced, well-integrated analysis with a clear, justified conclusion.
+
+@st 10 Valdora Dairy Cooperative
+Valdora Dairy Cooperative was formed by 85 small dairy farmers in the hill region of Valdora. Before the cooperative existed, each farmer sold milk to one large processing company, which paid low prices because the farmers were small and unorganized. The cooperative now collects milk from every member, makes cheese and yoghurt in its own plant and sells them to shops across the country. Each member has one vote at the annual meeting, whatever the amount of milk they supply, and the surplus is shared in proportion to the milk each member supplies.
+The cooperative's managers want to build a new plant to make high-protein drinks, which would cost \$4 million. Some members want to spend surplus on the project, while others, especially older farmers, prefer to receive higher payments now. Banks have offered only part of the finance needed.
+(a) Define the term *cooperative*. [2]
+(b) Explain **two** benefits to the farmers of being members of Valdora Dairy Cooperative. [4]
+(c) Explain **two** difficulties the cooperative may face in financing the new plant. [4]
+= (a) A business owned and democratically controlled by its members (here, producers) [1], who share the benefits or surplus, often with one vote per member [1].
+(b) Award [1] for each benefit identified and [1] for its explanation in context, ×2, e.g.
+- Stronger bargaining power: together the 85 farmers are no longer dependent on one large processor that paid low prices.
+- Added value: making cheese and yoghurt earns more per litre than selling raw milk, and members receive a share of the surplus.
+- Democratic control: each farmer has an equal vote, so small farmers have a say in decisions.
+- Shared costs and risks, e.g. collection and processing equipment that no single small farmer could afford.
+(c) Award [1] for each difficulty identified and [1] for its explanation in context, ×2, e.g.
+- A cooperative cannot raise large sums by selling shares to outside investors, because control stays with members.
+- Members disagree about using surplus for investment rather than higher payments, and one vote per member can slow decisions.
+- Banks have offered only part of the \$4 million, perhaps because a cooperative's surplus is shared out rather than retained.
+- Small farmers have limited personal savings to contribute.
+
+@st 16 Bright Water Trust
+Bright Water Trust (BWT) is an NGO that installs water pumps and filters in villages in the dry region of Sarundi. It employs 40 staff and is financed by donations from the public and by grants from two international foundations. Donations fell by 18% last year, and one foundation has announced that its grant will end in 2027.
+BWT's director, Amara Lindqvist, proposes setting up a separate for-profit social enterprise, ClearDrop, which would make low-cost household water filters in a small factory in Sarundi and sell them through local shops for about \$12 each. Any surplus would be used to fund BWT's free pumps for the poorest villages. ClearDrop would employ 25 local workers.
+Some trustees worry that charging for filters conflicts with BWT's mission of "safe water for everyone", that ClearDrop's managers lack retail experience and that donors may give less if they think BWT has become a business. A local trader already sells imported filters at \$9.
+(a) Define the term *non-governmental organization (NGO)*. [2]
+(b) Explain **two** differences between BWT and the proposed ClearDrop. [4]
+(c) Discuss whether BWT should set up ClearDrop. [10]
+= (a) A non-profit organization that is independent of government [1] and pursues social, humanitarian or environmental aims, financed mainly by donations and grants [1].
+(b) Award [1] for each difference identified and [1] for its explanation in context, ×2, e.g.
+- Source of finance: BWT depends on donations and grants, which are falling; ClearDrop would earn revenue by selling filters.
+- Pricing: BWT provides pumps free; ClearDrop would charge about \$12 per filter.
+- Status: BWT is a non-profit; ClearDrop is a for-profit social enterprise that makes a surplus but reinvests it in a social aim.
+- Exposure to competition: ClearDrop would compete with a trader selling filters at \$9; BWT competes only for donations.
+(c) Indicative content.
+For setting up ClearDrop:
+- A more reliable, self-generated income to replace falling donations (down 18%) and the grant that ends in 2027 (financial sustainability).
+- Creates 25 local jobs and spreads safe-water technology to households that can afford to pay.
+- Surplus is ploughed back into free pumps, so the social mission continues.
+Against:
+- Tension with the mission "safe water for everyone": the poorest households may be priced out (an ethical concern).
+- Competition from imported filters at \$9, cheaper than ClearDrop's \$12; ClearDrop may need to show better quality or local after-sales service.
+- Managers lack retail experience; the factory needs start-up finance, and losses could drain BWT's scarce funds.
+- Donors may give less if BWT seems commercial.
+Conclusion: a justified judgement, e.g. set up ClearDrop as a pilot with a separate budget, clear communication to donors and a lower price or subsidised filters for the poorest; or seek new donors and grants first if the risks are judged too high.
+Level guide: 1–2 generic points; 3–4 one-sided, limited use of the case; 5–6 both sides with some use of the case, weak conclusion; 7–8 balanced, uses case evidence and the ethical issues, partly justified conclusion; 9–10 balanced, well-applied analysis with a clear, justified conclusion.
+
+@st 10 Leni's Lunchbox
+Leni Oduya, a trained chef, plans to open Leni's Lunchbox, a food truck selling healthy hot lunches near business parks in the city of Castmoor. She will run it as a sole trader and needs a \$40 000 bank loan to buy and fit out the truck. The bank has asked for a business plan. Her forecasts for the first year are shown below.
+| Item | Forecast |
+|---|---|
+| Meals sold per trading day | 120 |
+| Trading days per year | 220 |
+| Average price per meal | \$9.00 |
+| Food and packaging cost per meal | \$3.40 |
+| Fixed costs per year (including loan interest, fuel, insurance, permits and Leni's wage) | \$95 000 |
+Leni's forecast of 120 meals a day is based on a survey of 60 office workers at one business park.
+(a) Outline **two** reasons why the bank asks Leni for a business plan. [4]
+(b) Calculate Leni's forecast profit for the first year. [2]
+(c) Explain **two** weaknesses of Leni's business plan that the bank may identify. [4]
+= (a) Award [1] for each reason and [1] for its development, ×2, e.g. to judge whether the business is likely to earn enough to pay the interest and repay the \$40 000; to check that Leni has researched her market and understands her costs; to see how much of her own money she is investing and what security she can offer.
+(b) Revenue = 120 × 220 × \$9.00 = \$237 600; food and packaging costs = 120 × 220 × \$3.40 = \$89 760 [1].
+Profit = \$237 600 − \$89 760 − \$95 000 = \$52 840 [1].
+Award [2] for the correct answer without working; ECF from a wrong revenue or cost figure.
+(c) Award [1] for each weakness identified and [1] for its explanation in context, ×2, e.g.
+- The sales forecast rests on a small survey (60 workers at one business park), so it may not represent demand across the city; saying they would buy is not the same as buying every day.
+- 120 meals on every one of 220 days is optimistic for a new business; poor weather, holidays and competition from cafés may reduce sales, and there is no allowance for a slow start.
+- No cash-flow forecast or allowance for seasonality, so the bank cannot see whether Leni can meet loan repayments in weak months.
+- As a sole trader with unlimited liability and no stated security, the loan is risky for the bank.
+
+@st 10 Norvale Water
+Norvale Water is a public sector company owned by the government of Norvale. It supplies drinking water to 3 million people at prices set by the government, and it has made a loss in four of the last six years. Many pipes are more than 80 years old, and about 30% of water is lost through leaks.
+The government plans to sell 49% of Norvale Water's shares to private investors and keep 51%. It says the money will fund a ten-year programme to replace old pipes and that private investors will bring "commercial discipline". The workers' union opposes the plan, fearing job cuts, and a consumer group fears that water prices will rise sharply.
+(a) Outline **one** difference between a public sector company and a private sector company. [2]
+(b) Explain **two** reasons why the government may want to keep 51% of the shares. [4]
+(c) Explain **two** possible effects of the share sale on Norvale Water's customers. [4]
+= (a) Award [1] for the difference in ownership: a public sector company is owned and controlled by the government, a private sector company by private individuals or shareholders. Award [1] for a further difference, e.g. a public sector company often puts providing an essential service (a social aim) before profit, while a private sector company usually aims to make a profit for its owners.
+(b) Award [1] for each reason identified and [1] for its explanation in context, ×2, e.g.
+- A majority of votes lets the government keep control of an essential service, e.g. over prices and supply to every household.
+- It protects the social objective (safe, affordable water for 3 million people) from investors who might put profit first.
+- It prevents a takeover by a private or foreign company; the government keeps 51% of any future dividends.
+- It reduces political opposition from the union and consumers.
+(c) Award [1] for each effect identified and [1] for its explanation, ×2, e.g.
+- Better service: private finance funds replacement of old pipes, reducing leaks and supply interruptions.
+- Higher prices: investors expect a return and the company has made losses, so pressure to raise prices to cover costs.
+- More efficient customer service if commercial targets are introduced.
+- Less influence for customers if decisions put shareholders first, although the government's 51% may limit this.

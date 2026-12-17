@@ -1,0 +1,294 @@
+title: Straight lines, functions and key features of graphs
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 2.1–2.4 and 2.10: equations of lines, parallel and perpendicular lines, domain and range, functions as models, key features of graphs and solving equations with technology. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given.
+intro: Gradient $m=\dfrac{y_2-y_1}{x_2-x_1}$. Forms of a line: $y=mx+c$, $ax+by+d=0$, $y-y_1=m(x-x_1)$.
+intro: Parallel lines have $m_1=m_2$; perpendicular (non-vertical) lines have $m_1\times m_2=-1$.
+intro: Distance between $(x_1,y_1)$ and $(x_2,y_2)$ is $\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$; the midpoint is $\left(\dfrac{x_1+x_2}{2},\dfrac{y_1+y_2}{2}\right)$.
+intro: The domain is the set of allowed inputs; the range is the set of outputs. Exclude values that make a denominator zero or the expression under a square root negative.
+intro: Key features of a graph: intercepts, zeros, turning points (maxima and minima), asymptotes and end points of a restricted domain.
+intro: The solutions of $f(x)=g(x)$ are the $x$-coordinates of the intersection points of $y=f(x)$ and $y=g(x)$; with a GDC, use the intersect or zero function.
+
+@mc
+Which line is perpendicular to the line $2x+5y=7$?
+A. $2x-5y=1$
+B. $5x+2y=4$
+C. $5x-2y=3$
+D. $2x+5y=-3$
+= C | Rearranging gives $y=-\tfrac25x+\tfrac75$, so a perpendicular line needs gradient $\tfrac52$ (the product of the gradients is $-1$); $5x-2y=3$ gives $y=\tfrac52x-\tfrac32$. The line $2x-5y=1$ has gradient $\tfrac25$ (sign changed but not inverted), $5x+2y=4$ has gradient $-\tfrac52$ (inverted but sign not changed), and $2x+5y=-3$ is parallel to the given line.
+
+@mc
+The line $L$ passes through $(-2,5)$ and is parallel to the line $y=4-3x$. What is the equation of $L$?
+A. $y=-3x-1$
+B. $y=-3x+11$
+C. $y=\tfrac13x+\tfrac{17}{3}$
+D. $y=3x+11$
+= A | Parallel lines have equal gradients, so $m=-3$ and $y-5=-3(x+2)$, giving $y=-3x-1$. $y=-3x+11$ comes from using $(x-2)$ instead of $(x+2)$; $y=\tfrac13x+\tfrac{17}{3}$ is the perpendicular line through the point; $y=3x+11$ misreads the gradient as $+3$.
+
+@mc
+What is the largest possible domain of $f(x)=\dfrac{\sqrt{6-2x}}{x+1}$?
+A. $x\leq 3$
+B. $x<3,\ x\neq -1$
+C. $x\leq 3,\ x\neq -1$
+D. $x\geq 3,\ x\neq -1$
+= C | The square root needs $6-2x\geq0$, so $x\leq3$; $x=3$ is allowed because $\sqrt0=0$ and the denominator is $4$ there. The denominator must not be zero, so $x\neq-1$. Writing only $x\leq3$ forgets the denominator, excluding $x=3$ treats the square root like a denominator, and $x\geq3$ comes from not reversing the inequality after dividing by $-2$.
+
+@mc
+The function $f(x)=x^2-4x+1$ is defined for $0\leq x\leq 5$. What is the range of $f$?
+A. $-3\leq f(x)\leq 1$
+B. $1\leq f(x)\leq 6$
+C. $f(x)\geq -3$
+D. $-3\leq f(x)\leq 6$
+= D | $f(x)=(x-2)^2-3$, so the least value is $-3$ at $x=2$, which is inside the domain. The greatest value is at the end point further from the vertex: $f(5)=6$, while $f(0)=1$. Using only the end points gives $1\leq f(x)\leq6$, stopping at $f(0)$ gives an upper bound of $1$, and $f(x)\geq-3$ ignores the restricted domain.
+
+@mc
+Which of these equations does **not** define $y$ as a function of $x$?
+A. $y=x^3-4x$
+B. $x=y^3$
+C. $x=y^2+1$
+D. $y=|x-2|$
+= C | A function gives exactly one output for each input. For $x=y^2+1$ the input $x=5$ gives two outputs, $y=2$ and $y=-2$, so the graph fails the vertical line test. $x=y^3$ rearranges to the single-valued $y=\sqrt[3]{x}$, and the other two are explicit formulas with one output for each input.
+
+@mc
+A continuous function $f$ has exactly two turning points: a local maximum at $(-1,4)$ and a local minimum at $(3,-2)$. Also $f(x)\to\infty$ as $x\to\infty$ and $f(x)\to-\infty$ as $x\to-\infty$. For which value of $k$ does the equation $f(x)=k$ have exactly two solutions?
+A. $-3$
+B. $-2$
+C. $1$
+D. $5$
+= B | The solutions of $f(x)=k$ are the intersections of the graph with the horizontal line $y=k$. The line $y=-2$ touches the graph at the minimum $(3,-2)$ and crosses it once more for some $x<-1$, so there are two solutions. For $k=1$, between $-2$ and $4$, the line meets the graph three times; for $k=-3$ and $k=5$ it meets the graph only once.
+
+@mc
+The points $P(1,-2)$, $Q(5,4)$ and $R(k,10)$ lie on a straight line. What is the value of $k$?
+A. $\tfrac{13}{3}$
+B. $\tfrac{20}{3}$
+C. $9$
+D. $14$
+= C | The gradient of $PQ$ is $\dfrac{4-(-2)}{5-1}=\dfrac32$, so the line is $y=\tfrac32x-\tfrac72$, and $10=\tfrac32k-\tfrac72$ gives $k=9$. Dropping the intercept gives $\tfrac{20}{3}$, using $+\tfrac72$ gives $\tfrac{13}{3}$, and using $\tfrac{\Delta x}{\Delta y}=\tfrac23$ as the gradient gives $14$.
+
+@sa 5
+[No calculator] The line $L$ passes through the points $(-4,1)$ and $(2,-3)$.
+(a) Find the equation of $L$ in the form $ax+by+d=0$, where $a,b,d\in\mathbb{Z}$. [3]
+(b) $L$ meets the $x$-axis at $P$ and the $y$-axis at $Q$. Find the area of triangle $OPQ$, where $O$ is the origin. [2]
+= (a) Gradient $m=\dfrac{-3-1}{2-(-4)}=-\dfrac23$ A1
+$y-1=-\tfrac23(x+4)$ M1, so $3y-3=-2x-8$ and $2x+3y+5=0$ A1 (accept any non-zero integer multiple)
+(b) $P\left(-\tfrac52,0\right)$ and $Q\left(0,-\tfrac53\right)$ A1
+Area $=\tfrac12\times\tfrac52\times\tfrac53=\dfrac{25}{12}$ A1
+
+@sa 5
+[No calculator] Consider the lines $L_1:\ kx+3y=1$ and $L_2:\ (k+1)x-2y=4$, where $k\in\mathbb{R}$.
+(a) Find the values of $k$ for which $L_1$ and $L_2$ are perpendicular. [3]
+(b) Find the value of $k$ for which $L_1$ and $L_2$ are parallel. [2]
+= (a) Gradients $m_1=-\dfrac{k}{3}$ and $m_2=\dfrac{k+1}{2}$ A1
+$-\dfrac{k}{3}\times\dfrac{k+1}{2}=-1\Rightarrow k^2+k-6=0$ M1
+$(k+3)(k-2)=0$, so $k=-3$ or $k=2$ A1
+(b) $-\dfrac{k}{3}=\dfrac{k+1}{2}\Rightarrow-2k=3k+3$ M1
+$k=-\dfrac35$ A1
+Note: neither line is ever vertical (both have a non-zero $y$-coefficient), so the gradient conditions cover every case.
+
+@sa 5
+[No calculator] Let $g(x)=\dfrac{1}{x^2-4}$.
+(a) Write down the largest possible domain of $g$. [1]
+(b) Find the range of $g$. [4]
+= (a) $x\in\mathbb{R},\ x\neq\pm2$ A1
+(b) $x^2-4\geq-4$ for all $x$, and $x^2-4\neq0$ M1
+For $-2<x<2$: $-4\leq x^2-4<0$, so $g(x)\leq-\tfrac14$ (with $g(0)=-\tfrac14$) A1
+For $|x|>2$: $x^2-4>0$ takes every positive value, so $g(x)$ takes every positive value but never $0$ R1
+Range: $g(x)\leq-\tfrac14$ or $g(x)>0$ A1
+
+@sa 5
+[Calculator] The numbers of daily visitors to two new websites, $t$ weeks after they are launched, are modelled by $A(t)=1200+150t$ and $B(t)=400(1.25)^t$, $t\geq0$.
+(a) Find the number of daily visitors to each website when $t=4$. [2]
+(b) Find the value of $t$ for which the two websites have the same number of daily visitors. [2]
+(c) Hence write down the first whole number of weeks after launch at which website $B$ has more daily visitors than website $A$. [1]
+= (a) $A(4)=1800$ A1; $B(4)=400\times1.25^4=977$ (976.56…) A1
+(b) Graphing both functions, or solving $400(1.25)^t=1200+150t$ with technology M1
+$t=8.04$ A1
+(c) $t=9$ A1 (check: $A(8)=2400>B(8)\approx2384$, but $B(9)\approx2980>2550=A(9)$)
+
+@sa 5
+[No calculator] A water tank initially holds 1500 litres. Water drains out at a constant rate, and after 12 minutes the tank holds 1140 litres. Let $V(t)$ be the volume of water, in litres, after $t$ minutes.
+(a) Find an expression for $V(t)$. [2]
+(b) Interpret the gradient of the graph of $V$ in this context. [1]
+(c) Find the time taken for the tank to empty, and hence state the domain and range of $V$ for this model. [2]
+= (a) Gradient $=\dfrac{1140-1500}{12}=-30$ M1; $V(t)=1500-30t$ A1
+(b) The tank loses 30 litres of water per minute A1
+(c) $1500-30t=0\Rightarrow t=50$ minutes A1
+Domain $0\leq t\leq50$; range $0\leq V\leq1500$ A1
+
+@sa 5
+[No calculator] The points $A(-1,3)$, $B(3,5)$ and $C(5,1)$ are the vertices of a triangle.
+(a) Show that the triangle has a right angle at $B$. [2]
+(b) Show that the triangle is isosceles and find its area. [3]
+= (a) $m_{AB}=\dfrac{5-3}{3-(-1)}=\dfrac12$ and $m_{BC}=\dfrac{1-5}{5-3}=-2$ A1
+$m_{AB}\times m_{BC}=-1$, so $AB$ is perpendicular to $BC$ and angle $ABC=90^\circ$ R1
+(b) $AB=\sqrt{4^2+2^2}=\sqrt{20}$ M1 and $BC=\sqrt{2^2+(-4)^2}=\sqrt{20}$ A1, so the triangle is isosceles
+Area $=\tfrac12\times\sqrt{20}\times\sqrt{20}=10$ A1
+
+@sa 6
+[No calculator] The function $f$ is defined by $f(x)=\begin{cases}x+4, & -4\leq x<0\\ 4-x^2, & 0\leq x\leq 3\end{cases}$
+(a) Write down the values of $f(-2)$ and $f(2)$. [1]
+(b) Find the range of $f$. [2]
+(c) Solve the equation $f(x)=3$. [3]
+= (a) $f(-2)=2$ and $f(2)=0$ A1
+(b) For $-4\leq x<0$: $0\leq f(x)<4$; for $0\leq x\leq3$: $-5\leq f(x)\leq4$ M1
+Range: $-5\leq f(x)\leq4$ A1
+(c) $x+4=3\Rightarrow x=-1$, which lies in $-4\leq x<0$ A1
+$4-x^2=3\Rightarrow x=\pm1$ M1, and only $x=1$ lies in $0\leq x\leq3$ A1
+Solutions: $x=-1$ or $x=1$
+
+@sa 5
+[No calculator] Find the coordinates of the point on the line $y=2x-1$ that is the same distance from the origin as from the point $(4,2)$.
+= Recognising that the point lies on the perpendicular bisector of the segment from $(0,0)$ to $(4,2)$ M1
+Midpoint $(2,1)$; the segment has gradient $\tfrac12$, so the bisector has gradient $-2$ A1
+Bisector: $y=-2x+5$ A1
+Solving $2x-1=-2x+5$ M1
+$\left(\tfrac32,\ 2\right)$ A1
+Alternative: $x^2+y^2=(x-4)^2+(y-2)^2$ simplifies to $2x+y=5$; then solve with $y=2x-1$. Check: both distances equal $\tfrac52$.
+
+@sa 4
+[No calculator] Let $f(x)=x^2-3x$.
+(a) Show that $f(a+2)-f(a)=4a-2$. [3]
+(b) Hence find the value of $a$ for which $f(a+2)-f(a)=10$. [1]
+= (a) $f(a+2)=(a+2)^2-3(a+2)$ M1
+$=a^2+4a+4-3a-6=a^2+a-2$ A1
+$f(a+2)-f(a)=a^2+a-2-(a^2-3a)=4a-2$ A1 AG
+(b) $4a-2=10\Rightarrow a=3$ A1
+
+@sa 5
+[Calculator] Let $f(x)=x^3-4x^2+x+3$ for $-1\leq x\leq 4$.
+(a) Find the zeros of $f$. [2]
+(b) Find the coordinates of the local minimum point of the graph of $f$. [1]
+(c) Find the range of $f$. [2]
+= (a) $x=-0.700$, $x=1.24$, $x=3.46$ A2 (A1 for two correct)
+(b) $(2.54,\ -3.88)$ A1
+(c) End points $f(-1)=-3$ and $f(4)=7$; the local maximum is only $f(0.131)=3.06$ M1
+Range: $-3.88\leq f(x)\leq7$ A1
+
+@sa 4
+[No calculator] The lines $x+2y=7$, $3x-y=7$ and $2x+ky=20$ all pass through the same point. Find the value of $k$.
+= Solving the first two equations simultaneously M1, e.g. $y=3x-7$ so $x+2(3x-7)=7$
+$x=3,\ y=2$ A1
+Substituting $(3,2)$ into the third equation: $6+2k=20$ M1
+$k=7$ A1
+
+@sa 5
+[No calculator] Let $f(x)=2-\sqrt{x+4}$.
+(a) Write down the largest possible domain of $f$ and the corresponding range. [2]
+(b) Find the coordinates of every point where the graph of $f$ meets a coordinate axis. [2]
+(c) Solve $f(x)=-1$. [1]
+= (a) Domain $x\geq-4$ A1; range $f(x)\leq2$ A1
+(b) $f(0)=2-\sqrt4=0$ M1, so the graph passes through the origin; $f(x)=0$ only when $\sqrt{x+4}=2$, i.e. $x=0$, so $(0,0)$ is the only point on either axis A1
+(c) $\sqrt{x+4}=3\Rightarrow x=5$ A1
+
+@st 10 Closest approach of a ship
+[No calculator] A ship sails in a straight line from port $A(0,12)$ to port $B(16,0)$, where distances are in kilometres. A lighthouse stands at $L(2,2)$.
+(a) Find the equation of the ship's path in the form $ax+by=d$. [2]
+(b) Find the equation of the line through $L$ that is perpendicular to the path. [2]
+(c) Hence find the coordinates of the point $C$ on the path that is closest to the lighthouse. [3]
+(d) Find the shortest distance between the ship and the lighthouse during the voyage. [2]
+(e) Ships must stay at least 7 km from the lighthouse. Determine whether this ship obeys the rule. [1]
+= (a) Gradient $=\dfrac{0-12}{16-0}=-\dfrac34$ A1; $y=-\tfrac34x+12$, i.e. $3x+4y=48$ A1
+(b) Perpendicular gradient $\tfrac43$ A1; $y-2=\tfrac43(x-2)$, i.e. $4x-3y=2$ A1
+(c) Solving $3x+4y=48$ and $4x-3y=2$ simultaneously M1 (e.g. $9x+12y=144$ and $16x-12y=8$ give $25x=152$)
+$x=\dfrac{152}{25}=6.08$ A1, $y=\dfrac{186}{25}=7.44$ A1 ($C$ lies between $A$ and $B$ since $0<6.08<16$)
+(d) $LC=\sqrt{4.08^2+5.44^2}$ M1 $=\sqrt{46.24}=6.8$ km A1 (note $(4.08,\ 5.44)=1.36(3,\ 4)$, so $LC=1.36\times5$)
+(e) $6.8<7$, so the ship comes too close: it does not obey the rule A1
+
+@st 10 Parcel charges
+[No calculator] A courier company, Kestrel Parcels, charges $C(m)$ dollars to deliver a parcel of mass $m$ kg, where
+$$C(m)=\begin{cases}6, & 0<m\leq2\\ 6+2.5(m-2), & 2<m\leq10\\ 26+1.5(m-10), & 10<m\leq30\end{cases}$$
+(a) Find the cost of sending parcels of mass 1.5 kg, 7 kg and 16 kg. [3]
+(b) Show that there is no sudden jump in the charge at $m=10$. [1]
+(c) Find the range of $C$. [2]
+(d) A customer paid \$41 to send one parcel. Find its mass. [2]
+(e) Explain why $C$ does not have an inverse function on its whole domain, and state the largest interval containing $m=5$ on which an inverse function exists. [2]
+= (a) $C(1.5)=6$, so \$6 A1; $C(7)=6+2.5\times5=18.5$, so \$18.50 A1; $C(16)=26+1.5\times6=35$, so \$35 A1
+(b) The second rule gives $C(10)=6+2.5\times8=26$, and the third rule $26+1.5(m-10)$ also approaches 26 as $m$ approaches 10, so the pieces join at $(10,26)$ A1
+(c) Least value 6; greatest value $C(30)=26+1.5\times20=56$ M1; range $6\leq C(m)\leq56$ A1
+(d) $C(10)=26<41$, so use the third rule: $26+1.5(m-10)=41$ M1, $m=20$ kg A1
+(e) $C(m)=6$ for every $m$ in $0<m\leq2$, so $C$ is not one-to-one R1
+Largest interval: $2\leq m\leq30$, on which $C$ is strictly increasing A1
+
+@st 10 A rhombus on a grid
+[No calculator] The points $P(0,0)$, $Q(4,3)$, $R(9,3)$ and $S(5,0)$ are the vertices of the quadrilateral $PQRS$.
+(a) Show that $PQRS$ is a rhombus. [2]
+(b) Find the equations of the diagonals $PR$ and $QS$. [3]
+(c) Show that the diagonals are perpendicular and find the coordinates of their point of intersection $M$. [3]
+(d) Find the area of $PQRS$. [2]
+= (a) Using the distance formula M1: $PQ=\sqrt{4^2+3^2}=5$, $QR=5$, $RS=\sqrt{4^2+3^2}=5$ and $SP=5$, so all four sides are equal A1
+(b) $PR$: gradient $\tfrac39=\tfrac13$, so $y=\tfrac13x$ A1
+$QS$: gradient $\dfrac{0-3}{5-4}=-3$ A1, so $y-3=-3(x-4)$, i.e. $y=-3x+15$ A1
+(c) $\tfrac13\times(-3)=-1$, so the diagonals are perpendicular R1
+$\tfrac13x=-3x+15\Rightarrow\tfrac{10}{3}x=15$ M1, so $M(4.5,\ 1.5)$ A1
+(d) $PR=\sqrt{90}$ and $QS=\sqrt{10}$ M1; area $=\tfrac12\times\sqrt{90}\times\sqrt{10}=15$ A1 (accept base $\times$ height $=PS\times3=5\times3=15$)
+
+@st 10 Roller-coaster profile
+[Calculator] The height above the ground, $h$ metres, of a section of roller-coaster track is modelled by $h(x)=0.002x^3-0.12x^2+1.8x+5$, $0\leq x\leq50$, where $x$ metres is the horizontal distance from the start of the section.
+(a) Write down the height of the track at the start of the section. [1]
+(b) Use technology to find the coordinates of the local maximum point and the local minimum point of the graph of $h$. [2]
+(c) Find the range of $h$. [2]
+(d) Find the values of $x$ for which the track is more than 10 m above the ground. [3]
+(e) Find the horizontal distance between the two points of the track that are 13 m above the ground. [2]
+= (a) $h(0)=5$ m A1
+(b) Local maximum $(10,\ 13)$ A1; local minimum $(30,\ 5)$ A1
+(c) Least value 5 (at $x=0$ and at $x=30$); greatest value $h(50)=45$ M1; range $5\leq h(x)\leq45$ A1
+(d) Solving $h(x)=10$ with technology M1: $x=3.58$, $x=18.3$, $x=38.1$ A1
+$3.58<x<18.3$ or $38.1<x\leq50$ A1
+(e) $h(x)=13$ at $x=10$ (the local maximum) and at $x=40$ A1; horizontal distance 30 m A1
+
+@st 10 Comparing hire charges
+[No calculator] Two companies hire out kayaks. Ripple Hire charges \$12 plus \$7.50 per hour, and Drift Hire charges \$30 plus \$4.50 per hour. The charges, in dollars, for $h$ hours are $R(h)=12+7.5h$ and $D(h)=30+4.5h$, where $0<h\leq8$.
+(a) State what the numbers 12 and 7.5 represent on the graph of $R$, and interpret them in context. [2]
+(b) Find the value of $h$ for which the two charges are equal. [2]
+(c) Write down the set of values of $h$ for which Ripple Hire is cheaper. [1]
+(d) Drift Hire introduces a maximum charge of \$45. Write the new charge $D^{*}(h)$ as a piecewise function, stating where the maximum starts to apply. [3]
+(e) Find the new set of values of $h$ for which Ripple Hire is cheaper. [2]
+= (a) 12 is the vertical intercept: the fixed charge of \$12 A1; 7.5 is the gradient: the charge rises by \$7.50 for each extra hour A1
+(b) $12+7.5h=30+4.5h$ M1; $h=6$ A1
+(c) $0<h<6$ A1
+(d) $30+4.5h=45\Rightarrow h=\tfrac{10}{3}$, i.e. 3 hours 20 minutes A1
+$D^{*}(h)=\begin{cases}30+4.5h, & 0<h\leq\tfrac{10}{3}\\ 45, & \tfrac{10}{3}<h\leq8\end{cases}$ A1A1
+(e) For $h\leq\tfrac{10}{3}$, Ripple is still cheaper (since $\tfrac{10}{3}<6$); for $h>\tfrac{10}{3}$ need $12+7.5h<45$ M1, i.e. $h<4.4$
+Ripple Hire is cheaper for $0<h<4.4$ A1
+
+@st 9 Reflecting a laser beam
+[No calculator] A laser at $A(1,7)$ is aimed at a flat mirror lying along the $x$-axis. After reflection, the beam passes through $B(7,3)$. By the law of reflection, the reflected beam lies on the line through $B$ and $A'$, where $A'$ is the reflection of $A$ in the $x$-axis.
+(a) Write down the coordinates of $A'$. [1]
+(b) Find the equation of the line $A'B$. [2]
+(c) Hence find the coordinates of the point $P$ where the beam hits the mirror. [2]
+(d) Find the exact total length of the path from $A$ to $P$ to $B$. [2]
+(e) Show that the gradients of $AP$ and $PB$ are negatives of each other. [2]
+= (a) $A'(1,-7)$ A1
+(b) Gradient $\dfrac{3-(-7)}{7-1}=\dfrac53$ A1; $y+7=\tfrac53(x-1)$, i.e. $y=\tfrac53x-\tfrac{26}{3}$ A1
+(c) $0=\tfrac53x-\tfrac{26}{3}$ M1, so $P\left(\tfrac{26}{5},\ 0\right)=(5.2,\ 0)$ A1
+(d) $AP=A'P$ by symmetry, so the path length equals $A'B=\sqrt{6^2+10^2}$ M1 $=\sqrt{136}=2\sqrt{34}$ A1
+(e) $m_{AP}=\dfrac{0-7}{5.2-1}=-\dfrac53$ A1; $m_{PB}=\dfrac{3-0}{7-5.2}=\dfrac53$ A1, which are negatives of each other
+
+@st 10 Concentration of a medicine
+[Calculator] The concentration of a medicine in a patient's blood, $C$ mg per litre, $t$ hours after an injection is modelled by $C(t)=\dfrac{8t}{t^2+4}$, $t\geq0$.
+(a) Find the concentration 30 minutes after the injection. [2]
+(b) Use technology to find the maximum concentration and the time at which it occurs. [2]
+(c) The medicine is effective when $C\geq1.2$. Find the length of time for which it is effective. [3]
+(d) Describe what happens to $C$ as $t$ becomes large, and interpret this in context. [2]
+(e) A second injection is given when the concentration has fallen to 0.5 mg per litre after the maximum. Find the time of the second injection. [1]
+= (a) $C(0.5)=\dfrac{4}{4.25}$ M1 $=0.941$ mg per litre A1
+(b) Maximum concentration 2 mg per litre A1, at $t=2$ hours A1
+(c) Solving $\dfrac{8t}{t^2+4}=1.2$ M1 gives $t=0.667$ and $t=6$ A1
+Effective for $6-0.667=5.33$ hours (5 hours 20 minutes) A1
+(d) $C\to0$, because the denominator grows faster than the numerator A1; the medicine is gradually removed from the blood A1
+(e) $t=15.7$ hours A1
+
+@st 12 A family of lines through a fixed point
+[No calculator] For each real number $m$, the line $L_m$ has equation $y=mx+1-2m$.
+(a) Show that every line $L_m$ passes through the point $F(2,1)$. [1]
+(b) Find the equation of the line in the family that passes through $(5,7)$. [2]
+(c) Find the equation of the line in the family that is perpendicular to $3x+4y=12$. [2]
+(d) For $m<0$, the line $L_m$ and the positive coordinate axes enclose a triangle. Show that its area is $A=\dfrac{(1-2m)^2}{-2m}$. [3]
+(e) Show that $A-4=\dfrac{(2m+1)^2}{-2m}$. Hence find the least possible area of the triangle and the equation of the line that gives it. [4]
+= (a) When $x=2$: $y=2m+1-2m=1$ for every $m$ A1
+(b) $7=5m+1-2m$ M1, so $m=2$ and $y=2x-3$ A1
+(c) $3x+4y=12$ has gradient $-\tfrac34$, so $m=\tfrac43$ A1; $y=\tfrac43x-\tfrac53$ A1
+(d) $y$-intercept $1-2m$ A1; $x$-intercept from $0=mx+1-2m$: $x=\dfrac{2m-1}{m}$ A1 (both positive when $m<0$)
+$A=\tfrac12\times\dfrac{2m-1}{m}\times(1-2m)=\dfrac{-(1-2m)^2}{2m}=\dfrac{(1-2m)^2}{-2m}$ A1 AG
+(e) $A-4=\dfrac{(1-2m)^2+8m}{-2m}$ M1 $=\dfrac{4m^2+4m+1}{-2m}=\dfrac{(2m+1)^2}{-2m}$ A1 AG
+For $m<0$ the denominator $-2m$ is positive, so $A-4\geq0$, with equality only when $m=-\tfrac12$ R1
+Least area 4, from the line $y=-\tfrac12x+2$ A1

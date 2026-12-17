@@ -1,0 +1,260 @@
+title: Paper 2: thesis, structure and comparative writing
+subject: IB English A: Language and Literature HL · Paper 2 comparative essay
+note: These exercises train the moves examiners reward: comparative thesis and topic sentences, alternating paragraphs, embedded references, evaluation and synthesis. Examples use A Doll's House, The Things They Carried and the course's model stories "A Family Supper" and "Stones".
+intro: Introduction (the "firm handshake"): hook from the question's wording → titles, authors and brief context → one- or two-sentence summaries aimed at the question → comparative thesis built on rich ideas.
+intro: Body (alternating): Point → Evidence (Work A) → Analysis → Compare → Evidence (Work B) → Analysis → Compare again → Tie back to the question and thesis.
+intro: Comparative language: likewise, similarly, in the same way, just as / whereas, while, conversely, in contrast, unlike.
+intro: Conclusion: restate the thesis in fresh words, synthesise the relationship between the works, then answer "So what?".
+
+@mc
+Which thesis is the strongest for the question "How do two works you have studied portray the struggle to be understood?"
+A. "Both A Doll's House and The Things They Carried are about understanding."
+B. "In this essay I will compare A Doll's House and The Things They Carried."
+C. "While Nora struggles to be understood as a person rather than a possession, O'Brien's soldiers struggle to make civilians understand a war that resists telling; in both works, the failure to be understood is rooted in social expectations, and the authors turn that failure into a critique of the audiences, domestic and national, who prefer comfortable stories."
+D. "Ibsen uses stage directions and O'Brien uses repetition."
+= C | It is comparative (while / in both), answers the question with rich ideas and sets up an interpretation. A list of techniques or an announcement does not.
+
+@mc
+Which topic sentence is the most effective in an alternating Paper 2 essay?
+A. "Ibsen uses symbols."
+B. "Paragraph two is about A Doll's House."
+C. "Both authors use objects to reveal the hidden pressures their characters live under, though Ibsen's objects belong to a home and O'Brien's to a march."
+D. "There are many objects in both works."
+= C | It uses comparative language, states a rich idea (objects reveal hidden pressures) and signals both similarity and difference, so the paragraph has direction.
+
+@mc
+Which transition introduces a similarity?
+A. "Conversely,"
+B. "Likewise,"
+C. "In contrast,"
+D. "Whereas"
+= B | "Likewise", "similarly" and "in the same way" signal similarity; "conversely", "in contrast" and "whereas" signal difference.
+
+@mc
+Why is the sentence "Both texts use symbolism" a weak comparison?
+A. It is too long.
+B. It uses the present tense.
+C. Symbolism should never be discussed.
+D. It states an obvious, generic similarity without saying what the symbols mean, how they work or how the works differ.
+= D | Nearly all literary works use symbolism. Strong comparison names specific symbols, interprets them and identifies meaningful similarities and differences.
+
+@mc
+Which order matches the PEACEACT body-paragraph model?
+A. Point, Evidence (A), Analysis, Compare, Evidence (B), Analysis, Compare, Tie back
+B. Plot, Example, Argument, Conclusion
+C. Purpose, Effect, Audience, Context
+D. Point, Evidence, Explanation, Link (one work only)
+= A | PEACEACT builds comparison into every paragraph: one work, then the other, with comparative commentary and a link to the question.
+
+@mc
+Which list contains the essential elements of a Paper 2 introduction?
+A. A long biography of both authors
+B. A list of all the techniques to be discussed
+C. A detailed plot summary of each work
+D. A hook linked to the question, titles and authors, brief relevant context, very brief summaries and a comparative thesis
+= D | The introduction should be efficient and focused, establishing the works and the argument without summary or lists.
+
+@mc
+How many body-paragraph "units" does a typical well-planned Paper 2 essay contain?
+A. One very long paragraph
+B. Ten short paragraphs on one work
+C. About three rich ideas, each discussed for both works (often six paragraphs or three long comparative paragraphs)
+D. Exactly two paragraphs
+= C | Three well-developed comparative points usually fit the time available and allow depth and balance.
+
+@mc
+What does "balance" mean under Criterion C in Paper 2?
+A. Giving both works substantial, roughly equal attention, so neither is a footnote to the other
+B. Writing exactly the same number of words on each work
+C. Including the same number of quotations from each work
+D. Agreeing with both authors equally
+= A | Examiners look for both works being treated in depth. Strict word counts are not required, but one-sided essays lose marks.
+
+@mc
+What should a Paper 2 conclusion do?
+A. Introduce a new work for comparison
+B. Restate the thesis in fresh words, synthesise how the works relate in light of the question, and offer a wider implication
+C. Repeat the introduction word for word
+D. List the techniques discussed
+= B | Synthesis means showing what the comparison reveals that neither work shows alone, and answering "So what?".
+
+@mc
+Which sentence evaluates comparatively?
+A. "Ibsen uses a door."
+B. "The door slam is a powerful ending."
+C. "Ibsen's single offstage door slam is arguably more forceful than O'Brien's quiet return to Linda, because it denies the audience the reconciliation they expect; yet O'Brien's gentler ending may linger longer, since it leaves readers with an unresolved grief rather than a decision."
+D. "O'Brien also ends his book."
+= C | It weighs the effectiveness of two authorial choices against each other, with reasons, and stays balanced. This is the kind of evaluation rewarded under Criterion B.
+
+@mc
+In Paper 2, which reference best demonstrates detailed knowledge without a direct quotation?
+A. "In the play, something bad happens."
+B. "When Krogstad drops his letter into the locked letterbox at the end of Act 2, Nora's only defence is to rehearse the tarantella wildly so that Torvald will not open it."
+C. "The play has three acts."
+D. "Nora has a problem."
+= B | Close paraphrase of a specific moment, with accurate detail, shows knowledge as convincingly as a quotation.
+
+@mc
+Which sentence uses "whereas" to make a precise contrast?
+A. "Whereas Nora's secret is a single act of forgery that she has hidden for years, the soldiers' secrets are fragments of fear and guilt that surface again and again in the retelling."
+B. "Nora leaves whereas the end."
+C. "Whereas both works are good."
+D. "Whereas O'Brien."
+= A | The sentence contrasts the nature and handling of secrets in both works within one controlled, grammatical structure.
+
+@mc
+Why should "In this essay I will..." be avoided?
+A. It is grammatically wrong.
+B. It is too formal.
+C. Examiners cannot read it.
+D. It announces rather than argues and wastes words; a confident thesis does the job better.
+= D | Signposting by announcement suggests the writer is not yet arguing. The thesis should state the argument directly.
+
+@mc
+A student writes "both" in nearly every sentence of the essay. What is the main risk?
+A. The essay may overemphasise similarity and flatten differences, missing the nuanced contrasts examiners reward.
+B. There is no risk.
+C. "Both" is an informal word.
+D. Examiners penalise the word "both".
+= A | Strong comparison balances similarity with difference, especially differences in authorial method and in the implications of shared themes.
+
+@mc
+How should titles be presented in a handwritten Paper 2 essay?
+A. Titles of full-length works underlined (italicised in typed work); titles of short stories within a collection in quotation marks
+B. All titles in capital letters with no other marking
+C. Titles never mentioned, only authors
+D. All titles in brackets
+= A | A Doll's House and The Things They Carried are underlined by hand; a story such as "On the Rainy River" goes in quotation marks. Correct conventions support Criterion D.
+
+@mc
+Which sentence shows a nuanced difference within a similarity?
+A. "Both fathers are sad."
+B. "There are fathers in both stories."
+C. "The fathers are different."
+D. "Both fathers in 'A Family Supper' and 'Stones' are silenced by shame, yet Ishiguro's father hides his despair behind formal courtesy, whereas Findley's father turns his shame into violence."
+= D | It establishes a shared rich idea (shame silences) and then distinguishes how each author presents it, which shows interpretive subtlety.
+
+@mc
+In a Paper 2 conclusion, what does "synthesis" mean?
+A. Combining the insights from both works to form a new, overarching understanding in relation to the question
+B. Repeating each paragraph's topic sentence
+C. Summarising the plots
+D. Adding a new quotation
+= A | Synthesis moves beyond "both works show X" to what the comparison reveals, for example that both works expose the audiences who demand comforting stories.
+
+@mc
+Which sentence uses the wording of the question ("the significance of objects") most effectively?
+A. "Objects are present in both works."
+B. "Nora eats macaroons."
+C. "Macaroons are biscuits."
+D. "The significance of the macaroons lies in what they reveal: a marriage in which even sweets must be hidden, an early sign that Nora's obedience is a performance."
+= D | Weaving the question's key term into an interpretive claim keeps the paragraph focused (Criterion C) and shows understanding (Criterion A).
+
+@mc
+For a "To what extent" question, which thesis shows an appropriately qualified judgement?
+A. "This is completely true for both works."
+B. "This is not true at all."
+C. "The claim holds strongly for A Doll's House, where Nora's entrapment drives the drama, but only partially for The Things They Carried, where the soldiers are trapped less by others than by memories they choose to keep telling."
+D. "Both works are interesting."
+= C | A qualified thesis weighs the claim differently for each work and explains why, which shows a nuanced argument.
+
+@mc
+Which sentence best discusses an implication in Paper 2?
+A. "Nora leaves the house."
+B. "Although Ibsen never shows Nora's future, the slammed door implies that her freedom will be hard-won, because she leaves with no money, no profession and no social protection."
+C. "The play ends."
+D. "Torvald is a lawyer."
+= B | It reads beneath the surface, drawing an inference from the ending in relation to Nora's circumstances, which is rewarded under Criterion A.
+
+@mc
+Which "magic sentence" fits a Paper 2 analysis of The Things They Carried?
+A. "There are lists in the book."
+B. "O'Brien catalogues the soldiers' physical loads with almost military precision to expose, by contrast, the emotional burdens that no list can measure."
+C. "The book is about war."
+D. "I like the lists."
+= B | Writer + verb + technique + purpose + idea: O'Brien + catalogues + precise lists + to expose + immeasurable emotional burdens.
+
+@sa 2
+Rewrite this thesis to make it comparative and focused: "A Doll's House is about marriage and The Things They Carried is about war."
+= Award [2] for a comparative, arguable thesis linked to a rich idea, e.g. "Although Ibsen sets his drama inside a comfortable marriage and O'Brien his stories in the Vietnam War, both works expose how social codes, wifely duty and masculine courage, force individuals into performances that destroy their capacity to live truthfully." Award [1] for a comparative sentence without a clear rich idea.
+
+@sa 2
+Write a comparative topic sentence for a paragraph on how the two works use endings.
+= Award [2] for a topic sentence with comparative language, a rich idea and links to both works, e.g. "Both works refuse a comforting resolution, but while Ibsen ends with Nora's decisive departure, O'Brien closes with a quiet act of imaginative resurrection, suggesting that freedom and healing take very different forms." Award [1] for a comparison without a rich idea.
+
+@sa 2
+Write one sentence that links these two references comparatively: Torvald calls Nora his "little skylark"; the soldiers call death being "zapped" or "greased".
+= Award [2] for a sentence that compares the function of the language, e.g. "Just as Torvald's diminutive 'little skylark' reduces Nora to a pet he can control, the soldiers' slang of being 'zapped' or 'greased' shrinks death into something manageable, revealing how both communities use language to avoid confronting reality." Award [1] if the two are only placed side by side.
+
+@sa 2
+This paragraph ending is not comparative: "Therefore, Nora realises she has been treated like a doll." Rewrite it so that it compares and ties back to the question ("How do two works present characters who discover the truth about their lives?").
+= Award [2] for a comparative tie-back, e.g. "Nora's discovery is sudden and total, triggered by Torvald's reaction to a single letter, whereas O'Brien's narrator approaches the truth gradually, through retelling; in both, though, discovery brings the painful recognition that the lives they had accepted were built on stories told by others." Award [1] for a partial comparison.
+
+@sa 2
+Explain the difference between comparing content and comparing authorial choices, using an example from your works.
+= Content: what the works are about, e.g. both present characters burdened by secrets [1]. Authorial choices: how the authors present this, e.g. Ibsen uses the visible letterbox as a dramatic device that builds suspense, whereas O'Brien uses repetition and retelling so secrets surface gradually; Criterion B rewards comparing these choices [1].
+
+@sa 2
+Explain why close paraphrase is acceptable in Paper 2, and its risk.
+= It shows precise knowledge of specific moments when exact quotation is not possible in a closed-book exam [1]. Risk: vague paraphrase becomes summary; it must be specific (who, what, where in the work) and analysed for effect [1].
+
+@sa 3
+Write the "C" (compare) sentence that would move a paragraph from A Doll's House to The Things They Carried in this point: "Both authors use performance to show how characters hide their fear."
+= Award up to [3]:
+- A comparative connective (e.g. "Similarly", "In a parallel way", "Just as") [1].
+- An accurate reference to the second work, e.g. the soldiers' jokes, tough slang and posturing, or Lieutenant Cross's show of command [1].
+- A link to the shared rich idea with a nuance of difference, e.g. "Just as Nora performs the role of the carefree doll-wife to mask her terror of exposure, O'Brien's soldiers perform a tough, joking masculinity to hide fear, though their performance is collective and their audience is one another" [1].
+
+@sa 2
+Explain why balancing similarity and difference strengthens a comparative essay.
+= Only similarities produce repetitive, shallow claims; only differences can make the works seem unrelated [1]. Combining them ("both... but...") produces nuance and lets the writer explain why authors treat shared concerns differently, which reveals more about each work [1].
+
+@sa 2
+Write a one-to-two-sentence summary of A Doll's House suitable for a Paper 2 introduction on the topic of deception.
+= Award [2] for a concise, question-focused summary, e.g. "Ibsen's A Doll's House (1879) follows Nora Helmer, who has secretly borrowed money by forging her father's signature to save her husband's life; when the deception is exposed, Torvald's reaction reveals that their marriage has itself been a performance, and Nora leaves." Award [1] if the summary is accurate but not focused.
+
+@sa 2
+Write a one-to-two-sentence summary of The Things They Carried suitable for a Paper 2 introduction on the topic of memory.
+= Award [2] for a concise, focused summary, e.g. "Tim O'Brien's The Things They Carried (1990) is a cycle of linked stories in which a narrator named Tim O'Brien, now a middle-aged writer, returns again and again to the men of Alpha Company in Vietnam, using memory and invention to keep the dead alive and to carry what he cannot put down." Award [1] if accurate but not focused.
+
+@sa 2
+Explain why a Paper 2 conclusion should not simply list techniques.
+= A list of techniques repeats the body without adding insight and loses Criterion C focus [1]. The conclusion should synthesise: explain what the comparison reveals about the question and offer a wider implication ("So what?") [1].
+
+@sa 3
+Write a conclusion (three sentences) for an essay on "How do two works present the cost of conforming to society's expectations?" using A Doll's House and The Things They Carried.
+= Award [1] each for:
+- A restated thesis in fresh words, e.g. "Ibsen and O'Brien both reveal that conformity is purchased at the price of truth: Nora pays with years of performance, the soldiers with lives and with silence."
+- Synthesis, e.g. "Yet where Ibsen grants his heroine an escape through a single act of defiance, O'Brien suggests that the cost of having conformed can only be shared, never cancelled, through the act of storytelling."
+- A wider implication, e.g. "Placed side by side, the works ask readers to recognise their own role as the audience whose expectations demand such performances in the first place."
+
+@sa 2
+Explain one way to ensure balance between two works when writing under time pressure.
+= Plan paired evidence for every paragraph before writing, so each rich idea has references from both works [1]. Use the alternating structure and check the time at the midpoint, so the second work in each paragraph receives equal development [1].
+
+@sa 2
+Explain why "Ibsen implies..." is often stronger than "Ibsen says...".
+= "Says" suggests the writer is stating something directly, and literature often works through suggestion [1]. "Implies" shows interpretive inference (reading between the lines), which demonstrates the depth of understanding rewarded under Criterion A [1].
+
+@st 10 Writing a full comparative paragraph
+Question: "Discuss how two works you have studied use objects to reveal characters' inner lives."
+(a) Write a comparative topic sentence. [2]
+(b) Write the A Doll's House half of the paragraph: evidence and analysis of one object. [3]
+(c) Write the The Things They Carried half of the paragraph, including a comparative transition. [3]
+(d) Write a closing sentence that ties back to the question. [2]
+= (a) Award [2] for comparative language and a rich idea, e.g. "Both Ibsen and O'Brien use small, everyday objects to expose the hidden fears and longings their characters cannot admit aloud." Award [1] for a partial answer.
+(b) Award up to [3]: an accurate object and moment [1], e.g. the forbidden macaroons Nora eats secretly and then denies eating; analysis [1], e.g. the trivial lie shows how habitual deception has become; implication [1], e.g. Torvald's control reaches even her appetite, so her small rebellions are the only freedom she has.
+(c) Award up to [3]: a comparative transition [1] ("Similarly", "In a parallel way"); an accurate object [1], e.g. Jimmy Cross's letters and photographs from Martha, or the pebble she sends, or Henry Dobbins's girlfriend's pantyhose; analysis [1], e.g. Cross's daydreams about Martha are an escape from the war that he later blames for Ted Lavender's death, so the objects carry guilt as well as love.
+(d) Award [2] for a tie-back that compares and links to the question, e.g. "In both works, then, objects reveal inner lives that their owners cannot voice, though Nora's hidden sweets expose a domestic prison, while Cross's letters expose a love that becomes a burden in war." Award [1] for a tie-back without comparison.
+
+@st 10 Evaluating a sample introduction
+Read this student introduction to the question "How do two works you have studied present the relationship between parents and children?"
+"Parents and children are important. In this essay I will compare 'A Family Supper' and 'Stones'. 'A Family Supper' is a story by Kazuo Ishiguro about a man who comes home to Japan. 'Stones' is by Timothy Findley. Both stories have fathers and sons and the authors use many techniques."
+(a) Identify three weaknesses in the introduction. [3]
+(b) Rewrite the hook. [1]
+(c) Rewrite the summaries so that they focus on the question. [3]
+(d) Write a comparative thesis. [3]
+= (a) Any three, [1] each: generic, clichéd hook; announcement ("In this essay I will"); summaries are not focused on parent-child relationships; no comparative thesis; "uses many techniques" is vague; no relevant context.
+(b) Award [1] for a focused hook, e.g. "It is no secret that the silences between parents and children can say more than any conversation."
+(c) Award up to [3]: an accurate, focused summary of "A Family Supper" [1], e.g. a son returns to Japan after his mother's death from fugu poisoning and shares a tense, ambiguous meal with his remote father and his sister; an accurate, focused summary of "Stones" [1], e.g. an adult son recalls how his father returned from the raid on Dieppe broken and ashamed, and how he later carried his father's ashes back to the beach; focus on the relationship [1].
+(d) Award up to [3] for comparative language [1], a rich idea [1] and a link to "how" [1], e.g. "While Ishiguro's father hides his despair behind ritual politeness and Findley's father collapses into violence, both stories present fathers whose wartime shame makes them unreadable to their children, and both use the sons' retrospective narration to show that understanding comes only after it can no longer change anything."

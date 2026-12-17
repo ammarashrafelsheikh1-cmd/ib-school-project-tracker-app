@@ -1,0 +1,526 @@
+title: S2.2 The covalent model
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Questions marked (HL) go beyond the SL syllabus. Electronegativities (Pauling): H 2.2, C 2.6, N 3.0, O 3.4, F 4.0, Cl 3.2, Br 3.0, S 2.6, P 2.2, Si 1.9, B 2.0.
+intro: A covalent bond is the electrostatic attraction between a shared pair of electrons and the positively charged nuclei. In a coordination bond both shared electrons come from one atom.
+intro: Bond strength increases and bond length decreases from single to double to triple bonds (between the same atoms).
+intro: VSEPR: electron domains (bonding pairs, lone pairs, multiple bonds) repel to be as far apart as possible. 2 domains: linear 180°; 3: trigonal planar 120° (one lone pair: bent, about 117°); 4: tetrahedral 109.5° (one lone pair: trigonal pyramidal, 107°; two lone pairs: bent, 104.5°). Lone pairs repel more than bonding pairs.
+intro: A molecule is polar if it has polar bonds whose dipoles do not cancel because of its shape.
+intro: Intermolecular forces, weakest to strongest for molecules of similar size: London (dispersion) < dipole–induced dipole < dipole–dipole < hydrogen bonding (H bonded to N, O or F, and a lone pair on N, O or F).
+intro: Chromatography separates by different affinities for the stationary and mobile phases: $R_F = \dfrac{\text{distance moved by spot}}{\text{distance moved by solvent front}}$.
+
+@mc
+What is a covalent bond?
+A. The electrostatic attraction between a shared pair of electrons and the nuclei of the bonded atoms
+B. The attraction between oppositely charged ions
+C. The attraction between delocalized electrons and cations
+D. The attraction between molecules caused by temporary dipoles
+= A | Covalent bonding is the attraction between the nuclei and the shared electrons. London forces are intermolecular.
+
+@mc
+How many lone pairs are there in total in a molecule of carbon dioxide?
+A. 0
+B. 2
+C. 4
+D. 6
+= C | O=C=O: each oxygen has two lone pairs; carbon has none.
+
+@mc
+What is the shape of the ammonia molecule, {{NH3}}?
+A. Trigonal planar
+B. Bent
+C. Tetrahedral
+D. Trigonal pyramidal
+= D | Four electron domains (three bonding pairs, one lone pair) give a tetrahedral electron-domain geometry; the molecular shape (atoms only) is trigonal pyramidal.
+
+@mc
+What is the H–O–H bond angle in water?
+A. 90°
+B. 104.5°
+C. 107°
+D. 109.5°
+= B | Four domains, two of them lone pairs. Lone pairs repel more than bonding pairs, so the angle is reduced from 109.5° to about 104.5°.
+
+@mc
+Which molecule is linear?
+A. {{HCN}}
+B. {{SO2}}
+C. {{H2O}}
+D. {{O3}}
+= A | HCN has two electron domains around carbon (single bond to H, triple bond to N), so it is linear. The others are bent.
+
+@mc
+Which molecule has a trigonal planar shape?
+A. {{NH3}}
+B. {{BF3}}
+C. {{PCl3}}
+D. {{CH3Cl}}
+= B | Boron has three bonding pairs and no lone pairs. {{NH3}} and {{PCl3}} have a lone pair and are trigonal pyramidal; {{CH3Cl}} is tetrahedral.
+
+@mc
+Which molecule is non-polar but contains polar bonds?
+A. {{HCl}}
+B. {{H2O}}
+C. {{CCl4}}
+D. {{CH2Cl2}}
+= C | The four C–Cl dipoles in the symmetrical tetrahedral {{CCl4}} cancel. In {{CH2Cl2}} the dipoles do not cancel.
+
+@mc
+Which bond is the most polar?
+A. C–H
+B. N–H
+C. O–H
+D. F–H
+= D | The electronegativity difference is greatest for H–F: 4.0 − 2.2 = 1.8.
+
+@mc
+Which correctly compares the C–C bonds in ethane, ethene and ethyne?
+A. Ethane has the shortest and strongest C–C bond.
+B. Ethyne has the shortest and strongest C–C bond.
+C. Ethene has the longest and weakest C–C bond.
+D. All three have the same length because they are all carbon–carbon bonds.
+= B | More shared pairs pull the nuclei closer and need more energy to break: C≡C (120 pm) is shorter and stronger than C=C (134 pm) and C–C (154 pm).
+
+@mc
+Which species contains a coordination (dative) bond?
+A. {{NH4+}}
+B. {{CH4}}
+C. {{NH3}}
+D. {{H2O}}
+= A | The N lone pair of {{NH3}} is donated to {{H+}}. Once formed, all four N–H bonds are identical.
+
+@mc
+What is the strongest type of intermolecular force between molecules of hydrogen fluoride?
+A. London forces
+B. Dipole–dipole forces
+C. Covalent bonds
+D. Hydrogen bonds
+= D | H is bonded to F, and F has lone pairs, so hydrogen bonds form. Covalent bonds are within the molecule, not between molecules.
+
+@mc
+Which compound has the highest boiling point?
+A. {{CH4}}
+B. {{NH3}}
+C. {{H2O}}
+D. {{HF}}
+= C | Each {{H2O}} molecule can form up to four hydrogen bonds (two H atoms, two lone pairs). HF forms stronger individual H-bonds but fewer per molecule; {{H2O}} boils at 100 °C, HF at 20 °C.
+
+@mc
+Why does the boiling point increase from fluorine to iodine?
+A. The covalent bonds become stronger.
+B. The molecules become more polar.
+C. The molecules have more electrons, so the London forces are stronger.
+D. Hydrogen bonding increases down the group.
+= C | Halogen molecules are non-polar. Larger electron clouds are more easily polarized, giving stronger London forces.
+
+@mc
+Which statement about graphite is correct?
+A. Each carbon atom is covalently bonded to four other atoms.
+B. It conducts electricity because it has mobile ions.
+C. Its layers are held together by weak London forces.
+D. It has a higher electrical resistance than diamond.
+= C | Each C bonds to three others in hexagonal layers. One electron per atom is delocalized, so graphite conducts along the layers. The layers slide because the forces between them are weak.
+
+@mc
+What is the structure of silicon dioxide?
+A. Covalent network with each Si bonded to four O atoms
+B. Simple molecular, {{SiO2}} molecules
+C. Ionic lattice of {{Si^4+}} and {{O^2-}}
+D. Covalent network with each Si bonded to two O atoms
+= A | Each Si is bonded tetrahedrally to four O atoms and each O to two Si atoms, giving the ratio 1 : 2.
+
+@mc
+Which statement about the allotropes of carbon is correct?
+A. Graphene is a single layer of graphite.
+B. Diamond conducts electricity.
+C. Fullerene, {{C60}}, is a giant covalent network.
+D. In diamond each carbon atom has one delocalized electron.
+= A | Graphene is one layer of hexagonally arranged carbon atoms. {{C60}} is a molecule; diamond has no delocalized electrons and does not conduct.
+
+@mc
+Why is the boiling point of propane (−42 °C) lower than that of ethanol (78 °C), even though both have similar molar masses?
+A. Ethanol has stronger covalent bonds.
+B. Propane is polar.
+C. Propane molecules are larger.
+D. Ethanol molecules form hydrogen bonds with each other.
+= D | Propane only has London forces. Ethanol has an O–H group, so it forms hydrogen bonds, which need more energy to overcome.
+
+@mc
+In paper chromatography a spot moves 3.6 cm and the solvent front moves 8.0 cm. What is the $R_F$ value?
+A. 0.36
+B. 0.45
+C. 2.2
+D. 4.4
+= B | $R_F$ = 3.6/8.0 = 0.45. $R_F$ is always less than 1.
+
+@mc
+What is the bond angle in methanal, {{HCHO}}, around the carbon atom?
+A. 90°
+B. 107°
+C. 109.5°
+D. 120°
+= D | Carbon has three electron domains (two C–H and one C=O), which is trigonal planar.
+
+@mc
+How many electrons are shared between the two nitrogen atoms in {{N2}}?
+A. 2
+B. 3
+C. 4
+D. 6
+= D | A triple bond is three shared pairs, which is six electrons.
+
+@mc
+Which pair of molecules both have bent shapes?
+A. {{H2O}} and {{CO2}}
+B. {{CO2}} and {{SO2}}
+C. {{BeCl2}} and {{H2S}}
+D. {{SO2}} and {{H2S}}
+= D | {{SO2}} (three domains, one lone pair) and {{H2S}} (four domains, two lone pairs) are both bent. {{CO2}} and {{BeCl2}} are linear.
+
+@mc
+Which molecule is polar?
+A. {{CO2}}
+B. {{BF3}}
+C. {{CHCl3}}
+D. {{CH4}}
+= C | In {{CHCl3}} the C–Cl and C–H dipoles do not cancel. The other three are symmetrical, so their bond dipoles cancel.
+
+@mc
+Which type of intermolecular force exists between all molecules?
+A. Hydrogen bonds
+B. Dipole–dipole forces
+C. London (dispersion) forces
+D. Ionic bonds
+= C | All molecules have electrons, which can form instantaneous dipoles that induce dipoles in neighbours.
+
+@mc
+Which compound is most soluble in water?
+A. Hexane
+B. Iodine
+C. Tetrachloromethane
+D. Methanol
+= D | Methanol's O–H group forms hydrogen bonds with water. The other substances are non-polar.
+
+@mc
+Which statement explains why diamond is hard?
+A. It contains strong ionic bonds.
+B. Every atom is joined by strong covalent bonds in a rigid three-dimensional network.
+C. Its layers are held by hydrogen bonds.
+D. It has delocalized electrons.
+= B | Breaking or scratching diamond requires many strong C–C covalent bonds to break.
+
+@mc
+What is the shape of the {{NH4+}} ion and the H–N–H bond angle?
+A. Trigonal pyramidal, 107°
+B. Trigonal planar, 120°
+C. Square planar, 90°
+D. Tetrahedral, 109.5°
+= D | Four bonding pairs and no lone pairs around N.
+
+@mc
+Which molecule contains exactly one lone pair on the central atom?
+A. {{CH4}}
+B. {{H2O}}
+C. {{PH3}}
+D. {{BCl3}}
+= C | P has five valence electrons: three in bonds to H and one lone pair. O in {{H2O}} has two lone pairs; C and B have none.
+
+@mc
+Butane (b.p. −1 °C) and 2-methylpropane (b.p. −12 °C) have the same molecular formula. Why does butane have the higher boiling point?
+A. Butane molecules are straight-chained and have a larger surface area of contact, so stronger London forces.
+B. Butane has hydrogen bonds.
+C. 2-methylpropane has more electrons.
+D. Butane is more polar.
+= A | Both have the same number of electrons, but branched molecules pack less closely, so their London forces are weaker.
+
+@mc
+How many electrons does the oxygen atom contribute to bonding in a molecule of water?
+A. 1
+B. 2
+C. 4
+D. 6
+= B | Oxygen forms two single bonds, sharing one of its electrons in each. Its other four valence electrons are lone pairs.
+
+@mc
+What happens when iodine sublimes?
+A. London forces between {{I2}} molecules are overcome.
+B. I–I covalent bonds break.
+C. Hydrogen bonds between {{I2}} molecules are overcome.
+D. Iodine atoms are ionized.
+= A | Changes of state of molecular substances overcome intermolecular forces; covalent bonds within molecules stay intact.
+
+@mc
+Which substance has a giant covalent structure?
+A. Iodine
+B. Silicon
+C. Sulfur, {{S8}}
+D. Buckminsterfullerene, {{C60}}
+= B | Silicon has a diamond-like network. Iodine, {{S8}} and {{C60}} are made of discrete molecules.
+
+@mc
+Which molecule has the smallest bond angle?
+A. {{H2O}}
+B. {{NH3}}
+C. {{CH4}}
+D. {{BF3}}
+= A | 104.5° in {{H2O}} (two lone pairs), compared with 107° ({{NH3}}), 109.5° ({{CH4}}) and 120° ({{BF3}}).
+
+@mc
+Which compound shows only London forces between its molecules?
+A. {{C2H6}}
+B. {{CH3Cl}}
+C. {{CH3OH}}
+D. {{CH3NH2}}
+= A | Ethane is non-polar. Methanol and methylamine form hydrogen bonds; chloromethane has dipole–dipole forces as well.
+
+@mc
+In thin-layer chromatography, which component moves furthest up a silica plate with a non-polar solvent?
+A. The most polar component
+B. The least polar component
+C. The component with the highest melting point
+D. The component with the greatest mass
+= B | Polar silica (stationary phase) holds polar components. A non-polar component spends more time in the non-polar mobile phase and moves furthest.
+
+@mc
+Which molecule contains a triple bond?
+A. {{C2H4}}
+B. {{CO2}}
+C. {{HCN}}
+D. {{H2CO}}
+= C | H–C≡N. Ethene and methanal contain double bonds; {{CO2}} has two double bonds.
+
+@mc
+Which statement about hydrogen bonding is correct?
+A. It occurs in all molecules that contain hydrogen.
+B. It is stronger than a covalent bond.
+C. It requires an H atom bonded to N, O or F and a lone pair on a nearby N, O or F atom.
+D. It occurs between molecules of hydrogen, {{H2}}.
+= C | H-bonding needs a highly electronegative atom to make H very δ+, and a lone pair on another small electronegative atom. It is weaker than a covalent bond.
+
+@mc
+Which molecule has the electron domain geometry tetrahedral but a molecular shape that is bent?
+A. {{SO2}}
+B. {{OF2}}
+C. {{CO2}}
+D. {{NH3}}
+= B | O has two bonding pairs and two lone pairs. {{SO2}} is bent with three domains (trigonal planar geometry).
+
+@mc
+Which property of fullerene, {{C60}}, is explained by its molecular structure?
+A. It dissolves in some non-polar solvents such as benzene.
+B. It is a good conductor like graphite.
+C. It has a very high melting point like diamond.
+D. It is harder than diamond.
+= A | {{C60}} molecules are held by London forces, so non-polar solvents can separate them. Electrons are delocalized only within each molecule, so it is a poor conductor.
+
+@mc
+What is the total number of valence electrons in a molecule of ethyne, {{C2H2}}?
+A. 6
+B. 8
+C. 10
+D. 14
+= C | 2 × 4 (C) + 2 × 1 (H) = 10. They form one C≡C triple bond and two C–H bonds (five pairs).
+
+@mc
+Which statement explains why the boiling points of the hydrides {{H2S}}, {{H2Se}} and {{H2Te}} increase down group 16?
+A. The number of electrons increases, so London forces increase.
+B. Hydrogen bonding increases.
+C. The molecules become less polar.
+D. The H–X bonds become stronger.
+= A | These hydrides do not form significant hydrogen bonds. Their boiling points rise with the number of electrons. Water is the exception because it forms hydrogen bonds.
+
+@mc
+Why does graphite conduct electricity while diamond does not?
+A. Graphite contains ions.
+B. Each carbon atom in graphite has one delocalized electron.
+C. Diamond has no free protons.
+D. Graphite has weaker covalent bonds.
+= B | Each C in graphite uses three electrons in covalent bonds; the fourth is delocalized across the layer. In diamond all four valence electrons are in localized bonds.
+
+@mc
+Which molecule has the highest boiling point?
+A. Pentane, {{CH3CH2CH2CH2CH3}}
+B. 2,2-dimethylpropane, {{C(CH3)4}}
+C. Ethoxyethane, {{C2H5OC2H5}}
+D. Butan-1-ol, {{CH3CH2CH2CH2OH}}
+= D | Butan-1-ol has an O–H group and forms hydrogen bonds. Ethoxyethane has dipole–dipole forces but no H on O; the alkanes have London forces only.
+
+@mc
+(HL) What is the formal charge on the nitrogen atom in the ammonium ion, {{NH4+}}?
+A. −1
+B. 0
+C. +4
+D. +1
+= D | Formal charge = valence electrons − nonbonding electrons − ½ bonding electrons = 5 − 0 − 4 = +1.
+
+@mc
+Which molecule obeys the octet rule for every atom?
+A. {{BF3}}
+B. {{PCl3}}
+C. {{BeCl2}}
+D. NO
+= B | P and each Cl have eight electrons. B in {{BF3}} has six, Be in {{BeCl2}} has four, and NO has an odd number of valence electrons (11).
+
+@sa 2
+Draw the Lewis formula of methanal, {{HCHO}}, showing all valence electrons, and state its shape.
+= C at the centre with single bonds to two H atoms and a double bond to O; two lone pairs on O [1]. Trigonal planar [1].
+
+@sa 3
+Deduce the Lewis formula and shape of phosphorus trichloride, {{PCl3}}, and predict its bond angle.
+= P with three single bonds to Cl, one lone pair on P, three lone pairs on each Cl [1]. Trigonal pyramidal [1]. About 107° (less than 109.5°) [1].
+
+@sa 2
+Explain why the bond angle in ammonia is smaller than in methane.
+= Both have four electron domains [1]; the lone pair on N repels more strongly than bonding pairs, pushing the N–H bonds closer together (107° vs 109.5°) [1].
+
+@sa 2
+Explain why carbon dioxide is non-polar although its C=O bonds are polar.
+= The C=O bonds are polar because O is more electronegative than C [1]; the molecule is linear/symmetrical, so the two bond dipoles are equal and opposite and cancel [1].
+
+@sa 2
+Describe the formation of the bond between {{NH3}} and {{BF3}} in the compound {{H3NBF3}}.
+= A coordination (dative) bond forms [1]; the lone pair on N is donated into the empty orbital on B, which has only six valence electrons [1].
+
+@sa 3
+Explain why the boiling point of water (100 °C) is much higher than that of hydrogen sulfide (−60 °C).
+= Water forms hydrogen bonds between molecules [1] because O is small and highly electronegative, with lone pairs; S is less electronegative, so {{H2S}} has only dipole–dipole and London forces [1]. More energy is needed to overcome the stronger hydrogen bonds [1].
+
+@sa 2
+Explain how London forces arise between non-polar molecules.
+= Random movement of electrons causes an uneven distribution, creating an instantaneous (temporary) dipole [1]; this induces a dipole in a neighbouring molecule, and the two dipoles attract [1].
+
+@sa 2
+Compare the structure and bonding of diamond and graphite.
+= Diamond: each C bonded covalently to four others in a tetrahedral 3D network [1]. Graphite: each C bonded to three others in hexagonal layers with delocalized electrons; layers held by London forces [1].
+
+@sa 2
+Explain why graphite is used as a lubricant and in pencils.
+= The layers are held together only by weak London forces [1], so they slide easily over each other/flake off onto paper [1].
+
+@sa 2
+Predict, with a reason, which has the higher boiling point: propanone, {{CH3COCH3}}, or butane, {{C4H10}}. (Both have similar numbers of electrons.)
+= Propanone [1]; it is polar (C=O) so it has dipole–dipole forces in addition to London forces; butane has only London forces [1].
+
+@sa 2
+Define electronegativity and state the trend across period 2.
+= The relative attraction of an atom for a shared pair of electrons in a covalent bond [1]. Increases from Li to F (nuclear charge increases, atomic radius decreases) [1].
+
+@sa 2
+Draw a diagram to show a hydrogen bond between two molecules of methanol, {{CH3OH}}.
+= Two methanol molecules with the O–H hydrogen (δ+) of one aligned towards a lone pair on the O (δ−) of the other [1]; hydrogen bond shown as a dashed line, with O–H···O roughly linear [1].
+
+@sa 2
+Explain why silicon dioxide has a very high melting point.
+= It is a giant covalent network: each Si bonded to four O atoms, each O to two Si [1]; melting requires breaking many strong Si–O covalent bonds [1].
+
+@sa 2
+Explain why ethanol dissolves in water but hexane does not.
+= Ethanol forms hydrogen bonds with water through its O–H group [1]; hexane is non-polar and cannot form hydrogen bonds with water, so it cannot replace the hydrogen bonds between water molecules [1].
+
+@sa 2
+Deduce the number of bonding pairs and lone pairs around the central atom in (a) {{H2S}}, (b) {{SiCl4}}.
+= (a) 2 bonding pairs, 2 lone pairs [1]. (b) 4 bonding pairs, 0 lone pairs [1].
+
+@sa 2
+State and explain the shape of a molecule of sulfur dioxide, {{SO2}}, assuming three electron domains around sulfur.
+= Bent (V-shaped) [1]; three domains (two bonding domains and one lone pair) give a trigonal planar arrangement, and the lone pair makes the shape bent, about 117–119° [1].
+
+@sa 2
+Explain why the boiling points of the alkanes increase as the chain length increases.
+= More electrons/larger surface area as chains get longer [1]; stronger London forces need more energy to overcome [1].
+
+@sa 2
+In a chromatography experiment the solvent front moves 7.5 cm. A dye has an $R_F$ of 0.62. Calculate the distance moved by the dye and state why the starting line is drawn in pencil.
+= 0.62 × 7.5 = 4.7 cm [1]. Pencil (graphite) does not dissolve in the solvent and run with the samples, while ink would [1].
+
+@sa 2
+State two properties of graphene and relate each to its structure.
+= Very strong (many strong covalent C–C bonds in the sheet) [1]; excellent electrical conductor (delocalized electrons across the sheet) / very thin and light / almost transparent (one atom thick) [1].
+
+@sa 2
+Explain why hydrogen chloride has a higher boiling point than fluorine although the molecules have similar numbers of electrons.
+= HCl is polar (Cl much more electronegative than H) [1], so it has dipole–dipole forces as well as London forces; {{F2}} is non-polar with only London forces [1].
+
+@sa 3
+(HL) Draw two resonance structures for the nitrate ion, {{NO3-}}, and explain why all three N–O bonds have the same length.
+= Each structure: N with one double bond to O and two single bonds to {{O-}}, all atoms with octets [1]; the double bond in different positions in each [1]. The π electrons are delocalized over all three bonds, so each bond is intermediate between single and double [1].
+
+@sa 2
+Ice is less dense than liquid water. Explain this in terms of hydrogen bonding.
+= In ice each water molecule forms four hydrogen bonds in an open tetrahedral lattice [1]; when ice melts some hydrogen bonds break and molecules can pack closer together, so the liquid is denser [1].
+
+@st 8 Shapes of molecules
+Consider the molecules {{BCl3}}, {{NCl3}} and {{SCl2}}.
+(a) Deduce the Lewis formula of each molecule. [3]
+(b) Predict the shape and bond angle of each molecule. [3]
+(c) Explain why {{BCl3}} and {{NCl3}} have different shapes although both have three chlorine atoms bonded to the central atom. [2]
+= (a) {{BCl3}}: B with three single bonds, no lone pair on B (6 electrons) [1]; {{NCl3}}: N with three single bonds and one lone pair [1]; {{SCl2}}: S with two single bonds and two lone pairs; all Cl atoms have three lone pairs [1].
+(b) {{BCl3}}: trigonal planar, 120° [1]; {{NCl3}}: trigonal pyramidal, about 107° [1]; {{SCl2}}: bent, about 104° (less than 109.5°) [1].
+(c) B has three electron domains and N has four (one lone pair) [1]; the domains repel to be as far apart as possible, giving planar 120° for three and a tetrahedral arrangement for four, so {{NCl3}} is pyramidal [1].
+
+@st 8 Hydrides of groups 14 to 17
+The boiling points of period 2 and period 3 hydrides are: {{CH4}} −162 °C, {{NH3}} −33 °C, {{H2O}} 100 °C, {{HF}} 20 °C; {{SiH4}} −112 °C, {{PH3}} −88 °C, {{H2S}} −60 °C, {{HCl}} −85 °C.
+(a) Explain why {{SiH4}} has a higher boiling point than {{CH4}}. [2]
+(b) Explain why {{NH3}}, {{H2O}} and {{HF}} have higher boiling points than the period 3 hydrides of the same group. [2]
+(c) Explain why water has a higher boiling point than hydrogen fluoride even though the F–H bond is more polar. [2]
+(d) Identify the types of intermolecular force between {{PH3}} molecules. [1]
+(e) State the shape of {{PH3}}. [1]
+= (a) Both are non-polar, with London forces only [1]; {{SiH4}} has more electrons, so stronger London forces [1].
+(b) N, O and F are small and highly electronegative with lone pairs, so the period 2 hydrides form hydrogen bonds [1]; the period 3 hydrides do not, and hydrogen bonds are stronger than the dipole–dipole/London forces [1].
+(c) Each {{H2O}} molecule has two H atoms and two lone pairs, so it can form an average of two hydrogen bonds per molecule [1]; HF has three lone pairs but only one H, so on average only one hydrogen bond per molecule [1].
+(d) London forces and dipole–dipole forces (no hydrogen bonding) [1].
+(e) Trigonal pyramidal [1].
+
+@st 7 Paper chromatography of food dyes
+A student uses paper chromatography with water as the solvent to investigate a green food colouring. Two spots form: a blue spot that moves 6.3 cm and a yellow spot that moves 2.1 cm. The solvent front moves 9.0 cm.
+(a) Calculate the $R_F$ value of each spot. [2]
+(b) State the stationary and mobile phases. [2]
+(c) Identify which dye has the greater affinity for the stationary phase, giving a reason. [2]
+(d) Suggest why the spot of colouring must be above the solvent level at the start. [1]
+= (a) Blue: 6.3/9.0 = 0.70 [1]; yellow: 2.1/9.0 = 0.23 [1].
+(b) Stationary: water held in/on the cellulose fibres of the paper [1]; mobile: the solvent (water) moving up the paper [1].
+(c) The yellow dye [1]; it has the lower $R_F$, so it spends more time attracted to the paper and less time dissolved in the moving solvent [1].
+(d) Otherwise the dye would dissolve into the solvent in the beaker instead of moving up the paper [1].
+
+@st 7 Carbon allotropes
+Diamond, graphite, graphene and fullerene ({{C60}}) are allotropes of carbon.
+(a) Define the term allotrope. [1]
+(b) Explain why diamond has a higher melting point than {{C60}}. [2]
+(c) Explain why graphene conducts electricity. [2]
+(d) Suggest why graphite conducts electricity much better along its layers than across them. [2]
+= (a) Different structural forms of the same element in the same physical state [1].
+(b) Melting diamond requires breaking strong covalent bonds throughout the network [1]; melting {{C60}} only overcomes weak London forces between molecules [1].
+(c) Each C is bonded to three others [1]; the fourth valence electron is delocalized and can move across the sheet [1].
+(d) The delocalized electrons can move freely within each layer [1]; the layers are far apart and held by weak forces, so electrons cannot easily move from one layer to the next [1].
+
+@st 6 Polarity
+Consider {{CH2F2}} and {{CF4}}.
+(a) State which bond in these molecules is polar and indicate the partial charges. [1]
+(b) Explain why {{CH2F2}} is polar but {{CF4}} is not. [2]
+(c) Predict which compound is more soluble in water, giving a reason. [2]
+(d) Identify the type of intermolecular force present in {{CF4}}. [1]
+= (a) C–F: Cδ+ and Fδ− [1].
+(b) {{CF4}} is tetrahedral with four identical C–F dipoles that cancel [1]; in {{CH2F2}} the C–H and C–F dipoles are different, so they do not cancel and there is a net dipole [1].
+(c) {{CH2F2}} [1]; as a polar molecule it can form dipole–dipole/dipole–induced dipole attractions with water (and accept H-bonds from water to F) [1].
+(d) London forces [1].
+
+@st 6 Bond length and strength
+Bond lengths/pm and bond enthalpies/kJ mol⁻¹: C–C 154, 346; C=C 134, 614; C≡C 120, 839.
+(a) Explain why the C≡C bond is shorter than the C=C bond. [2]
+(b) Explain why the C=C bond enthalpy is less than twice the C–C bond enthalpy. [2]
+(c) Predict how the C–O bond length in methanol compares with the C=O bond length in methanal, giving a reason. [2]
+= (a) A triple bond has three shared pairs/more electron density between the nuclei [1]; the greater attraction pulls the nuclei closer together [1].
+(b) The second bond in C=C (the π bond) is weaker than the first [1]; its electrons are further from the line between the nuclei/overlap is less effective [1].
+(c) C–O is longer [1]; a single bond has fewer shared electrons pulling the nuclei together than a double bond [1].
+
+@st 7 Comparing solids
+Four white solids are tested. A: m.p. 1710 °C, insoluble in water, non-conductor. B: m.p. 80 °C, insoluble in water, soluble in hexane, non-conductor. C: m.p. 801 °C, soluble in water, conducts when molten. D: m.p. 146 °C, soluble in water, solution does not conduct.
+(a) Identify which solid has a giant covalent structure, giving a reason. [2]
+(b) Identify which solid is a non-polar molecular substance. [1]
+(c) Suggest a type of intermolecular force that explains why D dissolves in water. [1]
+(d) Suggest an identity for A and for C. [2]
+(e) Explain why solution D does not conduct electricity. [1]
+= (a) A [1]: very high melting point (strong covalent bonds broken) and does not conduct or dissolve [1].
+(b) B [1].
+(c) Hydrogen bonding between D and water (D is polar with O–H/N–H groups) [1].
+(d) A: silicon dioxide [1]; C: sodium chloride [1].
+(e) D is molecular: it dissolves as neutral molecules, so there are no ions to carry charge [1].

@@ -1,0 +1,292 @@
+title: 1.3 Business objectives
+subject: IB Business Management SL · Original question bank
+note: Original questions for Unit 1.3 of the current IB Business Management guide (first assessment 2024), SL content only, with links to the key concepts of change, ethics and sustainability. All businesses, people and places are invented, and amounts are in dollars unless stated. 10-mark parts include indicative content and a level guide.
+intro: A **vision statement** describes what an organization hopes to become in the long term (its aspiration); a **mission statement** states its fundamental purpose: what it does, for whom and how.
+intro: **Aims** are broad, long-term intentions; **objectives** are specific, measurable targets set to achieve the aims.
+intro: **Strategic** objectives are long-term goals for the whole organization; **tactical** objectives are medium-term goals for a department or function; **operational** objectives are short-term, day-to-day targets for teams or individuals.
+intro: SMART objectives are Specific, Measurable, Achievable, Realistic (relevant) and Time-bound.
+intro: **Ethical objectives** are based on moral principles (e.g. fair pay, honest marketing, cutting pollution). **Corporate social responsibility (CSR)** means a business takes responsibility for its impact on society and the environment, beyond what the law requires.
+intro: Objectives change because of internal factors (new owners or managers, finance, performance) and external factors (economic conditions, competitors, technology, laws, social attitudes).
+
+@mc
+Which statement is most likely to be a business's **vision** statement rather than its mission statement?
+A. "We supply fresh, locally grown vegetables to restaurants within 50 km of our farms."
+B. "To be the region's most trusted name in sustainable food within a generation."
+C. "We deliver every order within 24 hours and refund any customer who is not satisfied."
+D. "We employ local growers, pay fair prices and use only electric delivery vans."
+= B | A vision statement is a short, inspirational description of what the organization wants to become in the long term. The other statements describe what the business does now, for whom and how (its purpose and methods), which is the role of a mission statement or of specific operating policies.
+
+@mc
+Which objective for a chain of gyms is SMART?
+A. To become the most popular gym chain in the country as soon as possible
+B. To improve customer satisfaction significantly over the coming months
+C. To open more new gyms each year than any competitor in the region
+D. To raise membership from 18 000 to 21 000 by 31 December next year
+= D | A specific membership target (from 18 000 to 21 000, a rise of about 17%) with a deadline is specific, measurable and time-bound, and is plausibly achievable. "As soon as possible" and "over the coming months" have no clear deadline, "significantly" cannot be measured, and the target relative to competitors has no time limit and depends on rivals' decisions.
+
+@mc
+A furniture manufacturer sets the objective: "Achieve 20% of the national market for office furniture by 2032." What type of objective is this?
+A. Strategic
+B. Tactical
+C. Operational
+D. Ethical
+= A | A long-term target for the whole business, about its position in the market over several years, is a strategic objective. Tactical objectives are medium-term goals for a function, operational objectives are short-term targets for teams or individuals, and nothing in the target is based on moral principles.
+
+@mc
+A supermarket sets the target: "Each checkout team will keep average queuing time below 4 minutes this week." What type of objective is this?
+A. Strategic, because it supports the long-term aim of customer satisfaction
+B. Tactical, because it concerns the operations department of the business
+C. Operational, because it is a short-term, day-to-day target for a team
+D. Ethical, because it shows that the supermarket cares about its customers
+= C | A short-term target for a team's day-to-day work is an operational objective. Supporting a long-term aim does not make a target strategic, a tactical objective would be a medium-term goal for a whole department, and good customer service is a commercial goal rather than one based on moral principles.
+
+@mc
+Which statement best describes the difference between aims and objectives?
+A. Aims are broad, long-term intentions; objectives are specific, measurable targets.
+B. Aims are set by junior managers; objectives are set by the board of directors.
+C. Aims are measurable targets; objectives describe the purpose of the business.
+D. Aims apply only to non-profit organizations; objectives apply only to companies.
+= A | Aims state in general terms where the business wants to go, while objectives turn the aims into precise, measurable targets. The descriptions of aims and objectives are reversed in one statement, aims are usually set at the top of the organization, and both are used by all types of organization.
+
+@mc
+Which of the following is the best example of an **ethical objective**?
+A. To increase the dividend paid to shareholders by 5% a year
+B. To reduce the cost of raw materials by switching to a cheaper supplier
+C. To meet the legal minimum wage for all staff by the deadline in the new law
+D. To buy cocoa only from farms that are verified not to use child labour
+= D | An ethical objective is based on moral principles and goes beyond what the law requires, such as refusing to buy from suppliers that use child labour. Paying the legal minimum wage is a legal requirement, not a voluntary ethical choice. Raising dividends and cutting costs are financial objectives.
+
+@mc
+Last year Larsen Paints had sales of \$3.6 million in a market worth \$30 million. Its objective for next year is a 15% market share. The market is forecast to grow by 10%. What value of sales does Larsen need next year?
+A. \$4.14 million
+B. \$4.50 million
+C. \$4.95 million
+D. \$5.40 million
+= C | Next year's market = \$30 million × 1.10 = \$33 million, so 15% of it is \$4.95 million. \$4.50 million is 15% of this year's market (it ignores the growth), \$4.14 million wrongly adds 15% to Larsen's current sales, and \$5.40 million wrongly increases current sales by half.
+
+@mc
+In 2022 a cement company emitted 48 000 tonnes of CO₂ and set an objective to cut emissions by 25% by 2026. In 2025 it emitted 38 400 tonnes. By how many more tonnes must emissions fall to meet the objective?
+A. 1 200
+B. 2 400
+C. 9 600
+D. 12 000
+= B | The target is 75% of 48 000 = 36 000 tonnes, so emissions must fall by a further 38 400 − 36 000 = 2 400 tonnes. 12 000 tonnes is the whole planned reduction (25% of 48 000), 9 600 tonnes is the reduction already achieved, and 1 200 tonnes halves the correct figure.
+
+@mc
+During a severe recession, a growing restaurant chain changes its objective from "open 12 new outlets" to "keep cash reserves above \$2 million". Which factor best explains the change?
+A. An external economic factor that threatens the firm's survival
+B. An internal decision to improve the chain's ethical reputation
+C. A new law that limits the number of outlets a chain can open
+D. A rise in the number of restaurant customers in the economy
+= A | A recession is an external economic change: falling customer spending makes expansion risky, so the objective changes from growth to survival and protecting cash. The new objective has nothing to do with ethics, no law about outlets is mentioned, and a recession usually reduces, not increases, customer numbers.
+
+@mc
+Which is the most likely **disadvantage** for a business of adopting a strong CSR policy?
+A. Customers who care about the environment become more loyal to the brand.
+B. Some costs rise, so profit may fall in the short term.
+C. Talented job applicants are more attracted to the business.
+D. The risk of fines and bad publicity from breaking laws falls.
+= B | CSR policies such as paying suppliers fairly, cutting emissions or using recycled materials often raise costs, which may reduce short-term profit and cause conflict with shareholders. Customer loyalty, easier recruitment and lower legal risk are benefits of CSR, not disadvantages.
+
+@mc
+Which sequence runs from the most general to the most specific statement of what an organization wants to achieve?
+A. Mission, vision, operational objectives, tactical objectives, strategic objectives
+B. Vision, mission, tactical objectives, strategic objectives, operational objectives
+C. Vision, mission, strategic objectives, tactical objectives, operational objectives
+D. Strategic objectives, vision, mission, tactical objectives, operational objectives
+= C | The vision (long-term aspiration) is the most general; the mission states the purpose; strategic objectives set long-term targets for the whole organization; tactical objectives turn these into medium-term targets for functions; operational objectives are short-term, specific targets. The other sequences put the levels of objective in the wrong order or place objectives above the vision.
+
+@sa 2
+Define the term *mission statement*.
+= Award [1] for a statement of the fundamental purpose of an organization [1] and [1] for further detail, e.g. it says what the business does, for whom and how, and the values it follows, guiding decisions in the present.
+
+@sa 2
+Define the term *vision statement*.
+= Award [1] for a statement of what the organization aspires to be or achieve [1] and [1] for the idea that it is long term and inspirational, giving a sense of direction rather than a measurable target [1].
+
+@sa 2
+Outline the difference between a *strategic objective* and a *tactical objective*.
+= Award [1] for strategic: a long-term objective for the whole organization, set by senior management (e.g. become market leader in five years). Award [1] for tactical: a medium-term objective, often for a department or function, that helps achieve the strategic objective (e.g. increase online sales by 15% next year).
+
+@sa 4
+A café owner says: "Our objective is to sell more coffee." Rewrite this as a SMART objective and explain how your objective meets **two** of the SMART criteria.
+= Award [2] for a SMART objective, e.g. "To increase the number of coffees sold from an average of 300 to 345 a day (15%) by the end of June next year." Award [1] for an objective that is improved but lacks a figure or a deadline.
+Award [1] for each of two criteria explained using the objective, e.g. measurable: the number of coffees sold per day can be counted and compared with 345; time-bound: the deadline of the end of June tells staff when it must be achieved; specific: it names one product and one target.
+
+@sa 2
+Define the term *corporate social responsibility (CSR)*.
+= Award [1] for the idea that a business considers the effects of its activities on society and the environment (all stakeholders, not just shareholders) [1] and [1] for acting beyond its legal obligations, e.g. voluntary actions to reduce pollution or support local communities [1].
+
+@sa 4
+Explain **two** benefits for a business of setting ethical objectives.
+= Award [1] for each benefit identified and [1] for its explanation, ×2, e.g.
+- Better reputation and customer loyalty, allowing higher prices or higher sales as consumers increasingly favour responsible firms.
+- Easier recruitment and better staff motivation and retention, because employees want to work for a responsible employer.
+- Attracts ethical investors and lenders.
+- Lower risk of legal action, fines, boycotts or bad publicity.
+- Long-term cost savings, e.g. from using less energy or packaging.
+
+@sa 4
+Explain **two** reasons why a business may change its objectives.
+= Award [1] for each reason identified and [1] for its explanation, ×2, e.g.
+- Economic change: in a recession the business may switch from growth to survival or cost-cutting.
+- New competition or new technology: objectives may change to protect market share or to invest in innovation.
+- New owners or leaders with different priorities, e.g. after a takeover or a change of CEO.
+- Changing social attitudes or new laws, e.g. pressure to set environmental objectives.
+- Performance: objectives already achieved, or found to be unrealistic, are revised.
+
+@sa 4
+Explain **two** limitations of mission statements.
+= Award [1] for each limitation identified and [1] for its explanation, ×2, e.g.
+- Often vague or generic ("we put customers first"), so they give little practical guidance and could apply to any firm.
+- Used as public relations: the business may not act on its stated values, which can cause cynicism among staff and customers.
+- Staff may not know or understand the statement, so it does not influence their behaviour.
+- They may become outdated as the business and its environment change, if not revised.
+
+@sa 3
+The Saltmere Inn hotel group has 250 rooms open 365 days a year. Its tactical objective is to raise occupancy from 72% to 80% next year.
+(a) Calculate the number of room-nights sold this year. [1]
+(b) Calculate the additional room-nights the group must sell next year to meet its objective. [2]
+= (a) 250 × 365 × 0.72 = 65 700 room-nights [1].
+(b) Target: 250 × 365 × 0.80 = 73 000 room-nights [1]; additional room-nights = 73 000 − 65 700 = 7 300 [1].
+Accept 250 × 365 × 0.08 = 7 300 for [2]. ECF from (a).
+
+@sa 2
+A supermarket chain has the strategic objective of halving its food waste by 2030. Outline **one** operational objective that a store manager could set to support it.
+= Award [1] for a relevant short-term, specific target for a store team and [1] for a link to the strategic objective, e.g. "Reduce bread thrown away each day from 40 loaves to 25 this month by baking smaller batches in the afternoon", which reduces the store's contribution to the chain's food waste. Do not award marks for a long-term or company-wide objective.
+
+@sa 4
+Explain **two** reasons why CSR objectives may conflict with the objective of maximizing profit.
+= Award [1] for each reason identified and [1] for its explanation, ×2, e.g.
+- Higher costs: paying fair prices to suppliers, a living wage or using sustainable materials raises unit costs and reduces margins unless prices rise.
+- Lost opportunities: refusing profitable but unethical contracts or markets reduces revenue.
+- Investment in cleaner technology uses funds that could earn a higher financial return elsewhere.
+- Shareholders seeking short-term dividends may oppose CSR spending whose benefits (reputation, loyalty) are long-term and hard to measure.
+
+@sa 4
+Explain **two** reasons why stakeholders may be sceptical about a company's claims to be socially responsible.
+= Award [1] for each reason identified and [1] for its explanation, ×2, e.g.
+- Greenwashing: some firms exaggerate small environmental actions in their marketing while their main activities still cause harm.
+- CSR claims are often voluntary and not independently checked or audited.
+- Past scandals (e.g. pollution or poor conditions at suppliers) reduce trust in new promises.
+- CSR spending may be small compared with the company's advertising or profits, suggesting it is mainly public relations.
+
+@sa 2
+Outline **one** way in which the objectives of a for-profit social enterprise differ from those of a profit-maximizing company.
+= Award [1] for the social enterprise putting a social or environmental purpose first and [1] for the difference in the use of profit, e.g. it reinvests most of its surplus in its social aims, while a profit-maximizing company aims to earn the highest return for its shareholders.
+
+@st 18 Ondara Coffee Co
+Ondara Coffee Co roasts coffee beans and sells them to cafés and supermarkets in the country of Belcastra. Its mission statement is: "To roast great coffee and build lasting partnerships with the farmers who grow it." Last year Ondara sold 400 000 kg of roasted coffee at an average price of \$16 per kg.
+The marketing director proposes the objective: "From next year, buy all beans from certified ethical sources." Certified beans guarantee farmers a minimum price and ban child labour, but cost \$0.90 more per kg. The director believes Ondara could raise its average price by 5% without losing sales.
+| Information | Value |
+|---|---|
+| Ondara's profit last year | \$1.1 million |
+| Share of Ondara's customers who say ethical sourcing affects their choice | 38% |
+| Price of the main rival's coffee | \$15 per kg |
+The finance director warns that a recent rise in world coffee prices has already reduced profit, and that the 5% price rise may push some supermarkets to switch to the cheaper rival.
+(a) Define the term *ethical objective*. [2]
+(b) Calculate the extra annual cost of buying certified beans, assuming sales stay at 400 000 kg. [2]
+(c) Explain whether the marketing director's proposal is a SMART objective. [4]
+(d) Discuss whether Ondara Coffee Co should adopt the ethical sourcing objective. [10]
+= (a) A target based on moral principles (doing what is right) [1] that goes beyond legal requirements, e.g. ensuring fair treatment of suppliers or workers [1].
+(b) 400 000 × \$0.90 [1] = \$360 000 [1].
+(c) Award up to [4] for a judgement supported by analysis of the SMART criteria, e.g. it is specific (all beans, certified sources) [1], measurable (share of beans certified) [1] and partly time-bound ("from next year") [1]; but its achievability and realism are uncertain, given the extra \$360 000 cost and whether enough certified beans are available [1]. Accept a judgement either way if justified.
+(d) Indicative content.
+For adopting:
+- Fits the mission ("lasting partnerships with farmers") and reflects ethics and sustainability: a guaranteed minimum price for farmers and no child labour.
+- 38% of customers say ethical sourcing affects their choice; it could differentiate Ondara from the rival priced at \$15.
+- A 5% price rise would add about \$16 × 400 000 × 5% = \$320 000 of revenue, covering most of the \$360 000 extra cost; reputation and loyalty may improve in the long term.
+Against:
+- Net effect is roughly −\$40 000 even if sales hold; if supermarkets switch to the cheaper rival, profit (\$1.1 million, already reduced) could fall further.
+- 62% of customers say ethical sourcing does not affect their choice; supermarkets are price sensitive.
+- Possible shortage of certified beans; certification and auditing costs.
+Conclusion: a justified judgement, e.g. adopt gradually (certified beans for a premium range first), use the mission and certification in marketing, and review prices; or delay until coffee prices fall.
+Level guide: 1–2 generic points; 3–4 one-sided, little use of the case; 5–6 both sides with some use of the data, weak conclusion; 7–8 balanced, uses the data (cost, revenue, 38%) and ethical issues, partly justified conclusion; 9–10 balanced, well-integrated analysis with a clear, justified conclusion.
+
+@st 16 Pelion Fashion
+Pelion Fashion is a publicly held clothing retailer with 420 stores. Until 2024 its objectives focused on growth and cost cutting, and it bought most clothes from the lowest-cost factories it could find. In 2025 a fire at a supplier's factory in another country injured 60 workers, and reporters found locked fire exits and unpaid overtime. Pelion's sales fell by 9% in the following six months, and its share price fell by 22%.
+The new chief executive, Marta Solberg, has announced new objectives: every supplier factory will be independently inspected for safety by 2027; Pelion will publish a list of its suppliers; and 30% of its clothing will use recycled fibres by 2030. Some shareholders say these changes will raise costs and reduce dividends, and that customers will soon forget the scandal.
+(a) Define the term *corporate social responsibility (CSR)*. [2]
+(b) Explain **two** reasons why Pelion Fashion changed its objectives. [4]
+(c) Evaluate Pelion Fashion's decision to adopt the new CSR objectives. [10]
+= (a) The idea that a business should take responsibility for the effects of its decisions on society and the environment [1], acting beyond its legal obligations [1].
+(b) Award [1] for each reason identified and [1] for its explanation in context, ×2, e.g.
+- Reputation damage: the factory fire and reports of unsafe conditions reduced sales by 9%, so restoring trust became a priority.
+- Pressure from investors: the 22% fall in the share price showed that unethical sourcing was a financial risk.
+- A new chief executive with different priorities.
+- Changing social attitudes: consumers increasingly expect responsible supply chains and sustainable materials.
+(c) Indicative content.
+Strengths of the decision:
+- Rebuilds reputation and trust; may recover lost sales and support the share price in the long term.
+- Independent inspections reduce the risk of another disaster; publishing suppliers shows transparency and makes claims credible.
+- Recycled fibres address sustainability and may attract younger customers; easier staff recruitment.
+Weaknesses and risks:
+- Higher costs for inspections, safer factories and recycled fibres; prices may rise or margins fall, and dividends may be cut, causing conflict with shareholders.
+- If targets are missed, publishing suppliers could expose Pelion to further criticism.
+- Customers may forget the scandal and keep buying on price, as some shareholders argue.
+Conclusion: a justified judgement, e.g. a sound long-term decision because the scandal showed that unethical sourcing threatens sales and share value, provided the targets are met and communicated honestly.
+Level guide: 1–2 generic points about CSR; 3–4 one-sided, limited use of the case; 5–6 strengths and weaknesses with some use of the case, weak conclusion; 7–8 balanced evaluation using the data (9%, 22%) and stakeholder views, partly justified conclusion; 9–10 balanced, well-applied evaluation with a clear, justified conclusion.
+
+@st 10 Marrow Bay Hotels
+Marrow Bay Hotels owns four hotels on the coast of Estravia. Its vision is "to be the first choice for coastal holidays in Estravia". The table shows some of its objectives for 2025 and the results.
+| Objective | Target | Result in 2025 |
+|---|---|---|
+| Open three new hotels | By 2028 | One opened |
+| Raise the average room rate from \$140 | \$155 by end of 2025 | \$149 |
+| Average check-in time at reception | Under 5 minutes | 7 minutes |
+| Occupancy rate | 80% | 74% |
+Two new hotels by rivals opened nearby in 2025, and Marrow Bay found it difficult to recruit reception staff during the summer.
+(a) Distinguish between the strategic objective and the operational objective in the table. [2]
+(b) Calculate the percentage increase in the average room rate that was achieved in 2025. [2]
+(c) Explain **two** reasons why Marrow Bay Hotels did not meet some of its objectives in 2025. [4]
+(d) Outline **one** way in which the objective for the average room rate could be revised. [2]
+= (a) Award [1] for identifying "open three new hotels by 2028" as strategic: long term and for the whole business. Award [1] for identifying "check-in time under 5 minutes" as operational: a short-term, day-to-day target for reception staff.
+(b) (149 − 140) ÷ 140 × 100 [1] = 6.43% [1] (accept 6.4%). Accept comparison with the target of 10.7% as further evidence but no extra mark.
+(c) Award [1] for each reason identified and [1] for its explanation in context, ×2, e.g.
+- New competition: two rival hotels opened nearby, which limited price increases (\$149 instead of \$155) and reduced occupancy (74% instead of 80%).
+- Staff shortages: difficulty recruiting reception staff increased check-in times to 7 minutes.
+- The targets may have been unrealistic (not SMART), e.g. a 10.7% rate rise in one year.
+(d) Award [1] for a revision and [1] for its justification, e.g. lower the target to \$152 or extend the deadline to 2026, because the new competitors make \$155 unrealistic; or keep \$155 but link it to added services that justify the price.
+
+@st 20 Tessaline Toys
+Tessaline Toys makes plastic building-block sets in a factory in Corland and sells about 1.2 million sets a year, mainly through toy shops and supermarkets. Profit last year was \$1.8 million. The company has a strong brand among parents, and its sets have won two safety awards. However, its machines are old, and sales are flat.
+Environmental groups have criticised the toy industry for using new plastic made from oil. The government of Corland is considering a tax on products made from new plastic, and several rivals have launched ranges made from plant-based or recycled materials. A survey found that 46% of parents would pay more for a toy made from recycled materials.
+Tessaline's directors are considering a new objective: "All sets will be made from 100% recycled plastic by 2028." This would raise the cost per set from \$2.40 to \$2.85, and the factory would need \$1.5 million of new moulding equipment.
+(a) Define the term *aim*. [2]
+(b) Calculate the effect on annual profit of the higher cost per set, assuming sales and prices stay the same. [2]
+(c) Construct a SWOT analysis for Tessaline Toys. [6]
+(d) Recommend whether Tessaline Toys should adopt the recycled plastic objective. [10]
+= (a) A broad, general statement of what a business intends to achieve [1] in the long term, not measurable on its own; objectives turn aims into targets [1].
+(b) Extra cost = (\$2.85 − \$2.40) × 1.2 million = \$540 000 [1], so profit falls from \$1.8 million to \$1.26 million (a fall of 30%) [1].
+(c) Award [1] for each relevant point applied to Tessaline, up to [6], with a maximum of [2] per quadrant; at least one point is needed in each quadrant for full marks, e.g.
+- Strengths: strong brand among parents; two safety awards; profitable (\$1.8 million).
+- Weaknesses: old machines; flat sales; dependence on new plastic made from oil.
+- Opportunities: 46% of parents would pay more for recycled toys; a recycled range could differentiate the brand.
+- Threats: possible government tax on new plastic; rivals' plant-based and recycled ranges; criticism from environmental groups.
+Award a maximum of [4] if points are generic or placed in the wrong quadrant (e.g. a tax as a weakness).
+(d) Indicative content.
+For adopting:
+- Reduces the threat of the possible plastic tax and of reputational damage; responds to rivals' sustainable ranges and to 46% of parents willing to pay more; links to sustainability and ethics.
+- Could restart flat sales and justify a higher price; replacing old machines may also improve efficiency.
+Against:
+- Extra \$540 000 a year cuts profit by 30% unless prices rise; plus \$1.5 million of equipment; 54% of parents would not pay more.
+- Supermarkets and toy shops may resist higher prices; recycled plastic supply and quality (safety awards) must be assured.
+- 2028 deadline may be ambitious.
+Conclusion: a justified recommendation, e.g. adopt, with a phased target (e.g. 50% by 2026) and a modest price rise, since the tax and rivals make inaction risky; or delay until the tax decision and costs are clearer.
+Level guide: 1–2 generic points; 3–4 one-sided, little use of the case; 5–6 both sides with some use of the data, weak recommendation; 7–8 balanced, uses the data (profit effect, 46%, tax, rivals) and the key concept of sustainability, partly justified recommendation; 9–10 balanced, well-integrated analysis with a clear, justified recommendation.
+
+@st 8 Hartwell Community Bank
+Hartwell Community Bank was founded 70 years ago to provide savings accounts and home loans to families in the industrial town of Hartwell. Its old mission statement was: "To help working families in Hartwell save and own their homes." In recent years the town's factories have closed, many young people have moved away, and most customers now bank online. Competition from large online banks has also grown.
+Last year the bank's board adopted a new mission statement: "To give every customer simple, fair banking that supports the communities of the Hartwell region, online and in person." It also set new objectives, including lending \$20 million to small local businesses by 2028 and opening 24-hour online support.
+(a) Explain **two** features of an effective mission statement, with reference to Hartwell Community Bank. [4]
+(b) Explain **two** reasons why Hartwell Community Bank changed its mission and objectives. [4]
+= (a) Award [1] for each feature identified and [1] for its application to the bank, ×2, e.g.
+- States the purpose clearly: "simple, fair banking" tells staff and customers what the bank does.
+- Identifies customers or stakeholders: "every customer" and "communities of the Hartwell region", wider than the old "working families".
+- Reflects values: fairness and community support guide decisions.
+- Up to date and realistic: reflects online and in-person banking.
+(b) Award [1] for each reason identified and [1] for its explanation in context, ×2, e.g.
+- Economic and social change: factories closed and young people left, so the old customer base of working families shrank.
+- Technological change: most customers now bank online, so the bank must offer online services.
+- Increased competition from large online banks requires a clearer, differentiated purpose (fairness, local community).
+- New opportunities: lending to small local businesses replaces lost demand for home loans.

@@ -1,0 +1,12 @@
+Read /home/user/qbank/AGENT_SPEC.md first and follow it exactly. Your assignment:
+
+Agent ID: t1 (top-up). Subject line for every file: "IB Mathematics: Analysis and Approaches HL · Original question bank".
+Folder: /home/user/qbank/work/t1 (lint with: node /home/user/qbank/tools/build.js /home/user/qbank/work/t1 /home/user/qbank/work/t1-out --no-pdf). File numbers 50–54.
+Target: at least 90 questions in total (aim ~100), over 4 files of about 25 questions each.
+
+Purpose: bring the Math bank to about 1000 questions. Do NOT repeat the single-topic files that exist already (list: ls /home/user/qbank/stage/math and /home/user/qbank/work/m*). Write mixed, exam-style files that combine topics:
+- 50 Mixed review: number, algebra and functions (Topics 1–2, SL and AHL).
+- 51 Mixed review: geometry, trigonometry and vectors (Topic 3).
+- 52 Mixed review: statistics, probability and calculus (Topics 4–5), including HL-only parts (Bayes, continuous random variables, Maclaurin series, differential equations: Euler's method, separable and homogeneous equations, integrating factor).
+- 53 HL Paper 3-style extended investigations (6–8 questions, 15–25 marks each, guided steps that build to a general result).
+Use the mix, markscheme style and verification rules in /home/user/qbank/assign/m2.txt ("Mix for mathematics" paragraph). Verify every numeric answer with python3 (sympy/scipy). Do not run balance.py on options that start with \$, fractions, surds or LaTeX; balance those by hand and keep numeric options in ascending order. Save and lint each file as soon as it is complete. You may be stopped at any time by the usage limit; saved files are kept.

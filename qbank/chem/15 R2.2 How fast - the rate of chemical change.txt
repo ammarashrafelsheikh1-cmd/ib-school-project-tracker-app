@@ -1,0 +1,383 @@
+title: R2.2 How fast? The rate of chemical change
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Questions marked (HL) go beyond the SL syllabus.
+intro: Rate of reaction = change in concentration (or amount, mass, volume) of a reactant or product per unit time. On a graph, the rate at a moment is the gradient of the tangent; the initial rate is the gradient at t = 0.
+intro: Collision theory: particles must collide with energy ≥ activation energy, $E_a$, and with the correct orientation. Rate depends on the frequency of successful collisions.
+intro: Concentration, pressure (gases) and surface area increase collision frequency. Temperature increases collision frequency and, more importantly, the fraction of particles with E ≥ $E_a$.
+intro: The Maxwell–Boltzmann distribution shows the number of particles against kinetic energy; the area under the curve is the total number of particles and stays constant. At higher T the peak moves right and lower, and the area beyond $E_a$ increases.
+intro: A catalyst increases the rate by providing an alternative pathway with lower $E_a$; it is not used up and does not change ΔH.
+
+@mc
+Which unit is suitable for the rate of a reaction measured by change in concentration?
+A. mol dm⁻³
+B. dm³ mol⁻¹ s
+C. s⁻¹ mol
+D. mol dm⁻³ s⁻¹
+= D | Rate = change in concentration ÷ time.
+
+@mc
+Which condition must be met for a collision to lead to a reaction?
+A. The particles must have the same mass.
+B. The particles must collide with at least the activation energy and the correct orientation.
+C. The particles must be ions.
+D. The particles must be in the gas phase.
+= B | Collisions with too little energy or the wrong orientation do not lead to products.
+
+@mc
+Why does increasing the temperature increase the rate of a reaction?
+A. The activation energy decreases.
+B. The reaction becomes more exothermic.
+C. The particles become larger.
+D. A greater proportion of collisions have energy equal to or greater than the activation energy.
+= D | Collisions also become more frequent, but the main effect is the larger fraction of particles with E ≥ $E_a$.
+
+@mc
+How does a catalyst increase the rate of reaction?
+A. It increases the energy of the particles.
+B. It makes ΔH more negative.
+C. It provides an alternative pathway with a lower activation energy.
+D. It increases the number of collisions.
+= C | More particles have enough energy to react by the new pathway. ΔH is unchanged.
+
+@mc
+Calcium carbonate chips react with excess hydrochloric acid. Which change would NOT increase the initial rate?
+A. Using powdered calcium carbonate
+B. Using more concentrated acid
+C. Increasing the temperature
+D. Using a larger volume of acid of the same concentration
+= D | Rate depends on concentration, not on the total volume. Powder increases the surface area.
+
+@mc
+Which change to the Maxwell–Boltzmann distribution occurs when temperature increases?
+A. The peak moves to lower energy and becomes higher.
+B. The activation energy moves to the left.
+C. The area under the curve increases.
+D. The peak moves to higher energy and becomes lower; the area under the curve is unchanged.
+= D | The particles spread over a wider range of energies. The total number of particles (area) is constant.
+
+@mc
+On a Maxwell–Boltzmann diagram, what does a catalyst do?
+A. It moves the activation energy to a lower value, so a larger area lies beyond it.
+B. It moves the curve to the right.
+C. It increases the height of the peak.
+D. It increases the area under the curve.
+= A | The curve itself is unchanged at the same temperature; the catalysed $E_a$ is further left.
+
+@mc
+In which way could the rate of the reaction {{Mg(s) + 2HCl(aq) -> MgCl2(aq) + H2(g)}} be measured?
+A. Measuring the volume of hydrogen produced over time
+B. Measuring the colour of the solution
+C. Measuring the pH at the end only
+D. Measuring the mass of HCl at the start
+= A | A gas syringe records the volume of gas at regular intervals. The solution is colourless throughout.
+
+@mc
+A reaction produces 48 cm³ of gas in the first 60 s. What is the average rate over this time?
+A. 0.80 cm³ s⁻¹
+B. 1.25 cm³ s⁻¹
+C. 48 cm³ s⁻¹
+D. 2880 cm³ s⁻¹
+= A | 48/60 = 0.80 cm³ s⁻¹.
+
+@mc
+Why does the rate of a reaction decrease as the reaction proceeds?
+A. The concentration of the reactants decreases, so the frequency of collisions decreases.
+B. The temperature decreases.
+C. The activation energy increases.
+D. The catalyst is used up.
+= A | As reactants are used up there are fewer particles per unit volume to collide.
+
+@mc
+Why does powdered zinc react faster with acid than a single lump of the same mass?
+A. Powder has a lower activation energy.
+B. The reaction is more exothermic.
+C. Powder contains more zinc atoms.
+D. Powder has a larger surface area, so more particles are exposed for collisions.
+= D | Only particles on the surface of a solid can collide with the acid.
+
+@mc
+Which statement about the activation energy is correct?
+A. It is the energy released when the reaction occurs.
+B. It is always larger for exothermic reactions.
+C. It is the minimum energy colliding particles need to react.
+D. It is the same as the enthalpy change.
+= C | $E_a$ is the energy barrier between reactants and the transition state.
+
+@mc
+A reaction between two gases is carried out in a container. Which change would increase the rate?
+A. Increasing the volume of the container at constant temperature
+B. Decreasing the volume of the container at constant temperature
+C. Adding an inert gas at constant volume
+D. Removing some of the reactants
+= B | A smaller volume increases the pressure and concentration of the gases, so collisions are more frequent.
+
+@mc
+Which graph shape shows the volume of gas produced against time for a reaction that goes to completion?
+A. A straight line through the origin
+B. A curve that starts flat and gets steeper
+C. A curve that is steep at first, then levels off
+D. A horizontal line
+= C | The rate is fastest at the start (highest concentration) and falls to zero when a reactant is used up.
+
+@mc
+Two experiments use the same mass of marble chips with 50 cm³ of 1.0 mol dm⁻³ HCl (excess). Experiment 2 uses smaller chips. How do the final volumes of {{CO2}} compare?
+A. Experiment 2 produces more gas.
+B. The same final volume is produced; experiment 2 reaches it sooner.
+C. Experiment 2 produces less gas.
+D. Experiment 2 produces gas more slowly.
+= B | The amount of limiting reactant (the marble) is the same, so the same amount of gas forms; a larger surface area only changes the rate.
+
+@mc
+Which method would NOT be suitable for following the rate of the reaction {{CH3COOCH3(aq) + H2O(l) -> CH3COOH(aq) + CH3OH(aq)}}?
+A. Measuring the volume of gas produced
+B. Titrating samples of the mixture with NaOH at intervals
+C. Measuring the pH of the mixture over time
+D. Measuring the electrical conductivity over time
+= A | No gas is produced. The ethanoic acid formed can be followed by titration, pH or conductivity.
+
+@mc
+In the reaction of sodium thiosulfate with hydrochloric acid, a cross under the flask disappears when enough sulfur forms. The time taken is 40 s. What is a measure of the rate?
+A. 40 s
+B. 0.025 s⁻¹
+C. 1600 s
+D. 4.0 s⁻¹
+= B | Rate is proportional to 1/time: 1/40 = 0.025 s⁻¹.
+
+@mc
+Which statement about a catalyst is correct?
+A. It changes the position of equilibrium.
+B. It increases the activation energy.
+C. It is chemically unchanged at the end of the reaction.
+D. It increases the yield of product.
+= C | It takes part in the reaction but is regenerated. It speeds up forward and reverse reactions equally.
+
+@mc
+Why is a 10 °C rise in temperature often enough to roughly double the rate of reaction?
+A. The collision frequency doubles.
+B. The concentration doubles.
+C. The activation energy halves.
+D. The number of particles with energy ≥ $E_a$ approximately doubles.
+= D | Collision frequency increases by only a few percent; the fraction of high-energy particles increases much more.
+
+@mc
+Enzymes are biological catalysts. Why does the rate of an enzyme-catalysed reaction fall at high temperatures?
+A. The enzyme is denatured: its active site changes shape.
+B. The activation energy increases.
+C. The reactant particles move more slowly.
+D. The enzyme is used up as a reactant.
+= A | Enzymes are proteins; above an optimum temperature, the shape of the active site is lost.
+
+@mc
+A student measures the mass of a flask containing marble chips and acid over time. Why is cotton wool placed in the neck of the flask?
+A. To stop {{CO2}} escaping
+B. To act as a catalyst
+C. To stop acid spray escaping while letting {{CO2}} out
+D. To keep the temperature constant
+= C | Mass loss must be due only to the {{CO2}} escaping, not to droplets of acid.
+
+@mc
+Which change increases the rate of reaction without increasing the frequency of collisions?
+A. Adding a catalyst
+B. Increasing the concentration
+C. Increasing the pressure
+D. Increasing the surface area
+= A | A catalyst increases the fraction of collisions that are successful by lowering $E_a$. The others increase collision frequency.
+
+@mc
+On an energy profile, what is the effect of adding a catalyst?
+A. The products become lower in energy.
+B. The curve has no peak.
+C. The reactants become higher in energy.
+D. The peak of the curve is lower, while reactants and products stay at the same energy.
+= D | $E_a$ is lowered; ΔH is unchanged.
+
+@mc
+Which is the best explanation of why coal dust in the air of a mine can explode while lumps of coal burn slowly?
+A. Coal dust has a lower activation energy.
+B. Coal dust contains more energy.
+C. The very large surface area of the dust gives a very high rate of reaction.
+D. The dust is a catalyst.
+= C | Fine dust has an enormous surface area in contact with oxygen, so the reaction is extremely fast.
+
+@mc
+A reaction is first followed at 20 °C. Which change in the graph of product concentration against time is seen at 30 °C?
+A. The initial gradient is less steep.
+B. The initial gradient is steeper, and the final concentration is the same (if the reaction goes to completion).
+C. The final concentration is doubled.
+D. The graph becomes a straight line.
+= B | Rate increases, but the amount of limiting reactant, and so the final amount of product, is unchanged.
+
+@mc
+(HL) The rate equation for a reaction is rate = k[A]²[B]. What happens to the rate when [A] is doubled and [B] is halved?
+A. It stays the same.
+B. It increases by a factor of 4.
+C. It halves.
+D. It doubles.
+= D | Factor = 2² × ½ = 2.
+
+@mc
+(HL) In a two-step mechanism, the first step is slow and the second is fast. Which statement is correct?
+A. The second step is the rate-determining step.
+B. The first step is the rate-determining step.
+C. Both steps occur at the same rate.
+D. The intermediate is a catalyst.
+= B | The slowest step limits the overall rate.
+
+@mc
+Which factor affects the rate of reaction only for reactions involving a solid?
+A. Temperature
+B. Catalyst
+C. Surface area
+D. Concentration
+= C | Reactions in solution or in the gas phase have no surface area to change.
+
+@mc
+Which change would give a curve with the same final volume of gas but a lower initial rate in the reaction of magnesium ribbon with excess acid?
+A. Using a lower concentration of excess acid
+B. Using half the mass of magnesium
+C. Using a catalyst
+D. Using powdered magnesium
+= A | Magnesium is limiting, so the final volume is unchanged; dilute acid reacts more slowly. Halving the magnesium halves the final volume.
+
+@mc
+Which of these units could describe the rate of a reaction measured by mass loss?
+A. g
+B. s g⁻¹
+C. g s⁻¹
+D. g mol⁻¹
+= C | Change in mass ÷ time.
+
+@mc
+What does the area under a Maxwell–Boltzmann curve to the right of the activation energy represent?
+A. The total number of particles
+B. The number of particles with enough energy to react on collision
+C. The average kinetic energy
+D. The enthalpy change
+= B | Only those particles have kinetic energy ≥ $E_a$.
+
+@sa 2
+Define rate of reaction and state how it can be found from a concentration–time graph.
+= The change in concentration of a reactant or product per unit time [1]. Draw a tangent to the curve at the time of interest and find its gradient [1].
+
+@sa 3
+Explain, using collision theory, why increasing the concentration of an acid increases the rate of its reaction with magnesium.
+= More acid particles per unit volume [1]; collisions with the magnesium surface are more frequent [1]; so more successful collisions per unit time (same fraction with E ≥ $E_a$) [1].
+
+@sa 3
+Sketch a Maxwell–Boltzmann distribution at two temperatures, T₁ and a higher temperature T₂, and use it to explain the effect of temperature on rate.
+= T₂ curve flatter with peak to the right; both start at origin; same area [1]; $E_a$ marked [1]; area to the right of $E_a$ is greater at T₂, so more particles have enough energy to react; more frequent successful collisions [1].
+
+@sa 2
+Explain why a catalyst does not change the enthalpy change of a reaction.
+= The reactants and products are the same/the energies of the reactants and products are unchanged [1]; the catalyst only changes the pathway (lowers the energy of the transition state), and ΔH depends only on initial and final states [1].
+
+@sa 2
+Describe two methods for measuring the rate of the reaction between calcium carbonate and hydrochloric acid.
+= Measure the volume of {{CO2}} released using a gas syringe at regular time intervals [1]; measure the loss in mass of the flask (as {{CO2}} escapes) on a balance at regular time intervals [1].
+
+@sa 2
+Explain why many reactions are slow at room temperature even though they are very exothermic.
+= The activation energy is high [1]; only a very small fraction of collisions have energy ≥ $E_a$ at room temperature [1].
+
+@sa 2
+Suggest why food is stored in a refrigerator.
+= Low temperature reduces the rate of reactions that cause spoilage/growth of microorganisms [1]; fewer particles have energy ≥ $E_a$ and collisions are less frequent [1].
+
+@sa 2
+The decomposition of hydrogen peroxide is catalysed by manganese(IV) oxide. Explain how you could show that the {{MnO2}} is a catalyst and not a reactant.
+= Weigh the {{MnO2}} before and after; filter, dry and reweigh: its mass is unchanged [1]; show that it increases the rate (e.g. compare gas produced with and without it); it can be reused [1].
+
+@sa 2
+State two reasons why not all collisions between reactant particles result in a reaction.
+= The colliding particles may not have energy ≥ $E_a$ [1]; they may collide with the wrong orientation [1].
+
+@sa 2
+Explain why the rate of reaction between magnesium and hydrochloric acid falls to zero.
+= One reactant (the limiting reactant, e.g. magnesium) is used up [1]; there are no longer particles available to collide and react [1].
+
+@sa 2
+A student finds that the rate of a reaction triples when the temperature increases from 20 °C to 35 °C. Explain this observation in terms of particles.
+= At higher temperature particles have more kinetic energy and collide more often [1]; a much larger fraction of collisions have energy ≥ $E_a$, so the frequency of successful collisions increases greatly [1].
+
+@sa 2
+Draw an energy profile for an exothermic reaction with and without a catalyst. Label $E_a$ for both.
+= Products below reactants; uncatalysed curve with a higher peak and catalysed curve with a lower peak [1]; both $E_a$ arrows drawn from reactants to the top of each curve [1].
+
+@sa 2
+In a study of the reaction between sodium thiosulfate and acid, a student keeps the total volume constant by adding water. Explain why.
+= The concentration of thiosulfate must be the only variable changed [1]; the depth/volume affects how quickly the cross disappears and the dilution of acid, so keeping the total volume constant makes the test fair [1].
+
+@sa 2
+(HL) The rate equation for {{2NO + O2 -> 2NO2}} is rate = k[NO]²[{{O2}}]. State the overall order and the units of k (concentration in mol dm⁻³, time in s).
+= Third order [1]; dm⁶ mol⁻² s⁻¹ [1].
+
+@sa 2
+(HL) Define the term rate-determining step and state how it is related to the rate equation.
+= The slowest step in a reaction mechanism [1]; the species (and their numbers) in the rate-determining step, and before it, appear in the rate equation [1].
+
+@sa 2
+Explain why the initial rate is usually used when comparing experiments with different starting concentrations.
+= At the start the concentrations are known exactly (the values put in) [1]; later the concentrations have changed by different amounts in each experiment, and products may interfere/temperature may change [1].
+
+@st 9 Marble and acid
+A student adds 5.0 g of marble chips (calcium carbonate, an excess) to 50.0 cm³ of 1.00 mol dm⁻³ hydrochloric acid and measures the volume of {{CO2}} every 30 s.
+| Time / s | 0 | 30 | 60 | 90 | 120 | 150 | 180 | 210 |
+| Volume / cm³ | 0 | 220 | 380 | 480 | 540 | 565 | 568 | 568 |
+(a) Write an equation for the reaction. [1]
+(b) Calculate the average rate in the first 30 s and between 90 s and 120 s. [2]
+(c) Explain why the rate decreases. [2]
+(d) Calculate the maximum volume of {{CO2}} expected at 25 °C and 100 kPa (molar volume 24.8 dm³ mol⁻¹). [2]
+(e) Sketch the curve expected if the experiment were repeated with 50.0 cm³ of 0.50 mol dm⁻³ HCl. [2]
+= (a) {{CaCO3 + 2HCl -> CaCl2 + H2O + CO2}} [1].
+(b) 220/30 = 7.3 cm³ s⁻¹ [1]; 60/30 = 2.0 cm³ s⁻¹ [1].
+(c) The acid is used up so its concentration falls [1]; fewer collisions per unit time between acid particles and the marble surface [1].
+(d) n(HCl) = 0.0500 mol, so n({{CO2}}) = 0.0250 mol [1]; V = 0.0250 × 24.8 = 0.620 dm³ = 620 cm³ (the measured 568 cm³ is lower because some {{CO2}} dissolves) [1].
+(e) Less steep initial gradient [1]; levels off at half the volume (about 284 cm³) because the acid is limiting [1].
+
+@st 8 Temperature and the thiosulfate reaction
+{{Na2S2O3(aq) + 2HCl(aq) -> 2NaCl(aq) + SO2(g) + S(s) + H2O(l)}}. A student times how long it takes for a cross under the flask to disappear at different temperatures.
+| Temperature / °C | 20 | 30 | 40 | 50 |
+| Time / s | 120 | 62 | 33 | 18 |
+(a) Calculate 1/time for each temperature. [2]
+(b) Describe the relationship between temperature and rate. [1]
+(c) Explain the relationship using the Maxwell–Boltzmann distribution. [3]
+(d) Identify one variable that must be controlled and state why. [1]
+(e) Suggest a safety precaution, giving a reason. [1]
+= (a) 0.0083, 0.016, 0.030, 0.056 s⁻¹ (all four [2], two or three [1]).
+(b) Rate roughly doubles for every 10 °C rise/increases non-linearly with temperature [1].
+(c) At higher temperature the distribution shifts to higher energy and broadens [1]; a larger proportion of particles have energy ≥ $E_a$ [1]; so a higher frequency of successful collisions [1].
+(d) Concentrations/volumes of both solutions/same cross and observer, because they also affect rate/time [1].
+(e) Ventilate the room/use a fume cupboard: {{SO2}} is toxic and irritates the lungs [1].
+
+@st 8 Catalysis
+Hydrogen peroxide decomposes slowly at room temperature: {{2H2O2(aq) -> 2H2O(l) + O2(g)}}. The reaction is catalysed by manganese(IV) oxide and by the enzyme catalase.
+(a) Define the term catalyst. [1]
+(b) Draw a labelled Maxwell–Boltzmann distribution to show how a catalyst increases the rate. [2]
+(c) Explain why powdered {{MnO2}} is more effective than granules of the same mass. [2]
+(d) State how the enthalpy change of the catalysed reaction compares with that of the uncatalysed reaction. [1]
+(e) Suggest why catalase is not effective at 80 °C. [2]
+= (a) A substance that increases the rate of a reaction by providing an alternative pathway with lower $E_a$ and is chemically unchanged at the end [1].
+(b) A single curve with two $E_a$ values marked, catalysed $E_a$ lower [1]; larger area beyond catalysed $E_a$ shaded/labelled [1].
+(c) Powder has a larger surface area [1], so more active sites are available for the reactant molecules to collide with [1].
+(d) It is the same [1].
+(e) Catalase is a protein/enzyme that is denatured at high temperature [1]; the shape of its active site changes, so it can no longer bind hydrogen peroxide [1].
+
+@st 6 Following a reaction by colorimetry
+Bromine reacts with methanoic acid: {{Br2(aq) + HCOOH(aq) -> 2Br-(aq) + 2H+(aq) + CO2(g)}}. Bromine is the only coloured species.
+(a) Explain why colorimetry can be used to follow this reaction. [1]
+(b) Describe how the absorbance changes during the reaction. [1]
+(c) Explain how a calibration curve allows the concentration of bromine to be found. [2]
+(d) Suggest one other method that could be used, giving a reason. [2]
+= (a) Bromine is coloured and its absorbance is proportional to its concentration [1].
+(b) Absorbance decreases (quickly at first, then more slowly) as bromine is used up [1].
+(c) Measure the absorbance of several solutions of known bromine concentration and plot absorbance against concentration [1]; read the concentration of the reaction mixture from its absorbance using the graph [1].
+(d) Measure the volume of {{CO2}} produced/the change in mass [1], because a gas is released; or measure electrical conductivity, because the number of ions increases [1].
+
+@st 5 Collision theory in industry
+In the Haber process, nitrogen and hydrogen react at about 450 °C and 200 atm, over an iron catalyst.
+(a) Explain why a high pressure increases the rate. [2]
+(b) Explain why a catalyst is used. [2]
+(c) Suggest why the iron catalyst is used as small pieces with a large surface area. [1]
+= (a) Gas molecules are closer together/higher concentration [1]; so collisions are more frequent [1].
+(b) The N≡N bond is very strong, so $E_a$ is high and the reaction is slow [1]; the catalyst lowers $E_a$, giving an acceptable rate at a temperature that does not reduce the yield too much [1].
+(c) More active sites for gas molecules to adsorb onto, increasing the rate [1].

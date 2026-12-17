@@ -1,0 +1,223 @@
+title: C.4 Standing waves and resonance
+subject: IB Physics HL · Original question bank
+note: Original practice questions on C.4: formation of standing waves, nodes and antinodes, harmonics on strings and in pipes open at both ends or closed at one end, natural frequency, forced oscillation, resonance and damping. Take c = 3.00 × 10⁸ m s⁻¹ (data booklet). End corrections are ignored unless stated; speeds of sound are given in each question.
+intro: A standing wave forms when two waves of the same frequency and amplitude travelling in opposite directions superpose. Nodes have zero amplitude; antinodes have maximum amplitude.
+intro: Adjacent nodes (or adjacent antinodes) are $\lambda/2$ apart; a node and the nearest antinode are $\lambda/4$ apart.
+intro: All points between two adjacent nodes oscillate in phase; points on opposite sides of a node are in antiphase. A standing wave does not transfer energy.
+intro: String fixed at both ends, or pipe open at both ends: $\lambda_n = \dfrac{2L}{n}$, $f_n = nf_1$ with $n = 1, 2, 3, \dots$. Pipe closed at one end: $\lambda_n = \dfrac{4L}{n}$ with only odd $n = 1, 3, 5, \dots$
+intro: Forced oscillations take place at the driving frequency; resonance is a maximum amplitude when the driving frequency equals the natural frequency. Damping reduces the amplitude of resonance and widens the peak; critical damping returns a system to equilibrium in the shortest time without oscillating.
+
+@mc
+A string of length 0.80 m is fixed at both ends. Waves travel along it at 240 m s⁻¹. What is the frequency of the first harmonic (fundamental)?
+A. 75 Hz
+B. 150 Hz
+C. 300 Hz
+D. 450 Hz
+= B | For the fundamental, $L = \lambda/2$, so $\lambda = 1.60$ m and $f = 240/1.60 = 150$ Hz. Using $\lambda = 4L$ (the closed-pipe relation) gives 75 Hz, using $\lambda = L$ gives 300 Hz, and 450 Hz is the third harmonic.
+
+@mc
+A standing wave on a string has a frequency of 120 Hz. The speed of the waves on the string is 48 m s⁻¹. What is the distance between adjacent nodes?
+A. 0.050 m
+B. 0.10 m
+C. 0.20 m
+D. 0.40 m
+= C | $\lambda = v/f = 48/120 = 0.40$ m, and adjacent nodes are half a wavelength apart: 0.20 m. 0.40 m is a whole wavelength, 0.10 m is the node-to-antinode distance, and 0.050 m is an eighth of a wavelength.
+
+@mc
+A pipe of length 0.50 m is closed at one end and open at the other. The speed of sound in the air is 340 m s⁻¹. What is the lowest resonant frequency of the air column?
+A. 85 Hz
+B. 170 Hz
+C. 340 Hz
+D. 680 Hz
+= B | For a closed pipe the fundamental has $L = \lambda/4$, so $\lambda = 2.0$ m and $f = 340/2.0 = 170$ Hz. 340 Hz is the fundamental of an open pipe of the same length, 680 Hz uses $\lambda = L/2$, and 85 Hz uses $\lambda = 8L$.
+
+@mc
+The fundamental frequency of a pipe closed at one end is 170 Hz. What is the frequency of the next harmonic that the pipe can produce?
+A. 255 Hz
+B. 340 Hz
+C. 510 Hz
+D. 680 Hz
+= C | A pipe closed at one end has only odd harmonics, so the next one is the third harmonic, $3 \times 170 = 510$ Hz. 340 Hz would be the second harmonic, which a closed pipe cannot produce; 680 Hz is the fourth harmonic and 255 Hz is not a harmonic.
+
+@mc
+Which statement about a standing wave on a string is correct?
+A. All points between two adjacent nodes oscillate in phase, with amplitudes that differ.
+B. All points between two adjacent nodes oscillate with the same amplitude but different phases.
+C. Energy is carried along the string from one end to the other by the standing wave.
+D. The nodes move along the string at the speed of the travelling waves that form them.
+= A | Between adjacent nodes every point moves up and down together (in phase), but the amplitude varies from zero at the nodes to a maximum at the antinode. Equal amplitude with changing phase describes a travelling wave. A standing wave transfers no net energy, and its nodes stay in fixed positions.
+
+@mc
+Two points P and Q on a standing wave are on opposite sides of a node, each 2.0 cm from it. The wavelength is 20 cm. What is the phase difference between the oscillations of P and Q?
+A. 0 rad, because they are less than half a wavelength apart
+B. $\pi/5$ rad, because they are a tenth of a wavelength apart
+C. $2\pi/5$ rad, because they are a fifth of a wavelength apart
+D. $\pi$ rad, because they are on opposite sides of a node
+= D | In a standing wave all points between two adjacent nodes oscillate in phase, and points in neighbouring segments are in antiphase, whatever their separation. P and Q are separated by a node, so the phase difference is $\pi$ rad. The phase difference calculated from the separation applies to a travelling wave, not a standing wave.
+
+@mc
+Which describes a critically damped oscillator after it is displaced and released?
+A. It returns to equilibrium in the shortest possible time without oscillating.
+B. It oscillates with an amplitude that decreases exponentially over many cycles.
+C. It returns to equilibrium very slowly without oscillating.
+D. It oscillates with constant amplitude at its natural frequency.
+= A | Critical damping is the amount of damping that brings the system to rest at equilibrium in the shortest time with no overshoot. Many cycles of decreasing amplitude describe light damping, a slow return without oscillation describes heavy (over-)damping, and constant amplitude means no damping.
+
+@mc
+An oscillating system is driven by a periodic force of variable frequency. The amount of damping is then reduced. How does the graph of amplitude against driving frequency change?
+A. The peak becomes lower and broader and moves to a much higher frequency.
+B. The peak becomes higher and broader and stays near the natural frequency.
+C. The peak becomes lower and sharper and stays near the natural frequency.
+D. The peak becomes higher and sharper and stays near the natural frequency.
+= D | With less damping less energy is dissipated per cycle, so the amplitude at resonance is larger and it falls off more quickly away from the natural frequency: a taller, narrower peak. The peak stays close to the natural frequency (moving very slightly towards it). More damping would make the peak lower and broader.
+
+@mc
+A pipe of length $L$ is open at both ends. What is the wavelength of the second harmonic in the pipe?
+A. $\tfrac{1}{2}L$
+B. $\tfrac{2}{3}L$
+C. $L$
+D. $2L$
+= C | An open pipe has antinodes at both ends; the second harmonic has two nodes inside, so the pipe holds one full wavelength: $\lambda = 2L/2 = L$. $2L$ is the fundamental, $\tfrac{2}{3}L$ is the third harmonic and $\tfrac{1}{2}L$ is the fourth harmonic.
+
+@mc
+A mass on a spring has a natural frequency of 2.0 Hz. Its support is moved up and down at 3.5 Hz until steady oscillations are established. At what frequency does the mass oscillate?
+A. 1.5 Hz
+B. 2.0 Hz
+C. 2.75 Hz
+D. 3.5 Hz
+= D | In a forced oscillation the steady-state motion takes place at the driving frequency, 3.5 Hz; the natural frequency only affects the amplitude. 1.5 Hz is the difference of the two frequencies and 2.75 Hz their mean.
+
+@mc
+Microwaves from a transmitter are reflected by a metal plate, setting up a standing wave. A detector moved along the line between the transmitter and the plate finds adjacent minima 1.4 cm apart. What is the frequency of the microwaves?
+A. 1.1 × 10⁹ Hz
+B. 5.4 × 10⁹ Hz
+C. 1.1 × 10¹⁰ Hz
+D. 2.1 × 10¹⁰ Hz
+= C | Adjacent nodes are $\lambda/2$ apart, so $\lambda = 2.8$ cm and $f = 3.00 \times 10^8/0.028 = 1.1 \times 10^{10}$ Hz. Taking 1.4 cm as the wavelength gives $2.1 \times 10^{10}$ Hz, taking it as $\lambda/4$ gives $5.4 \times 10^9$ Hz, and $1.1 \times 10^9$ Hz comes from a centimetre-to-metre conversion slip.
+
+@mc
+A guitar string is tightened, which increases the speed of waves on it. Its vibrating length is unchanged. What happens to the fundamental frequency?
+A. It increases, because the wavelength stays equal to twice the length while the speed increases.
+B. It decreases, because a tighter string vibrates with a smaller amplitude.
+C. It stays the same, because the length of the string is unchanged.
+D. It increases, because the wavelength becomes shorter while the speed is unchanged.
+= A | The fixed ends force $\lambda = 2L$ for the fundamental, which does not change. Since $f = v/\lambda$ and $v$ increases, $f$ increases. Amplitude does not determine frequency, and the wavelength is set by the length, not by the tension.
+
+@mc
+In which situation is resonance undesirable?
+A. A radio receiver circuit is adjusted so that it responds to one station's frequency.
+B. A washing machine on its spin cycle makes the floor of the room shake strongly at one speed.
+C. Microwaves in an oven make water molecules in food absorb energy efficiently.
+D. A child on a swing is pushed once per swing to build up a large amplitude.
+= B | The floor shakes strongly when the drum's rotation frequency matches a natural frequency of the floor; this large forced oscillation is unwanted and can cause damage. In the radio, microwave oven and swing, resonance is used deliberately to transfer energy efficiently.
+
+@sa 3
+Describe how a standing wave is formed on a string that is fixed at both ends and driven at one of its natural frequencies.
+= Waves travel along the string and are reflected at the fixed ends [1]. The incident and reflected waves have the same frequency (and similar amplitude) and travel in opposite directions [1]. They superpose; at fixed points (nodes) they always cancel and at points midway between (antinodes) they reinforce, so a stationary pattern forms only when a whole number of half-wavelengths fits the length [1].
+
+@sa 2
+State two differences between a standing wave and a travelling wave.
+= Any two [1] each: a standing wave transfers no energy, a travelling wave does; in a standing wave the amplitude varies with position (nodes and antinodes), in a travelling wave all points have the same amplitude; in a standing wave all points between adjacent nodes are in phase, in a travelling wave the phase changes continuously with position; the pattern of a standing wave does not move along the medium.
+
+@sa 3
+A pipe closed at one end resonates at 425 Hz and at 595 Hz, and at no frequency in between. The speed of sound is 343 m s⁻¹.
+(a) Determine the fundamental frequency and identify the two harmonics. [2]
+(b) Calculate the length of the pipe. [1]
+= (a) Adjacent harmonics in a closed pipe differ by $2f_1$, so $2f_1 = 595 - 425 = 170$ Hz and $f_1 = 85$ Hz [1]. 425 Hz is the 5th harmonic and 595 Hz is the 7th harmonic [1].
+(b) $L = \dfrac{\lambda_1}{4} = \dfrac{343}{4 \times 85} = 1.0$ m (1.01 m) [1].
+
+@sa 3
+A string 1.2 m long is fixed at both ends and driven at 200 Hz. A standing wave with four loops (four antinodes) forms.
+(a) Calculate the speed of waves on the string. [2]
+(b) Calculate the fundamental frequency of the string. [1]
+= (a) Four loops = four half-wavelengths: $\lambda = 2 \times 1.2/4 = 0.60$ m [1]. $v = f\lambda = 200 \times 0.60 = 120$ m s⁻¹ [1].
+(b) $f_1 = 200/4 = 50$ Hz (or $v/2L$) [1].
+
+@sa 2
+Define (a) natural frequency and (b) resonance.
+= (a) The frequency at which a system oscillates when displaced and released, with no driving force [1].
+(b) The large increase in amplitude of a forced oscillation when the driving frequency equals (is close to) the natural frequency [1].
+
+@sa 3
+Distinguish between light damping, heavy damping and critical damping by describing the motion of a displaced system in each case.
+= Light damping: the system oscillates with an amplitude that gradually decreases, at about the natural frequency [1]. Heavy damping: the system does not oscillate and returns to equilibrium slowly [1]. Critical damping: the system returns to equilibrium in the shortest possible time without oscillating (no overshoot) [1].
+
+@sa 3
+A car crosses a stretch of road with ridges 12 m apart. The car's suspension has a natural frequency of 1.5 Hz.
+(a) Calculate the speed at which the car bounces most violently. [2]
+(b) Explain why car suspensions are designed to be close to critically damped. [1]
+= (a) Resonance when the ridges are met at 1.5 per second [1]: $v = 12 \times 1.5 = 18$ m s⁻¹ (65 km h⁻¹) [1].
+(b) After a bump the car returns to its normal position as quickly as possible without continuing to bounce (and the resonance peak is kept low) [1].
+
+@sa 3
+A pipe of length 0.60 m, closed at one end, is sounding its third harmonic. State the wavelength and the positions, measured from the closed end, of all the nodes and antinodes.
+= $L = 3\lambda/4$, so $\lambda = 0.80$ m [1]. Nodes: at the closed end (0) and at 0.40 m [1]. Antinodes: at 0.20 m and at the open end, 0.60 m [1].
+
+@sa 2
+The lowest note of an organ has a frequency of 65.4 Hz. The speed of sound is 343 m s⁻¹. Calculate the length of pipe needed if the pipe is (a) closed at one end and (b) open at both ends.
+= (a) $L = \lambda/4 = 343/(4 \times 65.4) = 1.31$ m [1].
+(b) $L = \lambda/2 = 2.62$ m [1].
+
+@st 10 Speed of sound with a resonance tube
+A glass tube, open at the top, stands in a tall cylinder of water so that the length of the air column can be changed. A tuning fork of frequency 512 Hz is held over the open end. As the tube is raised from the water, loud resonances are heard when the air column is 16.2 cm long and again when it is 49.5 cm long.
+(a) Explain why the air column acts as a pipe closed at one end. [1]
+(b) Describe the standing waves at the two resonance lengths, in terms of nodes and antinodes. [2]
+(c) Show that the wavelength of the sound is about 0.67 m. [2]
+(d) Calculate the speed of sound. [1]
+(e) The antinode at the top is slightly above the open end. Determine this distance (the end correction). [2]
+(f) Explain why using the difference between the two lengths gives a more accurate value of the speed than using the first length alone. [2]
+= (a) The water surface is a closed end (a displacement node) and the top is open (an antinode) [1].
+(b) First resonance: a node at the water surface and an antinode at the top, one quarter wavelength [1]. Second resonance: three quarter wavelengths, with an extra node and antinode in the column [1].
+(c) The difference between successive resonance lengths is $\lambda/2$ [1]: $\lambda = 2 \times (49.5 - 16.2) = 66.6$ cm $\approx 0.67$ m [1].
+(d) $v = f\lambda = 512 \times 0.666 = 341$ m s⁻¹ [1].
+(e) $L_1 + e = \lambda/4$ [1]: $e = 16.65 - 16.2 = 0.45$ cm (about 0.5 cm) [1].
+(f) The end correction is the same for both resonances [1], so it cancels when the lengths are subtracted, removing this systematic error [1].
+
+@st 9 Harmonics on a string
+A string of length 0.90 m is fixed at one end and attached at the other to a vibration generator whose frequency can be varied. Standing waves with clear loops are seen at these frequencies:
+| Number of loops $n$ | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Frequency / Hz | 95 | 190 | 286 | 380 |
+(a) Explain why the end attached to the vibration generator is approximately a node. [1]
+(b) Show that the frequency is proportional to the number of loops, and state the gradient of a graph of frequency against $n$. [2]
+(c) Determine the speed of waves on the string. [2]
+(d) The speed of waves on a string is proportional to the square root of the tension. The tension is increased by a factor of 4. Calculate the new frequency for three loops. [2]
+(e) Describe the motion of a point on the string midway between the end and the first node when $n = 2$. [2]
+= (a) The generator moves with a very small amplitude compared with the antinodes, so that end hardly moves [1].
+(b) $f/n$ is 95 for every row within experimental error (286/3 = 95.3) [1]; gradient = 95 Hz per loop (accept 95 Hz) [1].
+(c) $f_1 = 95$ Hz and $\lambda_1 = 2L = 1.80$ m [1]; $v = 95 \times 1.80 = 171$ m s⁻¹ (about 170 m s⁻¹) [1].
+(d) The speed doubles [1], so all frequencies double: $2 \times 286 = 572$ Hz (accept 570 Hz) [1].
+(e) With $n = 2$ the nodes are at 0, 0.45 m and 0.90 m, so this point (0.225 m from the end) is an antinode [1]: it oscillates perpendicular to the string with maximum amplitude at 190 Hz [1].
+
+@st 8 A footbridge that sways
+A new footbridge has a natural frequency of sideways oscillation of 1.0 Hz. When large crowds walk across it, it begins to sway strongly.
+(a) Explain, with reference to resonance, why the bridge sways strongly. [2]
+(b) A pedestrian walks at 2 steps per second. Suggest why the sideways force from walking has a frequency of about 1 Hz. [1]
+(c) Engineers fit dampers to the bridge. Describe how the graph of the bridge's amplitude against driving frequency changes. [2]
+(d) State and explain whether the dampers should give light, critical or heavy damping, considering both a single gust of wind and the continuous footsteps. [3]
+= (a) The walkers apply a periodic sideways force at about the natural frequency of the bridge [1]; energy is transferred to the bridge efficiently on each cycle, so the amplitude builds up (resonance) [1].
+(b) The body shifts sideways once per stride (left foot then right foot), so the sideways force repeats once for every two steps: about 1 Hz [1].
+(c) The resonance peak becomes lower [1] and broader (flatter), with a peak still close to 1.0 Hz [1].
+(d) Close to critical damping is best (accept heavy) [1]: after a single gust, the bridge returns to rest quickly without continuing to sway [1]; for continuous forcing, strong damping keeps the resonant amplitude small [1]. Accept a reasoned argument for heavy damping on the basis of limiting resonance.
+
+@st 7 Standing microwaves
+A microwave transmitter faces a flat metal reflector. A small detector is moved along the line between them. The reading falls to a minimum at regular intervals; the detector moves 7.4 cm from the first minimum to the sixth minimum.
+(a) Explain how a standing wave forms between the transmitter and the reflector. [2]
+(b) Determine the wavelength of the microwaves. [2]
+(c) Calculate the frequency of the microwaves. [1]
+(d) Suggest why the minimum readings are not exactly zero. [2]
+= (a) The waves reflected from the plate travel back towards the transmitter [1] and superpose with the incoming waves of the same frequency, forming nodes and antinodes in fixed positions [1].
+(b) Five node spacings in 7.4 cm: each is 1.48 cm $= \lambda/2$ [1]; $\lambda = 2.96$ cm (about 3.0 cm) [1].
+(c) $f = c/\lambda = 3.00 \times 10^8/0.0296 = 1.0 \times 10^{10}$ Hz [1].
+(d) The reflected wave is weaker than the incident wave (the waves spread out and the reflection is not perfect) [1], so the two waves cannot cancel completely at the nodes [1].
+
+@st 8 Flute and clarinet
+A flute behaves as a pipe open at both ends and a clarinet as a pipe closed at one end. Both have an effective length of 0.62 m. The speed of sound is 343 m s⁻¹.
+(a) Calculate the fundamental frequency of the flute. [2]
+(b) Calculate the fundamental frequency of the clarinet. [1]
+(c) Determine the two lowest frequencies above the fundamental that each instrument can produce. [3]
+(d) Suggest why the two instruments sound different even when playing a note of the same fundamental frequency. [2]
+= (a) $\lambda = 2L = 1.24$ m [1]; $f = 343/1.24 = 277$ Hz [1].
+(b) $\lambda = 4L = 2.48$ m; $f = 343/2.48 = 138$ Hz [1].
+(c) Flute: all harmonics, so 553 Hz and 830 Hz [1]. Clarinet: odd harmonics only [1], so 415 Hz and 692 Hz [1].
+(d) The instruments produce different combinations of harmonics with different relative amplitudes [1]: the closed pipe has only odd harmonics while the open pipe has all of them, which gives a different sound quality (timbre) [1].

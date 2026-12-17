@@ -1,0 +1,249 @@
+title: 1.4 Stakeholders
+subject: IB Business Management SL · Original question bank
+note: Original questions for Unit 1.4 of the current IB Business Management guide (first assessment 2024), SL content only. All businesses, people and places are invented, and amounts are in dollars unless stated. 10-mark parts include indicative content and a level guide.
+intro: A **stakeholder** is an individual or group with an interest in, or affected by, the activities of an organization.
+intro: **Internal stakeholders** are members of the organization: employees, managers, directors and shareholders (owners). **External stakeholders** are outside it: customers, suppliers, competitors, lenders, the local community, pressure groups and the government.
+intro: Stakeholders' interests can be mutually beneficial (e.g. growth gives staff job security and owners higher profit) or conflict (e.g. higher wages versus higher dividends).
+intro: **Stakeholder mapping** ranks stakeholders by their power and their interest: high power and high interest = manage closely (key players); high power, low interest = keep satisfied; low power, high interest = keep informed; low power, low interest = monitor.
+intro: Conflict can be reduced by communication and consultation, compromise, and by prioritizing stakeholders according to the organization's objectives.
+
+@mc
+Which group is an **internal** stakeholder of a publicly held company?
+A. The bank that lends the company money
+B. Customers who buy the company's products
+C. Shareholders who own part of the company
+D. Residents who live near the company's factory
+= C | Internal stakeholders are members of the organization: shareholders are its owners, so they are internal (as are employees and managers). Lenders, customers and local residents are outside the organization, so they are external stakeholders, however much the company affects them.
+
+@mc
+A hospital-cleaning company wins a long contract and plans to hire 50 more cleaners. Which pair of stakeholders is most likely to benefit together from this decision?
+A. Shareholders, who expect higher profit, and the local community, which gains jobs
+B. Employees, who face more work, and competitors, who lose the contract
+C. Suppliers, who expect lower orders, and lenders, who face a higher risk of default
+D. The government, which loses tax revenue, and customers, who face higher prices
+= A | Winning the contract is a source of mutual benefit: shareholders expect higher revenue and profit, and new jobs benefit the local community (and raise tax revenue for the government). Competitors lose the contract, suppliers would expect more orders, not fewer, and nothing suggests higher prices or lower tax revenue.
+
+@mc
+Which situation is the clearest example of conflict between two stakeholder groups?
+A. Managers and employees both welcome a new staff bonus linked to sales.
+B. Customers and shareholders both benefit from a successful new product.
+C. Suppliers and lenders both want the business to remain financially stable.
+D. Shareholders want higher dividends while employees ask for a pay rise.
+= D | Profit can be paid out as dividends or used to fund higher wages, so the two demands compete for the same money. In the other situations the stakeholders share a common interest in the same outcome (a bonus, a successful product, financial stability).
+
+@mc
+On a stakeholder map, a government regulator has high power over a water company but usually shows little interest in its day-to-day decisions. How should the company manage this stakeholder?
+A. Manage closely as a key player
+B. Keep satisfied
+C. Keep informed
+D. Monitor with minimum effort
+= B | A stakeholder with high power but low interest should be kept satisfied, so that it does not become interested and use its power against the business. "Manage closely" is for high power and high interest, "keep informed" is for low power and high interest, and "monitor" is for low power and low interest.
+
+@mc
+A logistics company employs 240 warehouse workers with an average annual wage of \$36 000. The trade union demands a 4% pay rise for all of them. What would be the increase in the annual wage bill?
+A. \$1 440
+B. \$34 560
+C. \$345 600
+D. \$8 640 000
+= C | Increase = 240 × \$36 000 × 0.04 = \$345 600. \$1 440 is the rise for one worker, \$8 640 000 is the whole wage bill before the rise, and \$34 560 is ten times too small (a decimal-place error).
+
+@mc
+Which interest is most typical of a **supplier** to a business?
+A. Receiving regular orders and being paid on time
+B. Receiving high-quality products at low prices
+C. Receiving a rising dividend on its shares
+D. Receiving tax revenue on the business's profits
+= A | Suppliers want a reliable customer that places regular, large orders and pays on time. Quality products at low prices are what customers want, dividends interest shareholders, and tax revenue interests the government.
+
+@mc
+A pressure group campaigns against a mining company's plans to dig a new open-pit mine near a nature reserve. Which action would be the most effective way for the company to reduce this conflict?
+A. Announcing the decision after work has started, so the group cannot delay it
+B. Pointing out that the group is an external stakeholder with no legal rights
+C. Raising wages for miners so that employees support the new mine
+D. Consulting the group early and agreeing to restore the land after mining
+= D | Early consultation and a compromise that addresses the group's main concern (damage to the environment) reduce conflict and the risk of protests or legal action. Ignoring or dismissing the group is likely to increase conflict and harm the firm's reputation, and higher wages for miners do not deal with the group's interest.
+
+@mc
+A small family-owned bakery is considering opening on Sundays. Which stakeholder group would usually have the **greatest power** over this decision?
+A. Customers who would like to buy fresh bread on Sundays
+B. The family owners who run the bakery and take the decision
+C. Employees who would be asked to work on Sundays
+D. A competitor bakery on the same street that already opens on Sundays
+= B | In a small family business the owners also manage it, so they hold most decision-making power. Customers and employees have an interest and some influence (customers through demand, staff through willingness to work), but they do not make the decision, and a competitor has no say at all.
+
+@mc
+Which statement about stakeholder mapping is correct?
+A. Each stakeholder's position on the map stays the same once it has been decided.
+B. Only internal stakeholders can be placed in the high-power area of the map.
+C. A stakeholder's power and interest can change, so the map needs regular review.
+D. The map shows how much each stakeholder has invested in the business.
+= C | Stakeholders' positions change: for example, a local community with low interest may become highly interested when a factory expansion is announced. External stakeholders such as governments and large customers can have high power, and the map shows power and interest, not investment.
+
+@mc
+A chemicals firm announces that it will close a factory and move production to a lower-cost site abroad. Which stakeholder group is most likely to **support** the decision?
+A. Shareholders
+B. Employees at the factory
+C. Local businesses near the factory
+D. The local government
+= A | Shareholders are likely to support the move because lower costs should raise profit and dividends. Employees lose jobs, local shops lose customers, and the local government loses tax revenue and faces higher unemployment, so all three are likely to oppose it.
+
+@mc
+How can a bank lender influence a business that it has lent money to?
+A. By voting at the business's annual general meeting
+B. By refusing further credit or setting conditions on its loans
+C. By appointing the business's chief executive officer
+D. By boycotting the business's products in public campaigns
+= B | Lenders' power comes from the finance they provide: they can refuse new loans, demand security or set conditions (covenants), such as limits on further borrowing. Voting at the AGM and appointing executives are powers of shareholders and the board, and boycotts are used by customers and pressure groups.
+
+@sa 2
+Define the term *stakeholder*.
+= Award [1] for an individual or group [1] that has an interest in, or is affected by, the activities and decisions of an organization [1].
+
+@sa 2
+Distinguish between an *internal stakeholder* and an *external stakeholder*.
+= Award [1] for internal: a member of the organization, e.g. employees, managers or shareholders. Award [1] for external: outside the organization but affected by it or affecting it, e.g. customers, suppliers, the government or the local community.
+
+@sa 4
+Explain the interests of **two** different external stakeholders of a large supermarket.
+= Award [1] for each external stakeholder identified and [1] for explaining their interest, ×2, e.g.
+- Customers: low prices, product range, quality and convenient opening hours.
+- Suppliers (e.g. farmers): regular orders at fair prices and payment on time.
+- Local community: jobs, little noise or traffic, support for local causes.
+- Government: tax revenue, employment, compliance with food-safety and competition laws.
+- Pressure groups: reducing packaging and food waste, fair treatment of suppliers.
+Do not accept internal stakeholders.
+
+@sa 4
+Explain **one** area of mutual benefit and **one** area of conflict between the employees and the shareholders of a company.
+= Award [1] for each area identified and [1] for its explanation.
+Mutual benefit, e.g. if the company grows and is profitable, shareholders receive higher dividends and employees gain job security, promotion opportunities or profit-related bonuses; well-trained, motivated staff raise productivity, which benefits owners.
+Conflict, e.g. higher wages and better conditions raise costs and reduce the profit available for dividends; cost-cutting through automation or relocation benefits shareholders but threatens jobs.
+
+@sa 3
+Freya Instruments made a profit after tax of \$12 million this year. The board pays out 40% of it as dividends to the holders of its 30 million shares.
+(a) Calculate the dividend per share. [2]
+(b) Outline why employees might be unhappy with this decision. [1]
+= (a) Total dividends = 0.40 × \$12 million = \$4.8 million [1]; dividend per share = \$4.8 million ÷ 30 million = \$0.16 [1].
+(b) Award [1] for a reason linked to conflicting interests, e.g. the \$4.8 million paid to shareholders could have funded pay rises, bonuses or better working conditions for staff.
+
+@sa 2
+Outline **two** ways in which the local community is affected by a large new factory in its area.
+= Award [1] for each effect, e.g. more jobs and higher local incomes; more spending in local shops; extra traffic, noise or pollution; pressure on housing and local services; sponsorship of local projects.
+
+@sa 4
+Explain **two** ways in which a business could reduce conflict with its stakeholders.
+= Award [1] for each method identified and [1] for its explanation, ×2, e.g.
+- Communication and consultation: explaining decisions and listening to concerns early (e.g. meetings with residents) builds trust and reduces opposition.
+- Compromise or negotiation: e.g. a phased pay rise agreed with a trade union.
+- Stakeholder participation: employee representatives on committees or profit-sharing schemes link employees' interests with owners' interests.
+- Prioritizing stakeholders using stakeholder mapping, so the most powerful and interested are managed closely.
+- Compensation: e.g. funding community projects to offset disruption.
+
+@sa 4
+Explain why the stakeholders a business prioritizes may depend on its type of organization. Refer to **two** types of organization.
+= Award up to [2] for each type explained, e.g.
+- A publicly held company is likely to prioritize shareholders, who own it and expect dividends and a rising share price, and who can vote out directors.
+- An NGO is likely to prioritize its beneficiaries and donors, because its purpose is social and it depends on donations to survive.
+- A cooperative prioritizes its members (e.g. farmers or workers), who own and control it on a one-member, one-vote basis.
+- A public sector organization prioritizes the public and the government that owns it, e.g. universal service rather than profit.
+
+@sa 2
+Outline the purpose of stakeholder mapping.
+= Award [1] for identifying that it classifies stakeholders according to their power (influence) and interest. Award [1] for its use, e.g. to decide how much attention and communication each group needs, so that managers focus on key players and anticipate opposition.
+
+@sa 4
+A city council plans to build a ring road around the town of Belhaven. Explain how **two** different stakeholders of a large retail park on the edge of Belhaven could be affected.
+= Award [1] for each stakeholder identified and [1] for an effect explained in context, ×2, e.g.
+- Shareholders or owners of the retail park: easier access by car may increase visitor numbers, sales and rental income.
+- Store employees: shorter journeys to work, or more jobs if stores expand.
+- Customers: quicker, more convenient access; possibly more crowded car parks.
+- Local residents near the park: more traffic, noise and air pollution.
+- Town-centre competitors: may lose customers to the more accessible retail park.
+
+@sa 4
+Explain **two** reasons why the interests of customers and shareholders may conflict.
+= Award [1] for each reason identified and [1] for its explanation, ×2, e.g.
+- Price: customers want low prices, whereas shareholders benefit from higher prices and margins that increase profit.
+- Quality: customers want high quality and service, which raises costs and reduces profit in the short term.
+- Product safety or ethical sourcing: customers may expect safer or more sustainable products, which cost more.
+- Shareholders may favour cutting unprofitable services (e.g. closing branches) that some customers rely on.
+
+@sa 2
+State **two** reasons why a pressure group may have high power over a business.
+= Award [1] for each reason, e.g. it has many members and can organize boycotts that reduce sales; it attracts media and social-media attention that damages reputation; it can influence government regulation or take legal action; it can disrupt operations through protests.
+
+@st 16 Glenmoor Quarry
+Glenmoor Aggregates Ltd operates a stone quarry near the village of Glenmoor and supplies crushed stone to construction companies. The quarry employs 85 people, most of whom live in the village. Demand for stone has risen because of a national housebuilding programme, and the company has applied to the local council to extend the quarry by 40 hectares onto farmland next to a protected river.
+A local residents' group says that blasting already cracks walls and that lorries pass the primary school 200 times a day. An environmental pressure group warns that dust and run-off could harm fish in the river. The company's bank has agreed to lend \$6 million for the extension if planning permission is granted. The company's shareholders expect the extension to raise profit by about 15% a year.
+| Stakeholder | Power over the decision | Interest in the decision |
+|---|---|---|
+| Local council (planning) | High | High |
+| Residents' group | Low | High |
+| Environmental pressure group | Medium | High |
+| Bank | Medium | Low |
+| Construction-company customers | Low | Medium |
+(a) Outline **two** interests of Glenmoor's employees in the quarry extension. [2]
+(b) Using the table, explain how Glenmoor should manage **two** of the stakeholders. [4]
+(c) Discuss how Glenmoor Aggregates could resolve the conflict between its stakeholders over the extension. [10]
+= (a) Award [1] for each interest, e.g. job security and possibly more jobs or overtime; safety at work; staying in good relations with neighbours in the village where they live.
+(b) Award [1] for each stakeholder's position correctly used and [1] for the resulting approach explained, ×2, e.g.
+- Local council: high power and high interest, a key player to be managed closely, e.g. regular meetings and full environmental reports.
+- Residents' group: low power but high interest, so keep informed, e.g. public meetings and blasting schedules.
+- Bank: medium power, low interest, so keep satisfied with financial forecasts.
+- Pressure group: high interest and growing power (media), so keep informed and consult to prevent opposition.
+(c) Indicative content.
+Possible actions: consult residents and the pressure group early; offer compromises such as a new access road avoiding the school, limits on blasting times and damage compensation; dust control and settlement ponds to protect the river; an independent environmental assessment; restoring land as a nature area after quarrying (sustainability); jobs for local people.
+Evaluation: these measures raise costs and may reduce the 15% profit increase expected by shareholders; the council has the decisive power, so satisfying it is essential; full agreement may be impossible, because residents and the pressure group may oppose any extension; delays may cause the bank to withdraw. The company must prioritize stakeholders but balance short-term profit with long-term reputation and its licence to operate.
+Conclusion: a justified judgement, e.g. conflict can be reduced (not removed) by a package of compromises paid for partly by the extra profit, focusing on the council and the pressure group.
+Level guide: 1–2 generic points about stakeholders; 3–4 descriptive, limited use of the case; 5–6 some analysis of methods with some use of the case, weak conclusion; 7–8 balanced discussion using the table and case, partly justified conclusion; 9–10 balanced, well-applied discussion with a clear, justified conclusion.
+
+@st 10 Corvina Airlines
+Corvina Airlines is a publicly held company. Its new chief executive has announced a cost-cutting plan to improve profit: closing two loss-making routes to small island airports, buying more fuel-efficient aircraft, and changing cabin-crew contracts so that crew work 15% more flying hours for the same pay. The share price rose by 8% on the day of the announcement.
+The cabin-crew union has threatened a strike during the busy summer season. The island governments say the routes are essential for residents who travel to hospitals on the mainland. An environmental group has welcomed the new aircraft.
+(a) Identify **two** internal stakeholders of Corvina Airlines. [2]
+(b) Explain **two** areas of conflict between stakeholders arising from the cost-cutting plan. [4]
+(c) Explain **one** area of mutual benefit between stakeholders arising from the plan. [2]
+(d) Outline **one** reason why the cabin-crew union has significant power. [2]
+= (a) Award [1] each for any two of: shareholders; the chief executive or managers; cabin crew or other employees.
+(b) Award [1] for each conflict identified and [1] for its explanation in context, ×2, e.g.
+- Shareholders versus cabin crew: higher profit for shareholders (share price up 8%) comes from crew working 15% more hours for the same pay.
+- Shareholders/managers versus island communities and governments: closing loss-making routes cuts costs but removes residents' access to mainland hospitals.
+- Managers versus customers: a strike would disrupt passengers' summer travel.
+(c) Award [1] for an area of benefit and [1] for explanation, e.g. fuel-efficient aircraft lower fuel costs (benefiting shareholders) and reduce emissions (welcomed by the environmental group and society).
+(d) Award [1] for the reason and [1] for its development, e.g. a strike in the busy summer season would cancel many flights, causing large losses of revenue and reputation, so management may have to negotiate.
+
+@st 8 Rosalind Street Market
+The council of the city of Amberly runs a weekly street market with 60 independent traders. It plans to move the market from Rosalind Street in the old town to a new covered site at a car park 1 km away. The council says the new site is safer, has toilets and will allow the street to be pedestrianised. Traders fear that fewer shoppers will walk to the new site, and nearby cafés on Rosalind Street expect to lose customers. Residents of Rosalind Street support the move because of noise from early-morning deliveries on market days.
+(a) Explain **two** reasons why the interests of the market traders and the residents of Rosalind Street conflict. [4]
+(b) Explain **two** ways in which the council could reduce the traders' opposition to the move. [4]
+= (a) Award [1] for each reason identified and [1] for its explanation in context, ×2, e.g.
+- Location and footfall: traders want to stay where shoppers already pass, while residents want the market moved away from their homes.
+- Noise: early deliveries are part of traders' operations but disturb residents.
+- Cost: traders may face lower sales or higher pitch fees at a new covered site; residents bear no cost from the move.
+(b) Award [1] for each method identified and [1] for its explanation in context, ×2, e.g. consult traders on the layout and timing; reduce pitch fees during a trial period; promote the new site with signs and advertising to keep footfall; provide free parking or a shuttle from the old town; set delivery times that reduce noise if the market stays.
+
+@st 18 Solvanta Batteries
+Solvanta Batteries, a large manufacturer, plans to build a battery-recycling plant on the edge of the town of Drevin, where unemployment is 11%. The plant would cost \$52 million and create 300 jobs. Solvanta says the plant supports a circular economy by recovering lithium and cobalt from old batteries. The national government has offered a grant of 15% of the cost.
+| Stakeholder | View |
+|---|---|
+| Drevin town council | Welcomes the jobs and business-rate income |
+| Local residents' association | Worried about fire risk and heavy lorries |
+| A farmers' cooperative next to the site | Fears contamination of soil and water |
+| Solvanta's shareholders | Want a return on investment within six years |
+| Trade union at Solvanta's existing factories | Supports the plan if staff can transfer |
+(a) Calculate the value of the government grant. [2]
+(b) Explain **two** reasons why the national government supports the plant. [4]
+(c) Explain the position of **two** stakeholders on a stakeholder map. [4]
+(d) Evaluate the extent to which Solvanta should change its plans to meet the concerns of the residents' association and the farmers' cooperative. [8]
+= (a) 0.15 × \$52 million [1] = \$7.8 million [1].
+(b) Award [1] for each reason identified and [1] for its explanation, ×2, e.g. 300 jobs in an area with 11% unemployment; tax revenue; supports sustainability goals by recycling scarce metals and reducing mining and waste; reduces dependence on imported raw materials; attracts related businesses.
+(c) Award [1] for each position and [1] for its justification, ×2, e.g.
+- Town council: high power (planning permission) and high interest (jobs, income): manage closely.
+- Residents' association: high interest, lower power individually but can influence the council: keep informed.
+- Shareholders: high power, interest in the return; keep satisfied/manage closely.
+- Farmers' cooperative: high interest, power limited unless it takes legal action or gains media attention: keep informed and consult.
+(d) Indicative content.
+For changing plans: safety and pollution concerns are serious and ethical; addressing them (fire-safety systems, a lorry route away from homes, monitoring of soil and water, independent inspections) reduces the risk of refused permission, legal action and reputational damage; supports the circular-economy claim.
+Against large changes: extra costs and delays reduce the return to shareholders, who want payback within six years; the council and the government support the plant; concerns may be based on fear rather than evidence, so communication may be enough.
+Conclusion: a justified judgement on the extent of change, e.g. make targeted changes that address the most serious risks, partly paid for by the \$7.8 million grant, and communicate openly.
+Level guide: 1–2 generic points; 3–4 one-sided or descriptive; 5–6 some analysis of both sides with some use of the case; 7–8 balanced evaluation using the case and a clear, justified judgement on the extent of change.

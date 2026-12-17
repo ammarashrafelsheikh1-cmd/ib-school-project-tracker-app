@@ -1,0 +1,619 @@
+title: Text types and conventions
+subject: IB English A: Language and Literature HL · Paper 1 non-literary texts
+note: Paper 1 can use any non-literary text type. Name the conventions, but always explain how they serve the text's purpose and audience. Breaking a convention is also a choice worth analysing.
+intro: Start every Paper 1 response by identifying the text type, source, audience and purpose; these frame every choice you analyse.
+intro: Conventions are the expected features of a text type (a headline and lead in a news report, a call to action in an advertisement, panels and gutters in a comic).
+intro: Multimodal texts combine words and images: analyse the interplay, not each element in isolation.
+intro: Ask: who made this, for whom, to do what, and what does the reader have to bring to it?
+
+@mc
+News reports often follow the "inverted pyramid" structure. What does this mean?
+A. The writer's opinion is placed at the top and facts at the bottom.
+B. The story builds slowly through background detail to a dramatic climax in the final paragraph.
+C. The report is written as a sequence of questions and answers.
+D. The most important information comes first, followed by details of decreasing importance.
+= D | Front-loading the key facts lets readers grasp the story quickly, and editors can cut from the bottom without losing essentials. Analysing what is placed first reveals what the publication considers most newsworthy.
+
+@mc
+The opening paragraph of a hard news report (the lead or lede) typically aims to
+A. describe the reporter's personal feelings about the event before turning to the facts.
+B. answer the key questions (who, what, when, where, why) as briefly as possible.
+C. present the strongest counter-argument to the story's main claim.
+D. list the sources and witnesses the reporter used, in order of reliability.
+= B | A conventional lead compresses the essential facts (the "5 Ws") into one or two sentences so that a skimming reader still gets the story.
+
+@mc
+Which headline follows typical news headline conventions?
+A. "A man was rescued yesterday from the river by some firefighters."
+B. "The rescue of the man from the river by firefighters has happened."
+C. "We think the river rescue might have been quite brave, perhaps."
+D. "Firefighters pull man from river"
+= D | Headlines usually use the present simple for past events, omit articles and auxiliary verbs, and prefer short, active verbs ("pull"). This "headlinese" saves space and creates immediacy.
+
+@mc
+In a feature article, a short summary paragraph printed in bold beneath the headline, before the main text, is called a
+A. byline.
+B. caption.
+C. standfirst.
+D. pull quote.
+= C | The standfirst (or "deck") summarises the angle of the article and hooks the reader. A byline names the writer; a pull quote is an enlarged quotation from the article's body.
+
+@mc
+What is the main function of a pull quote in a magazine feature?
+A. To list, in a highlighted box, the sources and interviews the article draws on
+B. To credit the photographer and explain where the main image was taken
+C. To correct, in prominent type, a factual error that appeared in a previous issue of the magazine
+D. To enlarge an arresting line from the article so it catches the eye and frames the story
+= D | Pull quotes break up the text visually and steer the reader towards a particular emotional or ideological angle, so analysing which line was chosen is revealing.
+
+@mc
+How does a feature article typically differ from a hard news report?
+A. A feature never uses direct quotations, relying instead on the writer's own summary.
+B. A feature follows the inverted pyramid even more strictly than a hard news report does.
+C. A feature always appears on the front page, because it carries the day's breaking news.
+D. A feature explores a topic in more depth, often with a narrative opening and a personal or interpretive angle.
+= D | Features are less time-sensitive and more crafted: they may open with an anecdote or scene, develop human-interest angles and use literary techniques.
+
+@mc
+In newspapers, what distinguishes an editorial from an op-ed?
+A. An editorial gives the paper's own official view; an op-ed gives a named writer's opinion, often from outside the paper.
+B. An editorial is always strictly neutral in tone, while an op-ed is openly biased towards one side.
+C. An op-ed is a factual news report on the day's events, while an editorial is a paid advertisement.
+D. There is no real difference: both terms are interchangeable names for any opinion column.
+= A | Editorials are usually unsigned and speak for the newspaper; op-eds (originally "opposite the editorial page") carry an individual writer's opinion and byline.
+
+@mc
+In a speech, phrases such as "First...", "Second..." and "Finally, and most importantly..." are called signposting. Why are they especially useful in speeches?
+A. They lengthen the speech so that it fills the time slot the speaker has been given.
+B. They replace the need for evidence, since listeners accept points that are clearly numbered.
+C. Listeners cannot re-read, so signposting helps them follow the structure and anticipate key points.
+D. They make the speech sound spontaneous and unplanned, which builds a sense of intimacy with the listeners.
+= C | Spoken texts are processed in real time. Signposting, repetition and summary compensate for the listener's inability to look back.
+
+@mc
+Why do speeches often use more repetition than written essays?
+A. Speakers tend to forget what they have already said, so most repetition is accidental.
+B. Repetition is a grammatical requirement of spoken English that written English does not share.
+C. Repetition helps a listening audience retain key ideas and creates a memorable rhythm.
+D. Written essays are not allowed to use repetition, so speeches are the only place it can appear.
+= C | Repetition (anaphora, refrains, restated thesis) aids memory and builds emotional momentum in oral delivery, where the audience has only one chance to hear each line.
+
+@mc
+Which combination of features is most characteristic of a personal blog post?
+A. Inverted pyramid structure, an unsigned editorial voice and no images or links
+B. Footnotes, an abstract, a methodology section and a formal bibliography
+C. Conversational first-person voice, timestamps, hyperlinks and reader comments
+D. Stage directions, a cast list and dialogue set out for performance
+= C | Blogs are typically informal and personal. Their digital features (hyperlinks, comment threads, dates, tags) create interactivity and a sense of community between writer and readers.
+
+@mc
+In advertising, what is a tagline?
+A. The legal small print and conditions at the bottom of an advertisement
+B. A short, memorable phrase associated with a brand across many campaigns
+C. The main block of descriptive text that develops the headline's claims
+D. The credit line naming the photographer or agency that made the image
+= B | A tagline (for example an invented one such as "Built for the long road") sums up a brand's identity and recurs across campaigns; it often appears near the logo.
+
+@mc
+In an advertisement, the main block of descriptive or persuasive text, separate from the headline, is called the
+A. body copy.
+B. masthead.
+C. byline.
+D. subheading.
+= A | Body copy develops the claims introduced by the headline and image. Analysing it often reveals the advertisement's actual argument, such as product features or emotional promises.
+
+@mc
+Which of the following is a call to action?
+A. "Founded in 1987 by two brothers in a small harbour town."
+B. "Our coffee is grown slowly on sunlit hillsides above the clouds."
+C. "Book your free trial today at the link below."
+D. "Photograph by J. Okafor, styled by our in-house design team."
+= C | A call to action tells the reader exactly what to do next, often with an imperative and a sense of urgency ("today"). It turns persuasion into behaviour.
+
+@mc
+An advertisement for an expensive watch shows a woman sailing alone at sunrise and does not mention the watch's features. Which strategy is this?
+A. Lifestyle association
+B. Testimonial
+C. Comparative advertising
+D. Bandwagon appeal
+= A | The product is linked to an aspirational way of life (freedom, adventure, independence) rather than to practical qualities. Readers are invited to buy the identity the image represents.
+
+@mc
+In print advertisements with a large image, the brand logo is often placed in the bottom-right corner. One common explanation is that
+A. it is the cheapest space on the page, so advertisers save money by printing the logo there.
+B. readers usually begin scanning a page at the bottom right, so the logo is the first thing seen.
+C. advertising regulations require the brand's logo to appear in that corner of print advertisements.
+D. left-to-right readers often scan in a Z-shaped path ending at the bottom right, so the logo is seen last.
+= D | Designers use predictable reading paths. Ending on the logo means the emotional impact of the image is attached to the brand at the final moment. (For right-to-left scripts the path is reversed.)
+
+@mc
+A shampoo advertisement quotes "Mia, 34, nurse": "I finally have time for me." Which persuasive technique is this?
+A. Expert testimony from a hair-care specialist
+B. Slippery slope argument
+C. Testimonial from an ordinary consumer
+D. Bandwagon appeal to what most people buy
+= C | A relatable, named customer endorses the product. The detail ("34, nurse") makes her seem real and like the target reader, which builds trust.
+
+@mc
+What is the usual function of the small print at the bottom of an advertisement?
+A. To repeat the brand's tagline so that it is the last thing readers remember
+B. To restate the headline's main promise in a quieter, more personal voice
+C. To give legal disclaimers and conditions, often keeping them visually discreet
+D. To credit the photographer and give short biographies of the models in the image
+= C | Small print satisfies legal requirements while keeping limiting conditions visually discreet. Critical readers notice the gap between the bold promise and the fine print.
+
+@mc
+What is the main purpose of most infographics?
+A. To tell a fictional story through recurring characters, dialogue and a plot
+B. To replace written language entirely with images, so that no reading is needed
+C. To provide a full academic literature review, with citations for every study in the field
+D. To make complex data quick to grasp, often while steering the reader to a conclusion
+= D | Infographics compress data into visual forms (charts, icons, colour codes) for fast comprehension. Their selection and framing of data usually supports a particular message.
+
+@mc
+An infographic about water use shows rows of small tap icons, where each icon represents one million litres. This visual technique is called a
+A. pull quote.
+B. storyboard.
+C. masthead.
+D. pictograph (icon array).
+= D | Pictographs translate numbers into countable images, making abstract quantities concrete and easier to compare at a glance.
+
+@mc
+A bar chart in an infographic starts its vertical axis at 90 instead of 0, so a rise from 92 to 96 looks enormous. How should a critical reader respond?
+A. Accept the chart at face value, because infographics are objective summaries of data.
+B. Ignore the numbers and focus on the colours, since they carry the chart's real message.
+C. Recognise that the truncated axis exaggerates the change, showing how design can manipulate perception.
+D. Assume the starting value is just a printing error, since designers never choose an axis scale deliberately.
+= C | Design choices such as axis scale, proportion and selective data can distort meaning. Paper 1 rewards evaluating such choices, not just describing them.
+
+@mc
+Why do many infographics include a line such as "Source: National Statistics Office, 2023" at the bottom?
+A. To fill the empty space left at the bottom of the layout after the charts are placed
+B. To build credibility (ethos) by showing that the data comes from an authoritative source
+C. To advertise the statistics office, which usually pays to have its data featured
+D. To signal that the figures are rough estimates the reader need not take seriously
+= B | Citing sources signals reliability and invites trust. A missing or vague source is equally worth noting in analysis.
+
+@mc
+In comics, the space between panels is called the gutter. What happens there, according to comics theory?
+A. Nothing of meaning: the gutter is a purely decorative border separating the panels.
+B. The publisher's information and page numbers are printed there, outside the story.
+C. The reader imaginatively fills in the action or time that is not shown, a process called closure.
+D. Any speech bubbles that will not fit inside the panels are placed there for the reader to match up.
+= C | Readers connect separate panels into continuous events. Writers exploit the gutter to create suspense, humour or shock by choosing what to leave out.
+
+@mc
+In a comic, a rectangular box containing text such as "Meanwhile, across the city..." is a
+A. speech bubble.
+B. thought bubble.
+C. sound effect.
+D. caption.
+= D | Captions usually carry a narrator's voice, time and place shifts, or commentary; speech and thought bubbles belong to characters.
+
+@mc
+A graphic memoir uses one full-page panel (a splash page) after a series of small panels. What is the most likely effect?
+A. It speeds up the pace, hurrying the reader past the moment towards the next event.
+B. It signals a moment of great significance, inviting the reader to pause and absorb it.
+C. It shows that the story has ended, since full pages are reserved for final scenes.
+D. It hides important information, because one large image shows less than many small panels.
+= B | Panel size controls pacing and emphasis. A sudden full page after small panels creates impact, like a dramatic pause in film.
+
+@mc
+In comics, a series of very narrow panels showing small changes in a character's face is most likely to
+A. slow time down and build tension or emotional focus.
+B. show a long journey across the country in a few quick steps.
+C. provide background information about the setting and period.
+D. reduce the importance of the moment by passing over it quickly.
+= A | Many small panels stretch a brief moment into several beats, like slow motion, which focuses attention on emotional change.
+
+@mc
+On a website, what does content "above the fold" refer to?
+A. The legal terms and conditions that users must accept before entering the site
+B. Content visible without scrolling, usually the most important material
+C. Hidden content unlocked only for paying subscribers who have logged in
+D. The website's source code, which ordinary visitors never see
+= B | The term comes from newspapers folded in half. Designers place headlines, key images and calls to action above the fold because many visitors never scroll.
+
+@mc
+Eye-tracking research on text-heavy web pages has found that many users scan in an "F-pattern". What does this imply for writers?
+A. Key information should be placed at the start of lines, headings and the top of the page.
+B. Important information should go at the bottom right, where the scanning eye finally comes to rest.
+C. Web pages should avoid headings, since scanning readers skip over them entirely.
+D. All text should be centred so that the eye travels evenly across each line.
+= A | Readers skim horizontally across the top and then down the left side. Front-loading headings and bullet points makes key ideas visible to skimmers.
+
+@mc
+On a magazine cover, the magazine's title displayed prominently at the top is called the
+A. byline.
+B. masthead.
+C. cover line.
+D. dateline.
+= B | The masthead (or nameplate) establishes brand identity through its fixed typography and position. A cover photo partly overlapping it can signal that the magazine is confident readers will recognise it.
+
+@mc
+The short phrases on a magazine cover that advertise articles inside (for example "10 ways to sleep better") are called
+A. cover lines.
+B. captions.
+C. standfirsts.
+D. taglines.
+= A | Cover lines tempt buyers with promises, numbers, questions and direct address. Their choice reveals the magazine's assumptions about its readers' desires and anxieties.
+
+@mc
+A magazine cover model looks directly into the camera. In visual analysis this is often called a "demand" image. What effect does the direct gaze typically have?
+A. It makes the viewer feel ignored, like an onlooker the model has not even noticed.
+B. It creates a direct, sometimes confrontational or intimate, connection with the viewer.
+C. It shows that the model is unaware of the camera, which makes the image feel candid.
+D. It has little effect on meaning, since the gaze matters less than the clothing.
+= B | A direct gaze addresses the viewer and asks for a response; an "offer" image (gaze averted) presents the subject as something to be looked at. This distinction is useful for analysing images.
+
+@mc
+What is the defining feature of an open letter?
+A. It is never signed, so that the writer can criticise powerful people without any personal risk.
+B. It is addressed to a specific person or group but published for the wider public to read.
+C. It relies only on statistics, avoiding the emotional appeals of a private letter.
+D. It is addressed to no one in particular and is left open for any reader to reply to.
+= B | The double audience is key: the named addressee (for example a minister) and the public, whose pressure the writer hopes to mobilise. Analyse how the writer plays to both.
+
+@mc
+In British formal letter conventions, a letter opening "Dear Sir or Madam" traditionally closes with
+A. "Yours faithfully,"
+B. "With love and thanks,"
+C. "Cheers for now,"
+D. "Yours sincerely,"
+= A | "Yours faithfully" is used when the recipient's name is unknown and "Yours sincerely" when they are named. Such conventions signal formality and respect.
+
+@mc
+Which combination of features is most typical of a film or restaurant review?
+A. Evaluative language, a rating, some description and a recommendation to the reader
+B. A list of ingredients, numbered method steps and a preparation time
+C. Stage directions, a cast list and the full dialogue of the scenes discussed
+D. Neutral third-person reporting, footnotes, an abstract and a full bibliography of sources
+= A | Reviews combine description with judgement. Their persuasive power depends on the reviewer's ethos, wit and evaluative vocabulary.
+
+@mc
+In a published interview, the short introduction written by the interviewer before the questions mainly serves to
+A. replace the interviewee's answers with the interviewer's own summary of what was said.
+B. list the publication's sponsors and advertisers, as is required for paid interviews.
+C. frame how readers perceive the interviewee by setting the scene and suggesting a characterisation.
+D. summarise the interviewee's answers in advance so that readers can skip the questions.
+= C | The framing paragraph (for example "She arrives late, apologises twice, and orders nothing") shapes the reader's impression before the subject speaks. It is a site of authorial choice.
+
+@mc
+How does a memoir typically differ from an autobiography?
+A. A memoir focuses on one period, theme or relationship, often with reflective interpretation.
+B. A memoir covers the author's whole life in strict chronological order, from birth to the present.
+C. A memoir is always written by someone else, usually a professional writer working from interviews.
+D. A memoir avoids reflection and records events as neutrally as a historical chronicle.
+= A | Memoirs select and shape experience around a theme (for example illness, migration or a parent's death), so analysing what is included and how it is framed is central.
+
+@mc
+Memoirs often contain a dual perspective. What does this refer to?
+A. Two authors writing alternate chapters about the same shared experience
+B. The narrating self looking back with hindsight on the experiencing self of the past
+C. A story told partly in the first person and partly in the second person ("you")
+D. A text printed in two languages, with the original and its translation side by side
+= B | The adult narrator can comment on, judge or forgive their younger self. Shifts between naive and reflective viewpoints create irony and depth.
+
+@mc
+When analysing travel writing, why might a critical reader examine how local people are described?
+A. Travel writing is neutral and objective, so its descriptions of people can be used as reliable fact.
+B. Travel writing can view people through an outsider's assumptions, sometimes exoticising them, so representation needs evaluating.
+C. Descriptions of local people are the only part of travel writing that uses literary techniques.
+D. Such descriptions are purely decorative, so examining them shows how the writer fills space between events.
+= B | Travel writing raises questions of perspective and power: who describes whom, with what language, and for which audience. This links to the course concepts of representation and perspective.
+
+@mc
+Which features are most typical of an information leaflet or brochure?
+A. Long continuous paragraphs without headings, read from start to finish like an essay
+B. Stage directions, a list of characters and numbered acts and scenes
+C. Rhyming couplets, a refrain and a regular metre to make the message memorable
+D. Headings, bullet points, images and contact details organised across panels
+= D | Leaflets are designed for quick scanning, so they divide information into clear, visually distinct sections that guide readers to practical action.
+
+@mc
+A photograph places a lone figure on a beach in the left third of the frame, with empty sand and sky filling the rest. What composition principle is used, and with what likely effect?
+A. Symmetry; the balanced halves suggest perfect order and calm.
+B. Rule of thirds; the empty space emphasises isolation or freedom.
+C. Close-up; the framing reveals the figure's facial emotion in detail.
+D. Bird's-eye view; the high angle turns the beach into a kind of map.
+= B | Placing the subject off-centre along the thirds lines creates a balanced but dynamic image. Large negative space can suggest solitude, vastness or reflection.
+
+@mc
+A photograph of a politician is taken from a low angle, looking up. What is the most likely effect?
+A. The politician appears small and vulnerable.
+B. The viewer is placed in a position of power over the politician.
+C. The image looks like a map.
+D. The politician appears powerful, dominant or heroic.
+= D | Low angles make subjects loom over the viewer and suggest authority; high angles make them look smaller or weaker.
+
+@mc
+A photograph shows a child's face in sharp focus while the crowd behind is blurred. Which technique is this, and what does it achieve?
+A. Deep focus; the child and the crowd are presented as equally important.
+B. Long shot; it shows the whole setting, so that the crowd frames the child's situation.
+C. Shallow depth of field; it isolates the child, directing the viewer's attention and empathy.
+D. Soft focus; the whole image is hazy, which gives it a dreamlike, nostalgic quality.
+= C | Shallow focus separates the subject from the background, making one individual stand out from a mass, which is often used to create emotional connection.
+
+@mc
+On a film poster, the block of small, condensed text at the bottom listing the cast, director and production companies is called the
+A. tagline.
+B. pull quote.
+C. masthead.
+D. billing block.
+= D | The billing block follows industry conventions and contractual requirements. Its small, compressed type contrasts with the dominant title and image.
+
+@mc
+What is the main function of a tagline on a film poster (for example, an invented one such as "Some doors should stay closed.")?
+A. To list the lead actors in order of their importance to the plot
+B. To hint at the film's genre, conflict or mood and intrigue potential viewers
+C. To give the release date and the cinemas where the film will be shown
+D. To provide a full plot summary, including the ending, so viewers know what to expect
+= B | A tagline compresses the film's hook into a memorable line, here signalling horror or suspense and provoking curiosity.
+
+@mc
+What is the main function of a hashtag such as #SaveOurLibraries in a social media campaign?
+A. To make the post harder for critics and opponents of the campaign to find
+B. To hide the author's identity behind a shared slogan so no one can be held responsible
+C. To replace the need for any other words, since the hashtag carries the whole message
+D. To link the post to a wider conversation and build a searchable, collective movement
+= D | Hashtags categorise content and connect many voices into one visible campaign, so individual posts become part of a collective identity.
+
+@mc
+How do character limits on some social media platforms typically shape language?
+A. They encourage long subordinate clauses that pack many ideas into a single sentence.
+B. They prevent the use of images, so all meaning must be carried by words alone.
+C. They require a formal academic register, since every word must be precise.
+D. They encourage brevity, abbreviations, fragments, emojis and punchy wording.
+= D | The constraint of the medium shapes the message: posts compress ideas, which favours slogans and emotive shorthand, sometimes at the expense of nuance.
+
+@mc
+Which feature would you most expect in the transcript of a podcast conversation?
+A. Footnotes, a bibliography and formal academic citations
+B. Fillers, overlapping turns, discourse markers and informal phrasing
+C. Rhyming couplets and a regular metre throughout the conversation
+D. Headlines, standfirsts and pull quotes in place of the speakers' actual words
+= B | A transcript preserves features of spoken mode ("so", "you know", interruptions, laughter), which create an intimate, conversational feel.
+
+@mc
+Which combination of features is most typical of a political manifesto?
+A. Neutral, impersonal third-person reporting that avoids any commitment
+B. Stage directions, soliloquies and a cast list of the party's leading figures
+C. Inclusive "we", future-tense commitments ("We will...") and a vision of change
+D. A balanced review of every party's policies, ending with a star rating for each
+= C | Manifestos declare intentions and values to win support. Confident modality and collective pronouns build a shared identity between authors and supporters.
+
+@mc
+Which features would you expect in an encyclopedia entry?
+A. A neutral, impersonal third-person voice, factual information and references
+B. Rhetorical questions, emotive appeals and a direct call to the reader to take action
+C. A personal anecdote, first-person reflections and a conversational, informal register
+D. A slogan, a call to action and a discount code for readers who want to learn more
+= A | The purpose is to inform objectively, so the register avoids overt opinion. Even so, critical readers can still ask what is included, omitted or emphasised.
+
+@mc
+An editorial cartoon shows a leader as a tiny figure sitting on an enormous throne labelled "PROMISES". Which techniques are combined?
+A. Caricature, symbolism and labelling to satirise the gap between the leader and their promises
+B. Inverted pyramid structure and a lead that summarises the leader's policies
+C. A billing block and a tagline that promote the leader as the star of the scene
+D. Rule of thirds and shallow focus only, which make the throne look realistic and dignified
+= A | Editorial cartoons exaggerate (caricature), use symbolic objects and add labels to make a political point instantly readable, usually with satirical intent.
+
+@mc
+Which features are conventional in a corporate press release?
+A. "For immediate release", a dateline, spokespeople's quotes and an "About the company" paragraph
+B. A star rating, the reviewer's personal verdict and a recommendation on whether to buy the product
+C. Panels, speech bubbles and captions that tell the company's story as a comic strip
+D. An abstract, a methodology section and peer-reviewed references to support each claim
+= A | Press releases are written so journalists can reuse them, with ready-made quotes and facts, which lets organisations shape news coverage. Their positive framing deserves critical reading.
+
+@mc
+A government road-safety campaign shows a shattered windscreen with the line "One text. One second. One life." What is the main purpose of this public service announcement?
+A. To advertise a phone company's new hands-free accessory for drivers
+B. To entertain viewers with dark comedy built on the rhythm of the three-part slogan
+C. To change behaviour by shocking viewers into seeing the consequences of texting while driving
+D. To report the facts of one specific accident neutrally, without trying to influence the viewers
+= C | Public service announcements aim to change public behaviour. Shock imagery plus a stark, rhythmic slogan (tricolon, repetition of "One") make the message memorable.
+
+@mc
+Which features are conventional in a newspaper obituary?
+A. Dates of birth and death, key achievements, surviving family and a respectful tone
+B. A discount code, a call to action and a slogan inviting readers to buy now
+C. Panels, gutters and speech bubbles retelling the person's life as a comic
+D. A star rating and a critical verdict on whether the person's life was a success or a failure
+= A | Obituaries commemorate a life. Their selection of achievements and anecdotes shapes public memory of the person.
+
+@mc
+A satirical article copies the exact style of a government press release to announce an absurd policy. Why is imitating a real text type effective in satire?
+A. It confuses readers so that they believe the absurd policy is real, which is the satirist's main goal.
+B. It avoids the need for humour, since a serious format persuades through information alone.
+C. Familiar conventions create a deadpan frame, and the clash of serious form and absurd content mocks the target.
+D. It lends the satirist the government's authority, so readers will actually obey the absurd policy.
+= C | Satire often parodies a recognisable genre. Readers enjoy the recognition, and the mismatch between official style and ridiculous substance carries the criticism.
+
+@mc
+Which features are most typical of an online petition?
+A. A clear demand to a decision-maker, reasons for it and a signature count
+B. Stage directions, a cast list and an interval between the two halves
+C. An abstract, a methodology section and a neutral review of evidence on both sides
+D. Rhyming couplets and a refrain for supporters to chant together at public rallies
+= A | Petitions turn individual concern into collective, visible pressure. The live signature count works as social proof (a bandwagon effect).
+
+@sa 2
+Explain how the inverted pyramid structure might shape a reader's understanding of a news story.
+= Readers who stop early receive only the first facts, so what the editor places at the top defines the story for many people [1]. Information placed lower, such as context, the other side's view or qualifications, may be missed, so the structure can subtly prioritise one perspective [1].
+
+@sa 2
+Identify the text type and give two pieces of evidence: "Posted 14 May · 6 min read · 23 comments. Okay, confession time: I have killed every plant I've ever owned. Here's what finally worked (click here for the soil I swear by)."
+= Blog post (accept lifestyle or personal blog) [1]. Any two pieces of evidence for the second mark [1]: post date and reading time; comment count; conversational first-person voice ("Okay, confession time"); hyperlink ("click here").
+
+@sa 3
+Explain how a charity advertisement might use the interplay between image and text. Refer to one invented example of your own.
+= Award up to [3]:
+- A valid invented example, e.g. a close-up of a dog behind bars with the line "He's still waiting." [1]
+- Explanation of how the image creates emotion (the eyes and the bars suggest captivity and longing) [1].
+- Explanation of how the text anchors or extends the image's meaning ("still" implies time passing and makes the viewer responsible for ending the wait) [1].
+
+@sa 2
+Why might a writer of an opinion column open with a personal anecdote rather than a statistic?
+= An anecdote creates immediate human interest and emotional engagement (pathos), drawing readers in before the argument [1]. It also builds the writer's ethos as someone with lived experience and makes an abstract issue concrete [1].
+
+@sa 2
+Explain how the gutter between comic panels can be used to create humour or shock.
+= The writer leaves out the moment between panels, so the reader must imagine what happened (closure) [1]. A surprising jump, for example from a character confidently holding a cake to a panel of the cake on the floor, creates humour or shock because the reader experiences the gap as a sudden reveal [1].
+
+@sa 2
+A magazine cover line reads: "Are YOU making these 5 skincare mistakes?" Explain how it persuades readers to buy the magazine.
+= Direct address and the capitalised "YOU" make the reader feel personally implicated, and the question creates anxiety [1]. The specific number promises quick, digestible answers inside, so buying the magazine is presented as the solution to a problem the cover has just created [1].
+
+@sa 3
+Explain why identifying audience and purpose is essential before analysing a non-literary text in Paper 1.
+= Award up to [3]:
+- Purpose (to persuade, inform, entertain or criticise) determines which choices are significant [1].
+- Audience explains register, references and appeals, e.g. why slang targets teenagers [1].
+- Without them, analysis becomes feature-spotting; with them, each choice can be evaluated by how well it serves the purpose for that audience (Criterion B) [1].
+
+@sa 2
+An infographic about a city's air quality uses red for polluted districts and green for clean ones. Explain the effect of this colour coding.
+= It draws on familiar associations (red = danger or stop, green = safe or go), so readers grasp the message instantly without reading numbers [1]. It also has an emotional, persuasive effect, making polluted areas feel alarming and supporting a call for action [1].
+
+@sa 2
+Explain the double audience of an open letter to a government minister published in a national newspaper.
+= The named addressee is the minister, who is held publicly accountable [1]. The real persuasive target is often the wider public, whose sympathy and pressure the writer hopes to win, so the letter may appeal to shared values or emotions as much as to the minister [1].
+
+@sa 2
+Explain how a website homepage for a luxury hotel might use layout and imagery to persuade visitors to book.
+= A large hero image above the fold (for example an infinity pool at sunset) creates aspiration and lifestyle association [1]. A prominent "Book now" button, minimal text, white space and elegant typography signal exclusivity and make the call to action easy to follow [1].
+
+@sa 2
+A film review ends: "Bring tissues. Then bring a friend." Explain how this ending works.
+= Two imperatives in short sentences create a punchy, memorable conclusion that recommends the film [1]. The implication is that the film is so moving it is worth sharing, which builds anticipation with humour and warmth [1].
+
+@sa 3
+Explain how a memoir writer might use the dual perspective of past and present selves to create meaning. Use an invented example.
+= Award up to [3]:
+- A valid invented example, e.g. "At eight, I thought my father's silence meant he was angry. I know now it meant he was frightened." [1]
+- The child's limited understanding is shown and then corrected by the adult's hindsight [1].
+- The gap creates poignancy and reflection, and shows growth, forgiveness or regret, which is the memoir's thematic core [1].
+
+@sa 2
+Explain why a writer might deliberately break the conventions of a text type, using an example.
+= Breaking conventions surprises the reader and draws attention to a message, e.g. a charity advertisement designed to look like a restaurant menu where every dish is "unavailable" to symbolise hunger [1]. The subversion forces readers to look again and links the familiar form ironically to the serious content [1].
+
+@sa 2
+Explain how hyperlinks in an online article can affect the writer's credibility.
+= Links to reputable sources let readers verify claims, which builds ethos and transparency [1]. Too many links, links to weak sources, or links to the writer's own products may suggest bias or commercial motives and reduce credibility [1].
+
+@sa 2
+Explain the purpose of a "Meet the team" page with smiling staff photographs on a company website.
+= It humanises the company and builds trust by showing real people behind the brand (ethos) [1]. Smiles, first names and informal biographies suggest friendliness and approachability, which encourages customer loyalty [1].
+
+@sa 3
+A travel guidebook describes a market as "a chaotic, exotic maze where anything can happen". Evaluate this description from the perspective of representation.
+= Award up to [3]:
+- "Chaotic" and "maze" suggest disorder and danger, from an outsider's point of view [1].
+- "Exotic" presents the place as strange and other, rather than as an ordinary everyday space for local people [1].
+- Evaluation: the language may thrill readers but risks stereotyping and reducing a community to a spectacle for tourists; a more respectful description would give specific, grounded detail [1].
+
+@sa 2
+A tweet from a bank reads: "Your future called. It wants you to start saving. 📞💰" Explain how the text uses features of social media to engage readers.
+= The personification of "your future" as a caller and the playful tone suit the informal, witty style valued on social media [1]. Emojis and brevity make the post skimmable and shareable, which brings a serious financial message to a younger audience [1].
+
+@sa 2
+Explain why an encyclopedia entry is not necessarily free of bias even when it uses a neutral tone.
+= Bias can lie in selection and emphasis: which facts are included, omitted or placed first [1]. Word choice (for example "rebels" vs "freedom fighters") and the choice of sources can still frame a subject, so a neutral tone does not guarantee an unbiased perspective [1].
+
+@sa 2
+In a graphic novel, a character's speech bubble is drawn with jagged edges and bold lettering. Explain the effect.
+= The jagged outline and bold typography visually represent shouting, anger or panic, so readers "hear" the volume [1]. This shows how the comic form turns sound and emotion into visual signs, so lettering itself becomes an authorial choice [1].
+
+@sa 3
+Explain how a press release differs in purpose from a news report, even when both describe the same event.
+= Award up to [3]:
+- A press release is written by the organisation itself to promote its interests [1].
+- A news report is (ideally) written by an independent journalist aiming to inform the public and may include critical voices [1].
+- So the press release frames the event positively, with selected facts and approving quotes, whereas a news report should test claims, which makes the press release persuasive rather than neutral [1].
+
+@sa 2
+Explain the effect of a recipe blog that includes a long personal story before the recipe itself.
+= The story builds a personal connection and voice, which turns the blog into a lifestyle narrative and builds loyalty to the writer [1]. It also serves commercial purposes (time on page, advertising space), which some readers find frustrating, so the convention shows the influence of the digital economy on form [1].
+
+@sa 2
+An advertisement for a running shoe shows only the shoe in mud and the words "Rain is just a rumour." Explain how the advertisement works.
+= The minimal text and stark image create a confident, understated brand voice [1]. The metaphor/hyperbole suggests that, for the target audience of determined runners, bad weather is irrelevant, so the shoe is linked to toughness and identity rather than to technical features [1].
+
+@sa 2
+Explain the significance of where a photograph appears on a newspaper front page and how large it is.
+= Size and placement signal importance: a large photograph above the fold tells readers that this is the day's main story [1]. Choosing a particular image (for example a crying victim rather than a statement by an official) shapes the emotional framing of the story before any text is read [1].
+
+@sa 2
+Explain why the conventions of a scientific abstract (background, method, results, conclusion) suit its purpose.
+= The fixed structure lets specialist readers quickly judge whether the study is relevant and reliable [1]. Its concise, impersonal and hedged language matches the scientific values of objectivity and caution, which build credibility [1].
+
+@st 8 Opinion column on school uniforms
+Read the extract from an opinion column published in a regional newspaper.
+"I wore a blazer for seven years. It was green, it was itchy, and it was, according to my headteacher, 'a symbol of belonging'. What it actually symbolised, as far as I could tell, was my parents' overdraft. This week the council proposes making uniforms cheaper by allowing generic items. Predictably, some are horrified. They should not be."
+(a) Identify two conventions of an opinion column in the extract. [2]
+(b) Explain how the opening anecdote prepares the reader for the writer's argument. [3]
+(c) Explain the effect of the final two sentences. [3]
+= (a) Any two, [1] each: first-person voice; clear stance or opinion; a personal anecdote; reference to current news ("This week the council proposes"); a conversational tone with humour.
+(b) The anecdote establishes ethos through personal experience [1]. The tricolon ("green, itchy, and... 'a symbol of belonging'") moves from description to an ironic quotation of authority [1]. The punchline about "my parents' overdraft" reframes uniforms as a financial burden and sets up the argument for cheaper options [1].
+(c) "Predictably" dismisses opponents as conventional before their arguments are heard [1]. The short final sentence states the thesis with confident modality ("should not") [1], and its brevity gives the stance clarity and authority, leading into the argument that follows [1].
+
+@st 8 News report
+Read the following opening of a news report.
+"FLOODS CUT OFF HILL VILLAGES
+More than 2,000 residents in three hill villages were left without road access on Tuesday after overnight storms washed away the only bridge into the valley. Emergency services are delivering supplies by boat. 'We have food for two days,' said Elena Ruiz, 67, who runs the village shop. 'After that, I don't know.' Regional officials said repairs could take 'several weeks'."
+(a) Identify two features of the headline that follow news conventions. [2]
+(b) Explain how the first sentence works as a lead. [2]
+(c) Explain the effect of including Elena Ruiz's quotation. [2]
+(d) Explain the effect of ending with the officials' estimate. [2]
+= (a) Any two, [1] each: capital letters for prominence; a short active verb ("CUT OFF"); present tense for a past event; omitted articles.
+(b) It answers who (2,000 residents), what (left without road access), when (Tuesday), where (three hill villages) and why (storms washed away the bridge) [1]. It puts the most important facts first, following the inverted pyramid [1].
+(c) A named ordinary person adds human interest and emotional immediacy [1]. Her uncertain final words ("After that, I don't know.") convey anxiety more powerfully than statistics would [1].
+(d) The official, vague timescale ("several weeks") contrasts with Ruiz's two days of food [1], which implies a dangerous gap and raises concern, or criticism, without the reporter giving an opinion [1].
+
+@st 8 Website for an eco-lodge
+Read the following description of a website homepage.
+Description: Above the fold, a full-width photograph shows a wooden cabin among mist-covered trees at dawn. Over the image, in thin white lettering: "Disconnect to reconnect." Below, a green button reads "Find your escape." Further down, three icons (a leaf, a solar panel and a water drop) appear with the captions "Zero plastic", "100% solar" and "Rainwater showers". At the bottom: "As featured in Green Travel Weekly" and a customer quote: "The quietest week of my life. — Sam, London".
+(a) Identify the call to action. [1]
+(b) Explain how the image and the headline work together. [3]
+(c) Explain the function of the three icons. [2]
+(d) Explain how the bottom of the page builds credibility. [2]
+= (a) "Find your escape." [1]
+(b) The misty, isolated cabin at dawn suggests peace and a fresh start [1]. The chiasmus-like paradox "Disconnect to reconnect" promises that escaping technology restores something deeper (self, nature) [1]. Together they frame the stay as emotional renewal rather than accommodation, appealing to stressed urban readers [1].
+(c) Icons make the eco-credentials quick to scan [1] and support the lodge's ethical identity with concrete claims, appealing to environmentally conscious travellers (logos and ethos) [1].
+(d) The media mention borrows the authority of a third-party publication [1], and the customer testimonial gives social proof, with "London" implying even city dwellers find calm here [1].
+
+@st 8 Open letter
+Read the following extract from an open letter published online by a group of nurses.
+"Dear Minister, You thanked us on television. You stood outside and clapped. We were grateful. But applause does not pay rent, and gratitude does not staff a ward. Last month, eleven of our colleagues left the profession. We are writing to you, and to everyone reading this, because we cannot keep doing this alone."
+(a) Identify the double audience of the letter with reference to the text. [2]
+(b) Explain how the writers use antithesis. [3]
+(c) Explain the effect of the statistic "eleven of our colleagues". [1]
+(d) Describe the overall tone, with one reference. [2]
+= (a) The minister ("Dear Minister") [1] and the public ("and to everyone reading this") [1].
+(b) "applause does not pay rent" and "gratitude does not staff a ward" set symbolic support against practical needs [1]. The parallel structure makes the contrast memorable and rhythmic [1]. It exposes the gap between the minister's gestures and the nurses' reality, implying hypocrisy without direct insult [1].
+(c) A specific, concrete number makes the crisis tangible and credible (logos) [1].
+(d) Measured but frustrated (accept firm, resentful or urgent, if supported) [1]; reference, e.g. "We were grateful. But..." shows politeness turning to criticism, or "we cannot keep doing this alone" conveys exhaustion and urgency [1].
+
+@st 8 Film review
+Read the following extract from an online film review.
+"Midnight Harbour wants very badly to be a thriller. It has the rain, the neon, the brooding detective who stares out of windows. What it lacks is a single surprise. By the time the killer is revealed (spoiler: it's the one you guessed in minute nine), even the rain seems bored. Two stars, one of them for the rain."
+(a) Identify two conventions of a review. [2]
+(b) Explain how the writer's humour conveys the evaluation. [4]
+(c) Explain how the reviewer builds a relationship with the reader. [2]
+= (a) Any two, [1] each: evaluative judgement; a star rating; reference to genre conventions; description of the film's features; spoiler handling or a recommendation.
+(b) Any four, [1] each: personification ("wants very badly", "even the rain seems bored") mocks the film's effort and dullness; the list of clichés (rain, neon, brooding detective) suggests the film is formulaic; the short sentence "What it lacks is a single surprise" delivers a blunt verdict; the parenthetical "spoiler" joke undercuts the reveal; the final quip about the stars mixes judgement and comedy.
+(c) Direct address ("the one you guessed") assumes the reader is a savvy viewer who shares the reviewer's sense of predictability [1]. The witty, conversational asides create a confiding, entertaining voice that builds trust and makes the review enjoyable to read [1].
+
+@st 8 Infographic on screen time
+Read the following description of an infographic.
+Description: Title: "Where did your day go?" A large clock face is divided into coloured slices: purple (social media) 3 hours 10 minutes, blue (streaming) 2 hours 5 minutes, yellow (sleep) 6 hours 40 minutes, green (outdoors) 25 minutes. The purple slice is shaded darkest. Small text at the bottom reads: "Average 16-year-old, weekday. Survey of 800 students. Source: Healthy Minds Network." A final line in bold: "Swap 30 minutes of scrolling for a walk. Your brain will thank you."
+(a) Identify the purpose and the target audience of the infographic. [2]
+(b) Explain how the clock-face design supports the message. [2]
+(c) Explain the effect of the title question. [2]
+(d) Evaluate the use of data in the infographic. [2]
+= (a) Purpose: to persuade readers to reduce screen time and spend more time outdoors (to inform and persuade) [1]. Audience: teenagers, around 16 years old, or their parents and teachers [1].
+(b) The clock makes the data feel personal and finite: time is a limited whole that is being "spent" [1]. The large, dark purple slice dominates visually, so social media is presented as taking over the day, while the tiny green slice highlights what is lost [1].
+(c) Direct address ("your") involves the reader personally [1], and the question implies that time has disappeared without the reader noticing, which creates mild guilt or curiosity [1].
+(d) The source and sample size (800 students) give credibility [1]. However, an average may not fit every reader, and the selective categories (for example no school or homework slice) shape the message, so the data is persuasive rather than complete [1].

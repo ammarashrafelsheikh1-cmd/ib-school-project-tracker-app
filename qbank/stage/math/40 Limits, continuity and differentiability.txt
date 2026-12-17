@@ -1,0 +1,254 @@
+title: Limits, continuity, differentiability and L'Hôpital's rule
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL content: limits, and the derivative as a gradient and as a rate of change. Questions marked (AHL) are additional higher level: continuity and differentiability, convergence and divergence, differentiation from first principles and L'Hôpital's rule. Markschemes: M = method mark, A = accuracy mark (depends on the preceding M), R = reasoning mark, AG = answer given (no mark for writing it).
+intro: $f'(x)=\lim\limits_{h\to0}\dfrac{f(x+h)-f(x)}{h}$: the gradient of the tangent is the limit of the gradients of chords, and $f'(a)$ is the instantaneous rate of change of $f$ at $x=a$.
+intro: $f$ is continuous at $x=a$ when $\lim\limits_{x\to a^-}f(x)=\lim\limits_{x\to a^+}f(x)=f(a)$. For a piecewise function, differentiability at a join also needs the left and right derivatives to be equal.
+intro: Differentiable at $a$ implies continuous at $a$; the converse is false (corners, cusps and vertical tangents).
+intro: L'Hôpital's rule: if $f(x)\to0$ and $g(x)\to0$ (or both tend to $\pm\infty$) as $x\to a$ or $x\to\infty$, then $\lim\dfrac{f(x)}{g(x)}=\lim\dfrac{f'(x)}{g'(x)}$, provided the second limit exists. It may be applied again while the form is still indeterminate.
+intro: Rearrange other indeterminate forms first: $0\times\infty$ and $\infty-\infty$ into a single quotient; $1^{\infty}$, $0^{0}$ and $\infty^{0}$ by taking logarithms.
+
+@mc
+The temperature of a cup of coffee is $T$ °C at time $t$ minutes after it is poured, and $T'(5)=-2.4$. Which statement is correct?
+A. At $t=5$ the temperature is falling at 2.4 °C per minute.
+B. The coffee cools by 2.4 °C in total over the first 5 minutes.
+C. Between $t=5$ and $t=6$ the temperature falls by exactly 2.4 °C.
+D. Five minutes after it is poured, the coffee is at −2.4 °C.
+= A | $T'(5)$ is the instantaneous rate of change of $T$ with respect to $t$ at the single instant $t=5$: the negative sign means $T$ is decreasing, and the units are °C per minute. It is not the total change over the first 5 minutes, it does not give the exact fall over the next minute (the rate itself keeps changing), and it is not a temperature.
+
+@mc
+(AHL) Which function is continuous at $x=0$ but not differentiable at $x=0$?
+A. $f(x)=x\lvert x\rvert$
+B. $f(x)=\begin{cases}x+1, & x<0\\ e^{x}, & x\geq0\end{cases}$
+C. $f(x)=\begin{cases}\dfrac{\sin x}{x}, & x\neq0\\ 0, & x=0\end{cases}$
+D. $f(x)=\sqrt[3]{x}$
+= D | For $\sqrt[3]{x}$ the chord gradients from the origin are $\dfrac{h^{1/3}}{h}=h^{-2/3}\to\infty$, so the tangent at the origin is vertical and $f'(0)$ does not exist, although the function is continuous. $x\lvert x\rvert$ has gradient $2\lvert x\rvert$, which is $0$ at the origin. In the exponential piecewise function both pieces equal $1$ at $x=0$ and both one-sided derivatives equal $1$, so it is differentiable. The $\dfrac{\sin x}{x}$ function tends to $1$ while $f(0)=0$, so it is not even continuous.
+
+@mc
+(AHL) [No calculator] Find $\lim\limits_{x\to\infty}\dfrac{\ln\left(1+e^{2x}\right)}{x}$.
+A. $0$
+B. $1$
+C. $2$
+D. $e^{2}$
+= C | The form is $\dfrac{\infty}{\infty}$. By L'Hôpital's rule the limit equals $\lim\limits_{x\to\infty}\dfrac{2e^{2x}}{1+e^{2x}}=\lim\limits_{x\to\infty}\dfrac{2}{e^{-2x}+1}=2$. (Alternatively, $\ln(1+e^{2x})=2x+\ln(1+e^{-2x})$.) The value $1$ comes from omitting the chain-rule factor $2$, and $0$ wrongly assumes that a logarithm always grows more slowly than $x$, but here its argument grows exponentially.
+
+@mc
+(AHL) Which limit does not exist?
+A. $\lim\limits_{x\to\infty}\sin x$
+B. $\lim\limits_{x\to\infty}\dfrac{\sin x}{x}$
+C. $\lim\limits_{x\to0}\dfrac{\tan 3x}{x}$
+D. $\lim\limits_{x\to0^{+}}x\ln x$
+= A | As $x\to\infty$, $\sin x$ keeps oscillating between $-1$ and $1$, so it approaches no single value: it diverges by oscillation. The others converge: $\left|\dfrac{\sin x}{x}\right|\leq\dfrac1x\to0$; L'Hôpital's rule gives $\dfrac{\tan 3x}{x}\to\dfrac{3\sec^{2}0}{1}=3$; and $x\ln x=\dfrac{\ln x}{1/x}$, which by L'Hôpital's rule behaves like $\dfrac{1/x}{-1/x^{2}}=-x\to0$.
+
+@mc
+(AHL) [No calculator] Find $\lim\limits_{h\to0}\dfrac{(2+h)^{5}-32}{h}$.
+A. $16$
+B. $32$
+C. $40$
+D. $80$
+= D | The limit is the first-principles definition of $f'(2)$ for $f(x)=x^{5}$, so it equals $5\times2^{4}=80$. $16=2^{4}$ omits the factor $5$, $32=f(2)$ is the function value rather than the gradient, and $40=5\times2^{3}$ uses the wrong power.
+
+@mc
+(AHL) [No calculator] Find $\lim\limits_{x\to0}\dfrac{\ln(1+2x)-2x}{x^{2}}$.
+A. $-4$
+B. $-2$
+C. $-1$
+D. $2$
+= B | The form is $\dfrac00$. L'Hôpital's rule gives $\dfrac{\frac{2}{1+2x}-2}{2x}$, still $\dfrac00$; applying it again gives $\dfrac{-4(1+2x)^{-2}}{2}\to-2$. The value $-4$ comes from using $\ln(1+u)\approx u-u^{2}$ instead of $u-\tfrac{u^{2}}{2}$, $-1$ from dropping the chain-rule factor $2$ when differentiating $\dfrac{2}{1+2x}$, and $2$ from a sign error.
+
+@mc
+(AHL) [No calculator] Find $\lim\limits_{x\to\infty}\left(\sqrt{x^{2}+6x}-x\right)$.
+A. $0$
+B. $3$
+C. $6$
+D. $\infty$
+= B | Multiply by the conjugate: $\sqrt{x^{2}+6x}-x=\dfrac{6x}{\sqrt{x^{2}+6x}+x}=\dfrac{6}{\sqrt{1+6/x}+1}\to\dfrac62=3$. The answer $0$ assumes that $\sqrt{x^{2}+6x}\approx x$ is accurate enough, $6$ forgets that the denominator tends to $2$, and $\infty$ wrongly treats $\infty-\infty$ as infinite.
+
+@mc
+The volume of water in a tank is $V(t)=200-4t+0.05t^{2}$ litres, $t$ minutes after a valve is opened, for $0\leq t\leq40$. Find the rate of change of $V$ when $t=10$, in litres per minute.
+A. $-35$
+B. $-3.5$
+C. $-3$
+D. $3$
+= C | $V'(t)=-4+0.1t$, so $V'(10)=-3$: the volume is decreasing at 3 litres per minute. $-3.5$ is the average rate of change over $0\leq t\leq10$, that is $\dfrac{V(10)-V(0)}{10}$, not the instantaneous rate; $-35$ is the total change over those 10 minutes; $3$ has the wrong sign.
+
+@sa 6
+(AHL) [No calculator] Let $f(x)=\dfrac{1}{2x+1}$, $x\neq-\dfrac12$.
+(a) Use differentiation from first principles to show that $f'(x)=-\dfrac{2}{(2x+1)^{2}}$. [4]
+(b) Find the values of $x$ for which the gradient of the curve $y=f(x)$ is $-\dfrac29$. [2]
+= (a) $f'(x)=\lim\limits_{h\to0}\dfrac{1}{h}\left(\dfrac{1}{2x+2h+1}-\dfrac{1}{2x+1}\right)$ M1
+$=\lim\limits_{h\to0}\dfrac{(2x+1)-(2x+2h+1)}{h(2x+2h+1)(2x+1)}$ M1 (writing as a single fraction)
+$=\lim\limits_{h\to0}\dfrac{-2h}{h(2x+2h+1)(2x+1)}$ A1
+$=\lim\limits_{h\to0}\dfrac{-2}{(2x+2h+1)(2x+1)}=-\dfrac{2}{(2x+1)^{2}}$ A1 AG (the limit must be taken after cancelling $h$)
+(b) $(2x+1)^{2}=9$ M1, so $2x+1=\pm3$ and $x=1$ or $x=-2$ A1
+
+@sa 5
+(AHL) The function $f$ is defined by $f(x)=\begin{cases}a\ln x+b, & 0<x\leq1\\ x^{2}-3x, & x>1\end{cases}$, where $a$ and $b$ are constants.
+(a) Find the value of $b$ for which $f$ is continuous at $x=1$. [2]
+(b) Using this value of $b$, find the value of $a$ for which $f$ is differentiable at $x=1$. [3]
+= (a) $\lim\limits_{x\to1^-}f(x)=a\ln1+b=b$ and $\lim\limits_{x\to1^+}f(x)=1-3=-2$ M1; continuity requires $b=-2$ A1
+(b) For $0<x<1$, $f'(x)=\dfrac{a}{x}$; for $x>1$, $f'(x)=2x-3$ M1A1 (both derivatives correct)
+Equating the one-sided derivatives at $x=1$: $a=2(1)-3$, so $a=-1$ A1
+
+@sa 4
+(AHL) [No calculator] Find $\lim\limits_{x\to0}\dfrac{\arctan 2x-2x}{x^{3}}$.
+= The form is $\dfrac00$, so by L'Hôpital's rule the limit is $\lim\limits_{x\to0}\dfrac{\dfrac{2}{1+4x^{2}}-2}{3x^{2}}$ M1A1
+$=\lim\limits_{x\to0}\dfrac{2-2\left(1+4x^{2}\right)}{3x^{2}\left(1+4x^{2}\right)}=\lim\limits_{x\to0}\dfrac{-8}{3\left(1+4x^{2}\right)}$ M1
+$=-\dfrac83$ A1
+Accept further applications of L'Hôpital's rule instead of simplifying.
+
+@sa 5
+(AHL) [No calculator] Find $\lim\limits_{x\to0}\left(\dfrac{1}{x}-\dfrac{1}{e^{x}-1}\right)$.
+= Combine into one fraction: $\dfrac{e^{x}-1-x}{x\left(e^{x}-1\right)}$, which has the form $\dfrac00$ M1A1
+L'Hôpital's rule: $\dfrac{e^{x}-1}{e^{x}-1+xe^{x}}$, still of the form $\dfrac00$ M1
+Again: $\dfrac{e^{x}}{e^{x}+e^{x}+xe^{x}}=\dfrac{1}{2+x}$ A1
+$\to\dfrac12$ A1
+
+@sa 6
+[Calculator] Let $f(x)=2^{x}$. The gradient of the chord joining $(0,1)$ to $\left(h,2^{h}\right)$ is $g(h)=\dfrac{2^{h}-1}{h}$.
+(a) Find $g(0.1)$, $g(0.01)$ and $g(0.001)$, giving your answers to 4 significant figures. [2]
+(b) Hence estimate the gradient of the curve $y=2^{x}$ at the point $(0,1)$. [1]
+(c) Show that the gradient of the chord joining $(3,8)$ to $\left(3+h,2^{3+h}\right)$ is $8g(h)$, and hence estimate the gradient of the curve at $(3,8)$. [3]
+= (a) $g(0.1)=0.7177$, $g(0.01)=0.6956$, $g(0.001)=0.6934$ A2 (award one mark for any two correct)
+(b) The values approach approximately $0.693$ A1 (accept $0.6934$ or $0.69$)
+(c) $\dfrac{2^{3+h}-2^{3}}{h}=\dfrac{2^{3}\left(2^{h}-1\right)}{h}=8g(h)$ M1A1
+Gradient at $(3,8)\approx8\times0.693=5.55$ A1 (the exact value is $8\ln2$)
+
+@sa 6
+(AHL) [No calculator] Find $\lim\limits_{x\to0^{+}}x^{\sin x}$.
+= Let $y=x^{\sin x}$, so $\ln y=\sin x\ln x=\dfrac{\ln x}{\operatorname{cosec}x}$ M1A1
+This has the form $\dfrac{-\infty}{\infty}$; by L'Hôpital's rule it behaves like $\dfrac{1/x}{-\operatorname{cosec}x\cot x}=-\dfrac{\sin^{2}x}{x\cos x}$ M1A1
+$=-\dfrac{\sin x}{x}\cdot\tan x\to-1\times0=0$ A1
+So $\ln y\to0$ and $y\to e^{0}=1$ A1
+
+@sa 4
+(AHL) Determine whether $\lim\limits_{x\to1}\dfrac{x^{2}-1}{\lvert x-1\rvert}$ exists. Justify your answer.
+= Consider the one-sided limits M1
+For $x>1$: $\dfrac{(x-1)(x+1)}{x-1}=x+1\to2$ A1
+For $x<1$: $\dfrac{(x-1)(x+1)}{-(x-1)}=-(x+1)\to-2$ A1
+The one-sided limits are different, so the limit does not exist R1
+
+@sa 6
+(AHL) [No calculator] The limit $\lim\limits_{x\to0}\dfrac{a\cos x+bx^{2}-3}{x^{4}}$ exists and is finite. Find the values of the constants $a$ and $b$, and the value of the limit.
+= The denominator tends to $0$, so the numerator must also tend to $0$: $a-3=0$, so $a=3$ M1A1
+Using $\cos x=1-\dfrac{x^{2}}{2}+\dfrac{x^{4}}{24}-\dots$, the numerator is $\left(b-\dfrac32\right)x^{2}+\dfrac{x^{4}}{8}-\dots$ M1A1
+The $x^{2}$ term must vanish, so $b=\dfrac32$ A1
+The limit is $\dfrac18$ A1
+Accept a method using repeated L'Hôpital's rule.
+
+@sa 6
+(AHL) [No calculator] Let $f(x)=\dfrac{1-\cos x}{x^{2}}$ for $x\neq0$, and $f(0)=k$.
+(a) Find the value of $k$ for which $f$ is continuous at $x=0$. [2]
+(b) For this value of $k$, use the definition of the derivative to find $f'(0)$. [4]
+= (a) By L'Hôpital's rule, $\lim\limits_{x\to0}\dfrac{\sin x}{2x}=\lim\limits_{x\to0}\dfrac{\cos x}{2}=\dfrac12$ M1, so $k=\dfrac12$ A1
+(b) $f'(0)=\lim\limits_{h\to0}\dfrac{f(h)-\frac12}{h}=\lim\limits_{h\to0}\dfrac{2-2\cos h-h^{2}}{2h^{3}}$ M1A1
+Using $\cos h=1-\dfrac{h^{2}}{2}+\dfrac{h^{4}}{24}-\dots$, the numerator is $-\dfrac{h^{4}}{12}+\dots$ M1
+so the quotient is $-\dfrac{h}{24}+\dots\to0$, giving $f'(0)=0$ A1
+Accept repeated L'Hôpital's rule: $\dfrac{2\sin h-2h}{6h^{2}}$, then $\dfrac{2\cos h-2}{12h}$, then $\dfrac{-2\sin h}{12}\to0$.
+
+@sa 4
+(AHL) [No calculator] Determine whether each limit converges or diverges, giving its value when it converges.
+(a) $\lim\limits_{x\to\infty}\dfrac{e^{x}}{x^{5}}$ [2]
+(b) $\lim\limits_{x\to\infty}\dfrac{\ln x}{\sqrt{x}}$ [2]
+= (a) Five applications of L'Hôpital's rule (each of the form $\dfrac{\infty}{\infty}$) give $\lim\limits_{x\to\infty}\dfrac{e^{x}}{120}$ M1; this is unbounded, so the limit diverges (to $\infty$) A1
+(b) L'Hôpital's rule: $\dfrac{1/x}{\frac12x^{-1/2}}=\dfrac{2}{\sqrt{x}}$ M1; this tends to $0$, so the limit converges to $0$ A1
+
+@st 8 First principles and a tangent
+(AHL) [No calculator] Let $f(x)=\sqrt{x+1}$, $x\geq-1$.
+(a) Use differentiation from first principles to show that $f'(x)=\dfrac{1}{2\sqrt{x+1}}$ for $x>-1$. [4]
+(b) Find the equation of the tangent to the curve $y=f(x)$ at the point where $x=3$. [2]
+(c) The tangent meets the $x$-axis at $A$ and the $y$-axis at $B$. Find the area of triangle $OAB$, where $O$ is the origin. [2]
+= (a) $f'(x)=\lim\limits_{h\to0}\dfrac{\sqrt{x+h+1}-\sqrt{x+1}}{h}$ M1
+$=\lim\limits_{h\to0}\dfrac{(x+h+1)-(x+1)}{h\left(\sqrt{x+h+1}+\sqrt{x+1}\right)}$ M1 (multiplying by the conjugate)
+$=\lim\limits_{h\to0}\dfrac{1}{\sqrt{x+h+1}+\sqrt{x+1}}$ A1
+$=\dfrac{1}{2\sqrt{x+1}}$ A1 AG
+(b) $f(3)=2$ and $f'(3)=\dfrac14$ A1; $y-2=\dfrac14(x-3)$, so $y=\dfrac{x}{4}+\dfrac54$ A1
+(c) $A(-5,0)$ and $B\left(0,\dfrac54\right)$ A1 (ECF from (b))
+Area $=\dfrac12\times5\times\dfrac54=\dfrac{25}{8}$ A1
+
+@st 9 Joining two curves smoothly
+(AHL) A designer models the profile of a playground slide by $f(x)=\begin{cases}e^{kx}, & x\leq0\\ 1+2x+ax^{2}, & x>0\end{cases}$, where $a$ and $k$ are constants.
+(a) Show that $f$ is continuous at $x=0$ for all values of $a$ and $k$. [2]
+(b) Find the value of $k$ for which $f$ is differentiable at $x=0$. [3]
+(c) Using this value of $k$, find the value of $a$ for which $f''(0)$ exists. [2]
+(d) With these values of $a$ and $k$, determine whether $f'''(0)$ exists. [2]
+= (a) $\lim\limits_{x\to0^-}f(x)=e^{0}=1=f(0)$ A1; $\lim\limits_{x\to0^+}f(x)=1+0+0=1$, so both one-sided limits equal $f(0)$ and $f$ is continuous R1
+(b) $f'(x)=ke^{kx}$ for $x<0$ and $f'(x)=2+2ax$ for $x>0$ M1A1
+At $x=0$ the one-sided derivatives are $k$ and $2$, so $k=2$ A1
+(c) $f''(x)=4e^{2x}$ for $x<0$ and $f''(x)=2a$ for $x>0$, so the one-sided values are $4$ and $2a$ M1; $a=2$ A1
+(d) From the left $f'''(x)=8e^{2x}\to8$, while from the right $f'''(x)=0$ A1; since $8\neq0$, $f'''(0)$ does not exist R1
+
+@st 9 Average and instantaneous velocity
+A stone is launched vertically upwards. Its height above the ground $t$ seconds after launch is $h(t)=2+25t-4.9t^{2}$ metres.
+(a) Find $h(2)$. [1]
+(b) Show that the average velocity of the stone between $t=2$ and $t=2+\delta$, where $\delta>0$, is $(5.4-4.9\delta)\ \text{m s}^{-1}$. [3]
+(c) Hence state the velocity of the stone at the instant $t=2$, explaining your reasoning. [2]
+(d) Use differentiation to verify your answer to (c), and find the time at which the stone reaches its maximum height. [3]
+= (a) $h(2)=2+50-19.6=32.4$ m A1
+(b) $h(2+\delta)=2+25(2+\delta)-4.9(2+\delta)^{2}=32.4+5.4\delta-4.9\delta^{2}$ M1A1
+Average velocity $=\dfrac{h(2+\delta)-h(2)}{\delta}=\dfrac{5.4\delta-4.9\delta^{2}}{\delta}=5.4-4.9\delta$ A1 AG
+(c) As $\delta\to0$ the average velocity tends to $5.4$ R1, so the velocity at $t=2$ is $5.4\ \text{m s}^{-1}$ (upwards) A1
+(d) $h'(t)=25-9.8t$, so $h'(2)=25-19.6=5.4$ A1
+Maximum height when $h'(t)=0$: $t=\dfrac{25}{9.8}$ M1 $=2.55$ s (3 s.f.) A1
+
+@st 10 Compound interest and a limit
+(AHL) A sum of €2000 is invested at a nominal annual interest rate of 3.6%. If interest is added $n$ times per year, the value after 8 years is $A_n=2000\left(1+\dfrac{0.036}{n}\right)^{8n}$ euros.
+(a) Use L'Hôpital's rule to show that $\lim\limits_{x\to\infty}x\ln\left(1+\dfrac{r}{x}\right)=r$, where $r$ is a positive constant. [3]
+(b) Hence show that $\lim\limits_{n\to\infty}A_n=2000e^{0.288}$. [2]
+(c) [Calculator] Find the value of the investment after 8 years when interest is added monthly, and the limiting value in (b), giving both to the nearest cent. [2]
+(d) [Calculator] Find the least value of $n$ for which $A_n$ is within €1 of the limiting value. [3]
+= (a) Write the expression as $\dfrac{\ln\left(1+rx^{-1}\right)}{x^{-1}}$, which has the form $\dfrac00$ M1
+L'Hôpital's rule: $\dfrac{\left(-rx^{-2}\right)/\left(1+rx^{-1}\right)}{-x^{-2}}=\dfrac{r}{1+\frac{r}{x}}$ A1
+$\to r$ as $x\to\infty$ A1 AG
+(b) $A_n=2000\exp\left(8n\ln\left(1+\dfrac{0.036}{n}\right)\right)$ M1
+By (a) with $r=0.036$, $n\ln\left(1+\dfrac{0.036}{n}\right)\to0.036$, so $A_n\to2000e^{8\times0.036}=2000e^{0.288}$ A1 AG
+(c) Monthly: $A_{12}=2000(1.003)^{96}=$ €2666.36 A1; limit $=2000e^{0.288}=$ €2667.51 A1
+(d) Require $2000e^{0.288}-A_n<1$ M1 (using a table or graph on the GDC)
+$A_{13}=2666.45$ (difference €1.06) and $A_{14}=2666.53$ (difference €0.99) A1
+Least $n=14$ A1
+
+@st 16 Investigation: the derivative of an exponential function
+(AHL) In this investigation, $L(a)=\lim\limits_{h\to0}\dfrac{a^{h}-1}{h}$ for $a>0$. You may assume that this limit exists.
+(a) [Calculator] Using $h=0.0001$, estimate $L(2)$, $L(3)$, $L(4)$ and $L(8)$, giving your answers to 3 decimal places. [2]
+(b) Use your answers to (a) to suggest a relationship between $L(2)$, $L(4)$ and $L(8)$. [1]
+(c) By trying further values of $a$, estimate to 2 decimal places the value of $a$ for which $L(a)=1$. [1]
+(d) By writing $(ab)^{h}-1=a^{h}\left(b^{h}-1\right)+\left(a^{h}-1\right)$, prove that $L(ab)=L(a)+L(b)$. [3]
+(e) Hence prove by mathematical induction that $L\left(a^{n}\right)=nL(a)$ for all $n\in\mathbb{Z}^{+}$. [4]
+(f) Use first principles to show that if $f(x)=a^{x}$, then $f'(x)=L(a)\,a^{x}$. [2]
+(g) Explain why $L(e)=1$. By writing $a^{h}=e^{h\ln a}$, show that $L(a)=\ln a$. [3]
+= (a) $L(2)\approx0.693$, $L(3)\approx1.099$, $L(4)\approx1.386$, $L(8)\approx2.080$ A2 (award one mark for two or three correct values; accept $2.079$)
+(b) $L(4)\approx2L(2)$ and $L(8)\approx3L(2)$ A1 (accept $L(8)\approx L(2)+L(4)$)
+(c) $a\approx2.72$ A1 (for example $L(2.71)\approx0.997$ and $L(2.72)\approx1.001$)
+(d) $\dfrac{(ab)^{h}-1}{h}=a^{h}\cdot\dfrac{b^{h}-1}{h}+\dfrac{a^{h}-1}{h}$ M1
+As $h\to0$, $a^{h}\to1$ R1, so $L(ab)=1\times L(b)+L(a)=L(a)+L(b)$ A1 AG
+(e) When $n=1$, both sides equal $L(a)$, so the statement is true A1
+Assume $L\left(a^{k}\right)=kL(a)$ for some $k\in\mathbb{Z}^{+}$ M1
+Then by (d), $L\left(a^{k+1}\right)=L\left(a^{k}\cdot a\right)=L\left(a^{k}\right)+L(a)=kL(a)+L(a)=(k+1)L(a)$ A1
+The statement is true for $n=1$, and if true for $n=k$ it is true for $n=k+1$; so it is true for all $n\in\mathbb{Z}^{+}$ by induction R1
+(f) $f'(x)=\lim\limits_{h\to0}\dfrac{a^{x+h}-a^{x}}{h}=a^{x}\lim\limits_{h\to0}\dfrac{a^{h}-1}{h}$ M1 $=L(a)\,a^{x}$ A1 AG
+(g) $L(e)=\lim\limits_{h\to0}\dfrac{e^{h}-1}{h}$ is the gradient of $y=e^{x}$ at $x=0$, which is $e^{0}=1$ R1
+For $a\neq1$, let $u=h\ln a$, so $u\to0$ as $h\to0$: $L(a)=\lim\limits_{h\to0}\dfrac{e^{h\ln a}-1}{h}=\ln a\lim\limits_{u\to0}\dfrac{e^{u}-1}{u}$ M1
+$=\ln a\times L(e)=\ln a$ A1 AG (and $L(1)=0=\ln1$ directly)
+
+@st 8 Removable and infinite discontinuities
+(AHL) [No calculator] Let $f(x)=\dfrac{x^{2}-4}{x^{2}-x-2}$, for $x\neq-1$ and $x\neq2$.
+(a) Find $\lim\limits_{x\to2}f(x)$. [3]
+(b) Explain why $f$ is not continuous at $x=2$, and state how $f$ could be extended to a function that is continuous at $x=2$. [2]
+(c) Describe the behaviour of $f(x)$ as $x\to-1^{-}$ and as $x\to-1^{+}$. [2]
+(d) Find $\lim\limits_{x\to\infty}f(x)$. [1]
+= (a) $f(x)=\dfrac{(x-2)(x+2)}{(x-2)(x+1)}$ M1 $=\dfrac{x+2}{x+1}$ for $x\neq2$ A1; the limit is $\dfrac43$ A1
+(b) $f(2)$ is not defined, so $f$ cannot be continuous there R1; defining $f(2)=\dfrac43$ makes it continuous (a removable discontinuity) A1
+(c) As $x\to-1^{-}$: $x+2\to1$ and $x+1\to0^{-}$, so $f(x)\to-\infty$ A1; as $x\to-1^{+}$, $f(x)\to+\infty$ A1 (the limit diverges)
+(d) $\dfrac{x+2}{x+1}=\dfrac{1+2/x}{1+1/x}\to1$ A1
+
+@st 9 Air resistance and free fall
+(AHL) [No calculator] A skydiver falls from rest. With air resistance proportional to speed, her speed after $t$ seconds is modelled by $v(t)=\dfrac{g}{k}\left(1-e^{-kt}\right)$ and the distance fallen by $s(t)=\dfrac{g\left(kt-1+e^{-kt}\right)}{k^{2}}$, where $g$ is the acceleration due to gravity and $k>0$ is a drag constant.
+(a) Find $\lim\limits_{t\to\infty}v(t)$ and interpret this value. [2]
+(b) For a fixed time $t$, use L'Hôpital's rule to find $\lim\limits_{k\to0^{+}}v(t)$. [3]
+(c) Interpret your answer to (b) in context. [1]
+(d) Show that $\lim\limits_{k\to0^{+}}s(t)=\dfrac12gt^{2}$. [3]
+= (a) $e^{-kt}\to0$, so $v\to\dfrac{g}{k}$ A1; this is the terminal speed, which the skydiver approaches but never exceeds R1
+(b) $v=\dfrac{g\left(1-e^{-kt}\right)}{k}$ has the form $\dfrac00$ as $k\to0$ M1
+Differentiating numerator and denominator with respect to $k$ gives $\dfrac{gte^{-kt}}{1}$ A1, which tends to $gt$ A1
+(c) With no air resistance the speed is $gt$: the model reduces to free fall with constant acceleration $g$ R1
+(d) The form is $\dfrac00$; differentiating with respect to $k$ gives $\dfrac{g\left(t-te^{-kt}\right)}{2k}$ M1, still $\dfrac00$
+Differentiating again gives $\dfrac{gt^{2}e^{-kt}}{2}$ A1, which tends to $\dfrac12gt^{2}$ A1 AG

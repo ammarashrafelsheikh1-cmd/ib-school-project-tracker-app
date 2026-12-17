@@ -1,0 +1,219 @@
+title: Definite integrals, areas and volumes of revolution
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL content: definite integrals, the area between a curve and the $x$-axis, and the area between two curves. Questions marked (AHL) use further integration techniques, areas with the $y$-axis, and volumes of revolution about the $x$- and $y$-axes. Give inexact answers to 3 significant figures. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given.
+intro: $\displaystyle\int_{a}^{b}f(x)\,dx=F(b)-F(a)$; $\displaystyle\int_{b}^{a}f=-\int_{a}^{b}f$ and $\displaystyle\int_{a}^{b}f+\int_{b}^{c}f=\int_{a}^{c}f$.
+intro: Area between $y=f(x)$ and the $x$-axis: $\displaystyle\int_{a}^{b}\lvert f(x)\rvert\,dx$; split the integral where the curve crosses the axis.
+intro: Area between two curves: $\displaystyle\int_{a}^{b}\left\lvert f(x)-g(x)\right\rvert dx$, where $a$ and $b$ are usually the intersection points.
+intro: Area with the $y$-axis (AHL): $\displaystyle\int_{c}^{d}\lvert x\rvert\,dy$, with $x$ written as a function of $y$.
+intro: Volumes (AHL): about the $x$-axis $V=\displaystyle\int_{a}^{b}\pi y^{2}\,dx$; about the $y$-axis $V=\displaystyle\int_{c}^{d}\pi x^{2}\,dy$.
+
+@mc
+[No calculator] Find $\displaystyle\int_{1}^{4}\dfrac{1}{\sqrt{x}}\,dx$.
+A. $\dfrac{7}{16}$
+B. $1$
+C. $2$
+D. $4$
+= C | $\displaystyle\int x^{-1/2}dx=2x^{1/2}$, so the value is $2\sqrt4-2\sqrt1=2$. $1$ forgets the factor $2$ (using $\sqrt x$ as the antiderivative), $4$ ignores the lower limit, and $\dfrac{7}{16}$ comes from differentiating ($-\dfrac12x^{-3/2}$) instead of integrating.
+
+@mc
+[No calculator] Given that $\displaystyle\int_{1}^{5}f(x)\,dx=8$ and $\displaystyle\int_{1}^{3}f(x)\,dx=3$, find $\displaystyle\int_{3}^{5}\left(2f(x)+1\right)dx$.
+A. $10$
+B. $12$
+C. $14$
+D. $16$
+= B | $\displaystyle\int_{3}^{5}f=8-3=5$, so the integral is $2\times5+\int_3^5 1\,dx=10+2=12$. $10$ forgets to integrate the constant $1$, $14$ integrates the constant over the whole interval from $1$ to $5$, and $16$ doubles $\displaystyle\int_1^5f$ instead of using the interval from $3$ to $5$.
+
+@mc
+[No calculator] Find the area of the region enclosed by the curve $y=x^{2}$ and the line $y=2x$.
+A. $\dfrac{4}{3}$
+B. $\dfrac{8}{3}$
+C. $4$
+D. $\dfrac{20}{3}$
+= A | The graphs meet at $x=0$ and $x=2$, and the line is above the curve between them: $\displaystyle\int_{0}^{2}\left(2x-x^{2}\right)dx=4-\dfrac83=\dfrac43$. $\dfrac83$ is the area under the curve only, $4$ the area under the line only, and $\dfrac{20}{3}$ adds the two areas instead of subtracting.
+
+@mc
+[No calculator] Find the total area enclosed between the curve $y=\sin x$ and the $x$-axis for $0\leq x\leq2\pi$.
+A. $0$
+B. $2$
+C. $4$
+D. $2\pi$
+= C | The curve is above the axis for $0<x<\pi$ (area $2$) and below it for $\pi<x<2\pi$ (area $2$), so the total area is $4$. $0$ is the value of $\displaystyle\int_{0}^{2\pi}\sin x\,dx$, in which the two parts cancel; $2$ counts only one arch; and $2\pi$ is the length of the interval.
+
+@mc
+(AHL) [No calculator] The region bounded by $y=\sqrt{x}$, the $x$-axis and the line $x=4$ is rotated through $2\pi$ about the $x$-axis. Find the volume of the solid formed.
+A. $4\pi$
+B. $\dfrac{16\pi}{3}$
+C. $\dfrac{32\pi}{5}$
+D. $8\pi$
+= D | $V=\displaystyle\int_{0}^{4}\pi\left(\sqrt x\right)^{2}dx=\pi\left[\dfrac{x^{2}}{2}\right]_{0}^{4}=8\pi$. $\dfrac{16\pi}{3}$ is $\pi\displaystyle\int_0^4\sqrt x\,dx$, without squaring $y$; $\dfrac{32\pi}{5}$ is $\pi\displaystyle\int_0^2y^{4}dy$, the volume of a different region rotated about the $y$-axis; and $4\pi$ is only the area of the circular end face.
+
+@mc
+(AHL) [No calculator] Find the area of the region bounded by the curve $y=\ln x$, the $y$-axis, the $x$-axis and the line $y=1$.
+A. $1$
+B. $e-1$
+C. $e$
+D. $e+1$
+= B | Writing $x=e^{y}$, the area is $\displaystyle\int_{0}^{1}e^{y}\,dy=e-1$. The value $1$ is $\displaystyle\int_{1}^{e}\ln x\,dx$, the region between the curve and the $x$-axis instead; $e$ ignores the lower limit ($e^{0}=1$); and $e+1$ adds it instead of subtracting.
+
+@mc
+(AHL) [No calculator] Find $\displaystyle\int_{0}^{\pi/2}x\cos x\,dx$.
+A. $\dfrac{\pi}{2}-1$
+B. $1$
+C. $\dfrac{\pi}{2}$
+D. $\dfrac{\pi}{2}+1$
+= A | By parts, the antiderivative is $x\sin x+\cos x$, so the value is $\left(\dfrac{\pi}{2}+0\right)-(0+1)=\dfrac{\pi}{2}-1$. $\dfrac{\pi}{2}+1$ uses $x\sin x-\cos x$ (a sign error), $\dfrac{\pi}{2}$ ignores the $\cos x$ term, and $1$ evaluates only the $\cos x$ term.
+
+@sa 3
+[No calculator] Find the exact value of $\displaystyle\int_{0}^{\ln3}e^{2x}\,dx$.
+= $\left[\dfrac12e^{2x}\right]_{0}^{\ln3}$ M1A1
+$=\dfrac12\left(e^{2\ln3}-1\right)=\dfrac12(9-1)=4$ A1
+
+@sa 4
+[No calculator] Given that $\displaystyle\int_{0}^{k}(2x+1)\,dx=12$, where $k>0$, find the value of $k$.
+= $\left[x^{2}+x\right]_{0}^{k}=k^{2}+k$ M1A1
+$k^{2}+k-12=0$, $(k+4)(k-3)=0$ M1
+$k=3$ (reject $k=-4$ since $k>0$) A1
+
+@sa 5
+[No calculator] Find the total area enclosed between the curve $y=x(x-1)(x-3)$ and the $x$-axis for $0\leq x\leq3$.
+= $y=x^{3}-4x^{2}+3x$; the curve crosses the axis at $x=1$ (above for $0<x<1$, below for $1<x<3$) R1
+$\displaystyle\int\left(x^{3}-4x^{2}+3x\right)dx=\dfrac{x^{4}}{4}-\dfrac{4x^{3}}{3}+\dfrac{3x^{2}}{2}$ M1
+$\displaystyle\int_{0}^{1}=\dfrac{5}{12}$ and $\displaystyle\int_{1}^{3}=-\dfrac83$ A1A1
+Total area $=\dfrac{5}{12}+\dfrac{8}{3}=\dfrac{37}{12}$ A1
+
+@sa 5
+[Calculator] The curves $y=e^{x/2}$ and $y=3-x^{2}$ intersect at two points.
+(a) Find the $x$-coordinates of the points of intersection. [2]
+(b) Find the area of the region enclosed by the two curves. [3]
+= (a) $x=-1.60$ A1 and $x=1.12$ A1 ($-1.5969$, $1.1184$)
+(b) $\displaystyle\int_{-1.5969}^{1.1184}\left(3-x^{2}-e^{x/2}\right)dx$ M1A1 (correct order of subtraction and limits) $=3.72$ A1
+
+@sa 3
+[No calculator] Find the exact value of $\displaystyle\int_{0}^{1}\dfrac{x}{x^{2}+1}\,dx$.
+= $\dfrac12\ln\left(x^{2}+1\right)$ M1A1
+$\dfrac12\ln2-\dfrac12\ln1=\dfrac12\ln2$ A1
+
+@sa 5
+(AHL) [No calculator] Find the exact value of $\displaystyle\int_{1}^{e}x\ln x\,dx$.
+= $u=\ln x$, $v'=x$: $\left[\dfrac{x^{2}}{2}\ln x\right]_{1}^{e}-\displaystyle\int_{1}^{e}\dfrac{x}{2}\,dx$ M1A1
+$=\dfrac{e^{2}}{2}-\left[\dfrac{x^{2}}{4}\right]_{1}^{e}$ A1
+$=\dfrac{e^{2}}{2}-\dfrac{e^{2}}{4}+\dfrac14$ A1 $=\dfrac{e^{2}+1}{4}$ A1
+
+@sa 5
+(AHL) [No calculator] Use the substitution $u=x+1$ to find the exact value of $\displaystyle\int_{0}^{3}\dfrac{x}{\sqrt{x+1}}\,dx$.
+= $x=u-1$, $dx=du$; limits $u=1$ to $u=4$ M1A1
+$\displaystyle\int_{1}^{4}\left(u^{1/2}-u^{-1/2}\right)du=\left[\dfrac23u^{3/2}-2u^{1/2}\right]_{1}^{4}$ A1
+$=\left(\dfrac{16}{3}-4\right)-\left(\dfrac23-2\right)$ M1 $=\dfrac83$ A1
+
+@sa 3
+(AHL) [No calculator] The region bounded by $y=\sec x$, the $x$-axis, the $y$-axis and the line $x=\dfrac{\pi}{4}$ is rotated through $2\pi$ about the $x$-axis. Find the exact volume of the solid formed.
+= $V=\pi\displaystyle\int_{0}^{\pi/4}\sec^{2}x\,dx$ M1
+$=\pi\left[\tan x\right]_{0}^{\pi/4}$ A1 $=\pi$ A1
+
+@sa 4
+(AHL) [No calculator] The region bounded by the curve $y=x^{2}$, the $y$-axis and the line $y=4$, with $x\geq0$, is rotated through $2\pi$ about the $y$-axis. Find the exact volume of the solid formed.
+= $V=\pi\displaystyle\int_{0}^{4}x^{2}\,dy$ M1, with $x^{2}=y$ A1
+$=\pi\left[\dfrac{y^{2}}{2}\right]_{0}^{4}$ A1 $=8\pi$ A1
+
+@sa 4
+(AHL) [No calculator] Find the area of the region bounded by the curve $y=x^{3}$, the $y$-axis and the line $y=8$.
+= Integrate with respect to $y$: $x=y^{1/3}$ M1
+Area $=\displaystyle\int_{0}^{8}y^{1/3}\,dy$ A1 $=\left[\dfrac34y^{4/3}\right]_{0}^{8}$ A1 $=\dfrac34\times16=12$ A1
+Accept $16-\displaystyle\int_0^2x^{3}dx=16-4=12$ (rectangle minus the area under the curve).
+
+@sa 5
+(AHL) [No calculator] Find the exact value of $\displaystyle\int_{2}^{3}\dfrac{1}{x^{2}-1}\,dx$, giving your answer in the form $a\ln b$, where $a,b\in\mathbb{Q}$.
+= $\dfrac{1}{(x-1)(x+1)}=\dfrac{1/2}{x-1}-\dfrac{1/2}{x+1}$ M1A1
+$\left[\dfrac12\ln\left\lvert\dfrac{x-1}{x+1}\right\rvert\right]_{2}^{3}$ A1
+$=\dfrac12\left(\ln\dfrac12-\ln\dfrac13\right)$ M1 $=\dfrac12\ln\dfrac32$ A1
+
+@st 10 Between an exponential curve and a line
+[Calculator] Let $f(x)=4xe^{-x/2}$ and $g(x)=x$. The graphs of $f$ and $g$ enclose a region $R$.
+(a) Find the exact $x$-coordinates of the points where the graphs intersect. [2]
+(b) Find the area of $R$. [2]
+(c) Find the maximum vertical distance between the two graphs within $R$. [3]
+(d) (AHL) Find the volume of the solid formed when $R$ is rotated through $2\pi$ about the $x$-axis. [3]
+= (a) $4xe^{-x/2}=x$, so $x=0$ or $e^{-x/2}=\dfrac14$ M1; $x=0$ and $x=2\ln4=4\ln2$ A1
+(b) $\displaystyle\int_{0}^{4\ln2}\left(4xe^{-x/2}-x\right)dx$ M1 $=2.61$ A1
+(c) $d(x)=4xe^{-x/2}-x$ M1; maximum on the GDC (or $d'(x)=0$) at $x=1.12$ A1; distance $1.44$ A1
+(d) $V=\pi\displaystyle\int_{0}^{4\ln2}\left(16x^{2}e^{-x}-x^{2}\right)dx$ M1A1 (difference of the squares, not the square of the difference) $=30.4$ A1
+
+@st 7 Region between a parabola, its tangent and the axis
+[No calculator] The point $P(2,\,4)$ lies on the curve $y=x^{2}$.
+(a) Find the equation of the tangent to the curve at $P$. [2]
+(b) Find the coordinates of the point where this tangent meets the $x$-axis. [1]
+(c) Find the area of the region bounded by the curve, the tangent and the $x$-axis. [4]
+= (a) Gradient $2x=4$ A1; $y=4x-4$ A1
+(b) $(1,\,0)$ A1
+(c) Area under the curve from $0$ to $2$: $\displaystyle\int_{0}^{2}x^{2}dx=\dfrac83$ M1A1
+Subtract the triangle under the tangent from $x=1$ to $x=2$: $\dfrac12\times1\times4=2$ M1
+Area $=\dfrac83-2=\dfrac23$ A1
+
+@st 9 Filling a parabolic bowl
+(AHL) [No calculator] A bowl is formed by rotating the region between the curve $y=\dfrac{x^{2}}{4}$ and the $y$-axis, for $0\leq y\leq4$, through $2\pi$ about the $y$-axis. Lengths are in cm.
+(a) Show that the volume of water in the bowl when the depth is $h$ cm is $V=2\pi h^{2}$, and find the capacity of the bowl. [3]
+(b) Water is poured in at a constant rate of $2\pi$ cm³ s⁻¹. Find the rate at which the depth is increasing when the depth is $2$ cm. [3]
+(c) Find the time taken to fill the empty bowl. [1]
+(d) Find the exact depth of water when the bowl is half full. [2]
+= (a) $x^{2}=4y$ M1; $V=\pi\displaystyle\int_{0}^{h}4y\,dy=2\pi h^{2}$ A1 AG; capacity $2\pi\times16=32\pi$ cm³ A1
+(b) $\dfrac{dV}{dt}=4\pi h\dfrac{dh}{dt}$ M1; $2\pi=8\pi\dfrac{dh}{dt}$ M1; $\dfrac{dh}{dt}=\dfrac14$ cm s⁻¹ A1
+(c) $\dfrac{32\pi}{2\pi}=16$ s A1
+(d) $2\pi h^{2}=16\pi$ M1; $h=2\sqrt2$ cm A1
+
+@st 8 Properties of definite integrals
+[No calculator] The functions $f$ and $g$ are continuous, with $\displaystyle\int_{0}^{4}f(x)\,dx=10$ and $\displaystyle\int_{0}^{4}g(x)\,dx=-3$. Find
+(a) $\displaystyle\int_{0}^{4}\left(2f(x)-3g(x)\right)dx$; [2]
+(b) $\displaystyle\int_{4}^{0}f(x)\,dx$; [1]
+(c) $\displaystyle\int_{0}^{4}\left(f(x)+x\right)dx$; [2]
+(d) $\displaystyle\int_{1}^{5}f(x-1)\,dx$; [1]
+(e) $\displaystyle\int_{0}^{2}f(2x)\,dx$. [2]
+= (a) $2\times10-3\times(-3)$ M1 $=29$ A1
+(b) $-10$ A1
+(c) $10+\left[\dfrac{x^{2}}{2}\right]_{0}^{4}$ M1 $=18$ A1
+(d) $u=x-1$ runs from $0$ to $4$ (a horizontal translation), so $10$ A1
+(e) $u=2x$, $dx=\dfrac12du$, limits $0$ to $4$ M1; $\dfrac12\times10=5$ A1
+
+@st 12 Finite area, infinite region
+(AHL) [No calculator] Let $n>1$.
+(a) Express $\dfrac{1}{x(x+1)}$ in partial fractions. [2]
+(b) Show that the area $A(n)$ between $y=\dfrac{1}{x(x+1)}$ and the $x$-axis for $1\leq x\leq n$ is $\ln\left(\dfrac{2n}{n+1}\right)$. [3]
+(c) Find $\lim\limits_{n\to\infty}A(n)$. [2]
+(d) The region between $y=\dfrac1x$ and the $x$-axis for $1\leq x\leq n$ is rotated through $2\pi$ about the $x$-axis. Show that the volume formed is $\pi\left(1-\dfrac1n\right)$, and find its limit as $n\to\infty$. [3]
+(e) Show that the area of the region in (d) does not converge as $n\to\infty$, and comment on this result. [2]
+= (a) $\dfrac{1}{x(x+1)}=\dfrac1x-\dfrac{1}{x+1}$ M1A1
+(b) $\left[\ln x-\ln(x+1)\right]_{1}^{n}=\ln\dfrac{n}{n+1}-\ln\dfrac12$ M1A1 $=\ln\dfrac{2n}{n+1}$ A1 AG
+(c) $\dfrac{2n}{n+1}=\dfrac{2}{1+1/n}\to2$ M1, so $A(n)\to\ln2$ A1
+(d) $V=\pi\displaystyle\int_{1}^{n}x^{-2}dx=\pi\left[-\dfrac1x\right]_{1}^{n}$ M1 $=\pi\left(1-\dfrac1n\right)$ A1 AG; limit $\pi$ A1
+(e) Area $=\displaystyle\int_1^n\dfrac1x\,dx=\ln n\to\infty$, so it diverges A1
+The region has infinite area, yet the solid it generates has a finite volume ($\pi$) R1
+
+@st 9 Area and volume using integration by parts
+(AHL) [No calculator] The region $R$ is bounded by the curve $y=xe^{x/2}$, the $x$-axis and the line $x=1$.
+(a) Find the exact area of $R$. [4]
+(b) Find the exact volume of the solid formed when $R$ is rotated through $2\pi$ about the $x$-axis. [5]
+= (a) $u=x$, $v'=e^{x/2}$: $\displaystyle\int xe^{x/2}dx=2xe^{x/2}-\int2e^{x/2}dx$ M1A1 $=2xe^{x/2}-4e^{x/2}$ A1
+$\left[2xe^{x/2}-4e^{x/2}\right]_{0}^{1}=\left(2\sqrt e-4\sqrt e\right)-(-4)=4-2\sqrt e$ A1
+(b) $V=\pi\displaystyle\int_{0}^{1}x^{2}e^{x}dx$ M1
+By parts twice: $\displaystyle\int x^{2}e^{x}dx=x^{2}e^{x}-2\int xe^{x}dx$ M1 $=x^{2}e^{x}-2xe^{x}+2e^{x}$ A1
+$\left[e^{x}\left(x^{2}-2x+2\right)\right]_{0}^{1}=e-2$ A1; $V=\pi(e-2)$ A1
+
+@st 18 Investigation: curves in the unit square
+(AHL) [No calculator] For $n>0$, the curve $y=x^{n}$ joins $(0,\,0)$ to $(1,\,1)$ and divides the unit square $0\leq x\leq1$, $0\leq y\leq1$ into two regions: $A$, between the curve and the $x$-axis, and $B$, between the curve and the $y$-axis.
+(a) Find the area of $A$ in terms of $n$. [2]
+(b) By integrating with respect to $y$, find the area of $B$ in terms of $n$. [3]
+(c) Verify that the areas of $A$ and $B$ add to $1$, and explain why this must be so. [2]
+(d) Find the volume $V_x$ formed when $A$ is rotated through $2\pi$ about the $x$-axis. [2]
+(e) By considering the cylinder formed by rotating the unit square about the $y$-axis, show that the volume formed when $A$ is rotated through $2\pi$ about the $y$-axis is $V_y=\dfrac{2\pi}{n+2}$. [4]
+(f) Show that $V_y>V_x$ for all $n>0$. [2]
+(g) Find the value of $n$ for which $V_y=2V_x$, and identify the two solids in this case. [2]
+(h) Find $\lim\limits_{n\to\infty}V_y$, and interpret this in terms of the shape of region $A$. [1]
+= (a) $\displaystyle\int_{0}^{1}x^{n}dx=\dfrac{1}{n+1}$ M1A1
+(b) $x=y^{1/n}$ M1; $\displaystyle\int_{0}^{1}y^{1/n}dy=\left[\dfrac{y^{1/n+1}}{1/n+1}\right]_{0}^{1}$ A1 $=\dfrac{n}{n+1}$ A1
+(c) $\dfrac{1}{n+1}+\dfrac{n}{n+1}=1$ A1; $A$ and $B$ do not overlap and together fill the unit square, of area $1$ R1
+(d) $V_x=\pi\displaystyle\int_{0}^{1}x^{2n}dx$ M1 $=\dfrac{\pi}{2n+1}$ A1
+(e) Rotating $A$ about the $y$-axis gives the cylinder (radius $1$, height $1$, volume $\pi$) minus the solid from rotating $B$ R1
+Solid from $B$: $\pi\displaystyle\int_{0}^{1}x^{2}dy=\pi\int_{0}^{1}y^{2/n}dy$ M1 $=\dfrac{\pi n}{n+2}$ A1
+$V_y=\pi-\dfrac{\pi n}{n+2}=\dfrac{2\pi}{n+2}$ A1 AG
+(f) $\dfrac{V_y}{V_x}=\dfrac{2(2n+1)}{n+2}$ M1, and $4n+2>n+2$ for $n>0$, so the ratio exceeds $1$ R1
+(g) $\dfrac{2\pi}{n+2}=\dfrac{2\pi}{2n+1}$ gives $n=1$ A1; $V_x=\dfrac{\pi}{3}$ is a cone and $V_y=\dfrac{2\pi}{3}$ is a cylinder with a cone removed R1
+(h) $V_y\to0$: for large $n$ the curve hugs the $x$-axis and then rises steeply near $x=1$, so $A$ shrinks to a thin sliver R1

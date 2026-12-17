@@ -1,0 +1,282 @@
+title: Tools and inquiry: uncertainties and data analysis
+subject: IB Physics HL · Original question bank
+note: Original practice questions on measurement and experimental skills: absolute, fractional and percentage uncertainties and their propagation, significant figures, random and systematic errors, error bars, the uncertainty in a gradient, linearising relationships (including with logarithms), and the design and evaluation of experiments. Uncertainties are propagated with the simple IB rules (add absolute uncertainties for sums and differences; add fractional uncertainties for products and quotients; multiply by $n$ for a power $n$).
+intro: For $y = a \pm b$: $\Delta y = \Delta a + \Delta b$. For $y = \dfrac{ab}{c}$: $\dfrac{\Delta y}{y} = \dfrac{\Delta a}{a} + \dfrac{\Delta b}{b} + \dfrac{\Delta c}{c}$. For $y = a^n$: $\dfrac{\Delta y}{y} = \left|n\dfrac{\Delta a}{a}\right|$.
+intro: Random errors scatter readings on both sides of the true value and are reduced by repeating and averaging; systematic errors shift every reading the same way (e.g. a zero error) and are not reduced by repeating.
+intro: Uncertainties are usually quoted to one significant figure, and the value is rounded to the same decimal place as its uncertainty, e.g. $(9.9 \pm 0.4)$ m s⁻².
+intro: The uncertainty in a gradient is found from the steepest and least steep lines that pass through all the error bars: $\Delta m = \dfrac{m_{\max} - m_{\min}}{2}$.
+intro: Linearising: for $T = 2\pi\sqrt{\dfrac{L}{g}}$ plot $T^2$ against $L$; for $y = kx^n$ plot $\ln y$ against $\ln x$ (gradient $n$, intercept $\ln k$); for $y = y_0e^{-\mu x}$ plot $\ln y$ against $x$ (gradient $-\mu$).
+
+@mc
+A student forgets to reset an electronic balance to zero, and every mass she records is 0.8 g too large. What kind of error is this, and how does repeating the measurements affect it?
+A. A systematic error, which is not reduced by repeating the measurements
+B. A random error, which is not reduced by repeating the measurements
+C. A systematic error, which is reduced by repeating the measurements
+D. A random error, which is reduced by repeating the measurements
+= A | An offset that shifts every reading by the same amount in the same direction is a systematic (zero) error. Averaging repeated readings reduces only random scatter; it cannot remove a constant offset, which must be corrected by zeroing the balance or subtracting 0.8 g.
+
+@mc
+Which change to an experiment reduces the effect of random errors on the final result?
+A. Calibrating the instrument against a known standard
+B. Correcting each reading for a zero error
+C. Taking repeated readings and calculating their mean
+D. Using a different method to check the result
+= C | Random errors scatter readings above and below the true value, so the mean of many readings is closer to the true value. Calibration and zero-error corrections deal with systematic errors, and a second method helps to reveal systematic errors rather than reduce random ones.
+
+@mc
+The length of a rod is measured as $(25.0 \pm 0.5)$ cm. What is the percentage uncertainty in the length?
+A. 0.5%
+B. 2.0%
+C. 4.0%
+D. 20%
+= B | $\dfrac{0.5}{25.0} \times 100 = 2.0\%$. 0.5% treats the absolute uncertainty as a percentage, 20% is a slip of a factor of ten, and 4.0% divides by half the length.
+
+@mc
+The sides of a rectangle are measured as $(4.0 \pm 0.2)$ cm and $(2.0 \pm 0.1)$ cm. What is the absolute uncertainty in its area?
+A. 0.02 cm²
+B. 0.3 cm²
+C. 0.8 cm²
+D. 1.6 cm²
+= C | The fractional uncertainties add: $\dfrac{0.2}{4.0} + \dfrac{0.1}{2.0} = 0.05 + 0.05 = 0.10$, so $\Delta A = 0.10 \times 8.0 = 0.8$ cm². Adding the absolute uncertainties gives 0.3, multiplying them gives 0.02, and 1.6 doubles the correct value.
+
+@mc
+The radius of a sphere is measured with an uncertainty of 3%. What is the percentage uncertainty in the volume calculated from $V = \dfrac{4}{3}\pi r^3$?
+A. 1%
+B. 3%
+C. 6%
+D. 9%
+= D | For a power, the fractional uncertainty is multiplied by the power: $3 \times 3\% = 9\%$. The constants $\dfrac{4}{3}$ and $\pi$ have no uncertainty. 6% doubles instead of tripling, 1% divides by three, and 3% ignores the power.
+
+@mc
+How many significant figures are there in the measurement 0.004050 m?
+A. 3
+B. 4
+C. 6
+D. 7
+= B | Leading zeros only fix the position of the decimal point and are not significant; the zero between 4 and 5 and the trailing zero after the decimal point are significant, giving 4, 0, 5, 0: four significant figures. Counting every digit after the decimal point gives 6, and counting all the digits gives 7.
+
+@mc
+The level of water in a burette is read as $(15.4 \pm 0.2)$ cm³ before and $(12.1 \pm 0.2)$ cm³ after some water is released. What volume of water was released?
+A. $(3.3 \pm 0.0)$ cm³
+B. $(3.3 \pm 0.1)$ cm³
+C. $(3.3 \pm 0.2)$ cm³
+D. $(3.3 \pm 0.4)$ cm³
+= D | For a difference, the absolute uncertainties add: $0.2 + 0.2 = 0.4$ cm³. Subtracting the uncertainties gives zero, which would mean a perfect measurement; 0.2 cm³ counts only one reading, and 0.1 cm³ halves that.
+
+@mc
+A graph is plotted of the speed of a trolley ($y$-axis) against the time ($x$-axis). What do horizontal error bars on the points represent?
+A. The uncertainty in each time measurement
+B. The uncertainty in each speed measurement
+C. The uncertainty in the gradient of the graph
+D. The range of the speed readings for each time
+= A | Error bars are drawn parallel to the axis of the quantity they describe: horizontal bars show the uncertainty in the $x$ variable, here time. Uncertainty in speed would be shown by vertical bars, and the gradient uncertainty is found from lines drawn through the bars, not from the bars themselves.
+
+@mc
+A student draws a best-fit straight line through data points with error bars. How should she estimate the absolute uncertainty in the gradient?
+A. Use the length of the largest error bar on the graph as the uncertainty in the gradient.
+B. Divide the gradient of the best-fit line by the number of data points that were plotted.
+C. Add the percentage uncertainties of the first and the last data points on the line.
+D. Halve the difference in gradient of the steepest and least steep lines through all the error bars.
+= D | The steepest and least steep lines consistent with all the error bars give the range of possible gradients, and half that range is the uncertainty. The size of one error bar or of the end points alone does not give the spread of gradients, and dividing by the number of points has no basis.
+
+@mc
+The period $T$ of a simple pendulum of length $L$ is $T = 2\pi\sqrt{\dfrac{L}{g}}$. Which graph gives a straight line through the origin, from whose gradient $g$ can be found?
+A. $T$ against $L$
+B. $T$ against $L^2$
+C. $T^2$ against $L$
+D. $\sqrt{T}$ against $L$
+= C | Squaring gives $T^2 = \dfrac{4\pi^2}{g}L$, so $T^2$ against $L$ is a straight line through the origin with gradient $\dfrac{4\pi^2}{g}$. $T$ against $L$ is a curve, and the other two do not match the square-root dependence.
+
+@mc
+Two quantities are thought to be related by $y = kx^n$, where $k$ and $n$ are unknown constants. Which graph allows both $k$ and $n$ to be found?
+A. $\ln y$ against $\ln x$, with gradient $n$ and intercept $\ln k$
+B. $\ln y$ against $x$, with gradient $n$ and intercept $k$
+C. $y$ against $x^n$, with gradient $k$
+D. $y$ against $\ln x$, with gradient $k$ and intercept $n$
+= A | Taking logarithms: $\ln y = n\ln x + \ln k$, a straight line of gradient $n$ and intercept $\ln k$. Plotting $\ln y$ against $x$ linearises an exponential relationship, not a power law, and plotting $y$ against $x^n$ is impossible until $n$ is known.
+
+@mc
+Theory predicts that $y$ is proportional to $x$. A graph of the measured values of $y$ against $x$ is a straight line that does not pass through the origin, and the line misses the origin by much more than the error bars. What is the most likely explanation?
+A. The random errors in the readings are very large.
+B. There is a systematic error, such as a zero error, in one of the measurements.
+C. Too few readings were taken to draw the line accurately.
+D. The relationship between $y$ and $x$ must be a power law with $n > 1$.
+= B | A straight line with a significant intercept suggests that every reading was shifted by a fixed amount, which is the sign of a systematic error. Random errors scatter points about the line rather than moving the whole line, and a power law would give a curve, not a straight line.
+
+@mc
+Five measurements of the acceleration of free fall are 9.31, 9.33, 9.30, 9.32 and 9.31 m s⁻². The accepted value is 9.81 m s⁻². How can the results be described?
+A. Precise but not accurate
+B. Accurate but not precise
+C. Accurate and precise
+D. Neither precise nor accurate
+= A | The readings agree closely with one another (a spread of 0.03 m s⁻²), so they are precise, but they all lie about 0.5 m s⁻² below the accepted value, so they are not accurate, which suggests a systematic error.
+
+@mc
+The acceleration of free fall is found from $g = \dfrac{4\pi^2 L}{T^2}$. The length $L$ has an uncertainty of 0.5% and the period $T$ an uncertainty of 1.5%. What is the percentage uncertainty in $g$?
+A. 2.0%
+B. 3.0%
+C. 3.5%
+D. 6.5%
+= C | $\dfrac{\Delta g}{g} = \dfrac{\Delta L}{L} + 2\dfrac{\Delta T}{T} = 0.5\% + 2 \times 1.5\% = 3.5\%$. 2.0% forgets to double the uncertainty in $T$, 3.0% leaves out the length, and 6.5% doubles both terms and adds an extra 0.5%.
+
+@sa 3
+Distinguish between random and systematic errors, giving one example of each.
+= Markscheme: random errors make readings scatter unpredictably above and below the true value; they can be reduced by repeating and averaging [1]; systematic errors shift all readings in the same direction by a similar amount and are not reduced by repeating [1]; examples, one of each: random: human reaction time in starting a stopwatch / fluctuations in readings; systematic: zero error of a meter / a stretched tape measure / parallax from always viewing at the same wrong angle [1].
+
+@sa 3
+A student times 10 oscillations of a mass on a spring five times and records 12.4 s, 12.7 s, 12.5 s, 12.2 s and 12.6 s. Determine the period of one oscillation with its absolute uncertainty.
+= Markscheme: mean time for 10 oscillations $= \dfrac{62.4}{5} = 12.48$ s [1]; uncertainty $= \dfrac{\text{range}}{2} = \dfrac{12.7 - 12.2}{2} = 0.25$ s [1]; $T = (1.25 \pm 0.03)$ s, dividing both by 10 [1]. Accept $(1.248 \pm 0.025)$ s.
+
+@sa 3
+A metal cube has a mass of $(48.2 \pm 0.1)$ g and a side length of $(2.50 \pm 0.02)$ cm. Determine the density of the metal with its absolute uncertainty.
+= Markscheme: $\rho = \dfrac{48.2}{2.50^3} = 3.08$ g cm⁻³ [1]; $\dfrac{\Delta\rho}{\rho} = \dfrac{0.1}{48.2} + 3 \times \dfrac{0.02}{2.50} = 0.002 + 0.024 = 0.026$ (2.6%) [1]; $\rho = (3.08 \pm 0.08)$ g cm⁻³ [1].
+
+@sa 2
+Outline how the uncertainty in the gradient of a straight-line graph is determined from a graph with error bars.
+= Markscheme: draw the steepest and the least steep straight lines that still pass through all the error bars [1]; the uncertainty is half the difference between their gradients [1].
+
+@sa 2
+The final speed $v$ of a trolley released with initial speed $u$ is measured for different distances $s$ along a slope. Theory gives $v^2 = u^2 + 2as$. State the graph that should be plotted to determine $a$ and $u$, and how $a$ and $u$ are obtained from it.
+= Markscheme: plot $v^2$ against $s$ [1]; gradient $= 2a$, so $a = \dfrac{\text{gradient}}{2}$, and the intercept on the $v^2$ axis $= u^2$, so $u = \sqrt{\text{intercept}}$ [1].
+
+@sa 2
+A graph of $\ln y$ against $\ln x$ is a straight line described by $\ln y = 1.5\ln x + 0.40$. Deduce the equation relating $y$ and $x$.
+= Markscheme: $y = e^{0.40}x^{1.5}$ / $y = kx^n$ with $n = 1.5$ [1]; $k = e^{0.40} = 1.49$, so $y = 1.49x^{1.5}$ [1].
+
+@sa 3
+A ball rolls a distance of $(1.50 \pm 0.01)$ m in a time of $(0.62 \pm 0.02)$ s. Calculate its average speed with its absolute uncertainty.
+= Markscheme: $v = \dfrac{1.50}{0.62} = 2.42$ m s⁻¹ [1]; fractional uncertainty $= \dfrac{0.01}{1.50} + \dfrac{0.02}{0.62} = 0.0067 + 0.032 = 0.039$ [1]; $\Delta v = 0.039 \times 2.42 = 0.09$ m s⁻¹, so $v = (2.42 \pm 0.09)$ m s⁻¹ [1].
+
+@sa 2
+A student's calculator gives the result of an experiment as 0.0459327 V, with an uncertainty of 0.00213 V. Write the result in a form suitable for a report, and explain the rounding.
+= Markscheme: $(0.046 \pm 0.002)$ V [1]; the uncertainty is rounded to one significant figure, and the value is then rounded to the same decimal place, since digits beyond the uncertainty are meaningless [1].
+
+@sa 2
+A stopwatch reads to 0.01 s, but a student states that the uncertainty in a single hand-timed reading is about 0.2 s. Explain why, and suggest how the uncertainty in the period of a pendulum can be reduced.
+= Markscheme: the uncertainty is dominated by the human reaction time in starting and stopping the watch, not by the resolution of the watch [1]; time many oscillations (e.g. 20) in one measurement and divide by the number of oscillations, which divides the uncertainty by the same number / use light gates [1].
+
+@st 12 Measuring g with a pendulum
+A student measures the period $T$ of a simple pendulum for five lengths $L$. The uncertainty in each length is ±0.002 m and the uncertainty in each period is ±0.02 s.
+| $L$ / m | $T$ / s | $T^2$ / s² | $\Delta(T^2)$ / s² |
+|---|---|---|---|
+| 0.200 | 0.90 | 0.81 | 0.04 |
+| 0.400 | 1.27 | 1.61 | 0.05 |
+| 0.600 | 1.55 | 2.40 | 0.06 |
+| 0.800 | 1.80 | 3.24 | |
+| 1.000 | 2.00 | 4.00 | 0.08 |
+(a) Show that the absolute uncertainty in $T^2$ for $L = 0.800$ m is about 0.07 s². [2]
+(b) State why no horizontal error bars are needed on a graph of $T^2$ against $L$. [1]
+(c) The gradient of the best-fit line is 4.00 s² m⁻¹. Determine a value for $g$. [2]
+(d) The steepest line through all the error bars passes through (0.200 m, 0.77 s²) and (1.000 m, 4.08 s²); the least steep passes through (0.200 m, 0.85 s²) and (1.000 m, 3.92 s²). Determine the absolute uncertainty in $g$. [4]
+(e) The best-fit line has an intercept of $+0.01$ s². Comment on whether there is evidence of a systematic error. [2]
+(f) Suggest one way to reduce the uncertainty in $g$. [1]
+= (a) fractional uncertainty in $T^2 = 2 \times \dfrac{0.02}{1.80} = 0.022$ [1]; $\Delta(T^2) = 0.022 \times 3.24 = 0.07$ s² [1].
+(b) the uncertainty in $L$ (±0.002 m) is too small to show on the scale of the graph / at most 1% [1].
+(c) $g = \dfrac{4\pi^2}{\text{gradient}} = \dfrac{4\pi^2}{4.00}$ [1]; $= 9.87$ m s⁻² [1].
+(d) steepest gradient $= \dfrac{4.08 - 0.77}{0.800} = 4.14$ s² m⁻¹; least steep $= \dfrac{3.92 - 0.85}{0.800} = 3.84$ s² m⁻¹ [1]; $\Delta(\text{gradient}) = \dfrac{4.14 - 3.84}{2} = 0.15$ s² m⁻¹ (3.7%) [1]; $\Delta g = 0.037 \times 9.87 = 0.4$ m s⁻² [1]; $g = (9.9 \pm 0.4)$ m s⁻² [1]. Accept $\Delta g$ from $\dfrac{4\pi^2}{3.84} - \dfrac{4\pi^2}{4.14}$, halved.
+(e) the intercept (0.01 s²) is much smaller than the error bars (0.04 s²), so the line is consistent with passing through the origin [1]; there is no evidence of a significant systematic error (such as a wrong length measurement) [1].
+(f) time more oscillations for each length / use longer lengths / use a light gate / repeat and average [1].
+
+@st 10 A power law from a logarithmic graph
+A student investigates how the period $T$ of a mass–spring system depends on the mass $m$. She suspects that $T = km^n$.
+| $m$ / kg | $T$ / s | $\ln(m\ /\ \text{kg})$ | $\ln(T\ /\ \text{s})$ |
+|---|---|---|---|
+| 0.10 | 0.40 | −2.30 | −0.92 |
+| 0.20 | 0.56 | −1.61 | −0.58 |
+| 0.40 | 0.79 | −0.92 | −0.24 |
+| 0.80 | 1.13 | −0.22 | 0.12 |
+| 1.20 | 1.38 | 0.18 | |
+(a) Complete the table. [1]
+(b) Show that a graph of $\ln T$ against $\ln m$ should be a straight line, and state the meaning of its gradient and intercept. [2]
+(c) Use the first and last data points to determine $n$. [2]
+(d) The intercept of the best-fit line is 0.23. Determine $k$. [2]
+(e) Theory predicts $T = 2\pi\sqrt{\dfrac{m}{k_s}}$, where $k_s$ is the spring constant. Determine $k_s$. [2]
+(f) State why a logarithmic graph is useful in this investigation. [1]
+= (a) $\ln 1.38 = 0.32$ [1].
+(b) $\ln T = n\ln m + \ln k$, which has the form $y = mx + c$ [1]; gradient $= n$ and intercept $= \ln k$ [1].
+(c) $n = \dfrac{0.32 - (-0.92)}{0.18 - (-2.30)}$ [1]; $= 0.50$ [1].
+(d) $k = e^{0.23}$ [1]; $= 1.26$ s kg⁻⁰·⁵ [1].
+(e) $k = \dfrac{2\pi}{\sqrt{k_s}}$, so $k_s = \left(\dfrac{2\pi}{1.26}\right)^2$ [1]; $= 25$ N m⁻¹ [1]. ECF from (d).
+(f) it turns a power law with an unknown exponent into a straight line, so the exponent can be found from the gradient without assuming it in advance [1].
+
+@st 9 Absorption of gamma rays by lead
+Gamma rays pass through lead sheets of total thickness $x$, and the corrected count rate $C$ is measured. Theory suggests that $C = C_0e^{-\mu x}$.
+| $x$ / mm | $C$ / min⁻¹ | $\ln(C\ /\ \text{min}^{-1})$ |
+|---|---|---|
+| 0 | 820 | 6.71 |
+| 5 | 612 | 6.42 |
+| 10 | 452 | 6.11 |
+| 15 | 333 | |
+| 20 | 248 | 5.51 |
+| 25 | 183 | 5.21 |
+(a) Complete the table. [1]
+(b) Explain why a graph of $\ln C$ against $x$ is used. [2]
+(c) Determine $\mu$. [3]
+(d) The half-thickness is the thickness of lead that halves the count rate. Calculate the half-thickness. [2]
+(e) Explain why the count rates must be corrected for background before taking logarithms. [1]
+= (a) 5.81 [1].
+(b) $\ln C = \ln C_0 - \mu x$ [1]; so the graph is a straight line of gradient $-\mu$, which tests the model and gives $\mu$ [1].
+(c) gradient $= \dfrac{5.21 - 6.71}{25 - 0}$ (or from a best-fit line) [1]; $= -0.060$ mm⁻¹ [1]; $\mu = 0.060$ mm⁻¹ [1].
+(d) $x_{1/2} = \dfrac{\ln 2}{\mu} = \dfrac{0.693}{0.060}$ [1]; $= 12$ mm [1]. ECF from (c).
+(e) background does not decrease with lead thickness, so including it would make $\ln C$ against $x$ curve and give a wrong gradient [1].
+
+@st 10 Planck's constant from LEDs
+A student connects light-emitting diodes (LEDs) of different colours in turn to a variable power supply and records the potential difference $V$ at which each one just begins to emit light. She assumes that $eV = \dfrac{hc}{\lambda}$, where $\lambda$ is the wavelength of the emitted light.
+| $\lambda$ / nm | $\dfrac{1}{\lambda}$ / $10^{6}$ m⁻¹ | $V$ / V |
+|---|---|---|
+| 940 | 1.064 | 1.20 |
+| 850 | 1.176 | 1.36 |
+| 630 | 1.587 | 1.86 |
+| 590 | 1.695 | 1.99 |
+| 525 | 1.905 | 2.25 |
+| 470 | 2.128 | 2.52 |
+(a) Explain why a graph of $V$ against $\dfrac{1}{\lambda}$ is plotted. [2]
+(b) Use the first and last data points to determine the gradient, and hence a value for $h$. Take $e = 1.60 \times 10^{-19}$ C and $c = 3.00 \times 10^{8}$ m s⁻¹. [3]
+(c) The best-fit line has an intercept of −0.10 V on the $V$ axis. Explain what this suggests about the experiment, and state whether it affects the value of $h$. [2]
+(d) The student judges by eye when each LED "just begins" to glow. Discuss how this affects the results. [2]
+(e) Suggest one improvement to the method. [1]
+= (a) $V = \dfrac{hc}{e} \times \dfrac{1}{\lambda}$, so $V$ is proportional to $\dfrac{1}{\lambda}$ [1]; the graph should be a straight line through the origin with gradient $\dfrac{hc}{e}$ [1].
+(b) gradient $= \dfrac{2.52 - 1.20}{(2.128 - 1.064) \times 10^{6}} = 1.24 \times 10^{-6}$ V m [1]; $h = \dfrac{\text{gradient} \times e}{c}$ [1]; $= \dfrac{1.24 \times 10^{-6} \times 1.60 \times 10^{-19}}{3.00 \times 10^{8}} = 6.6 \times 10^{-34}$ J s [1].
+(c) a systematic error: every voltage is lower than the simple model predicts by about the same amount / the model does not fully describe the LED (some energy comes from thermal energy, or the turn-on point is judged too early) [1]; a constant offset changes the intercept but not the gradient, so $h$ is not affected [1].
+(d) the judgement is subjective and varies with background light, giving random scatter (and possibly a systematic error if the glow is always judged late or early) [1]; dim red and infrared LEDs are hardest to see, so those readings are least reliable (the 940 nm LED is invisible and needs a detector) [1].
+(e) view each LED through a tube in a darkened room / use a light sensor or a current threshold to define the turn-on point / repeat readings and average [1].
+
+@st 7 Uncertainty in kinetic energy
+A trolley of mass $(0.250 \pm 0.002)$ kg passes through a light gate at a speed of $(1.84 \pm 0.05)$ m s⁻¹.
+(a) Calculate the kinetic energy of the trolley. [1]
+(b) Determine the percentage uncertainty in the kinetic energy. [2]
+(c) State the kinetic energy with its absolute uncertainty. [2]
+(d) Identify which measurement contributes most to the uncertainty, and suggest how it could be reduced. [2]
+= (a) $E_k = \dfrac{1}{2} \times 0.250 \times 1.84^2 = 0.423$ J [1].
+(b) $\dfrac{0.002}{0.250} + 2 \times \dfrac{0.05}{1.84}$ [1]; $= 0.8\% + 5.4\% = 6.2\%$ [1].
+(c) $\Delta E_k = 0.062 \times 0.423 = 0.026$ J [1]; $E_k = (0.42 \pm 0.03)$ J [1].
+(d) the speed, since its fractional uncertainty is larger and it is squared [1]; use a wider card / measure the card width more precisely / use a timer of finer resolution / average several runs [1].
+
+@st 8 A zero error
+A student hangs loads on a spring and reads the position of a pointer against a metre rule. She records the reading $x$ as the extension, without subtracting the reading for zero load.
+| Load $F$ / N | Reading $x$ / cm |
+|---|---|
+| 1.0 | 2.3 |
+| 2.0 | 4.3 |
+| 3.0 | 6.4 |
+| 4.0 | 8.3 |
+| 5.0 | 10.3 |
+(a) The best-fit line of $x$ against $F$ has a gradient of 2.0 cm N⁻¹. Determine the spring constant in N m⁻¹. [2]
+(b) The line has an intercept of 0.3 cm on the $x$ axis. Explain what this shows. [2]
+(c) Explain whether the error in (b) affects the value of the spring constant. [2]
+(d) Explain why repeating the readings would not remove this error, and state how the student should correct it. [2]
+= (a) $k = \dfrac{F}{x} = \dfrac{1}{\text{gradient}} = \dfrac{1}{0.020\ \text{m N}^{-1}}$ [1]; $= 50$ N m⁻¹ [1].
+(b) with no load the reading would be 0.3 cm, so every reading is 0.3 cm larger than the true extension [1]; this is a systematic (zero) error [1].
+(c) it adds the same amount to every reading, which moves the line up without changing its slope [1]; so the spring constant, found from the gradient, is not affected [1].
+(d) the error is the same for every reading, so averaging repeated readings gives the same offset [1]; record the pointer reading at zero load and subtract it from every reading [1].
+
+@st 8 Planning an investigation
+A student plans to test whether the count rate from a small gamma-ray source obeys an inverse-square law with distance, $C \propto \dfrac{1}{d^2}$, using a GM tube and a metre rule.
+(a) Identify the independent variable, the dependent variable and two control variables. [2]
+(b) Outline the procedure, including how background radiation is dealt with. [3]
+(c) The effective position of the source inside its holder is not known, so every measured distance $d$ may be too small by an unknown amount $d_0$. Suggest a graph that allows $d_0$ to be found, and explain how. [2]
+(d) State one safety precaution. [1]
+= (a) independent: distance $d$; dependent: (corrected) count rate $C$ [1]; control, any two: same source / same GM tube and voltage / same counting time / same alignment / no objects between source and tube [1].
+(b) measure the background count rate over a long time before the source is brought in [1]; for a range of distances (e.g. 10 cm to 60 cm), record counts over a fixed time, repeating at each distance [1]; subtract the background from each count rate and plot a graph to test the relationship, e.g. $C$ against $\dfrac{1}{d^2}$ [1].
+(c) plot $\dfrac{1}{\sqrt C}$ against $d$, since $\dfrac{1}{\sqrt C} \propto (d + d_0)$ [1]; the line meets the $d$ axis at $-d_0$, so $d_0$ is the magnitude of the $d$-intercept [1].
+(d) handle the source with tongs / keep it at arm's length and return it to its lead box when not in use / minimise time near the source [1].

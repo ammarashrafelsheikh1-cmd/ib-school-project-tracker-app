@@ -1,0 +1,229 @@
+title: Leadership and management
+subject: IB Business Management SL · Original question bank
+note: Unit 2.3: the functions of management, the difference between management and leadership, and autocratic, paternalistic, democratic, laissez-faire and situational leadership styles. All organisations, people and places are invented.
+intro: Functions of management (Fayol, adapted in the IB guide): planning, organising, commanding (directing), coordinating and controlling resources to achieve objectives.
+intro: Management focuses on getting tasks done efficiently through plans, systems and control; leadership focuses on setting a vision and inspiring and influencing people to follow it.
+intro: Autocratic leaders take decisions alone and expect them to be obeyed; paternalistic leaders also decide alone but act in what they believe are employees' best interests and consult or explain.
+intro: Democratic leaders involve employees in decision-making; laissez-faire leaders give employees broad freedom to set their own goals and methods, intervening little.
+intro: Situational leadership: the most effective style depends on the situation, for example the urgency of the task, the skills and motivation of the team, and the organisation's culture.
+
+@mc
+Kiri Matsen, head chef at Olivetta Restaurant, draws up next month's staff rota, orders ingredients and checks food costs every week against the budget. Which function of management does *checking food costs against the budget* represent?
+A. Planning
+B. Organising
+C. Coordinating
+D. Controlling
+= D | Controlling means monitoring performance against targets or budgets and taking corrective action, so comparing food costs with the budget is controlling. Planning sets future objectives, organising arranges resources such as the rota and ingredients, and coordinating makes sure the work of different staff and sections fits together.
+
+@mc
+Which statement best distinguishes leadership from management?
+A. Leaders inspire people to follow a vision; managers plan and control resources to reach set goals.
+B. Leaders work only at the top of an organisation; managers work only at middle and lower levels.
+C. Leaders are elected by the employees; managers are appointed by the owners or the board.
+D. Leaders focus on short-term targets; managers focus on long-term vision and change.
+= A | Leadership is about setting direction and influencing people, while management is about planning, organising and controlling resources efficiently. Leadership can occur at any level, leaders are not usually elected, and the last statement reverses the usual distinction.
+
+@mc
+During a gas leak at the Dorrin chemical plant, the shift manager gives clear orders to evacuate and close valves, without consultation. Which leadership style is she using, and why is it suitable here?
+A. Democratic, because staff safety depends on everyone agreeing on the plan
+B. Autocratic, because a fast decision is needed in an emergency
+C. Laissez-faire, because trained staff know the emergency procedures already
+D. Paternalistic, because she cares about the welfare of her staff members
+= B | Giving orders without consultation is autocratic leadership, and it suits an emergency in which delay could cost lives. A democratic discussion would be too slow, laissez-faire would leave staff without direction in a crisis, and although she may care about welfare, the defining feature here is quick one-way command rather than a paternalistic explanation of decisions.
+
+@mc
+The owner of Bramwell Mills, a family textile firm, decides on all major matters himself, but he explains his decisions to staff, provides subsidised housing and meals, and says he "looks after his workers like a family". Which leadership style does this describe?
+A. Democratic
+B. Laissez-faire
+C. Paternalistic
+D. Situational
+= C | Paternalistic leaders keep decision-making power but act, in their own view, in the best interests of employees, explaining decisions and providing for their welfare. Democratic leaders share decisions, laissez-faire leaders hand over freedom, and situational leadership means changing style to suit circumstances.
+
+@mc
+Which situation is most suitable for a laissez-faire leadership style?
+A. A team of experienced, highly motivated video-game designers working on a new idea
+B. A group of new fast-food staff in their first week of work on the tills
+C. A warehouse team that must meet strict safety rules when using forklift trucks
+D. A call-centre team whose performance has fallen well below its weekly targets
+= A | Laissez-faire leadership works best when staff are skilled, self-motivated and the task needs creativity, as with experienced game designers. New staff need instruction, strict safety rules need close control, and a team missing targets needs direction and monitoring.
+
+@mc
+Fenna Holt, a new departmental manager at Larkspur Insurance, holds weekly meetings at which her team votes on how to divide workloads and how to improve customer service. What is the most likely **disadvantage** of this style?
+A. Staff feel their ideas are ignored, which lowers motivation.
+B. Decisions may take longer because of discussion and voting.
+C. Staff receive no guidance and set their own objectives.
+D. The manager loses all accountability for the team's results.
+= B | Democratic leadership involves discussion and voting, so decisions take longer. Staff feeling ignored is a risk of autocratic leadership, setting their own objectives describes laissez-faire leadership, and a manager who consults remains accountable for results.
+
+@mc
+A consultant tells Haverly Builders that its site managers should be more directive with new apprentices but more consultative with experienced crews. Which approach is the consultant recommending?
+A. Autocratic leadership
+B. Paternalistic leadership
+C. Democratic leadership
+D. Situational leadership
+= D | Adjusting the style to the experience and skill of the group is situational leadership. Recommending a single style for everyone, whether autocratic, paternalistic or democratic, would ignore the difference between apprentices and experienced crews.
+
+@mc
+The directors of Quenby Foods decide to enter the vegan snack market within three years and set a target of 15% market share. Which management function is this?
+A. Planning
+B. Organising
+C. Coordinating
+D. Controlling
+= A | Setting objectives and deciding the future direction of the firm is planning. Organising arranges people and resources to carry out the plan, coordinating makes sure departments work together, and controlling checks results against the target later.
+
+@mc
+Which is the most likely consequence of a long period of autocratic leadership in a firm whose workers are highly skilled professionals?
+A. Faster communication from staff to managers
+B. Greater creativity from staff in solving problems
+C. Lower motivation and higher labour turnover
+D. Reduced workload for senior managers
+= C | Skilled professionals usually want involvement and responsibility, so being excluded from decisions tends to demotivate them and may lead them to leave. Autocratic leadership limits upward communication and creativity, and it increases rather than reduces the decision-making load on senior managers.
+
+@mc
+Dmitri Sokol, a new manager at Corbel Electronics, inherits a team that has missed its targets for six months. He sets clear daily targets, checks output twice a day and gives detailed instructions. As the team's results improve, he begins to ask staff for suggestions and gives experienced members more freedom. Which statement best describes his approach?
+A. He is a laissez-faire leader because he eventually gives staff freedom.
+B. He is a paternalistic leader because he cares about the team's results.
+C. He is a situational leader because he adjusts his style as the team develops.
+D. He is a democratic leader because he asks staff for their suggestions.
+= C | Moving from a directive style to a more consultative one as the team's competence and results improve is situational leadership. Each other statement picks out only one phase of his behaviour: freedom for some staff, concern for results, or asking for suggestions, and none of these describes the overall approach.
+
+@mc
+Which of the following is an example of the *organising* function of management?
+A. Setting a target to cut delivery times by 20% next year
+B. Allocating drivers, vans and routes so that deliveries can be made
+C. Comparing actual delivery times with the target each month
+D. Telling a driver to take a different route because a road is closed
+= B | Organising means arranging the people and resources needed to carry out a plan, such as allocating drivers, vans and routes. Setting a target is planning, comparing results with the target is controlling, and giving an instruction to a driver is commanding (directing).
+
+@sa 2
+Define *leadership*.
+= Markscheme: The ability to influence, inspire or motivate others [1] to work towards a goal or vision of the organisation [1].
+
+@sa 2
+Outline the *coordinating* function of management.
+= Markscheme: Making sure that the activities of different people and departments fit together [1] so that they work towards the same objectives without duplication or conflict (e.g. production output matches sales forecasts) [1].
+
+@sa 2
+Distinguish between autocratic and democratic leadership.
+= Markscheme: An autocratic leader makes decisions alone, without consulting employees, and expects them to be followed [1]; a democratic leader involves employees in discussion and decision-making (e.g. by consulting or voting) [1].
+
+@sa 4
+Explain **two** advantages of paternalistic leadership for a family-owned hotel.
+= Markscheme: Award [1] for each advantage and [1] for development in context, up to [4]. For example:
+- Staff loyalty [1]: employees who feel cared for (e.g. support with accommodation or flexible hours) are more likely to stay, reducing labour turnover in a hotel that depends on experienced staff [1].
+- Clear direction with explanation [1]: the owners keep control of decisions, keeping standards consistent, but explain their reasons, so staff understand and accept them [1].
+- Meets safety and security needs [1] (Maslow), which may motivate lower-paid staff such as housekeepers [1].
+
+@sa 4
+Explain **two** disadvantages of laissez-faire leadership.
+= Markscheme: Award [1] for each disadvantage and [1] for development, up to [4]. For example:
+- Lack of direction [1]: without clear objectives employees may work on the wrong priorities or miss deadlines [1].
+- Poor coordination [1]: team members may duplicate work or disagree with no one to resolve conflicts [1].
+- Some employees may feel unsupported or take advantage of the freedom [1], lowering productivity [1].
+
+@sa 4
+Explain why a leader may need to change leadership style when a business faces a crisis.
+= Markscheme: Award up to [4] for a developed explanation. For example: in a crisis (e.g. a product recall or sudden fall in cash) decisions must be taken quickly [1], so a normally democratic leader may become more autocratic to give clear, fast instructions [1]; staff are often anxious and want direction [1]; once the crisis passes, returning to consultation helps rebuild trust and motivation [1]. Accept reference to situational leadership with relevant examples.
+
+@sa 2
+Outline **one** difference between a manager and a leader.
+= Markscheme: Award [1] for each side of a valid difference. For example: a manager focuses on planning, organising and controlling day-to-day tasks and resources [1], whereas a leader focuses on setting a long-term vision and inspiring people to follow it [1]. Accept other valid differences (e.g. authority from position vs influence from personal qualities).
+
+@sa 4
+Explain **two** factors that might influence the choice of leadership style at a hospital emergency department.
+= Markscheme: Award [1] for each factor and [1] for development in context, up to [4]. For example:
+- Urgency of decisions [1]: life-or-death situations need quick, clear instructions, favouring an autocratic approach during treatment [1].
+- Skills of the team [1]: doctors and nurses are highly trained, so in planning and non-urgent matters consultation (democratic) is likely to be effective [1].
+- Legal and safety requirements [1]: strict protocols limit how much freedom staff can be given [1].
+
+@st 14 Pellow Print Shop
+Pellow Print Shop (PPS) prints leaflets, posters and books in the city of Anvar. Its founder, Ruth Pellow, has always made every decision herself, from accepting orders to choosing paper suppliers. She checks all print jobs before they leave the building. PPS now has 28 employees, and Ruth works 70 hours a week. Last year two experienced print technicians resigned, saying in exit interviews that "our ideas are never listened to". Customers praise PPS's quality, but orders are often late because jobs wait for Ruth's approval.
+Ruth's daughter, Amara, has joined as operations manager. She suggests that print technicians should check their own work and that the team should meet weekly to discuss improvements.
+(a) Identify Ruth's leadership style. [1]
+(b) Explain **two** problems caused by Ruth's leadership style at PPS. [4]
+(c) Explain **one** reason why Ruth's style may have suited PPS when it was a new business. [2]
+(d) Discuss whether PPS should adopt a more democratic leadership style. [7]
+= (a) Autocratic [1].
+(b) Award [1] for each problem and [1] for development in context, up to [4]. For example:
+- Slow decisions and late orders [1]: jobs wait for Ruth's approval, so delivery dates are missed and customers may go elsewhere [1].
+- Demotivation and labour turnover [1]: technicians' ideas are ignored, so two experienced technicians resigned, raising recruitment and training costs [1].
+- Ruth's overload [1]: 70-hour weeks risk poor decisions, stress and no succession plan [1].
+(c) With few employees and a new reputation to build, the founder needed tight control over quality and costs [1], and could personally oversee every job quickly [1].
+(d) For a more democratic style:
+- Faster processing if technicians check their own work; fewer late orders.
+- Technicians' ideas used; higher motivation and lower labour turnover (Herzberg: responsibility, recognition).
+- Reduces Ruth's workload; develops staff, supports succession (Amara).
+Against:
+- Risk to quality reputation if checks are less strict; needs training.
+- Weekly meetings take time; decisions may slow on major issues.
+- Ruth may resist losing control; culture change takes time.
+Conclusion: justified, e.g. a gradual, situational approach: delegate quality checks on routine jobs with clear standards, consult on improvements, keep major decisions with Ruth/Amara.
+Level guide: [1–2] limited, descriptive; [3–4] some analysis, mainly one-sided; [5–6] balanced analysis using the case; [7] balanced, well-applied analysis with a substantiated conclusion.
+
+@st 16 Zentra Apps
+Zentra Apps (ZA) develops mobile games. Its chief executive, Leo Vance, uses a laissez-faire style: teams of five to eight developers choose their own projects, hours and methods, and Leo rarely attends meetings. Over three years ZA produced two hit games, and staff surveys show very high job satisfaction.
+However, ZA has grown from 30 to 140 employees. Recent data:
+| Year | Games released | Projects abandoned before launch | Average project overrun (months) |
+|---|---|---|---|
+| 2023 | 4 | 3 | 1.5 |
+| 2024 | 3 | 7 | 3.0 |
+| 2025 | 2 | 11 | 4.5 |
+Investors are worried about rising costs. A board member proposes appointing a chief operating officer who would set deadlines, approve budgets for each project and report weekly progress to the board.
+(a) Define *laissez-faire leadership*. [2]
+(b) Using the data, outline **one** reason why investors may be concerned. [2]
+(c) Explain **two** functions of management that a chief operating officer would carry out at ZA. [4]
+(d) Evaluate the board member's proposal. [8]
+= (a) A leadership style in which the leader gives employees a high degree of freedom [1] to set their own objectives and methods and make decisions, with minimal intervention [1].
+(b) Award [1] for using the data and [1] for interpretation. For example: abandoned projects rose from 3 to 11 while releases fell from 4 to 2 [1], so more development spending is being wasted without generating revenue [1]. Accept overruns tripling from 1.5 to 4.5 months.
+(c) Award [1] for each function and [1] for application, up to [4]. For example:
+- Planning [1]: setting deadlines and objectives for each game so projects have clear targets [1].
+- Controlling [1]: approving budgets and comparing weekly progress with plans, stopping weak projects early [1].
+- Coordinating [1]: ensuring 140 employees' teams do not duplicate work and share resources [1].
+(d) For the proposal:
+- Data show worsening performance as ZA grew; more control and coordination are needed for 140 staff.
+- Deadlines and budgets may cut overruns and abandoned projects, reassuring investors.
+- Leo can keep a creative vision while the COO manages operations (leadership vs management).
+Against:
+- Creativity and job satisfaction came from freedom; strict control may demotivate developers and increase labour turnover of key talent.
+- Weekly reporting adds bureaucracy and time costs.
+- Problems might be due to other factors (e.g. hiring inexperienced developers).
+Conclusion: justified, e.g. accept a COO with light-touch controls (milestones, stage-gate approvals) while preserving team autonomy: a situational approach.
+Level guide: [1–2] limited; [3–4] some analysis, one-sided; [5–6] balanced analysis with some use of data; [7–8] balanced, well-applied evaluation with a substantiated conclusion.
+
+@st 10 Marlow Community Clinic
+Marlow Community Clinic is a non-profit clinic run by Dr Ines Lark. She meets the nurses and receptionists each month to plan rotas and services, and she often lets the team vote on changes such as opening hours. In an outbreak of flu last winter, however, she personally set new procedures and gave instructions that staff had to follow immediately. Staff say she is "democratic most of the time but firm when it matters".
+(a) Identify the leadership approach Dr Lark uses overall. [1]
+(b) Outline **one** benefit to the clinic of letting staff vote on opening hours. [2]
+(c) Explain why Dr Lark's change of style during the flu outbreak was appropriate. [3]
+(d) Explain **two** functions of management shown in the case. [4]
+= (a) Situational leadership [1] (accept "adapts style to the situation").
+(b) Staff have local knowledge of patients' needs and their own availability [1], so decisions are better informed and staff are more committed to them, increasing motivation [1].
+(c) An outbreak required fast, consistent action to protect patients and staff [1]; consultation would have delayed procedures [1]; staff accepted direction because of the urgency, and trust built in normal times helped them follow instructions [1].
+(d) Award [1] for each function and [1] for application, up to [4]. For example:
+- Planning [1]: monthly meetings plan rotas and services [1].
+- Commanding/directing [1]: during the outbreak she gave instructions to be followed immediately [1].
+- Organising [1]: arranging staff rotas to cover opening hours [1].
+
+@sa 2
+Identify **two** functions of management.
+= Markscheme: Award [1] for each of two of: planning; organising; commanding (directing); coordinating; controlling. Accept motivating or leading only if linked to commanding. Max [2].
+
+@sa 4
+Explain **two** advantages of democratic leadership for a design agency.
+= Markscheme: Award [1] for each advantage and [1] for development in context, up to [4]. For example:
+- More ideas and better decisions [1]: designers bring varied creative ideas, so solutions for clients may be more innovative [1].
+- Higher motivation and commitment [1]: staff involved in decisions feel valued (esteem needs, Herzberg's recognition), so they are more committed to implementing them and less likely to leave [1].
+
+@sa 2
+Outline **one** reason why autocratic leadership may suit an army training camp for new recruits.
+= Markscheme: New recruits lack skills and experience and must learn exact procedures [1], and safety and discipline require clear orders that are followed immediately rather than discussed [1].
+
+@st 8 Saltmere Ferries
+Saltmere Ferries operates three passenger ferries between the mainland and the island of Saltmere. Its operations director, Joel Arden, is known as a strong manager: timetables are always met and fuel costs are kept within budget. However, staff surveys show that crew members do not understand the company's plan to switch to electric ferries by 2030, and many fear for their jobs. The board says the firm needs "leadership, not just management" during this change.
+(a) Distinguish between management and leadership, using Joel Arden as an example. [4]
+(b) Explain **two** actions a leader could take to win crew support for the switch to electric ferries. [4]
+= (a) Management: planning, organising and controlling resources to meet set objectives efficiently [1]; Joel shows this by meeting timetables and keeping fuel costs within budget [1]. Leadership: creating and communicating a vision and inspiring people to follow it [1]; crew do not understand or support the 2030 plan, so leadership is lacking [1].
+(b) Award [1] for each action and [1] for development, up to [4]. For example:
+- Communicate a clear vision [1]: explain why electric ferries matter (lower costs, environmental goals) and what it means for crew roles, reducing uncertainty [1].
+- Involve crew and offer retraining [1]: consulting crews on the changeover and guaranteeing training on the new ferries meets security needs and builds commitment [1].
+Accept other valid actions.

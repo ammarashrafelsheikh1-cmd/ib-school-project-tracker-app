@@ -1,0 +1,294 @@
+title: A.1 Kinematics
+subject: IB Physics HL · Original question bank
+note: Motion in a straight line, motion graphs, the equations of uniformly accelerated motion, projectile motion and the qualitative effect of fluid resistance. Take g = 9.81 m s⁻² and c = 3.00 × 10⁸ m s⁻¹. Ignore air resistance unless a question says otherwise.
+intro: Distance and speed are scalars; displacement, velocity and acceleration are vectors. Average velocity = total displacement ÷ total time; instantaneous velocity is the gradient of the displacement–time graph at that instant.
+intro: On a velocity–time graph the gradient is the acceleration and the area between the line and the time axis is the displacement (area below the axis counts as negative displacement).
+intro: Uniform acceleration only: $v = u + at$, $s = ut + \tfrac{1}{2}at^2$, $v^2 = u^2 + 2as$, $s = \dfrac{(u+v)t}{2}$.
+intro: Projectiles without fluid resistance: the horizontal velocity component is constant, the vertical acceleration is $g$ downwards, and the two components are independent but share the same time.
+intro: Fluid resistance grows with speed. It lowers the maximum height and the range, makes the descent steeper than the ascent, and a falling body approaches a terminal speed at which the drag balances the weight.
+
+@mc
+A cyclist rides exactly three-quarters of a lap of a circular track of radius 40.0 m. What are the magnitude of her displacement and the distance she travels, in that order?
+A. 56.6 m; 188 m
+B. 56.6 m; 251 m
+C. 80.0 m; 188 m
+D. 188 m; 56.6 m
+= A | The distance is the arc length, $\tfrac{3}{4}\times 2\pi(40.0) = 188$ m. After three-quarters of a lap the radii to the start and finish points are perpendicular, so the displacement is the chord $40.0\sqrt{2} = 56.6$ m. 251 m is a full lap, 80.0 m is the diameter (the displacement after half a lap), and swapping the two values confuses the vector with the scalar.
+
+@mc
+A survey drone flies 1.20 km due north at a constant 15.0 m s⁻¹ and then returns along the same path at a constant 10.0 m s⁻¹. What is its average speed for the round trip?
+A. 0 m s⁻¹
+B. 12.0 m s⁻¹
+C. 12.5 m s⁻¹
+D. 25.0 m s⁻¹
+= B | Average speed = total distance ÷ total time = 2400/(80 + 120) = 12.0 m s⁻¹. The mean of the two speeds (12.5 m s⁻¹) would only be correct if equal times were spent at each speed; more time is spent at the slower speed. Zero is the average velocity, since the displacement is zero.
+
+@mc
+The velocity–time graph of a lift rises linearly from zero to 2.0 m s⁻¹ in the first 4.0 s, stays constant until t = 10.0 s, and then falls linearly to zero at t = 13.0 s. What distance does the lift travel?
+A. 12.0 m
+B. 13.0 m
+C. 19.0 m
+D. 26.0 m
+= C | Distance = area under the graph = ½(4.0)(2.0) + (6.0)(2.0) + ½(3.0)(2.0) = 4.0 + 12.0 + 3.0 = 19.0 m. 26.0 m assumes the top speed for all 13.0 s, 12.0 m counts only the constant-speed stage, and 13.0 m treats the whole graph as one triangle.
+
+@mc
+The gradient of an object's displacement–time graph increases steadily with time. Which statement about the object must be true?
+A. Its velocity is constant.
+B. Its velocity is increasing.
+C. Its acceleration is increasing.
+D. Its displacement is increasing.
+= B | The gradient of a displacement–time graph is the velocity, so a steadily increasing gradient means the velocity increases at a constant rate: the acceleration is constant, not increasing. The displacement need not be increasing: if the velocity is negative but becoming less negative, the gradient still increases while the displacement decreases.
+
+@mc
+A car travelling at 27.0 m s⁻¹ brakes with uniform deceleration and stops in a distance of 61.0 m. What is the magnitude of the deceleration?
+A. 0.443 m s⁻²
+B. 2.99 m s⁻²
+C. 5.98 m s⁻²
+D. 12.0 m s⁻²
+= C | From $v^2 = u^2 + 2as$: $a = u^2/2s = 27.0^2/(2 \times 61.0) = 5.98$ m s⁻². 12.0 m s⁻² omits the factor 2, 2.99 m s⁻² comes from using $s = at^2$ (missing the ½) with $t = 2s/u$, and 0.443 is $u/s$, which does not even have the units of acceleration.
+
+@mc
+A driver travelling at 22.0 m s⁻¹ sees a hazard. Her reaction time is 0.650 s, after which the car decelerates uniformly at 6.50 m s⁻². What is the total stopping distance?
+A. 37.2 m
+B. 51.5 m
+C. 74.5 m
+D. 88.8 m
+= B | Thinking distance = 22.0 × 0.650 = 14.3 m (constant speed during the reaction time). Braking distance = $22.0^2/(2 \times 6.50) = 37.2$ m. Total = 51.5 m. 37.2 m ignores the reaction time; 74.5 m and 88.8 m calculate the braking distance as (initial speed × braking time), which ignores the fall in speed during braking.
+
+@mc
+A stone is dropped from rest from the top of a sea cliff. It falls the last 15.0 m before reaching the sea in 0.600 s. What is the height of the cliff?
+A. 24.8 m
+B. 31.9 m
+C. 33.6 m
+D. 39.8 m
+= D | For the last 15.0 m: $15.0 = u(0.600) + \tfrac{1}{2}(9.81)(0.600)^2$, so $u = 22.1$ m s⁻¹ at the start of that stretch. The stone fell $u^2/2g = 24.8$ m to reach this speed, so the height is 24.8 + 15.0 = 39.8 m. 24.8 m forgets to add the last 15.0 m; 31.9 m treats the average speed 25.0 m s⁻¹ as the impact speed; 33.6 m treats 25.0 m s⁻¹ as the final speed and subtracts $g\Delta t$ to find the earlier speed.
+
+@mc
+A ball rolls off the edge of a horizontal table 0.950 m high and lands on the floor 1.32 m from the foot of the table. What was its speed as it left the table?
+A. 3.00 m s⁻¹
+B. 4.24 m s⁻¹
+C. 4.32 m s⁻¹
+D. 5.26 m s⁻¹
+= A | Time to fall: $t = \sqrt{2h/g} = \sqrt{2(0.950)/9.81} = 0.440$ s. Horizontal speed = 1.32/0.440 = 3.00 m s⁻¹. 4.24 m s⁻¹ comes from $t = \sqrt{h/g}$ (missing the 2), 4.32 m s⁻¹ is the vertical speed on landing, and 5.26 m s⁻¹ is the total speed on landing.
+
+@mc
+A ball is thrown at 9.00 m s⁻¹ at 50.0° above the horizontal. At the highest point of its path, what are its speed and its acceleration?
+A. 0; 9.81 m s⁻² downwards
+B. 5.79 m s⁻¹; 9.81 m s⁻² downwards
+C. 5.79 m s⁻¹; zero
+D. 6.89 m s⁻¹; 9.81 m s⁻² downwards
+= B | At the top the vertical component is zero but the horizontal component, $9.00\cos 50.0^\circ = 5.79$ m s⁻¹, is unchanged. Gravity still acts, so the acceleration is 9.81 m s⁻² downwards throughout the flight. 6.89 m s⁻¹ is the initial vertical component, $9.00\sin 50.0^\circ$.
+
+@mc
+Two identical balls are launched from level ground with the same speed, one at 25° and the other at 65° above the horizontal. Air resistance is negligible. Which statement is correct?
+A. The 25° ball travels further because its horizontal velocity is larger.
+B. The ranges are equal and the 65° ball is in the air for longer.
+C. The ranges are equal and the times of flight are equal.
+D. The 65° ball travels further because it is in the air for longer.
+= B | Range is proportional to $\sin 2\theta$ and $\sin 50^\circ = \sin 130^\circ$, so the ranges are equal. The time of flight is proportional to the vertical component $u\sin\theta$, so the 65° ball stays up longer; its smaller horizontal velocity exactly compensates.
+
+@mc
+A ball is struck into the air. Compared with its path in a vacuum, which statement describes the effect of air resistance on its trajectory?
+A. The path stays symmetrical but is lower and shorter.
+B. The maximum height is lower and the descent is steeper than the ascent.
+C. The maximum height is lower but the range is unchanged.
+D. The horizontal velocity stays constant but the vertical velocity is reduced.
+= B | Drag opposes the velocity, so it reduces both components. The ball rises less high, and because the horizontal velocity keeps falling the descending part of the path is shorter horizontally and steeper than the rising part. The path is therefore not symmetrical, the range is reduced, and the horizontal velocity is not constant.
+
+@mc
+The velocity of a cyclist is recorded every second.
+| t / s | 0 | 1.0 | 2.0 | 3.0 | 4.0 |
+| v / m s⁻¹ | 0 | 4.0 | 6.6 | 8.2 | 9.1 |
+What is the best estimate of the instantaneous acceleration at t = 2.0 s?
+A. 1.6 m s⁻²
+B. 2.1 m s⁻²
+C. 2.6 m s⁻²
+D. 3.3 m s⁻²
+= B | The acceleration is the gradient of the tangent at t = 2.0 s, best estimated by the chord centred on that time: (8.2 − 4.0)/(3.0 − 1.0) = 2.1 m s⁻². The one-sided chords give 2.6 and 1.6 m s⁻², which over- and under-estimate because the acceleration is decreasing. 3.3 m s⁻² is the average acceleration over the first 2.0 s.
+
+@mc
+A ball is thrown vertically upwards at 14.0 m s⁻¹ from a balcony 6.00 m above the ground. How long after release does it hit the ground?
+A. 0.378 s
+B. 1.43 s
+C. 2.85 s
+D. 3.23 s
+= D | Taking up as positive: $-6.00 = 14.0t - 4.905t^2$, so $4.905t^2 - 14.0t - 6.00 = 0$ and $t = 3.23$ s (the other root, −0.378 s, is before the throw). 1.43 s is the time to the highest point and 2.85 s is the time to return to the balcony.
+
+@mc
+A ball is thrown vertically upwards and caught at the point of release. Taking upwards as positive and ignoring air resistance, which describes its velocity–time graph?
+A. A straight line with a negative gradient that crosses the time axis
+B. A straight line with a positive gradient that starts from zero
+C. A V-shape that touches the time axis at the highest point
+D. A horizontal line above the time axis followed by one below it
+= A | The acceleration is constant (−9.81 m s⁻²), so the graph is one straight line with negative gradient. The velocity is positive on the way up, zero at the top and negative on the way down, so the line crosses the axis. A V-shape would show speed, not velocity.
+
+@sa 2
+A swimmer completes two lengths of a 50.0 m pool, finishing where she started. State the distance she travels and her displacement, and outline why the two quantities differ.
+= Distance = 100 m; displacement = 0 [1].
+Distance is a scalar equal to the total path length, whereas displacement is a vector giving the change in position from start to finish, which is zero here [1].
+
+@sa 3
+A train passes a signal at 8.0 m s⁻¹ and then accelerates uniformly, covering the next 250 m in 20.0 s. Determine its acceleration and its speed at the end of the 250 m.
+= $250 = 8.0(20.0) + \tfrac{1}{2}a(20.0)^2$ [1]
+$a = 90/200 = 0.45$ m s⁻² [1]
+$v = 8.0 + 0.45 \times 20.0 = 17$ m s⁻¹ [1]. Accept $v$ from $s = \tfrac{(u+v)t}{2}$: $v = 2(250)/20.0 - 8.0 = 17$ m s⁻¹.
+
+@sa 4
+A model rocket is launched vertically from rest. Its motor gives it a constant upward acceleration of 18.0 m s⁻² for 1.50 s and then stops. Calculate the maximum height reached by the rocket above the launch point. Ignore air resistance.
+= Speed when the motor stops: $v = 18.0 \times 1.50 = 27.0$ m s⁻¹ [1].
+Height gained while the motor is on: $\tfrac{1}{2}(18.0)(1.50)^2 = 20.3$ m [1].
+After the motor stops the rocket decelerates at $g$: extra height $= 27.0^2/(2 \times 9.81) = 37.2$ m [1].
+Maximum height = 20.3 + 37.2 = 57.4 m [1].
+Award [3] max if the rocket is assumed to stop rising when the motor stops, or if $g$ is used during the powered stage.
+
+@sa 3
+A police motorcycle is parked at the roadside when a van passes it at a constant 16.0 m s⁻¹. At that instant the motorcycle starts from rest with a uniform acceleration of 2.40 m s⁻². Calculate the time the motorcycle takes to draw level with the van and its speed at that moment.
+= Equal displacements: $16.0t = \tfrac{1}{2}(2.40)t^2$ [1]
+$t = 16.0/1.20 = 13.3$ s [1]
+$v = 2.40 \times 13.3 = 32.0$ m s⁻¹ [1] (twice the van's speed, since the average speeds must be equal).
+
+@sa 3
+A stone is thrown horizontally at 12.0 m s⁻¹ from the top of a high cliff. Determine the magnitude and direction of its velocity 1.80 s after release, when it is still in the air.
+= Vertical component: $v_y = 9.81 \times 1.80 = 17.7$ m s⁻¹ [1].
+Speed $= \sqrt{12.0^2 + 17.7^2} = 21.3$ m s⁻¹ [1].
+Direction: $\tan^{-1}(17.7/12.0) = 55.8^\circ$ below the horizontal [1]. Accept 55.8° to the horizontal if "below" or "downwards" is clear from the working.
+
+@sa 3
+A steel ball is released from rest at the surface of a tall tube of oil. Explain why the ball reaches a terminal speed.
+= The drag force on the ball increases as its speed increases [1].
+The resultant downward force (weight − drag − upthrust) therefore decreases, so the acceleration decreases [1].
+When drag + upthrust equals the weight the resultant force is zero, so the acceleration is zero and the speed stays constant [1].
+
+@sa 3
+A motion sensor records the displacement of a toy car released from rest.
+| t / s | 0 | 0.50 | 1.00 | 1.50 | 2.00 |
+| s / m | 0 | 0.20 | 0.80 | 1.80 | 3.20 |
+Show that the car moves with uniform acceleration and determine its acceleration.
+= $s/t^2 = 0.80$ m s⁻² for every reading (0.20/0.25, 0.80/1.00, 1.80/2.25, 3.20/4.00) [1].
+So $s \propto t^2$ for motion from rest, which matches $s = \tfrac{1}{2}at^2$ with constant $a$ [1].
+Accept: the displacements in successive equal intervals (0.20, 0.60, 1.00, 1.40 m) increase by a constant 0.40 m.
+$a = 2 \times 0.80 = 1.6$ m s⁻² [1] (or $a = 0.40/0.50^2 = 1.6$ m s⁻²).
+
+@sa 2
+At the same instant, one ball is dropped from rest and an identical ball is projected horizontally from the same height. Explain why, in the absence of air resistance, they reach level ground at the same time.
+= Both balls start with zero vertical velocity and have the same vertical acceleration $g$ [1].
+The horizontal and vertical motions are independent, so the horizontal velocity of the projected ball does not change its vertical motion and the fall times are equal [1].
+
+@sa 3
+A ball is dropped onto a hard floor and bounces several times, each bounce lower than the one before. Taking upwards as positive, describe the velocity–time graph of the motion.
+= Straight-line sections that all have the same negative gradient, −9.81 m s⁻² (the acceleration is $g$ downwards whenever the ball is in the air) [1].
+At each bounce the velocity changes almost instantly from a negative value to a smaller positive value, shown as a nearly vertical line [1].
+The peak velocities after successive bounces get smaller, so each section crosses the time axis and each bounce lasts a shorter time [1].
+
+@st 10 Measuring g with an electronic timer
+A steel ball is held by an electromagnet at a height h above a trapdoor. Switching off the magnet starts a timer, and the ball opening the trapdoor stops it. A student records the fall time t for five heights.
+| h / m | 0.250 | 0.500 | 0.750 | 1.000 | 1.250 |
+| t / s | 0.238 | 0.331 | 0.403 | 0.464 | 0.517 |
+(a) Show that, for a ball falling freely from rest, $t = \sqrt{\dfrac{2}{g}}\sqrt{h}$. [1]
+(b) Calculate $\sqrt{h}$ for h = 0.250 m and for h = 1.250 m. [1]
+(c) The student plots t against $\sqrt{h}$. The best-fit line passes through ($\sqrt{h}$ = 0.500 m$^{1/2}$, t = 0.238 s) and ($\sqrt{h}$ = 1.118 m$^{1/2}$, t = 0.517 s). Determine the gradient of the line and hence a value for g. [3]
+(d) The line does not pass through the origin. Determine the intercept on the t axis and suggest a cause. [2]
+(e) Explain why this error does not affect the value of g found from the gradient. [1]
+(f) Another student calculates g from the single reading at h = 0.250 m using $h = \tfrac{1}{2}gt^2$. Calculate the value this gives and comment on it. [2]
+= (a) $h = \tfrac{1}{2}gt^2$ for motion from rest, so $t^2 = 2h/g$ and $t = \sqrt{2/g}\,\sqrt{h}$ [1].
+(b) 0.500 m$^{1/2}$ and 1.118 m$^{1/2}$ [1].
+(c) Gradient = (0.517 − 0.238)/(1.118 − 0.500) = 0.451 s m$^{-1/2}$ [1].
+Gradient = $\sqrt{2/g}$ [1], so $g = 2/0.451^2 = 9.8$ m s⁻² (9.81) [1].
+(d) Intercept = 0.238 − 0.451 × 0.500 = 0.012 s [1] (accept 0.011–0.013 s).
+The timer starts before the ball starts to fall: the magnetic field takes time to decay, so the ball is released late (a systematic delay of about 0.012 s) [1]. Accept the trapdoor taking time to open after it is struck.
+(e) A constant delay adds the same time to every reading, which shifts the line up without changing its gradient [1].
+(f) $g = 2h/t^2 = 2(0.250)/0.238^2 = 8.83$ m s⁻² [1].
+This is about 10% too low because the 0.012 s delay is included in t; a single reading cannot remove a systematic error, and the effect is largest for the shortest fall [1].
+
+@st 9 A shot over the net
+In a beach ball game a player strikes the ball 2.20 m above the sand, giving it a velocity of 9.50 m s⁻¹ at 25.0° above the horizontal. The net is 6.00 m away horizontally and its top edge is 2.40 m above the sand. Ignore air resistance unless told otherwise.
+(a) Calculate the horizontal and vertical components of the initial velocity. [2]
+(b) Determine whether the ball passes over the net, and by how much. [3]
+(c) Calculate the maximum height of the ball above the sand. [1]
+(d) Calculate the horizontal distance from the player to the point where the ball lands. [2]
+(e) State the effect of air resistance on the distance calculated in (d). [1]
+= (a) $u_x = 9.50\cos 25.0^\circ = 8.61$ m s⁻¹ [1]; $u_y = 9.50\sin 25.0^\circ = 4.01$ m s⁻¹ [1].
+(b) Time to reach the net: 6.00/8.61 = 0.697 s [1].
+Height at the net: $2.20 + 4.01(0.697) - 4.905(0.697)^2 = 2.62$ m [1].
+2.62 m > 2.40 m, so the ball clears the net by about 0.22 m [1].
+(c) $2.20 + u_y^2/2g = 2.20 + 4.01^2/19.62 = 3.02$ m [1].
+(d) $0 = 2.20 + 4.01t - 4.905t^2$ gives $t = 1.19$ s [1]; distance = 8.61 × 1.19 = 10.3 m [1]. ECF from (a).
+(e) The distance would be smaller (the ball lands nearer the player) [1].
+
+@st 8 A cyclist's sprint
+A data logger records the velocity of a cyclist who starts from rest.
+| t / s | 0 | 2.0 | 4.0 | 6.0 | 8.0 | 10.0 |
+| v / m s⁻¹ | 0 | 5.2 | 8.6 | 10.6 | 11.6 | 12.0 |
+(a) Describe how the acceleration of the cyclist changes during the 10 s. [1]
+(b) Calculate the average acceleration over the 10 s. [1]
+(c) Estimate the instantaneous acceleration at t = 4.0 s. [2]
+(d) Use the trapezium rule with the data to estimate the distance travelled in the 10 s. [2]
+(e) Explain whether your answer to (d) is an overestimate or an underestimate. [2]
+= (a) The acceleration decreases: the velocity rises by less in each successive 2 s interval (5.2, 3.4, 2.0, 1.0, 0.4 m s⁻¹) [1].
+(b) 12.0/10.0 = 1.2 m s⁻² [1].
+(c) Use the chord from t = 2.0 s to t = 6.0 s (or a tangent at 4.0 s) [1]: (10.6 − 5.2)/4.0 = 1.35 m s⁻², about 1.4 m s⁻² [1]. Accept 1.2–1.6 m s⁻² from a tangent.
+(d) Distance = area = 2.0 × [½(0 + 12.0) + 5.2 + 8.6 + 10.6 + 11.6] [1] = 84 m [1].
+(e) Underestimate [1]: the graph curves downwards (its gradient decreases), so each straight chord lies below the curve and the trapezia miss some area [1].
+
+@st 9 Free fall with a parachute
+A skydiver steps out of a hovering helicopter. Her velocity during the first 20 s, before she opens her parachute, is shown.
+| t / s | 0 | 4.0 | 8.0 | 12.0 | 16.0 | 20.0 |
+| v / m s⁻¹ | 0 | 34.2 | 50.7 | 56.0 | 57.5 | 57.9 |
+(a) State her acceleration at t = 0 and explain your answer. [2]
+(b) Calculate the average acceleration from 0 to 4.0 s and from 12.0 s to 16.0 s. Explain the difference. [3]
+(c) Estimate her terminal speed. [1]
+(d) At t = 30 s she opens her parachute. Describe and explain her motion from this moment until she reaches a steady speed again. [3]
+= (a) 9.81 m s⁻² downwards [1]; at t = 0 her speed is zero so there is no air resistance and weight is the only force [1].
+(b) 34.2/4.0 = 8.6 m s⁻² and (57.5 − 56.0)/4.0 = 0.38 m s⁻² [1].
+Air resistance increases with speed [1], so the resultant force (weight − drag) and hence the acceleration are much smaller at higher speed [1].
+(c) About 58 m s⁻¹ [1] (accept 57.9–59 m s⁻¹).
+(d) The drag force increases suddenly because of the large area of the parachute, so the drag exceeds her weight [1].
+The resultant force is upwards, so she decelerates (her speed decreases) [1].
+As her speed falls the drag decreases until it again equals her weight; the acceleration becomes zero and she falls at a new, much lower terminal speed [1].
+
+@st 9 A sandbag released from a balloon
+A hot-air balloon rises vertically at a constant 3.00 m s⁻¹. When the basket is 40.0 m above the ground, a sandbag is released from the basket.
+(a) State the velocity of the sandbag at the instant it is released. [1]
+(b) Calculate the maximum height above the ground reached by the sandbag. [2]
+(c) Calculate the time taken for the sandbag to reach the ground. [3]
+(d) Calculate the speed of the sandbag as it reaches the ground. [2]
+(e) Calculate the height of the basket at the moment the sandbag lands. [1]
+= (a) 3.00 m s⁻¹ upwards (the same velocity as the balloon) [1].
+(b) Extra rise: $3.00^2/(2 \times 9.81) = 0.459$ m [1]; maximum height = 40.5 m [1].
+(c) Taking up as positive: $-40.0 = 3.00t - 4.905t^2$ [1]
+$t = \dfrac{3.00 + \sqrt{3.00^2 + 4(4.905)(40.0)}}{2(4.905)}$ [1] $= 3.18$ s [1].
+Award [1] max for 2.86 s (initial velocity taken as zero).
+(d) $v^2 = 3.00^2 + 2(9.81)(40.0) = 794$ [1]; $v = 28.2$ m s⁻¹ [1]. Accept $v = 3.00 - 9.81 \times 3.18$ giving 28.2 m s⁻¹ downwards.
+(e) 40.0 + 3.00 × 3.18 = 49.5 m [1]. ECF from (c).
+
+@st 10 Stopping distances
+In a road test, the same driver performs emergency stops from different speeds v. The total stopping distance d includes the distance travelled during the driver's reaction time $t_r$ and the braking distance, with a constant deceleration of magnitude a.
+| v / m s⁻¹ | 10.0 | 15.0 | 20.0 | 25.0 | 30.0 |
+| d / m | 13.9 | 26.1 | 41.8 | 60.9 | 83.5 |
+(a) Show that $\dfrac{d}{v} = t_r + \dfrac{v}{2a}$. [2]
+(b) Calculate d/v for v = 10.0 m s⁻¹ and for v = 30.0 m s⁻¹. [1]
+(c) A graph of d/v against v is a straight line. Use your answers to (b) to determine $t_r$ and a. [4]
+(d) Estimate the stopping distance from 35.0 m s⁻¹. [1]
+(e) The test is repeated on a wet road with the same driver. State and explain the effect on the gradient and on the intercept of the graph of d/v against v. [2]
+= (a) Thinking distance = $vt_r$ [1]; braking distance from $v^2 = 2as$ is $v^2/2a$, so $d = vt_r + v^2/2a$; dividing by v gives the result [1].
+(b) 1.39 s and 2.78 s [1].
+(c) Gradient = (2.78 − 1.39)/(30.0 − 10.0) = 0.0695 s² m⁻¹ [1].
+Gradient = 1/2a, so a = 1/(2 × 0.0695) = 7.2 m s⁻² [1].
+Intercept = 1.39 − 0.0695 × 10.0 = 0.69 s [1], which is $t_r$ [1]. Accept 0.69–0.70 s.
+(d) $35.0 \times 0.69 + 35.0^2/(2 \times 7.2) \approx 110$ m [1]. Accept 109–111 m.
+(e) The gradient increases because the deceleration a is smaller on a wet road [1]; the intercept is unchanged because the reaction time is the same [1].
+
+@st 9 Designing a garden fountain
+A jet of water leaves a nozzle at ground level. It rises to a maximum height of 1.80 m and lands 6.00 m from the nozzle on level ground. Treat the water as a projectile and ignore air resistance.
+(a) Calculate the vertical component of the velocity of the water as it leaves the nozzle. [2]
+(b) Calculate the time the water spends in the air. [2]
+(c) Calculate the horizontal component of the velocity. [1]
+(d) Determine the speed and the angle to the horizontal at which the water leaves the nozzle. [2]
+(e) The nozzle angle is changed but the speed is not. The water again lands 6.00 m away. Determine the new angle. [1]
+(f) State one way in which air resistance would change the shape of the jet. [1]
+= (a) At the top $v_y = 0$: $u_y^2 = 2gH$ [1], so $u_y = \sqrt{2(9.81)(1.80)} = 5.94$ m s⁻¹ [1].
+(b) Time to the top = 5.94/9.81 = 0.606 s [1]; time of flight = 2 × 0.606 = 1.21 s [1].
+(c) $u_x = 6.00/1.21 = 4.95$ m s⁻¹ [1].
+(d) Speed $= \sqrt{5.94^2 + 4.95^2} = 7.74$ m s⁻¹ [1]; angle $= \tan^{-1}(5.94/4.95) = 50.2^\circ$ [1].
+(e) Complementary angle: 90° − 50.2° = 39.8° [1].
+(f) Any one: the jet would not reach as high; it would land nearer the nozzle; the falling part would be steeper than the rising part (path no longer symmetrical) [1].

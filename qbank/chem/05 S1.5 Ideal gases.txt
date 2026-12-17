@@ -1,0 +1,325 @@
+title: S1.5 Ideal gases
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Use R = 8.31 J K⁻¹ mol⁻¹ and molar volume of an ideal gas at STP (273 K, 100 kPa) = 22.7 dm³ mol⁻¹. Temperatures in gas calculations must be in kelvin: T/K = t/°C + 273.
+intro: Ideal gas model: particles have negligible volume, no intermolecular forces, move randomly in straight lines, and collide elastically. Average kinetic energy ∝ absolute temperature.
+intro: Real gases deviate most at high pressure (particle volume no longer negligible) and low temperature (attractions matter); gases with strong intermolecular forces deviate most.
+intro: $pV = nRT$ with p in Pa, V in m³ (1 dm³ = 10⁻³ m³; 1 cm³ = 10⁻⁶ m³), T in K. For a fixed amount: $\dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}$.
+intro: At STP, $n = V/22.7$ (V in dm³). Molar mass from gas data: $M = \dfrac{mRT}{pV}$.
+
+@mc
+Which is an assumption of the ideal gas model?
+A. The volume of the gas particles themselves is negligible.
+B. Gas particles attract each other weakly.
+C. Collisions between particles cause them to lose kinetic energy.
+D. All particles move at the same speed.
+= A | Ideal gas particles are treated as points with no volume and no intermolecular forces. Collisions are elastic, and particles have a range of speeds.
+
+@mc
+Under which conditions does a real gas behave most like an ideal gas?
+A. High pressure and high temperature
+B. High pressure and low temperature
+C. Low pressure and low temperature
+D. Low pressure and high temperature
+= D | At low pressure the particles are far apart, so their volume is negligible; at high temperature they move fast, so attractions have little effect.
+
+@mc
+What is the volume of 0.250 mol of an ideal gas at STP?
+A. 5.68 dm³
+B. 6.00 dm³
+C. 22.7 dm³
+D. 90.8 dm³
+= A | V = 0.250 × 22.7 = 5.68 dm³.
+
+@mc
+What mass of carbon dioxide occupies 11.35 dm³ at STP?
+A. 11.0 g
+B. 22.0 g
+C. 44.0 g
+D. 88.0 g
+= B | n = 11.35/22.7 = 0.500 mol; m = 0.500 × 44.01 = 22.0 g.
+
+@mc
+A gas occupies 300 cm³ at 100 kPa. At constant temperature, the pressure is raised to 150 kPa. What is the new volume?
+A. 150 cm³
+B. 200 cm³
+C. 300 cm³
+D. 450 cm³
+= B | $V_2 = p_1V_1/p_2 = 100 \times 300/150 = 200$ cm³. Pressure and volume are inversely proportional.
+
+@mc
+A gas occupies 2.00 dm³ at 27 °C. It is heated to 327 °C at constant pressure. What is the new volume?
+A. 1.00 dm³
+B. 2.18 dm³
+C. 4.00 dm³
+D. 24.2 dm³
+= C | In kelvin, 300 K becomes 600 K, so the volume doubles. Using °C (327/27) gives the incorrect 24.2 dm³.
+
+@mc
+A sealed rigid container of gas at 20 °C and 100 kPa is heated to 313 °C. What is the new pressure?
+A. 50 kPa
+B. 100 kPa
+C. 200 kPa
+D. 1565 kPa
+= C | 293 K becomes 586 K, which is double, so the pressure doubles at constant volume.
+
+@mc
+Which change in units is correct?
+A. 250 cm³ = 0.250 m³
+B. 250 cm³ = 2.50 × 10⁻⁴ m³
+C. 101 kPa = 101 Pa
+D. 25 °C = 248 K
+= B | 1 cm³ = 10⁻⁶ m³, so 250 cm³ = 2.50 × 10⁻⁴ m³. 101 kPa = 101 000 Pa; 25 °C = 298 K.
+
+@mc
+Which graph would be a straight line through the origin for a fixed mass of ideal gas at constant temperature?
+A. p against V
+B. p against 1/V
+C. pV against p
+D. V against 1/p²
+= B | $p = nRT \times (1/V)$: p is proportional to 1/V. A graph of p against V is a curve, and pV against p is a horizontal line.
+
+@mc
+For a fixed mass of gas at constant pressure, a graph of volume against temperature in °C is a straight line. Where does the extrapolated line meet the temperature axis?
+A. 0 °C
+B. −100 °C
+C. −273 °C
+D. It does not meet the axis.
+= C | Volume is proportional to absolute temperature, so the extrapolated volume reaches zero at 0 K = −273 °C.
+
+@mc
+Which gas is likely to deviate most from ideal behaviour at 300 K and 100 kPa?
+A. Helium
+B. Hydrogen
+C. Nitrogen
+D. Ammonia
+= D | Ammonia forms hydrogen bonds, so it has much stronger intermolecular forces than the other gases. It is also easily liquefied.
+
+@mc
+What happens to the average kinetic energy of gas particles when the absolute temperature is doubled?
+A. It halves.
+B. It stays the same.
+C. It quadruples.
+D. It doubles.
+= D | Average kinetic energy is directly proportional to absolute temperature.
+
+@mc
+What is the density of chlorine gas at STP?
+A. 0.320 g dm⁻³
+B. 1.56 g dm⁻³
+C. 3.12 g dm⁻³
+D. 70.9 g dm⁻³
+= C | One mole (70.90 g) occupies 22.7 dm³: 70.90/22.7 = 3.12 g dm⁻³. Using 35.45 for chlorine gives the 1.56 value.
+
+@mc
+Which equation shows the correct rearrangement of the ideal gas equation to find molar mass, M, from the mass, m, of a gas sample?
+A. $M = \dfrac{mRT}{pV}$
+B. $M = \dfrac{mpV}{RT}$
+C. $M = \dfrac{pV}{mRT}$
+D. $M = \dfrac{RT}{mpV}$
+= A | n = m/M, so $pV = (m/M)RT$ and $M = mRT/pV$.
+
+@mc
+The volume of a gas is 500 cm³ at 300 K and 100 kPa. What is its volume at 400 K and 200 kPa?
+A. 333 cm³
+B. 375 cm³
+C. 667 cm³
+D. 750 cm³
+= A | $V_2 = 500 \times (100/200) \times (400/300) = 333$ cm³.
+
+@mc
+Why does a real gas occupy a larger volume than predicted by the ideal gas equation at very high pressure?
+A. The particles themselves occupy a significant fraction of the container.
+B. The intermolecular attractions increase.
+C. The particles move faster.
+D. The collisions become elastic.
+= A | At very high pressure the particles are packed closely, so their own volume is no longer negligible compared with the volume of the container.
+
+@mc
+At the same temperature and pressure, 1.00 dm³ of gas X has a mass of 1.25 g and 1.00 dm³ of oxygen has a mass of 1.43 g. What could X be?
+A. {{N2}}
+B. {{CH4}}
+C. {{CO2}}
+D. {{Cl2}}
+= A | Equal volumes contain equal amounts. M(X) = 32.00 × 1.25/1.43 = 28.0 g mol⁻¹, which is {{N2}} (or CO).
+
+@mc
+What amount of gas is in a 2.00 dm³ flask at 25 °C and 101 kPa?
+A. 0.0816 mol
+B. 0.811 mol
+C. 0.972 mol
+D. 81.6 mol
+= A | $n = pV/RT = (101\,000)(2.00\times10^{-3})/(8.31 \times 298) = 0.0816$ mol.
+
+@mc
+A balloon is taken from a warm room into a freezer. Which statement explains why it shrinks?
+A. The gas particles become smaller.
+B. Some of the gas particles stop moving.
+C. The particles move more slowly, so they hit the walls less often and with less force.
+D. The intermolecular forces in the gas become stronger than the elastic force of the rubber.
+= C | At lower temperature the average kinetic energy falls, so the gas pressure falls and the balloon shrinks until the pressures inside and outside are equal again.
+
+@mc
+Which statement about one mole of different ideal gases at the same temperature and pressure is correct?
+A. They have the same mass.
+B. They have the same density.
+C. Their particles have the same average speed.
+D. They occupy the same volume.
+= D | V = nRT/p does not depend on the identity of the gas. Lighter particles move faster at the same temperature, and density depends on molar mass.
+
+@mc
+What is the temperature, in K, of 1.00 mol of ideal gas that occupies 22.7 dm³ at 200 kPa?
+A. 137 K
+B. 273 K
+C. 546 K
+D. 819 K
+= C | $T = pV/nR = (200\,000)(0.0227)/(1.00 \times 8.31) = 546$ K. At STP it would be 273 K; doubling p at constant V doubles T.
+
+@mc
+What is the ratio of the density of helium to the density of argon at the same temperature and pressure?
+A. 1 : 1
+B. 1 : 4
+C. 1 : 10
+D. 10 : 1
+= C | Equal volumes contain equal numbers of atoms, so density ∝ M: 4.00 : 39.95 ≈ 1 : 10.
+
+@mc
+0.0600 g of magnesium reacts with excess hydrochloric acid: {{Mg + 2HCl -> MgCl2 + H2}}. What volume of hydrogen is produced at STP?
+A. 28.0 cm³
+B. 56.0 cm³
+C. 112 cm³
+D. 1360 cm³
+= B | n(Mg) = 0.0600/24.31 = 0.00247 mol = n({{H2}}). V = 0.00247 × 22 700 cm³ = 56.0 cm³.
+
+@mc
+The pressure of a fixed amount of gas is doubled and its absolute temperature is halved. What happens to its volume?
+A. It is unchanged.
+B. It halves.
+C. It doubles.
+D. It falls to one quarter.
+= D | $V \propto T/p$: halving T halves V, and doubling p halves it again.
+
+@mc
+Which property of a gas is measured directly by a barometer or pressure sensor?
+A. The average speed of the particles
+B. The mass of the particles
+C. The number of particles per unit volume
+D. The force per unit area produced by particle collisions with the walls
+= D | Pressure is force per unit area. It results from many particles colliding with the walls of the container.
+
+@sa 2
+State two assumptions of the kinetic theory of ideal gases that are not valid for real gases at high pressure and low temperature.
+= The volume of the particles is negligible compared with the volume of the container [1]. There are no intermolecular forces of attraction between particles [1].
+
+@sa 2
+Calculate the volume, in dm³, occupied by 4.00 g of methane, {{CH4}}, at STP.
+= n = 4.00/16.05 = 0.249 mol [1]; V = 0.249 × 22.7 = 5.66 dm³ [1].
+
+@sa 3
+A sample of a gaseous hydrocarbon of mass 1.00 g occupies 586 cm³ at 25 °C and 100 kPa. Calculate its molar mass and suggest its molecular formula.
+= $n = pV/RT = (100\,000)(586\times10^{-6})/(8.31 \times 298) = 0.0237$ mol [1]. M = 1.00/0.0237 = 42.3 g mol⁻¹ [1]. {{C3H6}} (M = 42.09) [1].
+
+@sa 2
+A gas syringe contains 80.0 cm³ of air at 20 °C. Calculate the temperature, in °C, at which the volume will be 100.0 cm³ at the same pressure.
+= $T_2 = 293 \times 100.0/80.0 = 366$ K [1] = 93 °C [1].
+
+@sa 2
+Explain, in terms of particles, why the pressure of a gas in a sealed container increases when it is heated.
+= Particles gain kinetic energy and move faster [1]; they collide with the walls more frequently and with more force, so the force per unit area increases [1].
+
+@sa 2
+Explain, in terms of particles, why the pressure of a gas increases when its volume is reduced at constant temperature.
+= The same number of particles is in a smaller volume, so there are more particles per unit volume [1]; collisions with the walls become more frequent (the average force per collision is unchanged) [1].
+
+@sa 2
+0.170 g of a gas occupies 150 cm³ at 50 °C and 101.3 kPa. Calculate its molar mass.
+= $n = (101\,300)(150\times10^{-6})/(8.31 \times 323) = 5.66\times10^{-3}$ mol [1]; M = 0.170/0.00566 = 30.0 g mol⁻¹ [1].
+
+@sa 2
+A weather balloon contains 5.0 m³ of helium at 100 kPa and 288 K. Calculate its volume at an altitude where the pressure is 25 kPa and the temperature is 223 K.
+= $V_2 = V_1 \times (p_1/p_2) \times (T_2/T_1) = 5.0 \times (100/25) \times (223/288)$ [1] = 15 m³ (15.5) [1].
+
+@sa 2
+Explain why ammonia deviates more from ideal gas behaviour than nitrogen under the same conditions.
+= Ammonia molecules are polar and form hydrogen bonds with each other [1]; nitrogen has only weak London forces, so the attractive forces in ammonia are much stronger, reducing its pressure/volume more below the ideal value [1].
+
+@sa 2
+Calculate the volume of carbon dioxide, at STP, released when 5.00 g of calcium carbonate is completely decomposed: {{CaCO3 -> CaO + CO2}}.
+= n = 5.00/100.09 = 0.0500 mol [1]; V = 0.0500 × 22.7 = 1.13 dm³ [1].
+
+@sa 1
+Calculate the volume, in cm³, of 0.0500 mol of gas at 300 K and 120 kPa.
+= $V = nRT/p = (0.0500)(8.31)(300)/120\,000 = 1.04\times10^{-3}$ m³ = 1040 cm³ [1].
+
+@sa 2
+Sketch, on labelled axes, a graph of pV/nRT against pressure for an ideal gas and describe how a real gas at low temperature differs at moderate pressure.
+= Ideal gas: horizontal line at pV/nRT = 1 [1]. Real gas at low temperature: falls below 1 at moderate pressure because attractive forces reduce the pressure (then rises above 1 at very high pressure) [1].
+
+@sa 2
+A 10.0 dm³ steel cylinder contains oxygen at 15.0 MPa and 20 °C. Calculate the mass of oxygen in the cylinder.
+= $n = (15.0\times10^{6})(10.0\times10^{-3})/(8.31 \times 293) = 61.6$ mol [1]; m = 61.6 × 32.00 = 1970 g (1.97 kg) [1].
+
+@st 8 Molar mass of the gas in a lighter
+A student finds the molar mass of the fuel in a gas lighter. The lighter is weighed, gas is released under water into an inverted measuring cylinder full of water, and the lighter is dried and reweighed.
+Mass of lighter before = 25.416 g. Mass after = 25.296 g. Volume of gas collected = 50.0 cm³. Temperature = 20 °C. Pressure = 101 kPa.
+(a) Calculate the mass of gas released. [1]
+(b) Calculate the amount of gas collected. [2]
+(c) Calculate the molar mass of the gas. [1]
+(d) The fuel is thought to be butane, {{C4H10}}. Calculate the percentage error. [2]
+(e) Suggest why the lighter must be dried carefully before it is reweighed. [1]
+(f) The gas collected over water is mixed with water vapour. State the effect of this on the calculated molar mass. [1]
+= (a) 0.120 g [1].
+(b) $n = pV/RT = (101\,000)(50.0\times10^{-6})/(8.31 \times 293)$ [1] = 2.07 × 10⁻³ mol [1].
+(c) 0.120/0.00207 = 57.9 g mol⁻¹ [1].
+(d) M({{C4H10}}) = 58.14 [1]; |57.9 − 58.14|/58.14 × 100 = 0.4% [1].
+(e) Water on the lighter would add mass, so the mass of gas released would be too small [1].
+(f) Part of the 50.0 cm³ is water vapour, so the amount of butane is overestimated and the calculated molar mass is too low [1].
+
+@st 7 Airbags
+In a car airbag, sodium azide decomposes rapidly: {{2NaN3(s) -> 2Na(s) + 3N2(g)}}.
+(a) Calculate the amount of {{NaN3}} in 65.0 g. [1]
+(b) Calculate the amount of nitrogen gas produced. [1]
+(c) Calculate the volume of nitrogen produced at 25 °C and 101 kPa, in dm³. [2]
+(d) The airbag must inflate to 60.0 dm³. Calculate the minimum mass of {{NaN3}} needed under the same conditions. [2]
+(e) Suggest why the airbag inflates more if the reaction is hotter. [1]
+= (a) M = 65.02 g mol⁻¹; n = 1.00 mol [1].
+(b) 1.50 mol [1].
+(c) $V = nRT/p = (1.50)(8.31)(298)/101\,000 = 0.0368$ m³ [1] = 36.8 dm³ [1].
+(d) n({{N2}}) = (101 000 × 0.0600)/(8.31 × 298) = 2.45 mol, so n({{NaN3}}) = 1.63 mol [1]; mass = 106 g [1].
+(e) At higher temperature the gas has a larger volume at the same pressure (V ∝ T) [1].
+
+@st 7 Boyle's law experiment
+A student traps air in a syringe and records its volume as weights are added to the plunger. The temperature is constant.
+| p / kPa | 100 | 125 | 160 | 200 |
+| V / cm³ | 40.0 | 32.0 | 25.0 | 20.0 |
+(a) Show that the data obey Boyle's law. [2]
+(b) Sketch the graph of p against 1/V that the student would obtain. [1]
+(c) Predict the volume at 250 kPa. [1]
+(d) Explain why the student waits a short time after adding each weight before reading the volume. [2]
+(e) Suggest why the results for real air are close to ideal behaviour under these conditions. [1]
+= (a) pV = 4000 kPa cm³ for every pair (100 × 40.0, 125 × 32.0, 160 × 25.0, 200 × 20.0) [1]; constant pV means p ∝ 1/V [1].
+(b) Straight line through the origin with positive gradient [1].
+(c) 4000/250 = 16.0 cm³ [1].
+(d) Compressing the gas warms it slightly [1]; waiting lets it return to room temperature, so T is constant [1].
+(e) The pressure is low and the temperature is well above the boiling points of {{N2}} and {{O2}}, so particle volume and attractions are negligible [1].
+
+@st 6 Real and ideal gases
+The graph of pV/nRT against p at 300 K is a horizontal line at 1 for an ideal gas. For carbon dioxide at 300 K, the line first falls below 1 and then rises above 1 at very high pressure.
+(a) Explain why the value falls below 1 at moderate pressures. [2]
+(b) Explain why it rises above 1 at very high pressures. [2]
+(c) Predict how the curve for carbon dioxide at 500 K would differ from that at 300 K. [1]
+(d) Suggest why helium shows almost no dip below 1. [1]
+= (a) Molecules are close enough for intermolecular attractions to be significant [1]; these pull molecules away from the walls/reduce the force of collisions, so the pressure (and pV) is lower than ideal [1].
+(b) Molecules are packed so closely that their own volume is a significant fraction of the container [1]; the space available for movement is less than V, so pV is greater than ideal [1].
+(c) Closer to the ideal line/smaller dip, because higher kinetic energy makes attractions less significant [1].
+(d) Helium atoms are very small with only very weak London forces [1].
+
+@st 6 Molar volume
+At STP, 1.00 mol of any ideal gas occupies 22.7 dm³.
+(a) Use pV = nRT to show that the molar volume at 273 K and 100 kPa is 22.7 dm³. [2]
+(b) Calculate the molar volume at 25 °C and 100 kPa. [1]
+(c) Calculate the density of carbon dioxide at STP. [1]
+(d) Explain why carbon dioxide collects at the bottom of a closed room after a leak. [2]
+= (a) $V = nRT/p = (1.00)(8.31)(273)/100\,000$ [1] = 0.0227 m³ = 22.7 dm³ [1].
+(b) 22.7 × 298/273 = 24.8 dm³ mol⁻¹ [1].
+(c) 44.01/22.7 = 1.94 g dm⁻³ [1].
+(d) {{CO2}} (M = 44.01) is denser than air (average M about 29) [1]; equal volumes contain equal numbers of molecules, so {{CO2}} molecules have more mass per unit volume and sink [1].

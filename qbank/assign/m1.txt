@@ -1,0 +1,10 @@
+Read /home/user/qbank/AGENT_SPEC.md first and follow it exactly. Your assignment:
+
+Agent ID: m1. Subject line for every file: "IB Mathematics: Analysis and Approaches HL · Original question bank".
+Folder: /home/user/qbank/work/m1 (lint with: node /home/user/qbank/tools/build.js /home/user/qbank/work/m1 /home/user/qbank/work/m1-out --no-pdf). File numbers 01–09.
+Target: at least 180 questions in total (aim ~190), spread over 5–8 files.
+
+Scope: Topic 1 Number and algebra, SL and AHL. SL: scientific notation; arithmetic and geometric sequences and series, sigma notation, sum to infinity, applications (compound interest, depreciation, annual payments are fine if kept algebraic); laws of exponents and logarithms, change of base, solving exponential equations; simple deductive proof (LHS to RHS); binomial theorem with nCr for positive integer n. AHL (mark "(AHL)" at the start of the stem): counting principles (permutations, combinations, arrangements with restrictions); binomial expansion with fractional and negative indices and its validity; partial fractions; complex numbers (Cartesian, modulus–argument and Euler forms, Argand diagram, operations, conjugates, De Moivre's theorem, powers and nth roots, conjugate roots of real polynomials, trigonometric identities via De Moivre); proof by induction, contradiction and counterexample; systems of up to three linear equations (unique, none, infinitely many solutions).
+
+Mix for mathematics: about 25% @mc (conceptual checks and common errors), 45% @sa (Paper 1/2 style, 3–7 marks), 30% @st (multi-part, 6–16 marks, including a few HL Paper 3-style investigations of 15–20 marks that build a result step by step). Put "[No calculator]" or "[Calculator]" at the start of a stem when it matters. Full worked solutions in markschemes with M (method) and A (answer) marks written as e.g. "M1 ... A1 ..." or [1] per point — be consistent within a file. Verify every result with python3 (sympy and scipy are installed).
+Existing bank to avoid duplicating (optional read if Drive tools are available): Google Doc DRIVE_ID_REMOVED (Topic 1, about 16 questions).

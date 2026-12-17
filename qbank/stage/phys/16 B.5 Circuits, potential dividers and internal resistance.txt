@@ -1,0 +1,213 @@
+title: B.5 Series and parallel circuits, potential dividers and internal resistance
+subject: IB Physics HL · Original question bank
+note: Covers series and parallel combinations, Kirchhoff's laws, potential dividers with thermistors and light-dependent resistors (LDRs), emf and internal resistance, and ideal and non-ideal meters (B.5, SL and HL). All circuits are described in words. Assume meters are ideal and connecting wires have zero resistance unless stated.
+intro: Series: $R = R_1 + R_2 + \dots$ (same current). Parallel: $\dfrac{1}{R} = \dfrac{1}{R_1} + \dfrac{1}{R_2} + \dots$ (same pd).
+intro: Kirchhoff's laws: the sum of currents into a junction equals the sum out (charge conservation); round any closed loop, the sum of emfs equals the sum of pds (energy conservation).
+intro: Potential divider: $V_{\text{out}} = V_{\text{in}}\dfrac{R_2}{R_1 + R_2}$. An NTC thermistor's resistance falls as temperature rises; an LDR's resistance falls as light intensity rises.
+intro: Internal resistance: $\varepsilon = I(R + r)$, so the terminal pd is $V = \varepsilon - Ir$. A graph of V against I is a straight line of gradient $-r$ and intercept ε.
+intro: An ideal ammeter has zero resistance and an ideal voltmeter has infinite resistance; real meters change the circuit they measure.
+
+@mc
+A 6.0 Ω resistor and a 3.0 Ω resistor are connected in parallel. This combination is connected in series with a 4.0 Ω resistor. What is the total resistance?
+A. 1.3 Ω
+B. 2.0 Ω
+C. 6.0 Ω
+D. 13 Ω
+= C | The parallel pair has $R = \left(\dfrac{1}{6.0} + \dfrac{1}{3.0}\right)^{-1} = 2.0$ Ω, and adding 4.0 Ω in series gives 6.0 Ω. 2.0 Ω forgets the series resistor; 13 Ω puts all three in series; 1.3 Ω puts all three in parallel.
+
+@mc
+A 9.0 V supply of negligible internal resistance is connected across a 2.0 kΩ resistor and a 4.0 kΩ resistor in series. What is the pd across the 2.0 kΩ resistor?
+A. 3.0 V
+B. 4.5 V
+C. 6.0 V
+D. 18 V
+= A | The pd divides in proportion to resistance: $9.0 \times \dfrac{2.0}{6.0} = 3.0$ V. 6.0 V is the pd across the 4.0 kΩ resistor; 4.5 V assumes an equal split; 18 V uses the ratio $\frac{4.0}{2.0}$ as a multiplier.
+
+@mc
+A cell of emf 1.5 V and internal resistance 0.50 Ω is connected to a 2.5 Ω resistor. What is the terminal pd of the cell?
+A. 0.25 V
+B. 1.25 V
+C. 1.50 V
+D. 1.80 V
+= B | $I = \dfrac{1.5}{2.5 + 0.50} = 0.50$ A, so $V = \varepsilon - Ir = 1.5 - 0.25 = 1.25$ V. 0.25 V is the pd lost across the internal resistance; 1.50 V ignores the internal resistance; 1.80 V adds the lost pd instead of subtracting it.
+
+@mc
+An NTC thermistor and a fixed resistor are connected in series across a battery. The output pd is taken across the fixed resistor. What happens to the output pd when the temperature of the thermistor increases?
+A. It decreases, because the resistance of the thermistor increases
+B. It stays the same, because the battery emf does not change
+C. It decreases, because the current in the circuit decreases
+D. It increases, because the resistance of the thermistor decreases
+= D | The resistance of an NTC thermistor falls as its temperature rises, so it takes a smaller share of the battery pd and the fixed resistor takes a larger share (the current also increases). The other options either reverse the thermistor's behaviour or ignore the change in how the pd is shared.
+
+@mc
+Why should a voltmeter have a very high resistance?
+A. So that it can measure a large potential difference without being damaged
+B. So that the current through the voltmeter is the same as through the component
+C. So that it draws negligible current and does not change the pd it measures
+D. So that the potential difference across the voltmeter itself is negligibly small
+= C | A voltmeter is connected in parallel; if its resistance were not much larger than that of the component, it would draw current and lower the combined resistance, reducing the pd being measured. It is ammeters that are in series and should have negligible pd across them; the range of a voltmeter is a separate issue.
+
+@mc
+Two 10 kΩ resistors are connected in series across a 12 V supply of negligible internal resistance. A voltmeter of resistance 40 kΩ is connected across one of the resistors. What does the voltmeter read?
+A. 4.0 V
+B. 5.3 V
+C. 6.0 V
+D. 6.7 V
+= B | The voltmeter and resistor in parallel have $R = \left(\dfrac{1}{10} + \dfrac{1}{40}\right)^{-1} = 8.0$ kΩ, so the reading is $12 \times \dfrac{8.0}{18} = 5.3$ V. 6.0 V is the reading of an ideal voltmeter; 4.0 V would be read by a 10 kΩ voltmeter; 6.7 V is the pd across the other resistor.
+
+@mc
+A battery has an emf of 6.0 V and an internal resistance of 0.40 Ω. Its terminals are accidentally connected by a thick copper wire of negligible resistance. What is the current?
+A. 0.067 A
+B. 2.4 A
+C. 6.0 A
+D. 15 A
+= D | With no external resistance, $I = \dfrac{\varepsilon}{r} = \dfrac{6.0}{0.40} = 15$ A. 2.4 A multiplies emf and internal resistance; 0.067 A inverts the ratio; 6.0 A assumes a resistance of 1 Ω.
+
+@mc
+Three identical resistors are connected so that two are in parallel and this pair is in series with the third. What is $\dfrac{\text{power in the series resistor}}{\text{power in one parallel resistor}}$?
+A. 0.25
+B. 0.50
+C. 2.0
+D. 4.0
+= D | The series resistor carries the full current I and each parallel resistor carries $I/2$; with $P = I^2R$, the ratio is $\dfrac{I^2}{(I/2)^2} = 4.0$. 2.0 forgets to square the current ratio; 0.50 and 0.25 invert the ratios.
+
+@mc
+The terminal pd V of a battery is measured for several currents I. The graph of V against I is a straight line that meets the V axis at 4.5 V and has a gradient of −1.5 V A⁻¹. What is the internal resistance of the battery?
+A. 0.33 Ω
+B. 1.5 Ω
+C. 3.0 Ω
+D. 4.5 Ω
+= B | From $V = \varepsilon - Ir$, the gradient is $-r$, so $r = 1.5$ Ω (and ε = 4.5 V). 4.5 is the emf, not a resistance; 3.0 Ω is the intercept divided by the gradient (the current-axis intercept is 3.0 A); 0.33 Ω inverts the gradient.
+
+@mc
+A lamp must switch on automatically when it gets dark. An LDR and a fixed resistor are connected in series across a battery, and the lamp's switching circuit turns the lamp on when its input pd rises above a set value. Across which component should the input be connected, and why?
+A. Across the LDR, because its resistance and so its share of the pd rise in the dark
+B. Across the fixed resistor, because its resistance rises in the dark
+C. Across the LDR, because the current through it rises in the dark
+D. Across the fixed resistor, because its share of the pd rises in the dark
+= A | In the dark the resistance of the LDR increases, so it takes a larger share of the battery pd: the pd across it rises. The fixed resistor's resistance does not change and its share of the pd falls in the dark; the current in the circuit falls, not rises.
+
+@mc
+Two identical cells, each of emf 1.5 V and internal resistance 0.20 Ω, are connected in parallel (positive to positive). What are the emf and internal resistance of the combination?
+A. 1.5 V and 0.40 Ω
+B. 3.0 V and 0.40 Ω
+C. 1.5 V and 0.10 Ω
+D. 3.0 V and 0.10 Ω
+= C | In parallel the emf is that of a single cell, 1.5 V, and the internal resistances combine in parallel to give 0.10 Ω. 3.0 V and 0.40 Ω are the values for the cells in series.
+
+@mc
+A student uses an ammeter of resistance 1.0 Ω to measure the current in a 4.0 Ω resistor connected to a 10 V supply of negligible internal resistance. What does the ammeter read?
+A. 2.0 A
+B. 2.5 A
+C. 3.3 A
+D. 10 A
+= A | The ammeter adds 1.0 Ω in series, so $I = \dfrac{10}{5.0} = 2.0$ A, 20 % less than the 2.5 A that would flow without it. 3.3 A uses the ammeter in parallel with... a 3.0 Ω total, which is not the arrangement; 10 A uses the ammeter resistance alone.
+
+@sa 2
+Explain why an ammeter should have a very low resistance.
+= An ammeter is connected in series, so its resistance adds to the resistance of the circuit [1]; a low resistance means that it does not significantly reduce the current it is measuring [1].
+
+@sa 3
+Resistors of 12 Ω and 6.0 Ω are connected in parallel, and this combination is connected in series with a 2.0 Ω resistor across a 12 V supply of negligible internal resistance. Calculate the current in the 12 Ω resistor.
+= Parallel combination $= 4.0$ Ω, total $= 6.0$ Ω, so the supply current is 2.0 A [1]; pd across the parallel combination $= 2.0 \times 4.0 = 8.0$ V [1]; current in 12 Ω $= \dfrac{8.0}{12} = 0.67$ A [1].
+
+@sa 3
+An LDR has a resistance of 400 Ω in bright light and 20 kΩ in darkness. It is connected in series with a 5.0 kΩ resistor across a 6.0 V supply of negligible internal resistance. Calculate the pd across the LDR in bright light and in darkness.
+= Bright: $6.0 \times \dfrac{0.40}{5.4} = 0.44$ V [1]; dark: $6.0 \times \dfrac{20}{25} = 4.8$ V [1]; method using the potential-divider ratio (or current then pd) [1].
+
+@sa 3
+A battery of emf 12.0 V delivers a current of 2.0 A to a lamp. The terminal pd is 11.2 V. Calculate the internal resistance of the battery and the power dissipated inside it.
+= Lost pd $= 12.0 - 11.2 = 0.8$ V [1]; $r = \dfrac{0.8}{2.0} = 0.40$ Ω [1]; $P = I^2r = 2.0^2 \times 0.40 = 1.6$ W [1].
+
+@sa 3
+Identical lamps are connected one by one in parallel across a battery with significant internal resistance. Explain why each lamp becomes dimmer as more lamps are added.
+= Adding lamps in parallel lowers the total external resistance, so the current from the battery increases [1]; the pd lost across the internal resistance (Ir) increases [1]; so the terminal pd across each lamp falls and each lamp's power $V^2/R$ decreases [1].
+
+@sa 3
+A car battery has an emf of 12.6 V and an internal resistance of 0.020 Ω. When the engine is started, the starter motor draws a current of 150 A. Calculate the terminal pd during starting and explain why the headlights dim briefly.
+= $V = \varepsilon - Ir = 12.6 - 150 \times 0.020$ [1] $= 9.6$ V [1]; the headlights are in parallel with the starter motor, so the pd across them falls from about 12.6 V to 9.6 V, reducing their power [1].
+
+@sa 3
+Two lamps, each marked "6.0 V, 3.0 W", are connected in series to a 6.0 V supply of negligible internal resistance. Assuming the resistance of each lamp is constant, calculate the power of each lamp, and state why the actual power will be greater than this.
+= $R = \dfrac{V^2}{P} = \dfrac{36}{3.0} = 12$ Ω each, so $I = \dfrac{6.0}{24} = 0.25$ A [1]; $P = I^2R = 0.25^2 \times 12 = 0.75$ W each [1]; the filaments are cooler than at normal brightness, so their resistance is lower and the current and power are larger [1].
+
+@sa 2
+A student uses a voltmeter of resistance 1.0 MΩ to measure the pd across a 2.2 MΩ resistor in a circuit. Explain why the reading is much lower than the true pd.
+= The voltmeter's resistance is comparable with (smaller than) the resistor's, so the parallel combination has a much lower resistance (0.69 MΩ) [1]; the combination takes a smaller share of the supply pd, so the voltmeter reads less than the pd present without it [1].
+
+@st 9 Measuring emf and internal resistance
+A student connects a cell in series with a variable resistor and an ammeter. A voltmeter is connected across the terminals of the cell. The table shows the results.
+| I / A | 0.10 | 0.20 | 0.30 | 0.40 | 0.50 | 0.60 |
+|---|---|---|---|---|---|---|
+| V / V | 1.47 | 1.40 | 1.31 | 1.23 | 1.16 | 1.06 |
+(a) State the relationship between V, I, ε and r, and explain why a graph of V against I is a straight line. [2]
+(b) Use the first and last data points to estimate the emf and the internal resistance of the cell. [3]
+(c) Calculate the power delivered to the variable resistor when I = 0.40 A. [1]
+(d) Suggest why the student opens the switch between readings. [2]
+(e) Predict the current when the variable resistor is set to zero. [1]
+= (a) $V = \varepsilon - Ir$ [1]; ε and r are constant, so this is of the form $y = c + mx$ with gradient $-r$ [1].
+(b) $r = -\text{gradient} = \dfrac{1.47 - 1.06}{0.60 - 0.10}$ [1] $= 0.82$ Ω [1]; $\varepsilon = 1.47 + 0.10 \times 0.82 = 1.55$ V [1]. Accept 0.78–0.86 Ω and 1.54–1.56 V.
+(c) $P = VI = 1.23 \times 0.40 = 0.49$ W [1].
+(d) Continuous current heats the cell and the resistor / drains the cell [1], which would change its emf or internal resistance during the experiment [1].
+(e) $I = \dfrac{\varepsilon}{r} = \dfrac{1.55}{0.82} = 1.9$ A [1]. Allow ECF from (b).
+
+@st 8 A thermistor temperature sensor
+An NTC thermistor has resistance 3000 Ω at 0 °C, 1000 Ω at 25 °C and 400 Ω at 50 °C. It is connected in series with a 1000 Ω fixed resistor across a 6.0 V supply of negligible internal resistance. The output pd is measured across the fixed resistor.
+(a) Calculate the output pd at 0 °C, 25 °C and 50 °C. [3]
+(b) State and explain whether the output pd is a linear function of temperature. [2]
+(c) The output is connected to a meter with a resistance of 2000 Ω. Determine the output pd at 25 °C. [2]
+(d) Suggest a change to the circuit so that the output pd decreases as temperature increases. [1]
+= (a) 0 °C: $6.0 \times \dfrac{1000}{4000} = 1.5$ V [1]; 25 °C: 3.0 V [1]; 50 °C: $6.0 \times \dfrac{1000}{1400} = 4.3$ V [1].
+(b) Not linear [1]: the increase from 0 °C to 25 °C is 1.5 V but from 25 °C to 50 °C only 1.3 V (the thermistor's resistance does not change linearly with temperature) [1].
+(c) Fixed resistor in parallel with meter: $\left(\dfrac{1}{1000} + \dfrac{1}{2000}\right)^{-1} = 667$ Ω [1]; $V = 6.0 \times \dfrac{667}{1667} = 2.4$ V [1].
+(d) Take the output across the thermistor instead (or swap the positions of the thermistor and the fixed resistor) [1].
+
+@st 7 Designing a battery pack
+A designer has identical cells, each of emf 1.2 V and internal resistance 0.15 Ω. A torch needs about 4.8 V.
+(a) State how many cells must be connected in series, and calculate the emf and internal resistance of this group. [2]
+(b) The torch lamp has a resistance of 6.0 Ω. Calculate the current and the terminal pd of the group. [2]
+(c) Two such groups are connected in parallel. Determine the new current in the lamp. [2]
+(d) State one advantage of using two groups in parallel. [1]
+= (a) 4 cells: emf 4.8 V, internal resistance $4 \times 0.15 = 0.60$ Ω [1] for both, [1] for the number of cells with reason (4 × 1.2 V = 4.8 V).
+(b) $I = \dfrac{4.8}{6.0 + 0.60} = 0.73$ A [1]; $V = 0.727 \times 6.0 = 4.4$ V [1].
+(c) Emf 4.8 V, internal resistance 0.30 Ω [1]; $I = \dfrac{4.8}{6.30} = 0.76$ A [1].
+(d) The pack lasts twice as long (twice the stored energy) / less pd is lost inside the pack / the current from each cell is halved [1].
+
+@st 8 Two ways to connect the meters
+A student measures an unknown resistance $R_x$ using a 6.0 V supply of negligible internal resistance, an ammeter of resistance 0.50 Ω and a voltmeter of resistance 2000 Ω. The true value of $R_x$ is 4.0 Ω.
+Arrangement 1: the voltmeter is connected directly across $R_x$, and the ammeter is in series with this parallel pair.
+Arrangement 2: the ammeter is in series with $R_x$, and the voltmeter is connected across both of them.
+(a) For arrangement 2, calculate the ammeter reading and the voltmeter reading, and hence the measured value V/I. [3]
+(b) For arrangement 1, explain why the measured V/I is very close to the true value. [2]
+(c) Calculate the percentage error in the measured resistance for arrangement 2. [1]
+(d) Suggest which arrangement is better for measuring a resistance of about 1 MΩ, and explain. [2]
+= (a) Voltmeter reads the supply pd, 6.0 V [1]; $I = \dfrac{6.0}{4.0 + 0.50} = 1.33$ A [1]; $V/I = 4.5$ Ω (= $R_x$ + ammeter resistance) [1].
+(b) The voltmeter reads the true pd across $R_x$ [1]; the ammeter measures the current in $R_x$ plus the voltmeter current, which is tiny ($R_V = 2000$ Ω ≫ 4.0 Ω), so the measured value (3.99 Ω) is almost exact [1].
+(c) $\dfrac{4.5 - 4.0}{4.0} \times 100 = 12.5$ % [1].
+(d) Arrangement 2 [1]: for a 1 MΩ resistor a 2000 Ω voltmeter in parallel would take most of the current, whereas the 0.50 Ω of the ammeter is negligible compared with 1 MΩ [1].
+
+@st 8 Applying Kirchhoff's laws
+A circuit has two branches in parallel with a third. Branch 1 contains a cell of emf 6.0 V and negligible internal resistance in series with a 2.0 Ω resistor. Branch 2 contains a cell of emf 3.0 V and negligible internal resistance in series with a 1.0 Ω resistor. Both cells have their positive terminals connected to the same junction P. Branch 3 is a 3.0 Ω resistor connecting P to the junction Q at which both negative terminals meet. Let $I_1$ and $I_2$ be the currents leaving the positive terminals of the cells, so that the current in the 3.0 Ω resistor is $I_1 + I_2$.
+(a) Apply Kirchhoff's second law to the loop containing the 6.0 V cell and the 3.0 Ω resistor. [1]
+(b) Apply Kirchhoff's second law to the loop containing the 3.0 V cell and the 3.0 Ω resistor. [1]
+(c) Solve your equations to find $I_1$ and $I_2$. [3]
+(d) Interpret the sign of $I_2$. [1]
+(e) Calculate the pd across the 3.0 Ω resistor. [2]
+= (a) $6.0 = 2.0I_1 + 3.0(I_1 + I_2)$ [1].
+(b) $3.0 = 1.0I_2 + 3.0(I_1 + I_2)$ [1].
+(c) Rearranging: $5I_1 + 3I_2 = 6$ and $3I_1 + 4I_2 = 3$ [1]; $I_1 = \dfrac{15}{11} = 1.36$ A [1]; $I_2 = -\dfrac{3}{11} = -0.27$ A [1].
+(d) The current in the 3.0 V cell flows into its positive terminal, the opposite direction to that assumed: the 6.0 V cell is charging it [1].
+(e) $I_1 + I_2 = 1.09$ A [1]; $V = 1.09 \times 3.0 = 3.3$ V [1]. Accept checking via branch 1: $6.0 - 2.0 \times 1.36 = 3.3$ V.
+
+@st 7 Controlling the brightness of a lamp
+A 12 V lamp of resistance 24 Ω (assumed constant) is to be dimmed using a 0–48 Ω variable resistor and a 12 V supply of negligible internal resistance.
+Circuit X: the variable resistor is used as a rheostat in series with the lamp.
+Circuit Y: the full 48 Ω track of the variable resistor is connected across the supply as a potential divider, and the lamp is connected between one end of the track and the sliding contact.
+(a) Calculate the minimum and maximum pd across the lamp in circuit X. [3]
+(b) State the minimum and maximum pd across the lamp in circuit Y. [1]
+(c) Explain one advantage and one disadvantage of circuit Y compared with circuit X. [2]
+(d) Calculate the current drawn from the supply in circuit Y when the lamp is at full brightness. [1]
+= (a) Maximum: rheostat at 0 Ω, pd = 12 V [1]; minimum: $I = \dfrac{12}{24 + 48} = 0.167$ A [1], pd $= 0.167 \times 24 = 4.0$ V [1].
+(b) From 0 V to 12 V [1].
+(c) Advantage: the lamp can be turned fully off (full range 0–12 V) [1]; disadvantage: current always flows through the whole track, so energy is wasted even when the lamp is dim / more current drawn from the supply [1].
+(d) Lamp current 0.50 A plus track current $\dfrac{12}{48} = 0.25$ A, total 0.75 A [1].

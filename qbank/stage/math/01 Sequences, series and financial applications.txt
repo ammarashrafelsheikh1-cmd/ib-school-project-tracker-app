@@ -1,0 +1,267 @@
+title: Sequences, series and financial applications
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL content: scientific notation, arithmetic and geometric sequences and series, sigma notation, sums to infinity and financial applications. Give inexact answers to 3 s.f. and money to the nearest cent unless stated. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given (no mark for writing it); ECF = error carried forward.
+intro: Arithmetic: $u_n=u_1+(n-1)d$ and $S_n=\dfrac n2\left(2u_1+(n-1)d\right)=\dfrac n2\left(u_1+u_n\right)$.
+intro: Geometric: $u_n=u_1r^{n-1}$ and $S_n=\dfrac{u_1\left(r^n-1\right)}{r-1}=\dfrac{u_1\left(1-r^n\right)}{1-r}$ for $r\neq1$.
+intro: Sum to infinity: $S_\infty=\dfrac{u_1}{1-r}$, which exists only when $\lvert r\rvert<1$.
+intro: For any series, $u_n=S_n-S_{n-1}$ for $n\geq2$; $\sum_{r=p}^{q}$ has $q-p+1$ terms.
+intro: Compound interest: $FV=PV\left(1+\dfrac{r}{100k}\right)^{kn}$ for a nominal annual rate of $r\%$ compounded $k$ times per year; depreciation by $r\%$ per year multiplies the value by $1-\dfrac{r}{100}$ each year.
+
+@mc
+[No calculator] Find the value of $\dfrac{4.8\times10^{3}}{6\times10^{-5}}$, giving your answer in the form $a\times10^{k}$ where $1\leq a<10$ and $k\in\mathbb{Z}$.
+A. $1.25\times10^{-8}$
+B. $8\times10^{-3}$
+C. $8\times10^{7}$
+D. $8\times10^{8}$
+= C | $\dfrac{4.8}{6}=0.8$ and $10^{3-(-5)}=10^{8}$, so the quotient is $0.8\times10^{8}=8\times10^{7}$. Leaving the power as $10^{8}$ after changing $0.8$ to $8$ gives a value ten times too large; $8\times10^{-3}$ comes from subtracting the indices as $3-5$; $1.25\times10^{-8}$ is the reciprocal (the division done the wrong way round).
+
+@mc
+[No calculator] Find the value of $\displaystyle\sum_{r=1}^{20}(3r-1)$.
+A. $550$
+B. $610$
+C. $629$
+D. $630$
+= B | The terms are $2,5,8,\dots,59$: an arithmetic series of $20$ terms, so the sum is $\dfrac{20}{2}(2+59)=610$. Equivalently $3\sum r-\sum1=3(210)-20=610$. Treating the constant as $-1$ only once gives $629$, ignoring it gives $630$, and $550$ is the sum for $r=0$ to $19$.
+
+@mc
+The geometric series $\displaystyle\sum_{k=1}^{\infty}(2x-1)^{k}$ has a finite sum. Which set gives all possible values of $x$?
+A. $\tfrac12<x<1$
+B. $-1<x<1$
+C. $0<x<\tfrac12$
+D. $0<x<1$
+= D | The common ratio is $2x-1$, and a sum to infinity exists only when $\lvert 2x-1\rvert<1$, that is $-1<2x-1<1$, so $0<x<1$. Writing $\lvert x\rvert<1$ applies the condition to $x$ instead of to the ratio; the two half-intervals each require the ratio to have one particular sign, but a negative ratio between $-1$ and $0$ also gives a convergent series.
+
+@mc
+The sum of the first $n$ terms of a series is $S_n=3n^{2}+2n$ for all $n\in\mathbb{Z}^{+}$. Which expression gives the $n$th term $u_n$?
+A. $6n+2$
+B. $6n-1$
+C. $3n+2$
+D. $5n$
+= B | $u_n=S_n-S_{n-1}=\left(3n^{2}+2n\right)-\left(3(n-1)^{2}+2(n-1)\right)=6n-1$, and this also gives $u_1=5=S_1$. The expression $6n+2$ treats $S_n$ like a function to be differentiated; $5n$ only matches the first term; $3n+2$ is $S_n\div n$, the mean of the first $n$ terms, not the $n$th term.
+
+@mc
+[No calculator] In a geometric sequence, $u_2=6$ and $u_5=-162$. Find the common ratio.
+A. $-27$
+B. $-9$
+C. $-3$
+D. $3$
+= C | $\dfrac{u_5}{u_2}=r^{3}=\dfrac{-162}{6}=-27$, so $r=\sqrt[3]{-27}=-3$. $-27$ is $r^{3}$, not $r$; $-9$ comes from dividing $-27$ by $3$ instead of taking the cube root; $3$ ignores the sign, but a cube root of a negative number is negative.
+
+@mc
+Amira invests $5000$ euros at a nominal annual interest rate of $4\%$, compounded monthly. Which expression gives the value of the investment, in euros, after $3$ years?
+A. $5000\left(1+\dfrac{0.04}{12}\right)^{36}$
+B. $5000\left(1+\dfrac{0.04}{12}\right)^{3}$
+C. $5000\left(1.04\right)^{36}$
+D. $5000\left(\dfrac{1.04}{12}\right)^{36}$
+= A | Monthly compounding means $12\times3=36$ periods, each at a rate of $\dfrac{4\%}{12}$, so the multiplier is $\left(1+\dfrac{0.04}{12}\right)^{36}$. Using the exponent $3$ counts years instead of periods; $1.04^{36}$ applies the full annual rate every month; dividing $1.04$ by $12$ gives a multiplier less than $1$, so the investment would shrink.
+
+@mc
+[No calculator] A geometric series has first term $6$ and sum to infinity $4$. Find the common ratio.
+A. $-\tfrac12$
+B. $\tfrac13$
+C. $\tfrac12$
+D. $\tfrac23$
+= A | $\dfrac{6}{1-r}=4$ gives $1-r=\dfrac32$, so $r=-\dfrac12$. This is consistent: the sum to infinity can be smaller than the first term only when $r<0$. $\dfrac23$ is $\dfrac{S_\infty}{u_1}$, $\dfrac13=1-\dfrac{S_\infty}{u_1}$ uses the reversed ratio, and $\dfrac12$ is a sign slip.
+
+@sa 4
+[No calculator] An arithmetic sequence has first term $50$ and common difference $-3$. Find the least value of $n$ for which the sum of the first $n$ terms is negative.
+= $S_n=\dfrac n2\left(100-3(n-1)\right)=\dfrac n2(103-3n)$ M1A1
+$S_n<0$ with $n>0$ requires $103-3n<0$, so $n>\dfrac{103}{3}=34.\overline{3}$ M1
+Least value $n=35$ A1
+(Check: $S_{34}=17$ and $S_{35}=-35$.)
+
+@sa 4
+[Calculator] A geometric sequence has $u_1=3$ and $r=1.2$. Find the least value of $n$ for which $S_n>1000$.
+= $S_n=\dfrac{3\left(1.2^{n}-1\right)}{0.2}=15\left(1.2^{n}-1\right)$ M1
+$15\left(1.2^{n}-1\right)>1000\Rightarrow1.2^{n}>\dfrac{203}{3}$ (A1)
+$n>\dfrac{\ln(203/3)}{\ln1.2}=23.1$ M1
+$n=24$ A1
+Accept a table of values showing $S_{23}=979$ and $S_{24}=1177$ for the final M1A1.
+
+@sa 4
+[No calculator] Evaluate $\displaystyle\sum_{k=4}^{30}(5-2k)$.
+= Number of terms $=30-4+1=27$ A1
+First term $5-8=-3$, last term $5-60=-55$ A1
+$S=\dfrac{27}{2}(-3-55)$ M1
+$=-783$ A1
+
+@sa 4
+[No calculator] Use the sum of an infinite geometric series to write the recurring decimal $0.2\overline{45}=0.2454545\ldots$ as a fraction in its lowest terms.
+= $0.2\overline{45}=0.2+0.045+0.00045+\ldots$ M1
+The terms after $0.2$ form a geometric series with $u_1=0.045$ and $r=0.01$ A1
+Sum $=\dfrac{0.045}{1-0.01}=\dfrac{45}{990}=\dfrac1{22}$ A1
+$0.2\overline{45}=\dfrac15+\dfrac1{22}=\dfrac{27}{110}$ A1
+
+@sa 5
+[Calculator] Ravi invests $2000$ dollars in an account paying a nominal annual interest rate of $3.5\%$, compounded quarterly. Find the time, in years, after which the value of the investment first exceeds $3000$ dollars, given that interest is only added at the end of each quarter.
+= Value after $m$ quarters: $2000\left(1+\dfrac{0.035}{4}\right)^{m}=2000(1.00875)^{m}$ M1A1
+$1.00875^{m}>1.5\Rightarrow m>\dfrac{\ln1.5}{\ln1.00875}=46.5$ M1
+$m=47$ quarters A1
+$=11.75$ years A1
+Award M1A0 for $11.6$ years (ignoring that interest is added only at the end of each quarter).
+
+@sa 4
+[Calculator] A printing machine is bought for $48\,000$ euros. Its value depreciates by a fixed percentage each year, and after $5$ years it is worth $21\,000$ euros. Find the annual rate of depreciation.
+= $48000(1-i)^{5}=21000$ M1
+$(1-i)^{5}=0.4375$ A1
+$1-i=0.4375^{1/5}=0.84761\ldots$ M1
+Rate $=15.2\%$ A1
+
+@sa 5
+[No calculator] An arithmetic sequence has first term $u_1$ and non-zero common difference $d$. Its first, third and seventh terms are, in that order, the first three terms of a geometric sequence. Show that $u_1=2d$, and find the common ratio of the geometric sequence.
+= Terms are $u_1$, $u_1+2d$, $u_1+6d$ A1
+Geometric, so $(u_1+2d)^{2}=u_1(u_1+6d)$ M1
+$u_1^{2}+4u_1d+4d^{2}=u_1^{2}+6u_1d\Rightarrow4d^{2}=2u_1d$ A1
+Since $d\neq0$ we may divide by $d$ R1, so $u_1=2d$ AG
+$r=\dfrac{u_1+2d}{u_1}=\dfrac{4d}{2d}=2$ A1
+
+@sa 4
+[No calculator] The sum to infinity of a geometric series is three times its first term, and the second term of the series is $12$. Find the first term.
+= $\dfrac{u_1}{1-r}=3u_1$ M1
+$\Rightarrow1-r=\dfrac13$ (since $u_1\neq0$), so $r=\dfrac23$ A1
+$u_1r=12\Rightarrow u_1=12\div\dfrac23$ M1
+$u_1=18$ A1
+
+@sa 5
+[Calculator] Kenji deposits $1200$ dollars into a savings account at the start of every year. The account pays $4\%$ interest per year, compounded annually, and no withdrawals are made.
+(a) Show that the value of the account at the end of the $n$th year is $\dfrac{1200\times1.04\left(1.04^{n}-1\right)}{0.04}$ dollars. [3]
+(b) Find the value of the account at the end of the 10th year. [2]
+= (a) At the end of year $n$, the first deposit is worth $1200(1.04)^{n}$, the second $1200(1.04)^{n-1}$, …, the last $1200(1.04)$ M1
+Total $=1200(1.04)\left(1+1.04+\ldots+1.04^{n-1}\right)$, a geometric series with $n$ terms and ratio $1.04$ M1
+$=1200(1.04)\dfrac{1.04^{n}-1}{1.04-1}=\dfrac{1200\times1.04\left(1.04^{n}-1\right)}{0.04}$ A1 AG
+(b) $n=10$: $31200\left(1.04^{10}-1\right)$ M1 $=14\,983.62$ dollars A1
+
+@sa 4
+[No calculator] A data centre stores $3.6\times10^{15}$ bytes of data.
+(a) The mean size of a file is $4.5\times10^{7}$ bytes. Find the number of files, giving your answer in the form $a\times10^{k}$, where $1\leq a<10$ and $k\in\mathbb{Z}$. [2]
+(b) The data is copied at a rate of $2.4\times10^{9}$ bytes per second. Find the time taken to copy all of it, in the form $a\times10^{k}$ seconds. [2]
+= (a) $\dfrac{3.6\times10^{15}}{4.5\times10^{7}}=0.8\times10^{8}$ M1 $=8\times10^{7}$ A1
+(b) $\dfrac{3.6\times10^{15}}{2.4\times10^{9}}=1.5\times10^{6}$ M1A1 seconds
+Award A0 for an answer not in the required form, e.g. $0.8\times10^{8}$.
+
+@sa 5
+[No calculator] Find the sum of all integers from $1$ to $300$ inclusive that are not divisible by $3$.
+= Sum of all integers $1$ to $300$: $\dfrac{300}{2}(1+300)=45\,150$ M1A1
+Multiples of $3$: $3+6+\ldots+300$, with $100$ terms M1
+Sum $=\dfrac{100}{2}(3+300)=15\,150$ A1
+Required sum $=45\,150-15\,150=30\,000$ A1
+Accept summing the two arithmetic series $1+4+\ldots+298$ and $2+5+\ldots+299$ (each with $100$ terms).
+
+@sa 5
+[No calculator] Given that $\displaystyle\sum_{r=3}^{n}3\times2^{r}=6120$, find the value of $n$.
+= The series is geometric with first term $3\times2^{3}=24$, ratio $2$ and $n-2$ terms A1A1
+$\dfrac{24\left(2^{n-2}-1\right)}{2-1}=6120$ M1
+$2^{n-2}-1=255\Rightarrow2^{n-2}=256=2^{8}$ A1
+$n=10$ A1
+Award A0 for the number of terms if $n-3$ or $n$ is used.
+
+@st 7 Seats in a theatre
+[No calculator] The first row of a theatre has $18$ seats, and each row after the first has $2$ more seats than the row in front of it.
+(a) Find the number of seats in the $20$th row. [2]
+(b) Find the total number of seats in the first $20$ rows. [2]
+(c) The theatre has $1410$ seats in total. Find the number of rows. [3]
+= (a) $u_{20}=18+19\times2$ M1 $=56$ A1
+(b) $S_{20}=\dfrac{20}{2}(18+56)$ M1 $=740$ A1
+(c) $\dfrac n2\left(36+2(n-1)\right)=1410\Rightarrow n^{2}+17n-1410=0$ M1A1
+$(n-30)(n+47)=0$, and $n>0$, so $30$ rows A1
+
+@st 10 Repaying a loan
+A loan of $L$ dollars is taken out at an annual interest rate of $i$ (as a decimal), compounded annually. At the end of each year, after the interest has been added, a fixed repayment of $R$ dollars is made.
+(a) Show that the amount owed immediately after the second repayment is $L(1+i)^{2}-R(1+i)-R$. [2]
+(b) Show that the amount owed immediately after the $n$th repayment is $L(1+i)^{n}-\dfrac{R\left((1+i)^{n}-1\right)}{i}$. [3]
+(c) [Calculator] A loan of $20\,000$ dollars at $5\%$ per year is to be repaid exactly with $8$ equal annual repayments. Find $R$. [3]
+(d) Find the total interest paid on this loan. [2]
+= (a) After year 1: $L(1+i)-R$ A1
+After year 2: $\left(L(1+i)-R\right)(1+i)-R=L(1+i)^{2}-R(1+i)-R$ A1 AG
+(b) After $n$ years: $L(1+i)^{n}-R\left((1+i)^{n-1}+\ldots+(1+i)+1\right)$ M1A1
+The bracket is a geometric series with $n$ terms and ratio $1+i$, with sum $\dfrac{(1+i)^{n}-1}{i}$, giving the result A1 AG
+(c) $20000(1.05)^{8}-\dfrac{R\left(1.05^{8}-1\right)}{0.05}=0$ M1A1
+$R=3094.44$ dollars A1
+(d) Total repaid $=8\times3094.44=24\,755.49$ M1; interest $=4755.49$ dollars A1 (ECF from (c); accept $4755.52$ from using the rounded $R$)
+
+@st 10 Two salary schemes
+[Calculator] A company offers new employees two salary schemes.
+- Scheme A: $36\,000$ euros in year 1, increasing by $1500$ euros each year.
+- Scheme B: $34\,000$ euros in year 1, increasing by $5\%$ each year.
+(a) Find the salary in year 10 under each scheme. [3]
+(b) Find the total amount earned over the first 10 years under each scheme. [3]
+(c) Find the first year in which the annual salary under Scheme B is higher than under Scheme A. [2]
+(d) Find the least number of complete years for which the total earned under Scheme B is greater than the total earned under Scheme A. [2]
+= (a) A: $36000+9\times1500=49\,500$ euros A1
+B: $34000\times1.05^{9}$ M1 $=52\,745.16$ euros A1
+(b) A: $\dfrac{10}{2}(36000+49500)=427\,500$ euros A1
+B: $\dfrac{34000\left(1.05^{10}-1\right)}{0.05}$ M1 $=427\,648.35$ euros A1
+(c) $34000(1.05)^{n-1}>36000+1500(n-1)$ M1; year 6: $43\,393.57<43\,500$; year 7: $45\,563.25>45\,000$, so year 7 A1
+(d) After 9 years: A $378\,000$, B $374\,903.19$; after 10 years B is greater (from (b)) M1; $10$ years A1
+
+@st 8 A bouncing ball
+[Calculator] A ball is dropped from a height of $3$ m. Each time it hits the ground it rebounds to $70\%$ of the height from which it last fell.
+(a) Find the height reached after the third bounce. [2]
+(b) Find the total vertical distance travelled by the ball up to the moment it hits the ground for the 6th time. [3]
+(c) Find the total vertical distance travelled if the ball continues to bounce indefinitely. [2]
+(d) Find the number of the first bounce that reaches a height of less than $1$ cm. [1]
+= (a) $3\times0.7^{3}$ M1 $=1.029$ m ($1.03$ m) A1
+(b) Distance $=3+2\left(3(0.7)+3(0.7)^{2}+\ldots+3(0.7)^{5}\right)$ M1
+$=3+2\times\dfrac{2.1\left(1-0.7^{5}\right)}{0.3}$ A1
+$=14.6$ m A1
+(c) $3+2\times\dfrac{2.1}{1-0.7}$ M1 $=17$ m A1
+(d) $3(0.7)^{n}<0.01\Rightarrow n>\dfrac{\ln(1/300)}{\ln0.7}=15.99$, so the 16th bounce A1
+
+@st 10 A harvested fish population
+A fish farm starts with $50\,000$ fish. Each year the population increases by $8\%$ and then $3000$ fish are harvested. Let $u_n$ be the number of fish at the end of year $n$, so that $u_0=50\,000$ and $u_{n+1}=1.08u_n-3000$.
+(a) Find $u_1$ and $u_2$. [2]
+(b) Show that $u_n=50\,000(1.08)^{n}-\dfrac{3000\left(1.08^{n}-1\right)}{0.08}$. [3]
+(c) Hence show that $u_n=12\,500(1.08)^{n}+37\,500$. [1]
+(d) [Calculator] Find the first year at the end of which the population exceeds $100\,000$. [3]
+(e) Find the annual harvest that would keep the population constant at $50\,000$. [1]
+= (a) $u_1=1.08\times50000-3000=51\,000$ A1; $u_2=1.08\times51000-3000=52\,080$ A1
+(b) $u_n=1.08^{n}u_0-3000\left(1.08^{n-1}+1.08^{n-2}+\ldots+1\right)$ M1A1
+The bracket is a geometric series with sum $\dfrac{1.08^{n}-1}{0.08}$, giving the result A1 AG
+(c) $u_n=50000(1.08)^{n}-37500(1.08)^{n}+37500=12500(1.08)^{n}+37500$ A1 AG
+(d) $12500(1.08)^{n}>62500\Rightarrow1.08^{n}>5$ M1
+$n>\dfrac{\ln5}{\ln1.08}=20.9$ A1; end of year 21 A1
+(e) Increase $=0.08\times50000=4000$ fish per year A1
+
+@st 9 The snowflake curve
+[No calculator] A snowflake is built in stages. Stage 0 is an equilateral triangle with side $9$ cm. At each stage, every edge is divided into three equal parts and an outward-pointing equilateral triangle is built on the middle third, whose base is then removed. Each stage multiplies the number of edges by $4$ and divides the edge length by $3$.
+(a) Show that the perimeter after stage $n$ is $27\left(\dfrac43\right)^{n}$ cm, and state what happens to the perimeter as $n\to\infty$. [3]
+(b) Let $A_0$ be the area of the stage 0 triangle. Show that the area added at stage $n$ (for $n\geq1$) is $\dfrac13\left(\dfrac49\right)^{n-1}A_0$. [3]
+(c) Hence find the exact limiting area of the snowflake. [3]
+= (a) After stage $n$: $3\times4^{n}$ edges, each of length $\dfrac{9}{3^{n}}$ M1; perimeter $=\dfrac{27\times4^{n}}{3^{n}}=27\left(\dfrac43\right)^{n}$ A1 AG
+Since $\dfrac43>1$, the perimeter increases without bound (diverges) R1
+(b) At stage $n$ one new triangle is added on each of the $3\times4^{n-1}$ edges of stage $n-1$ M1
+Each has side $\dfrac{9}{3^{n}}$, so area $\dfrac{A_0}{9^{n}}$ (area scales with the square of the length) M1
+Added area $=3\times4^{n-1}\times\dfrac{A_0}{9^{n}}=\dfrac{3}{9}\left(\dfrac49\right)^{n-1}A_0=\dfrac13\left(\dfrac49\right)^{n-1}A_0$ A1 AG
+(c) Total $=A_0+\dfrac{\frac13A_0}{1-\frac49}=A_0+\dfrac35A_0=\dfrac85A_0$ M1A1
+$A_0=\dfrac{\sqrt3}{4}\times81$, so the limiting area is $\dfrac{162\sqrt3}{5}$ cm² A1
+
+@st 8 Shared terms of two sequences
+[No calculator] An arithmetic sequence has first term $3$ and common difference $d$, where $d\neq0$. A geometric sequence has first term $3$ and common ratio $r$. The third term of the arithmetic sequence equals the second term of the geometric sequence, and the seventh term of the arithmetic sequence equals the third term of the geometric sequence.
+(a) Show that $r=1+\dfrac{2d}{3}$. [1]
+(b) Find the value of $d$ and the value of $r$. [4]
+(c) Find the sum of the first $10$ terms of each sequence. [3]
+= (a) $3+2d=3r\Rightarrow r=1+\dfrac{2d}{3}$ A1 AG
+(b) $3+6d=3r^{2}=3\left(1+\dfrac{2d}{3}\right)^{2}$ M1
+$3+6d=3+4d+\dfrac{4d^{2}}{3}$ A1
+$2d=\dfrac{4d^{2}}{3}$ and $d\neq0$, so $d=\dfrac32$ A1; $r=2$ A1
+(c) Arithmetic: $\dfrac{10}{2}\left(6+9\times\dfrac32\right)=97.5$ M1A1
+Geometric: $3\left(2^{10}-1\right)=3069$ A1
+
+@st 15 Investigation: an arithmetic–geometric series
+[No calculator] This question investigates $S_n=1+2x+3x^{2}+\ldots+nx^{n-1}=\displaystyle\sum_{r=1}^{n}rx^{r-1}$.
+(a) For $x=2$, find $S_1$, $S_2$, $S_3$ and $S_4$, and show that each is of the form $(n-1)2^{n}+1$. [3]
+(b) Show that $S_n-xS_n=1+x+x^{2}+\ldots+x^{n-1}-nx^{n}$. [2]
+(c) Hence show that, for $x\neq1$, $S_n=\dfrac{1-x^{n}}{(1-x)^{2}}-\dfrac{nx^{n}}{1-x}$. [3]
+(d) Use (c) to prove that the form found in (a) holds for every positive integer $n$ when $x=2$. [2]
+(e) For $0<x<1$ it can be shown that $nx^{n}\to0$ as $n\to\infty$. Find an expression for $\displaystyle\sum_{r=1}^{\infty}rx^{r-1}$ in terms of $x$. [2]
+(f) Hence find the exact value of $\displaystyle\sum_{r=1}^{\infty}\dfrac{r}{3^{r}}$. [3]
+= (a) $S_1=1$, $S_2=5$, $S_3=17$, $S_4=49$ A1A1 (A1 for any two correct)
+$0\times2+1=1$, $1\times4+1=5$, $2\times8+1=17$, $3\times16+1=49$ A1
+(b) $xS_n=x+2x^{2}+\ldots+(n-1)x^{n-1}+nx^{n}$ M1
+Subtracting term by term, each power $x^{k}$ ($1\leq k\leq n-1$) has coefficient $(k+1)-k=1$, leaving $1+x+\ldots+x^{n-1}-nx^{n}$ A1 AG
+(c) $(1-x)S_n=\dfrac{1-x^{n}}{1-x}-nx^{n}$ M1A1 (sum of a geometric series)
+Divide by $1-x$ (valid since $x\neq1$) to obtain the result A1 AG
+(d) With $x=2$: $S_n=\dfrac{1-2^{n}}{1}-\dfrac{n2^{n}}{-1}$ M1 $=1-2^{n}+n2^{n}=(n-1)2^{n}+1$ A1
+(e) As $n\to\infty$, $x^{n}\to0$ and $nx^{n}\to0$ M1, so the sum is $\dfrac{1}{(1-x)^{2}}$ A1
+(f) $\displaystyle\sum_{r=1}^{\infty}\dfrac{r}{3^{r}}=\dfrac13\sum_{r=1}^{\infty}r\left(\dfrac13\right)^{r-1}$ M1
+$=\dfrac13\times\dfrac{1}{\left(1-\frac13\right)^{2}}=\dfrac13\times\dfrac94$ A1 $=\dfrac34$ A1

@@ -1,0 +1,16 @@
+Read /home/user/qbank/AGENT_SPEC.md first and follow it exactly. Your assignment:
+
+Agent ID: t2 (top-up). Subject line for every file: "IB Business Management SL · Original question bank". SL content only (current guide, first assessment 2024; leave out HL-only content).
+Folder: /home/user/qbank/work/t2 (lint with: node /home/user/qbank/tools/build.js /home/user/qbank/work/t2 /home/user/qbank/work/t2-out --no-pdf). File numbers 40–47.
+Target: at least 190 questions in total (aim ~200), over 7–8 files.
+
+Purpose: bring the Business bank to about 1000 questions. Do NOT repeat the topic files that exist already (ls /home/user/qbank/stage/bus and /home/user/qbank/work/b*). Write:
+- 40 Promotion, place and the extended marketing mix (people, processes, physical evidence) — only if /home/user/qbank/work/b4 has no file on it yet when you start; otherwise skip 40.
+- 41 Business management toolkit (SL tools: SWOT, STEEPLE, Ansoff, Boston matrix, decision trees if SL, descriptive statistics, circular business models, business plans) — only if b4 has no toolkit file yet; otherwise write an extra mixed case-study file instead.
+- 42 Paper 1-style pre-released-statement practice: one invented case of about 600 words split into sections, then 20+ questions across all units.
+- 43 Paper 2-style quantitative practice: data-rich questions across units (ratios, break-even, cash flow, investment appraisal, market share, labour turnover, depreciation).
+- 44 Mixed review: Units 1–2.
+- 45 Mixed review: Units 3–5.
+- 46 Exam technique and key concepts (change, creativity, ethics, sustainability) with weak and strong sample answers to mark — only if b4 has no exam-technique file yet; otherwise another mixed case-study file.
+- 47 Internal assessment (business research project) skills: research question, supporting documents, analysis with tools, evaluation — practice questions only.
+Use the mix and case-study rules in /home/user/qbank/assign/b4.txt ("Mix for Business" paragraph). Invented companies and places only. Write currency amounts with \$ or €. Do not run balance.py on numeric options starting with \$; balance by hand in ascending order. Save and lint each file as soon as it is complete. You may be stopped at any time by the usage limit; saved files are kept.

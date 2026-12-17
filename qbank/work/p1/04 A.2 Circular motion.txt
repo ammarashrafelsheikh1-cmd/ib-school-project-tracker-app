@@ -1,0 +1,221 @@
+title: A.2 Circular motion
+subject: IB Physics HL · Original question bank
+note: Uniform circular motion: angular velocity, period and frequency, centripetal acceleration and the forces that provide it, in horizontal and vertical circles. Take g = 9.81 m s⁻² and c = 3.00 × 10⁸ m s⁻¹.
+intro: Angular velocity $\omega = \dfrac{\Delta\theta}{\Delta t} = \dfrac{2\pi}{T} = 2\pi f$ (in rad s⁻¹); linear speed $v = \omega r$.
+intro: An object moving in a circle at constant speed accelerates towards the centre: $a = \dfrac{v^2}{r} = \omega^2 r = \dfrac{4\pi^2 r}{T^2}$.
+intro: The centripetal force $F = \dfrac{mv^2}{r}$ is not an extra force: it is the resultant of real forces (tension, friction, normal force, gravity, ...) and is directed towards the centre.
+intro: The centripetal force is perpendicular to the velocity, so it does no work and the speed does not change.
+intro: In a vertical circle the speed and the required forces vary; at the top of a loop the minimum speed is $\sqrt{gr}$, when gravity alone provides the centripetal force.
+
+@mc
+A car travels round a bend of radius 45.0 m at a constant speed of 18.0 m s⁻¹. What is the magnitude of its acceleration?
+A. 0.400 m s⁻²
+B. 2.50 m s⁻²
+C. 7.20 m s⁻²
+D. 14.4 m s⁻²
+= C | $a = v^2/r = 18.0^2/45.0 = 7.20$ m s⁻², directed towards the centre of the bend. Although the speed is constant the direction of the velocity changes, so the acceleration is not zero. 0.400 is $v/r$ (an angular velocity, in rad s⁻¹), 2.50 is $r/v$, and 14.4 m s⁻² has an extra factor of 2.
+
+@mc
+A wheel of radius 0.350 m rotates at 420 revolutions per minute. What is the speed of a point on the rim?
+A. 2.45 m s⁻¹
+B. 15.4 m s⁻¹
+C. 44.0 m s⁻¹
+D. 147 m s⁻¹
+= B | $\omega = 420 \times 2\pi/60 = 44.0$ rad s⁻¹, so $v = \omega r = 44.0 \times 0.350 = 15.4$ m s⁻¹. 44.0 is the angular velocity itself, 2.45 m s⁻¹ multiplies the frequency in revolutions per second by r (missing $2\pi$), and 147 multiplies revolutions per minute by r.
+
+@mc
+A particle moves in a horizontal circle at constant speed. Which statement is correct?
+A. Its acceleration is perpendicular to its velocity.
+B. Its velocity is constant because its speed is constant.
+C. Its acceleration is directed away from the centre.
+D. The resultant force on it does work to keep it moving.
+= A | The acceleration is centripetal, directed towards the centre, and therefore perpendicular to the velocity, which is tangential. The velocity is not constant because its direction changes continuously. Because the resultant force is perpendicular to the motion it does no work, which is why the speed stays constant. An outward acceleration is the "centrifugal" misconception.
+
+@mc
+A race track is banked at 15.0° to the horizontal on a bend of radius 120 m. At what speed can a car take the bend with no sideways friction force?
+A. 17.5 m s⁻¹
+B. 17.8 m s⁻¹
+C. 33.7 m s⁻¹
+D. 34.3 m s⁻¹
+= B | With no friction the horizontal component of the normal force provides the centripetal force: $N\sin\theta = mv^2/r$ and $N\cos\theta = mg$, so $v = \sqrt{rg\tan\theta} = \sqrt{120 \times 9.81 \times \tan 15.0^\circ} = 17.8$ m s⁻¹. 17.5 m s⁻¹ uses $\sin\theta$ in place of $\tan\theta$, 33.7 m s⁻¹ uses $\cos\theta$, and 34.3 m s⁻¹ ignores the angle entirely ($\sqrt{rg}$).
+
+@mc
+A bucket of water is swung in a vertical circle of radius 0.900 m. What is the minimum speed at the top of the circle for the water to stay in the bucket?
+A. 2.97 m s⁻¹
+B. 4.20 m s⁻¹
+C. 6.64 m s⁻¹
+D. 8.83 m s⁻¹
+= A | At the minimum speed the weight of the water alone provides the centripetal force: $mg = mv^2/r$, so $v = \sqrt{gr} = \sqrt{9.81 \times 0.900} = 2.97$ m s⁻¹. 4.20 m s⁻¹ is $\sqrt{2gr}$ (an energy result for a fall of r), 6.64 m s⁻¹ is $\sqrt{5gr}$, the minimum speed needed at the bottom, and 8.83 is $gr$ without the square root.
+
+@mc
+A rider of mass 60.0 kg sits on a Ferris wheel of radius 15.0 m that turns once every 30.0 s. What is the force exerted on the rider by the seat at the highest point?
+A. 39.5 N
+B. 549 N
+C. 589 N
+D. 628 N
+= B | $\omega = 2\pi/30.0 = 0.209$ rad s⁻¹ and the centripetal acceleration is $\omega^2 r = 0.658$ m s⁻². At the top the resultant force must point downwards: $mg - N = m\omega^2 r$, so $N = 60.0(9.81 - 0.658) = 549$ N. 628 N is the seat force at the lowest point, 589 N ignores the circular motion, and 39.5 N is the centripetal force alone.
+
+@mc
+A small ball of mass 0.200 kg hangs on a string and moves in a horizontal circle as a conical pendulum, with the string at 30.0° to the vertical. What is the tension in the string?
+A. 1.70 N
+B. 1.96 N
+C. 2.27 N
+D. 3.92 N
+= C | The ball has no vertical acceleration, so $T\cos 30.0^\circ = mg$ and $T = 0.200 \times 9.81/\cos 30.0^\circ = 2.27$ N; the horizontal component $T\sin\theta$ is the centripetal force. 1.96 N assumes the tension equals the weight, 1.70 N multiplies the weight by $\cos\theta$, and 3.92 N divides by $\sin\theta$.
+
+@mc
+A car drives round a flat, unbanked roundabout of radius 50.0 m. The coefficient of static friction between the tyres and the road is 0.650. What is the maximum speed at which the car can travel round without skidding?
+A. 17.9 m s⁻¹
+B. 22.1 m s⁻¹
+C. 27.5 m s⁻¹
+D. 319 m s⁻¹
+= A | Friction provides the centripetal force: $\mu_s mg = mv^2/r$, so $v = \sqrt{\mu_s g r} = \sqrt{0.650 \times 9.81 \times 50.0} = 17.9$ m s⁻¹. 22.1 m s⁻¹ omits $\mu_s$, 27.5 m s⁻¹ divides by $\mu_s$ instead of multiplying, and 319 is $\mu_s g r$ without the square root.
+
+@mc
+A rubber bung is whirled on a string in a horizontal circle. The radius of the circle is doubled and the period of rotation is halved. By what factor does the tension in the string change?
+A. 1
+B. 2
+C. 4
+D. 8
+= D | $F = \dfrac{4\pi^2 m r}{T^2}$: doubling r doubles the force and halving T multiplies it by 4, giving a factor of 8. A factor of 4 accounts only for the period, 2 only for the radius, and 1 wrongly assumes the two changes cancel (they would if the speed were kept constant, but here the speed increases fourfold).
+
+@mc
+A stone is whirled in a horizontal circle on a string. The string breaks when the stone is due north of the centre and moving east. Which describes the horizontal motion of the stone immediately afterwards, seen from above?
+A. It moves due north, directly away from the centre.
+B. It continues along the circle until its speed decreases.
+C. It moves north-east, between the tangent and the radius.
+D. It moves due east, along the tangent to the circle.
+= D | Once the string breaks there is no horizontal force, so by Newton's first law the stone continues with the velocity it had at that instant: due east, along the tangent. Moving radially outwards would require an outward ("centrifugal") force, which does not exist in the ground frame; following the circle would require the inward force that has now gone.
+
+@mc
+A laboratory centrifuge must produce a centripetal acceleration of 2000g at a radius of 0.100 m. At what rate must it rotate?
+A. 70.5 revolutions per minute
+B. 443 revolutions per minute
+C. 4230 revolutions per minute
+D. 26600 revolutions per minute
+= C | $\omega = \sqrt{a/r} = \sqrt{2000 \times 9.81/0.100} = 443$ rad s⁻¹, which is $443/2\pi = 70.5$ revolutions per second, or 4230 revolutions per minute. 443 is the angular velocity in rad s⁻¹ with the wrong unit, 70.5 is the rate per second, and 26600 multiplies the angular velocity by 60 without dividing by $2\pi$.
+
+@mc
+A passenger sits in a car that turns sharply to the left at constant speed. She feels pressed against the right-hand door. Which statement correctly explains this?
+A. An outward force acts on her, pushing her against the door.
+B. The seat's friction pushes her away from the centre of the turn.
+C. Her weight provides the force towards the centre of the turn.
+D. The door pushes her towards the centre of the turn.
+= D | In the ground frame her body tends to continue in a straight line while the car turns left, so the car's right-hand side moves into her; the door then exerts an inward (leftward) normal force that provides her centripetal force. There is no outward force on her in this frame. Her weight is vertical and cannot provide a horizontal centripetal force, and seat friction, if it helps, also acts towards the centre.
+
+@sa 2
+Define angular velocity and show that the speed of a body moving in a circle of radius r is $v = \omega r$.
+= Award [1] for: angular velocity is the rate of change of angular displacement, $\omega = \Delta\theta/\Delta t$ (in rad s⁻¹).
+Award [1] for: in one period the body travels $2\pi r$ in time $T$, so $v = 2\pi r/T$; since $\omega = 2\pi/T$, $v = \omega r$. Accept arc length $s = r\theta$ differentiated/divided by time.
+
+@sa 3
+A train moves at constant speed around a curve. Explain why the train is accelerating and why the force producing this acceleration does no work on the train.
+= Award [1] for: the direction of the velocity changes continuously, so the velocity changes and the train accelerates (towards the centre of the curve).
+Award [1] for: the centripetal force is directed towards the centre, perpendicular to the velocity / direction of motion.
+Award [1] for: work = force × displacement in the direction of the force; there is no displacement along the force, so no work is done and the kinetic energy (speed) is unchanged.
+
+@sa 3
+A car drives over the top of a hump-backed bridge whose curved surface has a radius of 25.0 m. Determine the greatest speed at which the car can pass over the top without losing contact with the road. Explain your reasoning.
+= Award [1] for: at the top $mg - N = mv^2/r$; as the speed increases the normal force N decreases.
+Award [1] for: contact is lost when N = 0, so $mg = mv^2/r$ and $v = \sqrt{gr}$.
+Award [1] for $v = \sqrt{9.81 \times 25.0} = 15.7$ m s⁻¹.
+
+@sa 3
+A stone of mass 0.250 kg is whirled in a vertical circle of radius 0.600 m on a string. At the lowest point its speed is 5.00 m s⁻¹. Calculate the tension in the string at the lowest point, and state why the tension is greater here than anywhere else on the circle.
+= Award [1] for: $T - mg = mv^2/r$.
+Award [1] for $T = 0.250 \times 9.81 + 0.250 \times 5.00^2/0.600 = 2.45 + 10.4 = 12.9$ N.
+Award [1] for: at the lowest point the speed is greatest and the tension must both balance the weight and provide the centripetal force (the weight acts directly away from the centre).
+
+@sa 2
+Calculate the centripetal acceleration of a point on the Earth's equator due to the Earth's rotation. The radius of the Earth is 6.37 × 10⁶ m; take the period of rotation as 24.0 hours.
+= Award [1] for $\omega = 2\pi/(24.0 \times 3600) = 7.27\times10^{-5}$ rad s⁻¹.
+Award [1] for $a = \omega^2 r = 0.0337$ m s⁻² (about 0.3% of g).
+
+@sa 3
+A coin is placed on a turntable at 12.0 cm from the axis. The turntable rotates at 45.0 revolutions per minute and the coin does not slide. Determine the minimum coefficient of static friction between the coin and the turntable.
+= Award [1] for $\omega = 45.0 \times 2\pi/60 = 4.71$ rad s⁻¹.
+Award [1] for: static friction provides the centripetal force, $\mu_s mg \geq m\omega^2 r$.
+Award [1] for $\mu_s = \omega^2 r/g = 4.71^2 \times 0.120/9.81 = 0.272$.
+
+@sa 3
+A car of mass 1300 kg drives round a flat bend at the maximum speed possible without skidding. Explain what would happen to this maximum speed if (a) the car were carrying extra passengers, and (b) the radius of the bend were halved.
+= Award [1] for: the maximum friction $\mu_s mg$ and the required centripetal force $mv^2/r$ are both proportional to the mass, so $v_{max} = \sqrt{\mu_s g r}$ is independent of mass.
+Award [1] for: (a) the maximum speed is unchanged (assuming the same $\mu_s$).
+Award [1] for: (b) $v_{max} \propto \sqrt{r}$, so it is reduced by a factor of $\sqrt{2}$ (to 0.71 of its value).
+
+@st 9 Whirling a rubber bung
+A student threads a string through a short vertical glass tube. A rubber bung is tied to the top end and a hanging mass of 0.100 kg to the bottom end. She whirls the bung in a horizontal circle so that the hanging mass stays at rest, and the tension in the string equals the weight of the hanging mass. She measures the time for 20 revolutions for different radii r.
+| r / m | 0.40 | 0.60 | 0.80 | 1.00 |
+|---|---|---|---|---|
+| time for 20 revolutions / s | 9.8 | 12.1 | 13.8 | 15.6 |
+(a) Show that the period T is given by $T^2 = \dfrac{4\pi^2 m}{Mg}\,r$, where m is the mass of the bung and M is the hanging mass. [2]
+(b) Calculate $T^2$ for r = 0.40 m and r = 1.00 m and hence determine the gradient of a graph of $T^2$ against r. [3]
+(c) Determine the mass of the bung. [2]
+(d) Explain why the time for 20 revolutions is measured rather than for one. [1]
+(e) In practice the string is not exactly horizontal. State the effect of this on the radius that should be used. [1]
+= (a) The tension provides the centripetal force: $Mg = m\dfrac{4\pi^2 r}{T^2}$ [1]; rearranging gives the result [1].
+(b) $T = 0.490$ s, $T^2 = 0.240$ s² and $T = 0.780$ s, $T^2 = 0.608$ s² [1]; gradient $= (0.608 - 0.240)/0.60$ [1] $= 0.61$ s² m⁻¹ [1]. Accept 0.59–0.63 s² m⁻¹.
+(c) $m = \dfrac{\text{gradient} \times Mg}{4\pi^2} = \dfrac{0.61 \times 0.100 \times 9.81}{39.5}$ [1] $= 0.015$ kg (15 g) [1]. ECF from (b).
+(d) The percentage uncertainty from the reaction time is reduced (by a factor of 20) [1].
+(e) The bung moves in a circle whose radius is smaller than the length of string from the tube, $r = L\sin\theta$ with $\theta$ the angle to the vertical, so the measured length overestimates r [1].
+
+@st 9 Loop-the-loop
+A roller-coaster car is released from rest at a height h above the bottom of a vertical circular loop of radius 8.00 m. Friction and air resistance are negligible.
+(a) Calculate the minimum speed the car must have at the top of the loop to stay on the track. [2]
+(b) Show that the minimum value of h is 20.0 m. [3]
+(c) The car is released from h = 20.0 m. Calculate the force exerted by the seat on a rider of mass 55.0 kg at the bottom of the loop, and express it as a multiple of the rider's weight. [3]
+(d) Suggest why, in practice, the car must be released from higher than 20.0 m. [1]
+= (a) At the top, minimum when gravity alone provides the centripetal force: $mg = mv^2/r$ [1]; $v = \sqrt{9.81 \times 8.00} = 8.86$ m s⁻¹ [1].
+(b) Energy conservation from release to the top (height 2r = 16.0 m): $mg(h - 16.0) = \tfrac{1}{2}mv^2$ [1]; $\tfrac{1}{2}v^2 = \tfrac{1}{2}gr$, so $h - 2r = r/2$ [1]; $h = 2.5r = 20.0$ m [1].
+(c) Speed at the bottom: $v^2 = 2gh = 392$ m² s⁻² [1]; $N - mg = mv^2/r$, so $N = 55.0(9.81 + 49.1) = 3.24\times10^3$ N [1]; this is 6.0 times the weight [1].
+(d) Friction and air resistance transfer some energy to internal energy, so extra initial potential energy is needed to still reach the top at 8.86 m s⁻¹ [1].
+
+@st 9 Cars on a roundabout
+A car of mass 1300 kg travels at a constant 12.0 m s⁻¹ round a flat circular roundabout of radius 35.0 m.
+(a) Calculate the friction force needed between the tyres and the road. [2]
+(b) Hence calculate the minimum coefficient of static friction needed. [1]
+(c) In wet weather the coefficient of static friction falls to 0.300. Calculate the maximum safe speed. [2]
+(d) An engineer proposes banking the road at 10.0° to the horizontal. Calculate the speed at which a car could go round without any sideways friction. [2]
+(e) On the banked road a car travels faster than the speed in (d). State and explain the direction of the sideways friction force on its tyres. [2]
+= (a) $F = mv^2/r = 1300 \times 12.0^2/35.0$ [1] $= 5.35\times10^3$ N [1].
+(b) $\mu_s = 5350/(1300 \times 9.81) = 0.419$ [1].
+(c) $v = \sqrt{\mu_s g r} = \sqrt{0.300 \times 9.81 \times 35.0}$ [1] $= 10.1$ m s⁻¹ [1].
+(d) $v = \sqrt{rg\tan\theta} = \sqrt{35.0 \times 9.81 \times \tan 10.0^\circ}$ [1] $= 7.78$ m s⁻¹ [1].
+(e) Down the slope (towards the centre) [1]: the horizontal component of the normal force is too small to provide the larger centripetal force, so the car tends to slide outwards/up the slope and friction opposes this [1].
+
+@st 9 The hammer throw
+An athlete spins a hammer of mass 7.26 kg in a circle of radius 1.90 m before releasing it at a speed of 27.0 m s⁻¹. Treat the circle as horizontal and ignore the mass of the wire.
+(a) Calculate the angular velocity of the hammer just before release. [1]
+(b) Calculate the tension in the wire just before release. [2]
+(c) Explain why the athlete leans backwards, away from the hammer, while spinning. [2]
+(d) State the direction in which the hammer moves just after release. [1]
+(e) The hammer is released at 1.60 m above the ground with its velocity at 40.0° above the horizontal. Determine the horizontal distance it travels before landing. Ignore air resistance. [3]
+= (a) $\omega = v/r = 27.0/1.90 = 14.2$ rad s⁻¹ [1].
+(b) $T = mv^2/r = 7.26 \times 27.0^2/1.90$ [1] $= 2.79\times10^3$ N [1].
+(c) The wire pulls the athlete towards the hammer with a force of about 2.8 kN (Newton's third law) [1]; leaning back makes the turning effect of his weight/the ground's forces balance this pull so he does not topple towards the hammer [1].
+(d) Along the tangent to the circle at the point of release (in the direction of its velocity) [1].
+(e) $u_x = 27.0\cos 40.0^\circ = 20.7$ m s⁻¹ and $u_y = 27.0\sin 40.0^\circ = 17.4$ m s⁻¹ [1]; $-1.60 = 17.4t - 4.905t^2$ gives $t = 3.63$ s [1]; range $= 20.7 \times 3.63 = 75.0$ m [1].
+
+@st 8 Artificial gravity
+A design for a space station is a ring of radius 220 m that rotates about its central axis. Astronauts stand on the inside of the outer wall, which acts as the floor.
+(a) Explain how the rotation can make an astronaut feel the same as when standing on the Earth. [2]
+(b) Calculate the period of rotation needed for the centripetal acceleration at the floor to equal 9.81 m s⁻². [2]
+(c) An astronaut is 1.80 m tall. Calculate the centripetal acceleration at the level of her head and the percentage difference from that at her feet. [2]
+(d) The astronaut lets go of a ball held at head height. Describe the motion of the ball as seen by an observer outside the station who is not rotating, and explain why the ball still lands on the floor. [2]
+= (a) The floor must push inwards on her to provide the centripetal force $mv^2/r$ [1]; when this normal force equals mg she experiences the same contact force/apparent weight as on Earth [1].
+(b) $g = \dfrac{4\pi^2 r}{T^2}$, so $T = 2\pi\sqrt{220/9.81}$ [1] $= 29.8$ s [1].
+(c) $a = \omega^2 r \propto r$: $9.81 \times 218.2/220 = 9.73$ m s⁻² [1]; difference = 0.82% [1].
+(d) With no force acting, the ball moves in a straight line at the tangential speed it had when released [1]; the floor rotates beneath it and the straight path meets the floor (slightly behind the point directly below the release point, since the ball's speed is less than the floor's) [1].
+
+@st 9 A chair-swing ride
+In a fairground ride each chair hangs from a chain of length 5.00 m attached to a rotating frame at 4.00 m from the vertical axis. When the ride rotates steadily, the chains make an angle of 35.0° with the vertical. A chair and its rider have a combined mass of 70.0 kg.
+(a) Identify the forces on the chair and rider and state which provides the centripetal force. [2]
+(b) Calculate the radius of the circle in which the chair moves. [1]
+(c) Show that the angular velocity of the ride is about 1.0 rad s⁻¹. [3]
+(d) Calculate the tension in the chain. [2]
+(e) A heavier rider sits in a neighbouring chair with an identical chain. State whether this chain hangs at a different angle, with a reason. [1]
+= (a) Weight vertically downwards and tension along the chain [1]; the horizontal component of the tension provides the centripetal force [1].
+(b) $r = 4.00 + 5.00\sin 35.0^\circ = 6.87$ m [1].
+(c) $T\cos\theta = mg$ and $T\sin\theta = m\omega^2 r$ [1], so $\tan\theta = \omega^2 r/g$ [1]; $\omega = \sqrt{9.81\tan 35.0^\circ/6.87} = 1.00$ rad s⁻¹ [1].
+(d) $T = mg/\cos 35.0^\circ = 70.0 \times 9.81/0.819$ [1] $= 838$ N [1].
+(e) No: the mass cancels from $\tan\theta = \omega^2 r/g$, so the angle is the same [1].

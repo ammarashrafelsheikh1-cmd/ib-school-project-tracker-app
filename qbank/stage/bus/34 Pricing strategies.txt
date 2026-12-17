@@ -1,0 +1,235 @@
+title: Pricing strategies
+subject: IB Business Management SL · Original question bank
+note: Syllabus 4.5 (price): cost-plus (mark-up) pricing, penetration pricing, price skimming, psychological pricing, loss leaders, price discrimination, dynamic pricing and competitive pricing. All organizations, places and data are invented; currency amounts are in dollars (\$).
+intro: Cost-plus pricing: price = unit cost × (1 + mark-up %). A 25% mark-up on a unit cost of \$40 gives a price of \$50.
+intro: Penetration pricing sets a low initial price to gain market share quickly; price skimming sets a high initial price for an innovative product, lowering it later.
+intro: Psychological pricing uses prices such as \$9.99 that seem lower than they are; a loss leader is sold below cost to attract customers who buy other, profitable items.
+intro: Price discrimination charges different prices to different groups of customers (by age, time or location) for the same product; the groups must be kept separate.
+intro: Dynamic pricing changes prices frequently, often automatically, in response to demand and supply in real time; competitive pricing sets prices with reference to rivals' prices.
+
+@mc
+Bellamy Homeware sets prices by adding a 25% mark-up to unit cost. A lamp is priced at \$45.00. What is the unit cost of the lamp?
+A. \$20.00
+B. \$33.75
+C. \$36.00
+D. \$56.25
+= C | Price = unit cost × 1.25, so unit cost = \$45 ÷ 1.25 = \$36.00. \$33.75 takes 25% off the price, treating the mark-up as a percentage of price; \$20.00 subtracts 25 dollars; \$56.25 adds a further 25% instead of removing the mark-up.
+
+@mc
+A new music-streaming service enters a crowded market charging \$2 a month for its first year, well below rivals' \$10. Which pricing strategy is this?
+A. Price skimming
+B. Penetration pricing
+C. Loss leader pricing
+D. Psychological pricing
+= B | A low launch price designed to attract customers away from established rivals and build market share quickly is penetration pricing. Skimming would start high; a loss leader is one item sold below cost to boost sales of other items in a store; psychological pricing uses prices such as \$9.99.
+
+@mc
+For which product is price skimming most likely to be suitable?
+A. A new brand of bottled water entering a highly competitive market
+B. A store-brand cereal aimed at price-conscious families
+C. A patented medical device with no close substitutes yet
+D. A basic phone charger sold in convenience stores
+= C | Skimming works best for innovative products with few or no substitutes, where early adopters will pay a high price; a patent protects the advantage for a time. Bottled water, a store-brand cereal and a basic charger face many close substitutes and price-sensitive buyers, so a high price would drive customers to rivals.
+
+@mc
+A supermarket sells milk below cost and places it at the back of the store, so that customers walk past other products. Which pricing strategy is being used?
+A. Competitive pricing
+B. Dynamic pricing
+C. Price discrimination
+D. Loss leader pricing
+= D | Selling one item below cost to attract shoppers who then buy other, profitable products is loss leader pricing. It is not about matching rivals' prices, changing prices with real-time demand, or charging different groups different prices.
+
+@mc
+A ride-hailing app automatically raises fares when many people request rides during a sudden rainstorm. Which pricing strategy does this show?
+A. Dynamic pricing
+B. Price skimming
+C. Cost-plus pricing
+D. Penetration pricing
+= A | Prices that change automatically and in real time with demand are dynamic pricing. Skimming and penetration are launch strategies, and cost-plus pricing is based on costs, which do not rise because it rains.
+
+@mc
+A streaming service charges new subscribers \$8 a month for six months and then its normal price of \$14 a month. By what percentage is the introductory price below the normal price?
+A. 42.9%
+B. 57.1%
+C. 75.0%
+D. 175%
+= A | (14 − 8) ÷ 14 × 100 = 42.9%. 57.1% is the introductory price as a percentage of the normal price; 75.0% is the percentage increase from \$8 to \$14 (dividing by 8); 175% is \$14 as a percentage of \$8.
+
+@mc
+A cinema charges \$14 for an evening ticket, \$9 for a student ticket and \$8 on weekday mornings. Which condition is essential for this pricing to work?
+A. The cinema must have the lowest prices in the local area
+B. Customers paying lower prices must be kept from reselling to others
+C. All customers must be equally sensitive to changes in price
+D. The cinema's costs per seat must differ between the groups
+= B | Price discrimination needs separate markets: if students could resell cheap tickets to others, everyone would pay the lowest price. It works because groups differ in price sensitivity, so they need not be equally sensitive; costs need not differ, and the cinema does not need the lowest prices.
+
+@mc
+Which statement is the main limitation of cost-plus pricing?
+A. It is difficult to calculate when costs are known
+B. It always produces a price below that of competitors
+C. It ignores what customers are willing to pay and rivals' prices
+D. It can never guarantee that each unit sold covers its cost
+= C | Cost-plus starts from costs and ignores demand and competition, so the price may be too high to sell or lower than customers would pay. It is easy to calculate when costs are known, it does not always give a lower price than rivals, and if sales targets are met each unit does cover its unit cost.
+
+@mc
+Which example is psychological pricing?
+A. Pricing a jacket at \$79.99 rather than \$80.00
+B. Pricing a jacket at the same level as the market leader
+C. Pricing a jacket higher at launch and lowering it later
+D. Pricing a jacket lower for students who show an ID card
+= A | \$79.99 is perceived as "seventy-something" and feels cheaper than \$80, which is psychological pricing. Matching the leader is competitive pricing, starting high and lowering later is skimming, and student discounts are price discrimination.
+
+@mc
+Four petrol stations on the same road change their prices within hours of each other, keeping them within one cent per litre. Which pricing strategy best describes their behaviour?
+A. Price skimming
+B. Loss leader pricing
+C. Penetration pricing
+D. Competitive pricing
+= D | Setting prices with reference to rivals' prices, especially for a similar product such as petrol, is competitive pricing. There is no launch of a new product (skimming or penetration), and petrol is not being sold below cost to attract buyers of other goods.
+
+@sa 2
+Define the term *penetration pricing*.
+= Award [1] for a partial definition and [2] for a full definition, for example: setting a low price when a product is launched [1] in order to attract customers quickly and gain market share, with the price usually raised later [1].
+
+@sa 2
+Define the term *price discrimination*.
+= Award [1] for a partial definition and [2] for a full definition, for example: charging different prices to different groups of customers [1] for the same product, where the price difference is not based on differences in cost (for example by age, time of use or location) [1].
+
+@sa 2
+A furniture maker's unit costs for a chair are: materials \$14, labour \$9 and overheads \$5. It uses a mark-up of 35%. Calculate the price of the chair.
+= Unit cost = 14 + 9 + 5 = \$28 [1]; price = 28 × 1.35 = \$37.80 [1].
+
+@sa 2
+Outline why price discrimination only works if the different groups of customers can be kept separate.
+= If customers who pay the lower price could resell to those who pay the higher price, or if high-price customers could easily claim the low price [1], everyone would pay the lowest price and the extra revenue would be lost [1].
+
+@sa 2
+Outline one reason why psychological pricing such as \$99.99 may be unsuitable for a luxury brand.
+= Prices ending in .99 are associated with bargains and value for money [1], which can damage the exclusive, high-status image a luxury brand wants; round prices (for example \$100) better signal quality [1].
+
+@sa 4
+Calla Coffee sells a cup of coffee for \$1.50, although each cup costs \$2.10 to make. It sells 400 cups a day, and 55% of coffee buyers also buy a pastry, which earns a profit of \$1.20 each. Calculate the daily profit or loss from coffee and pastries together, and comment on whether this loss leader strategy is working.
+= Loss on coffee = 400 × (\$2.10 − \$1.50) = \$240 [1]; pastry profit = 400 × 55% × \$1.20 = \$264 [1]; net result = \$264 − \$240 = \$24 profit a day [1].
+Comment [1]: the strategy just covers its cost, so it works only if it also builds loyalty or attracts new customers; a small fall in pastry sales would turn it into a loss.
+
+@sa 4
+Explain two conditions under which price skimming is likely to be successful.
+= Award [1] for each condition and [1] for its explanation, up to [4]. For example:
+- The product is innovative or has a strong USP, so there are few substitutes.
+- Early adopters are willing to pay a premium to be first, for example for new technology.
+- Barriers to entry such as patents stop rivals copying quickly.
+- A strong brand reputation makes the high price credible.
+
+@sa 4
+Explain two risks to a business of using penetration pricing.
+= Award [1] for each risk and [1] for its explanation, up to [4]. For example:
+- Low prices may not cover costs, causing losses and cash-flow problems, especially for a small firm.
+- Customers may leave when the price rises later, as they were attracted only by price.
+- Rivals may cut prices too, starting a price war that hurts all firms.
+- A low price may create a low-quality image that is hard to change.
+
+@sa 4
+Explain how an airline could use dynamic pricing, and one ethical concern about it.
+= Use, up to [2]: software changes fares continuously according to demand, seats remaining and time to departure [1], so fares rise for popular flights and fall to fill empty seats, increasing revenue per flight [1].
+Ethical concern, up to [2]: for example, customers who must travel urgently (such as for a family emergency) may be charged very high prices [1]; algorithms may use personal data (browsing history, location) in ways customers do not know about, which is unfair or lacks transparency [1].
+
+@sa 4
+Explain two reasons why a business might set its prices using competitive pricing.
+= Award [1] for each reason and [1] for its explanation, up to [4]. For example:
+- In markets with similar products (such as petrol), customers compare prices easily, so a higher price would lose sales.
+- It avoids price wars, because firms do not undercut each other aggressively.
+- It is simple when the business lacks detailed cost or demand information.
+- It allows the business to compete on non-price factors such as service.
+
+@st 18 Kova Audio: launching smart earbuds
+Kova Audio, a technology firm in Seltham, has developed wireless earbuds that automatically translate speech between 12 languages. No rival currently offers this feature, but Kova expects larger firms to develop similar products within about 18 months. Kova's patent covers only part of the technology.
+| | Price skimming | Penetration pricing |
+|---|---|---|
+| Launch price | \$149 | \$79 |
+| Expected units sold in year 1 | 20 000 | 60 000 |
+| Unit cost | \$48 | \$48 |
+| Fixed launch costs | \$900 000 | \$900 000 |
+Kova's marketing director wants to skim, targeting frequent business travellers and technology enthusiasts. The sales director prefers penetration pricing to "build the brand before the big firms arrive". Kova has limited cash, and its bank has asked for a profitable first year.
+(a) Define the term *price skimming*. [2]
+(b) Calculate Kova's year 1 profit under penetration pricing. [2]
+(c) Explain two reasons why price skimming may suit Kova's earbuds. [4]
+(d) Recommend whether Kova Audio should use price skimming or penetration pricing for its launch. [10]
+= (a) Setting a high price when a new, innovative product is launched [1], to earn high profit margins from customers who are willing to pay a premium, before lowering the price later as competition increases [1].
+(b) (\$79 − \$48) × 60 000 − \$900 000 [1] = \$960 000 [1].
+(c) Award [1] for each reason and [1] for its application, up to [4]: the translation feature is unique, so there are no close substitutes; business travellers and enthusiasts are willing to pay a premium; high margins help recover development and launch costs quickly while cash is limited; a high price supports a premium brand image.
+(d) Skimming: year 1 profit = (149 − 48) × 20 000 − 900 000 = \$1 120 000, higher than \$960 000; matches the bank's requirement and limited cash; fewer units reduce production risk. But only 20 000 users; when larger firms arrive in about 18 months, Kova may lack a loyal customer base; the patent covers only part of the technology.
+Penetration: 60 000 users build awareness and loyalty before competition arrives; large user base gives word-of-mouth promotion; but lower profit, needs more cash for stock, and raising the price later may be difficult; forecasts of 60 000 units may be optimistic.
+Judgement: a strong answer may recommend skimming because profit is higher and cash is limited, with planned price cuts before rivals enter, or penetration if market share is judged critical. Accept any justified recommendation.
+Level guide: [1–2] generic; [3–4] some application, one strategy; [5–6] both strategies with data; [7–8] balanced with a recommendation; [9–10] recommendation fully justified, weighing profit, cash, competition timing and brand.
+
+@st 18 Arden Theatre: filling the seats
+Arden Theatre is a 600-seat non-profit theatre in Wexmoor. It currently charges \$32 for a full-price ticket, \$20 for students and \$24 for people aged over 65. On a typical evening it sells 300 full-price, 90 student and 60 senior tickets. Weekday matinées are often less than half full.
+The new manager wants to introduce dynamic pricing through the theatre's website: prices would rise automatically for popular shows and fall to as little as \$12 when demand is low, with no fixed discounts for students or seniors. She says this would "match prices to what people are willing to pay".
+Some long-standing customers, many of them retired, have complained on social media that they "would be priced out of the theatre they have supported for decades". The theatre receives a grant from the city council on condition that it is "accessible to all members of the community".
+(a) Identify the pricing strategy that Arden Theatre currently uses. [2]
+(b) Calculate Arden's ticket revenue on a typical evening and the percentage of seats sold. [2]
+(c) Explain two benefits to Arden Theatre of dynamic pricing. [4]
+(d) Discuss whether Arden Theatre should replace its current pricing with dynamic pricing. [10]
+= (a) Price discrimination [1]: different prices are charged to different groups (students, seniors) for the same seat [1].
+(b) Revenue = 300 × \$32 + 90 × \$20 + 60 × \$24 = \$12 840 [1]; seats sold = 450 ÷ 600 = 75% [1].
+(c) Award [1] for each benefit and [1] for its application, up to [4]: higher prices for popular shows capture more revenue from those willing to pay; low prices (down to \$12) could fill empty matinée seats, which cost little to fill; more revenue supports the theatre's non-profit aims; real-time data improve understanding of demand.
+(d) For: increases revenue from popular shows; fills unused capacity (only 75% sold, matinées under half full); can still offer low prices at quiet times.
+Against: removing student and senior discounts may conflict with the council's "accessible to all" condition, risking the grant; damages relationships with loyal older customers, who may also be less comfortable booking online; unpredictable prices may feel unfair; negative publicity on social media; as a non-profit, its purpose is not only maximising revenue.
+Judgement: a strong answer may recommend a hybrid: dynamic pricing for full-price tickets while keeping guaranteed student and senior concessions, protecting the grant and community trust. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] both sides with data; [7–8] balanced with a judgement; [9–10] judgement fully justified, weighing revenue, ethics, stakeholders and the grant.
+
+@st 18 Marlo Bakery: costs or competitors?
+Marlo Bakery makes sourdough loaves in the town of Fenwick. It sets prices using cost-plus pricing with a 50% mark-up on unit cost. Its unit cost per loaf is \$2.40. A new supermarket in Fenwick sells its own sourdough at \$3.20, and Marlo's weekly sales have fallen from 2 400 to 1 900 loaves since it opened.
+Marlo's owner, Ines Holt, believes that her loaves are better: they are made by hand with local flour and take 24 hours to prove. However, a short survey of 50 customers found that 60% could not tell the difference between Marlo's bread and the supermarket's in a blind test, although 80% said they valued "supporting a local baker".
+Ines is considering two options: cutting her price to \$3.20 to match the supermarket, or keeping her price and spending more on promoting the bakery's story and craft.
+(a) Define the term *cost-plus pricing*. [2]
+(b) Calculate Marlo's current price per loaf and how much higher it is than the supermarket's price, as a percentage. [2]
+(c) Explain two limitations of cost-plus pricing for Marlo Bakery. [4]
+(d) Discuss whether Marlo Bakery should cut its price to match the supermarket. [10]
+= (a) A pricing method in which a percentage mark-up is added to the unit cost of a product [1] to set its selling price, ensuring each unit sold covers its cost and earns a profit [1].
+(b) Price = \$2.40 × 1.5 = \$3.60 [1]; (3.60 − 3.20) ÷ 3.20 × 100 = 12.5% higher [1].
+(c) Award [1] for each limitation and [1] for its application, up to [4]: it ignores the supermarket's lower price, which has caused sales to fall from 2 400 to 1 900 loaves; it ignores customers' willingness to pay (some may pay more for a local, handmade loaf); if sales fall, fixed costs are spread over fewer loaves, raising unit cost and the cost-plus price further.
+(d) For cutting to \$3.20: removes the price gap; 60% could not tell the difference in a blind test, so price matters; may recover lost sales.
+Against: margin falls from \$1.20 to \$0.80 per loaf (a mark-up of 33%); the supermarket may cut its price again; Marlo cannot match supermarket costs long term; Marlo's USP (handmade, local) and the 80% who value supporting a local baker suggest promoting its story could justify a premium; the survey sample (50) is small.
+Judgement: a strong answer may conclude that Marlo should keep a premium but narrow the gap or add value (loyalty card, fresh-from-oven times), using promotion to emphasise its differentiation. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] both sides with data; [7–8] balanced with a judgement; [9–10] judgement fully justified, weighing margins, differentiation and competitor response.
+
+@st 18 Greystone Supermarkets: the 80-cent loaf
+Greystone Supermarkets, a chain of 45 stores in the region of Harrowmere, has started selling a standard white loaf at \$0.80, although it costs Greystone \$1.20 to buy from its supplier. It sells about 30 000 of these loaves a week. The loaf is placed at the back of each store, and data from Greystone's loyalty cards show that customers who buy it spend an average of \$38 per visit.
+Independent bakers in Harrowmere say they cannot compete with a price below cost, and four have closed in the past year. A local newspaper has accused Greystone of "using bread to destroy local businesses". Greystone's own-brand flour and butter sales have also risen since the loaf was introduced.
+Greystone's directors are reviewing the policy. The finance director argues it is "the most effective promotion we have". The corporate social responsibility manager worries about the effect on the company's reputation.
+(a) Define the term *loss leader*. [2]
+(b) Calculate Greystone's weekly loss on the 80-cent loaf. [2]
+(c) Explain two ways in which the loss leader benefits Greystone Supermarkets. [4]
+(d) Evaluate whether Greystone Supermarkets should continue selling the loaf at \$0.80. [10]
+= (a) A product sold at a price below its cost [1] to attract customers into a store, where they are expected to buy other, profitable products [1].
+(b) Loss per loaf = \$1.20 − \$0.80 = \$0.40 [1]; 30 000 × \$0.40 = \$12 000 a week [1].
+(c) Award [1] for each benefit and [1] for its application, up to [4]: brings shoppers into stores, where they spend an average of \$38 per visit; the location at the back of the store exposes them to other products; complementary products (flour, butter) sell more; builds an image of low prices that attracts customers from rivals.
+(d) For continuing: \$12 000 a week is small compared with the profit from \$38 average baskets; increases footfall and loyalty-card data; competitors may also use loss leaders, so stopping could lose customers.
+Against: closure of four independent bakers harms the community and creates negative publicity; possible investigation by competition authorities if pricing below cost is seen as unfair; damages CSR image and stakeholder relationships; customers may buy only the bread ("cherry-picking"); suppliers may face pressure.
+Judgement: a strong answer may suggest continuing loss leaders but rotating products or pricing bread at cost, reducing harm to local bakers while keeping footfall, or stopping if reputational risk outweighs benefits. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] both sides with data; [7–8] balanced with a judgement; [9–10] judgement fully justified, weighing profit, ethics and stakeholders.
+
+@st 18 Skyline Parking: pricing by the hour
+Skyline Parking operates a 400-space car park next to the central station in Dunmarrow. It charges a fixed \$3 per hour at all times. Average weekday occupancy is shown below.
+| Time | Average occupancy |
+|---|---|
+| 7 am – 10 am | 98% |
+| 10 am – 4 pm | 55% |
+| 4 pm – 7 pm | 90% |
+| 7 pm – midnight | 30% |
+Drivers often queue to enter in the morning, and some leave without parking. Skyline's managers are considering two pricing changes:
+- Option 1: dynamic pricing through an app that sets prices between \$1.50 and \$6 per hour based on real-time demand.
+- Option 2: fixed time-based prices: \$4.50 per hour from 7 am to 10 am and from 4 pm to 7 pm, and \$2 per hour at other times.
+A city council survey found that many station users are commuters on modest incomes who have no alternative to driving. A rival car park, 800 metres away, charges \$2.50 per hour at all times.
+(a) Outline one difference between dynamic pricing and price discrimination by time of day. [2]
+(b) Calculate the average number of empty spaces at Skyline between 10 am and 4 pm. [2]
+(c) Explain two reasons why Skyline's current fixed price may not maximise its revenue. [4]
+(d) Recommend which pricing option Skyline Parking should choose. [10]
+= (a) Dynamic pricing changes prices continuously, often automatically, in response to real-time demand [1], whereas time-based price discrimination sets different but fixed and published prices for set periods in advance [1].
+(b) Empty = 45% of 400 [1] = 180 spaces [1].
+(c) Award [1] for each reason and [1] for its application, up to [4]: at peak times demand exceeds supply (98% occupancy, queues, drivers leaving), so Skyline could charge more without losing customers; at off-peak times 45–70% of spaces are empty, and a lower price might attract more drivers (for example from the rival at \$2.50); a single price ignores differences in willingness to pay across the day.
+(d) Option 1: maximises revenue by matching price to demand minute by minute; fills off-peak spaces with prices as low as \$1.50; but prices are unpredictable for commuters, may cause anger and bad publicity, needs investment in an app, and may exclude drivers on modest incomes.
+Option 2: simple and predictable; captures higher peak revenue; \$2 off-peak undercuts the rival's \$2.50; but less flexible, may still have queues or empty spaces; commuters on modest incomes pay 50% more at peak times.
+Judgement: a strong answer may recommend Option 2 because it gains most of the revenue benefit with greater transparency and less reputational risk, or Option 1 with a price cap. Accept any justified recommendation.
+Level guide: [1–2] generic; [3–4] some application, one option; [5–6] both options with data; [7–8] balanced with a recommendation; [9–10] recommendation fully justified, weighing revenue, customers' situation, competition and ethics.

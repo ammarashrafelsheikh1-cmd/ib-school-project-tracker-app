@@ -1,0 +1,315 @@
+title: Introduction to marketing
+subject: IB Business Management SL · Original question bank
+note: Syllabus 4.1: what marketing is and how it links with other business functions, market and product orientation, commercial and social marketing, and market size, growth and share. All organizations, places and data are invented. Show your working and give percentages that are not exact to 1 decimal place.
+intro: Marketing is the management process of identifying, anticipating and satisfying customer needs and wants (profitably, for a commercial business).
+intro: Market share (%) = firm's sales ÷ total sales in the market × 100. Measure both by value (\$) or both by volume (units), never a mixture.
+intro: Market growth (%) = (market size this period − market size last period) ÷ market size last period × 100.
+intro: A rise in market share from 20% to 25% is a rise of 5 percentage points, which is a 25% relative increase.
+intro: Market orientation starts from what customers want; product orientation starts from what the business is good at making.
+intro: Social marketing uses marketing techniques to change behaviour for the benefit of society. It is not the same as social media marketing.
+
+@mc
+Velora Labs developed an ultra-thin solar film in its laboratory and is now looking for industries that might want to buy it. Which statement best describes Velora's approach to marketing?
+A. It is market-oriented, because it is now researching which industries might buy the film
+B. It is product-oriented, because the film was made before customer needs were researched
+C. It is product-oriented, because it sells to other businesses rather than to consumers
+D. It is market-oriented, because a technical breakthrough always creates its own demand
+= B | Velora started from what its scientists could make and only then looked for buyers, which is product orientation. Looking for buyers after the product exists does not make a firm market-oriented; selling to businesses has nothing to do with orientation; and the belief that a good product "sells itself" is a product-oriented attitude.
+
+@mc
+The marketing team at Brightwell Bakery decides to offer a same-day home delivery service. Which of the following is the most direct implication for human resource management?
+A. Recruiting and training drivers to meet customers' expectations
+B. Raising external finance to buy delivery vans before the launch
+C. Rescheduling production so that bread is baked earlier each morning
+D. Setting a price premium for orders that are delivered on the same day
+= A | Recruiting, training and scheduling the people who deliver the service is a human resource task. Raising finance belongs to the finance function, rescheduling baking is an operations decision, and pricing the service is a marketing (price) decision.
+
+@mc
+Which of the following is an example of social marketing rather than commercial marketing?
+A. A city council campaign urging residents to cycle rather than drive to work
+B. A helmet manufacturer sponsoring a cycling race to raise its brand awareness
+C. A cycling app offering a discount to users who recommend it to a friend
+D. A bicycle retailer posting customer videos on social media to boost its sales
+= A | Social marketing uses marketing techniques to change behaviour for the good of society, here to reduce car use. The retailer, helmet maker and app all aim to increase their own sales or brand awareness, so they are commercial marketing. Using social media does not make a campaign social marketing.
+
+@mc
+Haldor Paints has a 12.5% share of a national paint market worth \$56 million a year. What is the value of Haldor's annual sales, in \$ million?
+A. 4.48
+B. 7.00
+C. 49.0
+D. 70.0
+= B | Sales = 12.5% of \$56m = 0.125 × 56 = \$7.00m. Dividing 56 by 12.5 gives 4.48; 49.0 is the combined sales of Haldor's competitors (87.5% of the market); 70.0 comes from multiplying by 1.25 instead of 0.125.
+
+@mc
+Orvane's market share rose from 20% last year to 25% this year. Which statement is correct?
+A. Its share rose by 5%, which is the same as 5 percentage points
+B. Its share rose by 5 percentage points, a 25% relative increase
+C. Its share rose by 25 percentage points, a 5% relative increase
+D. Its sales revenue must have risen by 25% because its share did
+= B | 25% − 20% = 5 percentage points, and 5 ÷ 20 × 100 = a 25% relative increase in share. Calling it "5%" confuses percentage points with per cent, and the claim of 25 points with a 5% increase reverses the two figures. Sales need not have risen by 25%, because the change in sales also depends on what happened to the size of the market.
+
+@mc
+Pellam Snacks increased its sales revenue by 10% this year, and its market share stayed exactly the same at 15%. By what percentage did the total market grow this year?
+A. 0%
+B. 1.5%
+C. 10%
+D. 15%
+= C | Share = sales ÷ market size. If the share is unchanged, sales and market size must have grown by the same proportion, so the market grew by 10%. With no market growth, Pellam's share would have risen to 16.5%; 1.5% is 10% of 15%; and 15% simply repeats the share.
+
+@mc
+For which business is a product-oriented approach most likely to be successful?
+A. A clothing retailer selling fast-changing fashion items to teenage shoppers
+B. A café competing with five similar cafés on the same street
+C. A greetings-card firm whose sales follow changing seasonal trends
+D. A drug company holding a patent on the first treatment for a rare disease
+= D | Product orientation works best when the product itself creates value that customers cannot specify in advance and rivals cannot copy, such as a patented first treatment for a disease. Fashion, a crowded café street and trend-driven cards all depend on responding quickly to changing customer tastes, which calls for market orientation.
+
+@mc
+Kestrel Foods has the largest market share in the frozen pizza market of Tovania. Which of the following is the most likely benefit of this market leadership?
+A. Kestrel is certain to earn the highest profit margin in the whole market
+B. Kestrel no longer needs to research changes in customer tastes
+C. Retailers give its brand prominent shelf space because it sells quickly
+D. Kestrel's market share will automatically rise as the market grows
+= C | A leader's brand sells quickly, so retailers are keen to stock and display it, which reinforces its sales. Leadership does not guarantee the highest margin (the leader may compete on price), it does not remove the need for research as tastes change, and the leader's share will fall if rivals grow faster than it does.
+
+@mc
+The table shows the sales (\$ million) of the only four firms in a market.
+| Firm | 2024 | 2025 |
+|---|---|---|
+| Pemba | 12 | 13 |
+| Quarto | 8 | 11 |
+| Ristra | 15 | 15 |
+| Selwyn | 5 | 6 |
+Which firm's market share fell even though its sales increased?
+A. Ristra
+B. Quarto
+C. Pemba
+D. Selwyn
+= C | The market grew from \$40m to \$45m (12.5%). Pemba's sales rose by only 8.3%, so its share fell from 30.0% to 28.9%. Ristra's share also fell (37.5% to 33.3%), but its sales did not increase. Quarto (20.0% to 24.4%) and Selwyn (12.5% to 13.3%) gained share because their sales grew faster than the market.
+
+@mc
+Which marketing decision is most likely to worsen a business's cash flow in the short term?
+A. Replacing television advertising with cheaper social media posts
+B. Raising the price of a product bought mainly by loyal customers
+C. Reducing the number of product variants in the range
+D. Offering retailers 90 days' credit to win new stockists
+= D | Giving 90 days' credit delays cash inflows from sales while the business still has to pay its own costs, so short-term cash flow worsens. Cheaper promotion and a smaller range reduce cash outflows, and a price rise to loyal customers is likely to increase cash inflows.
+
+@sa 2
+Define the term *market orientation*.
+= Award [1] for a partial definition and [2] for a full definition, for example: an approach in which a business first identifies customers' needs and wants, usually through market research [1], and then designs, prices and promotes its products to satisfy them [1]. Do not credit an example on its own.
+
+@sa 2
+In 2025, Ostara Coffee sold 1.8 million cups of takeaway coffee in the city of Brennvik, where 7.5 million cups were sold in total. Calculate Ostara's market share by volume.
+= 1.8 ÷ 7.5 × 100 [1] = 24% [1]. Award [1] only if the % sign is missing or the answer is given as 0.24 without explanation.
+
+@sa 2
+The market for home solar batteries in Lissara was worth \$180 million in 2024 and grew by 15% in 2025. Sunwell Energy's sales in 2025 were \$41.4 million. Calculate Sunwell's market share in 2025.
+= Market size in 2025 = \$180m × 1.15 = \$207m [1]; market share = 41.4 ÷ 207 × 100 = 20% [1].
+Award [1] max for 41.4 ÷ 180 × 100 = 23%, which uses the 2024 market size.
+
+@sa 4
+Ambrel makes instant cameras. Its sales fell from \$2.4 million in 2024 to \$2.1 million in 2025, while the total instant-camera market shrank from \$16 million to \$12 million. Calculate Ambrel's market share in each year and comment on its performance.
+= 2024: 2.4 ÷ 16 × 100 = 15% [1]. 2025: 2.1 ÷ 12 × 100 = 17.5% [1].
+Comment, up to [2]: Ambrel's sales fell by 12.5% but the market fell by 25%, so its share rose by 2.5 percentage points: it is outperforming its rivals [1]. However, a larger share of a shrinking market still means falling revenue, so Ambrel may need extension strategies or new markets to protect future profit [1].
+
+@sa 4
+Explain two reasons why a non-profit organization, such as a wildlife charity, uses marketing.
+= Award [1] for each reason and [1] for each explanation, up to [4]. Possible reasons:
+- To raise funds: marketing makes potential donors aware of the cause and persuades them to give, providing the money needed for projects.
+- To change public behaviour (social marketing), for example persuading people not to buy souvenirs made from endangered species.
+- To recruit volunteers or members, which keeps costs down and widens the charity's reach.
+- To compete with other charities for a limited pool of donations by making its cause distinctive.
+- To build trust by showing how money is spent, which encourages regular giving.
+
+@sa 4
+In the country of Varnia, the market for coffee pods shrank by volume (number of pods sold) in 2025 but grew by value. Explain how this is possible, and outline one implication for a coffee-pod producer.
+= Explanation, up to [2]: market size by value = volume sold × average price [1]; if the average price rises by a larger percentage than volume falls (for example because of inflation, or because customers switch to more expensive premium or organic pods), total spending rises even though fewer pods are sold [1].
+Implication, up to [2]: for example, a producer could grow revenue by moving into premium pods rather than competing on volume [1], because customers appear willing to pay more per pod [1]. Accept other reasoned implications, such as a volume-based producer facing spare capacity and higher unit costs.
+
+@sa 2
+Nordlake Ferries carried 540 000 passengers in 2025, which gave it a 36% share of the passenger market on its route. Calculate the total number of passengers carried by all ferry operators on the route in 2025.
+= Market size = 540 000 ÷ 0.36 [1] = 1 500 000 passengers (1.5 million) [1].
+
+@sa 4
+Explain two circumstances in which a product-oriented approach to marketing may be appropriate.
+= Award [1] for each circumstance and [1] for each explanation, up to [4]. For example:
+- A radically new technology: customers cannot describe a need for something they have never seen, so research gives little guidance and the firm's expertise drives development.
+- The firm has unique expertise or patents (for example specialist medicines or engineering), so product quality itself creates demand.
+- Luxury or craft products where customers buy the maker's vision and heritage rather than a product designed by surveys.
+- Markets with little competition or stable demand for necessities, where tastes change slowly.
+
+@sa 4
+Tarrin Outdoor has a 15% share of a \$60 million market. The market is expected to grow by 10% next year, and Tarrin wants its share to reach 18%. Calculate the percentage increase in Tarrin's sales revenue needed to meet this target.
+= Current sales = 0.15 × \$60m = \$9.0m [1].
+Next year's market = \$60m × 1.10 = \$66m [1].
+Target sales = 0.18 × \$66m = \$11.88m [1].
+Required increase = (11.88 − 9.0) ÷ 9.0 × 100 = 32% [1].
+Award ECF for later steps if an earlier figure is wrong but the method is correct.
+
+@sa 4
+Explain two limitations of using market share to judge a business's success.
+= Award [1] for each limitation and [1] for each explanation, up to [4]. For example:
+- It depends on how the market is defined: a firm can have a large share of a narrow niche but a tiny share of the wider market.
+- A higher share can be "bought" with price cuts or heavy promotion that reduce profit, so share does not show profitability.
+- It says nothing about the size or growth of the market: a rising share of a shrinking market may still mean falling revenue.
+- Share by value and share by volume can give different pictures, so the measure must be stated.
+- It ignores non-financial aims such as customer satisfaction or ethical objectives.
+
+@sa 2
+Explain one reason why a business's market share by value may be higher than its market share by volume.
+= The business charges a higher price than the market average, for example because it is a premium brand [1], so each unit it sells accounts for a larger proportion of total spending in the market than of total units sold [1].
+
+@st 18 Zephyr Bikes: does great engineering sell itself?
+Zephyr Bikes was founded in Ardenport by two engineers who design high-performance electric bikes (e-bikes). The founders believe that "great engineering sells itself": each new model is built around the latest motor technology, and the company has never carried out formal market research. Zephyr's bikes are praised for their power and range, but online reviews increasingly complain that they are heavy to carry upstairs and that there is no step-through frame suitable for commuters.
+A rival, Cobalt Cycles, surveyed 2000 commuters before launching a lightweight folding e-bike in 2024. Cobalt is now the fastest-growing firm in the market.
+| Year | E-bike market size (\$m) | Zephyr sales (\$m) |
+|---|---|---|
+| 2023 | 150 | 24.0 |
+| 2024 | 180 | 25.2 |
+| 2025 | 225 | 27.0 |
+The founders now disagree. One wants to hire a market research manager and redesign the range around commuters' needs. The other wants to spend the money on developing a new battery that would increase range by 40%, keeping Zephyr's reputation as the most technically advanced brand.
+(a) Define the term *product orientation*. [2]
+(b) Calculate Zephyr's market share in 2025. [2]
+(c) Using the data, explain why Zephyr's position in the market has weakened even though its sales have increased. [4]
+(d) Discuss whether Zephyr should change from a product-oriented to a market-oriented approach. [10]
+= (a) An approach in which a business focuses on making the products it is good at or believes in [1], with little research into customer needs, and then tries to persuade customers to buy them [1].
+(b) 27.0 ÷ 225 × 100 [1] = 12% [1].
+(c) Up to [4], for example: the market grew by 25% in 2025 (from \$180m to \$225m) while Zephyr's sales grew by only about 7.1% [1]; as a result its share fell from 16% in 2023 to 14% in 2024 and 12% in 2025 [1]; rivals such as Cobalt are capturing most of the growth [1]; because commuters, a growing segment, want light bikes with step-through frames that Zephyr does not offer [1].
+(d) Arguments for becoming market-oriented:
+- Reviews and Cobalt's success show unmet commuter needs (weight, step-through frames); research would reduce the risk of developing the wrong products.
+- The market is growing fast (25% in 2025) but Zephyr's share is falling; research could help it capture growth in the largest segments.
+- Customer-led design could raise sales enough to fund future technical development.
+Arguments for keeping a product focus (or against a full change):
+- Zephyr's USP is technical leadership; a 40% range improvement could attract enthusiasts and protect premium prices.
+- Research costs money and time, and the founders' culture is engineering-led, so a sudden change could meet resistance.
+- Copying Cobalt's folding bike may leave Zephyr as a "me-too" brand with no differentiation.
+Judgement: a strong answer may conclude that Zephyr should combine the two: use market research to direct its engineering (for example a lighter commuter model using its motor expertise), because falling share in a booming market is clear evidence that ignoring customers is now costly. Accept any well-justified conclusion.
+Level guide: [1–2] definitions or generic points with little reference to Zephyr; [3–4] relevant points applied to Zephyr but one-sided or mainly descriptive; [5–6] analysis of both sides with some use of the data, but limited evaluation; [7–8] balanced, well-applied analysis leading to a judgement; [9–10] as for 7–8, with a conclusion that weighs the key evidence (falling share, customer complaints, Zephyr's technical strengths) and is fully justified.
+
+@st 18 Clearwater Trust: refilling Marrowby
+Clearwater Trust is a charity in the coastal city of Marrowby. Last year it ran "Refill Marrowby", a campaign to persuade residents to carry reusable water bottles instead of buying single-use plastic bottles. It installed 40 free refill stations, gave talks in schools and put up posters at bus stops.
+In a survey of 600 residents, the proportion who said that they usually carry a reusable bottle rose from 28% before the campaign to 37% after it. Data from local shops showed that sales of bottled water fell from 4.8 million bottles to 4.3 million bottles over the same year, which was cooler and wetter than usual.
+Clearwater has \$90 000 for next year's campaign and is considering two options:
+- Option 1: a paid social media campaign using local influencers, aimed at 16–30 year olds (cost \$60 000).
+- Option 2: a partnership with 120 cafés, which would refill bottles free of charge and display "Refill Here" stickers, plus monthly community beach clean-ups (cost \$55 000).
+The trustees want the option that changes behaviour the most for the money spent.
+(a) Define the term *social marketing*. [2]
+(b) Calculate the percentage fall in sales of bottled water in Marrowby's shops. [2]
+(c) Explain two reasons why it is difficult for Clearwater to measure the success of its campaign. [4]
+(d) Recommend which option Clearwater should choose. [10]
+= (a) The use of marketing techniques [1] to change people's attitudes or behaviour for the benefit of society or the environment rather than to sell a product for profit [1].
+(b) (4.8 − 4.3) ÷ 4.8 × 100 [1] = 10.4% [1]. Accept 10.42%.
+(c) Up to [2] for each reason, for example:
+- Other factors affect bottled water sales: the year was cooler and wetter, so part of the 10.4% fall may be due to weather rather than the campaign.
+- The survey measures what people say: respondents may claim to carry a reusable bottle because it seems the "right" answer, so the rise from 28% to 37% may overstate real change.
+- Behaviour change may be temporary or take years to appear, and shop data do not cover bottles bought elsewhere.
+(d) Option 1 (influencer campaign):
+- Reaches the 16–30 age group, who may buy bottled water on the go; influencers can make reusable bottles fashionable; results (views, shares) are easy to track.
+- But views do not equal behaviour change; influencers may lack credibility on environmental issues; the effect may fade when payments stop; it leaves only \$30 000 for anything else.
+Option 2 (café partnership and clean-ups):
+- Solves a practical barrier (where to refill), makes the new behaviour easy and visible on every street, builds community involvement and costs less, leaving \$35 000 for evaluation or posters.
+- But it depends on cafés staying committed; clean-ups attract people who already care; reach among young people may be lower.
+Judgement: a strong answer may recommend Option 2 because making refilling convenient removes a real barrier and supports the refill stations already installed, so it is more likely to change behaviour per dollar; the remaining budget could fund low-cost social media content. Accept a justified recommendation of Option 1 if linked to the target age group and evidence.
+Level guide: [1–2] generic comments on the options; [3–4] points applied to Clearwater but one-sided; [5–6] both options analysed with some use of the case, little judgement; [7–8] balanced analysis with a recommendation; [9–10] a recommendation fully justified against the trustees' aim (behaviour change per dollar) and the case evidence.
+
+@st 18 Pentland Pet Foods: defending the lead
+Pentland Pet Foods has been the market leader in dry dog food in Tovania for twenty years. It sells through supermarkets at premium prices, supported by heavy television advertising. Recently, supermarkets have improved the quality of their own-label dog food, which sells at about 30% below Pentland's price, and new online subscription brands deliver fresh dog food directly to customers' homes.
+| | 2023 | 2025 |
+|---|---|---|
+| Market size (\$m) | 400 | 440 |
+| Pentland's market share | 34% | 29% |
+| Own-label market share | 18% | 25% |
+| Online subscription brands' market share | 3% | 8% |
+Pentland's marketing director proposes cutting prices by 10% to win back customers. The finance director warns that Pentland's profit margin is already falling and suggests instead launching a premium grain-free range, sold online through a subscription service.
+(a) Define the term *market share*. [2]
+(b) Calculate the percentage change in Pentland's sales revenue between 2023 and 2025. [2]
+(c) Explain two benefits for Pentland of being the market leader. [4]
+(d) Discuss whether Pentland should cut its prices by 10% to defend its market share. [10]
+= (a) The proportion of total sales in a market [1] that is achieved by one business, usually expressed as a percentage of sales by value or volume [1].
+(b) 2023 sales = 34% × \$400m = \$136m and 2025 sales = 29% × \$440m = \$127.6m [1]; change = (127.6 − 136) ÷ 136 × 100 = −6.2% (a fall of 6.2%) [1].
+(c) Up to [2] for each benefit, for example: retailers give the leading brand the best shelf space, which helps sales; economies of scale lower unit costs; strong brand awareness reduces the cost of launching new products; customers may see the leader as the safest choice, supporting premium prices.
+(d) Arguments for a price cut:
+- Closes part of the 30% price gap with own-label, which has gained 7 percentage points of share.
+- Signals that Pentland will fight to stay leader; supermarkets may keep giving it prime shelf space.
+- If many customers are price-sensitive, extra volume could offset the lower price.
+Arguments against:
+- The finance director says margins are already falling; a 10% cut may reduce profit sharply unless volume rises a lot.
+- Even after a 10% cut, Pentland's price would still be about 29% above own-label (0.9 ÷ 0.7 ≈ 1.29), so it may not win back price-driven buyers.
+- Cutting price may damage its premium image and invite a price war with supermarkets, which control the shelves.
+- It does nothing about the growth of fresh online subscription brands (3% to 8%).
+Judgement: a strong answer may argue that a price cut treats the symptom, not the cause, and that Pentland should defend value through differentiation (for example the premium online range) while perhaps using targeted promotions rather than a permanent cut. Accept any well-supported conclusion.
+Level guide: [1–2] generic points about price cuts; [3–4] some application to Pentland, one-sided; [5–6] balanced analysis using some data, limited evaluation; [7–8] balanced, well-applied analysis with a judgement; [9–10] conclusion weighs margins, the size of the price gap and the two different competitive threats.
+
+@st 18 Ravello Ice Cream: a summer campaign
+Ravello Ice Cream makes premium ice cream in the town of Castelmoor and sells it through small shops and cafés. Its marketing director wants to launch a summer campaign, "Summer of Ravello", using social media, roadside billboards and free tasting events. She expects the campaign to raise summer sales by 30% from last summer's 400 000 tubs.
+Other managers have concerns:
+- Operations: the factory can produce at most 480 000 tubs during the summer.
+- Human resources: the tasting events need 12 temporary staff, who require three weeks of training in food hygiene and product knowledge.
+- Finance: the campaign costs \$150 000 and must be paid in May, before most summer revenue arrives. Ravello's cash balance at the start of May will be \$90 000, although its bank has offered an overdraft.
+Ravello's owners want to grow the brand, but its reputation with shops has been built on never running out of stock.
+(a) Outline one way in which marketing at Ravello depends on human resource management. [2]
+(b) Calculate the number of tubs Ravello would need to sell if the campaign met its target, and the shortfall compared with factory capacity. [2]
+(c) Explain two ways in which the campaign could affect Ravello's finance function. [4]
+(d) Evaluate the proposal to launch the "Summer of Ravello" campaign this year. [10]
+= (a) The tasting events depend on HR recruiting and training 12 temporary staff [1]; if staff are poorly trained or not ready in time, customers' experience of the brand at events will suffer [1].
+(b) Target = 400 000 × 1.3 = 520 000 tubs [1]; shortfall = 520 000 − 480 000 = 40 000 tubs [1].
+(c) Up to [2] for each, for example: the \$150 000 payment in May exceeds the \$90 000 cash balance, so finance must arrange the overdraft and pay interest; extra revenue arrives later, creating a timing gap in cash flow; finance must judge whether the expected extra contribution justifies the cost; extra production needs more spending on ingredients and staff before revenue is received.
+(d) Arguments for the campaign:
+- Could raise brand awareness and summer sales substantially, supporting the owners' growth aim.
+- Tasting events let customers try a premium product, which may build long-term loyalty beyond this summer.
+- The overdraft offer means the cash gap can be bridged.
+Arguments against, or for delaying or scaling it down:
+- Demand of 520 000 tubs would exceed capacity by 40 000; stock-outs would damage Ravello's reputation with shops, its main strength.
+- Paying \$150 000 with only \$90 000 cash increases financial risk and interest costs; the 30% rise is only an estimate.
+- Three weeks of training must be planned well before summer.
+Judgement: a strong answer may recommend a smaller or phased campaign (for example targeting a sales rise within the 480 000 capacity, about 20%) or delaying until capacity is increased, because the brand's reputation depends on reliable supply. Accept a justified decision to go ahead if the answer explains how capacity, cash and staffing risks would be managed.
+Level guide: [1–2] generic points; [3–4] some application but one-sided; [5–6] balanced analysis linking marketing with operations, HR and finance, limited judgement; [7–8] balanced and well applied with a judgement; [9–10] judgement explicitly weighs the capacity shortfall and cash gap against the growth opportunity.
+
+@st 18 Solenne Naturals: which market to enter?
+Solenne Naturals, based in Kelvara, makes skincare products from organic ingredients. It wants to enter one new market next year and has collected the following data.
+| | Men's skincare | Children's sun care |
+|---|---|---|
+| Market size in 2023 (\$m) | 240 | 40.0 |
+| Market size in 2025 (\$m) | 252 | 57.6 |
+| Market share of the largest firm | 45% | 12% |
+| Number of significant competitors | 3 | 14 |
+| Average price per item (\$) | 18 | 11 |
+The men's skincare market is dominated by three well-known brands with large advertising budgets. The children's sun care market is newer: parents are increasingly worried about chemicals in sunscreens, and many small brands compete, none with a strong reputation. Solenne estimates that it could achieve first-year sales of \$3 million in either market. Its existing production line could make children's sun care with few changes, but men's products would need new fragrances and packaging.
+(a) Define the term *market size*. [2]
+(b) Calculate the percentage growth of the children's sun care market between 2023 and 2025. [2]
+(c) Explain two characteristics of the children's sun care market that make it attractive to Solenne. [4]
+(d) Recommend which market Solenne should enter. [10]
+= (a) The total sales of all businesses in a market over a period [1], measured by value (sales revenue) or by volume (units sold) [1].
+(b) (57.6 − 40.0) ÷ 40.0 × 100 [1] = 44% [1].
+(c) Up to [2] for each characteristic, for example: fast growth (44% in two years) means Solenne can win customers without taking them from established rivals; the market is fragmented (largest firm only 12%, no strong brand), so entry barriers are low; parents' concern about chemicals matches Solenne's organic USP; production needs few changes, so set-up costs are low.
+(d) Men's skincare:
+- Large market (\$252m), so \$3m sales is only about 1.2% share and there is room to grow.
+- But growth is slow (5% over two years), three dominant brands with big advertising budgets could retaliate, and new fragrances and packaging add cost and risk.
+Children's sun care:
+- \$3m sales would be about 5.2% of the 2025 market, a visible position in a fast-growing, fragmented market; organic positioning fits parents' concerns; low set-up cost.
+- But the market is small, lower average price (\$11) means more units needed, 14 competitors may cut prices, and growth may slow or attract large firms; sun care is seasonal and safety regulation is strict.
+Judgement: a strong answer is likely to recommend children's sun care because growth, fragmentation and the fit with Solenne's organic USP and production line outweigh the smaller size; it may add that Solenne should build a strong brand quickly before large firms enter. Accept a justified case for men's skincare.
+Level guide: [1–2] generic points; [3–4] some use of the data, one-sided; [5–6] both markets analysed with data, limited judgement; [7–8] balanced, well-applied analysis with a recommendation; [9–10] recommendation weighs growth, competition and fit with Solenne's resources and is fully justified.
+
+@st 18 Kalo Burgers: Active Kids
+Kalo Burgers is a fast-food chain with 420 restaurants in Tovania and annual revenue of \$300 million. Last year it spent \$1.2 million on "Active Kids", a campaign that encourages children aged 8–12 to exercise for an hour a day. Kalo pays for sports coaches to visit primary schools, gives each school free sports equipment and runs television adverts showing children playing football. The Kalo logo appears on the equipment and at the end of each advert, but no food is shown.
+Childhood obesity in Tovania has risen sharply. A health campaign group says that Active Kids is "marketing to children disguised as public health" and wants schools to refuse it. Kalo says the campaign is social marketing that changes behaviour for the better. A survey found that 62% of parents had a more positive view of Kalo after hearing about the campaign, and Kalo's sales to families rose by 4% during the year.
+The government is considering a law to ban fast-food branding in schools.
+(a) Outline one difference between social marketing and commercial marketing. [2]
+(b) Calculate the cost of Active Kids as a percentage of Kalo's annual revenue. [2]
+(c) Explain two benefits to Kalo of the Active Kids campaign. [4]
+(d) Discuss whether Kalo should continue the Active Kids campaign in schools. [10]
+= (a) Social marketing aims to change behaviour for the benefit of society, whereas commercial marketing aims to sell goods or services for profit [1], so success is judged by behaviour change rather than by sales or market share [1].
+(b) 1.2 ÷ 300 × 100 [1] = 0.4% [1].
+(c) Up to [2] for each benefit, for example: improved brand image (62% of parents more positive) builds goodwill and trust; higher family sales (up 4%); brand awareness among children and parents through logos on equipment; a corporate social responsibility story that may reduce pressure from regulators and critics.
+(d) Arguments for continuing:
+- Low cost relative to revenue (0.4%) with clear reputational and sales benefits.
+- Real social benefit if children exercise more; schools gain free coaching and equipment.
+- Shows Kalo responding to concern about obesity, which may help it work with, rather than against, the government.
+Arguments against, or for changing it:
+- Ethics: placing a fast-food logo in front of 8–12 year olds can be seen as marketing to children under a public-health label, which may damage trust if the criticism spreads.
+- A possible ban on branding in schools could force a sudden, costly change and generate negative publicity.
+- If the main effect is higher sales of fast food to families, critics may argue it works against the health aim it claims.
+Judgement: a strong answer may conclude that Kalo should continue the programme but remove its branding from schools (or hand it to an independent sports charity it funds), keeping the social benefit and reputational goodwill while reducing ethical and legal risk. Accept any well-justified conclusion, including withdrawing.
+Level guide: [1–2] generic points; [3–4] some application, one-sided; [5–6] analysis of both sides using the case, limited evaluation of ethics; [7–8] balanced, well-applied discussion with a judgement; [9–10] judgement weighs commercial benefits against ethical and legal risks and is fully justified.

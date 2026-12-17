@@ -1,0 +1,188 @@
+title: C.5 Doppler effect
+subject: IB Physics HL · Original question bank
+note: Original practice questions on C.5. Questions marked (HL) use the additional higher level equations for sound with a moving source or a moving observer. Take c = 3.00 × 10⁸ m s⁻¹ (data booklet); the speed of sound is given in each question. "Approaching" and "receding" refer to motion along the line joining source and observer.
+intro: The Doppler effect is the change in observed frequency (and wavelength) when there is relative motion between a source of waves and an observer.
+intro: A source moving towards an observer crowds its wavefronts together ahead of it: shorter wavelength, higher frequency. Behind it the wavelength is longer and the frequency lower.
+intro: For light (and other electromagnetic waves) with $v \ll c$: $\dfrac{\Delta f}{f} \approx \dfrac{\Delta\lambda}{\lambda} \approx \dfrac{v}{c}$. A shift to longer wavelengths (redshift) means the source is receding.
+intro: (HL) Sound, moving source: $f' = f\left(\dfrac{v}{v \pm u_s}\right)$ (minus when approaching). Moving observer: $f' = f\left(\dfrac{v \pm u_o}{v}\right)$ (plus when approaching). Here $v$ is the speed of sound in the medium.
+
+@mc
+An ambulance with its siren on drives towards a pedestrian standing at the roadside. Why does the pedestrian hear a higher pitch than the driver does?
+A. The siren emits a higher frequency when the ambulance is moving forwards.
+B. The sound travels faster through the air in front of the moving ambulance.
+C. Each wavefront is emitted closer to the previous one, so the wavelength reaching the pedestrian is shorter.
+D. The pedestrian receives the sound waves with a larger amplitude, which is heard as a higher pitch.
+= C | Between emitting successive wavefronts the ambulance moves forward, so the wavefronts ahead of it are closer together; the wave speed in still air is unchanged, so a shorter wavelength arrives at a higher frequency. The siren's own frequency does not change, the speed of sound depends on the air and not on the source, and amplitude determines loudness, not pitch.
+
+@mc
+A source of sound moves at constant velocity through still air. Which describes the waves ahead of the source compared with the waves behind it?
+A. Shorter wavelength and the same speed relative to the air
+B. Shorter wavelength and a higher speed relative to the air
+C. Longer wavelength and the same speed relative to the air
+D. The same wavelength and a higher speed relative to the air
+= A | The speed of sound relative to the air is set by the air, so it is the same in every direction. The source catches up with the waves it emits ahead of it, so the wavefronts there are closer together (shorter wavelength); behind it they are spread out.
+
+@mc
+A hydrogen absorption line with a laboratory wavelength of 656.3 nm is observed at 662.9 nm in the spectrum of a distant galaxy. What is the velocity of the galaxy relative to Earth?
+A. 3.0 × 10³ m s⁻¹ away from Earth
+B. 3.0 × 10⁶ m s⁻¹ towards Earth
+C. 3.0 × 10⁶ m s⁻¹ away from Earth
+D. 3.0 × 10¹⁰ m s⁻¹ away from Earth
+= C | $v = c\dfrac{\Delta\lambda}{\lambda} = 3.00 \times 10^8 \times \dfrac{6.6}{656.3} = 3.0 \times 10^6$ m s⁻¹. The wavelength has increased (redshift), so the galaxy is moving away. $3.0 \times 10^{10}$ m s⁻¹ comes from dividing $c$ by the fractional shift, $3.0 \times 10^3$ m s⁻¹ uses $c$ in km s⁻¹ while labelling the answer in m s⁻¹, and "towards" ignores the direction of the shift.
+
+@mc
+A star is moving directly towards Earth at 45 km s⁻¹. One of its spectral lines has a wavelength of 500.000 nm when measured in a laboratory. At what wavelength is this line observed?
+A. 455 nm
+B. 499.925 nm
+C. 500.075 nm
+D. 545 nm
+= B | $\Delta\lambda = \lambda v/c = 500 \times 45 \times 10^3/3.00 \times 10^8 = 0.075$ nm. An approaching source gives a shorter wavelength (blueshift): 499.925 nm. 500.075 nm is the shift in the wrong direction, and 455 nm and 545 nm subtract or add the speed in km s⁻¹ directly to the wavelength.
+
+@mc
+(HL) A source emitting sound of frequency 500 Hz moves directly towards a stationary observer at 30 m s⁻¹. The speed of sound is 340 m s⁻¹. What frequency does the observer hear?
+A. 456 Hz
+B. 459 Hz
+C. 544 Hz
+D. 548 Hz
+= D | Moving source, approaching: $f' = 500 \times \dfrac{340}{340 - 30} = 548$ Hz. Using the moving-observer equation gives 544 Hz, and 459 Hz and 456 Hz are the values for a receding source with the source and observer equations respectively.
+
+@mc
+(HL) An observer moves directly away from a stationary source of sound of frequency 800 Hz at 20 m s⁻¹. The speed of sound is 340 m s⁻¹. What frequency does the observer hear?
+A. 753 Hz
+B. 756 Hz
+C. 847 Hz
+D. 850 Hz
+= A | Moving observer, receding: $f' = 800 \times \dfrac{340 - 20}{340} = 753$ Hz. Using the moving-source equation gives 756 Hz, and 847 Hz and 850 Hz are the corresponding values for an approaching observer.
+
+@mc
+Every absorption line in the spectrum of a distant galaxy is shifted to a longer wavelength by the same fraction of its laboratory wavelength. What can be deduced?
+A. The galaxy is moving towards Earth at a speed proportional to each line's wavelength.
+B. The galaxy is hotter than the Sun, so its atoms emit longer wavelengths.
+C. The galaxy is moving towards Earth, because its light has gained energy.
+D. The galaxy is moving away from Earth, because its light is redshifted.
+= D | A shift to longer wavelengths (redshift) by the same fraction $\Delta\lambda/\lambda = v/c$ for every line means the whole galaxy is receding at one speed. A blueshift would indicate approach; the fractional shift, not the absolute shift, is the same for every line; temperature does not shift the positions of absorption lines.
+
+@mc
+A car sounds its horn continuously while travelling at constant speed directly towards a stationary listener. Which describes the frequency the listener hears as the car approaches?
+A. It rises steadily as the car gets closer.
+B. It is constant and higher than the emitted frequency.
+C. It is constant and equal to the emitted frequency.
+D. It falls steadily as the car gets closer.
+= B | The Doppler shift depends on the velocity of the source along the line of sight, not on its distance. At constant velocity directly towards the listener the frequency heard is constant and higher than emitted; only the loudness increases as the car gets closer. The frequency drops suddenly as the car passes.
+
+@mc
+The wavelength of a spectral line from a star varies periodically, being alternately slightly longer and slightly shorter than the laboratory value. What is the most likely explanation?
+A. The star is orbiting another body, so it moves alternately away from and towards Earth.
+B. The star is moving steadily away from Earth at a speed that varies periodically.
+C. The temperature of the star rises and falls, changing the wavelength of its spectral lines.
+D. The light from the star passes alternately through gas clouds of different refractive index.
+= A | A periodic alternation between redshift and blueshift means the line-of-sight velocity changes sign periodically, as for a star in orbit (for example in a binary system). A star moving steadily away would show only redshifts, and temperature changes alter line strengths rather than the line wavelengths.
+
+@mc
+(HL) A car moves at 20 m s⁻¹ directly towards a stationary observer. Its horn emits sound of frequency 400 Hz. The speed of sound is 340 m s⁻¹. What is the wavelength of the sound between the car and the observer?
+A. 0.050 m
+B. 0.80 m
+C. 0.85 m
+D. 0.90 m
+= B | In each period ($1/400$ s) the sound travels $340/400 = 0.85$ m while the car moves $20/400 = 0.05$ m, so the wavefronts ahead are $(340 - 20)/400 = 0.80$ m apart. 0.85 m is the wavelength from a stationary source, 0.90 m is the wavelength behind the car, and 0.050 m is only the distance the car moves in one period.
+
+@mc
+Which statement about the Doppler effect for light is correct?
+A. It occurs only for visible light, not for other electromagnetic waves.
+B. It can only be observed when the source is moving faster than the speed of light.
+C. The fractional change in wavelength is approximately the relative speed divided by $c$, for speeds much less than $c$.
+D. The shift depends on whether the source or the observer is moving, as for sound.
+= C | For $v \ll c$, $\Delta\lambda/\lambda \approx v/c$, where $v$ is the relative speed of source and observer. Light needs no medium, so only the relative velocity matters, unlike sound. All electromagnetic waves show the effect (radar and radio astronomy rely on it), and nothing can move faster than light.
+
+@sa 3
+With reference to wavefronts, explain why a stationary observer hears a lower frequency when a source of sound is moving away from them.
+= The source moves away between emitting successive wavefronts, so each wavefront is emitted further from the observer than the previous one [1]. The wavefronts behind the source are further apart, so the wavelength reaching the observer is longer [1]. The speed of sound in the air is unchanged, so fewer wavefronts reach the observer per second: $f = v/\lambda$ is lower [1].
+
+@sa 2
+Radio astronomers detect the hydrogen line, emitted at 1420.4 MHz in the laboratory, at 1404.0 MHz from a distant galaxy. Determine the speed of the galaxy relative to Earth and state its direction of motion.
+= $v = c\dfrac{\Delta f}{f} = 3.00 \times 10^8 \times \dfrac{16.4}{1420.4} = 3.5 \times 10^6$ m s⁻¹ [1]. The frequency has decreased (redshift), so the galaxy is moving away from Earth [1].
+
+@sa 3
+(HL) A stationary observer hears an ambulance siren at 520 Hz as it approaches and at 480 Hz after it passes. The ambulance moves at constant speed and the speed of sound is 340 m s⁻¹. Determine the speed of the ambulance and the frequency emitted by the siren.
+= $\dfrac{520}{480} = \dfrac{340 + u}{340 - u}$ [1]. $520(340 - u) = 480(340 + u)$, so $u = \dfrac{40 \times 340}{1000} = 13.6$ m s⁻¹ (14 m s⁻¹) [1]. $f = 520 \times \dfrac{340 - 13.6}{340} = 499$ Hz (about 500 Hz) [1].
+
+@sa 3
+(HL) A train passes straight through a station without stopping at 25 m s⁻¹, sounding its horn, which has a frequency of 300 Hz. The speed of sound is 340 m s⁻¹. Calculate the change in frequency heard by a passenger standing on the platform as the train passes.
+= Approaching: $f_1 = 300 \times \dfrac{340}{340 - 25} = 324$ Hz [1]. Receding: $f_2 = 300 \times \dfrac{340}{340 + 25} = 279$ Hz [1]. The frequency falls by 44 Hz [1].
+
+@sa 2
+State two differences between the Doppler effect for sound and the Doppler effect for light.
+= Any two [1] each: for sound the shift depends on whether the source or the observer moves (relative to the medium), for light only the relative velocity matters; sound needs a medium, light does not; for light the simple relation $\Delta\lambda/\lambda \approx v/c$ applies only when $v \ll c$, while for sound the speeds can be a large fraction of the wave speed and the full equations are needed; for light the shift is detected as a change in wavelength of spectral lines, for sound as a change of pitch.
+
+@sa 2
+A star rotates about an axis perpendicular to the line of sight from Earth. Explain why its spectral lines appear broadened (spread over a range of wavelengths).
+= One edge of the star moves towards Earth and the other edge moves away [1], so light from one edge is blueshifted and from the other redshifted, with intermediate shifts from the rest of the disc; the line is spread over a range of wavelengths [1].
+
+@sa 2
+(HL) An observer moves towards a stationary source of sound. Explain why the observer hears a higher frequency even though the wavelength of the sound in the air is unchanged.
+= The speed of the wavefronts relative to the observer is $v + u_o$, greater than $v$ [1], so the observer meets more wavefronts per second, which is heard as a higher frequency: $f' = (v + u_o)/\lambda$ [1].
+
+@sa 2
+A spectral line of laboratory wavelength 589.0 nm in the spectrum of a star in a binary system varies between 588.94 nm and 589.06 nm. Calculate the maximum speed of the star along the line of sight.
+= $\Delta\lambda = 0.06$ nm [1]. $v = c\dfrac{\Delta\lambda}{\lambda} = 3.00 \times 10^8 \times \dfrac{0.06}{589.0} = 3.1 \times 10^4$ m s⁻¹ (31 km s⁻¹) [1].
+
+@st 8 A bat locating a wall
+(HL) A bat flies directly towards a wall at 5.0 m s⁻¹, emitting ultrasound of frequency 40.0 kHz. The sound reflects from the wall back to the bat. The speed of sound is 343 m s⁻¹.
+(a) Calculate the frequency of the sound received by the wall. [2]
+(b) The wall reflects the sound at the frequency it receives. Determine the frequency received by the bat. [3]
+(c) Calculate the wavelength of the sound emitted by the bat as measured in the air ahead of it. [2]
+(d) Suggest one reason why bats use ultrasound rather than audible sound for locating small insects. [1]
+= (a) Moving source, approaching: $f_1 = 40.0 \times \dfrac{343}{343 - 5.0}$ [1] $= 40.6$ kHz (40.59 kHz) [1].
+(b) The wall acts as a stationary source and the bat is an observer moving towards it [1]: $f_2 = f_1 \times \dfrac{343 + 5.0}{343}$ [1] $= 41.2$ kHz [1]. ECF from (a).
+(c) $\lambda = \dfrac{343 - 5.0}{40.0 \times 10^3}$ [1] $= 8.45 \times 10^{-3}$ m [1].
+(d) The short wavelength of ultrasound (a few mm) is comparable to the size of insects, so it reflects strongly from them and shows fine detail (less diffraction) [1].
+
+@st 8 Redshift of a galaxy
+The table shows laboratory wavelengths of four absorption lines and the wavelengths of the same lines in the spectrum of a galaxy.
+| Line | Laboratory wavelength / nm | Observed wavelength / nm |
+|---|---|---|
+| Calcium K | 393.4 | 400.6 |
+| Calcium H | 396.8 | 404.1 |
+| Hydrogen β | 486.1 | 495.0 |
+| Hydrogen α | 656.3 | 668.3 |
+(a) Calculate $\Delta\lambda/\lambda$ for the hydrogen α line. [1]
+(b) Show that the four lines give the same value of $\Delta\lambda/\lambda$ to within experimental error, but not the same value of $\Delta\lambda$. [2]
+(c) Determine the speed of the galaxy and state its direction of motion relative to Earth. [3]
+(d) Explain why the approximation $\Delta\lambda/\lambda \approx v/c$ is valid here. [1]
+(e) State the effect of this motion on the observed frequency of the lines. [1]
+= (a) $12.0/656.3 = 0.0183$ [1].
+(b) Values: 0.0183, 0.0184, 0.0183, 0.0183 (all about 0.0183) [1], while $\Delta\lambda$ ranges from 7.2 nm to 12.0 nm; the shift is proportional to the wavelength [1].
+(c) Mean $\Delta\lambda/\lambda = 0.0183$ [1]; $v = 0.0183 \times 3.00 \times 10^8 = 5.5 \times 10^6$ m s⁻¹ [1]; away from Earth (redshift) [1].
+(d) $v$ is less than 2% of $c$, so $v \ll c$ [1].
+(e) The frequencies are lower than in the laboratory, by the same fraction (about 1.8%) [1].
+
+@st 8 Doppler shift in the laboratory
+(HL) A small loudspeaker emitting 2000 Hz is fixed to a trolley that moves at a constant 2.5 m s⁻¹ along a straight track. A microphone at the end of the track is connected to a frequency meter. The speed of sound in the laboratory is 343 m s⁻¹.
+(a) Calculate the frequency recorded while the trolley moves towards the microphone. [2]
+(b) Calculate the frequency recorded while the trolley moves away from the microphone. [1]
+(c) Show that the difference between the two frequencies is approximately $2fu_s/v$. [2]
+(d) The frequency meter has a resolution of 1 Hz. Discuss whether this experiment can measure the speed of the trolley to better than 10%. [3]
+= (a) $f' = 2000 \times \dfrac{343}{343 - 2.5}$ [1] $= 2015$ Hz [1].
+(b) $f' = 2000 \times \dfrac{343}{343 + 2.5} = 1986$ Hz [1].
+(c) $\Delta f = fv\left(\dfrac{1}{v - u_s} - \dfrac{1}{v + u_s}\right) = \dfrac{2fvu_s}{v^2 - u_s^2}$ [1]; since $u_s \ll v$, $\Delta f \approx \dfrac{2fu_s}{v}$ ($= 29$ Hz) [1].
+(d) The shift from 2000 Hz in either direction is about 15 Hz [1]; a ±1 Hz resolution in each reading gives an uncertainty of about 2 Hz in a difference of 29 Hz, about 7% [1]; so 10% is just achievable, but a higher frequency or a faster trolley would increase the shift and improve the precision [1].
+
+@st 7 A police car closing in
+(HL) A police car travelling at 30 m s⁻¹ with its siren emitting 950 Hz follows a car travelling at 20 m s⁻¹ along the same straight road, in the same direction. The air is still and the speed of sound is 340 m s⁻¹.
+(a) Explain whether the source and the observer are each approaching or receding relative to the air in the direction of the sound. [2]
+(b) The frequency heard by a moving observer from a moving source is $f' = f\dfrac{v \pm u_o}{v \mp u_s}$. Calculate the frequency heard by the driver of the car. [3]
+(c) After the police car overtakes the car, state and explain whether the frequency heard by the driver is higher or lower than 950 Hz. [2]
+= (a) The police car (source) moves towards the observer, so the source term reduces the denominator: $v - u_s$ [1]. The car (observer) moves away from the source, in the direction the sound travels, so the observer term is $v - u_o$ [1].
+(b) $f' = 950 \times \dfrac{340 - 20}{340 - 30}$ [1] $= 950 \times \dfrac{320}{310}$ [1] $= 981$ Hz [1].
+(c) Lower than 950 Hz [1]: the source is now moving away from the observer, and the observer is moving towards the receding source more slowly than the source moves away (the separation is increasing) [1].
+
+@st 7 Orbiting star
+A star in a binary system orbits at constant speed in a plane that contains the line of sight from Earth. A spectral line of laboratory wavelength 486.1 nm varies smoothly between 486.04 nm and 486.16 nm with a period of 12.0 days. The binary system as a whole is not moving relative to Earth.
+(a) Explain why the observed wavelength varies periodically. [2]
+(b) Calculate the orbital speed of the star. [2]
+(c) Determine the radius of the star's orbit. [2]
+(d) State the observed wavelength when the star is moving perpendicular to the line of sight. [1]
+= (a) As the star orbits, its velocity along the line of sight alternates between towards and away from Earth [1], giving alternate blueshifts and redshifts with the period of the orbit [1].
+(b) $\Delta\lambda = 0.06$ nm [1]; $v = c\Delta\lambda/\lambda = 3.00 \times 10^8 \times 0.06/486.1 = 3.7 \times 10^4$ m s⁻¹ [1].
+(c) $r = \dfrac{vT}{2\pi} = \dfrac{3.7 \times 10^4 \times 12.0 \times 86400}{2\pi}$ [1] $= 6.1 \times 10^9$ m [1]. ECF from (b).
+(d) 486.1 nm, the laboratory value (no component of velocity along the line of sight) [1].

@@ -1,0 +1,193 @@
+title: D.4 (HL) Electromagnetic induction
+subject: IB Physics HL · Original question bank
+note: All questions in this file are additional higher level content (HL): magnetic flux and flux linkage, Faraday's law, Lenz's law, the emf induced in a moving conductor and in coils, and the alternating emf of a rotating coil. Fields are uniform unless stated.
+intro: Magnetic flux: $\Phi = BA\cos\theta$, where $\theta$ is the angle between the field and the normal to the area; unit weber, 1 Wb = 1 T m². Flux linkage for a coil of $N$ turns is $N\Phi$.
+intro: Faraday's law: the induced emf equals the rate of change of flux linkage, $\varepsilon = -N\dfrac{\Delta\Phi}{\Delta t}$.
+intro: Lenz's law: the induced emf drives a current whose effects oppose the change that produced it (the minus sign in Faraday's law); it follows from conservation of energy.
+intro: A straight conductor of length $L$ moving at speed $v$ perpendicular to a field $B$: $\varepsilon = BvL$; for a coil of $N$ turns, $\varepsilon = BvLN$.
+intro: A coil rotating in a uniform field produces an alternating (sinusoidal) emf; increasing the frequency of rotation increases both the frequency and the peak value of the emf.
+
+@mc
+(HL) A flat coil of 50 turns and area 0.020 m² is in a uniform magnetic field of 0.50 T. The normal to the plane of the coil makes an angle of $60^\circ$ with the field. What is the magnetic flux linkage of the coil?
+A. $5.0 \times 10^{-3}$ Wb
+B. 0.25 Wb
+C. 0.43 Wb
+D. 0.50 Wb
+= B | $N\Phi = NBA\cos\theta = 50\times0.50\times0.020\times\cos60^\circ = 0.25$ Wb. 0.43 Wb uses $\sin60^\circ$ (the angle is measured from the normal, not the plane), 0.50 Wb ignores the angle, and $5.0\times10^{-3}$ Wb is the flux through one turn, not the flux linkage.
+
+@mc
+(HL) Which of these units is equivalent to the weber?
+A. T m⁻²
+B. V s⁻¹
+C. T A m
+D. V s
+= D | 1 Wb = 1 T m². Faraday's law, $\varepsilon = \dfrac{\Delta(N\Phi)}{\Delta t}$, shows that flux has units of emf × time, so 1 Wb = 1 V s. T m⁻² divides by the area instead of multiplying, and V s⁻¹ is the unit of a rate of change of emf.
+
+@mc
+(HL) The magnetic flux linkage of a coil falls uniformly from 0.60 Wb to 0.15 Wb in 0.30 s. What is the magnitude of the induced emf?
+A. 0.14 V
+B. 0.50 V
+C. 1.5 V
+D. 2.5 V
+= C | $\varepsilon = \dfrac{\Delta(N\Phi)}{\Delta t} = \dfrac{0.60 - 0.15}{0.30} = 1.5$ V. 0.14 V multiplies the change by the time, 0.50 V uses only the final value, and 2.5 V adds the two values instead of subtracting.
+
+@mc
+(HL) Lenz's law is a consequence of which conservation law?
+A. Conservation of energy
+B. Conservation of charge
+C. Conservation of momentum
+D. Conservation of magnetic flux
+= A | If the induced current helped the change that caused it, a small push would produce ever-increasing current and motion, creating energy from nothing. Because the induced current opposes the change, work must be done to produce it, and that work becomes electrical energy.
+
+@mc
+(HL) The north pole of a bar magnet is pushed towards one end of a coil connected to a resistor. Which describes the induced magnetic pole at the end of the coil nearest the magnet?
+A. A north pole, which repels the approaching magnet
+B. A south pole, which attracts the approaching magnet
+C. A north pole, which attracts the approaching magnet
+D. No pole, because the coil is not connected to a battery
+= A | By Lenz's law the induced current opposes the motion causing it, so the near end of the coil becomes a north pole, repelling the approaching north pole. A south pole would pull the magnet in, increasing the change and violating conservation of energy. A complete circuit is all that is needed for an induced current; no battery is required.
+
+@mc
+(HL) A straight metal rod of length 0.40 m moves at 5.0 m s⁻¹ perpendicular to its length and perpendicular to a uniform magnetic field of 0.20 T. What emf is induced between the ends of the rod?
+A. 0.016 V
+B. 0.40 V
+C. 2.5 V
+D. 10 V
+= B | $\varepsilon = BvL = 0.20\times5.0\times0.40 = 0.40$ V. 0.016 V divides by $v$ instead of multiplying, 2.5 V divides by $L$, and 10 V divides by $B$.
+
+@mc
+(HL) The magnetic flux through a coil varies sinusoidally with time. At which instants is the induced emf zero?
+A. When the flux is zero
+B. When the flux is changing most rapidly
+C. When the flux has its maximum or minimum value
+D. At no instant, since the flux is always changing
+= C | The emf is proportional to the gradient of the flux–time graph. At a maximum or minimum of flux the gradient is momentarily zero, so the emf is zero. When the flux passes through zero it is changing fastest, which is where the emf is largest.
+
+@mc
+(HL) A simple generator coil rotates at a constant rate in a uniform magnetic field. The frequency of rotation is doubled. What happens to the peak emf and the period of the alternating emf?
+A. Peak emf doubles; period halves
+B. Peak emf doubles; period doubles
+C. Peak emf is unchanged; period halves
+D. Peak emf halves; period halves
+= A | Doubling the rotation frequency halves the time for a cycle (period) and makes the flux linkage change twice as fast, so by Faraday's law the peak emf doubles. A common error is to think only the period changes.
+
+@mc
+(HL) A coil of 200 turns and area $4.0 \times 10^{-3}$ m² is perpendicular to a uniform magnetic field. The field decreases uniformly from 0.50 T to zero in 0.050 s. What is the magnitude of the induced emf?
+A. 0.020 V
+B. 0.040 V
+C. 0.40 V
+D. 8.0 V
+= D | $\varepsilon = \dfrac{NA\Delta B}{\Delta t} = \dfrac{200\times4.0\times10^{-3}\times0.50}{0.050} = 8.0$ V. 0.040 V omits the number of turns, 0.40 V is the change in flux linkage (not divided by the time), and 0.020 V multiplies by the time instead of dividing.
+
+@mc
+(HL) A strong magnet is dropped down a long vertical copper tube and falls much more slowly than it would in air. Which explains this?
+A. The magnet is attracted to the copper, which is a magnetic material.
+B. Air trapped in the tube is compressed and slows the magnet down.
+C. Currents induced in the tube create fields that oppose the motion of the magnet.
+D. The copper shields the magnet from the Earth's gravitational field.
+= C | As the magnet falls, the flux through each section of the tube changes and eddy currents are induced. By Lenz's law their magnetic fields oppose the relative motion, producing an upward force on the magnet. Copper is not ferromagnetic, the tube is open at both ends, and gravity cannot be shielded.
+
+@mc
+(HL) A rectangular coil rotates at constant speed in a uniform magnetic field. At one instant the plane of the coil is parallel to the field. Which describes the flux linkage and the induced emf at this instant?
+A. Flux linkage maximum; emf maximum
+B. Flux linkage maximum; emf zero
+C. Flux linkage zero; emf zero
+D. Flux linkage zero; emf maximum
+= D | When the plane is parallel to the field, no field lines pass through the coil, so the flux linkage is zero. At this position the sides of the coil cut the field lines at the greatest rate (the flux linkage is changing fastest), so the emf is maximum. The flux linkage and emf are a quarter of a cycle out of phase.
+
+@mc
+(HL) A copper ring rests on top of a vertical solenoid, around its axis. The current in the solenoid is switched on. What happens to the ring at the moment of switching on?
+A. It is pulled down, because the induced current in the ring is in the same direction as the solenoid current.
+B. It is pushed up, because the induced current in the ring is opposite in direction to the solenoid current.
+C. It is pushed up, because the induced current in the ring is in the same direction as the solenoid current.
+D. It is not affected, because the ring and the solenoid are not electrically connected.
+= B | Switching on increases the flux through the ring. By Lenz's law the induced current flows in the opposite sense to the solenoid current, so as to oppose the increase. Opposite currents repel, so the ring jumps up. No electrical connection is needed, only a changing flux linkage.
+
+@sa 2
+(HL) Define magnetic flux and magnetic flux linkage.
+= Award [1] for: magnetic flux through an area is $\Phi = BA\cos\theta$, the product of the field strength and the area, where $\theta$ is the angle between the field and the normal to the area. Award [1] for: flux linkage is the product of the number of turns of a coil and the flux through each turn, $N\Phi$.
+
+@sa 2
+(HL) State Faraday's law and Lenz's law of electromagnetic induction.
+= Award [1] for: Faraday: the induced emf is equal to (proportional to) the rate of change of magnetic flux linkage. Award [1] for: Lenz: the direction of the induced emf (current) is such that its effects oppose the change that produced it.
+
+@sa 3
+(HL) A straight conductor of length $L$ moves at constant speed $v$ perpendicular to a uniform magnetic field $B$, sliding along two parallel rails that complete a circuit. Use Faraday's law to show that the emf induced is $\varepsilon = BvL$.
+= Award [1] for: in time $\Delta t$ the conductor moves $v\Delta t$, so the area of the circuit changes by $\Delta A = Lv\Delta t$. Award [1] for: the change in flux is $\Delta\Phi = B\Delta A = BLv\Delta t$. Award [1] for: $\varepsilon = \dfrac{\Delta\Phi}{\Delta t} = BvL$.
+
+@sa 3
+(HL) A bar magnet is pushed into a coil that is part of a closed circuit. Use this example to explain why Lenz's law is a consequence of conservation of energy.
+= Award [1] for: the induced current makes the coil behave like a magnet whose near pole repels the approaching magnet (opposes the motion). Award [1] for: so work must be done by the person pushing the magnet against this force. Award [1] for: this work is transferred to electrical energy (and then thermal energy in the circuit); if the induced pole attracted the magnet, kinetic and electrical energy would both increase with no energy input, which is impossible.
+
+@sa 3
+(HL) A circular coil of 150 turns and radius 0.030 m lies perpendicular to a magnetic field. The field increases uniformly from zero to 0.12 T in 0.040 s. The coil is connected in a circuit of total resistance 3.0 Ω. Calculate the induced emf and the induced current.
+= Award [1] for: $A = \pi\times0.030^2 = 2.83\times10^{-3}$ m². Award [1] for: $\varepsilon = \dfrac{NA\Delta B}{\Delta t} = \dfrac{150\times2.83\times10^{-3}\times0.12}{0.040} = 1.3$ V. Award [1] for: $I = \dfrac{1.27}{3.0} = 0.42$ A.
+
+@sa 2
+(HL) A generator coil rotating at frequency $f$ produces an alternating emf. Describe how the graph of emf against time changes when the frequency of rotation is doubled.
+= Award [1] for: the period halves (twice as many cycles in the same time). Award [1] for: the peak emf doubles, because the flux linkage changes twice as fast.
+
+@sa 3
+(HL) An aircraft with a wingspan of 40 m flies horizontally at 250 m s⁻¹ where the vertical component of the Earth's magnetic field is $4.0 \times 10^{-5}$ T. Calculate the emf induced between the wingtips and explain why this emf cannot be used to light a lamp connected between the wingtips by wires on board the aircraft.
+= Award [1] for: $\varepsilon = BvL = 4.0\times10^{-5}\times250\times40$. Award [1] for: $\varepsilon = 0.40$ V. Award [1] for: the connecting wires move with the aircraft through the same field, so the same emf is induced in them, opposing the emf of the wing; the net emf around the circuit is zero (no change of flux linkage of the circuit).
+
+@sa 2
+(HL) The flux linkage of a coil varies with time as $N\Phi = \Phi_0\cos(\omega t)$. Describe how the induced emf varies with time and state the relationship between the two graphs.
+= Award [1] for: the emf is minus the gradient of the flux linkage graph, so it varies sinusoidally (as a sine) with the same frequency. Award [1] for: the emf is zero when the flux linkage is maximum or minimum and is maximum when the flux linkage is zero: the two graphs are a quarter of a cycle ($\dfrac{\pi}{2}$) out of phase.
+
+@st 8 A rod sliding on rails
+A metal rod of length 0.25 m slides at a constant speed of 3.0 m s⁻¹ along two horizontal parallel rails, which are connected at one end by a 1.5 Ω resistor. A uniform vertical magnetic field of 0.40 T acts over the rails. The resistance of the rod and rails is negligible.
+(a) Calculate the emf induced in the rod. [1]
+(b) Calculate the current in the resistor. [1]
+(c) Use Lenz's law to explain the direction of the magnetic force on the rod. [2]
+(d) Calculate the force that must be applied to keep the rod moving at constant speed. [2]
+(e) Show that the rate of doing work by this applied force equals the power dissipated in the resistor. [2]
+= (a) Award [1] for: $\varepsilon = BvL = 0.40\times3.0\times0.25 = 0.30$ V.
+(b) Award [1] for: $I = \dfrac{0.30}{1.5} = 0.20$ A.
+(c) Award [1] for: the change producing the current is the motion of the rod (increasing area/flux of the circuit). Award [1] for: so the force on the current-carrying rod opposes the motion: it acts backwards along the rails, opposite to the velocity.
+(d) Award [1] for: $F = BIL = 0.40\times0.20\times0.25$. Award [1] for: $F = 0.020$ N in the direction of motion. ECF from (b).
+(e) Award [1] for: mechanical power $= Fv = 0.020\times3.0 = 0.060$ W. Award [1] for: electrical power $= \varepsilon I = 0.30\times0.20 = 0.060$ W (or $I^2R$); they are equal, as expected from conservation of energy.
+
+@st 7 Reading a flux linkage graph
+The flux linkage of a coil connected to a data logger changes as follows. From $t = 0$ to $t = 0.20$ s it increases uniformly from 0 to 0.060 Wb. From $t = 0.20$ s to $t = 0.50$ s it stays at 0.060 Wb. From $t = 0.50$ s to $t = 0.60$ s it decreases uniformly to zero.
+(a) Calculate the magnitude of the induced emf in each of the three time intervals. [3]
+(b) Describe the graph of induced emf against time from $t = 0$ to $t = 0.60$ s. [2]
+(c) Explain, with reference to Lenz's law, why the emf in the first interval and the emf in the last interval have opposite signs. [2]
+= (a) Award [1] for: 0 to 0.20 s: $\dfrac{0.060}{0.20} = 0.30$ V. Award [1] for: 0.20 to 0.50 s: 0 V (no change of flux linkage). Award [1] for: 0.50 to 0.60 s: $\dfrac{0.060}{0.10} = 0.60$ V.
+(b) Award [1] for: a constant value (rectangular block) of 0.30 V for the first 0.20 s, then zero until 0.50 s. Award [1] for: a constant block of 0.60 V of the opposite sign from 0.50 s to 0.60 s (twice as tall, half as wide; equal areas).
+(c) Award [1] for: the induced emf always opposes the change in flux linkage. Award [1] for: in the first interval the flux linkage increases and in the last it decreases, so the opposing emfs (and currents) are in opposite directions.
+
+@st 8 A magnet falling through a coil
+A bar magnet is dropped from rest so that it falls vertically through a short coil connected to a data logger. The graph of emf against time shows two pulses: a first pulse of one sign as the magnet enters the coil and a second pulse of opposite sign as it leaves. The second pulse has a larger peak value and is narrower than the first.
+(a) Explain why an emf is induced in the coil. [2]
+(b) Explain why the two pulses have opposite signs. [2]
+(c) Explain why the second pulse has a larger peak value and a shorter duration. [2]
+(d) The areas between each pulse and the time axis are equal. Explain why. [2]
+= (a) Award [1] for: as the magnet falls, the magnetic flux linking the coil changes. Award [1] for: by Faraday's law an emf equal to the rate of change of flux linkage is induced.
+(b) Award [1] for: the flux linkage increases as the magnet enters and decreases as it leaves. Award [1] for: by Lenz's law (or since $\varepsilon = -\dfrac{\Delta(N\Phi)}{\Delta t}$), opposite changes give emfs of opposite sign.
+(c) Award [1] for: the magnet accelerates, so it is moving faster when it leaves the coil. Award [1] for: the flux linkage changes at a greater rate, giving a larger emf, over a shorter time.
+(d) Award [1] for: the area under an emf–time graph equals the change in flux linkage, $\sum\varepsilon\Delta t = \Delta(N\Phi)$. Award [1] for: the flux linkage rises from (near) zero to the same maximum and then falls back to zero, so the two changes have equal magnitude.
+
+@st 9 A simple alternating current generator
+A rectangular coil rotates at a constant rate about an axis perpendicular to a uniform magnetic field. Its ends are connected to an external circuit through slip rings.
+(a) Explain how an alternating emf is produced. [3]
+(b) Describe the phase relationship between the flux linkage of the coil and the induced emf, and state the orientation of the coil when the emf is maximum. [2]
+(c) The coil is rotated at twice the frequency. State two changes to the graph of emf against time. [2]
+(d) Suggest two changes to the generator, other than the rotation frequency, that would increase the peak emf. [2]
+= (a) Award [1] for: as the coil rotates, the flux linkage $NBA\cos\theta$ changes continuously. Award [1] for: by Faraday's law an emf is induced equal to the rate of change of flux linkage. Award [1] for: the flux linkage alternately increases and decreases (and each side of the coil moves up then down through the field) so the emf reverses direction every half turn: it alternates (sinusoidally).
+(b) Award [1] for: they are a quarter of a cycle ($90^\circ$) out of phase: the emf is zero when the flux linkage is maximum and vice versa. Award [1] for: the emf is maximum when the plane of the coil is parallel to the field.
+(c) Award [1] for: the period halves (frequency doubles). Award [1] for: the peak emf doubles.
+(d) Award [1] each for any two: more turns on the coil; a larger coil area; a stronger magnetic field (stronger magnets); an iron core in the coil.
+
+@st 9 A square coil entering a magnetic field
+A square coil of 20 turns and side 0.10 m is pulled at a constant speed of 0.50 m s⁻¹ through a region of uniform magnetic field of 0.60 T. The field is perpendicular to the plane of the coil and occupies a region 0.30 m wide with sharp edges. The coil has a resistance of 2.0 Ω.
+(a) Calculate the emf induced in the coil while it is entering the field. [2]
+(b) Calculate the time taken for the coil to enter the field completely. [1]
+(c) State and explain the emf while the coil is completely inside the field. [2]
+(d) Compare the emf as the coil leaves the field with the emf as it enters. [2]
+(e) Calculate the energy dissipated in the coil while it enters the field. [2]
+= (a) Award [1] for: only the leading side cuts the field: $\varepsilon = NBvL = 20\times0.60\times0.50\times0.10$. Award [1] for: $\varepsilon = 0.60$ V.
+(b) Award [1] for: $t = \dfrac{0.10}{0.50} = 0.20$ s.
+(c) Award [1] for: zero. Award [1] for: the flux linkage is constant while the coil is entirely within the uniform field (the emfs in the two sides cancel).
+(d) Award [1] for: the same magnitude, 0.60 V (same speed and side length). Award [1] for: opposite sign/direction, because the flux linkage is now decreasing (Lenz's law).
+(e) Award [1] for: $P = \dfrac{\varepsilon^2}{R} = \dfrac{0.60^2}{2.0} = 0.18$ W. Award [1] for: $E = Pt = 0.18\times0.20 = 0.036$ J. ECF from (a) and (b). Accept $W = Fd$ with $F = NBIL = 0.36$ N and $d = 0.10$ m.

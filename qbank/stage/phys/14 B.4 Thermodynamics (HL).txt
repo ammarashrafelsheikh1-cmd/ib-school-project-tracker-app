@@ -1,0 +1,208 @@
+title: B.4 Thermodynamics (HL)
+subject: IB Physics HL · Original question bank
+note: All of B.4 is additional higher level content, so every question is marked (HL). Covers the first law, work done by a gas and p–V diagrams (described with coordinates), isovolumetric, isobaric, isothermal and adiabatic processes, the second law, entropy, cyclic processes, heat engines and the Carnot cycle. Sign convention: Q = ΔU + W, where Q is the energy transferred to the gas by heating and W is the work done by the gas. Data-booklet constants used: R = 8.31 J K⁻¹ mol⁻¹ and k_B = 1.38 × 10⁻²³ J K⁻¹.
+intro: First law: $Q = \Delta U + W$. For an ideal monatomic gas $U = \dfrac{3}{2}nRT$, so $\Delta U = \dfrac{3}{2}nR\Delta T = \dfrac{3}{2}\Delta(pV)$.
+intro: Work done by a gas at constant pressure: $W = p\Delta V$. In general W is the area under the p–V graph; for a cycle, the net work is the area enclosed (positive for a clockwise cycle).
+intro: Isovolumetric: $W = 0$. Isobaric: $W = p\Delta V$. Isothermal: $\Delta U = 0$, so $Q = W$. Adiabatic: $Q = 0$, so $W = -\Delta U$, and for a monatomic ideal gas $pV^{5/3}$ = constant.
+intro: Entropy: $\Delta S = \dfrac{\Delta Q}{T}$ for energy transferred at temperature T; statistically $S = k_B\ln\Omega$. The entropy of an isolated system never decreases (second law).
+intro: Efficiency $\eta = \dfrac{\text{useful work}}{\text{energy input}}$; Carnot (maximum) efficiency $\eta_{\text{Carnot}} = 1 - \dfrac{T_c}{T_h}$ with temperatures in kelvin.
+
+@mc
+(HL) A gas absorbs 500 J of energy by heating and does 200 J of work on its surroundings. What is the change in its internal energy?
+A. −700 J
+B. −300 J
+C. +300 J
+D. +700 J
+= C | $\Delta U = Q - W = 500 - 200 = +300$ J. +700 J adds the work instead of subtracting it; the negative values reverse the sign convention for Q.
+
+@mc
+(HL) A gas expands at a constant pressure of $2.0\times10^5$ Pa from a volume of $1.5\times10^{-3}$ m³ to $4.0\times10^{-3}$ m³. What is the work done by the gas?
+A. 300 J
+B. 500 J
+C. 800 J
+D. $5.0\times10^{5}$ J
+= B | $W = p\Delta V = 2.0\times10^5 \times 2.5\times10^{-3} = 500$ J. 300 J and 800 J use the initial or final volume instead of the change; $5.0\times10^{5}$ J treats the volumes as if they were in m³ without the factor $10^{-3}$.
+
+@mc
+(HL) An ideal monatomic gas is compressed adiabatically to half its original volume. What is $\dfrac{\text{final pressure}}{\text{initial pressure}}$?
+A. 0.315
+B. 1.59
+C. 2.00
+D. 3.17
+= D | $pV^{5/3}$ = constant, so $\dfrac{p_2}{p_1} = 2^{5/3} = 3.17$. 2.00 is the isothermal result, which ignores the temperature rise; 1.59 ($2^{2/3}$) is the temperature ratio; 0.315 inverts the ratio.
+
+@mc
+(HL) An ideal gas expands isothermally. Which statement is correct?
+A. The energy transferred to the gas by heating equals the work done by the gas
+B. No energy is transferred to or from the gas by heating during the expansion
+C. The internal energy of the gas increases by the work done by the gas
+D. The pressure of the gas stays constant as the volume increases
+= A | At constant temperature the internal energy of an ideal gas is constant, so $\Delta U = 0$ and $Q = W$. No heating would describe an adiabatic change; the pressure falls as $p \propto 1/V$; and the internal energy does not change.
+
+@mc
+(HL) 0.50 kg of ice melts at 0 °C. The specific latent heat of fusion of ice is $3.34\times10^5$ J kg⁻¹. What is the entropy change of the ice?
+A. 0.612 J K⁻¹
+B. 612 J K⁻¹
+C. $1.67\times10^{5}$ J K⁻¹
+D. $4.56\times10^{7}$ J K⁻¹
+= B | $\Delta S = \dfrac{Q}{T} = \dfrac{0.50 \times 3.34\times10^5}{273} = 612$ J K⁻¹. 0.612 uses Q in kJ; $1.67\times10^{5}$ is the energy, not the entropy change; $4.56\times10^{7}$ multiplies by T instead of dividing. Substituting 0 °C into the formula is impossible, which shows that T must be in kelvin.
+
+@mc
+(HL) During a process the number of microstates available to a system increases by a factor of 1000. What is the increase in the entropy of the system?
+A. $1.38\times10^{-23}$ J K⁻¹
+B. $4.14\times10^{-23}$ J K⁻¹
+C. $9.53\times10^{-23}$ J K⁻¹
+D. $1.38\times10^{-20}$ J K⁻¹
+= C | $\Delta S = k_B\ln\dfrac{\Omega_2}{\Omega_1} = 1.38\times10^{-23} \times \ln 1000 = 9.53\times10^{-23}$ J K⁻¹. Using $\log_{10}$ gives $4.14\times10^{-23}$; multiplying $k_B$ by 1000 gives $1.38\times10^{-20}$; $k_B$ alone ignores the factor.
+
+@mc
+(HL) A heat engine operates between a hot reservoir at 527 °C and a cold reservoir at 27 °C. What is the maximum possible efficiency of the engine?
+A. 0.051
+B. 0.375
+C. 0.625
+D. 0.949
+= C | $\eta_{\text{Carnot}} = 1 - \dfrac{300}{800} = 0.625$. Using Celsius temperatures gives 0.949; 0.375 is $T_c/T_h$, the fraction of the input rejected; 0.051 is the Celsius ratio $27/527$.
+
+@mc
+(HL) A heat engine has an efficiency of 0.30 and a useful power output of 45 kW. At what rate does it take in energy from the hot reservoir?
+A. 13.5 kW
+B. 64 kW
+C. 105 kW
+D. 150 kW
+= D | $P_{\text{in}} = \dfrac{P_{\text{out}}}{\eta} = \dfrac{45}{0.30} = 150$ kW. 105 kW is the rate at which energy is rejected to the cold reservoir; 13.5 kW multiplies by the efficiency instead of dividing; 64 kW divides by 0.70.
+
+@mc
+(HL) An ideal gas is taken round the cycle P → Q → R → S → P, where the coordinates (V / 10⁻³ m³, p / 10⁵ Pa) are P (1.0, 1.0), Q (1.0, 3.0), R (3.0, 3.0) and S (3.0, 1.0). What is the net work in one cycle?
+A. 200 J done by the gas
+B. 400 J done by the gas
+C. 400 J done on the gas
+D. 600 J done by the gas
+= B | The gas expands at the higher pressure (Q → R) and is compressed at the lower pressure (S → P), so the cycle is clockwise and net work is done by the gas, equal to the enclosed area: $(3.0 - 1.0)\times10^{-3} \times (3.0 - 1.0)\times10^{5} = 400$ J. 600 J is only the work done during Q → R; the gas does net work on the surroundings, not the reverse; 200 J halves the area.
+
+@mc
+(HL) Which is a statement of the second law of thermodynamics?
+A. No heat engine operating in a cycle can convert all of the energy it takes in from a hot reservoir into work
+B. Energy cannot be created or destroyed, but it can be transferred from one form to another
+C. The internal energy of an isolated system can never increase in any thermodynamic process
+D. The entropy of every part of a system must increase whenever an irreversible change occurs
+= A | This is the Kelvin form of the second law. Conservation of energy is the first law; the internal energy of an isolated system is constant, not "never increasing"; and the second law refers to the total entropy of an isolated system, as local entropy can decrease (for example in a refrigerator or a growing crystal).
+
+@mc
+(HL) 100 J of energy is transferred by heating from a large body at 400 K to a large body at 200 K. The temperatures of the bodies do not change significantly. What is the total change in entropy of the two bodies?
+A. −0.75 J K⁻¹
+B. −0.25 J K⁻¹
+C. 0
+D. +0.25 J K⁻¹
+= D | $\Delta S = -\dfrac{100}{400} + \dfrac{100}{200} = -0.25 + 0.50 = +0.25$ J K⁻¹. −0.25 J K⁻¹ considers only the hot body; zero would describe a reversible process, but heat flow across a finite temperature difference is irreversible; −0.75 J K⁻¹ gets the sign of the cold body's change wrong.
+
+@mc
+(HL) 0.20 mol of an ideal monatomic gas is heated at constant volume so that its temperature rises by 50 K. How much energy is transferred to the gas?
+A. 83 J
+B. 125 J
+C. 208 J
+D. 623 J
+= B | At constant volume $W = 0$, so $Q = \Delta U = \dfrac{3}{2}nR\Delta T = 1.5 \times 0.20 \times 8.31 \times 50 = 125$ J. 83 J is $nR\Delta T$; 208 J is $\frac{5}{2}nR\Delta T$, the value at constant pressure; 623 J omits the amount of gas, 0.20 mol.
+
+@sa 3
+(HL) A gas in a cylinder is compressed rapidly by a piston, so that there is no time for energy transfer by heating. Use the first law of thermodynamics to explain why the temperature of the gas increases.
+= The process is adiabatic, so $Q = 0$ [1]; work is done on the gas, so W (by the gas) is negative and $\Delta U = -W$ is positive [1]; the internal energy of an ideal gas is the kinetic energy of its molecules, so the mean kinetic energy and hence the temperature increase [1].
+
+@sa 2
+(HL) An ideal gas expands slowly at constant temperature while doing 350 J of work. Determine the energy transferred to the gas by heating, and state the change in its internal energy.
+= The temperature is constant, so the internal energy of the ideal gas is unchanged: $\Delta U = 0$ [1]; $Q = \Delta U + W = 350$ J transferred to the gas [1].
+
+@sa 3
+(HL) An ideal monatomic gas at a pressure of $1.0\times10^5$ Pa, a volume of $2.0\times10^{-3}$ m³ and a temperature of 300 K is compressed adiabatically to a volume of $5.0\times10^{-4}$ m³. Calculate the final pressure and the final temperature.
+= $p_2 = p_1\left(\dfrac{V_1}{V_2}\right)^{5/3} = 1.0\times10^5 \times 4^{5/3}$ [1] $= 1.0\times10^6$ Pa [1]; $T_2 = T_1 \times \dfrac{p_2V_2}{p_1V_1} = 300 \times \dfrac{1.0\times10^6 \times 5.0\times10^{-4}}{1.0\times10^5 \times 2.0\times10^{-3}} = 760$ K [1]. Accept 756 K.
+
+@sa 3
+(HL) In one cycle, an engine takes in 2000 J from a hot reservoir at 500 K, does 800 J of work and rejects 1200 J to a cold reservoir at 300 K. Determine the total entropy change of the two reservoirs in one cycle and comment on your answer.
+= Hot reservoir: $-\dfrac{2000}{500} = -4.0$ J K⁻¹; cold reservoir: $+\dfrac{1200}{300} = +4.0$ J K⁻¹ [1]; total change $= 0$ [1]; this is the limit allowed by the second law, so the engine is reversible: its efficiency 0.40 equals the Carnot efficiency $1 - 300/500$ [1].
+
+@sa 3
+(HL) A gas is held in one half of an insulated container by a partition. The partition is removed and the gas spreads to fill the whole container. Use $S = k_B\ln\Omega$ to explain why the entropy of the gas increases and why the process is irreversible.
+= With twice the volume available, each molecule has many more possible positions, so the number of microstates Ω of the gas increases enormously [1]; since $S = k_B\ln\Omega$, the entropy increases [1]; the reverse change (all molecules returning to one half) corresponds to a fall in entropy of an isolated system, which is so improbable that it never occurs in practice [1].
+
+@sa 3
+(HL) In a power station, steam enters the turbine at 820 K and leaves to a condenser at 310 K. The overall efficiency of the station is 0.38. Calculate the Carnot efficiency for these temperatures and suggest two reasons why the actual efficiency is lower.
+= $\eta_{\text{Carnot}} = 1 - \dfrac{310}{820} = 0.62$ [1]; any two of: friction in the turbine and generator; energy lost by heating the surroundings (pipes, boiler exhaust); the processes are not reversible because heat flows across finite temperature differences; electrical resistance losses in the generator [2].
+
+@sa 3
+(HL) An ideal monatomic gas expands at a constant pressure of $1.2\times10^5$ Pa from a volume of $2.0\times10^{-3}$ m³ to $5.0\times10^{-3}$ m³. Determine the energy transferred to the gas by heating.
+= $W = p\Delta V = 1.2\times10^5 \times 3.0\times10^{-3} = 360$ J [1]; $\Delta U = \dfrac{3}{2}p\Delta V = 540$ J [1]; $Q = \Delta U + W = 900$ J [1].
+
+@sa 3
+(HL) A refrigerator transfers energy from its cold interior to the warmer kitchen. Explain why this does not violate the second law of thermodynamics.
+= The Clausius form of the second law states that energy cannot flow from a colder to a hotter body without work being done (spontaneously) [1]; the refrigerator's compressor does work on the refrigerant, supplied by electrical energy [1]; the energy delivered to the kitchen exceeds the energy removed from the interior, so the entropy gained by the kitchen is at least as large as the entropy lost by the interior and the total entropy does not decrease [1].
+
+@st 10 A rectangular cycle
+0.040 mol of an ideal monatomic gas is taken round the cycle A → B → C → D → A. The coordinates (V / 10⁻³ m³, p / 10⁵ Pa) are A (1.0, 1.0), B (1.0, 3.0), C (3.0, 3.0) and D (3.0, 1.0). A → B and C → D are isovolumetric; B → C and D → A are isobaric. The temperature at A is 300 K.
+(a) Determine the temperatures at B, C and D. [2]
+(b) Calculate the net work done by the gas in one cycle. [2]
+(c) Calculate the energy transferred to the gas by heating during A → B and during B → C. [3]
+(d) Hence determine the efficiency of the cycle. Assume energy is taken in only during A → B and B → C. [1]
+(e) Calculate the Carnot efficiency for an engine working between the highest and lowest temperatures of this cycle, and explain why the cycle cannot reach it. [2]
+= (a) $T \propto pV$: $T_B = 3 \times 300 = 900$ K; $T_C = 9 \times 300 = 2700$ K; $T_D = 3 \times 300 = 900$ K. [2] for all three, [1] for two.
+(b) Area enclosed $= (2.0\times10^{-3})(2.0\times10^{5})$ [1] $= 400$ J [1].
+(c) A → B: $Q = \Delta U = \dfrac{3}{2}V\Delta p = 1.5 \times 1.0\times10^{-3} \times 2.0\times10^5 = 300$ J [1]; B → C: $\Delta U = \dfrac{3}{2}p\Delta V = 900$ J and $W = 600$ J [1], so $Q = 1500$ J [1].
+(d) $\eta = \dfrac{400}{1800} = 0.22$ [1]. Allow ECF.
+(e) $\eta_{\text{Carnot}} = 1 - \dfrac{300}{2700} = 0.89$ [1]; energy is transferred at many different temperatures (not only at the hottest) and heat flows across finite temperature differences, so the cycle is irreversible / not a Carnot cycle [1].
+
+@st 9 Compression in a diesel engine
+In an idealised diesel engine, air is compressed adiabatically from a volume of $5.0\times10^{-4}$ m³ to one sixteenth of that volume. The initial pressure is $1.0\times10^5$ Pa and the initial temperature is 300 K. Treat the air as an ideal monatomic gas.
+(a) Determine the temperature after compression. [2]
+(b) Determine the pressure after compression. [2]
+(c) Suggest why no spark plug is needed to ignite the fuel. [1]
+(d) Explain why the compression can be treated as adiabatic. [2]
+(e) Calculate the work done on the gas during the compression. [2]
+= (a) $TV^{2/3}$ = constant (or use $pV^{5/3}$ and $pV = nRT$) [1]; $T = 300 \times 16^{2/3} = 1.9\times10^{3}$ K [1].
+(b) $p = 1.0\times10^5 \times 16^{5/3}$ [1] $= 1.0\times10^7$ Pa [1].
+(c) The air is far hotter than the ignition temperature of the fuel, which ignites when it is injected [1].
+(d) The compression happens very quickly [1], so there is no time for significant energy transfer by heating through the cylinder walls ($Q \approx 0$) [1].
+(e) $n = \dfrac{pV}{RT} = 0.0201$ mol [1]; work done on gas $= \Delta U = \dfrac{3}{2}nR\Delta T = 1.5 \times 0.0201 \times 8.31 \times 1605 = 4.0\times10^{2}$ J [1]. Allow ECF from (a).
+
+@st 8 A Carnot engine
+A Carnot engine operates between a hot reservoir at 600 K and a cold reservoir at 300 K. In each cycle it takes in 2400 J from the hot reservoir.
+(a) Describe the four stages of the Carnot cycle, stating for each whether the gas is heated, cooled or neither. [4]
+(b) Calculate the work done by the engine in one cycle. [2]
+(c) Show that the total entropy change of the reservoirs in one cycle is zero. [2]
+= (a) Isothermal expansion at 600 K: energy taken in from the hot reservoir [1]; adiabatic expansion: no heat transfer, temperature falls to 300 K [1]; isothermal compression at 300 K: energy given out to the cold reservoir [1]; adiabatic compression: no heat transfer, temperature rises back to 600 K [1].
+(b) $\eta = 1 - \dfrac{300}{600} = 0.50$ [1]; $W = 0.50 \times 2400 = 1200$ J [1].
+(c) Energy rejected $= 2400 - 1200 = 1200$ J [1]; $\Delta S = -\dfrac{2400}{600} + \dfrac{1200}{300} = -4.0 + 4.0 = 0$ [1].
+
+@st 7 Counting microstates
+Four identical gas molecules move randomly in a box divided into a left half and a right half by an imaginary line. A microstate specifies which half each individual molecule is in.
+(a) State the number of microstates in which all four molecules are in the left half, and the number in which two are in each half. [2]
+(b) Calculate the difference in entropy between the arrangement "two in each half" and "all four in the left half". [2]
+(c) One mole of an ideal gas doubles its volume in a free expansion. Each molecule then has twice as many possible positions. Show that the entropy increase is about 5.8 J K⁻¹. [2]
+(d) Use your answers to explain why a gas spreading out is described as irreversible. [1]
+= (a) 1 [1]; 6 (= $\binom{4}{2}$) [1].
+(b) $\Delta S = k_B\ln 6 - k_B\ln 1$ [1] $= 2.5\times10^{-23}$ J K⁻¹ [1].
+(c) $\Omega$ increases by a factor $2^{N_A}$ [1]; $\Delta S = N_Ak_B\ln 2 = R\ln 2 = 8.31 \times 0.693 = 5.8$ J K⁻¹ [1].
+(d) For a large number of molecules the spread-out state has overwhelmingly more microstates, so the return to the original state is so improbable that it is never observed [1].
+
+@st 8 A coal-fired power station
+A power station produces 600 MW of electrical power with an overall efficiency of 0.36. Steam enters the turbines at 830 K. The waste energy is removed by river water at 300 K, whose temperature rises by 8.0 K as it passes through the condensers. The specific heat capacity of water is 4180 J kg⁻¹ K⁻¹.
+(a) Calculate the rate at which energy is supplied by the fuel and the rate at which energy is rejected. [2]
+(b) Assuming all the rejected energy goes into the river water, determine the mass of water that must flow through the condensers each second. [2]
+(c) Calculate the maximum possible efficiency for these temperatures. [1]
+(d) Estimate the rate at which the entropy of the river increases. [2]
+(e) Suggest one way of making use of the rejected energy. [1]
+= (a) Input $= \dfrac{600}{0.36} = 1.67\times10^{3}$ MW [1]; rejected $= 1667 - 600 = 1.07\times10^{3}$ MW [1].
+(b) $\dfrac{\Delta m}{\Delta t} = \dfrac{1.07\times10^9}{4180 \times 8.0}$ [1] $= 3.2\times10^{4}$ kg s⁻¹ [1]. Allow ECF from (a).
+(c) $1 - \dfrac{300}{830} = 0.64$ [1].
+(d) $\dfrac{\Delta S}{\Delta t} = \dfrac{1.07\times10^9}{300}$ [1] $= 3.6\times10^{6}$ W K⁻¹ (J K⁻¹ s⁻¹) [1]. Accept using a mean water temperature of 304 K.
+(e) Use it for district heating of nearby buildings, greenhouses or industrial processes (combined heat and power) [1].
+
+@st 8 Isothermal and adiabatic expansions
+An ideal monatomic gas at 400 K has a pressure of $4.0\times10^5$ Pa and a volume of $1.0\times10^{-3}$ m³. It expands to a volume of $4.0\times10^{-3}$ m³, either isothermally or adiabatically.
+(a) Calculate the final pressure for the isothermal expansion. [1]
+(b) Calculate the final pressure for the adiabatic expansion. [2]
+(c) Calculate the final temperature for the adiabatic expansion. [2]
+(d) Explain, with reference to the p–V curves, which expansion does more work. [2]
+(e) State where the energy for the work done comes from in the adiabatic expansion. [1]
+= (a) $p = 4.0\times10^5 \times \dfrac{1}{4} = 1.0\times10^5$ Pa [1].
+(b) $p = 4.0\times10^5 \times \left(\dfrac{1}{4}\right)^{5/3}$ [1] $= 4.0\times10^4$ Pa [1].
+(c) $T = 400 \times \dfrac{p_2V_2}{p_1V_1} = 400 \times \dfrac{4.0\times10^4 \times 4.0\times10^{-3}}{4.0\times10^5 \times 1.0\times10^{-3}}$ [1] $= 160$ K [1]. Accept 159 K.
+(d) The adiabatic curve falls more steeply, so at every volume beyond the start the adiabatic pressure is lower [1]; the area under the isothermal curve is larger, so the isothermal expansion does more work [1].
+(e) From the internal energy of the gas (it cools as it does work) [1].

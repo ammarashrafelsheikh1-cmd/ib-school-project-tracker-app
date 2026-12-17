@@ -1,0 +1,272 @@
+title: Sine rule, cosine rule, area of a triangle, bearings and elevation
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 3.2–3.3: the sine rule (including the ambiguous case), the cosine rule, area $=\tfrac12ab\sin C$, bearings and angles of elevation and depression. Angles are in degrees. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given. Give lengths to 3 s.f. and angles to 1 d.p.
+intro: Sine rule: $\dfrac{a}{\sin A}=\dfrac{b}{\sin B}=\dfrac{c}{\sin C}$; use it when you know a side and its opposite angle.
+intro: Cosine rule: $c^2=a^2+b^2-2ab\cos C$, or $\cos C=\dfrac{a^2+b^2-c^2}{2ab}$; use it for two sides and the included angle, or for three sides.
+intro: Area of a triangle $=\tfrac12ab\sin C$, where $C$ is the angle between sides $a$ and $b$.
+intro: Ambiguous case: given $a$, $b$ and the non-included acute angle $A$, there are two triangles when $b\sin A<a<b$, one when $a=b\sin A$ or $a\geq b$, and none when $a<b\sin A$. Since $\sin\theta=\sin(180^\circ-\theta)$, check whether the obtuse angle is possible.
+intro: Bearings are measured clockwise from north and written with three figures (e.g. $065^\circ$). The back bearing differs by $180^\circ$. Angles of elevation and depression are measured from the horizontal.
+
+@mc
+[Calculator] In triangle $ABC$, $BC=7$ cm, $AC=5$ cm and angle $A=40^\circ$. What is the size of angle $B$?
+A. $27.3^\circ$
+B. $64.1^\circ$
+C. $112.7^\circ$
+D. $152.7^\circ$
+= A | $\sin B=\dfrac{5\sin40^\circ}{7}=0.4591$, so $B=27.3^\circ$. The obtuse value $180^\circ-27.3^\circ=152.7^\circ$ is impossible because $40^\circ+152.7^\circ>180^\circ$ (and $B$ is opposite the shorter side, so $B<A$). $64.1^\circ$ comes from inverting the ratio ($\tfrac{7\sin40^\circ}{5}$), and $112.7^\circ$ is angle $C$, not angle $B$.
+
+@mc
+In triangle $ABC$, angle $A=30^\circ$ and $AC=10$ cm. For which length of $BC$ are there exactly two possible triangles?
+A. $4$ cm
+B. $5$ cm
+C. $7$ cm
+D. $12$ cm
+= C | The distance from $C$ to the line through $A$ is $10\sin30^\circ=5$ cm. Two triangles exist when $5<BC<10$, so $BC=7$ cm gives two. With $BC=4$ cm no triangle exists, with $BC=5$ cm there is exactly one (right-angled at $B$), and with $BC=12$ cm the second intersection lies on the wrong side of $A$, so only one triangle exists.
+
+@mc
+[Calculator] A triangle has sides of length $5$ cm, $7$ cm and $8$ cm. What is the size of the angle opposite the side of length $7$ cm?
+A. $38.2^\circ$
+B. $60.0^\circ$
+C. $81.8^\circ$
+D. $120.0^\circ$
+= B | $\cos\theta=\dfrac{5^2+8^2-7^2}{2\times5\times8}=\dfrac{40}{80}=\dfrac12$, so $\theta=60^\circ$. $38.2^\circ$ is the angle opposite the side $5$ cm and $81.8^\circ$ is the angle opposite $8$ cm; $120^\circ$ comes from a sign slip giving $\cos\theta=-\tfrac12$.
+
+@mc
+[No calculator] Two sides of a triangle are $8$ cm and $10$ cm, and the angle between them is $150^\circ$. What is the area of the triangle?
+A. $20\ \text{cm}^2$
+B. $20\sqrt3\ \text{cm}^2$
+C. $40\ \text{cm}^2$
+D. $40\sqrt3\ \text{cm}^2$
+= A | Area $=\tfrac12\times8\times10\times\sin150^\circ=40\times\tfrac12=20$. $20\sqrt3$ uses $\cos30^\circ$ (or $|\cos150^\circ|$) instead of $\sin150^\circ$, $40$ forgets the factor $\tfrac12$, and $40\sqrt3$ makes both errors.
+
+@mc
+The bearing of $B$ from $A$ is $065^\circ$. What is the bearing of $A$ from $B$?
+A. $025^\circ$
+B. $115^\circ$
+C. $245^\circ$
+D. $295^\circ$
+= C | The back bearing differs by $180^\circ$: $065^\circ+180^\circ=245^\circ$. $115^\circ$ is $180^\circ-065^\circ$, $295^\circ$ is $360^\circ-065^\circ$ (a reflection, not a reversal), and $025^\circ$ is the complement of $65^\circ$.
+
+@mc
+[Calculator] From the top of a vertical cliff $80$ m high, the angle of depression of a boat is $12^\circ$. The foot of the cliff and the boat are at sea level. How far is the boat from the foot of the cliff?
+A. $17.0$ m
+B. $78.3$ m
+C. $81.8$ m
+D. $376$ m
+= D | The angle of depression equals the angle of elevation of the cliff top from the boat, so $\tan12^\circ=\dfrac{80}{d}$ and $d=\dfrac{80}{\tan12^\circ}=376$ m. $17.0$ m comes from $80\tan12^\circ$, which treats $12^\circ$ as the angle at the cliff top measured from the vertical; $78.3$ m ($80\cos12^\circ$) and $81.8$ m ($\tfrac{80}{\cos12^\circ}$) treat the cliff as the hypotenuse or as the side adjacent to the $12^\circ$ angle.
+
+@sa 4
+[Calculator] In triangle $ABC$, angle $A=48^\circ$, angle $B=71^\circ$ and $AB=12$ cm. Find the length of $BC$.
+= Angle $C=180^\circ-48^\circ-71^\circ=61^\circ$ A1
+$\dfrac{BC}{\sin48^\circ}=\dfrac{12}{\sin61^\circ}$ M1A1
+$BC=10.2$ cm (10.196…) A1
+
+@sa 6
+[Calculator] In triangle $ABC$, $BC=8$ cm, $AC=12$ cm and angle $A=35^\circ$.
+(a) Find the two possible values of angle $B$. [3]
+(b) Find the length of $AB$ in each case. [3]
+= (a) $\dfrac{\sin B}{12}=\dfrac{\sin35^\circ}{8}$ M1
+$\sin B=0.8604$, so $B=59.4^\circ$ A1 or $B=180^\circ-59.4^\circ=120.6^\circ$ A1
+(both are valid since $35^\circ+120.6^\circ<180^\circ$)
+(b) $C=85.6^\circ$ or $C=24.4^\circ$ M1
+$AB=\dfrac{8\sin85.6^\circ}{\sin35^\circ}=13.9$ cm A1 and $AB=\dfrac{8\sin24.4^\circ}{\sin35^\circ}=5.75$ cm A1
+
+@sa 4
+[No calculator] In triangle $PQR$, $PQ=3$ cm, $PR=5$ cm and angle $QPR=120^\circ$.
+(a) Find $QR$. [2]
+(b) Find the exact area of the triangle. [2]
+= (a) $QR^2=9+25-2\times3\times5\cos120^\circ=34+15$ M1
+$QR=7$ cm A1
+(b) $\tfrac12\times3\times5\times\sin120^\circ$ M1 $=\dfrac{15\sqrt3}{4}\ \text{cm}^2$ A1
+
+@sa 5
+[Calculator] Triangle $PQR$ has area $30\ \text{cm}^2$, with $PQ=8$ cm and $PR=10$ cm.
+(a) Find the two possible values of angle $QPR$. [3]
+(b) Find the length of $QR$ when angle $QPR$ is obtuse. [2]
+= (a) $\tfrac12\times8\times10\sin P=30$ M1, so $\sin P=0.75$ A1
+$P=48.6^\circ$ or $P=131.4^\circ$ A1
+(b) $QR^2=64+100-160\cos131.4^\circ$ M1
+$QR=16.4$ cm A1
+
+@sa 5
+[Calculator] A ship leaves port $P$ and sails $12$ km on a bearing of $040^\circ$ to a point $Q$, then sails $9$ km on a bearing of $130^\circ$ to a point $R$.
+(a) Show that angle $PQR=90^\circ$. [2]
+(b) Find the distance $PR$. [1]
+(c) Find the bearing of $R$ from $P$. [2]
+= (a) The bearing of $P$ from $Q$ is $220^\circ$ M1
+Angle $PQR=220^\circ-130^\circ=90^\circ$ A1 AG
+(b) $PR=\sqrt{12^2+9^2}=15$ km A1
+(c) Angle $QPR=\tan^{-1}\dfrac{9}{12}=36.9^\circ$ M1
+Bearing $=040^\circ+36.9^\circ=076.9^\circ$ (accept $077^\circ$) A1
+
+@sa 5
+[Calculator] From a point $A$ on level ground, the angle of elevation of the top $T$ of a tower is $28^\circ$. After walking $50$ m directly towards the tower to a point $B$, the angle of elevation is $41^\circ$. Find the height of the tower.
+= In triangle $ABT$: angle $ABT=180^\circ-41^\circ=139^\circ$, so angle $ATB=13^\circ$ A1
+$\dfrac{BT}{\sin28^\circ}=\dfrac{50}{\sin13^\circ}$ M1
+$BT=104.3$ m A1
+Height $=BT\sin41^\circ$ M1 $=68.5$ m A1
+Accept the method $h=x\tan41^\circ=(x+50)\tan28^\circ$, giving $x=78.8$ m.
+
+@sa 6
+[No calculator] A triangle has sides $4$, $5$ and $6$ units. Let $\alpha$ be its smallest angle and $\gamma$ its largest angle.
+(a) Show that $\cos\gamma=\tfrac18$. [2]
+(b) Find $\cos\alpha$. [2]
+(c) Hence show that $\gamma=2\alpha$. [2]
+= (a) $\gamma$ is opposite the side $6$ R1: $\cos\gamma=\dfrac{16+25-36}{2\times4\times5}=\dfrac{5}{40}=\dfrac18$ A1 AG
+(b) $\alpha$ is opposite the side $4$: $\cos\alpha=\dfrac{25+36-16}{2\times5\times6}$ M1 $=\dfrac{45}{60}=\dfrac34$ A1
+(c) $\cos2\alpha=2\cos^2\alpha-1=2\times\dfrac{9}{16}-1$ M1 $=\dfrac18=\cos\gamma$ A1
+Since $2\alpha$ and $\gamma$ are both between $0^\circ$ and $180^\circ$, where cosine is one-to-one, $\gamma=2\alpha$ AG
+
+@sa 6
+[Calculator] A quadrilateral field $ABCD$ has $AB=6$ m, $BC=9$ m, angle $ABC=110^\circ$, $CD=7$ m and angle $ACD=50^\circ$, with $B$ and $D$ on opposite sides of $AC$.
+(a) Find the length of the diagonal $AC$. [2]
+(b) Find the area of the field. [4]
+= (a) $AC^2=36+81-108\cos110^\circ$ M1
+$AC=12.4$ m (12.407…) A1
+(b) Area $ABC=\tfrac12\times6\times9\sin110^\circ=25.37$ M1A1
+Area $ACD=\tfrac12\times12.407\times7\sin50^\circ=33.27$ A1
+Total $=58.6\ \text{m}^2$ A1
+
+@sa 4
+[Calculator] An aircraft flies at a constant height of $1200$ m. The pilot sees two ships due ahead, in the same vertical plane as the aircraft, at angles of depression of $35^\circ$ and $22^\circ$. Find the distance between the ships.
+= Horizontal distance to the nearer ship $=\dfrac{1200}{\tan35^\circ}=1713.8$ m M1A1
+To the farther ship $=\dfrac{1200}{\tan22^\circ}=2970.1$ m A1
+Distance $=1256$ m ($1260$ m to 3 s.f.) A1
+
+@sa 5
+[No calculator] In triangle $ABC$, $AB=x$ cm, $AC=2x$ cm, angle $BAC=60^\circ$ and $BC=\sqrt{27}$ cm.
+(a) Find the value of $x$. [3]
+(b) Find the exact area of the triangle. [2]
+= (a) $27=x^2+4x^2-2\times x\times2x\cos60^\circ$ M1
+$27=3x^2$ A1
+$x=3$ A1 (reject $x=-3$)
+(b) $\tfrac12\times3\times6\times\sin60^\circ$ M1 $=\dfrac{9\sqrt3}{2}\ \text{cm}^2$ A1
+Note: since $AB^2+BC^2=9+27=36=AC^2$, the triangle is right-angled at $B$; accept $\tfrac12\times3\times\sqrt{27}$.
+
+@sa 3
+[No calculator] In triangle $ABC$, angle $A=30^\circ$, angle $B=45^\circ$ and $BC=4$ cm. Find the exact length of $AC$.
+= $\dfrac{AC}{\sin45^\circ}=\dfrac{4}{\sin30^\circ}$ M1
+$AC=\dfrac{4\times\tfrac{\sqrt2}{2}}{\tfrac12}$ A1
+$AC=4\sqrt2$ cm A1
+
+@st 12 A fishing trip
+[Calculator] A boat leaves harbour $H$ and sails $18$ km on a bearing of $070^\circ$ to a fishing ground $A$. It then sails $25$ km on a bearing of $200^\circ$ to a second fishing ground $B$.
+(a) Show that angle $HAB=50^\circ$. [2]
+(b) Find the distance $HB$. [3]
+(c) Find angle $ABH$. [3]
+(d) Hence find the bearing on which the boat must sail to return directly from $B$ to $H$. [2]
+(e) The boat travels at an average speed of $12\ \text{km h}^{-1}$. Find the total time for the round trip $H\to A\to B\to H$, in hours and minutes to the nearest minute. [2]
+= (a) The bearing of $H$ from $A$ is $070^\circ+180^\circ=250^\circ$ M1
+Angle $HAB=250^\circ-200^\circ=50^\circ$ A1 AG
+(b) $HB^2=18^2+25^2-2\times18\times25\cos50^\circ$ M1A1
+$HB=19.2$ km (19.248…) A1
+(c) $\dfrac{\sin A\hat{B}H}{18}=\dfrac{\sin50^\circ}{19.248}$ M1A1
+Angle $ABH=45.8^\circ$ A1 (acute, since $HA$ is the shortest side)
+(d) The bearing of $A$ from $B$ is $020^\circ$ M1
+$H$ lies anticlockwise of $A$ as seen from $B$, so the bearing is $020^\circ-45.8^\circ+360^\circ=334^\circ$ A1 ECF from (c)
+(e) Total distance $=18+25+19.248=62.248$ km M1
+Time $=5.187$ h $=5$ h $11$ min A1
+
+@st 10 A triangular field
+[Calculator] A farmer owns a triangular field with sides $120$ m, $150$ m and $190$ m.
+(a) Find the largest angle of the field. [3]
+(b) Find the area of the field, in hectares ($1$ hectare $=10\,000\ \text{m}^2$). [3]
+(c) A straight path is built from the corner opposite the longest side to the nearest point of the longest side. Find the length of the path. [2]
+(d) The farmer says the field is "almost right-angled". Comment on this, with a reason. [2]
+= (a) The largest angle is opposite the side $190$ m R1
+$\cos\theta=\dfrac{120^2+150^2-190^2}{2\times120\times150}=\dfrac{800}{36\,000}$ M1
+$\theta=88.7^\circ$ A1
+(b) Area $=\tfrac12\times120\times150\times\sin88.73^\circ$ M1 $=8998\ \text{m}^2$ A1
+$=0.900$ hectares A1
+(c) $\tfrac12\times190\times d=8998$ M1; $d=94.7$ m A1
+(d) The largest angle differs from $90^\circ$ by only about $1.3^\circ$ R1
+Also $120^2+150^2=36\,900$ is very close to $190^2=36\,100$, so the comment is reasonable A1 (accept any valid comparison)
+
+@st 12 Exploring the ambiguous case
+[Calculator] In triangle $ABC$, $AB=10$ cm and angle $BAC=40^\circ$. The length $BC=x$ cm can vary.
+(a) Find the value of $x$ for which the triangle is right-angled at $C$. [2]
+(b) Write down the set of values of $x$ for which two different triangles $ABC$ exist. [2]
+(c) Let $x=8$.
+(i) Find the two possible values of angle $ACB$. [3]
+(ii) Find the area of the larger of the two triangles. [3]
+(d) Explain why there is exactly one triangle when $x=12$. [2]
+= (a) $x=10\sin40^\circ$ M1 $=6.43$ A1
+(b) $6.43<x<10$ A1A1 (A1 for each end point, with strict inequalities)
+(c) (i) $\dfrac{\sin C}{10}=\dfrac{\sin40^\circ}{8}$ M1
+$\sin C=0.8035$, $C=53.5^\circ$ A1 or $C=126.5^\circ$ A1
+(ii) Larger triangle has $C=53.5^\circ$, so $B=86.5^\circ$ M1
+$AC=\dfrac{8\sin86.5^\circ}{\sin40^\circ}=12.42$ cm A1
+Area $=\tfrac12\times10\times12.42\times\sin40^\circ=39.9\ \text{cm}^2$ A1
+(d) $\sin C=\dfrac{10\sin40^\circ}{12}=0.536$ gives $C=32.4^\circ$ or $147.6^\circ$ M1
+$40^\circ+147.6^\circ>180^\circ$, so only $C=32.4^\circ$ is possible R1 (or: $x\geq AB$, so $C$ is opposite a shorter side than $A$ and must be acute)
+
+@st 10 A tower seen from two points
+[Calculator] A vertical tower $BT$ of height $h$ m stands with its base $B$ on level ground. Point $P$ is due south of $B$ and point $Q$ is due east of $B$, both on the ground. The angles of elevation of $T$ from $P$ and from $Q$ are $32^\circ$ and $24^\circ$ respectively, and $PQ=200$ m.
+(a) Write down angle $PBQ$. [1]
+(b) Express $PB$ and $QB$ in terms of $h$. [2]
+(c) Find $h$. [4]
+(d) Find the bearing of $Q$ from $P$. [3]
+= (a) $90^\circ$ A1
+(b) $PB=\dfrac{h}{\tan32^\circ}$ A1, $QB=\dfrac{h}{\tan24^\circ}$ A1
+(c) $\left(\dfrac{h}{\tan32^\circ}\right)^2+\left(\dfrac{h}{\tan24^\circ}\right)^2=200^2$ M1A1
+$h^2(2.5611+5.0446)=40\,000$ M1
+$h=72.5$ m A1
+(d) $PB=116.1$ m, $QB=162.9$ m A1
+Angle $BPQ=\tan^{-1}\dfrac{162.9}{116.1}=54.5^\circ$ M1
+$B$ is due north of $P$, so the bearing of $Q$ from $P$ is $054.5^\circ$ A1
+
+@st 10 A mast on a hill road
+[Calculator] A straight road climbs a hill at a constant angle of $8^\circ$ to the horizontal. A vertical mast $MT$, $30$ m tall, stands with its foot $M$ on the road. A point $P$ lies on the road $100$ m below $M$, measured along the road.
+(a) Show that angle $PMT=98^\circ$. [2]
+(b) Find the distance $PT$. [3]
+(c) Find angle $TPM$. [3]
+(d) Hence find the angle of elevation of $T$ from $P$. [2]
+= (a) The road makes $8^\circ$ with the horizontal and the mast is vertical, so the angle between the road (going up from $P$) and the mast is $90^\circ-8^\circ=82^\circ$ M1
+Angle $PMT$ is on the downhill side: $180^\circ-82^\circ=98^\circ$ A1 AG
+(b) $PT^2=100^2+30^2-2\times100\times30\cos98^\circ$ M1A1
+$PT=108$ m (108.33…) A1
+(c) $\dfrac{\sin T\hat{P}M}{30}=\dfrac{\sin98^\circ}{108.33}$ M1A1
+Angle $TPM=15.9^\circ$ A1
+(d) The road itself rises at $8^\circ$ from $P$ M1
+Elevation $=15.9^\circ+8^\circ=23.9^\circ$ A1
+
+@st 10 Two ships leave port
+[Calculator] At noon two ships leave port $O$. Ship $A$ sails at $14\ \text{km h}^{-1}$ on a bearing of $035^\circ$, and ship $B$ sails at $18\ \text{km h}^{-1}$ on a bearing of $110^\circ$. Both keep a constant speed and course.
+(a) Find angle $AOB$. [1]
+(b) Find the distance between the ships at 2 pm. [3]
+(c) Find the bearing of $B$ from $A$ at 2 pm. [4]
+(d) Explain why the distance between the ships at 4 pm is exactly double your answer to (b). [2]
+= (a) $110^\circ-35^\circ=75^\circ$ A1
+(b) $OA=28$ km, $OB=36$ km A1
+$AB^2=28^2+36^2-2\times28\times36\cos75^\circ$ M1
+$AB=39.5$ km (39.47…) A1
+(c) $\dfrac{\sin O\hat{A}B}{36}=\dfrac{\sin75^\circ}{39.47}$ M1
+Angle $OAB=61.8^\circ$ A1 (acute, because it is opposite $OB=36$ km, which is not the longest side)
+Bearing of $O$ from $A$ is $215^\circ$ M1
+Bearing of $B$ from $A=215^\circ-61.8^\circ=153^\circ$ (153.2°) A1
+(d) At 4 pm, $OA=56$ and $OB=72$ with the same angle $75^\circ$ R1
+The triangle is an enlargement with scale factor $2$, so all lengths double R1
+
+@st 18 Investigation: area from three sides
+[No calculator] This investigation develops a formula for the area $\Delta$ of a triangle with sides $a$, $b$, $c$ directly from its side lengths.
+(a) A triangle has sides $13$, $14$ and $15$. Let $C$ be the angle opposite the side $15$.
+(i) Show that $\cos C=\tfrac{5}{13}$. [2]
+(ii) Find $\sin C$ and hence the area of the triangle. [3]
+(b) For a general triangle, use $\sin^2C=1-\cos^2C$ and the cosine rule to show that $16\Delta^2=4a^2b^2-\left(a^2+b^2-c^2\right)^2$. [4]
+(c) By factorising twice as a difference of two squares, show that $16\Delta^2=(a+b+c)(a+b-c)(c+a-b)(c-a+b)$. [4]
+(d) Let $s=\tfrac12(a+b+c)$. Deduce Heron's formula $\Delta=\sqrt{s(s-a)(s-b)(s-c)}$. [2]
+(e) Use Heron's formula to find the exact area of a triangle with sides $7$, $8$ and $9$. [2]
+(f) Explain what happens if the formula is applied to the lengths $3$, $4$ and $8$, and why. [1]
+= (a)(i) $\cos C=\dfrac{13^2+14^2-15^2}{2\times13\times14}$ M1 $=\dfrac{140}{364}=\dfrac{5}{13}$ A1 AG
+(ii) $\sin C=\sqrt{1-\tfrac{25}{169}}=\dfrac{12}{13}$ (positive since $0^\circ<C<180^\circ$) M1A1
+$\Delta=\tfrac12\times13\times14\times\tfrac{12}{13}=84$ A1
+(b) $\Delta=\tfrac12ab\sin C\Rightarrow4\Delta^2=a^2b^2\sin^2C=a^2b^2(1-\cos^2C)$ M1A1
+$\cos C=\dfrac{a^2+b^2-c^2}{2ab}$, so $4\Delta^2=a^2b^2-\dfrac{(a^2+b^2-c^2)^2}{4}$ M1
+Multiplying by $4$: $16\Delta^2=4a^2b^2-(a^2+b^2-c^2)^2$ A1 AG
+(c) $16\Delta^2=\left(2ab+a^2+b^2-c^2\right)\left(2ab-a^2-b^2+c^2\right)$ M1
+$=\left((a+b)^2-c^2\right)\left(c^2-(a-b)^2\right)$ A1
+$=(a+b+c)(a+b-c)(c-a+b)(c+a-b)$ M1A1 AG
+(d) $a+b+c=2s$, $a+b-c=2(s-c)$, $c+a-b=2(s-b)$, $c-a+b=2(s-a)$ M1
+$16\Delta^2=16s(s-a)(s-b)(s-c)$, so $\Delta=\sqrt{s(s-a)(s-b)(s-c)}$ A1 AG
+(e) $s=12$, $\Delta=\sqrt{12\times5\times4\times3}=\sqrt{720}$ M1 $=12\sqrt5$ A1
+(f) $s=7.5$ and $s-c=-0.5<0$, so the product under the root is negative; no triangle exists because $3+4<8$ (triangle inequality fails) R1

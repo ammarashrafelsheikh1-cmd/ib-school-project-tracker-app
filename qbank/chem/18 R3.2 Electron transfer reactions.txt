@@ -1,0 +1,408 @@
+title: R3.2 Electron transfer reactions
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Questions marked (HL) go beyond the SL syllabus. Activity series (most to least reactive): K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au.
+intro: Oxidation is loss of electrons (increase in oxidation state); reduction is gain of electrons (decrease in oxidation state). An oxidizing agent is reduced; a reducing agent is oxidized.
+intro: Balancing half-equations in acidic solution: balance the main atom, then O with {{H2O}}, then H with {{H+}}, then charge with electrons. Combine half-equations so that electrons lost = electrons gained.
+intro: A more reactive metal displaces a less reactive metal from its compounds; metals above hydrogen in the activity series react with dilute acids to give hydrogen.
+intro: Voltaic (galvanic) cell: a spontaneous redox reaction produces electricity. Anode (negative) = oxidation; cathode (positive) = reduction; electrons flow from anode to cathode in the external circuit; ions move through the salt bridge.
+intro: Electrolytic cell: electricity drives a non-spontaneous reaction. Anode (positive) = oxidation; cathode (negative) = reduction. Molten ionic compounds: the metal forms at the cathode, the non-metal at the anode.
+intro: Acidified potassium dichromate(VI) (orange → green {{Cr^3+}}) oxidizes primary alcohols to aldehydes (distil off) and then to carboxylic acids (reflux), and secondary alcohols to ketones. Tertiary alcohols are not oxidized.
+
+@mc
+What happens to an atom that is oxidized?
+A. It gains electrons and its oxidation state decreases.
+B. It loses electrons and its oxidation state decreases.
+C. It gains protons.
+D. It loses electrons and its oxidation state increases.
+= D | Oxidation is loss of electrons, which makes the oxidation state more positive.
+
+@mc
+Identify the reducing agent in {{Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s)}}.
+A. {{Zn}}
+B. {{Cu^2+}}
+C. {{Zn^2+}}
+D. {{Cu}}
+= A | Zinc loses electrons (it is oxidized), so it reduces the copper(II) ions.
+
+@mc
+In which reaction is the element shown in brackets reduced?
+A. {{2Mg + O2 -> 2MgO}} (Mg)
+B. {{2H2 + O2 -> 2H2O}} (H)
+C. {{Fe^2+ -> Fe^3+ + e-}} (Fe)
+D. {{Cl2 + 2KI -> 2KCl + I2}} (Cl)
+= D | Chlorine goes from 0 to −1. Mg, Fe and H are oxidized.
+
+@mc
+Which metal will react with dilute hydrochloric acid to produce hydrogen?
+A. Copper
+B. Silver
+C. Gold
+D. Zinc
+= D | Only metals above hydrogen in the activity series react with dilute acids.
+
+@mc
+Which mixture would result in a reaction?
+A. Copper and zinc sulfate solution
+B. Silver and copper(II) nitrate solution
+C. Iron and copper(II) sulfate solution
+D. Lead and magnesium chloride solution
+= C | Iron is more reactive than copper and displaces it: {{Fe + Cu^2+ -> Fe^2+ + Cu}}.
+
+@mc
+What is the change in oxidation state of manganese in {{MnO4- -> Mn^2+}}?
+A. +7 to +2, reduction
+B. +7 to +2, oxidation
+C. +6 to +2, reduction
+D. +4 to +2, reduction
+= A | Mn in {{MnO4-}} is +7. A decrease in oxidation state is reduction.
+
+@mc
+Which half-equation is correctly balanced?
+A. {{MnO4- + 4H+ + 3e- -> Mn^2+ + 4H2O}}
+B. {{MnO4- + 8H+ + 5e- -> Mn^2+ + 4H2O}}
+C. {{MnO4- + 8H+ -> Mn^2+ + 4H2O + 5e-}}
+D. {{MnO4- + 8H+ + 7e- -> Mn^2+ + 4H2O}}
+= B | Charges: left (−1 + 8 − 5) = +2; right +2. Atoms balance.
+
+@mc
+How many electrons are gained by one dichromate ion in {{Cr2O7^2- -> 2Cr^3+}}?
+A. 2
+B. 3
+C. 6
+D. 12
+= C | Each Cr goes from +6 to +3: 2 × 3 = 6 electrons.
+
+@mc
+In a voltaic cell made from zinc and copper half-cells, which statement is correct?
+A. Electrons flow from copper to zinc through the external wire.
+B. Zinc is the anode, where oxidation occurs.
+C. Copper is the negative electrode.
+D. Ions flow through the external wire.
+= B | Zinc is more reactive, so it is oxidized and is the negative electrode. Electrons flow from Zn to Cu through the wire; ions move through the salt bridge.
+
+@mc
+What is the function of the salt bridge in a voltaic cell?
+A. It allows electrons to flow between the half-cells.
+B. It increases the voltage.
+C. It provides the reactants.
+D. It allows ions to move to maintain electrical neutrality.
+= D | Without ion flow, charge would build up in each half-cell and the current would stop.
+
+@mc
+Molten lead(II) bromide is electrolysed with inert electrodes. What forms at each electrode?
+A. Cathode: lead; anode: bromine
+B. Cathode: bromine; anode: lead
+C. Cathode: hydrogen; anode: oxygen
+D. Cathode: lead; anode: oxygen
+= A | {{Pb^2+}} is attracted to the cathode and gains electrons; {{Br-}} is oxidized at the anode.
+
+@mc
+In an electrolytic cell, where does reduction occur?
+A. At the cathode, which is negative
+B. At the anode, which is positive
+C. At the cathode, which is positive
+D. In the salt bridge
+= A | Cations gain electrons at the negative cathode. (In voltaic cells the cathode is positive, but reduction still happens at the cathode.)
+
+@mc
+Which product forms when ethanol is heated under reflux with excess acidified potassium dichromate(VI)?
+A. Ethanoic acid
+B. Ethanal
+C. Ethene
+D. Ethyl ethanoate
+= A | Reflux keeps the ethanal in contact with the oxidizing agent until it is oxidized further to the carboxylic acid.
+
+@mc
+Which alcohol is NOT oxidized by acidified potassium dichromate(VI)?
+A. Propan-1-ol
+B. Propan-2-ol
+C. 2-methylpropan-2-ol
+D. Butan-1-ol
+= C | Tertiary alcohols have no H atom on the carbon bonded to –OH.
+
+@mc
+What colour change is seen when acidified potassium dichromate(VI) oxidizes an alcohol?
+A. Purple to colourless
+B. Orange to green
+C. Green to orange
+D. Colourless to brown
+= B | {{Cr2O7^2-}} (orange) is reduced to {{Cr^3+}} (green). Purple to colourless is the change for {{MnO4-}}.
+
+@mc
+Which statement describes a primary cell?
+A. It can be recharged.
+B. It is a fuel cell.
+C. Its redox reaction is not easily reversed, so it cannot be recharged.
+D. It runs on hydrogen gas.
+= C | e.g. alkaline zinc–manganese dioxide batteries are discarded when used up.
+
+@mc
+What happens when a secondary (rechargeable) cell is recharged?
+A. The spontaneous reaction occurs faster.
+B. An external power supply reverses the redox reaction.
+C. New reactants are added.
+D. The electrolyte is replaced.
+= B | During charging the cell acts as an electrolytic cell; the original reactants are regenerated.
+
+@mc
+What is the oxidation state of carbon in the ethanedioate (oxalate) ion, {{C2O4^2-}}?
+A. +2
+B. +6
+C. +4
+D. +3
+= D | 2x + 4(−2) = −2, so x = +3.
+
+@mc
+Which equation is the balanced ionic equation for the reaction of {{MnO4-}} with {{Fe^2+}} in acid?
+A. {{MnO4- + Fe^2+ + 8H+ -> Mn^2+ + Fe^3+ + 4H2O}}
+B. {{MnO4- + 5Fe^2+ + 8H+ -> Mn^2+ + 5Fe^3+ + 4H2O}}
+C. {{MnO4- + 5Fe^2+ + 4H+ -> Mn^2+ + 5Fe^3+ + 2H2O}}
+D. {{2MnO4- + 5Fe^2+ + 16H+ -> 2Mn^2+ + 5Fe^3+ + 8H2O}}
+= B | {{MnO4-}} gains 5 electrons; each {{Fe^2+}} loses 1, so five are needed. Charge: +17 on both sides.
+
+@mc
+Which metal could be used as a sacrificial anode to protect an iron ship?
+A. Copper
+B. Silver
+C. Magnesium
+D. Lead
+= C | Magnesium is more reactive than iron, so it is oxidized in preference and the iron is protected.
+
+@mc
+Which species is the oxidizing agent in {{2Fe^3+ + 2I- -> 2Fe^2+ + I2}}?
+A. {{I-}}
+B. {{Fe^3+}}
+C. {{Fe^2+}}
+D. {{I2}}
+= B | {{Fe^3+}} is reduced to {{Fe^2+}}, so it oxidizes the iodide ions.
+
+@mc
+In the electrolysis of molten sodium chloride, what is the half-equation at the anode?
+A. {{Na+ + e- -> Na}}
+B. {{2H2O -> O2 + 4H+ + 4e-}}
+C. {{Cl2 + 2e- -> 2Cl-}}
+D. {{2Cl- -> Cl2 + 2e-}}
+= D | Oxidation of chloride ions happens at the positive anode.
+
+@mc
+Why must ionic compounds be molten or dissolved to be electrolysed?
+A. To provide electrons
+B. To prevent the electrodes from dissolving
+C. To lower the voltage
+D. So that the ions are free to move to the electrodes
+= D | In the solid the ions are fixed in the lattice and cannot carry charge.
+
+@mc
+Which statement about the reaction {{Cu + 2Ag+ -> Cu^2+ + 2Ag}} is correct?
+A. Silver ions are oxidized.
+B. Copper is the oxidizing agent.
+C. Each copper atom loses two electrons.
+D. Silver is more reactive than copper.
+= C | Copper goes from 0 to +2. The silver ions gain electrons (reduced); copper is more reactive and is the reducing agent.
+
+@mc
+Which product forms when propan-2-ol is oxidized?
+A. Propanone
+B. Propanal
+C. Propanoic acid
+D. Propene
+= A | Secondary alcohols are oxidized to ketones.
+
+@mc
+To obtain ethanal (rather than ethanoic acid) from ethanol, which technique is used?
+A. Reflux with excess oxidizing agent
+B. Distillation as the aldehyde forms
+C. Adding concentrated sulfuric acid
+D. Heating with sodium hydroxide
+= B | Ethanal (b.p. 20 °C) is removed by distillation before it can be oxidized further.
+
+@mc
+What is the oxidation state of nitrogen in {{NO3-}} and in NO?
+A. +5 and +2
+B. +6 and +2
+C. +5 and +1
+D. +3 and +2
+= A | {{NO3-}}: x + 3(−2) = −1, x = +5. NO: x − 2 = 0, x = +2.
+
+@mc
+Which half-equation shows a reduction?
+A. {{Fe -> Fe^2+ + 2e-}}
+B. {{2I- -> I2 + 2e-}}
+C. {{H2O2 + 2H+ + 2e- -> 2H2O}}
+D. {{SO2 + 2H2O -> SO4^2- + 4H+ + 2e-}}
+= C | Electrons are on the left (gained). Oxygen in {{H2O2}} goes from −1 to −2.
+
+@mc
+In a voltaic cell, which electrode loses mass over time?
+A. The cathode, because metal ions are deposited
+B. The anode, because metal atoms are oxidized to ions that go into solution
+C. Both electrodes lose mass equally
+D. Neither electrode changes mass
+= B | e.g. in a Zn/Cu cell, Zn atoms become {{Zn^2+}} ions; copper is deposited on the cathode, which gains mass.
+
+@mc
+Aluminium is extracted by electrolysis of molten aluminium oxide dissolved in cryolite. Why must the carbon anodes be replaced regularly?
+A. Oxygen produced at the anode reacts with the carbon to form {{CO2}}.
+B. They are reduced to aluminium.
+C. They dissolve in cryolite.
+D. Aluminium coats them.
+= A | At the high temperature, {{C + O2 -> CO2}} burns the anodes away.
+
+@mc
+Which statement explains why gold is found uncombined in nature but sodium is not?
+A. Gold is very unreactive and does not easily lose electrons.
+B. Gold has a higher melting point.
+C. Sodium is denser.
+D. Gold forms ionic compounds more easily.
+= A | Gold is at the bottom of the activity series. Sodium is so easily oxidized that it is always found in compounds.
+
+@mc
+(HL) Given $E^\ominus$(Zn²⁺/Zn) = −0.76 V and $E^\ominus$(Cu²⁺/Cu) = +0.34 V, what is the standard cell potential?
+A. −1.10 V
+B. −0.42 V
+C. +0.42 V
+D. +1.10 V
+= D | $E^\ominus_{cell} = E^\ominus_{cathode} - E^\ominus_{anode}$ = 0.34 − (−0.76) = +1.10 V.
+
+@mc
+Which reaction is NOT a redox reaction?
+A. {{2Na + Cl2 -> 2NaCl}}
+B. {{Mg + 2HCl -> MgCl2 + H2}}
+C. {{NaOH + HCl -> NaCl + H2O}}
+D. {{CH4 + 2O2 -> CO2 + 2H2O}}
+= C | No oxidation states change in neutralization.
+
+@sa 2
+Define oxidation and reduction in terms of oxidation states.
+= Oxidation: an increase in oxidation state [1]. Reduction: a decrease in oxidation state [1].
+
+@sa 3
+Deduce the half-equations and the overall equation for the reaction of chlorine with bromide ions.
+= Reduction: {{Cl2 + 2e- -> 2Cl-}} [1]. Oxidation: {{2Br- -> Br2 + 2e-}} [1]. Overall: {{Cl2 + 2Br- -> 2Cl- + Br2}} [1].
+
+@sa 2
+Balance the half-equation for the reduction of dichromate(VI) ions to chromium(III) ions in acid.
+= {{Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O}} (correct species and atoms [1]; charge balanced with 6e⁻ [1]).
+
+@sa 3
+Combine the half-equations to give the overall equation for the oxidation of iron(II) ions by acidified dichromate(VI) ions.
+= {{Cr2O7^2- + 14H+ + 6e- -> 2Cr^3+ + 7H2O}} and {{Fe^2+ -> Fe^3+ + e-}} [1]; multiply the iron equation by 6 [1]; {{Cr2O7^2- + 6Fe^2+ + 14H+ -> 2Cr^3+ + 6Fe^3+ + 7H2O}} [1].
+
+@sa 2
+Balance the half-equation for the oxidation of sulfur dioxide to sulfate ions in aqueous solution.
+= {{SO2 + 2H2O -> SO4^2- + 4H+ + 2e-}} (atoms [1], charge/electrons [1]).
+
+@sa 2
+Explain, using the activity series, why iron nails become coated with copper when placed in copper(II) sulfate solution.
+= Iron is more reactive than copper/higher in the activity series, so it loses electrons more readily [1]; iron is oxidized to {{Fe^2+}} and the {{Cu^2+}} ions are reduced to copper metal, which is deposited on the nail: {{Fe + Cu^2+ -> Fe^2+ + Cu}} [1].
+
+@sa 3
+Draw a labelled diagram of a voltaic cell made from magnesium in magnesium sulfate solution and copper in copper(II) sulfate solution. Indicate the direction of electron flow.
+= Two half-cells: Mg in {{MgSO4(aq)}} and Cu in {{CuSO4(aq)}} [1]; salt bridge (e.g. filter paper soaked in {{KNO3(aq)}}) and external wire with voltmeter [1]; electrons flow from Mg to Cu in the wire; Mg labelled anode (−), Cu cathode (+) [1].
+
+@sa 2
+Write the half-equations for the electrolysis of molten aluminium oxide.
+= Cathode: {{Al^3+ + 3e- -> Al}} [1]. Anode: {{2O^2- -> O2 + 4e-}} [1].
+
+@sa 2
+Explain why the electrolysis of molten sodium chloride is carried out in industry even though it uses a lot of energy.
+= Sodium is very reactive, so it cannot be extracted by reduction with carbon [1]; electrolysis is the only practical method and also produces chlorine, a useful by-product [1].
+
+@sa 2
+Describe how ethanol can be oxidized to ethanal in the laboratory.
+= Add acidified potassium dichromate(VI) to ethanol and warm gently [1]; distil off the ethanal as it forms (b.p. 20 °C), so it is not oxidized further [1].
+
+@sa 2
+Draw the structures of the organic products of oxidizing butan-1-ol (a) with distillation and (b) under reflux with excess oxidizing agent.
+= (a) Butanal, {{CH3CH2CH2CHO}} [1]. (b) Butanoic acid, {{CH3CH2CH2COOH}} [1].
+
+@sa 2
+Explain why 2-methylpropan-2-ol is not oxidized by acidified potassium dichromate(VI).
+= It is a tertiary alcohol [1]; the carbon bonded to –OH has no hydrogen atom, so it cannot form a C=O bond without breaking a C–C bond [1].
+
+@sa 2
+Compare a voltaic cell and an electrolytic cell in terms of energy conversion and the sign of the anode.
+= Voltaic: chemical energy → electrical energy; anode negative [1]. Electrolytic: electrical energy → chemical energy; anode positive [1].
+
+@sa 2
+State one advantage and one disadvantage of lithium-ion rechargeable batteries.
+= Advantage: high energy density/lightweight/rechargeable many times [1]. Disadvantage: lithium mining has environmental impact/risk of fire if damaged/expensive/limited lifetime [1].
+
+@sa 2
+Deduce the oxidation states of sulfur in {{H2S}}, {{SO2}} and {{SO4^2-}} and state which can act only as a reducing agent.
+= −2, +4, +6 [1]; {{H2S}}: sulfur is in its lowest oxidation state, so it can only be oxidized [1].
+
+@sa 2
+Explain why rusting of iron is a redox reaction.
+= Iron is oxidized from 0 to +2/+3 (loses electrons) [1]; oxygen is reduced from 0 to −2 (gains electrons) [1].
+
+@sa 2
+Explain why a lump of zinc fizzes in dilute sulfuric acid but copper does not.
+= Zinc is above hydrogen in the activity series, so it can reduce {{H+}} ions to {{H2}}: {{Zn + 2H+ -> Zn^2+ + H2}} [1]; copper is below hydrogen, so it cannot reduce {{H+}} ions [1].
+
+@sa 2
+(HL) Explain why the electrolysis of concentrated aqueous sodium chloride gives hydrogen, not sodium, at the cathode.
+= {{H2O}}/{{H+}} is reduced more easily than {{Na+}} (higher/less negative $E^\ominus$) [1]; {{2H2O + 2e- -> H2 + 2OH-}} [1].
+
+@st 9 Redox titration
+Iron tablets contain iron(II) sulfate. One tablet is dissolved in dilute sulfuric acid and titrated with 0.0100 mol dm⁻³ potassium manganate(VII). The mean titre is 14.40 cm³. {{MnO4- + 5Fe^2+ + 8H+ -> Mn^2+ + 5Fe^3+ + 4H2O}}
+(a) State the oxidation states of manganese before and after the reaction. [1]
+(b) Calculate the amount of {{MnO4-}} used. [1]
+(c) Calculate the amount and mass of iron in one tablet. [3]
+(d) Explain why no indicator is needed. [2]
+(e) Suggest why the solution is acidified with sulfuric acid rather than hydrochloric acid. [2]
+= (a) +7 to +2 [1].
+(b) 0.0100 × 0.01440 = 1.44 × 10⁻⁴ mol [1].
+(c) n({{Fe^2+}}) = 5 × 1.44 × 10⁻⁴ = 7.20 × 10⁻⁴ mol [1]; m = 7.20 × 10⁻⁴ × 55.85 [1] = 0.0402 g (40.2 mg) [1].
+(d) {{MnO4-}} is purple and {{Mn^2+}} is almost colourless [1]; the first excess drop of {{MnO4-}} turns the solution permanently pale pink [1].
+(e) {{H+}} ions are needed for the reaction [1]; {{Cl-}} would be oxidized by {{MnO4-}} to chlorine, so more manganate(VII) would be used and the titre too large [1].
+
+@st 8 The zinc–copper cell
+A student sets up a voltaic cell with a zinc electrode in 1.0 mol dm⁻³ zinc sulfate and a copper electrode in 1.0 mol dm⁻³ copper(II) sulfate, connected by a salt bridge containing potassium nitrate.
+(a) Write the half-equations at each electrode, identifying the anode and cathode. [2]
+(b) Write the overall equation. [1]
+(c) State the direction of electron flow in the external circuit. [1]
+(d) Explain the movement of ions in the salt bridge. [2]
+(e) Predict what happens to the mass of each electrode. [1]
+(f) Suggest what happens to the blue colour of the copper(II) sulfate solution. [1]
+= (a) Anode: {{Zn -> Zn^2+ + 2e-}} [1]; cathode: {{Cu^2+ + 2e- -> Cu}} [1].
+(b) {{Zn + Cu^2+ -> Zn^2+ + Cu}} [1].
+(c) From zinc to copper [1].
+(d) {{NO3-}} ions move to the zinc half-cell to balance the extra {{Zn^2+}} [1]; {{K+}} ions move to the copper half-cell to replace the {{Cu^2+}} ions removed [1].
+(e) Zinc loses mass; copper gains mass [1].
+(f) It becomes paler as [{{Cu^2+}}] decreases [1].
+
+@st 8 Oxidation of alcohols
+A student has three unlabelled alcohols with formula {{C4H10O}}: butan-1-ol, butan-2-ol and 2-methylpropan-2-ol. Each is warmed with acidified potassium dichromate(VI).
+(a) Describe the observations for each alcohol. [2]
+(b) Explain why one alcohol gives no colour change. [1]
+(c) Name the organic product formed from butan-2-ol. [1]
+(d) Butan-1-ol is heated under reflux with excess dichromate. Write the equation, using [O] for the oxidizing agent. [2]
+(e) Suggest how the student could distinguish the products of butan-1-ol and butan-2-ol using IR spectroscopy. [2]
+= (a) Butan-1-ol and butan-2-ol: orange to green [1]; 2-methylpropan-2-ol: stays orange [1].
+(b) It is tertiary; there is no H on the carbon bonded to OH [1].
+(c) Butanone [1].
+(d) {{CH3CH2CH2CH2OH + 2[O] -> CH3CH2CH2COOH + H2O}} [2] (correct product [1], balanced [1]).
+(e) Butanoic acid shows a very broad O–H absorption at 2500–3000 cm⁻¹ as well as C=O [1]; butanone shows C=O (1700–1750 cm⁻¹) but no O–H [1].
+
+@st 7 Electrolysis of molten salts
+Molten zinc chloride is electrolysed using graphite electrodes.
+(a) Explain why the solid does not conduct but the molten salt does. [2]
+(b) Write half-equations for the reactions at each electrode. [2]
+(c) State which electrode is positive and the type of reaction there. [1]
+(d) Explain why graphite is a suitable material for the electrodes. [2]
+= (a) In the solid the ions are fixed in the lattice [1]; when molten they are free to move to the electrodes [1].
+(b) Cathode: {{Zn^2+ + 2e- -> Zn}} [1]; anode: {{2Cl- -> Cl2 + 2e-}} [1].
+(c) Anode; oxidation [1].
+(d) It conducts electricity (delocalized electrons) [1] and is inert/has a high melting point, so it is not affected by the molten salt [1].
+
+@st 6 Redox in the environment
+Iron rusts when exposed to water and oxygen. The overall process can be summarized as {{4Fe + 3O2 + 2xH2O -> 2Fe2O3.xH2O}}.
+(a) Write the half-equation for the oxidation of iron to {{Fe^2+}}. [1]
+(b) Write the half-equation for the reduction of oxygen in water. [1]
+(c) Explain why attaching zinc blocks to a steel hull protects it from corrosion. [2]
+(d) Explain why a scratch in the tin coating of a "tin can" makes the iron rust faster than in uncoated iron. [2]
+= (a) {{Fe -> Fe^2+ + 2e-}} [1].
+(b) {{O2 + 2H2O + 4e- -> 4OH-}} [1].
+(c) Zinc is more reactive than iron [1], so zinc is oxidized instead (sacrificial protection), supplying electrons to the iron [1].
+(d) Iron is more reactive than tin [1], so the exposed iron becomes the anode and is oxidized in preference to tin, concentrating corrosion at the scratch [1].

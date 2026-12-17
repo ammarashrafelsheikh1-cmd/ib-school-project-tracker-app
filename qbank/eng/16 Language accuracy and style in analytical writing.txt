@@ -1,0 +1,333 @@
+title: Language accuracy and style in analytical writing
+subject: IB English A: Language and Literature HL · Criterion D (language) in Papers 1 and 2 and the HL essay
+note: Criterion D rewards clear, accurate, varied and appropriate language, including precise terminology. These questions train the sentence-level skills behind it: punctuation of titles and quotations, common errors, precise analytical verbs, concise and formal style, and citation for the HL essay.
+intro: Titles: italics (or underlining when handwriting) for full-length works such as A Doll's House; quotation marks for short works such as "On the Rainy River".
+intro: Quotations: embed them in your own grammar; use [square brackets] for changes and an ellipsis (...) for omissions; mark verse line breaks with a slash ( / ).
+intro: Precision: choose exact verbs (suggests, evokes, juxtaposes, undercuts, foregrounds) and exact tone words (wry, elegiac, sardonic, wistful) rather than "shows" and "good".
+intro: Common errors: comma splices, agreement errors, its/it's, affect/effect, dangling modifiers, unclear pronouns.
+
+@mc
+In a typed essay, how should the titles of a full-length play and a short story be presented?
+A. Both in quotation marks: "A Doll's House" and "On the Rainy River"
+B. The play in italics, the short story in quotation marks: *A Doll's House* and "On the Rainy River"
+C. Both in italics: *A Doll's House* and *On the Rainy River*
+D. The play in quotation marks, the story in italics: "A Doll's House" and *On the Rainy River*
+= B | Long, independently published works (novels, plays, collections, films) take italics; parts of larger works (stories, poems, chapters, articles) take quotation marks. When handwriting, underline instead of italicising.
+
+@mc
+A student wants to quote "We have never sat down in earnest together" but needs to make clear who "we" are. Which version is correct?
+A. Nora tells Torvald that "they have never sat down in earnest together" (changed).
+B. Nora tells Torvald that "We (Nora and Torvald) have never sat down in earnest together".
+C. Nora tells Torvald that we have never sat down in earnest together.
+D. Nora tells Torvald that "[they] have never sat down in earnest together".
+= D | Square brackets show that the student has changed or added words inside a quotation for clarity or grammar. Translations vary, so check the wording in your own edition.
+
+@mc
+How should a student show that words have been left out of the middle of a quotation?
+A. With a dash: "The ferry leaves at ten - and counts the miles"
+B. With an ellipsis: "The ferry leaves at ten ... and counts the miles"
+C. With nothing: the student simply joins the remaining words
+D. With the word "omitted" in brackets after the quotation
+= B | An ellipsis marks an omission honestly. The remaining words must still make grammatical sense and must not distort the original meaning.
+
+@mc
+How should two lines of a poem be quoted within a sentence?
+A. With a slash marking the line break: "The harbour lights / grow small and gold"
+B. As one line with no marking: "The harbour lights grow small and gold"
+C. With a full stop marking the line break: "The harbour lights. Grow small and gold"
+D. On separate lines with no quotation marks
+= A | The slash preserves the line break, which matters when analysing enjambment or line endings. Longer passages of verse are usually set out as a block quotation.
+
+@mc
+Which sentence contains a comma splice?
+A. Torvald calls Nora his "skylark", the name reduces her to a pet.
+B. Torvald calls Nora his "skylark"; the name reduces her to a pet.
+C. Torvald calls Nora his "skylark", a name that reduces her to a pet.
+D. When Torvald calls Nora his "skylark", the name reduces her to a pet.
+= A | A comma cannot join two independent clauses. A semicolon, a full stop, a conjunction or a subordinate structure fixes the error, as the other versions show.
+
+@mc
+Which sentence is grammatically correct?
+A. The repetition of these images create a sense of entrapment.
+B. The repetition of these images creates a sense of entrapment.
+C. The repetition of these images have created a sense of entrapment.
+D. The repetitions of this image creates a sense of entrapment.
+= B | The subject is "repetition" (singular), not "images", so the verb is "creates". Agreement errors often occur when a plural noun sits between subject and verb.
+
+@mc
+Which sentence uses "affect" and "effect" correctly?
+A. The short sentences effect the pace, and their effect is to build tension.
+B. The short sentences effect the pace, and their affect is to build tension.
+C. The short sentences affect the pace, and their affect is to build tension.
+D. The short sentences affect the pace, and their effect is to build tension.
+= D | In analytical writing, "affect" is usually a verb (to influence) and "effect" a noun (a result). "Effect" as a verb means "to bring about", which rarely fits.
+
+@mc
+Which sentence uses "its" and "it's" correctly?
+A. The poster relies on its colour contrast; its the red that catches the eye first.
+B. The poster relies on it's colour contrast; its the red that catches the eye first.
+C. The poster relies on its colour contrast; it's the red that catches the eye first.
+D. The poster relies on it's colour contrast; it's the red that catches the eye first.
+= C | "Its" is possessive; "it's" means "it is" or "it has". In formal essays, many writers avoid the contraction altogether ("it is the red...").
+
+@mc
+Which sentence contains a dangling modifier?
+A. Reading the poem aloud, a listener notices the caesurae.
+B. Reading the poem aloud, the caesurae become obvious.
+C. When the poem is read aloud, the caesurae become obvious.
+D. Read aloud, the poem reveals its caesurae.
+= B | The opening phrase describes someone reading, but the subject is "the caesurae", which cannot read. The other versions attach the phrase to a subject that can perform it.
+
+@mc
+"Torvald tells Krogstad that he will lose his position at the bank." What is the problem with this sentence in an essay?
+A. Torvald and Krogstad should be referred to by their surnames only.
+B. "Position" is too informal for an essay.
+C. The sentence should be in the past tense.
+D. "He" could refer to Torvald or Krogstad, so the sentence is ambiguous.
+= D | Unclear pronouns are common when two characters of the same gender appear in one sentence. Repeat the name or restructure: "Torvald tells Krogstad that Krogstad will lose..."
+
+@mc
+Which sentence is the most concise without losing meaning?
+A. The writer, in the text that we are looking at, uses short sentences, and this builds tension.
+B. In this particular text, it can be seen that the writer makes use of the technique of short sentences in order to build up a feeling of tension.
+C. It is clear that, in the text, short sentences are what the writer uses for the purpose of building tension.
+D. The writer uses short sentences to build tension.
+= D | Phrases such as "it can be seen that", "makes use of" and "for the purpose of" add words without adding meaning. Concision leaves more time for analysis.
+
+@mc
+Which revision replaces vague evaluation with precise analysis? Original: "The metaphor is very good and has a big effect."
+A. "The metaphor is extremely good and has a very big effect on readers."
+B. "The metaphor of the city as 'a cage of glass' suggests that the residents feel both trapped and exposed."
+C. "The metaphor is effective because it is a metaphor."
+D. "The metaphor is interesting and makes the reader think."
+= B | Words such as "good", "effective" and "interesting" need replacing with what the device does: here, the two connotations of the image.
+
+@mc
+Which verb most precisely describes placing two contrasting images side by side?
+A. Has
+B. Shows
+C. Uses
+D. Juxtaposes
+= D | "Juxtaposes" names the technique and its structure at once. "Shows", "uses" and "has" are vague and often lead to description rather than analysis.
+
+@mc
+A columnist mocks a council's decision with gentle, knowing humour that does not attack anyone harshly. Which tone word is most precise?
+A. Vitriolic
+B. Elegiac
+C. Wry
+D. Reverent
+= C | "Wry" captures dry, understated humour. "Elegiac" means mournful, "vitriolic" savagely bitter and "reverent" deeply respectful.
+
+@mc
+A poem mourns a closed shipyard and the community that depended on it. Which tone word is most precise?
+A. Elegiac
+B. Sardonic
+C. Jubilant
+D. Clinical
+= A | "Elegiac" names the mournful, reflective tone of lament. "Sardonic" is mocking, "jubilant" joyful and "clinical" detached.
+
+@mc
+Which sentence makes an interpretive claim with appropriate confidence?
+A. "The stopped clock might perhaps possibly maybe hint at something about time."
+B. "The stopped clock proves beyond doubt that the father died at ten past four."
+C. "The stopped clock suggests that time has frozen for the family since the father's illness."
+D. "The stopped clock is there because the playwright wanted a clock."
+= C | Interpretation should be confident but not overclaimed. "Suggests", "implies" and "may" fit claims about meaning; "proves" fits only what the text states outright.
+
+@mc
+Which sentence shows a formal academic style through nominalisation?
+A. "The narrator's repeated retelling of Kiowa's death intensifies the reader's sense of guilt."
+B. "The narrator tells Kiowa's death again and again and that makes it more guilty."
+C. "The narrator keeps on going back to Kiowa dying, which is really sad."
+D. "Kiowa dies, and then he dies again in the next story, which is weird."
+= A | Turning actions into noun phrases ("repeated retelling") allows a dense, precise sentence that can then analyse effect. Overuse makes writing heavy, so mix it with clear verbs.
+
+@mc
+Which sentence uses a semicolon correctly?
+A. "Nora performs cheerfulness for Torvald; and fear."
+B. "Nora performs; cheerfulness for Torvald, beneath it lies the fear of exposure."
+C. "Nora performs cheerfulness for Torvald; beneath it lies the fear of exposure."
+D. "Nora; performs cheerfulness for Torvald beneath it lies the fear of exposure."
+= C | A semicolon joins two closely related independent clauses. It is useful for balancing a surface meaning against a deeper one.
+
+@mc
+Which sentence uses a colon correctly?
+A. "The advert makes one promise: that its customers will never feel ordinary again."
+B. "The advert: makes one promise that its customers will never feel ordinary."
+C. "The advert makes one: promise that its customers will never feel ordinary."
+D. "The advert makes one promise that: its customers will never feel ordinary."
+= A | A colon follows a complete clause and introduces an explanation, list or quotation that fulfils it.
+
+@mc
+Which phrase uses the apostrophe correctly for the burdens belonging to many soldiers?
+A. The soldiers burden's
+B. The soldier's burdens
+C. The soldiers' burdens
+D. The soldiers's burdens
+= C | For a plural noun ending in -s, the apostrophe follows the s. "The soldier's burdens" would refer to one soldier only.
+
+@mc
+Which sentence hyphenates correctly?
+A. "The campaign uses a well-known slogan, although the slogan is not well-known abroad."
+B. "The campaign uses a well known slogan, although the slogan is not well-known abroad."
+C. "The campaign uses a well-known slogan, although the slogan is not well known abroad."
+D. "The campaign uses a well known slogan, although the slogan is not well known abroad."
+= C | Compound adjectives are usually hyphenated before a noun ("a well-known slogan") but not after it ("is well known"). Style guides vary slightly, so consistency matters most.
+
+@mc
+Which sentence is in an appropriate register for an IB essay?
+A. "The writer is basically dissing the minister big time."
+B. "The writer totally roasts the minister, who's obviously lying."
+C. "The writer is like, really sarcastic about the minister."
+D. "The writer's sarcasm undermines the minister's claim to be acting in the public interest."
+= D | Formal register avoids slang, contractions and intensifiers such as "totally" and "really". It can still be lively through precise word choice.
+
+@mc
+Which opening sentence for a Paper 2 essay should be avoided?
+A. "Since the dawn of time, humans have always told stories."
+B. "Secrets are rarely kept for the person they claim to protect."
+C. "To be brave, it seems, is often to be ashamed in public."
+D. "Both Ibsen and O'Brien are interested in the stories people tell to survive."
+= A | Grand historical generalisations are clichés and cannot be supported. A hook should be specific to the question and lead directly into the argument.
+
+@mc
+Which sentence integrates a technical term most smoothly?
+A. "Asyndeton is a technique. It is used in line 6. It has an effect."
+B. "The poet uses a technique called asyndeton, which is when you leave out conjunctions, and this is in line 6."
+C. "Through the asyndetic list 'engines, weather, rope and tide', the poet makes the father's talk sound steady and controlled."
+D. "There is asyndeton in the text, which is a literary technique."
+= C | Terminology should serve the analysis rather than be defined or spotted. The term, the evidence and the effect arrive in one sentence.
+
+@mc
+A paragraph uses "This shows" at the start of four sentences. Which revision of the final one adds variety and precision?
+A. "The imperative thus turns the reader from a spectator into a participant."
+B. "This shows that the imperative is used."
+C. "This shows the reader something."
+D. "This also shows the imperative."
+= A | Varying sentence openings and choosing precise verbs ("turns", "implicates", "unsettles") keep the analysis moving and avoid mechanical repetition.
+
+@mc
+Which sentence best combines these choppy sentences? "The poster is red. The red is bold. It creates urgency."
+A. "The poster's bold red background creates an immediate sense of urgency."
+B. "The poster is red and the red is bold and it creates urgency."
+C. "The poster is red, the red is bold, it creates urgency."
+D. "Red is the poster. Bold is the red. Urgency is created."
+= A | Combining ideas through modifiers and a single main verb produces a fluent analytical sentence. The version strung together with "and" is a run-on, and the version joined by commas contains comma splices.
+
+@mc
+How should a student refer to the people who experience a play, an advertisement and a novel?
+A. The listener for all three
+B. The reader for all three
+C. The viewer for all three
+D. The audience for a play, the viewer for an advertisement (or audience), and the reader for a novel
+= D | Matching the term to the form shows awareness of how each text is experienced: a play is watched and heard, an advertisement is viewed, a novel is read.
+
+@mc
+In an HL essay using MLA style, how is a quotation from page 12 of a story by Kazuo Ishiguro usually cited in the text?
+A. No in-text citation is needed if there is a bibliography
+B. With the full title and publisher in parentheses after every quotation
+C. With a footnote giving the student's name
+D. With the author's surname and page number in parentheses: (Ishiguro 12)
+= D | MLA in-text citations are brief and point to the full entry in the works-cited list. Whichever style you use, apply it consistently.
+
+@mc
+Which statement about spelling in an IB essay is most accurate?
+A. Only British spelling is accepted.
+B. Either British or American spelling is acceptable, but it should be used consistently.
+C. Only American spelling is accepted.
+D. Spelling is not assessed.
+= B | Consistency signals control. Quotations keep the spelling of the original text.
+
+@mc
+A writer describes a model as "slender" rather than "skinny". What is the most precise way to analyse this choice?
+A. "'Slender' means thin."
+B. "The writer uses a word to describe the model."
+C. "'Slender' carries positive connotations of grace and elegance, whereas 'skinny' could suggest unhealthiness, so the word flatters the subject."
+D. "The writer chose a nice word."
+= C | Connotation analysis compares a word with its near-synonyms to show why this one was chosen and what attitude it carries.
+
+@mc
+What is the difference between "imply" and "infer"?
+A. A reader implies a meaning; a writer infers it.
+B. A writer implies a meaning; a reader infers it.
+C. The two words mean exactly the same.
+D. "Infer" is used for poems and "imply" for prose.
+= B | "The writer implies that the town is complacent; readers may infer that she blames its council" uses both correctly.
+
+@mc
+Which of the following is the best way to write about a character's words in a play?
+A. "Ibsen says 'I'm saved!' because he is relieved."
+B. "Torvald's exclamation 'I'm saved!' reveals that his first thought is for himself."
+C. "The narrator says that Torvald is saved."
+D. "Torvald writes 'I'm saved!' in his letter."
+= B | Characters speak; playwrights write and choose. Confusing the two, or inventing a narrator for a play, weakens accuracy.
+
+@sa 3
+Correct the three errors in this sentence: "The narrator's retelling of events show that its difficult to tell a true war story, the facts keep changing."
+= Award [1] per correction: "show" should be "shows", because the subject "retelling" is singular; "its" should be "it is" (formal writing avoids "it's"); the comma splice after "story" should become a semicolon, a full stop or a conjunction ("story, because the facts keep changing").
+
+@sa 2
+Combine these sentences into one analytical sentence: "Nora eats macaroons. Torvald has forbidden them. She lies about it. This shows deception."
+= Award [2] for a single, fluent sentence that keeps all the information and states the effect, e.g. "By secretly eating the macaroons Torvald has forbidden and then lying about them, Nora reveals how small deceptions have become a habit in her marriage." Award [1] for a combined sentence that is fluent but omits the effect, or states the effect with a grammatical error.
+
+@sa 2
+Rewrite this sentence with a more precise verb and a clear effect: "The writer uses a contrast between the rich and the poor."
+= Award [2] for a precise verb and stated effect, e.g. "The writer juxtaposes the gated villas with the flooded slums to expose how disaster falls unequally." Award [1] for a precise verb without an effect.
+
+@sa 2
+Rewrite this sentence so that the quotation fits the grammar, using square brackets if needed: "The soldiers 'They carried the soldier's greatest fear' which was blushing."
+= Award [2] for a grammatical, accurately marked integration, e.g. "The soldiers carried what the narrator calls 'the soldier's greatest fear', the fear of blushing." or "The narrator states that the soldiers '[carried] the soldier's greatest fear'." Award [1] if the sentence is improved but still awkward or the quotation is altered without brackets.
+
+@sa 2
+Rewrite this sentence concisely: "In my personal opinion, I think that it can be argued that the poem is quite sad in a way because of the fact that the speaker's father is leaving."
+= Award [2] for a concise, formal sentence with an analytical claim, e.g. "The poem's restrained grief stems from the father's departure." Award [1] for a shorter sentence that keeps informal or vague elements.
+
+@sa 2
+Write one sentence about a text of your choice that uses a semicolon to balance a surface meaning against a deeper one.
+= Award [2] for a correct semicolon joining two related independent clauses with an analytical contrast, e.g. "On the surface the advert celebrates freedom; beneath it, every image ties that freedom to buying the product." Award [1] for a correct semicolon without analytical contrast.
+
+@sa 2
+Explain the difference between "ironic" and "sarcastic" as tone words, with an original example of each.
+= Irony is a gap between what is said and what is meant or between expectation and outcome, and it can be subtle or even affectionate, e.g. a fire station burning down [1]. Sarcasm is a cutting, mocking form of verbal irony aimed at someone, e.g. "Oh, brilliant plan, closing the only bridge in rush hour" [1].
+
+@sa 2
+Explain why hedging language ("suggests", "may imply") is appropriate for interpretation, and when it becomes a weakness.
+= Interpretations are arguments, not facts, so hedging acknowledges that meanings are inferred from evidence [1]. It becomes a weakness when it is stacked ("could perhaps possibly suggest") or used to avoid committing to a claim, which makes the argument seem unsure [1].
+
+@sa 2
+Rewrite this informal sentence in an academic register: "O'Brien's stories are kinda all over the place time-wise, which is confusing but cool."
+= Award [2] for a formal sentence that keeps the point and adds an effect, e.g. "O'Brien's non-linear structure unsettles the reader's sense of time, mirroring the way traumatic memories return without order." Award [1] for a formal rewrite without a clear effect.
+
+@sa 2
+Write a works-cited entry in MLA style for this invented book: a novel called The Salt Year by Maren Holt, published by Harbour Press in 2019.
+= Award [2] for a correctly ordered and punctuated entry: Holt, Maren. *The Salt Year*. Harbour Press, 2019. Award [1] for minor errors (e.g. title not italicised, first and last names reversed).
+
+@sa 2
+Correct the apostrophes: "Ibsens play shows the Helmer's marriage, while the soldier's in O'Briens book carry each others burdens."
+= Award [2] for all corrections, [1] for at least three: "Ibsen's play shows the Helmers' marriage, while the soldiers in O'Brien's book carry each other's burdens."
+
+@sa 2
+Explain why a writer of an essay should vary sentence length and structure.
+= Variety keeps the reader's attention and avoids a monotonous, mechanical rhythm [1]. Different structures suit different jobs: a short sentence can state a key claim with force, while a longer complex sentence can link evidence, technique and effect [1].
+
+@sa 2
+Explain the difference between a word's denotation and its connotation, and why connotation matters in analysis.
+= Denotation is a word's literal dictionary meaning; connotation is the associations and feelings it carries [1]. Writers choose between near-synonyms for their connotations, so analysing them reveals attitude, tone and how the reader is positioned [1].
+
+@st 8 Editing a paragraph for Criterion D
+A student writes: "In the advert, theres alot of things that show the product is good. The picture is showing a family, they look happy. The slogan says 'Home is where the heat is' which is a pun and it is very effective. This shows that the company wants people to buy it's heaters."
+(a) Identify and correct four errors in accuracy. [4]
+(b) Rewrite the paragraph in a precise, formal, analytical style. [4]
+= (a) Award [1] per correction, up to [4]: "theres" → "there is" (or restructure); "alot" → "a lot" (better: replace the phrase entirely); comma splice "a family, they look happy" → "a family who look happy" or a semicolon; "it's" → "its"; missing comma or restructuring around "which is a pun"; "is showing" → "shows".
+(b) Award up to [4]: precise identification of techniques (image of a happy family; pun) [1]; analysis of effect, e.g. the pun on "heart/heat" links warmth with love and belonging [1]; formal, concise register without vague words such as "good" or "very effective" [1]; a link to purpose or audience, e.g. persuading parents that buying the heater means caring for the family [1].
+
+@st 6 Proofreading
+Find and correct the six errors in this extract: "Ibsens A Doll's House, written in 1879, explore the theme of identity. When Nora leaves, the door slam signals she's freedom. The audiences reaction would of been shock. Torvald, who has always treated her as a doll realises too late."
+= Award [1] per correction, up to [6]: "Ibsens" → "Ibsen's"; the play title in italics (or underlined) → *A Doll's House*; "explore" → "explores"; "she's" → "her"; "audiences" → "audience's"; "would of" → "would have"; missing comma after "doll" (to close the relative clause).
+
+@st 8 Upgrading vocabulary and precision
+A student writes: "The poem is sad. The writer uses good words like 'murmuring' to describe the radio. The ending is nice because it makes you think. Overall the poem is very effective."
+(a) Explain three problems with the vocabulary of this paragraph. [3]
+(b) Rewrite it as a precise analytical paragraph of three or four sentences, using Text 1 of the literary forms file ("The Night Ferry") or another poem you know. [5]
+= (a) Award [1] each, up to [3]: vague evaluative words ("sad", "good", "nice", "very effective") do not name a precise tone or effect; "makes you think" is informal and empty; "describe" is a weak verb that does not analyse; the second person "you" is informal.
+(b) Award up to [5]: a precise tone word (e.g. restrained, elegiac, wistful) [1]; accurate reference to evidence (e.g. "murmuring of rain") [1]; analysis of connotation or sound (e.g. the soft, repeated m sounds create a hushed background) [1]; analysis of the ending's effect (e.g. the couplet's turn to reflection) [1]; formal, varied sentences without vague evaluation [1].

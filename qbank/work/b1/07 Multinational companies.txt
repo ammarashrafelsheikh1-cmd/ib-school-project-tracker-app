@@ -1,0 +1,219 @@
+title: 1.6 Multinational companies (MNCs)
+subject: IB Business Management SL · Original question bank
+note: Original questions for Unit 1.6 of the current IB Business Management guide (first assessment 2024), with STEEPLE and SWOT analysis from the toolkit. SL content only. All businesses, people and places are invented, and amounts are in dollars unless stated. 10-mark parts include indicative content and a level guide.
+intro: A **multinational company (MNC)** has its headquarters in one country (the **home** country) and operates (produces goods or provides services) in at least one other country (a **host** country). Exporting alone does not make a firm an MNC.
+intro: Reasons for the growth of MNCs: trade liberalization and fewer trade barriers, cheaper transport and communication (globalization), economies of scale, access to new markets, lower costs, raw materials and skills abroad, and avoiding tariffs by producing locally.
+intro: Possible benefits for host countries: jobs and income, foreign direct investment (FDI), technology and skills transfer, tax revenue, more choice for consumers, business for local suppliers.
+intro: Possible drawbacks for host countries: local firms forced out by competition, profits repatriated to the home country, low pay or poor conditions, environmental damage, cultural change, and MNCs' power over host governments (e.g. threatening to relocate).
+intro: **STEEPLE** analyses the external environment: Social, Technological, Economic, Environmental, Political, Legal and Ethical factors. **SWOT** combines internal strengths and weaknesses with external opportunities and threats.
+
+@mc
+Which business is a multinational company?
+A. A wine producer that sells most of its wine to buyers in other countries
+B. A clothing retailer that buys all of its stock from factories abroad
+C. A bank that has foreign customers who use its online services
+D. A car maker with headquarters in Rovenia and a factory in Kessland
+= D | An MNC operates (produces or provides services) in more than one country, such as a car maker with a factory abroad. Exporting, importing stock from foreign suppliers or serving foreign customers online does not by itself involve operations in another country.
+
+@mc
+Tarrow Telecom, based in Velland, opens a call centre in Mirosa. For Tarrow Telecom, Mirosa is the
+A. home country.
+B. host country.
+C. parent country.
+D. domestic market.
+= B | The host country is the country in which an MNC operates but which is not the location of its headquarters. Velland, where Tarrow is based, is the home (parent) country, and its domestic market is Velland.
+
+@mc
+Which development has done most to explain the growth of MNCs in recent decades?
+A. Lower trade barriers and cheaper global transport and communication
+B. Higher tariffs on imports in most countries of the world
+C. Rising transport costs that make exporting more expensive
+D. Laws in most countries that ban foreign ownership of firms
+= A | Trade liberalization, cheaper shipping and air freight, and fast digital communication have made it easier and cheaper to operate across borders. Higher tariffs may encourage some firms to produce inside a market, but they are not the main reason for MNC growth; bans on foreign ownership would restrict MNCs.
+
+@mc
+Which is most likely to be a **benefit** to a host country of an MNC building a factory there?
+A. Profits from the factory are sent back to the MNC's home country.
+B. Local firms close because they cannot match the MNC's prices.
+C. Local workers learn new skills and production technology.
+D. The government gives the MNC large tax breaks to attract it.
+= C | Training and new technology (technology and skills transfer) can raise productivity in the host economy. Repatriated profits leave the host country, the closure of local firms is a drawback, and tax breaks are a cost to the host government rather than a benefit.
+
+@mc
+An MNC's subsidiary in the country of Kessland made a profit of \$40 million this year. It sends 70% of its profit to the parent company and keeps the rest in Kessland. How much of the profit stays in Kessland?
+A. \$12 million
+B. \$28 million
+C. \$30 million
+D. \$40 million
+= A | 30% of \$40 million stays: 0.30 × \$40 million = \$12 million. \$28 million is the amount repatriated to the parent, \$40 million is the whole profit, and \$30 million confuses the 30% share with an amount in millions.
+
+@mc
+Why might a car maker set up a factory in a country rather than export cars to it?
+A. To use the export subsidies offered by its home government
+B. To move its headquarters away from its home country
+C. To gain economies of scale by producing in one country only
+D. To avoid import tariffs and be closer to its customers
+= D | Producing inside the market avoids import tariffs and quotas and reduces transport costs and delivery times. Setting up a factory abroad does not require moving the headquarters; export subsidies are available only for goods exported from the home country; and concentrating production in one country is an argument for exporting, not for building a factory abroad.
+
+@mc
+An MNC considering entry into a new country notes that its population is ageing quickly. In a STEEPLE analysis, this is a
+A. social factor.
+B. economic factor.
+C. political factor.
+D. ethical factor.
+= A | Demographic changes such as the age structure of the population are social factors. Economic factors cover incomes, inflation, interest rates and exchange rates; political factors cover government stability and policy; ethical factors concern moral issues such as working conditions.
+
+@mc
+Which is the most likely reason why a host government offers an MNC a grant to build a factory?
+A. To increase the profits that are repatriated to the MNC's home country
+B. To reduce competition for local firms in the same industry
+C. To create jobs and gain technology and future tax revenue
+D. To prevent foreign currency from entering the country
+= C | Governments offer incentives because MNC investment can create jobs, raise incomes, transfer technology and generate tax revenue in the long term. Higher repatriated profits benefit the MNC, not the host; an MNC usually increases competition for local firms; and FDI brings foreign currency into the country.
+
+@mc
+An MNC that employs 9 000 people in a small host country threatens to move its factory abroad unless a planned rise in the minimum wage is cancelled. What does this illustrate?
+A. The technology transfer that MNCs bring to host countries
+B. The power that large MNCs can have over host governments
+C. The economies of scale that MNCs gain from global production
+D. The cultural impact of MNCs on consumers in host countries
+= B | Large MNCs can use the threat of relocation to influence the laws and policies of host governments, especially in small economies that depend on their jobs. The situation does not concern the transfer of technology, cost savings from size, or changes in local culture and tastes.
+
+@mc
+A global fast-food chain opens 200 restaurants in the country of Sarenna. Which effect on Sarenna is the clearest example of a **cultural** impact?
+A. The chain pays tax on its profits to the Sarenna government.
+B. The chain buys potatoes and beef from Sarennan farmers.
+C. Young people in Sarenna eat fewer traditional meals.
+D. The chain creates 6 000 jobs in its restaurants.
+= C | A change in traditional eating habits and lifestyles is a cultural impact. Tax revenue, purchases from local suppliers and job creation are economic impacts on the host country.
+
+@sa 2
+Define the term *multinational company (MNC)*.
+= Award [1] for a business with its headquarters in one country [1] and [1] for operations (production or service provision) in at least one other country [1]. Do not accept "a business that sells/exports to other countries".
+
+@sa 2
+Distinguish between a *home country* and a *host country* of an MNC.
+= Award [1] for home country: where the MNC is registered and has its headquarters. Award [1] for host country: a foreign country in which the MNC has operations (factories, offices, outlets).
+
+@sa 4
+Explain **two** reasons for the growth of MNCs.
+= Award [1] for each reason identified and [1] for its explanation, ×2, e.g.
+- Trade liberalization: lower tariffs and trade agreements make operating across borders easier.
+- Lower transport and communication costs, making it easier to manage global operations.
+- Saturated home markets: firms seek growth in new markets with rising incomes.
+- Lower production costs abroad (labour, land) and access to raw materials.
+- Economies of scale from serving global markets.
+- Avoiding trade barriers by producing inside the market.
+
+@sa 4
+Explain **two** benefits for a host country when an MNC opens a factory there.
+= Award [1] for each benefit identified and [1] for its explanation, ×2, e.g. job creation and higher incomes; transfer of technology, skills and management know-how; tax revenue for public services; business for local suppliers (a multiplier effect); foreign currency inflow (FDI) and possibly more exports; improved infrastructure built for the factory.
+
+@sa 4
+Explain **two** possible disadvantages for a host country of the presence of MNCs.
+= Award [1] for each disadvantage identified and [1] for its explanation, ×2, e.g. local firms forced out of business by competition; profits repatriated to the home country; low wages or poor working conditions in some cases; environmental damage and overuse of resources; MNCs may use their power to influence governments or avoid tax; jobs may be lost if the MNC relocates; erosion of local culture.
+
+@sa 4
+Explain **two** reasons why a business may choose to become an MNC rather than continue to export.
+= Award [1] for each reason identified and [1] for its explanation, ×2, e.g. avoid tariffs or quotas on imports; reduce transport costs and delivery times; adapt products more closely to local tastes; lower production costs (wages, land); benefit from host-government incentives; gain local knowledge and closer relationships with customers.
+
+@sa 3
+Graveny Motors, an MNC, employs 1 500 local workers at its factory in the country of Ostoria, paying an average of \$6 500 a year each. It also buys \$14 million of parts a year from Ostorian suppliers.
+(a) Calculate the total that Graveny pays each year to Ostorian workers and suppliers. [2]
+(b) Outline **one** reason why the total benefit to Ostoria may be greater than this figure. [1]
+= (a) Wages: 1 500 × \$6 500 = \$9.75 million [1]; total = \$9.75 million + \$14 million = \$23.75 million [1].
+(b) Award [1] for a valid reason, e.g. workers and suppliers spend their income in the local economy (multiplier effect); tax revenue; skills and technology transferred.
+
+@sa 2
+Outline **one** reason why an MNC may have more power than the government of a small host country.
+= Award [1] for the reason and [1] for its development, e.g. the MNC may provide many jobs and much of the country's exports or tax revenue, so the government depends on it; it can threaten to relocate to another country if it dislikes new laws or taxes.
+
+@sa 4
+Explain **two** ways in which a host government could increase the benefits it gains from MNCs.
+= Award [1] for each method identified and [1] for its explanation, ×2, e.g. require a share of parts to be bought from local suppliers; require training of local workers and managers; enforce environmental, labour and tax laws; use joint ventures with local firms as a condition of entry; offer incentives only in regions with high unemployment; tax repatriated profits.
+
+@sa 4
+A coffee-shop MNC is considering entering the country of Lomaria. Using **two** different STEEPLE factors, outline issues it should consider.
+= Award [1] for each factor correctly identified and [1] for a relevant issue explained, ×2, e.g.
+- Social: Lomarians traditionally drink tea, so demand for coffee may be limited.
+- Economic: rising incomes or exchange-rate changes affect prices and demand.
+- Political: stability of the government and its attitude to foreign investment.
+- Legal: rules on foreign ownership or employment law.
+- Technological: use of mobile payments and ordering apps.
+- Environmental: rules on disposable cups and waste.
+- Ethical: fair treatment of coffee growers and local staff.
+Two different STEEPLE categories are required for [4].
+
+@sa 4
+Explain **two** ethical issues an MNC may face when operating in a low-income host country.
+= Award [1] for each issue identified and [1] for its explanation, ×2, e.g. paying low wages and providing poor conditions where labour laws are weak; using child labour in the supply chain; polluting where environmental rules are weak; avoiding tax through transfer pricing or tax havens; bribery or corruption to obtain permits; selling products unsuitable or harmful for local consumers.
+
+@sa 2
+Outline what is meant by *technology transfer* from an MNC to a host country.
+= Award [1] for the idea that knowledge, skills and production methods or equipment used by the MNC become available in the host country [1] and [1] for how, e.g. through training local workers and managers, or local suppliers learning to meet the MNC's standards [1].
+
+@st 18 Varn Electronics in Kelora
+Varn Electronics, an MNC with headquarters in the high-income country of Ostrand, plans to build a \$180 million factory to assemble laptops in Kelora, a lower-income country. The factory would employ 1 800 Kelorans. Varn would pay an average wage of \$8 400 a year, compared with the Keloran manufacturing average of \$7 200.
+| Kelora: key data | |
+|---|---|
+| Unemployment rate | 12% |
+| Corporation tax rate | 18% (Varn offered 5% for ten years) |
+| Average age of population | 24 years |
+| Ranking for ease of doing business | 94th of 150 countries |
+| Exchange rate trend | Keloran currency fell 15% against Ostrand's in two years |
+Kelora's government says the factory will bring skills and exports. Local electronics firms fear losing their best engineers to Varn. An environmental group says that the planned site is next to wetlands, and a newspaper has reported that the minister who approved the tax deal has links to a Varn supplier.
+(a) Define the term *multinational company*. [2]
+(b) Using **three** STEEPLE factors, analyse the factors that make Kelora attractive or unattractive to Varn Electronics. [6]
+(c) Discuss the likely impact of the Varn factory on Kelora. [10]
+= (a) A business with headquarters in one country [1] that operates (produces or provides services) in at least one other country [1].
+(b) Award [2] for each of three different STEEPLE factors: [1] for identifying the factor from the case and [1] for its effect on attractiveness, e.g.
+- Social: a young population (average age 24) and 12% unemployment provide a large available workforce.
+- Economic: lower wages (\$7 200 average) and a falling currency reduce Varn's costs in Ostrand's currency; reduced tax (5% instead of 18%).
+- Political: the government supports the investment and offers incentives; possible instability or corruption risk.
+- Legal: a low ease-of-doing-business ranking (94th) suggests bureaucracy and slow permits.
+- Environmental: the site next to wetlands may attract opposition and stricter rules.
+- Ethical: reports linking the minister to a Varn supplier create a risk of corruption claims and reputational damage.
+(c) Indicative content.
+Positive impacts: 1 800 jobs in an economy with 12% unemployment; wages about 16.7% above the local manufacturing average; skills and technology transfer; exports and foreign currency; business for local suppliers; \$180 million FDI.
+Negative impacts: tax reduced to 5% for ten years, so little tax revenue at first; local electronics firms lose engineers; possible damage to wetlands; profits repatriated to Ostrand; corruption concerns may damage trust in government; Varn could relocate after ten years when the tax break ends.
+Conclusion: a justified judgement, e.g. a net positive impact if the government enforces environmental protection, requires local sourcing and training, and investigates the corruption claim; the size of the benefit depends on how long Varn stays.
+Level guide: 1–2 generic points about MNCs; 3–4 one-sided or descriptive, little use of the case; 5–6 positive and negative impacts with some use of the data, weak conclusion; 7–8 balanced, uses the data and stakeholder views, partly justified conclusion; 9–10 balanced, well-integrated discussion with a clear, justified conclusion.
+
+@st 8 Solano Coffee in Varossa
+Solano Coffee, an MNC with 4 000 coffee shops in 30 countries, plans to open 60 shops in the cities of Varossa over three years. Coffee drinking is growing quickly among young Varossans, and the government has recently removed a rule that limited foreign ownership of retail businesses. Varossa has a tradition of small family-run cafés, many of which roast their own coffee.
+(a) Explain **two** reasons why Solano Coffee wants to expand into Varossa. [4]
+(b) Explain **two** possible effects of Solano's arrival on family-run cafés in Varossa. [4]
+= (a) Award [1] for each reason identified and [1] for its explanation in context, ×2, e.g. a growing market for coffee among young Varossans; removal of the limit on foreign ownership allows Solano to own its shops; spreading risk across more countries; economies of scale from buying coffee and equipment for more shops; using its well-known brand to gain market share.
+(b) Award [1] for each effect identified and [1] for its explanation in context, ×2, e.g. loss of customers to Solano's well-known brand and promotions; pressure to lower prices or invest in improvements; some cafés may close; others may benefit by differentiating (locally roasted coffee, tradition), or from a larger overall coffee-drinking market created by Solano's marketing.
+
+@st 16 Arkon Mining in Tamura
+Arkon Mining, an MNC based abroad, wants to open a nickel mine in a remote region of Tamura. It would invest \$1.1 billion, employ 2 500 people (60% of them Tamuran in the first five years) and build a road and a power line that local villages could also use. Arkon expects annual revenue of \$600 million and would pay the government a royalty of 8% of revenue, plus corporation tax. Most of the nickel would be exported for electric-car batteries.
+The mine would cover 3 000 hectares of forest, and an indigenous community in the area says the land has cultural and spiritual importance. A Tamuran environmental group warns of water pollution. Tamura's government needs funds for schools and hospitals.
+(a) Calculate the annual royalty Arkon would pay. [2]
+(b) Explain **two** benefits of the mine for Tamura. [4]
+(c) Discuss whether the government of Tamura should approve Arkon's mine. [10]
+= (a) 8% × \$600 million [1] = \$48 million [1].
+(b) Award [1] for each benefit identified and [1] for its explanation in context, ×2, e.g. 2 500 jobs, at least 60% for Tamurans; \$48 million royalty plus corporation tax for schools and hospitals; new road and power line that also benefit villages (infrastructure); exports and foreign currency; FDI of \$1.1 billion and skills transfer.
+(c) Indicative content.
+For approval: jobs, royalty and tax revenue for public services; infrastructure; exports; supports global sustainability goals through nickel for electric-car batteries.
+Against: loss of 3 000 hectares of forest; risk of water pollution; ethical issue of the indigenous community's cultural and spiritual land; 40% of jobs (and perhaps senior roles) go to foreigners; profits repatriated; dependence on volatile nickel prices; Arkon's power over a government in need of funds.
+Conclusion: a justified judgement, e.g. approve with conditions such as consultation and compensation (or consent) of the indigenous community, strict environmental monitoring, land restoration and rising local employment targets; or reject if the community's rights cannot be respected.
+Level guide: 1–2 generic points; 3–4 one-sided, limited use of the case; 5–6 both sides with some use of the case, weak conclusion; 7–8 balanced, uses the data and the ethical and sustainability issues, partly justified conclusion; 9–10 balanced, well-integrated discussion with a clear, justified conclusion.
+
+@st 10 Petrova Fashion
+Petrova Fashion is a successful clothing retailer with 80 stores in its home country, Dalmar, and a popular online shop. Its designs are inspired by Dalmarian folk art, and it is known for using organic cotton. It has never operated abroad. Managers plan to open 15 stores in the larger neighbouring country of Severa, where average incomes are rising and online clothing sales are growing by 20% a year. However, Severa's clothing market is dominated by two large MNCs, shop rents in Severa's capital are high, and most Severans speak a different language. Severa recently signed a free-trade agreement with Dalmar.
+(a) Construct a SWOT analysis for Petrova Fashion's plan to enter Severa. [6]
+(b) Explain **two** reasons why Petrova Fashion may find it difficult to operate in Severa. [4]
+= (a) Award [1] for each relevant point applied to the case, up to [6], with a maximum of [2] per quadrant; at least one point is needed in each quadrant for full marks, e.g.
+- Strengths: distinctive folk-art designs; organic cotton (ethical image); successful 80-store chain; online shop.
+- Weaknesses: no experience of operating abroad; brand unknown in Severa; designs may reflect Dalmarian culture that Severans do not share.
+- Opportunities: rising incomes in Severa; online sales growing by 20% a year; free-trade agreement.
+- Threats: two dominant MNC competitors; high rents in the capital; language and cultural differences.
+(b) Award [1] for each reason identified and [1] for its explanation in context, ×2, e.g. strong competition from two established MNCs with economies of scale; high rents raise costs and break-even levels; language and cultural differences affect marketing and staff management; lack of brand awareness; lack of international management experience.
+
+@st 8 Halcyon Resorts on Ilvara
+Halcyon Resorts, an MNC hotel group, has opened a 400-room luxury resort on the small island of Ilvara, where most people previously worked in fishing and farming. The resort employs 350 islanders, mainly as cleaners, cooks and gardeners; most managers come from abroad. The resort imports most of its food and drinks. Tourist arrivals on Ilvara have doubled, and the government has used new tax revenue to build a hospital. Some residents complain that the beach near the resort is now closed to locals and that water is in short supply in the dry season.
+(a) Explain **two** positive impacts of Halcyon Resorts on Ilvara. [4]
+(b) Explain **two** negative impacts of Halcyon Resorts on Ilvara. [4]
+= (a) Award [1] for each impact identified and [1] for its explanation in context, ×2, e.g. 350 jobs and new incomes in an economy based on fishing and farming; tax revenue used to build a hospital; more tourists may support other local businesses (taxis, shops, guides); training in hospitality skills.
+(b) Award [1] for each impact identified and [1] for its explanation in context, ×2, e.g. mainly low-skilled jobs, with managers from abroad, limiting skills transfer; imported food means little business for local farmers and fishers, and money leaves the island; locals lose access to the beach (social impact); water shortages in the dry season (environmental impact); profits repatriated to the home country.

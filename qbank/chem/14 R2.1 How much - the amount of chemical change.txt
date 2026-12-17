@@ -1,0 +1,419 @@
+title: R2.1 How much? The amount of chemical change
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Use data booklet relative atomic masses, molar volume at STP = 22.7 dm³ mol⁻¹ and R = 8.31 J K⁻¹ mol⁻¹.
+intro: Coefficients in a balanced equation give the mole ratio of reactants and products (and the volume ratio for gases at the same T and p).
+intro: The limiting reactant is used up first and determines the amount of product. Find it by comparing the amount of each reactant with the amount required by the equation.
+intro: Percentage yield = (experimental yield ÷ theoretical yield) × 100. Atom economy = (M of desired product ÷ total M of all reactants) × 100, using the coefficients in the equation.
+intro: Titration: n = cV for the solution of known concentration; use the mole ratio to find n of the other substance, then c = n/V.
+
+@mc
+What is the coefficient of CO when the equation is balanced? {{Fe2O3 + _CO -> 2Fe + _CO2}}
+A. 1
+B. 2
+C. 3
+D. 6
+= C | Three O atoms leave {{Fe2O3}}; each CO takes one O to become {{CO2}}: {{Fe2O3 + 3CO -> 2Fe + 3CO2}}.
+
+@mc
+What mass of carbon dioxide is produced when 10.0 g of calcium carbonate is heated until it decomposes completely? {{CaCO3 -> CaO + CO2}}
+A. 4.40 g
+B. 5.60 g
+C. 8.80 g
+D. 10.0 g
+= A | n({{CaCO3}}) = 10.0/100.09 = 0.0999 mol = n({{CO2}}); 0.0999 × 44.01 = 4.40 g.
+
+@mc
+4.0 mol of hydrogen reacts with 3.0 mol of oxygen: {{2H2 + O2 -> 2H2O}}. Which statement is correct?
+A. Oxygen is the limiting reactant.
+B. Hydrogen is the limiting reactant and 1.0 mol of oxygen remains.
+C. 6.0 mol of water forms.
+D. Both reactants are used up.
+= B | 4.0 mol {{H2}} needs 2.0 mol {{O2}}; 3.0 mol is available, so 1.0 mol {{O2}} is left over and 4.0 mol {{H2O}} forms.
+
+@mc
+The theoretical yield of a reaction is 25.0 g. The mass of product obtained is 20.0 g. What is the percentage yield?
+A. 20.0%
+B. 25.0%
+C. 80.0%
+D. 125%
+= C | 20.0/25.0 × 100 = 80.0%.
+
+@mc
+What is the atom economy for the production of ethanol by fermentation? {{C6H12O6 -> 2C2H5OH + 2CO2}}
+A. 25.6%
+B. 48.9%
+C. 51.1%
+D. 100%
+= C | 2(46.08)/180.18 × 100 = 51.1%. The {{CO2}} is a by-product.
+
+@mc
+What is the atom economy for the production of ethanol from ethene and steam? {{C2H4 + H2O -> C2H5OH}}
+A. 50%
+B. 64%
+C. 75%
+D. 100%
+= D | All the atoms in the reactants end up in the single product.
+
+@mc
+20.0 cm³ of 0.100 mol dm⁻³ HCl neutralizes 25.0 cm³ of NaOH solution. What is the concentration of the NaOH?
+A. 0.0800 mol dm⁻³
+B. 0.100 mol dm⁻³
+C. 0.125 mol dm⁻³
+D. 0.200 mol dm⁻³
+= A | n(HCl) = 0.00200 mol = n(NaOH); c = 0.00200/0.0250 = 0.0800 mol dm⁻³.
+
+@mc
+What volume of 0.200 mol dm⁻³ NaOH is needed to neutralize 25.0 cm³ of 0.100 mol dm⁻³ {{H2SO4}}? {{H2SO4 + 2NaOH -> Na2SO4 + 2H2O}}
+A. 6.25 cm³
+B. 12.5 cm³
+C. 25.0 cm³
+D. 50.0 cm³
+= C | n({{H2SO4}}) = 0.00250 mol; n(NaOH) = 0.00500 mol; V = 0.00500/0.200 = 0.0250 dm³.
+
+@mc
+What volume of hydrogen, at STP, is produced when 2.43 g of magnesium reacts with excess hydrochloric acid?
+A. 0.100 dm³
+B. 0.227 dm³
+C. 1.13 dm³
+D. 2.27 dm³
+= D | n(Mg) = 2.43/24.31 = 0.100 mol = n({{H2}}); V = 0.100 × 22.7 = 2.27 dm³.
+
+@mc
+What mass of oxygen is needed to burn 8.00 g of methane completely? {{CH4 + 2O2 -> CO2 + 2H2O}}
+A. 8.0 g
+B. 16.0 g
+C. 31.9 g
+D. 63.8 g
+= C | n({{CH4}}) = 8.00/16.05 = 0.498 mol; n({{O2}}) = 0.997 mol; m = 0.997 × 32.00 = 31.9 g.
+
+@mc
+10 cm³ of propane is burned in excess oxygen: {{C3H8(g) + 5O2(g) -> 3CO2(g) + 4H2O(l)}}. What volume of carbon dioxide forms, at the same temperature and pressure?
+A. 10 cm³
+B. 30 cm³
+C. 50 cm³
+D. 70 cm³
+= B | Gas volume ratio equals mole ratio: 1 : 3.
+
+@mc
+How many moles of oxygen are needed to react with 2.0 mol of ammonia? {{4NH3 + 5O2 -> 4NO + 6H2O}}
+A. 1.6 mol
+B. 2.0 mol
+C. 2.5 mol
+D. 5.0 mol
+= C | 2.0 × 5/4 = 2.5 mol.
+
+@mc
+5.00 g of aluminium reacts with 5.00 g of chlorine: {{2Al + 3Cl2 -> 2AlCl3}}. Which is the limiting reactant and what mass of {{AlCl3}} forms?
+A. Aluminium; 24.7 g
+B. Aluminium; 6.27 g
+C. Chlorine; 9.40 g
+D. Chlorine; 6.27 g
+= D | n(Al) = 0.185 mol would need 0.278 mol {{Cl2}}, but only 0.0705 mol is present. n({{AlCl3}}) = 0.0705 × 2/3 = 0.0470 mol; 0.0470 × 133.33 = 6.27 g.
+
+@mc
+What is the atom economy for making chloromethane? {{CH4 + Cl2 -> CH3Cl + HCl}}
+A. 41.9%
+B. 50.0%
+C. 58.1%
+D. 100%
+= C | M({{CH3Cl}}) = 50.49; total M of reactants = 16.05 + 70.90 = 86.95; 50.49/86.95 × 100 = 58.1%.
+
+@mc
+6.00 g of ethanoic acid is reacted with excess ethanol and 5.28 g of ethyl ethanoate ($M$ = 88.12 g mol⁻¹) is obtained. What is the percentage yield?
+A. 40.0%
+B. 60.0%
+C. 66.7%
+D. 88.0%
+= B | n(acid) = 6.00/60.06 = 0.0999 mol; theoretical mass = 0.0999 × 88.12 = 8.80 g; 5.28/8.80 × 100 = 60.0%.
+
+@mc
+What is the maximum mass of iron that can be extracted from 1.00 tonne of iron(III) oxide, {{Fe2O3}}?
+A. 0.350 t
+B. 0.500 t
+C. 0.699 t
+D. 1.40 t
+= C | Fraction of Fe = 2(55.85)/159.70 = 0.699.
+
+@mc
+2.0 mol of {{N2}} reacts with 3.0 mol of {{H2}}: {{N2 + 3H2 -> 2NH3}}. What amounts are present when the reaction is complete?
+A. 2.0 mol {{NH3}}, 1.0 mol {{N2}}
+B. 4.0 mol {{NH3}}, 0 mol {{N2}}
+C. 2.0 mol {{NH3}}, 0 mol {{N2}}
+D. 3.0 mol {{NH3}}, 0.5 mol {{N2}}
+= A | {{H2}} is limiting: 3.0 mol {{H2}} reacts with 1.0 mol {{N2}} to give 2.0 mol {{NH3}}; 1.0 mol {{N2}} remains.
+
+@mc
+Which is NOT a reason why the experimental yield is usually less than the theoretical yield?
+A. Side reactions produce other products.
+B. Some product is lost during transfer and purification.
+C. The reaction does not go to completion.
+D. The limiting reactant is fully converted to product.
+= D | Full conversion of the limiting reactant with no losses would give the theoretical yield.
+
+@mc
+25.0 cm³ of sodium carbonate solution needs 22.5 cm³ of 0.150 mol dm⁻³ HCl to reach the end point. {{Na2CO3 + 2HCl -> 2NaCl + H2O + CO2}}. What is the concentration of the sodium carbonate?
+A. 0.0675 mol dm⁻³
+B. 0.135 mol dm⁻³
+C. 0.0338 mol dm⁻³
+D. 0.270 mol dm⁻³
+= A | n(HCl) = 0.003375 mol; n({{Na2CO3}}) = 0.001688 mol; c = 0.001688/0.0250 = 0.0675 mol dm⁻³.
+
+@mc
+A reaction has a high atom economy but a low percentage yield. What does this mean?
+A. Much waste is formed and the yield is high.
+B. Little waste product is formed in theory, but much less product is obtained than expected.
+C. The reaction is fast.
+D. The reaction produces no by-products and gives the maximum mass of product.
+= B | Atom economy depends only on the equation; percentage yield measures how much product was actually obtained.
+
+@mc
+What is the atom economy for extracting iron: {{Fe2O3 + 3CO -> 2Fe + 3CO2}}?
+A. 45.8%
+B. 54.2%
+C. 69.9%
+D. 100%
+= A | 2(55.85)/(159.70 + 3 × 28.01) × 100 = 111.70/243.73 × 100 = 45.8%.
+
+@mc
+A two-step synthesis has a yield of 80% in step 1 and 75% in step 2. What is the overall yield?
+A. 60%
+B. 75%
+C. 77.5%
+D. 155%
+= A | 0.80 × 0.75 = 0.60.
+
+@mc
+25.0 cm³ of 0.200 mol dm⁻³ HCl is mixed with 25.0 cm³ of 0.100 mol dm⁻³ NaOH. What is the concentration of {{H+}} ions in the final solution?
+A. 0.0500 mol dm⁻³
+B. 0.100 mol dm⁻³
+C. 0.150 mol dm⁻³
+D. 0.0250 mol dm⁻³
+= A | n({{H+}}) = 0.00500; n({{OH-}}) = 0.00250; excess {{H+}} = 0.00250 mol in 0.0500 dm³ = 0.0500 mol dm⁻³.
+
+@mc
+What mass of barium sulfate precipitates when excess sodium sulfate is added to 50.0 cm³ of 0.100 mol dm⁻³ barium chloride? ($M$({{BaSO4}}) = 233.40)
+A. 0.0117 g
+B. 0.117 g
+C. 0.583 g
+D. 1.17 g
+= D | n({{Ba^2+}}) = 0.00500 mol = n({{BaSO4}}); m = 0.00500 × 233.40 = 1.17 g.
+
+@mc
+25.0 cm³ of 0.200 mol dm⁻³ {{AgNO3}} is mixed with 15.0 cm³ of 0.300 mol dm⁻³ NaCl. What mass of AgCl ($M$ = 143.32) precipitates?
+A. 0.645 g
+B. 0.717 g
+C. 1.36 g
+D. 0.430 g
+= A | n({{Ag+}}) = 0.00500; n({{Cl-}}) = 0.00450, which is limiting. m = 0.00450 × 143.32 = 0.645 g.
+
+@mc
+What volume of oxygen at STP is produced when 2.45 g of potassium chlorate, {{KClO3}} ($M$ = 122.55), decomposes? {{2KClO3 -> 2KCl + 3O2}}
+A. 0.303 dm³
+B. 0.454 dm³
+C. 0.681 dm³
+D. 1.36 dm³
+= C | n({{KClO3}}) = 0.0200 mol; n({{O2}}) = 0.0300 mol; V = 0.0300 × 22.7 = 0.681 dm³.
+
+@mc
+Which statement about a limiting reactant is correct?
+A. It is the reactant with the smallest mass.
+B. It is the reactant present in the smallest amount in moles.
+C. It is always the more expensive reactant.
+D. It is the reactant that would be used up first, according to the mole ratio in the equation.
+= D | The mole ratio matters. For example, in {{2H2 + O2 -> 2H2O}}, 3 mol {{H2}} with 2 mol {{O2}} means {{H2}} is limiting even though there is more of it.
+
+@mc
+In industry, a high atom economy is desirable mainly because:
+A. the reaction will be faster.
+B. less waste is produced and fewer resources are used per kg of product.
+C. the product is purer.
+D. the percentage yield will be 100%.
+= B | Atom economy is a measure of green chemistry: fewer atoms end up as by-products.
+
+@mc
+What is the concentration of NaOH if 25.0 cm³ needs 18.4 cm³ of 0.0500 mol dm⁻³ {{H2SO4}} for neutralization?
+A. 0.0184 mol dm⁻³
+B. 0.0368 mol dm⁻³
+C. 0.0500 mol dm⁻³
+D. 0.0736 mol dm⁻³
+= D | n({{H2SO4}}) = 0.000920 mol; n(NaOH) = 0.00184 mol; c = 0.00184/0.0250 = 0.0736 mol dm⁻³.
+
+@mc
+1.00 g of sodium hydrogencarbonate is heated: {{2NaHCO3 -> Na2CO3 + H2O + CO2}}. What volume of {{CO2}} is produced at 25 °C and 100 kPa?
+A. 74 cm³
+B. 135 cm³
+C. 147 cm³
+D. 295 cm³
+= C | n({{NaHCO3}}) = 1.00/84.01 = 0.0119 mol; n({{CO2}}) = 0.00595 mol; V = nRT/p = 1.47 × 10⁻⁴ m³ = 147 cm³.
+
+@mc
+What is the atom economy for making urea: {{2NH3 + CO2 -> CO(NH2)2 + H2O}}?
+A. 23.1%
+B. 50.0%
+C. 76.9%
+D. 100%
+= C | 60.07/(2 × 17.04 + 44.01) × 100 = 60.07/78.09 × 100 = 76.9%.
+
+@mc
+Which change would increase the atom economy of a process?
+A. Increasing the temperature
+B. Increasing the yield
+C. Using a catalyst
+D. Finding a use for the by-product or choosing a route with fewer by-products
+= D | Atom economy is fixed by the equation. Changing conditions affects rate and yield, not atom economy. Selling the by-product improves the effective economy.
+
+@mc
+Which piece of apparatus is used to deliver a variable, accurately measured volume of solution in a titration?
+A. Pipette
+B. Burette
+C. Measuring cylinder
+D. Volumetric flask
+= B | A burette is read before and after (to ±0.05 cm³). A pipette delivers one fixed volume.
+
+@mc
+In a titration, a student records titres of 23.45, 23.20, 23.15 and 23.25 cm³. Which value should be used for the mean titre?
+A. 23.15 cm³
+B. 23.20 cm³
+C. 23.26 cm³
+D. 23.45 cm³
+= B | 23.45 cm³ is not within 0.10 cm³ of the others, so it is left out. The mean of 23.20, 23.15 and 23.25 (all within 0.10 cm³) is 23.20 cm³.
+
+@mc
+7.95 g of copper(II) oxide is reduced by excess hydrogen: {{CuO + H2 -> Cu + H2O}}. What is the theoretical yield of copper?
+A. 6.35 g
+B. 7.95 g
+C. 9.55 g
+D. 12.7 g
+= A | n(CuO) = 7.95/79.55 = 0.0999 mol; m(Cu) = 0.0999 × 63.55 = 6.35 g.
+
+@sa 2
+Balance the equation: {{C4H10 + O2 -> CO2 + H2O}}.
+= {{2C4H10 + 13O2 -> 8CO2 + 10H2O}} [2] (correct formulas with one coefficient wrong [1]).
+
+@sa 3
+Calculate the mass of magnesium oxide formed when 0.486 g of magnesium burns completely in oxygen.
+= {{2Mg + O2 -> 2MgO}}; n(Mg) = 0.486/24.31 = 0.0200 mol [1]; n(MgO) = 0.0200 mol [1]; m = 0.0200 × 40.31 = 0.806 g [1].
+
+@sa 3
+2.00 g of salicylic acid ({{C7H6O3}}, $M$ = 138.13) is converted to aspirin ({{C9H8O4}}, $M$ = 180.17) in a 1 : 1 reaction. The mass of pure aspirin obtained is 2.10 g. Calculate the percentage yield.
+= n = 2.00/138.13 = 0.0145 mol [1]; theoretical mass = 0.0145 × 180.17 = 2.61 g [1]; yield = 2.10/2.61 × 100 = 80.5% [1].
+
+@sa 2
+Explain the difference between atom economy and percentage yield.
+= Atom economy is calculated from the balanced equation: the proportion of reactant mass that could end up in the desired product [1]. Percentage yield compares the actual mass obtained with the theoretical maximum in an experiment [1].
+
+@sa 3
+Determine the limiting reactant when 28.0 g of {{N2}} reacts with 10.0 g of {{H2}}, and calculate the maximum mass of ammonia.
+= n({{N2}}) = 1.00 mol, n({{H2}}) = 4.95 mol [1]; 1.00 mol {{N2}} needs 3.00 mol {{H2}}, so {{N2}} is limiting [1]; n({{NH3}}) = 2.00 mol, m = 34.1 g [1].
+
+@sa 3
+10.0 cm³ of vinegar is diluted to 100.0 cm³. A 25.0 cm³ portion of the diluted solution needs 20.8 cm³ of 0.100 mol dm⁻³ NaOH. Calculate the concentration of ethanoic acid in the original vinegar in mol dm⁻³ and g dm⁻³.
+= n(NaOH) = 0.00208 mol = n(acid) in 25.0 cm³; diluted c = 0.0832 mol dm⁻³ [1]; original c = 0.832 mol dm⁻³ [1]; × 60.06 = 50.0 g dm⁻³ [1].
+
+@sa 2
+State the volume of oxygen needed to burn 25 cm³ of ethane completely and the volume of {{CO2}} formed (same T and p). {{2C2H6 + 7O2 -> 4CO2 + 6H2O(l)}}
+= {{O2}}: 87.5 cm³ [1]; {{CO2}}: 50 cm³ [1].
+
+@sa 2
+In the extraction of titanium, {{TiCl4 + 2Mg -> Ti + 2MgCl2}}. Calculate the maximum mass of titanium from 100 kg of {{TiCl4}} ($M$ = 189.67).
+= n = 100 000/189.67 = 527 mol [1]; m(Ti) = 527 × 47.87 = 25 200 g = 25.2 kg [1].
+
+@sa 2
+Explain why a titration is repeated until concordant results are obtained.
+= To check the results are reliable/precise [1]; concordant titres (within ±0.10 cm³) show that random errors are small, so their mean can be used [1].
+
+@sa 2
+Suggest why the indicator is added in only a few drops in a titration.
+= Indicators are weak acids/bases themselves [1]; too much would react with the titrant and change the titre [1].
+
+@sa 3
+1.25 g of impure calcium carbonate is added to 50.0 cm³ of 0.500 mol dm⁻³ HCl (an excess). The excess acid needs 25.0 cm³ of 0.200 mol dm⁻³ NaOH. Calculate the percentage purity of the calcium carbonate.
+= n(HCl) initial = 0.0250 mol; excess = 0.00500 mol, so 0.0200 mol reacted [1]; n({{CaCO3}}) = 0.0100 mol ({{CaCO3 + 2HCl}}) [1]; m = 1.00 g, purity = 1.00/1.25 × 100 = 80.0% [1].
+
+@sa 2
+Explain why a back titration is used to analyse calcium carbonate rather than a direct titration.
+= Calcium carbonate is insoluble in water, so it cannot be titrated directly [1]; reacting it with a known excess of acid and titrating the remaining acid gives an accurate result [1].
+
+@sa 2
+Calculate the volume of 0.250 mol dm⁻³ HCl needed to react completely with 1.00 g of calcium carbonate.
+= n({{CaCO3}}) = 0.00999 mol, n(HCl) = 0.0200 mol [1]; V = 0.0200/0.250 = 0.0800 dm³ = 79.9 cm³ [1].
+
+@sa 2
+In the reaction {{2Al + Fe2O3 -> Al2O3 + 2Fe}}, 54 g of Al reacts with 160 g of {{Fe2O3}}. Show which reactant is limiting.
+= n(Al) = 54/26.98 = 2.0 mol; n({{Fe2O3}}) = 160/159.70 = 1.0 mol [1]; ratio needed is 2 : 1, so neither is in excess: they react exactly (no limiting reactant) [1].
+
+@sa 2
+State two ways of improving the percentage yield of a laboratory preparation.
+= Reduce transfer losses, e.g. by rinsing apparatus with the solvent and adding the washings [1]; use an excess of the cheaper reactant/allow enough time for the reaction to complete/reduce losses on recrystallization by using minimum hot solvent [1].
+
+@sa 2
+Explain why the end point should be approached dropwise in a titration.
+= The colour change happens with one drop at the end point [1]; adding solution quickly risks overshooting, giving a titre that is too large [1].
+
+@st 9 Titration of an acid
+A student determines the concentration of a sulfuric acid solution by titrating it against 25.0 cm³ portions of 0.100 mol dm⁻³ sodium hydroxide.
+| Titre | Rough | 1 | 2 | 3 |
+| Final reading / cm³ | 24.50 | 24.10 | 47.75 | 24.00 |
+| Initial reading / cm³ | 0.00 | 0.20 | 24.10 | 0.05 |
+(a) Calculate each titre and the mean of the concordant titres. [2]
+(b) Write the equation for the reaction. [1]
+(c) Calculate the amount of NaOH in 25.0 cm³. [1]
+(d) Calculate the concentration of the sulfuric acid. [2]
+(e) State the uncertainty of a single burette reading and of a titre. [2]
+(f) Suggest why the burette is rinsed with the acid, not with water, before filling. [1]
+= (a) Titres: 24.50, 23.90, 23.65, 23.95 cm³ [1]; concordant: 23.90 and 23.95 (23.65 is not within 0.10), mean 23.93 cm³ [1].
+(b) {{H2SO4 + 2NaOH -> Na2SO4 + 2H2O}} [1].
+(c) 0.100 × 0.0250 = 0.00250 mol [1].
+(d) n({{H2SO4}}) = 0.00125 mol [1]; c = 0.00125/0.02393 = 0.0522 mol dm⁻³ [1].
+(e) ±0.05 cm³ per reading [1]; ±0.10 cm³ for a titre (two readings) [1].
+(f) Water would dilute the acid, increasing the titre [1].
+
+@st 7 Reacting masses in industry
+Ammonia is oxidized in the manufacture of nitric acid: {{4NH3(g) + 5O2(g) -> 4NO(g) + 6H2O(g)}}.
+(a) Calculate the mass of oxygen needed to react with 1.00 tonne of ammonia. [2]
+(b) Calculate the volume of NO produced from 1.00 tonne of ammonia at STP, in m³. [2]
+(c) Calculate the atom economy for the production of NO. [2]
+(d) Suggest how the atom economy of the whole process could be improved. [1]
+= (a) n({{NH3}}) = 1.00 × 10⁶/17.04 = 5.87 × 10⁴ mol; n({{O2}}) = 7.34 × 10⁴ mol [1]; m = 2.35 × 10⁶ g = 2.35 t [1].
+(b) n(NO) = 5.87 × 10⁴ mol [1]; V = 5.87 × 10⁴ × 22.7 = 1.33 × 10⁶ dm³ = 1330 m³ [1].
+(c) Mass of NO = 4 × 30.01 = 120.04; reactants = 4(17.04) + 5(32.00) = 228.16 [1]; atom economy = 52.6% [1].
+(d) Use the water/by-product (e.g. in later steps) or recover heat; accept any sensible use of by-product [1].
+
+@st 8 Precipitation
+A student mixes 50.0 cm³ of 0.200 mol dm⁻³ lead(II) nitrate with 50.0 cm³ of 0.300 mol dm⁻³ potassium iodide. {{Pb(NO3)2(aq) + 2KI(aq) -> PbI2(s) + 2KNO3(aq)}}
+(a) Calculate the amount of each reactant. [2]
+(b) Identify the limiting reactant. [1]
+(c) Calculate the maximum mass of lead(II) iodide ($M$ = 461.0). [2]
+(d) The student obtains 3.12 g of dry {{PbI2}}. Calculate the percentage yield. [1]
+(e) Suggest one practical reason for a yield below 100%. [1]
+(f) Calculate the concentration of the excess reactant ion remaining. [1]
+= (a) n({{Pb(NO3)2}}) = 0.0100 mol [1]; n(KI) = 0.0150 mol [1].
+(b) KI ({{I-}}): 0.0100 mol {{Pb^2+}} would need 0.0200 mol {{I-}} [1].
+(c) n({{PbI2}}) = 0.00750 mol [1]; m = 3.46 g [1].
+(d) 3.12/3.46 × 100 = 90.2% [1].
+(e) Some precipitate passes through or stays on the filter paper/is lost on transfer [1].
+(f) {{Pb^2+}} remaining = 0.0100 − 0.00750 = 0.00250 mol in 0.100 dm³ = 0.0250 mol dm⁻³ [1].
+
+@st 7 Comparing routes to a product
+Ethanol can be made by two routes:
+Route 1: {{C6H12O6 -> 2C2H5OH + 2CO2}}
+Route 2: {{C2H4 + H2O -> C2H5OH}}
+(a) Calculate the atom economy of each route. [2]
+(b) Route 1 has a percentage yield of about 15% before distillation, while route 2 gives about 95% after recycling unreacted ethene. Explain why percentage yield and atom economy are both needed to judge a process. [2]
+(c) Suggest one advantage of route 1 that is not shown by atom economy. [1]
+(d) Calculate the mass of ethanol obtained from 1.00 kg of glucose if the yield is 85%. [2]
+= (a) Route 1: 51.1% [1]; route 2: 100% [1].
+(b) Atom economy shows the maximum fraction of reactant atoms that can form product (waste in theory) [1]; yield shows how much product is actually obtained; a process can have high atom economy but low yield, or vice versa [1].
+(c) It uses a renewable raw material/runs at low temperature and pressure [1].
+(d) Theoretical = 1000/180.18 × 2 × 46.08 = 511 g [1]; 85% gives 435 g [1].
+
+@st 6 Gas volumes in reactions
+Hydrogen peroxide decomposes with a catalyst: {{2H2O2(aq) -> 2H2O(l) + O2(g)}}. A student uses 25.0 cm³ of 0.500 mol dm⁻³ {{H2O2}}.
+(a) Calculate the amount of {{H2O2}}. [1]
+(b) Calculate the maximum volume of {{O2}} at STP. [2]
+(c) Calculate the volume at 30 °C and 101 kPa. [2]
+(d) Suggest why the measured volume of gas may be less than calculated. [1]
+= (a) 0.500 × 0.0250 = 0.0125 mol [1].
+(b) n({{O2}}) = 0.00625 mol [1]; V = 0.00625 × 22.7 = 0.142 dm³ = 142 cm³ [1].
+(c) $V = nRT/p = (0.00625)(8.31)(303)/101\,000$ [1] = 1.56 × 10⁻⁴ m³ = 156 cm³ [1].
+(d) Some oxygen dissolves in the solution/the gas syringe or connections leak/the {{H2O2}} had partly decomposed before use [1].

@@ -1,0 +1,11 @@
+Read /home/user/qbank/AGENT_SPEC.md first and follow it exactly. Your assignment:
+
+Agent ID: t4 (top-up). Course: IB English A: Language and Literature HL (current guide, first assessment 2021). The student's Paper 2 works are Henrik Ibsen's A Doll's House and Tim O'Brien's The Things They Carried. Use the subject line format of /home/user/qbank/eng/01 Language and rhetorical techniques.txt (line 2).
+Folder: /home/user/qbank/work/t4 (lint with: node /home/user/qbank/tools/build.js /home/user/qbank/work/t4 /home/user/qbank/work/t4-out --no-pdf). File numbers 17–19.
+Target: at least 80 questions in total (aim ~90), over 3 files.
+
+Purpose: bring the English bank (/home/user/qbank/eng, files 01–16, read-only for you) to about 1000 questions. Do not repeat their content. Write:
+- 17 Paper 1 practice set 3: four new original non-literary texts (types not used in eng/05 and eng/06), each with guiding questions, MC and short questions, and a full guided analysis task.
+- 18 Mixed review: Paper 1 and Paper 2 skills, with short invented extracts; for the set texts, ask about ideas, structure and techniques without quoting more than a few words.
+- 19 HL essay and individual oral: choosing a line of inquiry, global issues, structuring, and marking sample paragraphs against the criteria.
+Follow the mix used in eng/05 and eng/16 (MC, short answer, structured). Avoid length cues: the correct MC option should be neither usually the longest nor usually the shortest (run python3 /home/user/qbank/tools/check.py on each file). Save and lint each file as soon as it is complete. You may be stopped at any time by the usage limit; saved files are kept.

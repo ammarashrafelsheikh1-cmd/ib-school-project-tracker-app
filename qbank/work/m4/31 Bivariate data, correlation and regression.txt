@@ -1,0 +1,294 @@
+title: Bivariate data, correlation and regression
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 4.4 and 4.10: scatter diagrams, Pearson's product-moment correlation coefficient $r$, regression lines of $y$ on $x$ and of $x$ on $y$, interpolation and extrapolation, and the difference between correlation and causation. [Calculator] marks questions where a GDC is expected for $r$ and regression lines. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given. Give regression coefficients and $r$ to 3 s.f. unless stated, but use full GDC values in later working.
+intro: $r$ lies between $-1$ and $1$: values near $\pm1$ show strong linear correlation, values near $0$ show little or no linear correlation (there may still be a non-linear relationship).
+intro: The regression line of $y$ on $x$ is used to predict $y$ from a given $x$; the regression line of $x$ on $y$ is used to predict $x$ from a given $y$.
+intro: Both regression lines pass through the mean point $(\overline{x},\overline{y})$.
+intro: Predictions inside the range of the data (interpolation) are reliable when $|r|$ is close to 1; predictions outside it (extrapolation) are unreliable.
+intro: Correlation does not imply causation: a third (confounding) variable may drive both.
+
+@mc
+A data set gives $r=-0.92$ for the number of hours spent gaming per week and the score on a reaction test. Which statement is the best description?
+A. A strong negative linear correlation
+B. A weak negative linear correlation
+C. Strong evidence that gaming lowers the score
+D. A strong positive linear correlation
+= A | $|r|=0.92$ is close to 1 and the sign is negative, so there is a strong negative linear correlation. "Weak" would need $|r|$ near 0. Even a strong correlation does not show that gaming causes lower scores, since other variables may be involved, and a positive correlation would need $r>0$.
+
+@mc
+In several towns, the number of cafés and the number of car accidents per year are strongly positively correlated. Which explanation is most appropriate?
+A. Cafés cause drivers to have more accidents
+B. Car accidents lead to more cafés opening
+C. Both are likely to increase with town population
+D. The correlation must be a calculation error
+= C | Larger towns tend to have both more cafés and more traffic, so population is a likely confounding variable. A strong correlation alone does not show that either variable causes the other, and there is no reason to doubt the calculation.
+
+@mc
+A regression line of $y$ on $x$ was calculated from data with $x$-values between $10$ and $40$ and $r=0.96$. For which value of $x$ is a prediction of $y$ most reliable?
+A. $12$
+B. $41$
+C. $50$
+D. $65$
+= A | $x=12$ lies inside the range of the data, so the prediction is an interpolation, and $r$ is close to 1. $x=41$, $50$ and $65$ are all outside $[10,40]$, so predictions there are extrapolations and unreliable, even though $41$ is only just outside the range.
+
+@mc
+[No calculator] The regression line of $y$ on $x$ for a data set is $y=2.4x+11$ and the mean of the $x$-values is $15$. What is the mean of the $y$-values?
+A. $1.67$
+B. $13.4$
+C. $36$
+D. $47$
+= D | The regression line passes through $(\overline{x},\overline{y})$, so $\overline{y}=2.4(15)+11=47$. $36$ omits the intercept, $13.4$ adds the gradient and intercept, and $1.67$ solves $15=2.4x+11$, treating $15$ as a $y$-value.
+
+@mc
+For a data set, the regression line of $y$ on $x$ and the regression line of $x$ on $y$ are both known, and $r=0.75$. A value of $y$ is given and an estimate of $x$ is needed. What should be used?
+A. The line of $y$ on $x$, rearranged to make $x$ the subject
+B. Either line, since they are identical when $r>0$
+C. The mean of the two estimates from both lines
+D. The line of $x$ on $y$, with the given $y$ substituted
+= D | To predict $x$ from $y$ the regression line of $x$ on $y$ is used, because it minimises the errors in the $x$-direction. Rearranging the $y$ on $x$ line gives a different (wrong) estimate unless $|r|=1$; the lines coincide only when $|r|=1$, so averaging or treating them as identical is not justified.
+
+@mc
+[No calculator] For a set of data, $r=0.8$. Each $x$-value is replaced by $u=-3x+5$, and the $y$-values are unchanged. What is the correlation coefficient between $u$ and $y$?
+A. $-2.4$
+B. $-0.8$
+C. $0.8$
+D. $2.4$
+= B | A linear change $u=ax+b$ with $a<0$ reverses the direction of the relationship but not its strength, so $r$ becomes $-0.8$. Multiplying by $3$ does not change $r$, and $\pm2.4$ are impossible because $|r|\le1$. $0.8$ ignores the negative multiplier.
+
+@mc
+[Calculator] Find the value of $r$ for the data below.
+| $x$ | 2 | 4 | 5 | 7 | 9 |
+|---|---|---|---|---|---|
+| $y$ | 11 | 9 | 8 | 5 | 2 |
+A. $-1.30$
+B. $-0.995$
+C. $0.989$
+D. $0.995$
+= B | The GDC gives $r=-0.995$: $y$ decreases steadily as $x$ increases. $-1.30$ is the gradient of the regression line of $y$ on $x$ (and $|r|$ cannot exceed $1$), $0.989$ is $r^2$, and $0.995$ has the wrong sign.
+
+@mc
+[No calculator] For a data set, the regression line of $y$ on $x$ is $y=0.5x+3$ and the regression line of $x$ on $y$ is $x=1.6y-2$. What is the mean point $(\overline{x},\overline{y})$?
+A. $(6,\ 6)$
+B. $(10,\ 14)$
+C. $(14,\ 10)$
+D. $(16,\ 11)$
+= C | Both lines pass through the mean point. Substituting: $x=1.6(0.5x+3)-2=0.8x+2.8$, so $x=14$ and $y=0.5(14)+3=10$. $(10,14)$ has the coordinates reversed, and $(6,6)$ and $(16,11)$ each lie on only one of the two lines.
+
+@sa 5
+[Calculator] The table shows the hours, $x$, that eight students spent revising and their test scores, $y$.
+| $x$ (hours) | 2 | 3 | 5 | 6 | 8 | 9 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|
+| $y$ (score) | 41 | 48 | 52 | 60 | 63 | 71 | 77 | 85 |
+(a) Find the value of $r$. [1]
+(b) Find the equation of the regression line of $y$ on $x$. [2]
+(c) Use your equation to estimate the score of a student who revised for 10 hours. [2]
+= (a) $r=0.990$ [A1].
+(b) $y=4.10x+33.4$ [A1A1] (A1 for gradient, A1 for intercept).
+(c) $y=4.0978(10)+33.440$ [M1] $=74.4$ [A1] (accept $74.4$ to $74.5$ from rounded coefficients).
+
+@sa 4
+For data on the age $x$ years ($2\le x\le 9$) and the height $y$ cm of children, the regression line of $y$ on $x$ is $y=6.1x+77$ and $r=0.94$.
+(a) Estimate the height of a child aged 5.5 years. [1]
+(b) Use the line to predict the height of a person aged 30, and comment on your answer. [3]
+= (a) $6.1(5.5)+77=110.55\approx111$ cm [A1].
+(b) $6.1(30)+77=260$ cm [A1]. This is unrealistic [R1] because $30$ is far outside the range $2\le x\le9$ (extrapolation) and children's growth does not continue linearly into adulthood [R1].
+
+@sa 3
+A café finds that the regression line of daily hot-drink sales, $y$, on the midday temperature $x\ ^\circ\text{C}$ (for $2\le x\le24$) is $y=-7.5x+310$.
+(a) Interpret the gradient in context. [2]
+(b) Explain why the intercept $310$ should be interpreted with care. [1]
+= (a) For each $1\ ^\circ\text{C}$ rise in temperature [R1], the café sells about $7.5$ fewer hot drinks per day [R1].
+(b) It is the predicted sales at $0\ ^\circ\text{C}$, which lies just outside the data range, so it is an extrapolation [R1].
+
+@sa 4
+[Calculator] The table shows the length $x$ cm and the mass $y$ g of seven fish fillets.
+| $x$ (cm) | 12 | 15 | 18 | 20 | 23 | 27 | 30 |
+|---|---|---|---|---|---|---|---|
+| $y$ (g) | 54 | 61 | 63 | 70 | 74 | 80 | 88 |
+Another fillet has mass $66$ g.
+(a) Find the regression line of $x$ on $y$. [2]
+(b) Estimate the length of this fillet. [2]
+= (a) $x=0.544y-17.3$ [A1A1].
+(b) Use the $x$ on $y$ line because $x$ is being predicted [R1]; $x=0.54358(66)-17.337=18.5$ cm [A1].
+
+@sa 3
+Explain why the regression line of $y$ on $x$ should not be rearranged to estimate $x$ from a given value of $y$, and state when doing so gives the same result as the regression line of $x$ on $y$.
+= The $y$ on $x$ line minimises the sum of squared vertical ($y$-direction) deviations [R1], whereas estimating $x$ needs the line that minimises horizontal ($x$-direction) deviations, the $x$ on $y$ line [R1]. The two lines coincide only when $|r|=1$ (all points on a straight line) [A1].
+
+@sa 4
+[Calculator] The table shows eight values of $x$ and $y$.
+| $x$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| $y$ | 3 | 5 | 6 | 8 | 9 | 11 | 12 | 30 |
+(a) Find $r$ for all eight points. [1]
+(b) Find $r$ when the point $(8,30)$ is removed. [1]
+(c) Comment on the effect of the point $(8,30)$. [2]
+= (a) $r=0.830$ [A1].
+(b) $r=0.997$ [A1].
+(c) The point $(8,30)$ does not follow the linear pattern of the others (it is an outlier) [R1]; it lowers $r$ considerably, so the strength of the linear relationship of the other seven points is understated [R1].
+
+@sa 4
+[No calculator] Five points have $x$-values $2,4,6,8,10$ and $y$-values $5,9,p,15,20$. The regression line of $y$ on $x$ is $y=1.8x+1.4$. Find $p$.
+= $\overline{x}=6$ [A1]; the line passes through $(\overline{x},\overline{y})$, so $\overline{y}=1.8(6)+1.4=12.2$ [M1A1]; $49+p=5\times12.2=61$, so $p=12$ [A1].
+
+@sa 3
+[Calculator] The points $(-3,9),(-2,4),(-1,1),(0,0),(1,1),(2,4),(3,9)$ lie on the curve $y=x^2$.
+(a) Find $r$ for these points. [1]
+(b) Explain why this value does not mean that $x$ and $y$ are unrelated. [2]
+= (a) $r=0$ [A1].
+(b) $r$ measures only linear association [R1]; here $y$ is determined exactly by $x$ through a non-linear (quadratic) relationship [R1].
+
+@sa 4
+[No calculator] For a data set the two regression lines are $y=-0.4x+9$ and $x=-2y+21$.
+(a) Find $\overline{x}$ and $\overline{y}$. [3]
+(b) State, with a reason, whether $r$ is positive or negative. [1]
+= (a) $x=-2(-0.4x+9)+21=0.8x+3$ [M1], $0.2x=3$, $\overline{x}=15$ [A1]; $\overline{y}=-0.4(15)+9=3$ [A1].
+(b) Negative, because both regression lines have negative gradients [R1].
+
+@sa 3
+[No calculator] For a group of teenagers, the regression line of height $h$ cm on age $t$ years is $h=5.2t+92$. Find the equation of the regression line when height is measured in metres, $H$, and age in months, $m$.
+= $H=\dfrac{h}{100}$ and $t=\dfrac{m}{12}$ [M1]; $100H=5.2\left(\dfrac{m}{12}\right)+92$ [M1]; $H=0.00433m+0.92$ (exactly $H=\dfrac{13m}{3000}+0.92$) [A1].
+
+@sa 4
+[Calculator] For the data below, $x$ is the engine size (litres) and $y$ is the fuel used (litres per 100 km) for seven cars.
+| $x$ | 1.0 | 1.2 | 1.4 | 1.6 | 2.0 | 2.5 | 3.0 |
+|---|---|---|---|---|---|---|---|
+| $y$ | 5.1 | 5.6 | 5.9 | 6.6 | 7.4 | 8.6 | 9.9 |
+(a) Find the regression line of $y$ on $x$. [2]
+(b) A car with a $1.8$-litre engine uses $7.3$ litres per 100 km. Find the percentage error in the prediction from your line. [2]
+= (a) $y=2.39x+2.69$ [A1A1].
+(b) Prediction $2.3855(1.8)+2.6863=6.98$ [A1]; percentage error $\dfrac{|6.98-7.3|}{7.3}\times100\approx4.4\%$ [A1].
+
+@sa 3
+A study of 40 cities finds $r=0.87$ between the number of libraries and the number of serious crimes reported. A journalist writes that "libraries attract crime". Explain why this conclusion is not justified, and suggest what further information is needed.
+= A strong correlation does not establish causation [R1]; city size (population) is a likely confounding variable that increases both counts [R1]. Further information: compare rates per 1000 residents, or control for population [R1].
+
+@sa 3
+Three data sets have $r$-values $-0.98$, $0.05$ and $0.62$. Match each value to one description: (I) points spread with no clear pattern; (II) points close to a line sloping downwards; (III) points with a clear upward trend but much scatter.
+= $-0.98$: (II) [A1]; $0.05$: (I) [A1]; $0.62$: (III) [A1].
+
+@sa 5
+[Calculator] A shop records the price $x$ (euros) of a sandwich and the number $y$ sold at lunchtime on six days.
+| $x$ | 5 | 8 | 10 | 13 | 15 | 18 |
+|---|---|---|---|---|---|---|
+| $y$ | 40 | 37 | 30 | 28 | 22 | 19 |
+(a) Find $r$ and interpret its value. [2]
+(b) Find the regression line of $y$ on $x$. [2]
+(c) Estimate the number sold when the price is 12 euros. [1]
+= (a) $r=-0.984$ [A1]; strong negative linear correlation: higher prices go with fewer sales [A1].
+(b) $y=-1.69x+48.8$ [A1A1].
+(c) $-1.6916(12)+48.787=28.5$, so about $28$ or $29$ sandwiches [A1].
+
+@sa 3
+Study P finds $r=0.98$ from 4 pairs of data. Study Q finds $r=0.85$ from 60 pairs of data. Explain which study gives stronger evidence of a linear relationship.
+= Study Q [A1]. With only 4 points a high $|r|$ can easily occur by chance, and one unusual point changes $r$ greatly [R1]; a value of $0.85$ based on 60 points is far less likely to arise by chance, so it is more convincing [R1].
+
+@st 10 Age and value of second-hand vans
+A dealer records the age $x$ years and the price $y$ (thousand euros) of eight vans of the same model.
+| $x$ | 4 | 6 | 7 | 9 | 10 | 12 | 14 | 15 |
+|---|---|---|---|---|---|---|---|---|
+| $y$ | 31 | 28 | 27 | 22 | 21 | 17 | 14 | 12 |
+(a) [Calculator] Find $r$ and describe the correlation. [2]
+(b) [Calculator] Find the regression line of $y$ on $x$. [2]
+(c) Interpret the gradient in context. [1]
+(d) Estimate the price of an 11-year-old van. [2]
+(e) [Calculator] A buyer can spend 20 thousand euros. Use an appropriate regression line to estimate the age of van she can expect to afford. [3]
+= (a) $r=-0.998$ [A1]; very strong negative linear correlation [A1].
+(b) $y=-1.76x+38.5$ [A1A1].
+(c) The price falls by about 1760 euros for each extra year of age [R1].
+(d) $-1.7615(11)+38.455=19.1$ thousand euros [M1A1].
+(e) Predicting $x$ from $y$ needs the $x$ on $y$ line [R1]: $x=-0.565y+21.8$ [A1]; $x=-0.56515(20)+21.776=10.5$ years [A1].
+
+@st 11 Growth of seedlings
+The heights $y$ mm of a seedling were recorded on day $x$ for ten days of a trial.
+| $x$ (day) | 18 | 22 | 25 | 27 | 30 | 33 | 35 | 38 | 41 | 44 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| $y$ (mm) | 142 | 155 | 160 | 171 | 178 | 186 | 190 | 203 | 210 | 221 |
+(a) Write down the mean point $(\overline{x},\overline{y})$. [2]
+(b) [Calculator] Find $r$ and the equation of the regression line of $y$ on $x$. [3]
+(c) Estimate the height on day 36. [2]
+(d) A student uses the line to estimate the height on day 60 as $268$ mm. Discuss the reliability of the two estimates. [2]
+(e) Show that the point $(\overline{x},\overline{y})$ lies on your regression line. [2]
+= (a) $\overline{x}=31.3$ [A1], $\overline{y}=181.6$ [A1].
+(b) $r=0.998$ [A1]; $y=3.00x+87.8$ [A1A1].
+(c) $2.9967(36)+87.803=196$ mm (accept $195.7$) [M1A1].
+(d) Day 36 is inside the data range and $r$ is close to 1, so that estimate is reliable [R1]; day 60 is well outside the range, so the estimate is an extrapolation and unreliable (growth may slow) [R1].
+(e) $2.9967(31.3)+87.803=181.6=\overline{y}$ [M1A1] AG.
+
+@st 9 An unusual reading
+A technician records the load $x$ kN on a cable and its extension $y$ mm.
+| $x$ | 3 | 5 | 6 | 8 | 9 | 11 | 12 | 14 |
+|---|---|---|---|---|---|---|---|---|
+| $y$ | 20 | 26 | 21 | 30 | 24 | 33 | 27 | 35 |
+(a) [Calculator] Find $r$ and the regression line of $y$ on $x$. [3]
+(b) [Calculator] Find the regression line of $x$ on $y$. [2]
+(c) A reading of $y=30$ mm is observed for an unknown load. Find the estimate of the load given by the correct line, and the estimate obtained by wrongly rearranging the $y$ on $x$ line. [3]
+(d) Explain why the two estimates differ noticeably here. [1]
+= (a) $r=0.799$ [A1]; $y=1.15x+17.2$ [A1A1].
+(b) $x=0.554y-6.46$ [A1A1].
+(c) Correct ($x$ on $y$): $0.55392(30)-6.4559=10.2$ kN [A1]. Wrong: $\dfrac{30-17.199}{1.1531}=11.1$ kN [M1A1].
+(d) $r$ is only moderate ($0.799$), so the two regression lines are far apart; they would agree only if $|r|$ were 1 [R1].
+
+@st 9 Coding years
+The mean annual temperature $y\ ^\circ\text{C}$ of a greenhouse system was recorded in alternate years. Let $x$ be the number of years after 2010.
+| Year | 2010 | 2012 | 2014 | 2016 | 2018 | 2020 | 2022 |
+|---|---|---|---|---|---|---|---|
+| $y$ | 58.2 | 61.0 | 63.9 | 65.1 | 68.4 | 70.2 | 73.5 |
+(a) [Calculator] Find the regression line of $y$ on $x$ and the value of $r$. [3]
+(b) Estimate the temperature in 2019. [2]
+(c) Write the regression line in terms of the year $Y$. [2]
+(d) Comment on using the line to estimate the temperature in 2030. [2]
+= (a) $y=1.23x+58.4$ [A1A1]; $r=0.996$ [A1].
+(b) $x=9$ [M1]; $1.2286(9)+58.386=69.4\ ^\circ\text{C}$ [A1].
+(c) $x=Y-2010$ [M1]; $y=1.23(Y-2010)+58.4$, that is $y=1.23Y-2411$ [A1] (accept unexpanded form).
+(d) 2030 gives $x=20$, outside the range $0\le x\le12$ [R1]; the estimate ($83.0\ ^\circ\text{C}$) is an extrapolation and the trend may not continue [R1].
+
+@st 12 (AHL) Paper 3 style: a line through the origin
+Physical laws sometimes require a model $y=mx$ with no intercept. For data $(x_i,y_i)$, $i=1,\dots,n$, define $D(m)=\sum_{i=1}^{n}(y_i-mx_i)^2$.
+(a) Show that $D(m)$ is least when $m=\dfrac{\sum x_iy_i}{\sum x_i^2}$. [4]
+(b) For the data below, find this value of $m$. [2]
+| $x$ | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| $y$ | 2.1 | 3.9 | 6.2 | 7.8 |
+(c) Find $D(m)$ for this value of $m$. [2]
+(d) [Calculator] The regression line of $y$ on $x$ is $y=1.94x+0.15$. Its sum of squared vertical deviations is $0.082$. Explain why this is smaller than your answer to (c), and state which model you would use if theory says $y=0$ when $x=0$. [4]
+= (a) $D'(m)=\sum -2x_i(y_i-mx_i)$ [M1A1]; $D'(m)=0$ gives $m\sum x_i^2=\sum x_iy_i$ [A1]; $D''(m)=2\sum x_i^2>0$ so it is a minimum [R1] AG.
+(b) $\sum xy=59.7$, $\sum x^2=30$ [A1]; $m=1.99$ [A1].
+(c) $D=(2.1-1.99)^2+(3.9-3.98)^2+(6.2-5.97)^2+(7.8-7.96)^2$ [M1] $=0.097$ [A1].
+(d) The regression line chooses both gradient and intercept to minimise the sum, so it can do at least as well as any line through the origin [R1R1]. If theory requires $y=0$ when $x=0$, use $y=1.99x$ [A1], since the intercept $0.15$ is small and likely due to measurement error [R1].
+
+@st 10 (AHL) Paper 3 style: linear changes and correlation
+Consider the data below.
+| $x$ | 1 | 3 | 4 | 6 | 8 |
+|---|---|---|---|---|---|
+| $y$ | 2 | 5 | 4 | 8 | 9 |
+(a) [Calculator] Find $r$ and the regression line of $y$ on $x$. [3]
+(b) Let $u=2x+3$ and $v=10-y$. [Calculator] Find the correlation coefficient between $u$ and $v$ and the regression line of $v$ on $u$. [3]
+(c) Show algebraically that your regression line in (b) can be obtained from the line in (a). [3]
+(d) State a general rule for the effect of $u=ax+b$, $v=cy+d$ on $r$. [1]
+= (a) $r=0.957$ [A1]; $y=1.02x+1.11$ [A1A1].
+(b) $r=-0.957$ [A1]; $v=-0.510u+10.4$ [A1A1].
+(c) $x=\dfrac{u-3}{2}$ and $y=10-v$ [M1]; $10-v=1.0205\left(\dfrac{u-3}{2}\right)+1.1096$ [M1]; $v=-0.510u+10.4$ [A1].
+(d) $|r|$ is unchanged; the sign of $r$ changes if and only if $ac<0$ [R1].
+
+@st 8 Ice-cream and sunburn
+A health researcher collects weekly data over a summer for a seaside town: ice-cream sales $x$ (hundreds) and the number of sunburn cases $y$ treated at a clinic. She finds $r=0.91$ and the regression line $y=0.65x+2.3$, for $12\le x\le 48$.
+(a) Describe the correlation. [1]
+(b) Estimate the number of sunburn cases in a week with 3000 ice-creams sold. [2]
+(c) A council member proposes banning ice-cream to reduce sunburn. Explain why the data do not support this. [2]
+(d) Suggest a variable that should be recorded to investigate the relationship further, and describe how it could be used. [3]
+= (a) Strong positive linear correlation [A1].
+(b) $x=30$ [M1]; $0.65(30)+2.3=21.8\approx22$ cases [A1].
+(c) Correlation is not causation [R1]; both variables are likely to increase on sunny, hot weeks [R1].
+(d) Hours of sunshine (or temperature, or number of visitors) [A1]; examine the correlation of each variable with sunshine [R1], or compare weeks with similar sunshine to see whether ice-cream sales and sunburn are still related [R1].
+
+@st 9 Choosing the right line
+For a sample of adults, $x$ is the hours of sleep per night and $y$ is a fatigue score. The mean point is $(7.1,\ 42)$, $r=-0.68$, and the regression line of $y$ on $x$ is $y=-6.5x+88.15$.
+(a) Show that the regression line passes through the mean point. [1]
+(b) Estimate the fatigue score for an adult who sleeps 6 hours. [2]
+(c) The regression line of $x$ on $y$ has gradient $-0.0711$. Find its equation. [3]
+(d) Estimate the hours of sleep of an adult with fatigue score 50, and explain your choice of line. [3]
+= (a) $-6.5(7.1)+88.15=42$ [A1] AG.
+(b) $-6.5(6)+88.15=49.15\approx49.2$ [M1A1].
+(c) $x-7.1=-0.0711(y-42)$ [M1A1]; $x=-0.0711y+10.1$ [A1].
+(d) Use the $x$ on $y$ line because $x$ is predicted from $y$ [R1]; $x=-0.0711(50)+10.0862=6.53$ hours [M1A1].

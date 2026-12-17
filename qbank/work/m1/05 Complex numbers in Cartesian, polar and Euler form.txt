@@ -1,0 +1,249 @@
+title: Complex numbers in Cartesian, polar and Euler form
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: All questions are additional higher level (AHL): Cartesian, modulus–argument and Euler forms, the Argand diagram, arithmetic with complex numbers, and conjugates. Arguments are principal arguments, $-\pi<\arg z\leq\pi$, in radians. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given; ECF = error carried forward.
+intro: $z=a+bi=r(\cos\theta+i\sin\theta)=r\operatorname{cis}\theta=re^{i\theta}$, with $r=\lvert z\rvert=\sqrt{a^{2}+b^{2}}$ and $\theta=\arg z$ found from the quadrant of $(a,b)$.
+intro: $z^{*}=a-bi$, $zz^{*}=\lvert z\rvert^{2}$; divide by multiplying top and bottom by the conjugate of the denominator.
+intro: $\lvert z_1z_2\rvert=\lvert z_1\rvert\lvert z_2\rvert$, $\arg(z_1z_2)=\arg z_1+\arg z_2$ and $\arg\dfrac{z_1}{z_2}=\arg z_1-\arg z_2$ (adjusted by $2\pi$ if necessary).
+intro: Multiplying by $e^{i\alpha}$ rotates a point anticlockwise about $O$ through $\alpha$; $\lvert z_1-z_2\rvert$ is the distance between the points $z_1$ and $z_2$.
+intro: $\cos\theta=\dfrac{e^{i\theta}+e^{-i\theta}}{2}$ and $\sin\theta=\dfrac{e^{i\theta}-e^{-i\theta}}{2i}$.
+
+@mc
+(AHL) [No calculator] Express $\dfrac{2+3i}{1-i}$ in the form $a+bi$.
+A. $2-3i$
+B. $\tfrac52+\tfrac12i$
+C. $-1+5i$
+D. $-\tfrac12+\tfrac52i$
+= D | Multiply by the conjugate: $\dfrac{(2+3i)(1+i)}{(1-i)(1+i)}=\dfrac{2+5i+3i^{2}}{2}=\dfrac{-1+5i}{2}$. $-1+5i$ forgets to divide by $(1-i)(1+i)=2$; $\tfrac52+\tfrac12i$ multiplies by $1-i$ instead of its conjugate; $2-3i$ divides the real and imaginary parts separately, which is not valid.
+
+@mc
+(AHL) [No calculator] Find the principal argument of $-1-\sqrt3\,i$.
+A. $-\dfrac{2\pi}{3}$
+B. $\dfrac{\pi}{3}$
+C. $\dfrac{2\pi}{3}$
+D. $\dfrac{4\pi}{3}$
+= A | The point $(-1,-\sqrt3)$ is in the third quadrant, with reference angle $\arctan\sqrt3=\dfrac\pi3$, so $\arg z=-\pi+\dfrac\pi3=-\dfrac{2\pi}3$. $\dfrac\pi3$ is the calculator value of $\arctan\dfrac{-\sqrt3}{-1}$, which ignores the quadrant; $\dfrac{4\pi}{3}$ is the correct direction but lies outside the principal range $(-\pi,\pi]$; $\dfrac{2\pi}3$ is the argument of $-1+\sqrt3\,i$.
+
+@mc
+(AHL) The complex number $z$ has $\lvert z\rvert=2$. Find $\left\lvert\dfrac{z^{3}}{z^{*}}\right\rvert$.
+A. $2$
+B. $4$
+C. $8$
+D. $16$
+= B | $\lvert z^{3}\rvert=\lvert z\rvert^{3}=8$ and $\lvert z^{*}\rvert=\lvert z\rvert=2$, so the modulus is $\dfrac82=4$. $16$ multiplies instead of dividing; $8$ ignores the conjugate in the denominator; $2$ divides by $\lvert z\rvert^{2}$ instead of by $\lvert z^{*}\rvert=\lvert z\rvert$.
+
+@mc
+(AHL) On an Argand diagram, the point representing $z$ is mapped to the point representing $iz$. Which transformation is this?
+A. Reflection in the real axis
+B. Rotation by $90°$ clockwise about $O$
+C. Rotation by $90°$ anticlockwise about $O$
+D. Reflection in the line $y=x$ through the origin
+= C | $i=e^{i\pi/2}$, so $iz$ has the same modulus as $z$ and argument increased by $\dfrac\pi2$: a rotation through $90°$ anticlockwise about $O$. For example $1\mapsto i$ and $i\mapsto-1$. A clockwise rotation would be multiplication by $-i$; reflection in the real axis gives $z^{*}$; reflection in $y=x$ maps $a+bi$ to $b+ai$, which equals $iz^{*}$, not $iz$.
+
+@mc
+(AHL) [No calculator] Find the value of $e^{i\pi/3}-e^{-i\pi/3}$.
+A. $2\cos\tfrac\pi3$
+B. $i$
+C. $i\sqrt3$
+D. $\sqrt3$
+= C | The real parts $\cos\dfrac\pi3$ cancel and the imaginary parts add: $e^{i\theta}-e^{-i\theta}=2i\sin\theta=2i\times\dfrac{\sqrt3}{2}=i\sqrt3$. $\sqrt3$ omits the factor $i$; $i$ uses $\sin\dfrac\pi3=\dfrac12$; $2\cos\dfrac\pi3=1$ is the value of the sum $e^{i\theta}+e^{-i\theta}$, not of the difference.
+
+@mc
+(AHL) [No calculator] The complex number $z$ satisfies $z+2z^{*}=9-4i$. Find $z$.
+A. $3+4i$
+B. $3-4i$
+C. $-3+4i$
+D. $9+4i$
+= A | With $z=a+bi$: $z+2z^{*}=3a-bi$, so $3a=9$ and $-b=-4$, giving $z=3+4i$. $3-4i$ forgets that the conjugate reverses the sign of $b$; $9+4i$ forgets to divide the real part by $3$; $-3+4i$ is a sign slip in the real part.
+
+@mc
+(AHL) Which expression is the Euler form of $-2i$?
+A. $2e^{i\pi/2}$
+B. $2e^{-i\pi/2}$
+C. $2e^{i\pi}$
+D. $-2e^{-i\pi/2}$
+= B | $-2i$ has modulus $2$ and points along the negative imaginary axis, so its argument is $-\dfrac\pi2$: $-2i=2e^{-i\pi/2}$. $2e^{i\pi/2}=2i$ has the wrong argument; $2e^{i\pi}=-2$ lies on the real axis; $-2e^{-i\pi/2}=-2(-i)=2i$, and in any case the modulus in Euler form must be positive.
+
+@sa 3
+(AHL) [No calculator] Solve $z^{2}+4z+13=0$, $z\in\mathbb{C}$.
+= $z=\dfrac{-4\pm\sqrt{16-52}}{2}=\dfrac{-4\pm\sqrt{-36}}{2}$ M1A1
+$z=-2\pm3i$ A1
+
+@sa 5
+(AHL) [No calculator] Find the two complex numbers $z=x+iy$, $x,y\in\mathbb{R}$, such that $z^{2}=5-12i$.
+= $(x+iy)^{2}=x^{2}-y^{2}+2xyi$ M1
+$x^{2}-y^{2}=5$ and $2xy=-12$ A1
+Substituting $y=-\dfrac6x$: $x^{4}-5x^{2}-36=0\Rightarrow(x^{2}-9)(x^{2}+4)=0$ M1
+$x^{2}=9$ ($x$ is real), so $x=\pm3$ and $y=\mp2$ A1
+$z=3-2i$ or $z=-3+2i$ A1
+
+@sa 4
+(AHL) [No calculator] Find the complex number $z$ such that $2z+iz^{*}=3+6i$.
+= Let $z=a+bi$: $2a+2bi+i(a-bi)=(2a+b)+(a+2b)i$ M1A1
+$2a+b=3$ and $a+2b=6$ M1
+$a=0$, $b=3$, so $z=3i$ A1
+
+@sa 4
+(AHL) [No calculator] Let $z=1-\sqrt3\,i$.
+(a) Write $z$ in modulus–argument form and in Euler form. [3]
+(b) Hence write $z^{*}$ in Euler form. [1]
+= (a) $\lvert z\rvert=\sqrt{1+3}=2$ A1; $\arg z=-\dfrac\pi3$ (fourth quadrant) A1
+$z=2\left(\cos\left(-\dfrac\pi3\right)+i\sin\left(-\dfrac\pi3\right)\right)=2e^{-i\pi/3}$ A1
+(b) $z^{*}=2e^{i\pi/3}$ A1
+
+@sa 4
+(AHL) [No calculator] Let $z_1=2\operatorname{cis}\dfrac\pi4$ and $z_2=3\operatorname{cis}\dfrac{5\pi}6$. Find, in the form $r\operatorname{cis}\theta$ with $-\pi<\theta\leq\pi$,
+(a) $z_1z_2$; [2]
+(b) $\dfrac{z_1}{z_2}$. [2]
+= (a) $6\operatorname{cis}\left(\dfrac\pi4+\dfrac{5\pi}6\right)=6\operatorname{cis}\dfrac{13\pi}{12}$ M1
+$=6\operatorname{cis}\left(-\dfrac{11\pi}{12}\right)$ A1
+(b) $\dfrac23\operatorname{cis}\left(\dfrac\pi4-\dfrac{5\pi}6\right)$ M1 $=\dfrac23\operatorname{cis}\left(-\dfrac{7\pi}{12}\right)$ A1
+
+@sa 4
+(AHL) [No calculator] Find the modulus and the principal argument of $\dfrac{1+i}{\sqrt3-i}$.
+= $\lvert1+i\rvert=\sqrt2$ and $\lvert\sqrt3-i\rvert=2$, so the modulus is $\dfrac{\sqrt2}{2}$ M1A1
+$\arg(1+i)=\dfrac\pi4$, $\arg\left(\sqrt3-i\right)=-\dfrac\pi6$ M1
+Argument $=\dfrac\pi4+\dfrac\pi6=\dfrac{5\pi}{12}$ A1
+
+@sa 4
+(AHL) [No calculator] Let $z=1+i$.
+(a) Find $z^{2}$ and $z^{3}$ in the form $a+bi$. [2]
+(b) The points $O$, $P$ and $Q$ represent $0$, $z$ and $z^{2}$ on an Argand diagram. Find the area of triangle $OPQ$. [2]
+= (a) $z^{2}=2i$ A1; $z^{3}=-2+2i$ A1
+(b) $OP=\sqrt2$, $OQ=2$, angle $POQ=\dfrac\pi2-\dfrac\pi4=\dfrac\pi4$ M1
+Area $=\dfrac12\times\sqrt2\times2\times\sin\dfrac\pi4=1$ A1
+
+@sa 5
+(AHL) [No calculator] Let $w=\dfrac{1+ai}{1-ai}$, where $a\in\mathbb{R}$.
+(a) Show that $\lvert w\rvert=1$. [2]
+(b) Find the value of $a$ for which $\arg w=\dfrac\pi3$. [3]
+= (a) $1-ai=(1+ai)^{*}$, and conjugates have equal moduli M1
+$\lvert w\rvert=\dfrac{\lvert1+ai\rvert}{\lvert1-ai\rvert}=1$ A1 AG
+(b) $\arg w=\arg(1+ai)-\arg(1-ai)=2\arctan a$ M1A1
+$2\arctan a=\dfrac\pi3\Rightarrow a=\tan\dfrac\pi6=\dfrac1{\sqrt3}$ A1
+
+@sa 3
+(AHL) [No calculator] Find the real numbers $a$ and $b$ such that $(a+bi)(2-i)=8+i$.
+= $a+bi=\dfrac{8+i}{2-i}=\dfrac{(8+i)(2+i)}{5}$ M1
+$=\dfrac{15+10i}{5}$ A1
+$a=3$, $b=2$ A1
+Accept equating real and imaginary parts: $2a+b=8$, $2b-a=1$.
+
+@sa 5
+(AHL) [No calculator] Let $z=e^{i\theta}$, where $-\pi<\theta<\pi$. Show that $\dfrac{z-1}{z+1}=i\tan\dfrac\theta2$.
+= $\dfrac{e^{i\theta}-1}{e^{i\theta}+1}=\dfrac{e^{i\theta/2}\left(e^{i\theta/2}-e^{-i\theta/2}\right)}{e^{i\theta/2}\left(e^{i\theta/2}+e^{-i\theta/2}\right)}$ M1A1
+$=\dfrac{2i\sin\frac\theta2}{2\cos\frac\theta2}$ A1A1
+$=i\tan\dfrac\theta2$ A1 AG
+(The condition $-\pi<\theta<\pi$ ensures $\cos\frac\theta2\neq0$.)
+
+@sa 4
+(AHL) [No calculator] On an Argand diagram, $A$ and $B$ represent $1+2i$ and $3-i$. The point $C$ is obtained by rotating $B$ about $A$ through $90°$ anticlockwise.
+(a) Find the complex number represented by $C$. [3]
+(b) Find the length $AC$. [1]
+= (a) $C=A+i(B-A)$ M1
+$=1+2i+i(2-3i)$ A1 $=4+4i$ A1
+(b) $AC=AB=\lvert2-3i\rvert=\sqrt{13}$ A1
+
+@sa 4
+(AHL) [No calculator] Find the real values of $k$ for which $\dfrac{k+2i}{1+ki}$ is real.
+= $\dfrac{(k+2i)(1-ki)}{1+k^{2}}$ M1
+$=\dfrac{3k+\left(2-k^{2}\right)i}{1+k^{2}}$ A1
+Real when $2-k^{2}=0$ M1
+$k=\pm\sqrt2$ A1
+
+@st 7 A quadratic with complex coefficients
+(AHL) [No calculator] Consider the equation $z^{2}-(3+2i)z+5+5i=0$.
+(a) Show that $2-i$ is a root. [3]
+(b) Use the sum of the roots to find the other root. [2]
+(c) Find the distance between the two roots on an Argand diagram. [2]
+= (a) $(2-i)^{2}=3-4i$ A1; $(3+2i)(2-i)=8+i$ A1
+$3-4i-(8+i)+5+5i=0$ A1 AG
+(b) Sum of roots $=3+2i$ M1; other root $=3+2i-(2-i)=1+3i$ A1
+(c) $\lvert(1+3i)-(2-i)\rvert=\lvert-1+4i\rvert$ M1 $=\sqrt{17}$ A1
+Note: the roots are not conjugates because the coefficients are not all real.
+
+@st 9 An exact value from a product
+(AHL) [No calculator] Let $z=\sqrt3+i$ and $w=1-i$.
+(a) Write $z$ and $w$ in modulus–argument form. [3]
+(b) Hence write $zw$ in modulus–argument form. [2]
+(c) Find $zw$ in the form $a+bi$. [2]
+(d) Hence find the exact value of $\cos\dfrac\pi{12}$. [2]
+= (a) $z=2\operatorname{cis}\dfrac\pi6$ A1A1 (modulus, argument); $w=\sqrt2\operatorname{cis}\left(-\dfrac\pi4\right)$ A1
+(b) $zw=2\sqrt2\operatorname{cis}\left(\dfrac\pi6-\dfrac\pi4\right)$ M1 $=2\sqrt2\operatorname{cis}\left(-\dfrac\pi{12}\right)$ A1
+(c) $(\sqrt3+i)(1-i)=\sqrt3-\sqrt3\,i+i+1=\left(\sqrt3+1\right)+\left(1-\sqrt3\right)i$ M1A1
+(d) Equate real parts: $2\sqrt2\cos\left(-\dfrac\pi{12}\right)=\sqrt3+1$ M1
+$\cos\dfrac\pi{12}=\dfrac{\sqrt3+1}{2\sqrt2}=\dfrac{\sqrt6+\sqrt2}{4}$ A1
+
+@st 9 An equilateral triangle
+(AHL) [No calculator] On an Argand diagram, $O$ is the origin and $A$ represents $4$. The point $B$ represents $z_3$, where $OAB$ is an equilateral triangle with $B$ in the upper half-plane.
+(a) Explain why $z_3=4e^{i\pi/3}$, and write $z_3$ in the form $a+bi$. [3]
+(b) Find the complex number representing the centroid of the triangle, given by $\dfrac{0+4+z_3}{3}$. [1]
+(c) Show that $4^{2}+z_3^{2}=4z_3$. [3]
+(d) The condition $z_1^{2}+z_2^{2}+z_3^{2}=z_1z_2+z_2z_3+z_3z_1$ holds for the vertices of every equilateral triangle. Verify that it holds for $z_1=0$, $z_2=4$ and your $z_3$. [2]
+= (a) $OB=OA=4$ and angle $AOB=\dfrac\pi3$, so $B$ is $A$ rotated through $\dfrac\pi3$ about $O$ R1
+$z_3=4\left(\dfrac12+\dfrac{\sqrt3}2i\right)$ M1 $=2+2\sqrt3\,i$ A1
+(b) $\dfrac{6+2\sqrt3\,i}{3}=2+\dfrac{2\sqrt3}{3}i$ A1
+(c) $z_3^{2}=4-12+8\sqrt3\,i=-8+8\sqrt3\,i$ A1
+$16+z_3^{2}=8+8\sqrt3\,i$ A1; $4z_3=8+8\sqrt3\,i$ A1 AG
+(d) With $z_1=0$ the condition becomes $z_2^{2}+z_3^{2}=z_2z_3$ M1, which is (c) A1
+
+@st 9 The parallelogram law
+(AHL) [No calculator]
+(a) Use $\lvert w\rvert^{2}=ww^{*}$ to show that $\lvert z_1+z_2\rvert^{2}=\lvert z_1\rvert^{2}+\lvert z_2\rvert^{2}+z_1z_2^{*}+z_1^{*}z_2$. [3]
+(b) Hence show that $\lvert z_1+z_2\rvert^{2}+\lvert z_1-z_2\rvert^{2}=2\left(\lvert z_1\rvert^{2}+\lvert z_2\rvert^{2}\right)$. [2]
+(c) Interpret the result in (b) geometrically for the parallelogram with vertices $0$, $z_1$, $z_1+z_2$ and $z_2$. [2]
+(d) Verify the result in (b) for $z_1=3+i$ and $z_2=1-2i$. [2]
+= (a) $\lvert z_1+z_2\rvert^{2}=(z_1+z_2)(z_1+z_2)^{*}=(z_1+z_2)(z_1^{*}+z_2^{*})$ M1A1
+$=z_1z_1^{*}+z_1z_2^{*}+z_2z_1^{*}+z_2z_2^{*}$, giving the result A1 AG
+(b) Similarly $\lvert z_1-z_2\rvert^{2}=\lvert z_1\rvert^{2}+\lvert z_2\rvert^{2}-z_1z_2^{*}-z_1^{*}z_2$ M1
+Adding, the cross terms cancel A1 AG
+(c) $\lvert z_1+z_2\rvert$ and $\lvert z_1-z_2\rvert$ are the lengths of the diagonals and $\lvert z_1\rvert$, $\lvert z_2\rvert$ are side lengths R1
+The sum of the squares of the diagonals equals the sum of the squares of the four sides A1
+(d) $\lvert4-i\rvert^{2}+\lvert2+3i\rvert^{2}=17+13=30$ A1; $2(10+5)=30$ A1
+
+@st 7 Simultaneous equations with complex numbers
+(AHL) [No calculator] Solve the simultaneous equations
+$$z+2w=4-i,\qquad iz+w=i,$$
+where $z,w\in\mathbb{C}$, and verify your answer.
+(a) Eliminate $w$ to find $z$ in the form $a+bi$. [4]
+(b) Find $w$ in the form $a+bi$. [1]
+(c) Verify that your values satisfy the second equation. [2]
+= (a) From the second equation $w=i-iz$ M1
+$z+2i-2iz=4-i\Rightarrow z(1-2i)=4-3i$ A1
+$z=\dfrac{(4-3i)(1+2i)}{5}=\dfrac{10+5i}{5}$ M1 $=2+i$ A1
+(b) $w=i-i(2+i)=1-i$ A1
+(c) $iz=2i-1$ A1; $iz+w=2i-1+1-i=i$, as required A1
+
+@st 8 Impedance in an electric circuit
+(AHL) [Calculator] In alternating-current circuits, the impedance of a component is a complex number $Z$ ohms. For two components in series the total impedance is $Z_1+Z_2$, and in parallel it is $\dfrac{Z_1Z_2}{Z_1+Z_2}$. Let $Z_1=3+4i$ and $Z_2=6-8i$.
+(a) Find the total impedance when the components are in series, and its modulus. [2]
+(b) Show that the total impedance in parallel is $\dfrac{50}{9-4i}$. [2]
+(c) Write the parallel impedance in the form $a+bi$. [2]
+(d) Find the modulus and the argument of the parallel impedance. [2]
+= (a) $9-4i$ A1; modulus $\sqrt{97}=9.85$ ohms A1
+(b) $Z_1Z_2=(3+4i)(6-8i)=18-24i+24i+32=50$ M1A1, and $Z_1+Z_2=9-4i$, giving the result AG
+(c) $\dfrac{50(9+4i)}{97}$ M1 $=4.64+2.06i$ A1
+(d) Modulus $\dfrac{50}{\sqrt{97}}=5.08$ ohms A1; argument $\arctan\dfrac49=0.418$ A1
+
+@st 9 A regular hexagon
+(AHL) [No calculator] A regular hexagon has its centre at the origin of an Argand diagram, and one vertex at $z_0=2+2i$. The vertices, in anticlockwise order, are $z_k=z_0e^{ik\pi/3}$ for $k=0,1,\ldots,5$.
+(a) Write $z_0$ in Euler form. [2]
+(b) Find $z_1$ in the form $a+bi$. [2]
+(c) Find the area of the hexagon. [2]
+(d) Find the product $z_0z_1z_2z_3z_4z_5$ in the form $a+bi$. [3]
+= (a) $\lvert z_0\rvert=2\sqrt2$, $\arg z_0=\dfrac\pi4$, so $z_0=2\sqrt2\,e^{i\pi/4}$ A1A1
+(b) $(2+2i)\left(\dfrac12+\dfrac{\sqrt3}2i\right)$ M1 $=\left(1-\sqrt3\right)+\left(1+\sqrt3\right)i$ A1
+(c) Six equilateral triangles of side $2\sqrt2$: $6\times\dfrac{\sqrt3}{4}\times8$ M1 $=12\sqrt3$ A1
+(d) Modulus $\left(2\sqrt2\right)^{6}=512$ A1
+Argument $6\times\dfrac\pi4+\dfrac\pi3(0+1+\ldots+5)=\dfrac{3\pi}2+5\pi=\dfrac{13\pi}{2}$ M1, equivalent to $\dfrac\pi2$, so the product is $512i$ A1
+
+@st 9 Euler's formula and trigonometry
+(AHL) [No calculator]
+(a) Use $e^{i\theta}=\cos\theta+i\sin\theta$ to show that $\cos\theta=\dfrac{e^{i\theta}+e^{-i\theta}}{2}$ and $\sin\theta=\dfrac{e^{i\theta}-e^{-i\theta}}{2i}$. [2]
+(b) Use these expressions to show that $\cos^{2}\theta+\sin^{2}\theta=1$. [2]
+(c) Use these expressions to show that $\cos^{2}\theta-\sin^{2}\theta=\cos2\theta$. [3]
+(d) Write $i$ in Euler form, and hence show that $i^{i}$, using the principal argument of $i$, is the real number $e^{-\pi/2}$. [2]
+= (a) $e^{-i\theta}=\cos\theta-i\sin\theta$ (cos even, sin odd) M1; adding and subtracting gives both results A1 AG
+(b) $\dfrac{e^{2i\theta}+2+e^{-2i\theta}}{4}-\dfrac{e^{2i\theta}-2+e^{-2i\theta}}{4}$ M1 (since $(2i)^{2}=-4$) $=\dfrac44=1$ A1 AG
+(c) $\cos^{2}\theta-\sin^{2}\theta=\dfrac{e^{2i\theta}+2+e^{-2i\theta}}{4}+\dfrac{e^{2i\theta}-2+e^{-2i\theta}}{4}$ M1A1
+$=\dfrac{e^{2i\theta}+e^{-2i\theta}}{2}=\cos2\theta$ A1 AG
+(d) $i=e^{i\pi/2}$ A1; $i^{i}=\left(e^{i\pi/2}\right)^{i}=e^{i^{2}\pi/2}=e^{-\pi/2}$ A1 AG

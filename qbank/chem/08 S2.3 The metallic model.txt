@@ -1,0 +1,178 @@
+title: S2.3 The metallic model
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Questions marked (HL) go beyond the SL syllabus.
+intro: A metallic bond is the electrostatic attraction between a lattice of cations and a "sea" of delocalized electrons.
+intro: Strength of metallic bonding increases with more delocalized electrons per atom (higher cation charge) and smaller cation radius.
+intro: Delocalized electrons explain electrical and thermal conductivity. Malleability and ductility: layers of cations can slide without breaking the metallic bond, because the electrons move with them.
+intro: Transition elements have delocalized d electrons, so they tend to have high melting points and densities.
+
+@mc
+What is metallic bonding?
+A. The attraction between positive and negative ions in a lattice
+B. The attraction between metal atoms caused by temporary dipoles
+C. The sharing of electron pairs between metal atoms
+D. The attraction between a lattice of cations and delocalized electrons
+= D | Metal atoms release their valence electrons into a delocalized "sea" that holds the cations together.
+
+@mc
+Which metal has the highest melting point?
+A. Sodium
+B. Magnesium
+C. Aluminium
+D. Potassium
+= C | Aluminium contributes three delocalized electrons per atom and has the smallest cation, so its metallic bonding is strongest of these metals. (Na 98 °C, Mg 650 °C, Al 660 °C, K 63 °C.)
+
+@mc
+Why do metals conduct electricity?
+A. Their ions can move when a voltage is applied.
+B. Their protons move towards the negative terminal.
+C. Their delocalized electrons can move through the structure.
+D. Their atoms are close together.
+= C | In the solid, the cations stay fixed; the delocalized electrons carry the current.
+
+@mc
+Why does the melting point decrease from lithium to caesium?
+A. The number of delocalized electrons per atom decreases.
+B. The metals become more ionic.
+C. The nuclear charge decreases.
+D. The cation radius increases, so the attraction between the cations and delocalized electrons decreases.
+= D | All have one delocalized electron per atom, but the cations get larger, so the delocalized electrons are further from the nuclei.
+
+@mc
+Why are metals malleable?
+A. Layers of cations can slide over each other without the metallic bond breaking.
+B. The covalent bonds between atoms are weak.
+C. Metal ions repel each other when layers move.
+D. Metals contain mobile ions.
+= A | The delocalized electrons stay between the cations wherever the layers move, so the attraction is maintained.
+
+@mc
+Which property of copper makes it suitable for electrical wiring?
+A. High electrical conductivity and ductility
+B. High melting point
+C. High density
+D. Low reactivity with acids
+= A | Wires must conduct well and be drawn into thin strands. Its low reactivity helps too, but conductivity and ductility are the key properties.
+
+@mc
+Which statement about the strength of metallic bonding is correct?
+A. It decreases as the charge on the cation increases.
+B. It increases as the number of delocalized electrons per atom increases.
+C. It increases as the cation radius increases.
+D. It does not depend on the size of the cation.
+= B | More delocalized electrons and smaller, higher-charge cations give stronger electrostatic attraction.
+
+@mc
+Which statement explains why metals are good thermal conductors?
+A. Their ions vibrate less when heated.
+B. Their delocalized electrons transfer kinetic energy rapidly through the structure.
+C. Their bonds break when heated.
+D. They have low densities.
+= B | Mobile electrons carry energy quickly from hot to cold regions, in addition to vibrations passed between cations.
+
+@mc
+Which element has the strongest metallic bonding?
+A. Calcium
+B. Potassium
+C. Sodium
+D. Magnesium
+= D | {{Mg^2+}} is smaller than {{Ca^2+}} and contributes two delocalized electrons, more than Na and K.
+
+@mc
+Why do transition metals such as iron and tungsten have very high melting points?
+A. They form ionic bonds.
+B. Both 4s and 3d (or 5d/6s) electrons can be delocalized, giving many delocalized electrons per atom.
+C. They have large atomic radii.
+D. They contain covalent networks.
+= B | Delocalized d electrons strengthen the metallic bonding.
+
+@mc
+Why is sodium soft enough to cut with a knife while iron is not?
+A. Iron contains covalent bonds between its atoms.
+B. Sodium is an ionic solid.
+C. Sodium has fewer delocalized electrons per atom and larger cations, so its metallic bonding is weaker.
+D. Sodium has a lower relative atomic mass.
+= C | Iron has more delocalized electrons per atom (including 3d electrons) and smaller cations, so its metallic bonding is much stronger.
+
+@mc
+Which description of solid magnesium is correct?
+A. {{Mg^2+}} ions in a lattice with two delocalized electrons per ion
+B. {{Mg+}} ions in a lattice with one delocalized electron per ion
+C. Mg atoms joined by shared pairs of electrons
+D. {{Mg^2+}} ions and {{Mg^2-}} ions held by ionic bonds
+= A | Each Mg atom releases its two 3s electrons into the delocalized sea, leaving {{Mg^2+}} cations.
+
+@mc
+Which property of metals is NOT explained by the presence of delocalized electrons?
+A. Electrical conductivity
+B. High density
+C. Thermal conductivity
+D. Malleability
+= B | Density depends on the mass of the atoms and how closely they pack. Conductivity and malleability both depend on the mobile, non-directional electron sea.
+
+@mc
+What happens to the cations and delocalized electrons when a metal wire is bent?
+A. The cations become anions.
+B. The metallic bonds break and reform as covalent bonds.
+C. The cations move to new positions and the delocalized electrons follow, so the bonding is not disrupted.
+D. The delocalized electrons become localized.
+= C | Layers of cations slide; the sea of electrons is non-directional, so the bonding survives in the new positions.
+
+@sa 2
+Describe the structure of a metal.
+= A regular lattice of cations [1] surrounded by a sea of delocalized (valence) electrons [1].
+
+@sa 2
+Explain why magnesium has a higher melting point than sodium.
+= Mg contributes two delocalized electrons per atom and forms {{Mg^2+}}, while Na contributes one and forms {{Na+}} [1]; {{Mg^2+}} is also smaller, so the electrostatic attraction between cations and delocalized electrons is stronger [1].
+
+@sa 2
+Explain why metals are ductile but ionic compounds are brittle.
+= In a metal, layers of cations can slide while the delocalized electrons keep holding them together/non-directional bonding [1]. In an ionic lattice, sliding brings ions of the same charge together, which repel, so the crystal breaks [1].
+
+@sa 2
+Explain why molten sodium chloride and solid copper both conduct electricity, but by different mechanisms.
+= Molten NaCl: mobile ions ({{Na+}} and {{Cl-}}) carry the charge [1]. Copper: delocalized electrons carry the charge; the {{Cu}} cations stay in place [1].
+
+@sa 2
+Suggest why aluminium, rather than copper, is used for overhead power cables, even though copper is a better conductor.
+= Aluminium has a much lower density, so the cables are lighter and need fewer/less strong pylons [1]; it is also cheaper/resistant to corrosion due to its oxide layer [1].
+
+@sa 2
+The melting points of the group 1 metals decrease down the group. Explain this trend.
+= Each atom contributes one delocalized electron [1]; the cations increase in size down the group, so the delocalized electrons are further from the nuclei and the attraction is weaker [1].
+
+@sa 2
+Mercury is a liquid at room temperature. Suggest one reason why this is unusual for a metal and state one use of mercury that depends on it being a liquid metal.
+= Most metals have strong metallic bonding and high melting points; mercury's metallic bonding is unusually weak [1]. Use: thermometers/electrical switches/barometers (it conducts and flows) [1].
+
+@st 6 Period 3 metals
+Melting points: Na 98 °C, Mg 650 °C, Al 660 °C.
+(a) State the number of delocalized electrons per atom in each metal. [1]
+(b) Explain the increase in melting point from sodium to magnesium. [2]
+(c) The boiling points are Na 883 °C, Mg 1090 °C and Al 2519 °C. Suggest why boiling points show the trend in metallic bond strength more clearly than melting points. [1]
+(d) State and explain which of the three metals is the best electrical conductor. [2]
+= (a) Na 1, Mg 2, Al 3 [1].
+(b) More delocalized electrons per atom and a higher cation charge [1]; the cation is also smaller, so the electrostatic attraction is stronger [1].
+(c) On boiling, the metallic bonding must be overcome completely to separate the atoms; on melting it is only partly disrupted, as cations and delocalized electrons are still attracted in the liquid [1].
+(d) Aluminium [1]; it has the most delocalized electrons per atom to carry charge [1].
+
+@st 6 Alloys
+Steel is an alloy of iron with a small percentage of carbon.
+(a) Define the term alloy. [1]
+(b) Explain why steel is harder than pure iron. [2]
+(c) Suggest why pure gold is often alloyed with copper for jewellery. [1]
+(d) Explain why an alloy still conducts electricity. [2]
+= (a) A mixture of a metal with one or more other elements (usually metals) [1].
+(b) The carbon atoms are a different size from the iron atoms and disrupt the regular layers [1]; the layers can no longer slide easily over each other [1].
+(c) Pure gold is very soft/malleable, so copper makes it harder and more durable [1].
+(d) The alloy still has metallic bonding [1], with delocalized electrons that can move through the structure [1].
+
+@st 5 Comparing materials
+A designer is choosing between iron, aluminium and copper for a pan.
+(a) Explain why all three metals conduct heat well. [2]
+(b) Explain why the pan can be pressed into shape without cracking. [2]
+(c) Suggest why the handle is made from a polymer rather than a metal. [1]
+= (a) Delocalized electrons [1] move freely and transfer kinetic energy quickly through the metal [1].
+(b) Metals are malleable: layers of cations slide [1] while the delocalized electrons continue to hold them together [1].
+(c) Polymers have no delocalized electrons, so they are poor thermal conductors and the handle stays cool [1].

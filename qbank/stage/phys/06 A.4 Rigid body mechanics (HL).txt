@@ -1,0 +1,227 @@
+title: A.4 Rigid body mechanics (HL)
+subject: IB Physics HL · Original question bank
+note: HL only. Torque and rotational equilibrium, moment of inertia, Newton's second law for rotation, angular kinematics, rotational kinetic energy, rolling, angular momentum and its conservation, and angular impulse. Take g = 9.81 m s⁻² and c = 3.00 × 10⁸ m s⁻¹. Moments of inertia not given in a question are not expected to be known.
+intro: Torque $\tau = Fr\sin\theta$, where $\theta$ is the angle between the force and the line from the axis to the point of application. A couple (two equal, opposite, non-collinear forces) produces a torque but no resultant force.
+intro: A rigid body is in equilibrium when the resultant force is zero and the resultant torque about any axis is zero.
+intro: Moment of inertia $I = \sum mr^2$ depends on the mass distribution about the chosen axis. Newton's second law for rotation: $\tau = I\alpha$.
+intro: Angular kinematics (constant $\alpha$): $\omega_f = \omega_i + \alpha t$, $\theta = \omega_i t + \tfrac{1}{2}\alpha t^2$, $\omega_f^2 = \omega_i^2 + 2\alpha\theta$, $\theta = \tfrac{(\omega_i + \omega_f)t}{2}$.
+intro: $E_k = \tfrac{1}{2}I\omega^2$ (rotational); a body rolling without slipping has $v = \omega r$ and total $E_k = \tfrac{1}{2}mv^2 + \tfrac{1}{2}I\omega^2$.
+intro: Angular momentum $L = I\omega$ is conserved when no external resultant torque acts; angular impulse $\Delta L = \tau\Delta t$.
+
+@mc
+(HL) A mechanic applies a force of 80.0 N to the end of a spanner 0.250 m from the centre of a nut. The force makes an angle of 60.0° with the spanner. What is the torque on the nut?
+A. 10.0 N m
+B. 17.3 N m
+C. 20.0 N m
+D. 23.1 N m
+= B | $\tau = Fr\sin\theta = 80.0 \times 0.250 \times \sin 60.0^\circ = 17.3$ N m: only the component of the force perpendicular to the spanner turns the nut. 10.0 N m uses $\cos\theta$ (the component along the spanner, which has no turning effect), 20.0 N m ignores the angle and 23.1 N m divides by $\sin\theta$.
+
+@mc
+(HL) A thin hoop and a uniform solid disc have the same mass and radius. They are released together from rest at the top of a slope and roll down without slipping. Which statement is correct?
+A. The hoop reaches the bottom first because its mass is at the rim.
+B. The disc reaches the bottom first because it has the smaller moment of inertia.
+C. They reach the bottom together because their masses are equal.
+D. They reach the bottom together because their radii are equal.
+= B | Both lose the same gravitational potential energy, but the hoop ($I = mr^2$) must put a larger share of it into rotational kinetic energy than the disc ($I = \tfrac{1}{2}mr^2$), leaving less for translational kinetic energy. The disc therefore has the greater speed at every height and arrives first. Equal mass and radius are not enough: the distribution of mass about the axis matters.
+
+@mc
+(HL) A motor applies a torque of 12.0 N m to a wheel of moment of inertia 0.800 kg m². A constant frictional torque of 3.00 N m acts at the axle. What is the angular acceleration of the wheel?
+A. 3.75 rad s⁻²
+B. 9.60 rad s⁻²
+C. 11.3 rad s⁻²
+D. 15.0 rad s⁻²
+= C | The resultant torque is 12.0 − 3.00 = 9.00 N m, so $\alpha = \tau/I = 9.00/0.800 = 11.3$ rad s⁻². 15.0 rad s⁻² ignores the friction, 3.75 rad s⁻² uses the frictional torque alone, and 9.60 rad s⁻² multiplies the applied torque by I instead of dividing.
+
+@mc
+(HL) A flywheel has a moment of inertia of 2.40 kg m². At what rate must it rotate to store 5.00 kJ of rotational kinetic energy?
+A. 64.5 revolutions per minute
+B. 436 revolutions per minute
+C. 616 revolutions per minute
+D. 3870 revolutions per minute
+= C | $\omega = \sqrt{2E_k/I} = \sqrt{2 \times 5000/2.40} = 64.5$ rad s⁻¹, and $64.5 \times 60/2\pi = 616$ revolutions per minute. 64.5 is the angular velocity in rad s⁻¹ with the wrong unit, 436 omits the factor of 2 from $\tfrac{1}{2}I\omega^2$, and 3870 converts rad s⁻¹ to per-minute without dividing by $2\pi$.
+
+@mc
+(HL) A spinning ice skater pulls in her arms and her moment of inertia falls from 3.6 kg m² to 1.2 kg m². External torques are negligible. What is $\dfrac{\text{final rotational kinetic energy}}{\text{initial rotational kinetic energy}}$?
+A. 0.33
+B. 1.0
+C. 3.0
+D. 9.0
+= C | Angular momentum is conserved, so $\omega$ triples. With $E_k = \dfrac{L^2}{2I}$ and L constant, the kinetic energy is inversely proportional to I: it triples. The extra energy comes from the work her muscles do pulling her arms inwards. 9 squares the change in $\omega$ but forgets that I has fallen, 1.0 wrongly assumes kinetic energy is conserved, and 0.33 inverts the ratio.
+
+@mc
+(HL) A uniform plank of length 4.00 m and mass 20.0 kg rests horizontally on two supports, one at each end. A person of mass 60.0 kg stands 1.00 m from the left-hand end. What is the upward force exerted by the right-hand support?
+A. 245 N
+B. 392 N
+C. 540 N
+D. 785 N
+= A | Taking torques about the left support: $R \times 4.00 = 196.2 \times 2.00 + 588.6 \times 1.00$, so $R = 245$ N. The left support takes the remaining 540 N; the person is nearer the left end, so that support carries more of the load. 392 N is half of the total weight (as if the person stood at the centre), and 785 N is the total weight.
+
+@mc
+(HL) A wheel accelerates uniformly from rest to an angular velocity of 12.0 rad s⁻¹ in 4.00 s. How many revolutions does it make in this time?
+A. 3.82
+B. 7.64
+C. 24.0
+D. 48.0
+= A | Angle turned $= \tfrac{1}{2}(\omega_i + \omega_f)t = \tfrac{1}{2}(0 + 12.0)(4.00) = 24.0$ rad, which is $24.0/2\pi = 3.82$ revolutions. 24.0 is the angle in radians, 48.0 uses the final angular velocity for the whole time, and 7.64 divides 48.0 rad by $2\pi$.
+
+@mc
+(HL) A uniform solid cylinder, of moment of inertia $\tfrac{1}{2}mr^2$ about its axis, rolls without slipping along a level floor. What fraction of its total kinetic energy is rotational?
+A. 0.286
+B. 0.333
+C. 0.500
+D. 0.667
+= B | With $\omega = v/r$, the rotational energy is $\tfrac{1}{2}(\tfrac{1}{2}mr^2)(v/r)^2 = \tfrac{1}{4}mv^2$ and the translational energy is $\tfrac{1}{2}mv^2$, so the fraction is $\tfrac{1}{4}/\tfrac{3}{4} = 0.333$. 0.500 is the ratio of rotational to translational energy, 0.667 is the translational fraction, and 0.286 is the result for a solid sphere ($I = \tfrac{2}{5}mr^2$).
+
+@mc
+(HL) A constant torque of 0.500 N m acts for 3.00 s on a wheel, initially at rest, of moment of inertia 0.250 kg m². Friction is negligible. What is the final angular velocity of the wheel?
+A. 0.375 rad s⁻¹
+B. 1.50 rad s⁻¹
+C. 2.00 rad s⁻¹
+D. 6.00 rad s⁻¹
+= D | The angular impulse $\tau\Delta t = 0.500 \times 3.00 = 1.50$ N m s equals the change in angular momentum, so $\omega = 1.50/0.250 = 6.00$ rad s⁻¹. 1.50 is the angular impulse itself, 2.00 rad s⁻¹ is the angular acceleration in rad s⁻², and 0.375 multiplies the impulse by I instead of dividing.
+
+@mc
+(HL) Two parallel forces, each of magnitude 15.0 N and acting in opposite directions, are applied to the edge of a disc along lines 0.400 m apart. What is the torque of this couple?
+A. 0 N m
+B. 3.00 N m
+C. 6.00 N m
+D. 12.0 N m
+= C | The torque of a couple is one force multiplied by the perpendicular distance between the lines of action: $15.0 \times 0.400 = 6.00$ N m, about any axis. 3.00 N m uses half the separation for only one force, 12.0 N m doubles the correct value by also counting the full separation for both forces, and zero confuses the zero resultant force with zero torque.
+
+@mc
+(HL) Which conditions are necessary and sufficient for a rigid body to be in equilibrium?
+A. The resultant force on it is zero.
+B. The resultant torque about its centre of mass is zero.
+C. The forces on it all act through its centre of mass.
+D. The resultant force and the resultant torque about any axis are zero.
+= D | Translational equilibrium needs zero resultant force and rotational equilibrium needs zero resultant torque; when the resultant force is zero, a zero torque about one axis means a zero torque about every axis. Zero force alone allows a couple to cause rotation, and zero torque alone allows the body to accelerate. Forces through the centre of mass produce no torque about it, but they need not sum to zero.
+
+@mc
+(HL) Two small masses of 0.500 kg are fixed to the ends of a light rod of length 0.600 m. What is the moment of inertia of the system about an axis perpendicular to the rod through one of the masses?
+A. 0.0450 kg m²
+B. 0.0900 kg m²
+C. 0.180 kg m²
+D. 0.360 kg m²
+= C | The mass on the axis contributes nothing; the other is 0.600 m away: $I = 0.500 \times 0.600^2 = 0.180$ kg m². 0.0900 kg m² is the value about an axis through the centre of the rod, 0.360 kg m² places both masses 0.600 m from the axis, and 0.0450 kg m² counts only one mass at 0.300 m.
+
+@sa 2
+(HL) Define the moment of inertia of a rigid body about an axis, and explain why a body does not have a single value of moment of inertia.
+= Award [1] for: $I = \sum mr^2$, the sum of the products of each mass element and the square of its distance from the axis (it measures the body's resistance to angular acceleration).
+Award [1] for: the distances r depend on the position and direction of the axis, so the moment of inertia is different for different axes.
+
+@sa 3
+(HL) A door has a moment of inertia of 6.40 kg m² about its hinges. A person pushes the handle, 0.800 m from the hinges, with a constant force of 30.0 N perpendicular to the door. Friction is negligible. Calculate the time taken for the door to open through 90° from rest.
+= Award [1] for $\tau = 30.0 \times 0.800 = 24.0$ N m and $\alpha = 24.0/6.40 = 3.75$ rad s⁻².
+Award [1] for $\theta = \pi/2 = 1.57$ rad with $\theta = \tfrac{1}{2}\alpha t^2$.
+Award [1] for $t = \sqrt{2(1.57)/3.75} = 0.915$ s.
+
+@sa 3
+(HL) A string is wound around a drum of radius 0.100 m and moment of inertia 0.0500 kg m², which can turn freely about a horizontal axis. A mass of 2.00 kg hangs from the free end of the string and is released. Determine the acceleration of the mass and the tension in the string.
+= Award [1] for: $mg - T = ma$ and $Tr = I\alpha = Ia/r$.
+Award [1] for: $a = \dfrac{mg}{m + I/r^2} = \dfrac{19.62}{2.00 + 5.00} = 2.80$ m s⁻².
+Award [1] for $T = 2.00(9.81 - 2.80) = 14.0$ N.
+
+@sa 3
+(HL) A diver leaves the board rotating slowly with her body straight, then pulls into a tight tuck. Explain why her rate of rotation increases and where the extra rotational kinetic energy comes from.
+= Award [1] for: no external torque acts about her centre of mass (gravity acts through it), so her angular momentum $I\omega$ is conserved.
+Award [1] for: tucking moves mass closer to the axis, reducing I, so $\omega$ increases.
+Award [1] for: $E_k = L^2/2I$ increases; the extra energy comes from the work done by her muscles pulling her limbs inwards.
+
+@sa 2
+(HL) The Earth has mass 5.97 × 10²⁴ kg and radius 6.37 × 10⁶ m. Its moment of inertia about its axis is 0.33 $MR^2$. Calculate the angular momentum of the Earth due to its daily rotation (period 24.0 h).
+= Award [1] for $I = 0.33 \times 5.97\times10^{24} \times (6.37\times10^6)^2 = 7.99\times10^{37}$ kg m² and $\omega = 7.27\times10^{-5}$ rad s⁻¹.
+Award [1] for $L = I\omega = 5.8\times10^{33}$ kg m² s⁻¹.
+
+@sa 3
+(HL) A solid sphere ($I = \tfrac{2}{5}mr^2$) rolls without slipping from rest down a slope, descending a vertical height of 1.50 m. Calculate its speed at the bottom and explain why it is less than that of a block sliding down a frictionless slope of the same height.
+= Award [1] for: $mgh = \tfrac{1}{2}mv^2 + \tfrac{1}{2}(\tfrac{2}{5}mr^2)(v/r)^2 = \tfrac{7}{10}mv^2$.
+Award [1] for $v = \sqrt{10gh/7} = 4.58$ m s⁻¹.
+Award [1] for: some of the lost potential energy becomes rotational kinetic energy, so less is available for translation (the sliding block reaches 5.42 m s⁻¹).
+
+@sa 2
+(HL) A ladder leans against a smooth vertical wall with its foot on rough ground. Explain why the ladder would slip if the ground were also smooth.
+= Award [1] for: the smooth wall exerts only a horizontal force on the ladder, perpendicular to the wall (pushing it away from the wall).
+Award [1] for: with no friction at the ground, nothing balances this horizontal force, so the resultant horizontal force is not zero and the foot slides outwards.
+
+@sa 3
+(HL) A playground roundabout has a moment of inertia of 180 kg m² and rotates freely at 1.20 rad s⁻¹. A child of mass 30.0 kg, running directly towards the axis, jumps on and lands at the rim, 1.50 m from the axis. Determine the new angular velocity.
+= Award [1] for: the child moves radially, so she brings no angular momentum about the axis; the total angular momentum stays $180 \times 1.20 = 216$ kg m² s⁻¹.
+Award [1] for new $I = 180 + 30.0 \times 1.50^2 = 247.5$ kg m².
+Award [1] for $\omega = 216/247.5 = 0.873$ rad s⁻¹.
+
+@st 8 A flywheel energy store for a bus
+A city bus stores energy in a flywheel, a uniform solid cylinder of mass 400 kg and radius 0.400 m ($I = \tfrac{1}{2}mr^2$).
+(a) Calculate the moment of inertia of the flywheel. [1]
+(b) Calculate the kinetic energy stored when the flywheel rotates at 2000 revolutions per minute. [2]
+(c) The bus, of total mass 12 000 kg, brakes from 15.0 m s⁻¹ to rest, and 60% of its kinetic energy is transferred to the flywheel. Calculate the energy transferred. [2]
+(d) The flywheel was rotating at 2000 revolutions per minute before the bus braked. Determine its new rate of rotation in revolutions per minute. [2]
+(e) Explain why the flywheel is mounted in an evacuated casing. [1]
+= (a) $I = \tfrac{1}{2}(400)(0.400)^2 = 32.0$ kg m² [1].
+(b) $\omega = 2000 \times 2\pi/60 = 209$ rad s⁻¹ [1]; $E_k = \tfrac{1}{2}(32.0)(209)^2 = 7.02\times10^5$ J [1].
+(c) $E_k = \tfrac{1}{2}(12000)(15.0)^2 = 1.35\times10^6$ J [1]; 60% of this is $8.10\times10^5$ J [1].
+(d) New energy $= 7.02\times10^5 + 8.10\times10^5 = 1.51\times10^6$ J, so $\omega = \sqrt{2 \times 1.51\times10^6/32.0} = 307$ rad s⁻¹ [1]; $307 \times 60/2\pi = 2.94\times10^3$ revolutions per minute [1].
+(e) To remove air resistance (drag on the rim), which would exert a frictional torque and dissipate the stored energy [1].
+
+@st 9 A ladder against a wall
+A uniform ladder of length 6.00 m and mass 20.0 kg leans against a smooth vertical wall, making an angle of 65.0° with the horizontal ground. A painter of mass 75.0 kg stands on the ladder 4.00 m from its foot, measured along the ladder.
+(a) State the conditions for the ladder to be in equilibrium. [1]
+(b) Calculate the vertical force exerted by the ground on the ladder. [1]
+(c) By taking torques about the foot of the ladder, determine the force exerted by the wall on the ladder. [3]
+(d) Determine the minimum coefficient of static friction between the ladder and the ground. [2]
+(e) The coefficient of static friction is 0.300. Determine how far up the ladder the painter can climb before it slips. [2]
+= (a) Resultant force zero and resultant torque (about any point) zero [1].
+(b) The ground supports the total weight: $95.0 \times 9.81 = 932$ N [1].
+(c) Torques about the foot: $F_w \times 6.00\sin 65.0^\circ = 196.2 \times 3.00\cos 65.0^\circ + 735.75 \times 4.00\cos 65.0^\circ$ [1]; $F_w \times 5.44 = 248.7 + 1243.8$ [1]; $F_w = 274$ N [1].
+(d) Friction = $F_w$ = 274 N [1]; $\mu_s \geq 274/932 = 0.29$ [1]. ECF from (c).
+(e) Maximum friction $= 0.300 \times 932 = 280$ N $= F_w$; $280 \times 6.00\sin 65.0^\circ = 196.2 \times 3.00\cos 65.0^\circ + 735.75\,x\cos 65.0^\circ$ [1]; $x = 4.09$ m along the ladder [1].
+
+@st 9 Measuring a moment of inertia
+A wheel is mounted on a horizontal axle of radius 15.0 mm. A string is wound around the axle and a mass of 0.200 kg hangs from it. The mass is released from rest and falls 1.20 m in a mean time of 5.00 s, measured with a stopwatch to ± 0.05 s.
+(a) Calculate the acceleration of the falling mass. [2]
+(b) Calculate the tension in the string. [1]
+(c) Determine the moment of inertia of the wheel and axle. [3]
+(d) Estimate the percentage uncertainty in the moment of inertia, assuming the uncertainty in t dominates. [2]
+(e) Friction at the axle is not negligible. State and explain whether the value in (c) is too large or too small. [1]
+= (a) $s = \tfrac{1}{2}at^2$ [1]; $a = 2(1.20)/5.00^2 = 0.0960$ m s⁻² [1].
+(b) $T = m(g - a) = 0.200(9.81 - 0.0960) = 1.94$ N [1].
+(c) $\tau = Tr = 1.94 \times 0.0150 = 0.0291$ N m [1]; $\alpha = a/r = 6.40$ rad s⁻² [1]; $I = \tau/\alpha = 4.55\times10^{-3}$ kg m² [1].
+(d) %Δt = 1%, so %Δa = 2% [1]; since $I = mr^2(g/a - 1)$ and $g/a \gg 1$, I is almost proportional to $1/a$, so about 2% [1].
+(e) Too large, because the frictional torque also opposes the motion, making the acceleration smaller, and the whole effect is attributed to the moment of inertia [1].
+
+@st 9 Conserving angular momentum
+(a) A turntable of moment of inertia 0.0250 kg m² spins freely at 3.00 rad s⁻¹. A lump of clay of mass 0.0500 kg is dropped vertically onto it and sticks at 0.200 m from the axis.
+(i) Calculate the new angular velocity. [2]
+(ii) Calculate the loss of rotational kinetic energy. [2]
+(iii) Explain why kinetic energy is lost even though angular momentum is conserved. [1]
+(b) A student sits on a freely rotating stool holding dumbbells at arm's length. The moment of inertia of student, stool and dumbbells is 4.00 kg m² and they rotate at 1.50 rad s⁻¹. The student pulls the dumbbells in and the moment of inertia falls to 2.50 kg m².
+(i) Calculate the new angular velocity. [2]
+(ii) Calculate the work done by the student and explain why it is needed. [2]
+= (a) (i) $I = 0.0250 + 0.0500(0.200)^2 = 0.0270$ kg m² [1]; $\omega = 0.0250 \times 3.00/0.0270 = 2.78$ rad s⁻¹ [1].
+(ii) Before: $\tfrac{1}{2}(0.0250)(3.00)^2 = 0.1125$ J; after: $\tfrac{1}{2}(0.0270)(2.78)^2 = 0.1042$ J [1]; loss = $8.3\times10^{-3}$ J [1].
+(iii) The clay slides briefly on the turntable before it moves with it: friction transfers energy to internal energy (an inelastic "rotational collision") [1].
+(b) (i) $4.00 \times 1.50 = 2.50\omega$ [1]; $\omega = 2.40$ rad s⁻¹ [1].
+(ii) $\Delta E_k = \tfrac{1}{2}(2.50)(2.40)^2 - \tfrac{1}{2}(4.00)(1.50)^2 = 7.20 - 4.50 = 2.70$ J [1]; the dumbbells move in a circle and must be pulled inwards with a force that has a component along their (spiral) path, so the student does work against their tendency to move outwards [1].
+
+@st 8 A rolling race
+Four objects of equal mass and radius are released from rest at the top of a slope of length 2.00 m inclined at 10.0° to the horizontal: a thin hoop ($I = mr^2$), a solid disc ($I = \tfrac{1}{2}mr^2$), a solid sphere ($I = \tfrac{2}{5}mr^2$) and a small block that slides without friction. The round objects roll without slipping.
+(a) Writing $I = kmr^2$, use energy conservation to show that the acceleration of a rolling object is $a = \dfrac{g\sin\theta}{1 + k}$. [3]
+(b) Calculate the time taken by the disc to reach the bottom. [2]
+(c) State the order in which the four objects reach the bottom and explain your answer. [2]
+(d) In an experiment the disc takes 1.95 s. Suggest one reason for the difference from your answer to (b). [1]
+= (a) After travelling s along the slope: $mgs\sin\theta = \tfrac{1}{2}mv^2 + \tfrac{1}{2}kmr^2(v/r)^2$ [1], so $v^2 = \dfrac{2gs\sin\theta}{1 + k}$ [1]; comparing with $v^2 = 2as$ gives the result [1].
+(b) $a = 9.81\sin 10.0^\circ/1.5 = 1.14$ m s⁻² [1]; $t = \sqrt{2 \times 2.00/1.14} = 1.88$ s [1].
+(c) Block, sphere, disc, hoop [1]: the smaller k, the smaller the share of energy that becomes rotational, so the larger the acceleration [1].
+(d) Any one: rolling resistance/friction losses or air resistance; the disc slips slightly; the timing includes reaction time; the slope angle/length is not exactly as stated [1].
+
+@st 9 A tower crane
+The horizontal jib of a tower crane is pivoted on the vertical tower. A load of mass 2500 kg hangs 30.0 m from the tower on one side. The jib has mass 4000 kg and its centre of mass is 8.00 m from the tower on the load side. A counterweight is fixed 12.0 m from the tower on the opposite side.
+(a) State the two conditions for the jib to be in equilibrium. [2]
+(b) Determine the mass of the counterweight needed for there to be no resultant torque on the jib about the tower. [2]
+(c) Calculate the vertical force exerted by the tower on the jib. [2]
+(d) The load is now lifted with an upward acceleration of 0.500 m s⁻². Calculate the additional torque about the tower that the jib must withstand. [2]
+(e) Suggest why the counterweight on many cranes can be moved along the jib. [1]
+= (a) The resultant force on the jib is zero [1]; the resultant torque about any point is zero [1].
+(b) $M \times 12.0 = 2500 \times 30.0 + 4000 \times 8.00$ [1]; $M = 8.92\times10^3$ kg [1].
+(c) $(2500 + 4000 + 8920) \times 9.81$ [1] $= 1.51\times10^5$ N [1]. ECF from (b).
+(d) Extra cable tension $= 2500 \times 0.500 = 1250$ N [1]; extra torque $= 1250 \times 30.0 = 3.75\times10^4$ N m [1].
+(e) The load and its distance from the tower change; moving the counterweight keeps the resultant torque on the tower small (and prevents toppling when the load is released) [1].

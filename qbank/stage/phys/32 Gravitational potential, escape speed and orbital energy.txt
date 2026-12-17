@@ -1,0 +1,196 @@
+title: D.1 (HL) Gravitational potential, escape speed and orbital energy
+subject: IB Physics HL · Original question bank
+note: All questions in this file are additional higher level content (HL): gravitational potential energy and potential, potential gradient, equipotential surfaces, work done in a gravitational field, escape speed, orbital speed and energy, and the qualitative effect of atmospheric drag. Data booklet values: G = 6.67 × 10⁻¹¹ N m² kg⁻², g = 9.81 m s⁻². Where needed: mass of the Earth = 5.97 × 10²⁴ kg, radius of the Earth = 6.37 × 10⁶ m.
+intro: Gravitational potential energy of a two-mass system: $E_p = -\dfrac{GMm}{r}$, the work done to assemble the system from infinite separation.
+intro: Gravitational potential: $V_g = -\dfrac{GM}{r}$, the work done per unit mass in bringing a small mass from infinity to the point; it is zero at infinity and negative everywhere else.
+intro: Field strength is minus the potential gradient: $g = -\dfrac{\Delta V_g}{\Delta r}$. Work done moving a mass: $W = m\Delta V_g$.
+intro: Equipotential surfaces are perpendicular to field lines; no work is done moving a mass along one.
+intro: Escape speed: $v_{esc} = \sqrt{\dfrac{2GM}{r}}$. Orbital speed: $v_{orbital} = \sqrt{\dfrac{GM}{r}}$.
+intro: In a circular orbit: $E_k = \dfrac{GMm}{2r}$, $E_p = -\dfrac{GMm}{r}$, total energy $E_T = -\dfrac{GMm}{2r}$.
+
+@mc
+(HL) Which is the definition of the gravitational potential at a point?
+A. The work done per unit mass in bringing a small mass from infinity to the point
+B. The work done per unit mass in moving a small mass from the point to the planet's surface
+C. The force per unit mass on a small mass placed at the point
+D. The potential energy of any mass placed at the point
+= A | Gravitational potential is defined as work done per unit mass in bringing a small test mass from infinity (where $V_g = 0$) to the point. Force per unit mass is the field strength; the surface is not the reference point; and potential energy depends on the mass, whereas potential does not.
+
+@mc
+(HL) Why is the gravitational potential negative at all points at a finite distance from a planet?
+A. Gravitational potential energy is a vector pointing towards the planet.
+B. The gravitational field strength is negative at all points near a planet.
+C. The potential is measured from the surface of the planet, where it is zero.
+D. The field does positive work on a mass brought in from infinity, where the potential is zero.
+= D | The force is attractive, so the field does work on a mass moving in from infinity and an external agent would have to do negative work. Since the potential at infinity is defined as zero, every finite point has a lower (negative) potential. Potential is a scalar and is not zero at the surface.
+
+@mc
+(HL) What is the gravitational potential at the surface of the Earth?
+A. $-3.98 \times 10^{14}$ J kg⁻¹
+B. $-1.25 \times 10^{8}$ J kg⁻¹
+C. $-6.25 \times 10^{7}$ J kg⁻¹
+D. $+6.25 \times 10^{7}$ J kg⁻¹
+= C | $V_g = -\dfrac{GM}{R} = -\dfrac{6.67\times10^{-11}\times5.97\times10^{24}}{6.37\times10^{6}} = -6.25\times10^{7}$ J kg⁻¹. $-3.98\times10^{14}$ J kg⁻¹ is $GM$ without dividing by $R$; $-1.25\times10^{8}$ J kg⁻¹ is $\dfrac{2GM}{R}$, which belongs in the escape-speed formula; the positive value has the wrong sign.
+
+@mc
+(HL) A graph shows how the gravitational potential $V_g$ varies with distance $r$ from the centre of a planet. What does the gradient of the graph at a point represent?
+A. The gravitational potential energy of a 1 kg mass at that point
+B. The magnitude of the gravitational field strength at that point
+C. The work done in moving a 1 kg mass from that point to infinity
+D. The speed needed to escape from that point
+= B | $g = -\dfrac{\Delta V_g}{\Delta r}$: the gradient of $V_g$ against $r$ has the magnitude of the field strength (it is positive because $V_g$ rises towards zero, and the field points the other way, towards smaller $r$). Potential energy per kilogram and the work to infinity are read from the value of $V_g$, not its gradient.
+
+@mc
+(HL) Which describes the equipotential surfaces around an isolated spherical planet, drawn at equal intervals of potential?
+A. Concentric spheres, parallel to the field lines, equally spaced
+B. Concentric spheres, perpendicular to the field lines, getting closer together with distance
+C. Radial planes through the centre, perpendicular to the field lines
+D. Concentric spheres, perpendicular to the field lines, getting further apart with distance
+= D | Equipotentials are spheres centred on the planet, always perpendicular to the radial field lines. Since $\Delta r = \dfrac{\Delta V}{g}$ and $g$ decreases with distance, a fixed step in potential needs a larger step in $r$ further out, so the surfaces spread apart.
+
+@mc
+(HL) A 500 kg space probe moves from a point where the gravitational potential is $-5.0 \times 10^{7}$ J kg⁻¹ to a point where it is $-2.0 \times 10^{7}$ J kg⁻¹. What is the minimum work that must be done on the probe by its engines?
+A. $-3.5 \times 10^{10}$ J
+B. $-1.5 \times 10^{10}$ J
+C. $1.5 \times 10^{10}$ J
+D. $3.5 \times 10^{10}$ J
+= C | $W = m\Delta V_g = 500\times\left(-2.0\times10^{7} - (-5.0\times10^{7})\right) = +1.5\times10^{10}$ J. The probe moves to a higher (less negative) potential, so positive work is needed. $3.5\times10^{10}$ J adds the magnitudes of the two potentials, and the negative values reverse the sign of $\Delta V_g$.
+
+@mc
+(HL) The escape speed from the surface of planet P is $v$. Planet Q has twice the mass and twice the radius of P. What is the escape speed from the surface of Q?
+A. $\dfrac{v}{2}$
+B. $\dfrac{v}{\sqrt2}$
+C. $v$
+D. $2v$
+= C | $v_{esc} = \sqrt{\dfrac{2GM}{R}}$ depends only on $\dfrac{M}{R}$, which is the same for both planets. Answers that change by a factor of $\sqrt2$ or 2 treat $v_{esc}$ as depending on $\dfrac{M}{R^2}$ (the surface field strength) or on $M$ alone.
+
+@mc
+(HL) The Moon has a mass of $7.35 \times 10^{22}$ kg and a radius of $1.74 \times 10^{6}$ m. What is the escape speed from its surface?
+A. $1.68 \times 10^{3}$ m s⁻¹
+B. $2.37 \times 10^{3}$ m s⁻¹
+C. $3.36 \times 10^{3}$ m s⁻¹
+D. $5.64 \times 10^{6}$ m s⁻¹
+= B | $v_{esc} = \sqrt{\dfrac{2\times6.67\times10^{-11}\times7.35\times10^{22}}{1.74\times10^{6}}} = 2.37\times10^{3}$ m s⁻¹. $1.68\times10^{3}$ m s⁻¹ is the orbital speed at the surface (factor 2 missing), $3.36\times10^{3}$ m s⁻¹ uses half the radius, and $5.64\times10^{6}$ is $v^2$ (square root not taken).
+
+@mc
+(HL) A satellite in a circular orbit has kinetic energy $E_K$. What is its total energy?
+A. $-2E_K$
+B. $-E_K$
+C. $0$
+D. $+E_K$
+= B | $E_K = \dfrac{GMm}{2r}$ and $E_p = -\dfrac{GMm}{r} = -2E_K$, so $E_T = E_K - 2E_K = -E_K$. $-2E_K$ is the potential energy alone. A total of zero or more would mean the satellite is not bound and could escape.
+
+@mc
+(HL) A satellite in a low circular orbit experiences a small drag force from the thin upper atmosphere. Over many orbits, what happens to the radius of its orbit and to its speed?
+A. The radius decreases and the speed increases.
+B. The radius decreases and the speed decreases.
+C. The radius increases and the speed decreases.
+D. The radius stays constant and the speed decreases.
+= A | Drag removes energy, so the total energy $-\dfrac{GMm}{2r}$ becomes more negative and $r$ decreases. In the smaller orbit $v = \sqrt{\dfrac{GM}{r}}$ is larger: the loss of potential energy is twice the gain in kinetic energy. The intuitive answer that drag slows the satellite down ignores the fact that it falls to a lower orbit.
+
+@mc
+(HL) A satellite of mass $m$ is moved from a circular orbit of radius $r$ to a circular orbit of radius $2r$ around a planet of mass $M$. What is the increase in its total energy?
+A. $\dfrac{GMm}{4r}$
+B. $\dfrac{GMm}{2r}$
+C. $\dfrac{3GMm}{4r}$
+D. $\dfrac{GMm}{r}$
+= A | $\Delta E_T = -\dfrac{GMm}{2(2r)} - \left(-\dfrac{GMm}{2r}\right) = \dfrac{GMm}{4r}$. $\dfrac{GMm}{2r}$ is the change in potential energy alone (it ignores the decrease in kinetic energy), $\dfrac{3GMm}{4r}$ adds the changes in $E_p$ and $E_k$ instead of combining them with their signs, and $\dfrac{GMm}{r}$ is the magnitude of the potential energy in the first orbit, not a change in energy.
+
+@mc
+(HL) The gravitational potential at a distance $r$ from the centre of a planet is $V$. What is the gravitational potential at a distance $2r$ from the centre?
+A. $\dfrac{V}{4}$
+B. $\dfrac{V}{2}$
+C. $2V$
+D. $4V$
+= B | $V_g \propto -\dfrac{1}{r}$, so doubling the distance halves the potential (it becomes less negative). $\dfrac{V}{4}$ applies the inverse-square law, which is for field strength. $2V$ and $4V$ would make the potential more negative further from the planet.
+
+@sa 2
+(HL) Explain why the gravitational potential near a planet is negative.
+= Award [1] for: the potential is defined as zero at infinity. Award [1] for: the force is attractive, so work is done by the field (negative work by an external agent) when a mass is brought from infinity to the point; the potential there is therefore less than zero.
+
+@sa 3
+(HL) A 1200 kg satellite is lifted from the Earth's surface to a height of 600 km. Calculate the increase in its gravitational potential energy and explain why $mg\Delta h$ gives a different value.
+= Award [1] for: $\Delta E_p = GMm\left(\dfrac{1}{R} - \dfrac{1}{R+h}\right)$ with $R + h = 6.97\times10^{6}$ m. Award [1] for: $\Delta E_p = 6.5\times10^{9}$ J. Award [1] for: $mg\Delta h = 7.1\times10^{9}$ J is too large because it assumes $g$ stays at 9.81 N kg⁻¹, whereas $g$ decreases with height.
+
+@sa 3
+(HL) Show that the escape speed from the surface of a planet of mass $M$ and radius $R$ is $\sqrt{\dfrac{2GM}{R}}$. State one assumption.
+= Award [1] for: to just escape, the total energy must be at least zero (the object reaches infinity with zero speed). Award [1] for: $\tfrac12 m v^2 - \dfrac{GMm}{R} = 0$, giving $v = \sqrt{\dfrac{2GM}{R}}$. Award [1] for one assumption: no air resistance (no atmosphere); no other bodies attract the object; the planet's rotation is ignored; the object is not propelled after launch.
+
+@sa 2
+(HL) State the relationship between gravitational equipotential surfaces and field lines, and explain why no work is done moving a mass along an equipotential surface.
+= Award [1] for: field lines are always perpendicular to equipotential surfaces (and point towards lower potential). Award [1] for: $W = m\Delta V_g$ and $\Delta V_g = 0$ along the surface, so $W = 0$ (equivalently, the force has no component along the surface).
+
+@sa 2
+(HL) The gravitational potential is $-5.69 \times 10^{7}$ J kg⁻¹ at $7.0 \times 10^{6}$ m from the centre of the Earth and $-5.53 \times 10^{7}$ J kg⁻¹ at $7.2 \times 10^{6}$ m. Estimate the gravitational field strength at $7.1 \times 10^{6}$ m.
+= Award [1] for: $g = -\dfrac{\Delta V_g}{\Delta r}$, magnitude $= \dfrac{0.16\times10^{7}}{0.2\times10^{6}}$. Award [1] for: $g \approx 8.0$ N kg⁻¹ towards the Earth.
+
+@sa 3
+(HL) Show that the total energy of a satellite of mass $m$ in a circular orbit of radius $r$ around a planet of mass $M$ is $-\dfrac{GMm}{2r}$.
+= Award [1] for: $\dfrac{GMm}{r^2} = \dfrac{mv^2}{r}$ so $E_k = \tfrac12 mv^2 = \dfrac{GMm}{2r}$. Award [1] for: $E_p = -\dfrac{GMm}{r}$. Award [1] for: $E_T = \dfrac{GMm}{2r} - \dfrac{GMm}{r} = -\dfrac{GMm}{2r}$.
+
+@sa 3
+(HL) Describe and explain the effect of a small atmospheric drag force on the orbit of a satellite, referring to its total energy, its height and its kinetic energy.
+= Award [1] for: drag does negative work, so the total energy decreases (becomes more negative). Award [1] for: since $E_T = -\dfrac{GMm}{2r}$, $r$ decreases: the satellite slowly spirals to a lower orbit. Award [1] for: its kinetic energy $\dfrac{GMm}{2r}$ (and speed) increases, because the potential energy falls by twice as much as the kinetic energy rises.
+
+@sa 3
+(HL) A satellite is in a circular orbit of radius $7.0 \times 10^{6}$ m around the Earth. Show that the escape speed at this radius is $\sqrt2$ times the orbital speed, and calculate the minimum increase in speed that would allow the satellite to escape.
+= Award [1] for: $v_{esc} = \sqrt{\dfrac{2GM}{r}} = \sqrt2\sqrt{\dfrac{GM}{r}} = \sqrt2\,v_{orbital}$. Award [1] for: $v_{orbital} = 7.54\times10^{3}$ m s⁻¹ and $v_{esc} = 1.07\times10^{4}$ m s⁻¹. Award [1] for: increase $= 3.1\times10^{3}$ m s⁻¹.
+
+@st 8 The potential around the planet Meridia
+The table gives the gravitational potential $V_g$ at distances $r$ from the centre of the planet Meridia, which has a radius of $4.0 \times 10^{6}$ m.
+| $r$ / $10^{6}$ m | $V_g$ / $10^{6}$ J kg⁻¹ |
+|---|---|
+| 4.0 | $-13.3$ |
+| 6.0 | $-8.89$ |
+| 8.0 | $-6.67$ |
+| 12.0 | $-4.45$ |
+(a) Use one value from the table to determine the mass of Meridia. [2]
+(b) Estimate the gravitational field strength at $r = 7.0 \times 10^{6}$ m using the table. [2]
+(c) Calculate the minimum work needed to move a 200 kg probe from the surface to $r = 1.2 \times 10^{7}$ m. [2]
+(d) Calculate the escape speed from the surface of Meridia. [2]
+= (a) Award [1] for: $M = -\dfrac{V_g r}{G} = \dfrac{1.33\times10^{7}\times4.0\times10^{6}}{6.67\times10^{-11}}$. Award [1] for: $M = 8.0\times10^{23}$ kg. Accept any row.
+(b) Award [1] for: $g \approx \dfrac{\Delta V_g}{\Delta r} = \dfrac{(8.89 - 6.67)\times10^{6}}{2.0\times10^{6}}$. Award [1] for: $g \approx 1.1$ N kg⁻¹. Accept $\dfrac{GM}{r^2} = 1.09$ N kg⁻¹.
+(c) Award [1] for: $W = m\Delta V_g = 200\times(13.3 - 4.45)\times10^{6}$. Award [1] for: $W = 1.8\times10^{9}$ J.
+(d) Award [1] for: $v = \sqrt{-2V_g} = \sqrt{2\times1.33\times10^{7}}$ (or $\sqrt{2GM/R}$). Award [1] for: $v = 5.2\times10^{3}$ m s⁻¹.
+
+@st 9 Raising a satellite to geostationary orbit
+An 850 kg satellite is first placed in a circular parking orbit of radius $7.0 \times 10^{6}$ m. It is later moved to a geostationary orbit of radius $4.22 \times 10^{7}$ m.
+(a) Calculate the total energy of the satellite in each orbit. [3]
+(b) Hence determine the minimum energy that must be supplied to move the satellite between the orbits. [1]
+(c) Calculate the orbital speed in each orbit and explain why the kinetic energy decreases even though energy is supplied. [3]
+(d) Compare your answer to (b) with the increase in gravitational potential energy. [2]
+= (a) Award [1] for: $E_T = -\dfrac{GMm}{2r}$. Award [1] for: parking orbit $E_T = -2.42\times10^{10}$ J. Award [1] for: geostationary $E_T = -4.01\times10^{9}$ J.
+(b) Award [1] for: $\Delta E = 2.02\times10^{10}$ J (accept $2.0\times10^{10}$ J). ECF from (a).
+(c) Award [1] for: $v_1 = 7.54\times10^{3}$ m s⁻¹. Award [1] for: $v_2 = 3.07\times10^{3}$ m s⁻¹. Award [1] for: the energy supplied (and the loss of kinetic energy) goes into gravitational potential energy as $r$ increases; $\Delta E_p = 2\times\Delta E_T$, so $E_p$ rises by more than the energy supplied.
+(d) Award [1] for: $\Delta E_p = GMm\left(\dfrac{1}{r_1} - \dfrac{1}{r_2}\right) = 4.03\times10^{10}$ J. Award [1] for: the energy supplied is half of the increase in potential energy; the other half comes from the decrease in kinetic energy.
+
+@st 8 The potential between the Earth and the Moon
+A spacecraft travels along the line joining the centres of the Earth and the Moon, which are $3.84 \times 10^{8}$ m apart. Mass of the Moon $= 7.35 \times 10^{22}$ kg; radius of the Moon $= 1.74 \times 10^{6}$ m. The resultant gravitational field is zero at $3.46 \times 10^{8}$ m from the centre of the Earth.
+(a) Explain why the combined gravitational potential along the line has its maximum value at the point where the field is zero. [2]
+(b) Calculate the combined gravitational potential at this point. [3]
+(c) The combined potential at the Moon's surface (on this line) is $-3.86 \times 10^{6}$ J kg⁻¹. Determine the minimum launch speed for an object fired from the Moon's surface towards the Earth that will reach the Earth. Ignore the motion of the Moon. [3]
+= (a) Award [1] for: $g = -\dfrac{\Delta V_g}{\Delta r}$, so where $g = 0$ the gradient of the potential is zero (a turning point). Award [1] for: on either side the field points away from this point (towards the Earth or the Moon), so the potential decreases on both sides and the point is a maximum.
+(b) Award [1] for: $V = -\dfrac{GM_E}{3.46\times10^{8}} - \dfrac{GM_M}{0.38\times10^{8}}$. Award [1] for: values $-1.15\times10^{6}$ and $-1.28\times10^{5}$ J kg⁻¹ (potentials add as scalars). Award [1] for: $V = -1.28\times10^{6}$ J kg⁻¹ (accept $-1.3\times10^{6}$).
+(c) Award [1] for: the object must just reach the maximum of potential; beyond it the Earth pulls it in. Award [1] for: $\tfrac12 v^2 = \Delta V = -1.28\times10^{6} - (-3.86\times10^{6}) = 2.58\times10^{6}$ J kg⁻¹. Award [1] for: $v = 2.3\times10^{3}$ m s⁻¹. ECF from (b).
+
+@st 8 Orbital decay of the research station Halcyon
+The research station Halcyon has a mass of $4.2 \times 10^{5}$ kg and orbits the Earth in a near-circular orbit 420 km above the surface. Atmospheric drag lowers the orbit by 2.0 km over one month.
+(a) Calculate the total energy of Halcyon in its original orbit. [2]
+(b) Calculate the change in total energy over the month. [2]
+(c) State the change in the kinetic energy of Halcyon over the month and explain your answer. [2]
+(d) Suggest why the station's engines must be fired from time to time, and in which direction relative to its motion. [2]
+= (a) Award [1] for: $r = 6.79\times10^{6}$ m and $E_T = -\dfrac{GMm}{2r}$. Award [1] for: $E_T = -1.23\times10^{13}$ J.
+(b) Award [1] for: $E_T$ at $r = 6.788\times10^{6}$ m calculated, or $\Delta E_T \approx \dfrac{GMm}{2r^2}\Delta r$. Award [1] for: $\Delta E_T = -3.6\times10^{9}$ J (a decrease).
+(c) Award [1] for: $E_k$ increases by $3.6\times10^{9}$ J. Award [1] for: $E_k = -E_T$ for a circular orbit, so as $E_T$ becomes more negative, $E_k$ becomes larger (the station speeds up in the lower orbit).
+(d) Award [1] for: otherwise the orbit keeps decaying into denser atmosphere, the drag grows and the station would re-enter and burn up. Award [1] for: the engines push forwards (in the direction of motion) to increase the total energy and raise the orbit.
+
+@st 8 Jumping on the asteroid Ilvara
+The asteroid Ilvara is approximately spherical, with a mass of $3.0 \times 10^{17}$ kg and a radius of $4.0 \times 10^{4}$ m. It has no atmosphere; ignore its rotation.
+(a) Calculate the escape speed from the surface of Ilvara. [2]
+(b) An astronaut can jump with a take-off speed of 3.0 m s⁻¹. Determine whether the astronaut can escape from Ilvara by jumping. [1]
+(c) A rock is launched vertically upwards from the surface at 15 m s⁻¹. Determine the maximum height it reaches above the surface. [3]
+(d) Explain why the uniform-field equation $v^2 = 2gh$, with $g$ the surface value, gives a different answer to (c). [2]
+= (a) Award [1] for: $v = \sqrt{\dfrac{2\times6.67\times10^{-11}\times3.0\times10^{17}}{4.0\times10^{4}}}$. Award [1] for: $v = 32$ m s⁻¹.
+(b) Award [1] for: no, 3.0 m s⁻¹ is much less than 32 m s⁻¹ (ECF).
+(c) Award [1] for: energy conservation $\tfrac12 v^2 - \dfrac{GM}{R} = -\dfrac{GM}{r_{max}}$. Award [1] for: $\dfrac{GM}{r_{max}} = 500.3 - 112.5 = 387.8$ J kg⁻¹, so $r_{max} = 5.16\times10^{4}$ m. Award [1] for: height $= 1.2\times10^{4}$ m.
+(d) Award [1] for: $g = \dfrac{GM}{R^2} = 0.0125$ N kg⁻¹ gives $h = \dfrac{v^2}{2g} = 9.0\times10^{3}$ m. Award [1] for: this is too small because $g$ decreases significantly over a height comparable to the radius, so the rock rises further than in a uniform field.

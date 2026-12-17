@@ -1,0 +1,247 @@
+title: First-order differential equations
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: All questions are additional higher level (AHL): setting up first-order differential equations, Euler's method, separation of variables, homogeneous equations using $y=vx$, and the integrating factor method. Give inexact answers to 3 significant figures. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given.
+intro: Separable: $\dfrac{dy}{dx}=f(x)g(y)$ gives $\displaystyle\int\dfrac{1}{g(y)}\,dy=\int f(x)\,dx$. Add the constant once, then use the initial condition.
+intro: Euler's method: $y_{n+1}=y_n+h\,f\left(x_n,y_n\right)$ and $x_{n+1}=x_n+h$. Smaller steps usually give better estimates.
+intro: Homogeneous: if $\dfrac{dy}{dx}=f\left(\dfrac{y}{x}\right)$, substitute $y=vx$, so $\dfrac{dy}{dx}=v+x\dfrac{dv}{dx}$, and the equation becomes separable in $v$ and $x$.
+intro: Integrating factor: for $\dfrac{dy}{dx}+P(x)y=Q(x)$, multiply by $I(x)=e^{\int P(x)\,dx}$ to get $\dfrac{d}{dx}\left(I(x)\,y\right)=I(x)Q(x)$.
+
+@mc
+(AHL) [No calculator] Solve the differential equation $\dfrac{dy}{dx}=xy$, given that $y=2$ when $x=0$.
+A. $y=2e^{x^{2}/2}$
+B. $y=e^{x^{2}/2}+1$
+C. $y=2e^{x^{2}}$
+D. $y=2e^{x}$
+= A | Separating, $\displaystyle\int\dfrac{dy}{y}=\int x\,dx$, so $\ln\lvert y\rvert=\dfrac{x^{2}}{2}+c$ and $y=Ae^{x^{2}/2}$ with $A=2$. $e^{x^{2}/2}+1$ treats the constant as added after exponentiating, $2e^{x^{2}}$ integrates $x$ as $x^{2}$, and $2e^{x}$ solves $\dfrac{dy}{dx}=y$ instead.
+
+@mc
+(AHL) [No calculator] Find an integrating factor for the differential equation $\dfrac{dy}{dx}+\dfrac{2}{x}y=x$, where $x>0$.
+A. $e^{2/x}$
+B. $2\ln x$
+C. $\dfrac{1}{x^{2}}$
+D. $x^{2}$
+= D | $I(x)=e^{\int\frac2x\,dx}=e^{2\ln x}=x^{2}$. $2\ln x$ is only the exponent, $\dfrac{1}{x^{2}}$ uses $-\displaystyle\int P\,dx$, and $e^{2/x}$ puts $P(x)$ in the exponent without integrating it.
+
+@mc
+(AHL) The differential equation $\dfrac{dy}{dx}=x+y$ with $y=1$ when $x=0$ is solved using Euler's method with step length $0.1$. Find the resulting estimate of $y$ when $x=0.2$.
+A. $1.2$
+B. $1.21$
+C. $1.22$
+D. $1.24$
+= C | $y_1=1+0.1(0+1)=1.1$, then $y_2=1.1+0.1(0.1+1.1)=1.22$. $1.2$ uses the starting gradient $1$ for both steps, $1.21$ updates $x$ but keeps the old $y=1$ in the second gradient, and $1.24$ is close to the exact value $2e^{0.2}-1.2\approx1.243$, not the Euler estimate.
+
+@mc
+(AHL) The substitution $y=vx$ is used to solve the homogeneous equation $\dfrac{dy}{dx}=\dfrac{y^{2}-x^{2}}{2xy}$. Which equation is obtained?
+A. $x\dfrac{dv}{dx}=\dfrac{v^{2}-1}{2v}$
+B. $x\dfrac{dv}{dx}=-\dfrac{1+v^{2}}{2v}$
+C. $\dfrac{dv}{dx}=\dfrac{v^{2}-1}{2v}$
+D. $x\dfrac{dv}{dx}=\dfrac{3v^{2}-1}{2v}$
+= B | The right-hand side is $\dfrac{v^{2}-1}{2v}$ and $\dfrac{dy}{dx}=v+x\dfrac{dv}{dx}$, so $x\dfrac{dv}{dx}=\dfrac{v^{2}-1}{2v}-v=\dfrac{-1-v^{2}}{2v}$. Leaving out the $v$ term gives $\dfrac{v^{2}-1}{2v}$ with or without the factor $x$ (the version without it also uses $\dfrac{dy}{dx}=\dfrac{dv}{dx}$), and $\dfrac{3v^{2}-1}{2v}$ adds $v$ instead of subtracting it.
+
+@mc
+(AHL) A population is modelled by $\dfrac{dP}{dt}=0.2P\left(1-\dfrac{P}{500}\right)$. For which population size is the rate of growth greatest?
+A. $100$
+B. $250$
+C. $400$
+D. $500$
+= B | $\dfrac{dP}{dt}=0.2P-0.0004P^{2}$ is a quadratic in $P$ with its maximum at $P=\dfrac{0.2}{0.0008}=250$, half the carrying capacity. At $P=500$ the growth rate is zero (the carrying capacity), and $100$ and $400$ both give the smaller rate $16$, compared with $25$ at $P=250$.
+
+@mc
+(AHL) The temperature $T$ °C of a liquid satisfies $\dfrac{dT}{dt}=-k(T-20)$, where $k>0$, and $T=90$ when $t=0$. Which is the solution?
+A. $T=90e^{-kt}$
+B. $T=20+90e^{-kt}$
+C. $T=90-70e^{-kt}$
+D. $T=20+70e^{-kt}$
+= D | Separating, $\ln\lvert T-20\rvert=-kt+c$, so $T-20=Ae^{-kt}$, and $T(0)=90$ gives $A=70$. $90e^{-kt}$ solves $\dfrac{dT}{dt}=-kT$ (cooling towards $0$ °C), $20+90e^{-kt}$ gives $T(0)=110$, and $90-70e^{-kt}$ gives $T(0)=20$ and rises towards $90$.
+
+@mc
+(AHL) Which differential equation can be solved directly by separating the variables?
+A. $\dfrac{dy}{dx}=e^{x+y}$
+B. $\dfrac{dy}{dx}=x+y$
+C. $\dfrac{dy}{dx}=\sin(xy)$
+D. $\dfrac{dy}{dx}=x^{2}+y^{2}$
+= A | $e^{x+y}=e^{x}e^{y}$ is a product of a function of $x$ and a function of $y$, so $\displaystyle\int e^{-y}dy=\int e^{x}dx$. A sum such as $x+y$ or $x^{2}+y^{2}$ cannot be written as such a product (the first is linear and needs an integrating factor), and $\sin(xy)$ does not factorise into separate functions of $x$ and $y$.
+
+@sa 5
+(AHL) [No calculator] Solve the differential equation $\dfrac{dy}{dx}=y^{2}\cos x$, given that $y=1$ when $x=0$. Give your answer in the form $y=f(x)$.
+= $\displaystyle\int y^{-2}dy=\int\cos x\,dx$ M1
+$-\dfrac1y=\sin x+c$ A1A1
+$x=0$, $y=1$: $c=-1$ A1
+$y=\dfrac{1}{1-\sin x}$ A1
+
+@sa 7
+(AHL) [No calculator] A curve passes through the origin, and its gradient at every point $(x,\,y)$ on it is $\left(1+y^{2}\right)e^{x}$.
+(a) Find the equation of the curve. [5]
+(b) For $x>0$, the curve has a vertical asymptote. Find its exact equation. [2]
+= (a) $\displaystyle\int\dfrac{dy}{1+y^{2}}=\int e^{x}dx$ M1
+$\arctan y=e^{x}+c$ A1A1
+$c=-1$ A1; $y=\tan\left(e^{x}-1\right)$ A1
+(b) $\tan$ is unbounded when its argument reaches $\dfrac{\pi}{2}$: $e^{x}-1=\dfrac{\pi}{2}$ M1
+$x=\ln\left(1+\dfrac{\pi}{2}\right)$ A1
+
+@sa 6
+(AHL) [No calculator] Solve the differential equation $\dfrac{dy}{dx}+y\tan x=\cos^{2}x$, for $-\dfrac{\pi}{2}<x<\dfrac{\pi}{2}$, given that $y=2$ when $x=0$.
+= $I=e^{\int\tan x\,dx}=e^{-\ln\cos x}=\sec x$ M1A1
+$\dfrac{d}{dx}\left(y\sec x\right)=\cos^{2}x\sec x=\cos x$ M1
+$y\sec x=\sin x+c$ A1
+$x=0$: $2=0+c$, $c=2$ A1
+$y=\cos x\left(\sin x+2\right)$ A1
+
+@sa 5
+(AHL) [No calculator] Solve the differential equation $x\dfrac{dy}{dx}-2y=x^{3}e^{x}$, for $x>0$, given that $y=0$ when $x=1$.
+= $\dfrac{dy}{dx}-\dfrac2xy=x^{2}e^{x}$ M1
+$I=e^{-2\ln x}=x^{-2}$ A1
+$\dfrac{d}{dx}\left(\dfrac{y}{x^{2}}\right)=e^{x}$, so $\dfrac{y}{x^{2}}=e^{x}+c$ A1
+$c=-e$ A1; $y=x^{2}\left(e^{x}-e\right)$ A1
+
+@sa 7
+(AHL) [No calculator] Use the substitution $y=vx$ to solve $\dfrac{dy}{dx}=\dfrac{y^{2}+2xy}{x^{2}}$, for $0<x<2$, given that $y=1$ when $x=1$. Give your answer in the form $y=f(x)$.
+= $v+x\dfrac{dv}{dx}=v^{2}+2v$ M1, so $x\dfrac{dv}{dx}=v^{2}+v$ A1
+$\displaystyle\int\dfrac{dv}{v(v+1)}=\int\dfrac{dx}{x}$, with $\dfrac{1}{v(v+1)}=\dfrac1v-\dfrac{1}{v+1}$ M1
+$\ln\left\lvert\dfrac{v}{v+1}\right\rvert=\ln x+c$ A1
+$x=1$, $v=1$: $c=\ln\dfrac12$, so $\dfrac{v}{v+1}=\dfrac{x}{2}$ A1
+$v=\dfrac{x}{2-x}$ A1, so $y=\dfrac{x^{2}}{2-x}$ A1
+
+@sa 4
+(AHL) [Calculator] The function $y$ satisfies $\dfrac{dy}{dx}=x-y^{2}$, with $y=1$ when $x=0$. Use Euler's method with step length $0.25$ to estimate the value of $y$ when $x=1$.
+= $y_{n+1}=y_n+0.25\left(x_n-y_n^{2}\right)$ M1
+$y(0.25)\approx0.75$ A1, $y(0.5)\approx0.671875$, $y(0.75)\approx0.68402$ A1
+$y(1)\approx0.755$ A1
+
+@sa 3
+(AHL) [No calculator] Show that $y=x\ln x-x$ satisfies the differential equation $x\dfrac{dy}{dx}-y=x$, for $x>0$.
+= $\dfrac{dy}{dx}=\ln x+1-1=\ln x$ M1A1
+$x\ln x-\left(x\ln x-x\right)=x$ A1 AG
+
+@sa 4
+(AHL) A spherical raindrop evaporates so that its volume decreases at a rate proportional to its surface area. Show that its radius decreases at a constant rate.
+= $\dfrac{dV}{dt}=-kA=-4k\pi r^{2}$, with $k>0$ M1A1
+$V=\dfrac43\pi r^{3}$, so $\dfrac{dV}{dt}=4\pi r^{2}\dfrac{dr}{dt}$ M1
+$4\pi r^{2}\dfrac{dr}{dt}=-4k\pi r^{2}$ gives $\dfrac{dr}{dt}=-k$, a constant R1
+
+@sa 4
+(AHL) [Calculator] A colony of cells grows at a rate proportional to its size, so that $\dfrac{dN}{dt}=kN$. The colony doubles in size every $5$ hours. Find the time it takes for the colony to triple in size.
+= $N=N_0e^{kt}$ A1
+$2=e^{5k}$, $k=\dfrac{\ln2}{5}$ M1
+$3=e^{kt}$, $t=\dfrac{5\ln3}{\ln2}$ M1 $=7.92$ hours A1
+
+@sa 5
+(AHL) [No calculator] The charge $y$ in a circuit satisfies $\dfrac{dy}{dt}+2y=6$, with $y=0$ when $t=0$.
+(a) Solve the differential equation. [4]
+(b) State the long-term value of $y$. [1]
+= (a) $I=e^{2t}$ M1; $\dfrac{d}{dt}\left(ye^{2t}\right)=6e^{2t}$ A1
+$ye^{2t}=3e^{2t}+c$, $c=-3$ A1; $y=3\left(1-e^{-2t}\right)$ A1
+Accept separation of variables.
+(b) $y\to3$ A1
+
+@sa 6
+(AHL) [No calculator] The curve $y=f(x)$ satisfies $\dfrac{dy}{dx}=\dfrac{x}{ye^{y}}$ and passes through $(0,\,1)$.
+(a) Show that $(y-1)e^{y}=\dfrac{x^{2}}{2}$. [4]
+(b) Find the exact positive value of $x$ for which $y=2$. [2]
+= (a) $\displaystyle\int ye^{y}dy=\int x\,dx$ M1
+By parts: $\displaystyle\int ye^{y}dy=ye^{y}-e^{y}$ A1, so $(y-1)e^{y}=\dfrac{x^{2}}{2}+c$ A1
+$(0,1)$: $0=0+c$, $c=0$ A1 AG
+(b) $e^{2}=\dfrac{x^{2}}{2}$ M1; $x=\sqrt2e$ A1
+
+@st 10 Newton's law of cooling
+(AHL) [Calculator] A cup of tea at $90$ °C is placed in a room kept at $20$ °C. Its temperature $T$ °C after $t$ minutes satisfies $\dfrac{dT}{dt}=-k(T-20)$, where $k$ is a positive constant. After $10$ minutes its temperature is $60$ °C.
+(a) Solve the differential equation to show that $T=20+70e^{-kt}$. [4]
+(b) Find the exact value of $k$. [2]
+(c) Find the time at which the temperature of the tea is $30$ °C. [2]
+(d) Find the rate at which the tea is cooling when it is first placed in the room. [2]
+= (a) $\displaystyle\int\dfrac{dT}{T-20}=\int-k\,dt$ M1; $\ln(T-20)=-kt+c$ A1
+$T-20=Ae^{-kt}$ A1; $T(0)=90$ gives $A=70$ A1 AG
+(b) $60=20+70e^{-10k}$, $e^{-10k}=\dfrac47$ M1; $k=\dfrac{1}{10}\ln\dfrac74$ A1 ($=0.0560$)
+(c) $70e^{-kt}=10$ M1; $t=\dfrac{\ln7}{k}=34.8$ minutes A1
+(d) $\dfrac{dT}{dt}=-k\times70$ M1 $=-3.92$, so it is cooling at $3.92$ °C per minute A1
+
+@st 13 A logistic population
+(AHL) [Calculator] The number of fish in a lake is modelled by $\dfrac{dP}{dt}=0.4P\left(1-\dfrac{P}{1000}\right)$, where $t$ is the time in years. Initially there are $100$ fish.
+(a) Show that $\dfrac{1000}{P(1000-P)}=\dfrac1P+\dfrac{1}{1000-P}$. [2]
+(b) Hence solve the differential equation to show that $P=\dfrac{1000}{1+9e^{-0.4t}}$. [6]
+(c) Find the time taken for the population to reach $500$. [2]
+(d) State what happens to the population in the long term. [1]
+(e) Show that the population grows fastest when $P=500$, and find this greatest rate of growth. [2]
+= (a) $\dfrac1P+\dfrac{1}{1000-P}=\dfrac{1000-P+P}{P(1000-P)}=\dfrac{1000}{P(1000-P)}$ M1A1 AG
+(b) $\dfrac{dP}{dt}=\dfrac{0.4P(1000-P)}{1000}$, so $\displaystyle\int\dfrac{1000}{P(1000-P)}dP=\int0.4\,dt$ M1A1
+$\ln P-\ln(1000-P)=0.4t+c$ A1
+$t=0$, $P=100$: $c=\ln\dfrac{100}{900}=-\ln9$ A1
+$\dfrac{P}{1000-P}=\dfrac{e^{0.4t}}{9}$ M1, so $9P=1000e^{0.4t}-Pe^{0.4t}$ and $P=\dfrac{1000e^{0.4t}}{9+e^{0.4t}}=\dfrac{1000}{1+9e^{-0.4t}}$ A1 AG
+(c) $9e^{-0.4t}=1$ M1; $t=\dfrac{\ln9}{0.4}=5.49$ years A1
+(d) $e^{-0.4t}\to0$, so $P\to1000$ (the carrying capacity) A1
+(e) $\dfrac{dP}{dt}=0.4P-0.0004P^{2}$, whose derivative with respect to $P$ is $0.4-0.0008P=0$ at $P=500$ M1; rate $=0.4\times500\times0.5=100$ fish per year A1
+
+@st 12 Euler's method compared with the exact solution
+(AHL) The function $y$ satisfies $\dfrac{dy}{dx}=2x-y$, with $y=1$ when $x=0$.
+(a) Use Euler's method with step length $0.1$ to estimate $y$ when $x=0.3$. [4]
+(b) Use an integrating factor to solve the differential equation exactly. [5]
+(c) [Calculator] Find the percentage error in your estimate from (a). [2]
+(d) Suggest how the estimate in (a) could be improved. [1]
+= (a) $y_{n+1}=y_n+0.1\left(2x_n-y_n\right)$ M1
+$y(0.1)\approx0.9$ A1, $y(0.2)\approx0.83$ A1, $y(0.3)\approx0.787$ A1
+(b) $\dfrac{dy}{dx}+y=2x$, $I=e^{x}$ M1
+$\dfrac{d}{dx}\left(ye^{x}\right)=2xe^{x}$ A1; by parts, $ye^{x}=2xe^{x}-2e^{x}+c$ A1
+$x=0$, $y=1$: $c=3$ A1; $y=2x-2+3e^{-x}$ A1
+(c) $y(0.3)=0.8225$ A1; percentage error $=\dfrac{\lvert0.787-0.8225\rvert}{0.8225}\times100=4.31\%$ A1
+(d) Use a smaller step length (more steps) R1
+
+@st 10 A homogeneous equation
+(AHL) [No calculator] The curve $C$ passes through the point $(1,\,2)$ and satisfies $xy\dfrac{dy}{dx}=x^{2}+y^{2}$, for $x>0$, $y>0$.
+(a) Use the substitution $y=vx$ to show that $x\dfrac{dv}{dx}=\dfrac1v$. [3]
+(b) Hence show that $y^{2}=x^{2}\left(2\ln x+4\right)$. [4]
+(c) Find the exact value of $y$ when $x=e$. [1]
+(d) Find the set of values of $x$ for which this solution is defined. [2]
+= (a) $\dfrac{dy}{dx}=\dfrac{x^{2}+y^{2}}{xy}=\dfrac{1+v^{2}}{v}$ M1
+$v+x\dfrac{dv}{dx}=\dfrac{1+v^{2}}{v}$ A1, so $x\dfrac{dv}{dx}=\dfrac{1+v^{2}-v^{2}}{v}=\dfrac1v$ A1 AG
+(b) $\displaystyle\int v\,dv=\int\dfrac{dx}{x}$ M1; $\dfrac{v^{2}}{2}=\ln x+c$ A1
+$x=1$, $v=2$: $c=2$ A1
+$\dfrac{y^{2}}{x^{2}}=2\ln x+4$, so $y^{2}=x^{2}(2\ln x+4)$ A1 AG
+(c) $y^{2}=6e^{2}$, $y=\sqrt6\,e$ A1
+(d) Need $2\ln x+4>0$ M1, so $x>e^{-2}$ A1
+
+@st 11 Salt in a filling tank
+(AHL) [Calculator] A tank initially contains $100$ litres of water in which $5$ kg of salt is dissolved. Brine containing $0.2$ kg of salt per litre flows in at $3$ litres per minute, and the well-mixed solution flows out at $2$ litres per minute. Let $S$ kg be the mass of salt in the tank after $t$ minutes.
+(a) Show that $\dfrac{dS}{dt}=0.6-\dfrac{2S}{100+t}$. [2]
+(b) Show that an integrating factor for this equation is $(100+t)^{2}$. [2]
+(c) Hence show that $S=0.2(100+t)-\dfrac{150\,000}{(100+t)^{2}}$. [4]
+(d) Find the mass of salt and its concentration after $50$ minutes. [2]
+(e) Find the limiting value of the concentration as $t\to\infty$, and explain why this is to be expected. [1]
+= (a) Salt flows in at $3\times0.2=0.6$ kg per minute A1; the volume is $100+t$ litres, so salt flows out at $2\times\dfrac{S}{100+t}$ kg per minute A1, giving the result AG
+(b) $e^{\int\frac{2}{100+t}dt}=e^{2\ln(100+t)}$ M1 $=(100+t)^{2}$ A1 AG
+(c) $\dfrac{d}{dt}\left(S(100+t)^{2}\right)=0.6(100+t)^{2}$ M1
+$S(100+t)^{2}=0.2(100+t)^{3}+c$ A1
+$t=0$: $5\times10^{4}=0.2\times10^{6}+c$, $c=-150\,000$ M1A1, giving the result AG
+(d) $S(50)=30-\dfrac{150\,000}{22\,500}=23.3$ kg A1; concentration $\dfrac{23.33}{150}=0.156$ kg per litre A1
+(e) $\dfrac{S}{100+t}=0.2-\dfrac{150\,000}{(100+t)^{3}}\to0.2$ kg per litre, the concentration of the incoming brine R1
+
+@st 7 Draining a tank
+(AHL) [No calculator] Water drains from a tank through a hole in its base. The depth of water $h$ m after $t$ minutes satisfies $\dfrac{dh}{dt}=-0.2\sqrt{h}$, and initially the depth is $9$ m.
+(a) Solve the differential equation to find $h$ in terms of $t$. [4]
+(b) Find the time taken for the tank to empty. [2]
+(c) Explain why the solution in (a) is only valid for a limited range of values of $t$. [1]
+= (a) $\displaystyle\int h^{-1/2}dh=\int-0.2\,dt$ M1; $2\sqrt h=-0.2t+c$ A1
+$t=0$, $h=9$: $c=6$ A1; $h=(3-0.1t)^{2}$ A1
+(b) $3-0.1t=0$ M1; $t=30$ minutes A1
+(c) For $t>30$ the formula gives a positive depth that increases again, but the tank is empty; the model only holds for $0\leq t\leq30$ R1
+
+@st 18 Investigation: orthogonal trajectories
+(AHL) [No calculator] Two families of curves are orthogonal trajectories of each other if every curve of one family meets every curve of the other at right angles. If one family satisfies $\dfrac{dy}{dx}=F(x,y)$, its orthogonal trajectories satisfy $\dfrac{dy}{dx}=-\dfrac{1}{F(x,y)}$.
+(a) Show that every curve of the family $y=cx^{2}$ satisfies $\dfrac{dy}{dx}=\dfrac{2y}{x}$, for $x\neq0$. [2]
+(b) Hence find the orthogonal trajectories of this family, giving your answer in the form $x^{2}+2y^{2}=k$. [4]
+(c) Identify the type of curve found in (b), and find the equation of the one that passes through $(2,\,1)$. [1]
+(d) Show that every curve of the family of circles $x^{2}+y^{2}=2cx$ satisfies $\dfrac{dy}{dx}=\dfrac{y^{2}-x^{2}}{2xy}$. [3]
+(e) The orthogonal trajectories of the circles in (d) satisfy $\dfrac{dy}{dx}=\dfrac{2xy}{x^{2}-y^{2}}$. Use the substitution $y=vx$ to show that $x\dfrac{dv}{dx}=\dfrac{v\left(1+v^{2}\right)}{1-v^{2}}$. [3]
+(f) Given that $\dfrac{1-v^{2}}{v\left(1+v^{2}\right)}=\dfrac1v-\dfrac{2v}{1+v^{2}}$, solve the equation in (e) to show that the orthogonal trajectories are $x^{2}+y^{2}=Ky$, where $K$ is a constant. [4]
+(g) Describe the orthogonal trajectories in (f) geometrically. [1]
+= (a) $\dfrac{dy}{dx}=2cx$ A1; $c=\dfrac{y}{x^{2}}$, so $\dfrac{dy}{dx}=\dfrac{2y}{x}$ A1 AG
+(b) Orthogonal trajectories: $\dfrac{dy}{dx}=-\dfrac{x}{2y}$ A1
+$\displaystyle\int2y\,dy=\int-x\,dx$ M1; $y^{2}=-\dfrac{x^{2}}{2}+c$ A1; $x^{2}+2y^{2}=k$ A1
+(c) Ellipses centred at the origin; through $(2,1)$: $x^{2}+2y^{2}=6$ A1
+(d) $2x+2y\dfrac{dy}{dx}=2c$ M1, and $2c=\dfrac{x^{2}+y^{2}}{x}$ A1
+$2y\dfrac{dy}{dx}=\dfrac{x^{2}+y^{2}}{x}-2x=\dfrac{y^{2}-x^{2}}{x}$, so $\dfrac{dy}{dx}=\dfrac{y^{2}-x^{2}}{2xy}$ A1 AG
+(e) $v+x\dfrac{dv}{dx}=\dfrac{2v}{1-v^{2}}$ M1A1
+$x\dfrac{dv}{dx}=\dfrac{2v-v+v^{3}}{1-v^{2}}=\dfrac{v\left(1+v^{2}\right)}{1-v^{2}}$ A1 AG
+(f) $\displaystyle\int\left(\dfrac1v-\dfrac{2v}{1+v^{2}}\right)dv=\int\dfrac{dx}{x}$ M1
+$\ln\lvert v\rvert-\ln\left(1+v^{2}\right)=\ln\lvert x\rvert+c$ A1, so $\dfrac{v}{1+v^{2}}=Ax$ A1
+$\dfrac{y/x}{1+y^{2}/x^{2}}=\dfrac{xy}{x^{2}+y^{2}}=Ax$, so $x^{2}+y^{2}=\dfrac{1}{A}y=Ky$ A1 AG
+(g) Circles passing through the origin with their centres on the $y$-axis (centre $\left(0,\dfrac{K}{2}\right)$) R1

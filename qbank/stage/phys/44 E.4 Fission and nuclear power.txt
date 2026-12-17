@@ -1,0 +1,237 @@
+title: E.4 Fission and nuclear power
+subject: IB Physics HL · Original question bank
+note: Original practice questions on spontaneous and induced fission, chain reactions and critical mass, the energy released in fission, and the components and waste of a nuclear power station. Data booklet values: 1 u = 931.5 MeV c⁻² = 1.661 × 10⁻²⁷ kg, mₙ = 1.008665 u, e = 1.60 × 10⁻¹⁹ C, c = 3.00 × 10⁸ m s⁻¹. Take 1 MeV = 1.60 × 10⁻¹³ J and 1 year = 3.16 × 10⁷ s.
+intro: Spontaneous fission happens without any outside cause; induced fission happens when a heavy nucleus such as uranium-235 absorbs a neutron, usually a slow (thermal) neutron.
+intro: Each fission releases about 200 MeV, mostly as kinetic energy of the two fission fragments, together with 2–3 fast neutrons that can cause further fissions: a chain reaction.
+intro: Critical mass: the minimum mass of fissile material in which, on average, at least one neutron from each fission causes another fission, so that the chain reaction is self-sustaining.
+intro: Moderator (e.g. water or graphite): slows fast neutrons by collisions so that they can induce fission. Control rods (e.g. boron or cadmium): absorb neutrons to control the rate of fission.
+intro: Coolant carries thermal energy from the core to a heat exchanger, where steam is produced in a separate circuit to drive turbines; shielding of steel and concrete absorbs neutrons and gamma rays.
+
+@mc
+Which process is an example of induced fission?
+A. A uranium-235 nucleus absorbs a slow neutron and splits into two medium-mass nuclei.
+B. A uranium-238 nucleus emits an alpha particle.
+C. A californium-252 nucleus splits into two fragments without any outside influence.
+D. Two deuterium nuclei join to form a helium-3 nucleus and a neutron.
+= A | Induced fission is caused by an outside particle, normally an absorbed neutron, which makes a heavy nucleus split into two medium-mass nuclei. Splitting with no outside cause is spontaneous fission; alpha emission is radioactive decay, not fission; and joining light nuclei is fusion.
+
+@mc
+What is the main difference between spontaneous fission and induced fission?
+A. Spontaneous fission produces no neutrons, while induced fission produces two or three.
+B. Spontaneous fission occurs only in light nuclei, while induced fission occurs in heavy nuclei.
+C. Spontaneous fission releases no energy, while induced fission releases about 200 MeV.
+D. Spontaneous fission needs no incoming particle, while induced fission is triggered by an absorbed particle.
+= D | Spontaneous fission is a random decay process of an unstable heavy nucleus, while induced fission is triggered by absorbing a particle, usually a neutron. Both occur only in heavy nuclei, both release energy and both emit neutrons.
+
+@mc
+In the induced fission reaction {{^{235}_{92}U + ^{1}_{0}n -> ^{141}_{56}Ba + ^{92}_{36}Kr + $x$ ^{1}_{0}n}}, what is the value of $x$?
+A. 1
+B. 2
+C. 3
+D. 4
+= C | Nucleon number is conserved: $235 + 1 = 141 + 92 + x$, so $x = 3$. Proton number also balances ($92 = 56 + 36$). Two neutrons results from forgetting the incoming neutron on the left-hand side.
+
+@mc
+A uranium-235 nucleus absorbs a neutron and splits into a xenon nucleus ({{^{140}_{54}Xe}}), a strontium nucleus and two neutrons. What are the proton number and nucleon number of the strontium nucleus?
+A. proton number 38, nucleon number 96
+B. proton number 38, nucleon number 94
+C. proton number 40, nucleon number 94
+D. proton number 38, nucleon number 95
+= B | Proton number: $92 = 54 + Z$, so $Z = 38$. Nucleon number: $235 + 1 = 140 + A + 2$, so $A = 94$. 96 ignores the two emitted neutrons, and 95 includes only one of them.
+
+@mc
+What is the function of the moderator in a thermal fission reactor?
+A. To absorb neutrons so that the rate of fission can be controlled
+B. To slow neutrons down so that fission is more likely
+C. To carry thermal energy from the reactor core to the steam generator outside it
+D. To absorb gamma rays and protect workers from radiation
+= B | Fission neutrons are fast, but uranium-235 is much more likely to absorb slow (thermal) neutrons; the moderator slows them by elastic collisions with its light nuclei. Absorbing neutrons is the job of the control rods, carrying energy away is the job of the coolant, and absorbing gamma rays is the job of the shielding.
+
+@mc
+The control rods of a reactor are pushed further into the core. What is the effect?
+A. More neutrons are absorbed, so the rate of fission decreases.
+B. Neutrons are slowed down more, so the rate of fission increases.
+C. More thermal energy is removed, so the core temperature falls at constant fission rate.
+D. The critical mass of the fuel increases, so the fuel stops reacting completely.
+= A | Control rods contain materials such as boron or cadmium that absorb neutrons without fissioning. Inserting them further removes more neutrons, so fewer fissions occur per second. Slowing neutrons is the moderator's job, and removing heat is the coolant's.
+
+@mc
+What is meant by the critical mass of a fissile material?
+A. The mass of fuel that releases 200 MeV per fission
+B. The mass of fuel that is converted to energy in each fission
+C. The minimum mass in which a chain reaction can be self-sustaining
+D. The maximum mass of fuel that can safely be stored in one place
+= C | In a small mass, too many neutrons escape through the surface before causing fission. The critical mass is the minimum mass for which, on average, at least one neutron from each fission causes another, so the chain reaction sustains itself. The energy per fission and the tiny mass converted in each fission are different quantities.
+
+@mc
+Each fission of a uranium-235 nucleus releases about 200 MeV. What is the approximate energy released by the complete fission of 1.0 kg of uranium-235?
+A. $8.2 \times 10^{10}$ J
+B. $8.2 \times 10^{13}$ J
+C. $9.0 \times 10^{16}$ J
+D. $5.1 \times 10^{26}$ J
+= B | Number of nuclei $= \dfrac{1.0}{235 \times 1.661 \times 10^{-27}} = 2.56 \times 10^{24}$; energy $= 2.56 \times 10^{24} \times 200 \times 1.60 \times 10^{-13} = 8.2 \times 10^{13}$ J. $5.1 \times 10^{26}$ is the energy in MeV labelled as joules, $8.2 \times 10^{10}$ J is the energy from 1 g, and $9.0 \times 10^{16}$ J is $mc^2$ for the whole kilogram, which is far more than fission releases.
+
+@mc
+In the fission reaction {{^{235}_{92}U + ^{1}_{0}n -> ^{141}_{56}Ba + ^{92}_{36}Kr + 3^{1}_{0}n}}, the total mass of the products is 0.186 u less than the total mass of the reactants. What energy is released in one fission?
+A. 0.186 MeV
+B. 173 MeV
+C. 932 MeV
+D. 2050 MeV
+= B | $E = 0.186 \times 931.5 = 173$ MeV. 0.186 MeV forgets to convert u to MeV, 932 MeV is the energy equivalent of a whole unified mass unit, and 2050 MeV results from counting only one neutron among the products when finding the mass difference.
+
+@mc
+A nuclear power station has an electrical output of 1000 MW and an overall efficiency of 33%. Each kilogram of uranium-235 that undergoes fission releases $8.2 \times 10^{13}$ J. What mass of uranium-235 undergoes fission each day?
+A. 0.133 kg
+B. 0.348 kg
+C. 1.05 kg
+D. 3.19 kg
+= D | The thermal power is $\dfrac{1000}{0.33} = 3030$ MW, so the energy per day is $3.03 \times 10^{9} \times 86\,400 = 2.62 \times 10^{14}$ J and the mass is $\dfrac{2.62 \times 10^{14}}{8.2 \times 10^{13}} = 3.19$ kg. 1.05 kg uses the electrical output alone, 0.348 kg multiplies by the efficiency instead of dividing, and 0.133 kg is the mass used in one hour.
+
+@mc
+What is the function of the heat exchanger in a pressurised water reactor?
+A. To transfer thermal energy from the coolant to water in a separate circuit, producing steam for the turbines
+B. To slow the fast neutrons released in fission by repeated elastic collisions with light nuclei
+C. To cool the steam leaving the turbines so that it condenses back into liquid water for reuse
+D. To absorb neutrons that leave the reactor core
+= A | The hot, slightly radioactive coolant flows through the heat exchanger and boils water in a separate, sealed circuit; the steam drives the turbines, so radioactive material never reaches the turbines. Condensing steam is the job of the condenser, slowing neutrons is the moderator's job, and absorbing neutrons is the job of shielding and control rods.
+
+@mc
+Why are most fission fragments radioactive, decaying by beta-minus emission?
+A. They have too many protons for their nucleon number and convert protons into neutrons.
+B. They are formed in excited states and lose energy only by gamma emission.
+C. They are too heavy to be stable and decay by emitting alpha particles.
+D. They have too many neutrons for their proton number and convert neutrons into protons.
+= D | Heavy nuclei such as uranium have a high $\dfrac{N}{Z}$ ratio; the medium-mass fragments inherit this ratio but stable nuclei of their size need fewer neutrons, so they are neutron-rich and decay by beta-minus, turning neutrons into protons. Proton-rich nuclei would decay by beta-plus, and medium-mass fragments are not heavy enough for alpha decay to be typical.
+
+@mc
+Why is the reactor core of a nuclear power station surrounded by thick steel and concrete?
+A. To absorb neutrons and gamma rays that escape from the core
+B. To slow the neutrons so that they cause more fissions in the fuel
+C. To keep the fuel above its critical mass
+D. To convert the kinetic energy of the fission fragments into thermal energy
+= A | The shielding protects workers and the environment by absorbing the neutrons and gamma radiation that leave the core. Slowing neutrons inside the core is the moderator's job, the fuel's criticality is controlled by its arrangement and the control rods, and the fragments' kinetic energy becomes thermal energy inside the fuel itself.
+
+@mc
+A reactor is operating at a constant power. Which statement about the neutrons in the core is correct?
+A. Each fission releases exactly one neutron.
+B. All the neutrons released in fission are absorbed by the control rods.
+C. On average, exactly one neutron from each fission goes on to cause another fission.
+D. On average, every neutron released in fission causes another fission.
+= C | For a steady rate of fission, each fission must lead on average to exactly one further fission; the remaining neutrons (each fission releases 2–3) escape or are absorbed by the control rods, moderator or uranium-238. If every neutron caused fission the rate would grow rapidly, and if all were absorbed the reaction would stop.
+
+@sa 2
+Distinguish between spontaneous fission and induced fission.
+= Markscheme: spontaneous fission: a heavy nucleus splits into two smaller nuclei without any outside cause / as a random decay [1]; induced fission: a heavy nucleus splits after absorbing a particle, usually a slow neutron [1].
+
+@sa 3
+Explain how a chain reaction can occur in a lump of uranium-235, and why it can grow out of control.
+= Markscheme: each fission releases two or three neutrons [1]; these can be absorbed by other uranium-235 nuclei, causing further fissions that release more neutrons [1]; if on average more than one neutron per fission causes another fission, the number of fissions per second grows exponentially, releasing energy very rapidly [1].
+
+@sa 3
+Explain why there is a minimum (critical) mass of uranium-235 needed for a sustained chain reaction, and why the critical mass is smaller for a sphere than for a thin sheet.
+= Markscheme: neutrons produced near the surface may escape without causing fission [1]; in a larger mass the proportion of neutrons that escape is smaller, because the surface area to volume ratio is smaller; above the critical mass, at least one neutron per fission causes another fission [1]; a sphere has the smallest surface area for a given volume, so fewer neutrons escape and less mass is needed [1].
+
+@sa 2
+Explain why a good moderator is made of nuclei of low mass, such as hydrogen (in water) or carbon (in graphite).
+= Markscheme: in an elastic collision, a neutron transfers the largest fraction of its kinetic energy to a nucleus of similar mass [1]; so a light moderator slows neutrons in fewer collisions, while a heavy nucleus would make the neutron rebound with almost the same speed [1].
+
+@sa 2
+The core of a reactor generates thermal energy at a rate of 600 MW. Each fission releases 200 MeV. Calculate the number of fissions per second in the core.
+= Markscheme: energy per fission $= 200 \times 1.60 \times 10^{-13} = 3.2 \times 10^{-11}$ J [1]; $\dfrac{6.00 \times 10^{8}}{3.2 \times 10^{-11}} = 1.9 \times 10^{19}$ fissions per second [1].
+
+@sa 2
+Most of the energy released in fission appears as the kinetic energy of the two fission fragments. Outline how this energy becomes thermal energy of the coolant.
+= Markscheme: the fragments are charged and massive, so they travel only a very short distance in the fuel, colliding with and ionising surrounding atoms [1]; this increases the random kinetic energy of the atoms in the fuel rods (the fuel heats up), and thermal energy is conducted from the rods to the coolant flowing past them [1].
+
+@sa 3
+Outline the problems involved in dealing with spent fuel from nuclear reactors.
+= Markscheme: spent fuel contains fission products with high activity that generate thermal energy, so it must be cooled (e.g. in ponds) for years [1]; some products and actinides such as plutonium have half-lives of thousands of years, so they must be isolated for very long times [1]; storage must prevent leakage into groundwater / theft of fissile material, and must be shielded; any one valid point about cost, transport or public acceptance [1].
+
+@sa 3
+In one fission reaction a uranium-235 nucleus absorbs a neutron and splits into xenon-140, strontium-94 and two neutrons. The binding energies per nucleon are: uranium-235, 7.59 MeV; xenon-140, 8.29 MeV; strontium-94, 8.59 MeV. Calculate the energy released.
+= Markscheme: binding energy of products $= 140 \times 8.29 + 94 \times 8.59 = 1160.6 + 807.5 = 1968.1$ MeV [1]; binding energy of uranium-235 $= 235 \times 7.59 = 1783.7$ MeV (free neutrons have zero binding energy) [1]; energy released $= 1968.1 - 1783.7 = 184$ MeV [1].
+
+@sa 2
+Explain why the fission fragments produced in a reactor are neutron-rich, and state the type of decay they usually undergo.
+= Markscheme: the parent nucleus has a high neutron-to-proton ratio (about 1.55 for uranium-235), and the fragments keep roughly this ratio, which is too high for stable nuclei of medium mass [1]; so they decay by beta-minus emission (often in a series of decays) [1].
+
+@st 10 Energy from one fission
+A uranium-235 nucleus absorbs a slow neutron and undergoes the reaction
+{{^{235}_{92}U + ^{1}_{0}n -> ^{141}_{56}Ba + ^{92}_{36}Kr + 3^{1}_{0}n}}
+| Particle | Mass / u |
+|---|---|
+| uranium-235 | 235.043930 |
+| barium-141 | 140.914411 |
+| krypton-92 | 91.926156 |
+| neutron | 1.008665 |
+(a) Show that the nucleon number and the proton number are conserved. [1]
+(b) Calculate the decrease in mass in the reaction. [2]
+(c) Determine the energy released in one fission, in MeV and in J. [2]
+(d) Calculate the percentage of the initial mass that is converted into energy. [1]
+(e) Hence calculate the energy released when 1.0 kg of uranium-235 undergoes this reaction. [2]
+(f) Explain why the neutrons released must be slowed down before they can sustain a chain reaction in a reactor. [2]
+= (a) nucleons: $235 + 1 = 141 + 92 + 3 = 236$; protons: $92 = 56 + 36$ [1].
+(b) mass of reactants $= 236.052595$ u; mass of products $= 140.914411 + 91.926156 + 3 \times 1.008665 = 235.866562$ u [1]; decrease $= 0.186033$ u [1].
+(c) $E = 0.186033 \times 931.5 = 173$ MeV [1]; $= 173 \times 1.60 \times 10^{-13} = 2.77 \times 10^{-11}$ J [1].
+(d) $\dfrac{0.186}{236.05} \times 100 = 0.079\%$ [1].
+(e) number of nuclei $= \dfrac{1.0}{235 \times 1.661 \times 10^{-27}} = 2.56 \times 10^{24}$ [1]; energy $= 2.56 \times 10^{24} \times 2.77 \times 10^{-11} = 7.1 \times 10^{13}$ J [1]. Accept $7.1 \times 10^{13}$ J from $0.079\%$ of $mc^2$ if the fuel mass is the uranium only.
+(f) the neutrons are released with high speeds (energies of about 2 MeV) [1]; uranium-235 is much more likely to absorb slow (thermal) neutrons, so without slowing too few would cause fission [1].
+
+@st 10 Inside a nuclear power station
+The core of a pressurised water reactor contains fuel rods of enriched uranium, control rods and water, which acts as both moderator and coolant. The water is kept under high pressure and flows to a heat exchanger. The station produces 1200 MW of electrical power with an overall efficiency of 34%.
+(a) Describe the role of the moderator. [2]
+(b) Explain how the control rods are used to keep the power output constant, and how they are used to shut the reactor down. [2]
+(c) Outline why the coolant is kept in a closed circuit separate from the water that drives the turbines. [2]
+(d) Calculate the rate at which thermal energy is transferred to the surroundings. [2]
+(e) Describe the main energy transformations from the fuel to the electrical output. [2]
+= (a) neutrons released in fission are fast [1]; they lose kinetic energy in elastic collisions with the light nuclei of the moderator until they are slow enough to be absorbed by uranium-235 and cause fission [1].
+(b) the rods absorb neutrons: their depth is adjusted so that on average exactly one neutron per fission causes another fission [1]; for a shutdown they are fully inserted, absorbing so many neutrons that the chain reaction stops [1].
+(c) the coolant passes through the core and becomes radioactive (neutron-activated impurities, possible leaks from fuel) [1]; keeping it in a closed circuit means the steam and turbines stay free of radioactive material; the heat exchanger transfers only thermal energy [1].
+(d) input power $= \dfrac{1200}{0.34} = 3.53 \times 10^{3}$ MW [1]; rate of transfer to surroundings $= 3530 - 1200 = 2.3 \times 10^{3}$ MW [1].
+(e) nuclear energy → kinetic energy of fission fragments → thermal energy of fuel and coolant [1]; thermal energy of steam → kinetic energy of turbine → electrical energy in the generator [1].
+
+@st 9 Slowing down neutrons
+A neutron released in fission has a kinetic energy of 2.0 MeV. To cause fission in uranium-235 efficiently, it must be slowed to about 0.025 eV. In a graphite moderator, a neutron loses on average 15% of its kinetic energy in each collision with a carbon nucleus.
+(a) Show that a neutron keeps 85% of its kinetic energy per collision, and determine the number of collisions needed to slow it from 2.0 MeV to 0.025 eV. [3]
+(b) In a head-on elastic collision, the fraction of kinetic energy a neutron transfers to a stationary nucleus of mass number $A$ is $\dfrac{4A}{(1 + A)^2}$. Calculate this fraction for carbon ($A = 12$) and for hydrogen ($A = 1$). [2]
+(c) Hence explain why water slows neutrons in fewer collisions than graphite. [1]
+(d) Water also absorbs some neutrons. Suggest why this is a disadvantage, and why reactors using ordinary water as moderator need enriched uranium. [3]
+= (a) after $n$ collisions $E = 2.0 \times 10^{6} \times 0.85^n$ eV, so $0.85^n = \dfrac{0.025}{2.0 \times 10^{6}} = 1.25 \times 10^{-8}$ [1]; $n = \dfrac{\ln(1.25 \times 10^{-8})}{\ln 0.85}$ [1]; $n \approx 112$ collisions [1]. Accept 110–115.
+(b) carbon: $\dfrac{48}{169} = 0.28$ [1]; hydrogen: $\dfrac{4}{4} = 1$ (all the energy in a head-on collision) [1].
+(c) a neutron loses a much larger fraction of its energy in each collision with a hydrogen nucleus of almost equal mass [1].
+(d) neutrons absorbed by the moderator cannot cause fission, so fewer are available to sustain the chain reaction [1]; to compensate, the fuel must contain a higher proportion of fissile uranium-235 [1]; so that enough of the remaining neutrons are absorbed by uranium-235 rather than by water or uranium-238 [1].
+
+@st 9 Fuel for a year
+A nuclear power station and a coal-fired power station each supply 1000 MW of electrical power with an overall efficiency of 34%. Fission of 1.0 kg of uranium-235 releases $8.2 \times 10^{13}$ J; burning 1.0 kg of coal releases $3.0 \times 10^{7}$ J.
+(a) Calculate the thermal energy needed by each station in one year. [2]
+(b) Calculate the mass of uranium-235 that undergoes fission in one year. [1]
+(c) Calculate the mass of coal burned in one year. [1]
+(d) Calculate the ratio of the masses of fuel needed, and comment on what it shows about the energy densities of the two fuels. [2]
+(e) Discuss one advantage and one disadvantage of nuclear power compared with coal. [3]
+= (a) input power $= \dfrac{1000}{0.34} = 2.94 \times 10^{3}$ MW [1]; energy per year $= 2.94 \times 10^{9} \times 3.16 \times 10^{7} = 9.3 \times 10^{16}$ J [1].
+(b) $\dfrac{9.3 \times 10^{16}}{8.2 \times 10^{13}} = 1.1 \times 10^{3}$ kg [1].
+(c) $\dfrac{9.3 \times 10^{16}}{3.0 \times 10^{7}} = 3.1 \times 10^{9}$ kg [1].
+(d) ratio $= \dfrac{3.1 \times 10^{9}}{1.1 \times 10^{3}} \approx 2.7 \times 10^{6}$ [1]; the energy density of uranium-235 is about 3 million times that of coal, so far less fuel must be mined and transported [1].
+(e) advantage: no carbon dioxide emitted during operation / very small mass of fuel / reliable continuous output [1]; disadvantage: long-lived radioactive waste / risk of accidents releasing radioactive material / high construction and decommissioning cost / fissile material could be misused [1]; a judgement that weighs the two, e.g. low carbon emissions against waste storage over thousands of years [1].
+
+@st 8 Keeping a chain reaction steady
+In a reactor core, each fission of uranium-235 releases on average 2.5 neutrons.
+(a) Explain why the rate of fission stays constant when, on average, one neutron from each fission causes a further fission. [2]
+(b) Calculate the percentage of the released neutrons that must fail to cause fission for the rate to stay constant. [2]
+(c) State three ways in which neutrons in the core can fail to cause fission. [2]
+(d) The control rods are partly withdrawn for a short time. Describe and explain what happens to the power output. [2]
+= (a) each fission then leads to exactly one further fission [1]; so the number of fissions per second does not grow or fall [1].
+(b) $2.5 - 1 = 1.5$ neutrons per fission must be lost [1]; $\dfrac{1.5}{2.5} \times 100 = 60\%$ [1].
+(c) any three, two correct for [1] and three for [2]: absorbed by control rods / escape from the core / absorbed by uranium-238 without fission / absorbed by the moderator, coolant or structure [2].
+(d) fewer neutrons are absorbed, so more than one neutron per fission causes another fission [1]; the fission rate and the power output increase (until the rods are reinserted) [1].
+
+@st 8 Spent fuel
+Spent fuel removed from a reactor contains caesium-137 (half-life 30 years, a beta and gamma emitter) and plutonium-239 (half-life 24 100 years, an alpha emitter).
+(a) Calculate the time taken for the activity of the caesium-137 to fall to $\dfrac{1}{1000}$ of its initial value. [2]
+(b) Explain why the plutonium-239, although its activity per kilogram is much lower than that of caesium-137, is a long-term storage problem. [2]
+(c) Explain why freshly removed fuel is stored under water for several years. [2]
+(d) Plutonium-239 is fissile. Suggest one benefit and one risk that arise from this. [2]
+= (a) $\dfrac{1}{1000} \approx \left(\tfrac{1}{2}\right)^{10}$, so about 10 half-lives (or $t = \dfrac{30 \ln 1000}{\ln 2}$) [1]; $\approx 300$ years [1].
+(b) its half-life is so long that its activity hardly falls over thousands of years [1]; alpha emitters are very dangerous if taken into the body, so it must be isolated from the environment for tens of thousands of years [1].
+(c) the fission products have a high activity and release a lot of thermal energy, so the fuel must be cooled [1]; the water absorbs this energy and also shields workers from the radiation [1].
+(d) benefit: it can be extracted and used as fuel in reactors / reduces the uranium needed [1]; risk: it could be used to make nuclear weapons / it must be guarded against theft [1].

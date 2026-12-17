@@ -1,0 +1,249 @@
+title: Three-dimensional geometry, solids and right-angled trigonometry
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 3.1–3.2 (3D part): distance and midpoint in three dimensions, volume and surface area of prisms, pyramids, cylinders, cones, spheres, hemispheres and composite solids, the angle between a line and a plane, right-angled trigonometry. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given. Give inexact answers to 3 s.f. and angles to 1 d.p.
+intro: Distance between $(x_1,y_1,z_1)$ and $(x_2,y_2,z_2)$: $d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}$; midpoint $\left(\dfrac{x_1+x_2}{2},\dfrac{y_1+y_2}{2},\dfrac{z_1+z_2}{2}\right)$.
+intro: Volumes: prism and cylinder $V=Ah$; pyramid and cone $V=\tfrac13Ah$; sphere $V=\tfrac43\pi r^3$.
+intro: Surface areas: cylinder curved surface $2\pi rh$; cone curved surface $\pi rl$, where $l$ is the slant height; sphere $4\pi r^2$. A solid hemisphere has total surface area $2\pi r^2+\pi r^2=3\pi r^2$.
+intro: The angle between a line and a plane is the angle between the line and its projection (its "shadow") on the plane: drop a perpendicular from a point of the line to the plane and use a right-angled triangle.
+intro: In a right-angled triangle: $\sin\theta=\dfrac{\text{opp}}{\text{hyp}}$, $\cos\theta=\dfrac{\text{adj}}{\text{hyp}}$, $\tan\theta=\dfrac{\text{opp}}{\text{adj}}$, and Pythagoras' theorem.
+
+@mc
+[No calculator] What is the distance between the points $A(2,-1,5)$ and $B(-4,1,2)$?
+A. $3\sqrt5$
+B. $7$
+C. $\sqrt{53}$
+D. $11$
+= B | $AB=\sqrt{(-6)^2+2^2+(-3)^2}=\sqrt{49}=7$. $3\sqrt5=\sqrt{45}$ comes from taking the $y$-difference as $1-1=0$ (dropping the minus sign of $-1$), $\sqrt{53}$ comes from adding coordinates instead of subtracting them, and $11$ is the sum of the absolute differences $6+2+3$, which is not a straight-line distance.
+
+@mc
+[No calculator] The point $M(1,4,-2)$ is the midpoint of the line segment $PQ$, where $P$ is $(3,-1,0)$. What are the coordinates of $Q$?
+A. $(-1,\ 9,\ -4)$
+B. $(5,\ -6,\ 2)$
+C. $(2,\ 1.5,\ -1)$
+D. $(4,\ 3,\ -2)$
+= A | $Q=2M-P=(2-3,\ 8+1,\ -4-0)=(-1,9,-4)$; check: the midpoint of $(3,-1,0)$ and $(-1,9,-4)$ is $(1,4,-2)$. $(2,1.5,-1)$ is the midpoint of $P$ and $M$, $(5,-6,2)$ is $2P-M$ (the roles of $P$ and $M$ reversed), and $(4,3,-2)$ is simply $P+M$.
+
+@mc
+[No calculator] A solid right circular cone has base radius $6$ cm and vertical height $8$ cm. What is its total surface area, including the base?
+A. $60\pi\ \text{cm}^2$
+B. $84\pi\ \text{cm}^2$
+C. $96\pi\ \text{cm}^2$
+D. $120\pi\ \text{cm}^2$
+= C | The slant height is $l=\sqrt{6^2+8^2}=10$, so the total area is $\pi rl+\pi r^2=60\pi+36\pi=96\pi$. $60\pi$ is the curved surface only, $84\pi$ uses the vertical height $8$ as if it were the slant height, and $120\pi$ uses $2\pi rl$, the cylinder formula.
+
+@mc
+[Calculator] A solid hemisphere has total surface area $75\pi\ \text{cm}^2$, including its flat face. What is its radius, correct to 3 significant figures?
+A. $4.33$ cm
+B. $5.00$ cm
+C. $6.12$ cm
+D. $8.66$ cm
+= B | The curved surface is $2\pi r^2$ and the flat circular face is $\pi r^2$, so $3\pi r^2=75\pi$ and $r=5$. $6.12$ cm uses only the curved surface ($2\pi r^2=75\pi$), $4.33$ cm uses the surface area of a whole sphere, and $8.66$ cm uses only the flat face.
+
+@mc
+[Calculator] A cuboid $ABCDEFGH$ has a rectangular base $ABCD$ with $AB=8$ cm and $BC=6$ cm, and vertical edges $AE$, $BF$, $CG$, $DH$ of length $5$ cm. What is the angle between the diagonal $AG$ and the base $ABCD$?
+A. $26.6^\circ$
+B. $32.0^\circ$
+C. $39.8^\circ$
+D. $63.4^\circ$
+= A | The projection of $AG$ on the base is $AC=\sqrt{8^2+6^2}=10$ cm and $CG=5$ cm is perpendicular to the base, so $\tan\theta=\dfrac{5}{10}$ and $\theta=26.6^\circ$. $32.0^\circ$ and $39.8^\circ$ use an edge of the base ($8$ or $6$) instead of the diagonal $AC$, and $63.4^\circ$ is the angle between $AG$ and the vertical edge $CG$.
+
+@mc
+[Calculator] A right pyramid has a square base of side $10$ m and its apex $V$ is $9$ m vertically above the centre $O$ of the base. $M$ is the midpoint of one edge of the base. What is the angle between the line $VM$ and the base?
+A. $29.1^\circ$
+B. $42.0^\circ$
+C. $51.8^\circ$
+D. $60.9^\circ$
+= D | The projection of $VM$ on the base is $OM=5$ m (half a side), so $\tan\theta=\dfrac95$ and $\theta=60.9^\circ$. $51.8^\circ$ is the angle between a sloping edge and the base (it uses half the diagonal, $5\sqrt2$), $42.0^\circ$ uses the full side $10$ m, and $29.1^\circ$ is the angle between $VM$ and the vertical $VO$.
+
+@sa 4
+[No calculator] The points $A(1,2,3)$, $B(4,6,3)$ and $C(1,2,8)$ form a triangle.
+(a) Show that triangle $ABC$ is isosceles. [2]
+(b) Show that the triangle has a right angle at $A$, and find its area. [2]
+= (a) $AB=\sqrt{3^2+4^2+0^2}=5$ and $AC=\sqrt{0^2+0^2+5^2}=5$ A1
+$AB=AC$, so the triangle is isosceles R1 AG
+(b) $BC=\sqrt{(-3)^2+(-4)^2+5^2}=\sqrt{50}$, and $AB^2+AC^2=25+25=50=BC^2$, so by the converse of Pythagoras the angle at $A$ is $90^\circ$ R1
+Area $=\tfrac12\times5\times5=12.5$ A1
+
+@sa 4
+[No calculator] The point $P(k,2,-1)$ is at a distance of $7$ units from the point $Q(3,-4,1)$. Find the possible values of $k$.
+= $(k-3)^2+(2+4)^2+(-1-1)^2=49$ M1
+$(k-3)^2+36+4=49$ A1
+$(k-3)^2=9$, so $k-3=\pm3$ M1
+$k=0$ or $k=6$ A1
+
+@sa 4
+[No calculator] Find the coordinates of the point on the $z$-axis that is equidistant from $A(1,2,3)$ and $B(3,-2,5)$.
+= Let the point be $(0,0,z)$ M1
+$1^2+2^2+(z-3)^2=3^2+(-2)^2+(z-5)^2$ A1
+$z^2-6z+14=z^2-10z+38$, so $4z=24$ M1
+$(0,0,6)$ A1 (check: both distances are $\sqrt{14}$)
+
+@sa 5
+[Calculator] A grain store is a cylinder of radius $3$ m and height $7$ m with a hemispherical roof of the same radius, so the total height is $10$ m.
+(a) Find the volume of the store. [3]
+(b) The curved wall and the roof are painted on the outside. Find the area to be painted. [2]
+= (a) Cylinder: $\pi\times3^2\times7=63\pi$ M1
+Hemisphere: $\tfrac23\pi\times3^3=18\pi$ A1
+$V=81\pi=254\ \text{m}^3$ (254.46…) A1
+(b) $2\pi\times3\times7+2\pi\times3^2=42\pi+18\pi$ M1
+$=60\pi=188\ \text{m}^2$ (188.49…) A1
+Note: no mark for including the floor or the circular join between cylinder and hemisphere.
+
+@sa 4
+[Calculator] A solid sphere has volume $500\ \text{cm}^3$. Find its surface area.
+= $\tfrac43\pi r^3=500$ M1
+$r=\sqrt[3]{\dfrac{375}{\pi}}=4.9237\ldots$ cm A1
+$S=4\pi r^2$ M1
+$S=305\ \text{cm}^2$ (304.6…) A1
+Note: using $r=4.92$ gives $304\ \text{cm}^2$; accept answers in $[304,305]$.
+
+@sa 5
+[No calculator] A right circular cone has slant height $13$ cm and curved surface area $65\pi\ \text{cm}^2$.
+(a) Find the radius of the cone. [2]
+(b) Find the exact volume of the cone. [3]
+= (a) $\pi r\times13=65\pi$ M1
+$r=5$ cm A1
+(b) $h=\sqrt{13^2-5^2}=12$ cm M1A1
+$V=\tfrac13\pi\times25\times12=100\pi\ \text{cm}^3$ A1
+
+@sa 4
+[No calculator] A prism has a right-angled triangular cross-section with perpendicular sides $6$ cm and $8$ cm, and its length is $15$ cm.
+(a) Find the volume of the prism. [1]
+(b) Find the total surface area of the prism. [3]
+= (a) $V=\tfrac12\times6\times8\times15=360\ \text{cm}^3$ A1
+(b) Hypotenuse of the cross-section $=\sqrt{6^2+8^2}=10$ cm A1
+Two triangular ends: $2\times24=48$; three rectangles: $15\times(6+8+10)=360$ M1
+Total $=408\ \text{cm}^2$ A1
+
+@sa 4
+[No calculator] A solid metal sphere of radius $6$ cm is melted down and recast, without loss of metal, into small solid cones, each of base radius $2$ cm and height $3$ cm. Find the number of cones that can be made.
+= Sphere: $\tfrac43\pi\times6^3=288\pi$ A1
+Cone: $\tfrac13\pi\times2^2\times3=4\pi$ A1
+Number $=\dfrac{288\pi}{4\pi}$ M1
+$=72$ cones A1
+
+@sa 3
+[No calculator] A cylindrical jar of internal radius $5$ cm contains water. A solid ball of radius $3$ cm is dropped in and sinks so that it is completely covered by water. Find the rise in the water level.
+= Volume of ball $=\tfrac43\pi\times27=36\pi$ A1
+$25\pi\times h=36\pi$ M1
+$h=1.44$ cm A1
+
+@sa 5
+[Calculator] A cuboid $ABCDEFGH$ has base $ABCD$ with $AB=12$ cm and $BC=5$ cm, and vertical edges $AE$, $BF$, $CG$, $DH$ of length $4$ cm, with $E$ above $A$. $M$ is the midpoint of $BC$.
+(a) Find the length $AM$. [2]
+(b) Find the angle between the line $EM$ and the base $ABCD$. [3]
+= (a) $BM=2.5$ cm and angle $ABM=90^\circ$ M1
+$AM=\sqrt{12^2+2.5^2}=12.26$ cm (12.2576…) A1
+(b) $AM$ is the projection of $EM$ on the base, since $EA$ is perpendicular to the base R1
+$\tan\theta=\dfrac{4}{12.2576\ldots}$ M1
+$\theta=18.1^\circ$ A1
+Accept $\sin\theta=\dfrac{4}{EM}$ with $EM=12.89$ cm.
+
+@st 12 A grain hopper
+A metal hopper consists of a cylinder of radius $2.4$ m and height $5$ m, open at the top, with an inverted cone of the same radius and vertical height $1.8$ m attached below it. The axis of the hopper is vertical, and the vertex of the cone is at the bottom.
+(a) Show that the slant height of the cone is $3$ m. [2]
+(b) Find the volume of the hopper. [3]
+(c) Find the area of the outer surface of the hopper (the curved surface of the cylinder and of the cone). [3]
+(d) The outer surface is painted with two coats. One litre of paint covers $8\ \text{m}^2$ per coat, and paint is sold in $5$-litre tins. Find the number of tins needed. [2]
+(e) The hopper is filled with $60\ \text{m}^3$ of grain, which settles with a level surface. Find the depth of the grain, measured from the vertex of the cone. [2]
+= (a) $l=\sqrt{2.4^2+1.8^2}$ M1 $=\sqrt{9}=3$ m A1 AG
+(b) Cylinder: $\pi\times2.4^2\times5=28.8\pi$ A1; cone: $\tfrac13\pi\times2.4^2\times1.8=3.456\pi$ A1
+$V=32.256\pi=101\ \text{m}^3$ (101.34…) A1
+(c) Cylinder: $2\pi\times2.4\times5=24\pi$; cone: $\pi\times2.4\times3=7.2\pi$ M1A1
+Total $=31.2\pi=98.0\ \text{m}^2$ (98.017…) A1
+(d) Paint needed $=\dfrac{2\times98.017}{8}=24.5$ litres M1
+$5$ tins ($25$ litres) A1 ECF from (c)
+(e) The cone holds $3.456\pi=10.857\ \text{m}^3$, so $60-10.857=49.143\ \text{m}^3$ lies in the cylinder M1
+Depth in cylinder $=\dfrac{49.143}{5.76\pi}=2.716$ m, so total depth $=1.8+2.716=4.52$ m A1
+
+@st 10 Cables in a hall
+A rectangular hall is modelled as a cuboid with one floor corner at the origin $A(0,0,0)$. The floor is the rectangle with vertices $(0,0,0)$, $(6,0,0)$, $(6,4,0)$ and $(0,4,0)$, and the ceiling is $3$ m above the floor. All units are metres. A light fitting $L$ is at the centre of the ceiling.
+(a) Write down the coordinates of $L$. [1]
+(b) A cable runs in a straight line from $A$ to $L$. Find its length. [2]
+(c) Find the angle that the cable $AL$ makes with the floor. [3]
+(d) A second cable runs from $L$ to $M$, the midpoint of the floor edge joining $(6,0,0)$ and $(6,4,0)$. Find the length $LM$ and the length $AM$. [2]
+(e) Show that angle $ALM$ is a right angle. [2]
+= (a) $L(3,2,3)$ A1
+(b) $AL=\sqrt{3^2+2^2+3^2}$ M1 $=\sqrt{22}=4.69$ m A1
+(c) The projection of $AL$ on the floor joins $A$ to $(3,2,0)$, and the vertical height is $3$ m M1
+$\sin\theta=\dfrac{3}{\sqrt{22}}$ M1
+$\theta=39.8^\circ$ A1 (accept $\tan\theta=\dfrac{3}{\sqrt{13}}$)
+(d) $M(6,2,0)$; $LM=\sqrt{3^2+0^2+3^2}=\sqrt{18}=4.24$ m A1; $AM=\sqrt{6^2+2^2}=\sqrt{40}=6.32$ m A1
+(e) $AL^2+LM^2=22+18=40=AM^2$ M1
+so by the converse of Pythagoras (or the cosine rule giving $\cos A\hat{L}M=0$) angle $ALM=90^\circ$ R1 AG
+
+@st 12 A square-based pyramid
+A right pyramid $VABCD$ has a square base $ABCD$ of side $8$ cm. The apex $V$ is vertically above the centre $O$ of the base, and each sloping edge has length $VA=VB=VC=VD=9$ cm.
+(a) Find the exact length of $AC$. [1]
+(b) Show that the height $VO$ is $7$ cm. [2]
+(c) Find the volume of the pyramid. [2]
+(d) Find the angle between the edge $VA$ and the base. [2]
+(e) $N$ is the midpoint of $AB$. Find the length $VN$, and hence find the total surface area of the pyramid. [5]
+= (a) $AC=\sqrt{8^2+8^2}=8\sqrt2$ cm A1
+(b) $OA=4\sqrt2$ M1; $VO=\sqrt{81-32}=\sqrt{49}=7$ cm A1 AG
+(c) $V=\tfrac13\times64\times7$ M1 $=149\ \text{cm}^3$ (149.33…) A1
+(d) $\cos\theta=\dfrac{4\sqrt2}{9}$ (or $\tan\theta=\dfrac{7}{4\sqrt2}$) M1; $\theta=51.1^\circ$ A1
+(e) $VN=\sqrt{9^2-4^2}=\sqrt{65}=8.06$ cm M1A1 (accept $\sqrt{7^2+4^2}$)
+Area of one triangular face $=\tfrac12\times8\times\sqrt{65}=32.25$ A1
+Total $=4\times32.25+64$ M1 $=193\ \text{cm}^2$ (192.99…) A1
+
+@st 8 Archimedes' cylinder
+[No calculator] A sphere of radius $r$ fits exactly inside a closed cylinder, touching the curved surface and both ends. A cone has the same base and the same height as the cylinder.
+(a) Write down the radius and the height of the cylinder in terms of $r$. [1]
+(b) Show that the surface area of the sphere is equal to the curved surface area of the cylinder. [2]
+(c) Show that the volumes of the cone, the sphere and the cylinder are in the ratio $1:2:3$. [3]
+(d) Find the ratio of the surface area of the sphere to the total surface area of the cylinder. [2]
+= (a) Radius $r$, height $2r$ A1
+(b) Curved surface of cylinder $=2\pi r\times2r=4\pi r^2$ M1, which equals the sphere's $4\pi r^2$ A1 AG
+(c) Cylinder: $\pi r^2\times2r=2\pi r^3$; cone: $\tfrac13\pi r^2\times2r=\tfrac23\pi r^3$ A1A1
+Sphere $\tfrac43\pi r^3$, so cone : sphere : cylinder $=\tfrac23:\tfrac43:2=1:2:3$ R1 AG
+(d) Cylinder total $=4\pi r^2+2\pi r^2=6\pi r^2$ A1
+Ratio $4\pi r^2:6\pi r^2=2:3$ A1
+
+@st 11 A ridge tent
+A ridge tent is a prism of length $4$ m. Its cross-section is an isosceles triangle with base $3$ m on the ground and two equal sloping sides of $2.5$ m. The ground sheet covers the floor.
+(a) Find the height of the ridge above the ground. [2]
+(b) Find the volume of the tent. [2]
+(c) Find the total area of fabric, including the ground sheet. [3]
+(d) Find the angle between a sloping side and the ground. [1]
+(e) A pole runs from a corner of the floor to the far end of the ridge, along the diagonal of a sloping rectangular face. Find the angle between this pole and the ground. [3]
+= (a) Half the base is $1.5$ m M1; $h=\sqrt{2.5^2-1.5^2}=2$ m A1
+(b) Cross-section area $=\tfrac12\times3\times2=3\ \text{m}^2$ M1; $V=3\times4=12\ \text{m}^3$ A1
+(c) Two ends: $2\times3=6$; two sloping faces: $2\times2.5\times4=20$; floor: $3\times4=12$ M1A1
+Total $=38\ \text{m}^2$ A1
+(d) $\cos\theta=\dfrac{1.5}{2.5}$, $\theta=53.1^\circ$ A1
+(e) Pole length $=\sqrt{2.5^2+4^2}=\sqrt{22.25}=4.72$ m M1A1
+The far end of the ridge is $2$ m above the ground, so $\sin\phi=\dfrac{2}{4.717}$, $\phi=25.1^\circ$ A1
+
+@st 16 Investigation: a tetrahedron inside a cube
+[No calculator] A cube has vertices at $(0,0,0)$, $(2,0,0)$, $(0,2,0)$, $(0,0,2)$, $(2,2,0)$, $(2,0,2)$, $(0,2,2)$ and $(2,2,2)$. The four vertices $P(0,0,0)$, $Q(2,2,0)$, $R(2,0,2)$ and $S(0,2,2)$ form a solid $T$ with four triangular faces.
+(a) Show that all six edges of $T$ have length $2\sqrt2$, so that every face of $T$ is equilateral. [3]
+(b) $T$ is obtained from the cube by cutting off four corner pieces. One corner piece has vertices $(2,0,0)$, $P$, $Q$ and $R$. Explain why this corner piece is a pyramid with volume $\tfrac43$. [3]
+(c) Hence show that the volume of $T$ is $\tfrac83$. [2]
+(d) Find the coordinates of $G$, the midpoint of the cube, and show that $G$ is equidistant from $P$, $Q$, $R$ and $S$. [2]
+(e) A regular tetrahedron with edge $a$ can always be placed inside a cube in this way. Find the side of that cube in terms of $a$, and hence show that the volume of a regular tetrahedron with edge $a$ is $\dfrac{a^3}{6\sqrt2}$. [4]
+(f) Verify your formula in (e) using the tetrahedron $T$. [2]
+= (a) $PQ=\sqrt{4+4+0}$, $PR=\sqrt{4+0+4}$, $PS=\sqrt{0+4+4}$ M1
+$QR=\sqrt{0+4+4}$, $QS=\sqrt{4+0+4}$, $RS=\sqrt{4+4+0}$ A1
+All equal $\sqrt8=2\sqrt2$, so each face has three equal sides R1 AG
+(b) The three edges from $(2,0,0)$ to $P$, $Q$ and $R$ are edges of the cube, of length $2$, and are mutually perpendicular R1
+Take the right-angled triangle with vertices $(2,0,0)$, $P$, $Q$ as base: area $\tfrac12\times2\times2=2$ A1
+The height is the perpendicular edge to $R$, of length $2$, so $V=\tfrac13\times2\times2=\tfrac43$ M1 AG
+(c) $V_T=2^3-4\times\tfrac43$ M1 $=8-\tfrac{16}{3}=\tfrac83$ A1 AG
+(d) $G(1,1,1)$ A1; $GP=GQ=GR=GS=\sqrt{1+1+1}=\sqrt3$ R1
+(e) The edge of the tetrahedron is a face diagonal of the cube, so $a=s\sqrt2$, $s=\dfrac{a}{\sqrt2}$ M1A1
+As in (c), $V=s^3-4\times\tfrac16s^3=\tfrac13s^3$ M1
+$V=\dfrac13\times\dfrac{a^3}{2\sqrt2}=\dfrac{a^3}{6\sqrt2}$ A1 AG
+(f) $a=2\sqrt2$: $a^3=16\sqrt2$ M1; $V=\dfrac{16\sqrt2}{6\sqrt2}=\dfrac83$, as in (c) A1
+
+@st 9 Melting ice cream
+[Calculator] An ice-cream cone is a right circular cone of radius $3$ cm and depth $10$ cm, with its vertex downwards. A hemisphere of ice cream of radius $3$ cm sits exactly on top of the cone; the cone itself is empty.
+(a) Find the exact volume of the cone and of the ice cream. [3]
+(b) All the ice cream melts and runs into the cone, without any change in volume. Determine whether the cone overflows, and find the fraction of the cone that is filled. [2]
+(c) When the melted ice cream has depth $h$ cm, the surface of the liquid is a circle of radius $\tfrac{3}{10}h$ cm. Find the depth of the melted ice cream. [4]
+= (a) Cone: $\tfrac13\pi\times3^2\times10=30\pi\ \text{cm}^3$ M1A1; ice cream: $\tfrac23\pi\times3^3=18\pi\ \text{cm}^3$ A1
+(b) $18\pi<30\pi$, so it does not overflow R1; fraction $=\dfrac{18\pi}{30\pi}=\dfrac35$ A1
+(c) Volume of liquid $=\tfrac13\pi\left(\tfrac{3h}{10}\right)^2h=\dfrac{3\pi h^3}{100}$ M1A1
+$\dfrac{3\pi h^3}{100}=18\pi\Rightarrow h^3=600$ M1
+$h=8.43$ cm A1
+Note: the depth is not $\tfrac35\times10=6$ cm, because the cone is narrower at the bottom.

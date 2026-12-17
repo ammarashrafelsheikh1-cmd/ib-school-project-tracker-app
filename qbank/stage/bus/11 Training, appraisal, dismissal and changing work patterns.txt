@@ -1,0 +1,296 @@
+title: Training, appraisal, dismissal, redundancy and changing work patterns
+subject: IB Business Management SL · Original question bank
+note: Unit 2.1 (part 2): induction, on-the-job and off-the-job training; formative, summative, 360-degree and self-appraisal; dismissal and redundancy; changing work patterns, practices and preferences (teleworking, flexitime, the gig economy, migration for work) and outsourcing or offshoring as human resource strategies. All organisations, people and places are invented.
+intro: Induction training introduces new staff to the organisation (procedures, health and safety, culture, colleagues). On-the-job training takes place at the workplace while doing the job (e.g. coaching, mentoring, job shadowing). Off-the-job training takes place away from the job (e.g. courses, colleges, external trainers).
+intro: Appraisal assesses an employee's performance against agreed objectives. Formative appraisal is ongoing and developmental; summative appraisal judges performance at the end of a period (often linked to pay or promotion); 360-degree feedback gathers views from managers, peers, subordinates and sometimes customers; self-appraisal asks employees to assess themselves.
+intro: Dismissal ends employment because of the employee's conduct or capability (e.g. misconduct, or poor performance after warnings). Redundancy ends employment because the job is no longer needed (e.g. closure, restructuring, automation); it is not the employee's fault and usually brings a redundancy payment.
+intro: Changing work patterns and preferences: teleworking (working remotely using ICT), flexitime (choosing start and finish times around compulsory core hours), part-time and temporary contracts, the gig economy (short-term, task-based work, often through apps) and migration for work.
+intro: Outsourcing passes an activity to an external firm; offshoring moves an activity to another country; reshoring brings it back to the home country. All three change who does the work and where, so they are human resource strategies as well as operations decisions.
+
+@mc
+In her first week at Coralbay Bank, Mei attends sessions on the bank's history and values, its security and fire procedures and the staff intranet, and is introduced to her team. Which type of training is this mainly an example of?
+A. Induction training
+B. On-the-job training
+C. Off-the-job training
+D. Job shadowing
+= A | Induction training familiarises new starters with the organisation: its values, procedures, systems and colleagues. Mei is not yet learning job skills while doing the job (on-the-job training or job shadowing), and the purpose of the sessions is orientation rather than developing specialist skills on an external course.
+
+@mc
+Which of the following is a disadvantage of on-the-job training compared with off-the-job training?
+A. Course fees and travel costs are usually higher.
+B. The skills learned may be less relevant to the trainee's actual job.
+C. Poor working habits of the trainer may be passed on to the trainee.
+D. The trainee produces no output while the training takes place.
+= C | On-the-job training relies on an experienced colleague, who may pass on bad habits or shortcuts (and whose own output falls while training). Higher fees, less relevant content and a complete loss of the trainee's output are typical disadvantages of off-the-job training instead.
+
+@mc
+At Penhallow Software, each programmer meets their team leader every two weeks to discuss progress towards their goals, receive feedback and agree what to improve before the end-of-year review. This is an example of:
+A. summative appraisal
+B. formative appraisal
+C. 360-degree feedback
+D. self-appraisal
+= B | Formative appraisal is ongoing and developmental: regular feedback helps the employee improve during the period. Summative appraisal judges performance at the end of the period; 360-degree feedback would collect views from colleagues, subordinates and others, not only the team leader; self-appraisal would have the programmer rate their own performance.
+
+@mc
+Mirela Architects, a firm of 12 people who work closely together every day, plans to introduce 360-degree feedback. Which is the most likely drawback?
+A. Feedback will come only from each employee's line manager.
+B. Colleagues may give overly generous or guarded feedback to avoid conflict.
+C. It cannot be used to identify an employee's training needs.
+D. Performance will only be judged at the end of the year.
+= B | In a small, close-knit team people may be reluctant to criticise colleagues they see every day, so feedback can be inflated or vague (or, where relationships are poor, unfairly harsh). 360-degree feedback deliberately uses several sources beyond the line manager, can reveal training needs and is not limited to an end-of-year judgement.
+
+@mc
+Which situation is an example of redundancy rather than dismissal?
+A. A chef is repeatedly late despite receiving two written warnings.
+B. A sales assistant is caught taking money from the till.
+C. A bank closes its Elmsford branch, so the cashier's job there no longer exists.
+D. A warehouse worker keeps ignoring safety rules after being retrained.
+= C | Redundancy happens when the job itself is no longer needed, here because of a branch closure; it is not the employee's fault. Lateness after warnings, theft and repeatedly ignoring safety rules are reasons for dismissal based on the employee's own conduct.
+
+@mc
+Tarrow Insurance's flexitime scheme requires office staff to be at work during the core hours of 10:00–15:00 every weekday and to work 35 hours a week in total (ignore breaks). Which weekly pattern meets both rules?
+A. 07:00–14:00 every weekday
+B. 08:00–15:00 every weekday
+C. 10:00–15:00 every weekday
+D. 07:00–16:00 Monday to Thursday, with Friday off
+= B | 08:00–15:00 gives 7 hours × 5 days = 35 hours and covers 10:00–15:00 each day. Leaving at 14:00 misses an hour of core time daily; working only the core hours gives just 25 hours; and taking Friday off misses Friday's core hours even though 36 hours are worked.
+
+@mc
+Which description best matches work in the gig economy?
+A. Permanent full-time work with guaranteed hours and paid holidays
+B. Working from home for a single employer, using online technology
+C. Two employees sharing the duties and pay of one full-time job
+D. Short-term, task-based work, often found through a digital platform
+= D | Gig workers are usually self-employed and paid per task ("gig"), often matched with customers by an app. Permanent guaranteed work is the opposite; working from home for one employer is teleworking; sharing one full-time job is job sharing.
+
+@mc
+Which is the most likely disadvantage to a business of allowing most of its staff to telework?
+A. Office rent and energy costs increase.
+B. It becomes harder to supervise staff and build team spirit.
+C. The pool of potential job applicants becomes smaller.
+D. Employees spend more time commuting to work.
+= B | With staff working remotely, managers have less direct oversight, and the informal contact that builds teamwork and spreads knowledge is reduced. Teleworking usually lowers office costs, widens the pool of applicants (they need not live nearby) and cuts commuting.
+
+@mc
+Brannock Insurance decides to outsource its payroll processing to a specialist firm. What is the most likely immediate human resource consequence for Brannock?
+A. It needs to recruit more payroll clerks to work with the specialist firm.
+B. Its own payroll staff may be redeployed or made redundant.
+C. It must give its payroll team off-the-job training in new software.
+D. The payroll work moves to Brannock's own office in another country.
+= B | Outsourcing hands the activity to an external provider, so Brannock no longer needs its own payroll team; staff may be redeployed, transferred to the provider or made redundant. Brannock needs fewer payroll clerks, not more; training a team whose work is leaving makes little sense; and moving the work to its own office abroad would be offshoring, not outsourcing.
+
+@mc
+The government of Ostria eases visa rules for qualified foreign nurses. Which effect on Ostrian hospitals is most likely?
+A. Vacancies become easier to fill, though induction support is needed.
+B. Labour turnover rises because nurses become harder to recruit.
+C. Wage pressure increases because the supply of nurses falls.
+D. Training is unnecessary because migrant nurses are fully qualified.
+= A | Migration increases the supply of nurses, so vacancies are easier to fill and wage pressure eases; however, migrant nurses still need induction into local procedures and sometimes language support. Recruitment becomes easier, not harder, the supply of labour rises rather than falls, and qualified staff still need some training.
+
+@sa 2
+Define the term *induction training*.
+= Training given to new employees when they join an organisation [1] to introduce them to its procedures, policies, culture, facilities and colleagues, e.g. health and safety rules [1].
+
+@sa 4
+Velo Connect runs a call centre that recruits about 40 new customer advisers every month. Explain two benefits to Velo Connect of providing induction training for these new staff.
+= Award [1] for each benefit and [1] for explaining it in the context, max [2] per benefit. For example:
+- New advisers learn the systems, scripts and procedures quickly [1], so they handle calls sooner and with fewer errors, which matters when 40 new staff start every month [1].
+- They learn rules such as data protection and complaint handling [1], reducing the risk of legal problems or damage to Velo Connect's reputation [1].
+- New staff feel welcomed and supported [1], which reduces early resignations and therefore the cost of replacing advisers [1].
+
+@sa 4
+Distinguish between *formative appraisal* and *summative appraisal*.
+= Formative appraisal: ongoing assessment during a period of work [1] that focuses on feedback and development, helping the employee improve future performance [1].
+Summative appraisal: an assessment at the end of a period [1] that judges overall performance against objectives, often used for decisions on pay, promotion or contract renewal [1].
+
+@sa 4
+Outline one benefit and one limitation of self-appraisal.
+= Benefit: the employee reflects on their own strengths, weaknesses and training needs [1], which encourages ownership of their development and makes the appraisal meeting a two-way discussion [1].
+Limitation: it is subjective; employees may overrate (or underrate) their own performance [1], so it needs to be combined with other evidence such as targets or manager feedback [1].
+
+@sa 4
+Rexford Motors plans to send all 20 of its mechanics on a five-day off-the-job course on repairing electric vehicles. Explain one advantage and one disadvantage of this training method for Rexford.
+= Advantage: the course provides specialist trainers and equipment, e.g. for working safely on high-voltage batteries, that Rexford does not have [1]; mechanics learn without making costly mistakes on customers' cars [1].
+Disadvantage: lost output, since 20 mechanics away for five days means 100 working days lost and the garage may have to turn customers away, on top of course fees [1][1]. Accept: newly qualified electric-vehicle mechanics may be poached by rival garages [1] so Rexford loses its investment [1].
+
+@sa 4
+Explain two steps a business should take before dismissing an employee for poor performance.
+= Award [1] for each step and [1] for explaining why it matters, max [2] per step. For example:
+- Set clear standards and give feedback, e.g. through appraisal, so the employee knows exactly what is wrong [1]; the employee then has a fair chance to improve [1].
+- Offer support such as training or mentoring with a deadline for improvement [1], since the problem may be caused by a skills gap rather than unwillingness [1].
+- Follow a formal procedure with verbal and written warnings and a chance for the employee to respond [1], so the dismissal is fair and the business is protected against legal claims of unfair dismissal [1].
+
+@sa 3
+Halvorsen Shipping pays redundancy compensation of 1.5 weeks' pay for each complete year of service, up to a maximum of 30 weeks' pay. Calculate the redundancy payment for:
+(i) Ana, who earns \$800 a week and has 14 complete years of service;
+(ii) Bo, who earns \$650 a week and has 23 complete years of service.
+= (i) 1.5 × 14 = 21 weeks; 21 × \$800 = \$16 800 [1].
+(ii) 1.5 × 23 = 34.5 weeks, which is above the 30-week maximum, so 30 weeks are paid [1]; 30 × \$650 = \$19 500 [1].
+Award [1] only in (ii) for \$22 425 (34.5 × \$650, cap ignored).
+
+@sa 4
+Explain one advantage and one disadvantage for a business of introducing flexitime.
+= Advantage: employees can fit work around family and travel commitments [1], which raises motivation and reduces absenteeism and labour turnover, and helps the business attract staff [1].
+Disadvantage: it is harder to arrange meetings or provide cover outside core hours [1], and the business may need systems to record hours, adding cost and administration [1].
+
+@sa 4
+Explain two disadvantages for workers of earning their income in the gig economy.
+= Award [1] for each disadvantage and [1] for explanation, max [2] each. For example:
+- Income insecurity: there are no guaranteed hours [1], so earnings rise and fall with demand, making it hard to plan or borrow [1].
+- No employment benefits: as self-employed contractors, gig workers usually receive no sick pay, holiday pay or pension contributions [1], so illness or holidays mean lost income [1].
+- Little training or career progression [1], and ratings by customers or an app can remove workers from the platform with little warning [1].
+
+@sa 4
+Outline two reasons why the number of people who telework has grown.
+= Award [1] for each reason and [1] for outlining it, max [2] each. For example:
+- Technology: fast broadband, video-conferencing and cloud software [1] make it possible to do many office jobs from home [1].
+- Employee preferences: many workers want a better work–life balance and no daily commute [1], so firms offer teleworking to recruit and keep staff [1].
+- Cost savings for firms [1], which need less office space [1].
+- Experience of remote working during periods of lockdown [1] showed that productivity can be maintained [1].
+
+@sa 4
+Varden Electronics plans to offshore its customer-service call centre from its home country to a lower-cost country. Outline two human resource implications of this decision.
+= Award [1] for each implication and [1] for outlining it, max [2] each. For example:
+- Redundancies for home-country call-centre staff [1], with redundancy payments and a risk of lower morale among remaining employees [1].
+- Recruiting and training a new workforce abroad [1], including product knowledge, language and cultural training so service quality is maintained [1].
+- Managing staff across time zones and different employment laws [1], which makes communication, supervision and HR policies more complex [1].
+
+@st 18 Copperleaf Bakeries
+Copperleaf Bakeries (CB) supplies bread to supermarkets from its bakery in the town of Ferrin. It is replacing its ovens with computer-controlled ovens, and its 48 bakers must learn to operate them. The oven manufacturer offers a three-day course at its training centre for \$650 per person. While bakers are on the course, CB must hire agency bakers at \$220 per baker per day to maintain output.
+CB is considering two options:
+- Option A: send all 48 bakers on the manufacturer's course.
+- Option B: send its 6 shift supervisors on the course; they then train the other bakers on the job over four weeks. During these four weeks output is expected to be 5% lower than normal. CB's weekly sales revenue is \$96 000.
+Several supervisors have said they are "bakers, not teachers". CB's contracts with supermarkets include financial penalties for late deliveries.
+(a) Define the term *on-the-job training*. [2]
+(b) Calculate the total cost of Option A. [2]
+(c) Explain two risks to CB of choosing Option B. [4]
+(d) Recommend which option CB should choose. [10]
+= (a) Training that takes place at the workplace while the employee is doing the job [1], e.g. by working alongside or being coached by an experienced colleague [1].
+(b) Cost per baker = \$650 + 3 × \$220 = \$1 310 [1]; total = 48 × \$1 310 = \$62 880 [1].
+(c) Award [1] for each risk and [1] for development in the CB context, max [4]. For example:
+- The supervisors may lack the skills or willingness to teach ("bakers, not teachers") [1], so bakers may be trained poorly, leading to wasted batches or inconsistent bread [1].
+- Output may fall by more than 5% while supervisors divide their time between training and supervising [1], causing late deliveries and penalties from supermarkets [1].
+- Supervisors may pass on misunderstandings or shortcuts learned on a short course [1], with possible safety or warranty problems on expensive new equipment [1].
+(d) Award up to [10] using the level guide. Option A (all bakers on the course):
+- For: every baker is trained by the manufacturer's experts, so procedures are consistent and errors on the new ovens are less likely; agency staff protect output and therefore supermarket contracts.
+- Against: costs \$62 880; agency bakers may be less reliable, putting quality at risk during the three days of each course.
+Option B (train the trainers):
+- For: costs 6 × \$1 310 = \$7 860 plus lost revenue of 4 × \$96 000 × 5% = \$19 200, a total of \$27 060, saving \$35 820 compared with Option A; training happens on CB's own products and equipment; responsibility for training may motivate some supervisors.
+- Against: supervisors are reluctant; the 5% output loss is only an estimate and late-delivery penalties could exceed the saving; knowledge passed on second-hand may be incomplete.
+Conclusion: a justified recommendation, e.g. Option A, because consistent, expert training protects supermarket contracts and the extra \$35 820 is small relative to annual revenue of about \$5 million (52 × \$96 000); or Option B with some extra support, such as one trainer from the manufacturer visiting the bakery.
+Level guide: 1–2 isolated points, little use of the case; 3–4 some relevant points but one-sided or descriptive; 5–6 some balance and use of the case, recommendation weak or unsupported; 7–8 balanced, well-applied evaluation using the data, supported recommendation; 9–10 thorough and balanced, effective use of the data, substantiated recommendation.
+
+@st 18 Brisa Telecom
+Brisa Telecom (BT) employs 800 sales staff in its mobile-phone stores across the country of Valcora. At present each employee has one summative appraisal a year with their store manager, who gives a rating from 1 to 5; the rating decides the employee's annual bonus. In a staff survey, 520 sales staff described the current system as "unfair", mainly because ratings depend on "whether your manager likes you".
+The HR director proposes to replace the system with:
+- 360-degree feedback twice a year: each employee would receive written feedback from six reviewers (their manager, colleagues, staff they supervise where relevant, and regular business customers), and each review takes a reviewer about 25 minutes to complete;
+- monthly 15-minute formative check-ins with the store manager;
+- bonuses based on each store's sales targets instead of individual ratings.
+Store managers worry about the time the new system will take during busy trading periods.
+(a) Define the term *360-degree feedback*. [2]
+(b) Calculate the total number of hours per year that reviewers would spend completing 360-degree feedback. [2]
+(c) Explain two benefits to BT of introducing monthly formative check-ins. [4]
+(d) Evaluate the HR director's proposal. [10]
+= (a) An appraisal method in which an employee receives feedback on their performance from several sources [1], such as managers, colleagues, subordinates and customers, and often a self-assessment [1].
+(b) 800 × 6 × 25 × 2 = 240 000 minutes [1]; 240 000 ÷ 60 = 4 000 hours a year [1].
+(c) Award [1] for each benefit and [1] for development, max [4]. For example:
+- Problems are spotted and corrected early [1], rather than only at an annual review when it is too late to improve that year's results [1].
+- Regular contact and feedback can raise motivation and trust in the process [1], addressing the 65% of staff (520 ÷ 800) who see the current system as unfair [1].
+- Training needs are identified continuously [1], so staff improve their sales skills more quickly [1].
+(d) Award up to [10] using the level guide. For the proposal:
+- 360-degree feedback uses several viewpoints, so appraisal depends less on one manager's opinion; this targets the main complaint of 65% of staff.
+- Formative check-ins support development and may improve sales performance during the year.
+- Store-based bonuses encourage teamwork and remove the link between favouritism and pay.
+Against the proposal:
+- Time cost: 4 000 reviewer hours a year plus check-ins (800 staff × 12 × 15 minutes = 2 400 hours), much of it during busy periods.
+- Reviewers may be biased or uncomfortable criticising colleagues; customers may not give useful feedback.
+- Store-based bonuses may let weaker performers "free ride" and demotivate top sellers.
+- Change may be resisted by store managers, who would lose control over bonuses.
+Conclusion: a justified judgement, e.g. adopt formative check-ins and store bonuses but run 360-degree feedback once a year with fewer reviewers to reduce the time burden.
+Level guide: 1–2 isolated points, little use of the case; 3–4 some relevant points but one-sided or descriptive; 5–6 some balance and use of the case, judgement weak; 7–8 balanced, well-applied evaluation using the data, supported judgement; 9–10 thorough and balanced, effective use of the data, substantiated judgement.
+
+@st 18 Fenwick Textiles
+Fenwick Textiles (FT) makes curtains and bed linen in the town of Ashby Cross, where it is the largest employer. Cheaper imports have reduced orders, and FT has calculated that it must reduce its workforce from 400 to 340 within 12 months. Its labour turnover has averaged 8% a year, with a workforce of about 400. FT is considering three methods:
+- natural wastage: not replacing employees who leave;
+- voluntary redundancy: inviting employees to leave in return for an average payment of \$9 500 each;
+- compulsory redundancy: selecting employees using skills and attendance records.
+The trade union that represents most workers wants FT to cut working hours for everyone instead, so that "no one loses their job". Many of FT's most experienced machinists are close to retirement age.
+(a) Define the term *redundancy*. [2]
+(b) Calculate how many jobs FT could expect to lose through natural wastage in 12 months, and how many redundancies would still be needed. [2]
+(c) Explain two possible effects of redundancies on FT's remaining employees. [4]
+(d) Discuss how FT should reduce the size of its workforce. [10]
+= (a) The termination of employment because the job is no longer needed by the organisation [1], e.g. because of falling demand, restructuring or closure, rather than because of the employee's conduct or performance [1].
+(b) Natural wastage = 8% × 400 = 32 leavers [1]; redundancies still needed = 60 − 32 = 28 [1].
+(c) Award [1] for each effect and [1] for development, max [4]. For example:
+- Lower morale and job insecurity ("survivor syndrome") [1], which may reduce productivity and lead the best workers to look for jobs elsewhere [1].
+- Heavier workloads for those who remain [1], causing stress, more mistakes or absence [1].
+- Loss of trust in management, especially if selection seems unfair [1], possibly leading to conflict with the trade union [1].
+(d) Award up to [10] using the level guide. Possible points:
+- Natural wastage: cheapest and least painful, but 32 is only an estimate; in a town where FT is the largest employer, fewer workers may leave because alternative jobs are scarce. FT cannot choose who leaves, so skill gaps may appear.
+- Voluntary redundancy: 28 × \$9 500 = \$266 000 (compared with \$570 000 if all 60 jobs were cut this way); less conflict and fairer in workers' eyes; but the most employable workers may volunteer, and if the experienced machinists near retirement leave, FT loses key skills.
+- Compulsory redundancy: FT keeps the best workers, but it damages morale and FT's reputation in the town and is likely to be opposed by the union.
+- The union's reduced-hours proposal keeps skills and allows FT to expand again if demand recovers, but if the fall in demand is permanent it only delays job losses and cuts everyone's income.
+Conclusion: a justified judgement, e.g. combine natural wastage with targeted voluntary redundancy and protect key skills by asking experienced machinists to train younger staff before leaving.
+Level guide: 1–2 isolated points, little use of the case; 3–4 some relevant points but one-sided or descriptive; 5–6 some balance and use of the case, conclusion weak or unsupported; 7–8 balanced, well-applied discussion with a supported conclusion; 9–10 thorough and balanced, effective use of the data and context, substantiated judgement.
+
+@st 18 Grayson Legal
+Grayson Legal (GL) is a law firm with 120 staff in an expensive city-centre office in Marlow Quay. Its lease is due for renewal, and the managing partner, Tomas Reyes, proposes "hybrid working": every employee would telework two days a week and work in the office on the other three days. Staff would book desks when they come in, so GL could reduce the number of desks to match the number of staff in the office each day.
+Each desk costs GL \$4 200 a year in rent, energy and cleaning. GL would pay each employee a home-working allowance of \$600 a year. In a staff survey, 70% of staff welcomed the plan, but trainee lawyers worried that they would learn less without daily contact with senior lawyers. Client files are highly confidential.
+(a) Define the term *teleworking*. [2]
+(b) Assuming that staff spread their office days evenly across the five-day week, calculate GL's net annual saving from hybrid working. [2]
+(c) Explain two ways in which hybrid working could affect the motivation of GL's staff. [4]
+(d) Discuss whether GL should introduce hybrid working. [10]
+= (a) Working away from the employer's premises, usually from home [1], using information and communication technology to stay in contact with the organisation [1].
+(b) Staff in the office each day = 120 × 3 ÷ 5 = 72, so 48 desks are no longer needed; 48 × \$4 200 = \$201 600 [1]. Net saving = \$201 600 − (120 × \$600 = \$72 000) = \$129 600 [1].
+(c) Award [1] for each effect and [1] for development, max [4]. For example:
+- Greater autonomy and work–life balance, e.g. no commute two days a week [1], may raise motivation and loyalty, as 70% of staff welcomed the plan [1].
+- Trainees may feel isolated and lose learning opportunities [1], which could reduce their sense of belonging and their development, lowering motivation [1].
+- Hot-desking removes personal workspace [1], which some staff may see as a loss of status [1].
+(d) Award up to [10] using the level guide. For hybrid working:
+- Net saving of \$129 600 a year, plus a possible move to a smaller office when the lease is renewed.
+- Most staff support it; it may help recruitment and retention of lawyers who value flexibility.
+- Time saved commuting may raise productivity.
+Against hybrid working:
+- Trainees' development may suffer, affecting the firm's future quality; senior lawyers would need structured mentoring on office days.
+- Confidential client files at home raise data-security risks; secure IT systems would reduce the saving.
+- Team cohesion and informal knowledge-sharing may weaken; booking desks can be inconvenient.
+Conclusion: a justified judgement, e.g. introduce hybrid working with fixed "team days" when trainees and their supervisors are in the office together and invest part of the saving in secure IT.
+Level guide: 1–2 isolated points, little use of the case; 3–4 some relevant points but one-sided or descriptive; 5–6 some balance and use of the case, conclusion weak or unsupported; 7–8 balanced, well-applied discussion with a supported conclusion; 9–10 thorough and balanced, effective use of the data, substantiated judgement.
+
+@st 18 Swiftbite
+Swiftbite is a food-delivery platform operating in the city of Ondara. Its 2 000 riders are self-employed gig workers who decide when to log in to the app. They are paid \$4.10 per delivery and receive no holiday pay or sick pay. Last year riders made 3.6 million deliveries.
+A court in a neighbouring country has ruled that riders for a similar platform are employees, and Ondara's government is considering a similar law. Swiftbite's managers are also worried that many riders log in only at quiet times, leaving too few riders on Friday and Saturday evenings, when customers complain about late deliveries.
+If Swiftbite employed its riders on part-time contracts with guaranteed hours, its rider costs would rise to the equivalent of \$5.00 per delivery, but it could schedule riders for peak times.
+(a) Define the term *gig economy*. [2]
+(b) Calculate the increase in Swiftbite's annual rider costs if it employed its riders, assuming the number of deliveries stays the same. [2]
+(c) Explain two benefits to Swiftbite of using self-employed gig workers. [4]
+(d) Discuss whether Swiftbite should employ its riders rather than use gig workers. [10]
+= (a) A labour market in which work consists of short-term, task-based jobs ("gigs") [1], usually done by self-employed workers who are paid per task and often found through digital platforms [1].
+(b) Increase per delivery = \$5.00 − \$4.10 = \$0.90 [1]; 3 600 000 × \$0.90 = \$3 240 000 a year [1].
+(c) Award [1] for each benefit and [1] for development, max [4]. For example:
+- Labour costs are variable: riders are paid only for deliveries made [1], so Swiftbite pays nothing when demand is low [1].
+- No employment costs such as holiday pay, sick pay or pensions [1], keeping costs at \$4.10 per delivery [1].
+- Fast expansion: new riders can join the app without a formal recruitment process [1], allowing Swiftbite to grow quickly [1].
+(d) Award up to [10] using the level guide. For employing riders:
+- Swiftbite can schedule riders for Friday and Saturday evenings, reducing late deliveries and complaints.
+- It prepares Swiftbite for a possible new law instead of being forced to change suddenly, and improves its reputation as a fair employer.
+- Employed riders may be more loyal and better trained, improving service.
+Against employing riders:
+- Costs rise by \$3 240 000 a year; Swiftbite may have to raise delivery fees or accept lower margins.
+- Guaranteed hours must be paid even when demand is low, so costs become less flexible.
+- Many riders value the freedom to choose when they work and may leave.
+Alternatives: keep gig workers but pay peak-time bonuses; offer a mix of employed core riders and gig riders.
+Conclusion: a justified judgement, e.g. employ a core of riders for peak periods and keep gig riders for flexible capacity, while monitoring the proposed law.
+Level guide: 1–2 isolated points, little use of the case; 3–4 some relevant points but one-sided or descriptive; 5–6 some balance and use of the case, conclusion weak or unsupported; 7–8 balanced, well-applied discussion with a supported conclusion; 9–10 thorough and balanced, effective use of the data, substantiated judgement.
+
+@st 8 Corbel Hospital
+Corbel Hospital employs 40 cleaners, each paid \$30 000 a year. Other employment costs (pension contributions, insurance and sick pay) add 20% to the cleaners' wage bill, and cleaning materials cost \$120 000 a year. A specialist company, Clarion Facility Services, has offered to clean the hospital for \$1 380 000 a year. Clarion would employ the cleaners it needs on its own terms and conditions. Some of Corbel's cleaners have worked at the hospital for over 20 years and know the infection-control procedures for each ward.
+(a) Define the term *outsourcing*. [2]
+(b) Calculate the annual saving if Corbel outsources its cleaning to Clarion. [2]
+(c) Explain two possible disadvantages to Corbel of outsourcing its cleaning. [4]
+= (a) Transferring a business activity that was previously done in-house [1] to an external organisation that specialises in it [1].
+(b) In-house cost = 40 × \$30 000 = \$1 200 000 + 20% (\$240 000) + \$120 000 = \$1 560 000 [1]; saving = \$1 560 000 − \$1 380 000 = \$180 000 [1].
+(c) Award [1] for each disadvantage and [1] for development, max [4]. For example:
+- Loss of control over quality [1]: Clarion's staff may not follow the ward-specific infection-control procedures, putting patients at risk and damaging the hospital's reputation [1].
+- Loss of experienced staff and their knowledge [1], because long-serving cleaners may leave if Clarion offers worse terms and conditions [1].
+- Lower morale among other hospital staff who fear their jobs may be outsourced next [1].

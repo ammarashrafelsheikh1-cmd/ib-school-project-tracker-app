@@ -1,0 +1,458 @@
+title: A Doll's House (Henrik Ibsen)
+subject: IB English A: Language and Literature HL · Paper 2 literary work
+note: English translations differ in wording; quotations here follow common translations, so learn the version used in your class edition. Questions test knowledge of key moments, characters, symbols and dramatic choices, and how to use them in a comparative essay.
+intro: Three acts, one room, three days of Christmas: Ibsen compresses years of hidden debt and performance into a tight realist drama.
+intro: Key moments: the macaroons; Kristine's arrival; Krogstad's threat; the stripped tree; Rank's declaration; the tarantella; the letter; "I'm saved!"; the final discussion; the door.
+intro: Key symbols: macaroons, the Christmas tree, the letterbox, the tarantella and costume, Rank's black-cross cards, the change of clothes, the door.
+intro: Analyse it as theatre: stage directions, props, movement, costume and dramatic irony shape what the audience sees and knows.
+
+@mc
+When was A Doll's House first published and performed, and by whom was it written?
+A. 1879, by Henrik Ibsen
+B. 1891, by Henrik Ibsen
+C. 1879, by August Strindberg
+D. 1904, by Anton Chekhov
+= A | Ibsen's play was published and first performed in 1879, in Copenhagen. Its ending, a wife leaving her husband and children, caused controversy across Europe.
+
+@mc
+Where and when does the action of A Doll's House take place?
+A. In the Helmers' living room, over three days at Christmas
+B. In the Helmers' living room, over a single evening at New Year
+C. In several rooms of the Helmers' flat, over one week in spring
+D. In the bank and the Helmers' flat, over a month in winter
+= A | The single room and the compressed Christmas timeframe concentrate the pressure on Nora. The home itself becomes the "doll's house" of the title.
+
+@mc
+How did Nora obtain the money years before the play begins?
+A. She borrowed it from Krogstad, forging Torvald's signature while he was ill.
+B. She borrowed it from Krogstad, forging her father's signature as guarantor.
+C. She borrowed it from Dr Rank, who has never asked her to repay any of it.
+D. Her father gave it to her shortly before he died.
+= B | A wife could not then borrow without a man's consent. Nora forged her dying father's signature. Torvald believes the money came from her father, which is the cover story she has maintained.
+
+@mc
+Why did Nora need the money?
+A. To pay off the debts her father left behind after his death
+B. To fund Torvald's studies for his law examinations
+C. To fund a year in Italy that doctors said would save Torvald's life
+D. To pay for the doctors and nursing her father needed in his last illness
+= C | Nora's crime was an act of love, hidden to protect Torvald's pride. That he could never accept being rescued by his wife is central to the play's critique of marriage.
+
+@mc
+How has Nora been secretly repaying the loan?
+A. By selling, piece by piece, the jewellery she inherited from her mother
+B. By borrowing small sums from Kristine and Dr Rank over several years
+C. By giving piano lessons to the neighbours' children while Torvald was out at work
+D. By saving from her housekeeping and clothes money and copying documents at night
+= D | Nora tells Kristine that earning money felt almost like being a man. The detail shows her competence and pride, which contradict Torvald's view of her as a "spendthrift".
+
+@mc
+In many translations, which names does Torvald use for Nora early in the play?
+A. "dear wife", "partner" and "my good friend"
+B. "little skylark", "squirrel" and "spendthrift"
+C. "little lamb", "kitten" and "princess"
+D. "Mrs Helmer", "madam" and "my dear"
+= B | The diminutive animal names infantilise Nora and present her as a pet, which helps the audience see the marriage as unequal from the first scene.
+
+@mc
+What does Nora do with the macaroons in Act 1?
+A. She eats them openly in defiance of Torvald's ban.
+B. She offers them to Torvald, who refuses because he dislikes sweets.
+C. She eats them secretly and denies it when Torvald asks.
+D. She buys them for the children's Christmas party.
+= C | The small deception over a forbidden sweet shows that lying has become a habit under Torvald's control, and it foreshadows the larger secret. (Later she offers them to Rank and Kristine, pretending Kristine brought them.)
+
+@mc
+Why did Kristine Linde marry her late husband?
+A. To support her invalid mother and two younger brothers
+B. Because her father arranged the marriage to pay his debts
+C. Out of love, against her family's wishes
+D. To escape an engagement to Krogstad, whom her family disliked
+= A | Kristine's sacrifice parallels Nora's and highlights women's economic dependence. It also explains why she broke off her relationship with Krogstad.
+
+@mc
+Which description of Krogstad is accurate?
+A. A bachelor seeking revenge on Nora because she once turned down his proposal of marriage
+B. A former bank manager dismissed for embezzlement who now wants Torvald's new post
+C. Torvald's business partner, who lent money to save the bank
+D. A widower with a past forgery who needs his job to rebuild respectability for his sons
+= D | Krogstad is more sympathetic than a simple villain. His past crime mirrors Nora's, and his desperation drives the blackmail.
+
+@mc
+Besides Krogstad's past, which reason does Torvald give for wanting to dismiss him?
+A. Krogstad has recently been caught taking money from the bank's accounts.
+B. Krogstad, an old acquaintance, calls him by his first name in front of staff.
+C. Krogstad insulted Nora in public at a Christmas party the previous year.
+D. Krogstad refused to work late at the bank on Christmas Eve when instructed to.
+= B | The petty reason exposes Torvald's vanity and concern for status, which Nora later recognises as typical of him.
+
+@mc
+What is Dr Rank's illness, and how will he signal that his death is near?
+A. Tuberculosis caught from a patient; a farewell letter to Torvald
+B. A heart condition; he will stop his daily visits without explanation
+C. An inherited spinal disease; a visiting card marked with a black cross
+D. Cancer; he will ask Nora to dance the tarantella for him once more
+= C | Rank's illness is linked to his father's dissipation. The theme of inherited corruption echoes Torvald's claims about parents and children, and the black-cross card is a quiet, dignified farewell.
+
+@mc
+At the start of Act 2, how do the stage directions present the Christmas tree, and what does this suggest?
+A. Freshly lit and fully decorated, suggesting that the family's happiness is secure
+B. Stripped of ornaments, candles burnt down, suggesting Nora's composure is unravelling
+C. Knocked over by the children at play, suggesting a chaotic and badly run household
+D. Moved out of the room entirely, suggesting that the family's Christmas has been cancelled
+= B | The tree, decorated for display in Act 1, mirrors Nora: once the secret threatens to come out, the festive façade is dishevelled.
+
+@mc
+Why does Nora dance the tarantella so wildly at the end of Act 2?
+A. To keep Torvald away from the letterbox, while expressing her terror
+B. Because Torvald insists she impress his new colleagues at the ball
+C. To distract Dr Rank from her earlier request for money
+D. To celebrate her belief that Krogstad has withdrawn his threat
+= A | The dance, traditionally linked to curing a tarantula's poison, becomes a desperate performance under Torvald's direction: a distraction and a release of panic.
+
+@mc
+Who has the key to the letterbox, and what does this suggest?
+A. Nora alone; her secret control of the household
+B. Both spouses; their equal partnership
+C. The maid Helene; the servants' knowledge of family secrets
+D. Torvald alone; his control of the household's communication
+= D | The locked letterbox, visible but inaccessible to Nora, holds her fate. It is a strong image of patriarchal control.
+
+@mc
+What does Kristine decide about Krogstad's letter in Act 3?
+A. She persuades Krogstad to ask Torvald to hand it back to him unread.
+B. She takes the letter from the box herself and burns it in the stove.
+C. She persuades Krogstad to leave it, because Torvald must learn the truth.
+D. She tells Torvald about the forgery herself before he reads the letter.
+= C | Kristine believes the marriage cannot continue on lies. Her choice makes the crisis, and Nora's awakening, unavoidable.
+
+@mc
+How does Torvald react when he first reads Krogstad's letter?
+A. He offers to take the whole blame on himself, exactly as Nora had hoped he would.
+B. He calls her a hypocrite, a liar and a criminal, unfit to bring up the children.
+C. He says nothing at all and leaves the house at once to go and confront Krogstad.
+D. He forgives her immediately but insists that she must leave the house tonight.
+= B | His outburst reveals that he cares most about his reputation and himself, which destroys Nora's hope of "the wonderful thing".
+
+@mc
+When the second letter arrives returning the bond, what does Torvald exclaim, in many translations?
+A. "We're saved! Nora, we're saved!"
+B. "Thank God, you are safe!"
+C. "It's over, my little skylark."
+D. "I'm saved! Nora, I'm saved!"
+= D | The first-person singular reveals his self-centredness. When Nora asks about herself, his afterthought ("You too, of course") confirms it.
+
+@mc
+What was "the wonderful thing" Nora hoped would happen?
+A. That Krogstad would return the bond and the secret would stay hidden
+B. That Torvald would take the blame on himself to protect her
+C. That Dr Rank would lend her the money to repay the debt
+D. That her father's estate would pay off the loan
+= B | Nora believed Torvald's heroic declarations. His actual response shows her that the marriage was built on an illusion.
+
+@mc
+In the final discussion, what does Nora mean when she calls herself her father's "doll-child" and Torvald's "doll-wife"?
+A. She has enjoyed being pampered by both men and wishes it could continue.
+B. She has been a plaything passed from father to husband, without a self of her own.
+C. She is referring to the fancy-dress costume that Torvald chose and had made for her.
+D. She has treated both men as dolls, flattering them in order to get her own way.
+= B | The image links to the title and to the children, whom Nora now sees as her own "dolls". She recognises a cycle of dependence she must break.
+
+@mc
+When Torvald insists that she is before all else a wife and mother, what does Nora reply, in many translations?
+A. That before all else she is a mother, and must protect her children from him
+B. That she now owes no duties to anyone at all
+C. That before all else she is a wife, but no longer his wife
+D. That before all else she is a human being, or must try to become one
+= D | Nora claims an identity prior to her social roles. This is the philosophical heart of the ending.
+
+@mc
+What is the final stage direction of the play?
+A. Torvald collapses into a chair as the lights fade.
+B. Nora returns to look at her sleeping children.
+C. The children's voices are heard calling for their mother.
+D. The sound of a door slamming shut is heard from below.
+= D | The offstage sound, rather than a visible exit, leaves Torvald, and the audience, with the force of an irreversible decision.
+
+@mc
+Just before Nora leaves, what does Torvald still cling to?
+A. The hope that "the most wonderful thing of all" might still one day happen
+B. The belief that Nora will return once she has calmed down overnight
+C. The hope that Kristine will persuade Nora to stay with him after all
+D. The belief that the children will persuade Nora to come back to the house
+= A | Torvald's last words repeat Nora's phrase as a question. The door slam answers him and denies the audience a reconciliation.
+
+@mc
+What does Nora change into before the final discussion?
+A. A travelling cloak over her fancy-dress costume
+B. Her wedding dress
+C. Her everyday clothes
+D. A black mourning dress
+= C | Taking off the Neapolitan costume chosen for Torvald's pleasure marks Nora's shift from performer to person.
+
+@mc
+How does Anne-Marie's backstory relate to Nora's situation?
+A. She was once dismissed by Torvald, which shows his harshness towards servants.
+B. She was also Kristine's nurse, which links the two old friends' childhoods.
+C. She secretly lent Nora part of the money, which shows loyalty across social classes.
+D. Poor and unmarried, she gave up her child to nurse Nora, foreshadowing Nora leaving hers.
+= D | Nora asks Anne-Marie in Act 2 how she could leave her child. The parallel prepares the audience for Nora's choice and widens the critique to class.
+
+@mc
+In Act 1, Torvald declares that a deceitful mother poisons her children. Why is this dramatic irony?
+A. The audience knows Torvald himself once forged a document as a young clerk.
+B. The audience knows Krogstad is listening behind the door and will repeat it all.
+C. The audience knows Nora has committed forgery, so his words unknowingly condemn her.
+D. The audience knows the children are overhearing every word from the next room.
+= C | The audience's knowledge makes his moralising painful and shows how Nora absorbs his judgement, deepening her despair in Act 2.
+
+@mc
+In what way is Krogstad a parallel to Nora?
+A. Both committed forgery out of need, but only Krogstad was publicly punished.
+B. Both are widowed parents who are trying to protect their young children's future.
+C. Both are loved by Kristine, who must finally choose which of them to stand by.
+D. Both secretly want Torvald's new position as manager of the bank for themselves.
+= A | The parallel shows how status and gender shape judgement. Krogstad's redemption through Kristine offers a different model of a relationship.
+
+@mc
+At the end of Act 2, Nora calculates that she has "thirty-one hours to live". What does this reveal?
+A. She is counting down the hours until Krogstad's final deadline for repaying the loan.
+B. She is contemplating suicide after the ball if "the wonderful thing" does not happen.
+C. She is calculating exactly when Torvald will receive his first salary as bank manager.
+D. She plans to leave the house secretly before the ball, while Torvald is out.
+= B | The countdown heightens tension and shows how trapped Nora feels, while the audience fears for her life.
+
+@mc
+After the ball, Torvald tells Nora he often wishes she were threatened by some great danger so that he could risk everything to save her. Why is this ironic?
+A. He says it to Dr Rank, not to Nora, so she never hears his promise.
+B. He already knows about the forgery and is secretly testing her honesty.
+C. He is already reading Krogstad's letter aloud as he speaks to her.
+D. Real danger arrives within minutes, and he thinks only of himself.
+= D | His heroic fantasy is immediately contradicted by his self-protective reaction, so the audience sees that his "love" is a self-flattering performance.
+
+@mc
+Why did Ibsen write an alternative ending for an early German production?
+A. The lead actress refused to play a mother who leaves her children; Nora stays instead.
+B. Censors objected to a wife committing forgery; in the new ending Krogstad is the forger.
+C. Audiences wanted a villain punished; in the new ending Torvald is arrested and disgraced.
+D. The theatre wanted a longer evening, so Ibsen added a fourth act set a year later.
+= A | Ibsen wrote the version under pressure and himself condemned it. The episode shows how shocking the original ending was and why he regarded it as essential.
+
+@mc
+Which real-life case is often cited as an inspiration for the play?
+A. Laura Kieler, who secretly borrowed for her sick husband's cure and was harshly treated
+B. A Christiania banker who was imprisoned for forging his own clients' signatures on loans
+C. A Danish actress who left her husband and children for a career on the Copenhagen stage
+D. A Norwegian merchant ruined after co-signing a loan for a friend who then fled abroad
+= A | Kieler's story gave Ibsen material for Nora's dilemma. Such context is useful in Paper 2 only if it serves the question.
+
+@mc
+In an 1898 speech to a women's rights association, Ibsen said he had not consciously worked for the women's cause. What did he say his aim had been?
+A. To argue for women's right to vote in Norwegian national elections
+B. To criticise the institution of marriage itself and call for its reform
+C. To describe humanity rather than to promote a political movement
+D. To defend Nora's decision to leave her husband and her children
+= C | This supports reading the play as a broader drama about selfhood, though most audiences still see it as a landmark of feminist theatre.
+
+@mc
+Which dramatic movement is A Doll's House most closely associated with?
+A. Realism
+B. Theatre of the Absurd
+C. Expressionism
+D. Romantic verse drama
+= A | Ibsen's realism (ordinary middle-class characters, everyday speech, a recognisable home) invited audiences to see their own lives on stage, which made his critique harder to dismiss.
+
+@mc
+Ibsen uses features of the "well-made play" (a secret, a letter, rising suspense, a reversal). How does the ending depart from that tradition?
+A. It reveals the true villain's identity only in the very last scene, as a surprise.
+B. It resolves the crisis through a sudden inheritance that pays off all the debts.
+C. It turns to a serious discussion and ends in separation, not reconciliation.
+D. It ends with the heroine's death, which punishes her for her forgery.
+= C | George Bernard Shaw praised this turn to "discussion". The play's structure refuses the comforting resolution audiences expected.
+
+@mc
+Why does Nora refuse to ask Dr Rank for money after he declares his love?
+A. She learns that he has already lent all his spare money to Krogstad.
+B. Torvald has forbidden her to borrow money from any of their friends.
+C. Using his feelings to obtain money would feel dishonest to her.
+D. Rank tells her that he has lost most of his fortune on bad investments.
+= C | The scene shows Nora's integrity and moral sensitivity, which complicate Torvald's view of her as frivolous.
+
+@mc
+In Act 1, Nora tells Rank and Kristine she would love to say a curse in front of Torvald. What does this reveal?
+A. Her contempt for Dr Rank's company and his gloomy talk of death
+B. Her suppressed wish to rebel against the polite role she must play
+C. Her fear of what Krogstad might reveal to Torvald about the loan
+D. Her habit of shocking guests so that she will seem daring and modern
+= B | The playful moment foreshadows the final scene, in which Nora at last speaks openly to Torvald.
+
+@mc
+What does Torvald do with the returned bond in Act 3?
+A. He locks it in his desk as evidence against Krogstad.
+B. He returns it to Krogstad with a letter of thanks.
+C. He gives it to Nora so she can destroy it herself.
+D. He tears it up and burns it in the stove.
+= D | Burning the bond destroys the evidence but not what Nora has learned. Torvald thinks the crisis is over just as the real one begins.
+
+@mc
+How does Nora's way of speaking change in the final scene?
+A. Her exclamations and coaxing give way to calm, direct, reasoned statements.
+B. She becomes hysterical and can only speak in broken, half-finished sentences.
+C. She adopts Torvald's pet names for her and mockingly turns them against him.
+D. She speaks mostly in asides and soliloquies addressed to the audience.
+= A | The change in register is a dramatic choice: the audience hears Nora's transformation before she leaves.
+
+@mc
+What happens between Kristine and Krogstad in Act 3?
+A. Kristine refuses him because of his past forgery.
+B. They agree to leave town together before the truth comes out.
+C. Krogstad proposes, but Kristine says she must care for her brothers.
+D. They renew their relationship and plan a life together based on honesty.
+= D | Their relationship, founded on truth and shared work, is a foil to the Helmers' marriage of illusion.
+
+@mc
+Before leaving, Nora returns Torvald's wedding ring and asks for hers. What does this signify?
+A. A hope that they might marry again in the future
+B. A formal, mutual release from the marriage's obligations
+C. A practical step so she can sell the rings for travel money
+D. A return of gifts that originally came from her father
+= B | The exchange makes the separation concrete. In the play's context, a wife ending a marriage herself was a radical image.
+
+@mc
+What costume does Nora wear for the fancy-dress ball, and why is it significant?
+A. A shepherdess costume she sewed herself, showing her creativity and independence
+B. A plain black dress, foreshadowing the mourning that will follow Dr Rank's death
+C. A Neapolitan fisher-girl costume Torvald chose, making her a doll performing for him
+D. A sailor's costume, recalling the voyage to Italy that saved Torvald's life
+= C | The costume links the dance, Italy (where the secret loan began) and Torvald's possessive fantasies, so it is a rich symbol of performance.
+
+@sa 2
+Explain the significance of the macaroons as a symbol.
+= They represent Nora's small acts of rebellion and pleasure within Torvald's controlling rules [1]. Her lie about them shows how deception has become habitual for her, and it foreshadows the larger secret of the loan [1].
+
+@sa 3
+Explain how Ibsen uses the Christmas tree across Acts 1 and 2.
+= Award up to [3]:
+- In Act 1 Nora has the tree hidden until it is decorated, presenting the home as a festive, well-arranged display [1].
+- At the start of Act 2 the stage directions show it stripped and dishevelled, with burnt-down candles [1].
+- The tree mirrors Nora's state: her composure is fraying after Krogstad's threat, and the domestic illusion is visibly decaying [1].
+
+@sa 2
+Explain the dramatic function of the tarantella.
+= Plot: it delays Torvald from opening the letterbox and builds suspense [1]. Character and theme: the frenzied dance, coached and controlled by Torvald, expresses Nora's terror and desperation; a dance linked to curing poison suggests her wish to expel the "poison" of her secret [1].
+
+@sa 2
+Explain the significance of Torvald's line "I'm saved!" and what follows.
+= The first-person singular reveals that his first concern is himself, not Nora [1]. When Nora asks "And I?" and he replies "You too, of course", the afterthought confirms her marginal place in his thinking and completes her disillusionment [1].
+
+@sa 2
+Explain why Nora changes out of her costume before the final discussion.
+= The costume represents the role she has played for Torvald's pleasure [1]. Changing into everyday clothes visually marks the end of the performance and her decision to face reality and her husband as an equal [1].
+
+@sa 3
+Explain how the relationship between Kristine and Krogstad works as a foil to the Helmers' marriage.
+= Award up to [3]:
+- Kristine and Krogstad come together through honesty about their pasts and mutual need: Kristine proposes that two survivors of a shipwreck join forces [1].
+- They meet as equals who choose each other knowing the truth [1].
+- In contrast, the Helmers' marriage rests on illusion, roles and Torvald's dominance; the foil helps the audience see what is missing in the Helmers' home [1].
+
+@sa 2
+Explain how Dr Rank's illness connects to the play's concerns.
+= His disease is inherited from his father's dissipation, which shows the idea of children paying for parents' sins [1]. This echoes Torvald's claim that a deceitful mother poisons her children, which deepens Nora's fear that her secret could corrupt her own children [1].
+
+@sa 2
+Explain why Ibsen ends the play with an offstage sound rather than showing Nora's exit.
+= The door slam is heard, not seen, so the audience shares Torvald's position, left alone in the room with the consequence [1]. The sharp sound gives the decision finality and force, a theatrical "full stop" that denies reconciliation and was famously described as echoing through Europe's theatres [1].
+
+@sa 2
+Explain the effect of Ibsen confining the action to one room.
+= The single set makes the home claustrophobic, mirroring Nora's confinement within her marriage and social role [1]. Characters' entrances and exits (visitors, letters) bring the outside world's pressures into this enclosed space, building tension [1].
+
+@sa 2
+Explain the effect of Torvald's pet names for Nora.
+= Diminutive, animal names (skylark, squirrel) reduce Nora to a pet or plaything, which shows his condescension and control [1]. The audience hears these names change in meaning as the play progresses: affectionate at first, then clearly infantilising once Nora's competence is revealed [1].
+
+@sa 2
+Explain the meaning of Nora's "wonderful thing" and why it matters to the ending.
+= She hoped Torvald would sacrifice himself by taking the blame for her forgery, proving his love [1]. When he fails, the illusion collapses; at the end she says it would take "the most wonderful thing of all" for them to have a real marriage, which ties the ending to this lost hope [1].
+
+@sa 3
+Explain how letters function in A Doll's House.
+= Award up to [3]:
+- Letters drive the plot: Krogstad's letter of exposure and his second letter returning the bond [1].
+- The letterbox, locked with Torvald's key, makes written information a visible threat on stage that builds suspense [1].
+- Letters also carry the play's interest in truth: the written evidence of Nora's forgery, and Kristine's insistence that the letter be read so that the truth comes out [1].
+
+@sa 2
+Explain why the ending shocked many audiences in 1879.
+= A wife and mother leaving her husband and children voluntarily violated deep social and religious expectations of women's duty [1]. The play presents her choice as a moral necessity rather than a sin, challenging audiences' assumptions about marriage [1].
+
+@sa 2
+Explain how the play can be read as being about individual selfhood as well as women's rights.
+= Nora claims to be "before all else... a human being", which suggests a universal right to self-determination beyond gender [1]. Torvald is also trapped by social roles (reputation, masculinity), so the play can be read as a critique of any society that values appearances over authentic identity [1].
+
+@sa 2
+Explain the role of money in A Doll's House.
+= Money exposes power: Nora cannot borrow without a man's consent, and Torvald controls the household finances [1]. Money also drives the plot (the loan, Torvald's new salary, Krogstad's job) and shows how economic dependence shapes women's choices (Nora, Kristine, Anne-Marie) [1].
+
+@sa 2
+Explain how Nora's pride in her copying work complicates the image of her as a "spendthrift".
+= She tells Kristine that earning money felt "almost like being a man", which reveals competence, effort and pride [1]. The audience realises that Torvald's label is false, so his view of her as a frivolous child says more about his assumptions than about her [1].
+
+@sa 2
+Explain the dramatic irony in Torvald's fantasy of saving Nora from danger in Act 3.
+= He imagines risking everything for her moments before reading Krogstad's letter [1]. When real danger arrives, he thinks only of himself, so the audience recognises his heroic language as empty self-flattery [1].
+
+@sa 2
+Explain the significance of the title A Doll's House.
+= It suggests a home that is a pretty, artificial display in which Nora is a doll, controlled and posed by her father and then her husband [1]. By the end the title becomes ironic and critical: the "house" is not a real home, and its inhabitants have been playing roles [1].
+
+@sa 2
+Explain how Ibsen uses Anne-Marie to widen the play's social critique.
+= Anne-Marie's sacrifice of her own child to earn a living shows that working-class women also lack choices [1]. The parallel foreshadows Nora's departure and complicates it: Nora leaves her children in the care of the same woman society once forced to give up her own [1].
+
+@sa 3
+In the final scene, Nora tells Torvald that their home has been "nothing but a playroom". Explain the significance of this image.
+= Award up to [3]:
+- The metaphor extends the doll imagery: the home is a nursery, a space for play, not adult partnership [1].
+- It implies that neither spouse has taken the marriage seriously as a relationship of equals; Nora played and Torvald played with her [1].
+- It extends to the children: Nora now sees that she has treated them as dolls too, which justifies her decision to leave to educate herself first [1].
+
+@st 8 The opening of Act 1
+Recall the opening scene of the play: Nora returns with Christmas parcels, tips the porter generously, eats macaroons secretly, and greets Torvald, who calls her his "skylark" and "squirrel" and teases her about spending.
+(a) Explain how the opening establishes Nora's character. [3]
+(b) Explain how the opening establishes the dynamics of the marriage. [3]
+(c) Explain one way the opening foreshadows later events. [2]
+= (a) Award up to [3]: her generosity and excitement (the large tip; the many presents) [1]; her secretive habits (hiding the macaroons) [1]; her playful, coaxing manner, which appears childlike but is partly a strategy for managing Torvald [1].
+(b) Award up to [3]: Torvald's pet names show condescension [1]; his lectures about money and debt establish his control and values [1]; Nora's flattery and play-acting show that she performs a role to keep the peace [1].
+(c) Award up to [2] for a valid example with explanation, e.g. the macaroon lie foreshadows the hidden loan and its exposure [1]; Torvald's horror of debt foreshadows his reaction to the forgery [1].
+
+@st 8 The final confrontation
+(a) Explain how Ibsen changes the rhythm and staging of the play in the final discussion. [2]
+(b) Explain Nora's reasons for leaving, using two specific references. [4]
+(c) Evaluate the effectiveness of ending without reconciliation. [2]
+= (a) Nora asks Torvald to sit down for their first serious conversation; the action slows into sustained dialogue between seated characters, a contrast with the earlier frantic movement and comic exchanges [1]. The change in register (calm, direct speech) makes the audience listen to argument rather than wait for plot [1].
+(b) Award [2] per reason with reference ([1] reason, [1] reference), e.g.:
+- She realises she has been a doll passed from father to husband: "doll-child" / "doll-wife"; "our home has been nothing but a playroom".
+- She must educate herself before she can raise children or be a true wife: she says she must try to become "a human being" first.
+- Torvald's reaction proved the marriage was false: "I'm saved!"; his concern for appearances and his failure to perform "the wonderful thing".
+(c) Award up to [2]: the lack of reconciliation forces the audience to confront the issues rather than be comforted [1]; balanced evaluation, e.g. some audiences found it unconvincing or harsh, which is why a softened German ending was staged, but that controversy shows the ending's power [1].
+
+@st 8 Symbols across the play
+(a) Choose two of these symbols: the letterbox, the tarantella costume, Rank's black-cross cards. For each, explain what it represents. [4]
+(b) Explain how one of your chosen symbols develops across the play. [2]
+(c) Explain how this symbol could be compared with an object in The Things They Carried. [2]
+= (a) Award [2] per symbol ([1] meaning, [1] supporting explanation), e.g.:
+- Letterbox: Torvald's control of information and the household (he holds the key); the hidden truth waiting to be revealed.
+- Tarantella costume: performance for Torvald's pleasure; Nora as an exotic doll; the Italian trip at the root of her secret.
+- Black-cross cards: Rank's death and dignity; the shadow of mortality and inherited corruption over the house.
+(b) Award up to [2] for development, e.g. the letterbox is mentioned as ordinary in Act 1, becomes a source of dread once Krogstad's letter is dropped in at the end of Act 2, and is finally opened by Torvald, releasing the crisis [2].
+(c) Award up to [2] for a valid comparison, e.g. like the letterbox, the letters and photographs Jimmy Cross carries hold private hopes and fears; both objects contain truths that change the characters when confronted [1]. Difference: the letterbox is a fixed, domestic object of control, whereas O'Brien's objects are carried, physical and emotional weights [1].
+
+@st 8 Kristine Linde as a character
+(a) Explain what Kristine's backstory reveals about women's lives in the play's society. [2]
+(b) Explain how Kristine acts as a catalyst for the play's climax. [3]
+(c) Explain how Kristine's view of work and independence differs from Nora's at the start of the play. [3]
+= (a) She married for money to support her mother and brothers, then was left with nothing [1]. Her story shows women's economic dependence and the sacrifices expected of them [1].
+(b) Award up to [3]: Nora's request leads Torvald to give her Krogstad's job, triggering his blackmail [1]; in Act 3 she persuades Krogstad not to recall his letter [1]; she believes the Helmers need the truth, so she ensures the crisis that forces Nora's awakening [1].
+(c) Award up to [3]: Kristine has worked hard and values work as giving her life purpose [1]; Nora initially sees her secret work as a playful adventure and enjoys being looked after [1]; by the end Nora adopts something like Kristine's view, choosing independence and self-education [1].

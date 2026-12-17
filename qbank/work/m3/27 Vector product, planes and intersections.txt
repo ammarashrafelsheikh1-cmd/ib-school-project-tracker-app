@@ -1,0 +1,247 @@
+title: Vector product, planes and intersections
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: AHL 3.16–3.18: the vector product and its use for areas, vector and Cartesian equations of planes, intersections of a line with a plane and of two or three planes, and angles between lines and planes. All questions in this file are additional higher level content. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given.
+intro: $\mathbf{v}\times\mathbf{w}=\begin{pmatrix}v_2w_3-v_3w_2\\v_3w_1-v_1w_3\\v_1w_2-v_2w_1\end{pmatrix}$ is perpendicular to both $\mathbf{v}$ and $\mathbf{w}$, with $|\mathbf{v}\times\mathbf{w}|=|\mathbf{v}||\mathbf{w}|\sin\theta$ and $\mathbf{w}\times\mathbf{v}=-\mathbf{v}\times\mathbf{w}$.
+intro: Area of a parallelogram with sides $\mathbf{v}$, $\mathbf{w}$ is $|\mathbf{v}\times\mathbf{w}|$; area of a triangle is $\tfrac12|\mathbf{v}\times\mathbf{w}|$.
+intro: Plane: $\mathbf{r}=\mathbf{a}+\lambda\mathbf{b}+\mu\mathbf{c}$; normal $\mathbf{n}=\mathbf{b}\times\mathbf{c}$; $\mathbf{r}\cdot\mathbf{n}=\mathbf{a}\cdot\mathbf{n}$; Cartesian form $ax+by+cz=d$ with normal $\begin{pmatrix}a\\b\\c\end{pmatrix}$.
+intro: Angle between a line (direction $\mathbf{b}$) and a plane (normal $\mathbf{n}$): $\sin\theta=\dfrac{|\mathbf{b}\cdot\mathbf{n}|}{|\mathbf{b}||\mathbf{n}|}$. Angle between two planes: the acute angle between their normals.
+intro: Two non-parallel planes meet in a line with direction $\mathbf{n}_1\times\mathbf{n}_2$. Three planes meet in a point, a line, a plane, or not at all; solve the system (by elimination or GDC) and interpret.
+
+@mc
+(AHL) [No calculator] What is $\begin{pmatrix}1\\2\\3\end{pmatrix}\times\begin{pmatrix}4\\5\\6\end{pmatrix}$?
+A. $\begin{pmatrix}3\\-6\\3\end{pmatrix}$
+B. $\begin{pmatrix}-3\\6\\-3\end{pmatrix}$
+C. $\begin{pmatrix}-3\\-6\\-3\end{pmatrix}$
+D. $\begin{pmatrix}4\\10\\18\end{pmatrix}$
+= B | Components: $2\times6-3\times5=-3$, $3\times4-1\times6=6$, $1\times5-2\times4=-3$. $\begin{pmatrix}3\\-6\\3\end{pmatrix}$ is the product in the reverse order, $\begin{pmatrix}-3\\-6\\-3\end{pmatrix}$ has the usual sign error in the middle component, and $\begin{pmatrix}4\\10\\18\end{pmatrix}$ multiplies corresponding components, which is not a vector product.
+
+@mc
+(AHL) [No calculator] In triangle $ABC$, $\overrightarrow{AB}=\begin{pmatrix}2\\0\\1\end{pmatrix}$ and $\overrightarrow{AC}=\begin{pmatrix}0\\3\\0\end{pmatrix}$. What is the area of the triangle?
+A. $3$
+B. $\dfrac{3\sqrt5}{2}$
+C. $3\sqrt5$
+D. $\dfrac{45}{2}$
+= B | $\overrightarrow{AB}\times\overrightarrow{AC}=\begin{pmatrix}-3\\0\\6\end{pmatrix}$, with magnitude $\sqrt{45}=3\sqrt5$, so the area is $\tfrac12\times3\sqrt5$. $3\sqrt5$ is the area of the parallelogram (no $\tfrac12$), $\tfrac{45}{2}$ uses the squared magnitude, and $3$ ignores the $z$-component of $\overrightarrow{AB}$.
+
+@mc
+(AHL) [No calculator] Which plane passes through $(1,0,2)$ and is perpendicular to the line $\mathbf{r}=\begin{pmatrix}1\\0\\2\end{pmatrix}+t\begin{pmatrix}2\\-1\\3\end{pmatrix}$?
+A. $x+2z=5$
+B. $2x+y+3z=8$
+C. $2x-y+3z=8$
+D. $2x-y+3z=0$
+= C | The direction of the line is a normal to the plane, so the plane is $2x-y+3z=d$, and $(1,0,2)$ gives $d=2+6=8$. $x+2z=5$ uses the point as the normal, $2x+y+3z=8$ has a sign error in the normal, and $2x-y+3z=0$ has the right normal but passes through the origin instead of $(1,0,2)$.
+
+@mc
+(AHL) [Calculator] What is the acute angle between the line $\mathbf{r}=t\begin{pmatrix}1\\1\\1\end{pmatrix}$ and the plane $2x-y+2z=5$?
+A. $35.3^\circ$
+B. $54.7^\circ$
+C. $70.5^\circ$
+D. $125.3^\circ$
+= A | $\mathbf{b}\cdot\mathbf{n}=2-1+2=3$, so $\sin\theta=\dfrac{3}{\sqrt3\times3}=\dfrac{1}{\sqrt3}$ and $\theta=35.3^\circ$. $54.7^\circ$ is the angle between the line and the normal (using cosine instead of sine), $125.3^\circ$ is its supplement and not acute, and $70.5^\circ$ comes from dividing by $|\mathbf{n}|^2=9$ and using cosine.
+
+@mc
+(AHL) [No calculator] What is a direction vector of the line of intersection of the planes $x+y+z=1$ and $x-y=0$?
+A. $\begin{pmatrix}2\\0\\1\end{pmatrix}$
+B. $\begin{pmatrix}0\\2\\1\end{pmatrix}$
+C. $\begin{pmatrix}-1\\-1\\-2\end{pmatrix}$
+D. $\begin{pmatrix}1\\1\\-2\end{pmatrix}$
+= D | The line is perpendicular to both normals, so its direction is $\begin{pmatrix}1\\1\\1\end{pmatrix}\times\begin{pmatrix}1\\-1\\0\end{pmatrix}=\begin{pmatrix}1\\1\\-2\end{pmatrix}$ (check: both scalar products are $0$). $\begin{pmatrix}2\\0\\1\end{pmatrix}$ and $\begin{pmatrix}0\\2\\1\end{pmatrix}$ are the sum and difference of the normals, and $\begin{pmatrix}-1\\-1\\-2\end{pmatrix}$ has a sign error, so it is not perpendicular to $\begin{pmatrix}1\\1\\1\end{pmatrix}$.
+
+@mc
+(AHL) [No calculator] The planes $x+y+z=3$, $x-y+z=1$ and $2x+2z=4$
+A. meet at a single point
+B. have no common point
+C. meet in a common line
+D. are parallel to one another
+= C | The third equation is the sum of the first two, so every point on the line where the first two planes meet also satisfies the third: the planes form a sheaf through one line. The normals are not parallel, so the planes are not parallel; there is no single point because the system has infinitely many solutions; and the system is consistent, so it is not the case that they have no common point.
+
+@sa 4
+(AHL) [No calculator] Let $\mathbf{a}=\begin{pmatrix}2\\-1\\3\end{pmatrix}$ and $\mathbf{b}=\begin{pmatrix}1\\4\\-2\end{pmatrix}$.
+(a) Find $\mathbf{a}\times\mathbf{b}$. [2]
+(b) Verify that $\mathbf{a}\times\mathbf{b}$ is perpendicular to both $\mathbf{a}$ and $\mathbf{b}$. [2]
+= (a) $\begin{pmatrix}(-1)(-2)-3\times4\\3\times1-2\times(-2)\\2\times4-(-1)\times1\end{pmatrix}=\begin{pmatrix}-10\\7\\9\end{pmatrix}$ M1A1
+(b) $\begin{pmatrix}-10\\7\\9\end{pmatrix}\cdot\mathbf{a}=-20-7+27=0$ A1
+$\begin{pmatrix}-10\\7\\9\end{pmatrix}\cdot\mathbf{b}=-10+28-18=0$ A1
+
+@sa 3
+(AHL) [Calculator] A parallelogram has adjacent sides represented by the vectors $\begin{pmatrix}1\\-2\\2\end{pmatrix}$ and $\begin{pmatrix}3\\0\\4\end{pmatrix}$. Find its area.
+= Vector product $=\begin{pmatrix}-8\\2\\6\end{pmatrix}$ M1A1
+Area $=\sqrt{104}=10.2$ (exactly $2\sqrt{26}$) A1
+
+@sa 5
+(AHL) [No calculator] The points $A(1,0,2)$, $B(3,1,0)$ and $C(0,2,1)$ lie in the plane $\Pi$.
+(a) Find $\overrightarrow{AB}\times\overrightarrow{AC}$. [3]
+(b) Hence find the Cartesian equation of $\Pi$. [2]
+= (a) $\overrightarrow{AB}=\begin{pmatrix}2\\1\\-2\end{pmatrix}$, $\overrightarrow{AC}=\begin{pmatrix}-1\\2\\-1\end{pmatrix}$ A1
+$\overrightarrow{AB}\times\overrightarrow{AC}=\begin{pmatrix}3\\4\\5\end{pmatrix}$ M1A1
+(b) $3x+4y+5z=d$, with $d=3+0+10=13$ M1
+$3x+4y+5z=13$ A1 (check: $B$ gives $9+4=13$, $C$ gives $8+5=13$)
+
+@sa 4
+(AHL) [No calculator] Find the Cartesian equation of the plane $\mathbf{r}=\begin{pmatrix}1\\2\\0\end{pmatrix}+\lambda\begin{pmatrix}1\\0\\1\end{pmatrix}+\mu\begin{pmatrix}0\\1\\-1\end{pmatrix}$.
+= $\mathbf{n}=\begin{pmatrix}1\\0\\1\end{pmatrix}\times\begin{pmatrix}0\\1\\-1\end{pmatrix}$ M1 $=\begin{pmatrix}-1\\1\\1\end{pmatrix}$ A1
+$-x+y+z=-1+2+0$ M1
+$-x+y+z=1$ (or $x-y-z=-1$) A1
+
+@sa 4
+(AHL) [No calculator] Find the coordinates of the point where the line $\mathbf{r}=\begin{pmatrix}1\\-1\\2\end{pmatrix}+t\begin{pmatrix}2\\1\\-1\end{pmatrix}$ meets the plane $x+2y+3z=7$.
+= $(1+2t)+2(-1+t)+3(2-t)=7$ M1
+$5+t=7$ A1, so $t=2$ A1
+$(5,\ 1,\ 0)$ A1
+
+@sa 4
+(AHL) [Calculator] Find the acute angle between the line $\dfrac{x-1}{2}=y=\dfrac{z+2}{2}$ and the plane $3x-4z=5$.
+= $\mathbf{b}=\begin{pmatrix}2\\1\\2\end{pmatrix}$, $\mathbf{n}=\begin{pmatrix}3\\0\\-4\end{pmatrix}$ A1
+$\sin\theta=\dfrac{|6-8|}{3\times5}=\dfrac{2}{15}$ M1A1
+$\theta=7.66^\circ$ A1
+Note: using cosine gives $82.3^\circ$, the angle with the normal: award M0A0A0.
+
+@sa 4
+(AHL) [Calculator] Find the acute angle between the planes $x+y+z=1$ and $2x-y+3z=4$.
+= Normals $\begin{pmatrix}1\\1\\1\end{pmatrix}$ and $\begin{pmatrix}2\\-1\\3\end{pmatrix}$ A1
+$\cos\theta=\dfrac{2-1+3}{\sqrt3\sqrt{14}}=\dfrac{4}{\sqrt{42}}$ M1A1
+$\theta=51.9^\circ$ A1
+
+@sa 5
+(AHL) [No calculator] Find a vector equation of the line of intersection of the planes $x+y+z=6$ and $2x-y+z=3$.
+= Direction $\begin{pmatrix}1\\1\\1\end{pmatrix}\times\begin{pmatrix}2\\-1\\1\end{pmatrix}$ M1 $=\begin{pmatrix}2\\1\\-3\end{pmatrix}$ A1
+A common point: put $z=0$, then $x+y=6$ and $2x-y=3$ M1
+$x=3$, $y=3$: point $(3,3,0)$ A1
+$\mathbf{r}=\begin{pmatrix}3\\3\\0\end{pmatrix}+t\begin{pmatrix}2\\1\\-3\end{pmatrix}$ A1
+Accept any correct point and any non-zero multiple of the direction.
+
+@sa 5
+(AHL) [No calculator] The plane $\Pi$ has equation $2x-y+2z=4$ and $P$ is the point $(5,0,6)$.
+(a) Find the coordinates of the foot of the perpendicular from $P$ to $\Pi$. [3]
+(b) Hence find the distance from $P$ to $\Pi$. [2]
+= (a) Line through $P$ along the normal: $\mathbf{r}=\begin{pmatrix}5\\0\\6\end{pmatrix}+t\begin{pmatrix}2\\-1\\2\end{pmatrix}$ M1
+$2(5+2t)-(-t)+2(6+2t)=4\Rightarrow22+9t=4$, $t=-2$ A1
+Foot $(1,\ 2,\ 2)$ A1
+(b) $|t||\mathbf{n}|=2\times3$ M1 $=6$ A1
+
+@sa 5
+(AHL) [No calculator] Find the Cartesian equation of the plane that contains the line $\mathbf{r}=\begin{pmatrix}1\\0\\1\end{pmatrix}+t\begin{pmatrix}1\\1\\0\end{pmatrix}$ and the point $Q(2,-1,3)$.
+= A second direction in the plane: $\begin{pmatrix}2\\-1\\3\end{pmatrix}-\begin{pmatrix}1\\0\\1\end{pmatrix}=\begin{pmatrix}1\\-1\\2\end{pmatrix}$ M1A1
+$\mathbf{n}=\begin{pmatrix}1\\1\\0\end{pmatrix}\times\begin{pmatrix}1\\-1\\2\end{pmatrix}=\begin{pmatrix}2\\-2\\-2\end{pmatrix}$, or $\begin{pmatrix}1\\-1\\-1\end{pmatrix}$ M1A1
+$x-y-z=0$ A1 (check: $Q$ gives $2+1-3=0$)
+
+@sa 3
+(AHL) [No calculator] Show that $(\mathbf{a}+\mathbf{b})\times(\mathbf{a}-\mathbf{b})=-2\,\mathbf{a}\times\mathbf{b}$.
+= $\mathbf{a}\times\mathbf{a}-\mathbf{a}\times\mathbf{b}+\mathbf{b}\times\mathbf{a}-\mathbf{b}\times\mathbf{b}$ M1
+$\mathbf{a}\times\mathbf{a}=\mathbf{b}\times\mathbf{b}=\mathbf{0}$ and $\mathbf{b}\times\mathbf{a}=-\mathbf{a}\times\mathbf{b}$ A1
+$=-2\,\mathbf{a}\times\mathbf{b}$ A1 AG
+
+@st 13 Volume of a tetrahedron
+(AHL) The points $A(2,1,0)$, $B(0,3,1)$, $C(1,0,3)$ and $D(4,4,4)$ are the vertices of a tetrahedron.
+(a) [No calculator] Find $\overrightarrow{AB}\times\overrightarrow{AC}$. [3]
+(b) [No calculator] Find the exact area of triangle $ABC$. [2]
+(c) [No calculator] Find the Cartesian equation of the plane $ABC$. [2]
+(d) [No calculator] Find the exact distance from $D$ to the plane $ABC$, by finding where the line through $D$ perpendicular to the plane meets it. [4]
+(e) Hence find the volume of the tetrahedron, using volume $=\tfrac13\times$ base area $\times$ height. [2]
+= (a) $\overrightarrow{AB}=\begin{pmatrix}-2\\2\\1\end{pmatrix}$, $\overrightarrow{AC}=\begin{pmatrix}-1\\-1\\3\end{pmatrix}$ A1
+$\overrightarrow{AB}\times\overrightarrow{AC}=\begin{pmatrix}7\\5\\4\end{pmatrix}$ M1A1
+(b) $\tfrac12\sqrt{49+25+16}=\tfrac12\sqrt{90}$ M1 $=\dfrac{3\sqrt{10}}{2}$ A1
+(c) $7x+5y+4z=14+5+0$ M1; $7x+5y+4z=19$ A1
+(d) $\mathbf{r}=\begin{pmatrix}4\\4\\4\end{pmatrix}+t\begin{pmatrix}7\\5\\4\end{pmatrix}$ M1
+$64+90t=19\Rightarrow t=-\dfrac12$ A1
+Distance $=|t||\mathbf{n}|=\tfrac12\sqrt{90}$ M1 $=\dfrac{3\sqrt{10}}{2}$ A1
+(e) $V=\tfrac13\times\dfrac{3\sqrt{10}}{2}\times\dfrac{3\sqrt{10}}{2}$ M1 $=\dfrac{15}{2}$ A1
+
+@st 12 Three planes with parameters
+(AHL) [No calculator] Consider the system of equations
+$$x+y+2z=4,\qquad2x-y+z=2,\qquad x+ay+z=b,$$
+where $a,b\in\mathbb{R}$. Each equation represents a plane.
+(a) Show that the first two planes meet in the line $x=2-\lambda$, $y=2-\lambda$, $z=\lambda$. [3]
+(b) Substitute this line into the third equation, and hence show that the system has a unique solution if and only if $a\neq0$. [3]
+(c) Let $a=0$. Find the value of $b$ for which the three planes meet in a line, and describe the arrangement for other values of $b$. [3]
+(d) Let $a=1$ and $b=3$. Find the point of intersection of the three planes. [3]
+= (a) Adding the first two: $3x+3z=6$, so $x=2-z$ M1
+Then $y=4-x-2z=2-z$ A1
+Put $z=\lambda$: $x=2-\lambda$, $y=2-\lambda$, $z=\lambda$ A1 AG
+(b) $(2-\lambda)+a(2-\lambda)+\lambda=b$ M1
+$2+2a-a\lambda=b$ A1
+If $a\neq0$ this gives exactly one $\lambda$, so a unique point; if $a=0$ then $\lambda$ disappears, and there is no unique solution R1
+(c) $a=0$: the equation becomes $2=b$ M1
+$b=2$: every point of the line satisfies it, so the planes meet in a line A1
+$b\neq2$: no solutions; the third plane is parallel to the line but does not contain it, so the planes form a triangular prism R1
+(d) $2+2-\lambda=3\Rightarrow\lambda=1$ M1A1
+Point $(1,\ 1,\ 1)$ A1 (check: $1+1+2=4$, $2-1+1=2$, $1+1+1=3$)
+
+@st 12 Reflecting a light ray in a mirror
+(AHL) [No calculator] A flat mirror lies in the plane $\Pi:\ x+y+z=12$. A light source is at $P(1,2,3)$ and a sensor is at $Q(6,2,1)$.
+(a) Show that $P$ and $Q$ are on the same side of $\Pi$. [2]
+(b) Find the foot $F$ of the perpendicular from $P$ to $\Pi$, and hence the reflection $P'$ of $P$ in $\Pi$. [4]
+(c) A ray from $P$ reflects off the mirror at $R$ and reaches $Q$. Given that $R$ lies on the line $P'Q$, find the coordinates of $R$. [4]
+(d) Find the total length of the path $P\to R\to Q$. [2]
+= (a) $1+2+3=6<12$ and $6+2+1=9<12$ M1
+Both values are less than $12$, so both points are on the same side R1
+(b) $\mathbf{r}=\begin{pmatrix}1\\2\\3\end{pmatrix}+t\begin{pmatrix}1\\1\\1\end{pmatrix}$; $6+3t=12$, $t=2$ M1A1
+$F(3,4,5)$ A1; $P'=P+2\overrightarrow{PF}=(5,6,7)$ A1
+(c) Line $P'Q$: $\mathbf{r}=\begin{pmatrix}5\\6\\7\end{pmatrix}+s\begin{pmatrix}1\\-4\\-6\end{pmatrix}$ M1A1
+$18-9s=12\Rightarrow s=\tfrac23$ A1
+$R\left(\tfrac{17}{3},\ \tfrac{10}{3},\ 3\right)$ A1
+(d) $PR=P'R$, so the path length equals $P'Q$ R1
+$P'Q=\sqrt{1+16+36}=\sqrt{53}$ $(7.28)$ A1
+
+@st 10 A sloping roof
+(AHL) [Calculator] A building is modelled with the ground as the plane $z=0$ and units in metres. Its roof is a rectangle with corners $(0,0,4)$, $(10,0,4)$, $(10,6,7)$ and $(0,6,7)$.
+(a) Find a normal vector to the roof and show that the roof lies in the plane $-y+2z=8$. [4]
+(b) Find the angle between the roof and the horizontal. [2]
+(c) A cable runs in a straight line between the roof corners $(0,0,4)$ and $(10,6,7)$. Find the angle between the cable and the horizontal. [2]
+(d) A vertical pole stands on the ground at $(5,3,0)$. Find the height at which it meets the roof. [2]
+= (a) Two edge vectors: $\begin{pmatrix}10\\0\\0\end{pmatrix}$ and $\begin{pmatrix}0\\6\\3\end{pmatrix}$ A1
+Vector product $\begin{pmatrix}0\\-30\\60\end{pmatrix}$, parallel to $\begin{pmatrix}0\\-1\\2\end{pmatrix}$ M1A1
+$-0+2\times4=8$, so the plane is $-y+2z=8$ A1 AG
+(b) Angle between normals $\begin{pmatrix}0\\-1\\2\end{pmatrix}$ and $\begin{pmatrix}0\\0\\1\end{pmatrix}$: $\cos\theta=\dfrac{2}{\sqrt5}$ M1
+$\theta=26.6^\circ$ A1
+(c) Direction $\begin{pmatrix}10\\6\\3\end{pmatrix}$, $\sin\phi=\dfrac{3}{\sqrt{145}}$ M1
+$\phi=14.4^\circ$ A1
+(d) $-3+2z=8$ M1, $z=5.5$ m A1
+
+@st 11 Three planes meeting at a point
+(AHL) [No calculator] The planes $\Pi_1:\ x-2y+2z=3$, $\Pi_2:\ x+y+z=3$ and $\Pi_3:\ x+z=2$ are given.
+(a) Find a direction vector of the line $L$ of intersection of $\Pi_1$ and $\Pi_2$. [2]
+(b) Show that $(3,0,0)$ lies on both $\Pi_1$ and $\Pi_2$, and write down a vector equation of $L$. [2]
+(c) Find the point where $L$ meets $\Pi_3$, and verify that it lies on all three planes. [4]
+(d) [Calculator] Find the acute angle between $\Pi_1$ and $\Pi_2$. [3]
+= (a) $\begin{pmatrix}1\\-2\\2\end{pmatrix}\times\begin{pmatrix}1\\1\\1\end{pmatrix}$ M1 $=\begin{pmatrix}-4\\1\\3\end{pmatrix}$ A1
+(b) $3-0+0=3$ and $3+0+0=3$ A1; $\mathbf{r}=\begin{pmatrix}3\\0\\0\end{pmatrix}+t\begin{pmatrix}-4\\1\\3\end{pmatrix}$ A1
+(c) $(3-4t)+3t=2$ M1, $t=1$ A1
+Point $(-1,\ 1,\ 3)$ A1
+$\Pi_1$: $-1-2+6=3$; $\Pi_2$: $-1+1+3=3$; $\Pi_3$: $-1+3=2$ R1
+(d) $\cos\theta=\dfrac{|1-2+2|}{3\sqrt3}=\dfrac{1}{3\sqrt3}$ M1A1
+$\theta=78.9^\circ$ A1
+
+@st 9 Shortest distance between skew lines
+(AHL) The lines $L_1:\ \mathbf{r}=\begin{pmatrix}1\\2\\0\end{pmatrix}+s\begin{pmatrix}1\\0\\1\end{pmatrix}$ and $L_2:\ \mathbf{r}=\begin{pmatrix}0\\-1\\3\end{pmatrix}+t\begin{pmatrix}2\\1\\0\end{pmatrix}$ are given.
+(a) [No calculator] Show that $L_1$ and $L_2$ are skew. [4]
+(b) [No calculator] Find a vector $\mathbf{n}$ perpendicular to both lines. [2]
+(c) The shortest distance between the lines is the length of the projection of $\overrightarrow{AB}$ onto $\mathbf{n}$, namely $\dfrac{|\overrightarrow{AB}\cdot\mathbf{n}|}{|\mathbf{n}|}$, where $A(1,2,0)$ and $B(0,-1,3)$. Find this distance. [3]
+= (a) Directions are not parallel R1
+$1+s=2t$, $2=-1+t$ M1, so $t=3$, $s=5$ A1
+$z$: $s=5$ but $3+0\times t=3$; $5\neq3$, so the lines do not meet and are skew R1
+(b) $\begin{pmatrix}1\\0\\1\end{pmatrix}\times\begin{pmatrix}2\\1\\0\end{pmatrix}$ M1 $=\begin{pmatrix}-1\\2\\1\end{pmatrix}$ A1
+(c) $\overrightarrow{AB}=\begin{pmatrix}-1\\-3\\3\end{pmatrix}$; $\overrightarrow{AB}\cdot\mathbf{n}=1-6+3=-2$ M1A1
+Distance $=\dfrac{2}{\sqrt6}=0.816$ (exactly $\tfrac{\sqrt6}{3}$) A1
+
+@st 17 Investigation: the scalar triple product
+(AHL) [No calculator] For vectors $\mathbf{a}$, $\mathbf{b}$, $\mathbf{c}$, the number $(\mathbf{a}\times\mathbf{b})\cdot\mathbf{c}$ is called their scalar triple product.
+(a) Show that $(\mathbf{a}\times\mathbf{b})\cdot\mathbf{a}=0$, and explain why this is expected. [3]
+(b) The vectors $\mathbf{a}$, $\mathbf{b}$, $\mathbf{c}$ form three edges from one vertex of a parallelepiped (a "slanted box" whose faces are parallelograms). By considering the base with sides $\mathbf{a}$ and $\mathbf{b}$, explain why its volume is $|(\mathbf{a}\times\mathbf{b})\cdot\mathbf{c}|$. [4]
+(c) Let $\mathbf{a}=\begin{pmatrix}2\\1\\0\end{pmatrix}$, $\mathbf{b}=\begin{pmatrix}0\\3\\1\end{pmatrix}$, $\mathbf{c}=\begin{pmatrix}1\\1\\4\end{pmatrix}$. Find the volume of the parallelepiped, and the volume of the tetrahedron with the same three edges from one vertex, which is $\tfrac16$ of it. [4]
+(d) Explain why three vectors are coplanar if and only if their scalar triple product is $0$, and use this to find $k$ such that $\begin{pmatrix}1\\2\\3\end{pmatrix}$, $\begin{pmatrix}2\\-1\\1\end{pmatrix}$ and $\begin{pmatrix}k\\3\\4\end{pmatrix}$ are coplanar. [4]
+(e) For your value of $k$, express $\begin{pmatrix}k\\3\\4\end{pmatrix}$ as a combination of the other two vectors. [2]
+= (a) $\mathbf{a}\times\mathbf{b}$ is perpendicular to $\mathbf{a}$ R1, so the scalar product is $0$ A1
+Expected because the "parallelepiped" with two equal edges is flat, with zero volume R1
+(b) Base area $=|\mathbf{a}\times\mathbf{b}|$ A1
+Height $=|\mathbf{c}||\cos\varphi|$, where $\varphi$ is the angle between $\mathbf{c}$ and the normal $\mathbf{a}\times\mathbf{b}$ M1
+Volume $=|\mathbf{a}\times\mathbf{b}||\mathbf{c}||\cos\varphi|$ A1
+$=|(\mathbf{a}\times\mathbf{b})\cdot\mathbf{c}|$ by the definition of the scalar product R1 AG
+(c) $\mathbf{a}\times\mathbf{b}=\begin{pmatrix}1\\-2\\6\end{pmatrix}$ M1A1
+$(\mathbf{a}\times\mathbf{b})\cdot\mathbf{c}=1-2+24=23$, volume $23$ A1
+Tetrahedron $\dfrac{23}{6}$ A1
+(d) Coplanar if and only if the parallelepiped is flat, i.e. has zero volume R1
+$\begin{pmatrix}1\\2\\3\end{pmatrix}\times\begin{pmatrix}2\\-1\\1\end{pmatrix}=\begin{pmatrix}5\\5\\-5\end{pmatrix}$ M1A1
+$5k+15-20=0\Rightarrow k=1$ A1
+(e) $\alpha+2\beta=1$, $2\alpha-\beta=3$ M1
+$\alpha=\tfrac75$, $\beta=-\tfrac15$ (check $z$: $\tfrac{21}{5}-\tfrac15=4$) A1

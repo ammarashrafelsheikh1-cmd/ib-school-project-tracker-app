@@ -1,0 +1,200 @@
+title: D.2 Charge, Coulomb's law and electric field strength
+subject: IB Physics HL · Original question bank
+note: Original practice questions on electric charge and its conservation, charging by friction, contact and induction, Coulomb's law, electric field strength and electric field lines. Data booklet values: k = 8.99 × 10⁹ N m² C⁻², e = 1.60 × 10⁻¹⁹ C, m_e = 9.11 × 10⁻³¹ kg, G = 6.67 × 10⁻¹¹ N m² kg⁻², g = 9.81 m s⁻². Where needed: mass of a proton = 1.67 × 10⁻²⁷ kg.
+intro: Charge is conserved: in any process the total charge of an isolated system stays constant. Charge comes in multiples of $e$.
+intro: Objects are charged by friction (electrons transferred between surfaces), by contact (charge shared between conductors) and by induction (charges in a conductor separated by a nearby charge, then one part earthed).
+intro: Coulomb's law for point charges: $F = k\dfrac{q_1 q_2}{r^2}$, with $k = \dfrac{1}{4\pi\varepsilon_0}$; like charges repel and unlike charges attract.
+intro: Electric field strength is the force per unit positive charge on a small test charge: $E = \dfrac{F}{q}$. For a point charge $E = \dfrac{kQ}{r^2}$; between parallel plates $E = \dfrac{V}{d}$.
+intro: Field lines start on positive charge and end on negative charge, never cross, and meet a conducting surface at right angles; between parallel plates they are parallel and equally spaced (uniform field) except near the edges.
+
+@mc
+A polythene rod is rubbed with a woollen cloth and becomes negatively charged. Which statement explains this?
+A. Protons are transferred from the rod to the cloth, leaving the rod negative.
+B. Electrons are created on the rod by the work done in rubbing it.
+C. Electrons are transferred from the rod to the cloth, leaving the cloth negative.
+D. Electrons are transferred from the cloth to the rod, leaving the cloth positive.
+= D | Rubbing transfers electrons from one surface to the other; protons stay bound in nuclei. The rod gains electrons and becomes negative, and the cloth gains an equal positive charge, so total charge is conserved. Charge cannot be created by doing work.
+
+@mc
+Two identical small conducting spheres carry charges of $+6.0$ nC and $-2.0$ nC. They are touched together and then separated. What is the charge on each sphere?
+A. $+2.0$ nC
+B. $+3.0$ nC
+C. $+4.0$ nC
+D. $+8.0$ nC
+= A | The total charge $+6.0 - 2.0 = +4.0$ nC is conserved and is shared equally between identical spheres: $+2.0$ nC each. $+4.0$ nC forgets to share it, $+3.0$ nC halves only the positive charge, and $+8.0$ nC subtracts the charges the wrong way round.
+
+@mc
+A negatively charged rod is held near an uncharged metal sphere on an insulating stand. The sphere is briefly connected to earth, the earth connection is removed, and then the rod is taken away. What is the final charge on the sphere?
+A. Negative, because electrons flowed from the rod to the sphere
+B. Positive, because electrons were repelled from the sphere to earth
+C. Positive, because protons flowed from earth to the sphere
+D. Zero, because the rod never touched the sphere
+= B | The rod repels electrons in the sphere; when the sphere is earthed some of them flow to earth. Removing the earth before the rod traps the deficit of electrons, leaving the sphere positive. No charge passes between the rod and the sphere, and protons do not move through the wire.
+
+@mc
+Two point charges exert a force $F$ on each other. Both charges are doubled and their separation is doubled. What is the new force?
+A. $\dfrac{F}{4}$
+B. $\dfrac{F}{2}$
+C. $F$
+D. $2F$
+= C | $F \propto \dfrac{q_1 q_2}{r^2}$: the product of the charges is multiplied by 4 and $r^2$ is also multiplied by 4, so the force is unchanged. $2F$ forgets to square the distance; $\dfrac{F}{4}$ changes only the distance.
+
+@mc
+Point charges of $+3.0\ \mu$C and $-5.0\ \mu$C are 0.20 m apart in air. What is the magnitude of the force between them?
+A. 0.67 N
+B. 0.84 N
+C. 3.4 N
+D. 13 N
+= C | $F = \dfrac{8.99\times10^{9}\times3.0\times10^{-6}\times5.0\times10^{-6}}{0.20^2} = 3.4$ N (attractive). 0.67 N divides by $r$ instead of $r^2$, 0.84 N uses twice the separation, and 13 N uses half of it.
+
+@mc
+Which is the definition of electric field strength at a point?
+A. The force per unit positive charge on a small test charge at the point
+B. The work done per unit charge to bring a positive charge to the point
+C. The force on an electron placed at the point
+D. The charge per unit area on a conductor at the point
+= A | $E = \dfrac{F}{q}$ for a small positive test charge, so that the test charge does not disturb the field being measured. Work per unit charge is electric potential; the force on an electron depends on its charge and points the opposite way to $E$.
+
+@mc
+Two parallel metal plates 3.0 mm apart are connected to a 450 V supply. What is the electric field strength between the plates, away from the edges?
+A. 1.4 V m⁻¹
+B. $1.5 \times 10^{2}$ V m⁻¹
+C. $1.5 \times 10^{5}$ V m⁻¹
+D. $4.5 \times 10^{5}$ V m⁻¹
+= C | $E = \dfrac{V}{d} = \dfrac{450}{3.0\times10^{-3}} = 1.5\times10^{5}$ V m⁻¹. $1.5\times10^{2}$ V m⁻¹ leaves $d$ in millimetres, 1.4 V m⁻¹ multiplies $V$ by $d$, and $4.5\times10^{5}$ V m⁻¹ uses $d = 1.0$ mm.
+
+@mc
+Which statement describes the electric field lines between two oppositely charged parallel plates?
+A. Parallel and equally spaced in the centre, curving outwards near the edges
+B. Parallel and equally spaced everywhere, including beyond the edges
+C. Radial from the centre of the positive plate, curving near the edges
+D. Parallel and closer together near the negative plate
+= A | Between the plates, away from the edges, the field is uniform: straight, parallel, equally spaced lines from the positive to the negative plate, meeting the plates at right angles. Near the edges the lines bulge outwards (edge effect). Lines that get closer together would mean a field that increases towards one plate.
+
+@mc
+Two equal positive point charges are fixed a short distance apart. Which describes the electric field on the straight line between them?
+A. It is strongest at the midpoint and points towards the charges.
+B. It is zero at the midpoint and points away from the nearer charge.
+C. It is zero everywhere between the charges.
+D. It is uniform between the charges and points perpendicular to the line.
+= B | At the midpoint the two equal fields are equal and opposite, so they cancel (a neutral point). At any other point on the line, the nearer charge's field is stronger, so the resultant points away from the nearer positive charge. The fields only cancel at that one point.
+
+@mc
+What is the electric field strength 0.50 m from a point charge of $+4.0$ nC?
+A. 36 N C⁻¹
+B. 72 N C⁻¹
+C. 144 N C⁻¹
+D. 575 N C⁻¹
+= C | $E = \dfrac{kQ}{r^2} = \dfrac{8.99\times10^{9}\times4.0\times10^{-9}}{0.50^2} = 144$ N C⁻¹. 72 N C⁻¹ divides by $r$ instead of $r^2$, 575 N C⁻¹ uses $r = 0.25$ m, and 36 N C⁻¹ uses $r = 1.0$ m.
+
+@mc
+Point charges $+Q$ and $-Q$ are fixed a distance $d$ apart. Where, apart from at an infinite distance, is the resultant electric field zero?
+A. At the midpoint between the charges
+B. On the line between the charges, closer to $+Q$
+C. On the line outside the charges, beyond $-Q$
+D. At no point at a finite distance from the charges
+= D | Between the charges both fields point from $+Q$ towards $-Q$, so they add. Outside the pair the fields point in opposite directions, but the nearer charge always has the larger field because the magnitudes of the charges are equal, so the fields never cancel. A null point between two charges exists only for charges of the same sign.
+
+@mc
+An experiment measures the charges on several small oil drops. Which of these values cannot be the charge on a drop?
+A. $3.2 \times 10^{-19}$ C
+B. $4.0 \times 10^{-19}$ C
+C. $4.8 \times 10^{-19}$ C
+D. $8.0 \times 10^{-19}$ C
+= B | Charge is quantized: it must be a whole-number multiple of $e = 1.60\times10^{-19}$ C. The values $3.2$, $4.8$ and $8.0\times10^{-19}$ C equal $2e$, $3e$ and $5e$, but a charge of $2.5e$ would be needed to make $4.0\times10^{-19}$ C, and half an elementary charge cannot exist on a drop.
+
+@sa 2
+A plastic comb is pulled through dry hair and becomes negatively charged. Explain this in terms of charge transfer and conservation of charge, and state the charge on the hair.
+= Award [1] for: friction transfers electrons from the hair to the comb (electrons move; positive charges do not). Award [1] for: total charge is conserved, so the hair gains a positive charge equal in magnitude to the comb's negative charge.
+
+@sa 3
+Describe how an uncharged metal sphere on an insulating stand can be given a positive charge by induction, using a negatively charged rod.
+= Award [1] for: bring the negative rod near the sphere (without touching); electrons in the sphere are repelled to the far side. Award [1] for: earth the sphere (touch it with a finger or earthed wire) while the rod is still near; electrons flow from the sphere to earth. Award [1] for: remove the earth connection first, then the rod; the sphere is left with a positive charge that spreads over its surface.
+
+@sa 2
+Three identical small conducting spheres A, B and C are on insulating stands. A has a charge of $+9.0$ nC and B and C are uncharged. A touches B and they are separated; then B touches C and they are separated. Determine the final charge on each sphere.
+= Award [1] for: after the first contact A and B each have $+4.5$ nC. Award [1] for: after the second contact B and C each have $+2.25$ nC (A keeps $+4.5$ nC); total $+9.0$ nC is conserved.
+
+@sa 3
+In a hydrogen atom the electron and proton are $5.3 \times 10^{-11}$ m apart. Show that the ratio $\dfrac{\text{electric force}}{\text{gravitational force}}$ between them does not depend on their separation, and calculate it.
+= Award [1] for: both forces are proportional to $\dfrac{1}{r^2}$, so $r$ cancels in the ratio $\dfrac{ke^2}{Gm_e m_p}$. Award [1] for: substitution $\dfrac{8.99\times10^{9}\times(1.60\times10^{-19})^2}{6.67\times10^{-11}\times9.11\times10^{-31}\times1.67\times10^{-27}}$. Award [1] for: ratio $= 2.3\times10^{39}$.
+
+@sa 3
+A point charge of $+2.0$ nC is at $x = 0$ and a point charge of $-3.0$ nC is at $x = 0.30$ m. Calculate the magnitude and direction of the resultant electric field at $x = 0.10$ m.
+= Award [1] for: field due to $+2.0$ nC: $\dfrac{8.99\times10^{9}\times2.0\times10^{-9}}{0.10^2} = 1.80\times10^{3}$ N C⁻¹ in the $+x$ direction. Award [1] for: field due to $-3.0$ nC: $\dfrac{8.99\times10^{9}\times3.0\times10^{-9}}{0.20^2} = 674$ N C⁻¹, also in the $+x$ direction (towards the negative charge). Award [1] for: resultant $= 2.5\times10^{3}$ N C⁻¹ in the $+x$ direction. Award [2 max] if the fields are subtracted.
+
+@sa 2
+Point charges of $+1.0$ nC and $+9.0$ nC are 0.40 m apart. Determine the position of the point where the resultant electric field is zero.
+= Award [1] for: $\dfrac{k(1.0)}{x^2} = \dfrac{k(9.0)}{(0.40 - x)^2}$, so $0.40 - x = 3x$. Award [1] for: $x = 0.10$ m from the $+1.0$ nC charge (on the line between them).
+
+@sa 2
+A small positive point charge is held above a large flat metal plate that is connected to earth. Describe the shape of the electric field lines between the charge and the plate.
+= Award [1] for: the lines start on the positive charge, spread out radially near it and end on the plate (where negative charge has been induced). Award [1] for: the lines meet the plate at right angles (perpendicular to the conducting surface) and are most concentrated on the part of the plate nearest the charge.
+
+@sa 3
+A balloon is rubbed on a jumper and then sticks to an uncharged wall. Explain why the balloon is attracted to the wall.
+= Award [1] for: the balloon becomes charged (e.g. negatively) by friction. Award [1] for: the charged balloon induces a separation of charge in the wall's surface (molecules are polarized), with the opposite charge nearer the balloon. Award [1] for: the attracting opposite charge is closer than the repelling like charge, so by Coulomb's law the attraction is larger than the repulsion and there is a net attractive force.
+
+@st 8 Testing Coulomb's law
+Two small identical conducting spheres are given equal charges $q$. One is fixed to an insulating rod on a sensitive balance and the other is held above it. The force $F$ between them is measured for different centre-to-centre separations $r$.
+| $r$ / m | $F$ / mN |
+|---|---|
+| 0.050 | 5.70 |
+| 0.075 | 2.58 |
+| 0.100 | 1.43 |
+| 0.150 | 0.645 |
+| 0.200 | 0.355 |
+(a) Explain how a graph can be used to test whether these data obey Coulomb's law. [2]
+(b) The gradient of the graph of $F$ against $\dfrac{1}{r^2}$ is $1.43 \times 10^{-5}$ N m². Determine the charge $q$ on each sphere. [3]
+(c) The readings were taken in order of increasing $r$ over several minutes. Suggest how leakage of charge to the air would affect the readings and the gradient. [2]
+(d) Suggest why the spheres should be small compared with the separations used. [1]
+= (a) Award [1] for: plot $F$ against $\dfrac{1}{r^2}$. Award [1] for: Coulomb's law predicts a straight line through the origin (equivalently, $Fr^2$ is constant: about $1.43\times10^{-5}$ N m² for every row).
+(b) Award [1] for: gradient $= kq^2$. Award [1] for: $q = \sqrt{\dfrac{1.43\times10^{-5}}{8.99\times10^{9}}}$. Award [1] for: $q = 4.0\times10^{-8}$ C (40 nC).
+(c) Award [1] for: the later (large-$r$, small-$\dfrac{1}{r^2}$) readings would be lower than expected. Award [1] for: the points would curve away from a straight line / the gradient found from all points would be distorted (the line would not pass through the origin), so the charge would be estimated incorrectly.
+(d) Award [1] for: only then can they be treated as point charges (charges on nearby conductors redistribute by induction when they are close, so $r$ would not be the effective separation).
+
+@st 8 Forces between three charges
+Three small charged spheres are fixed in a horizontal plane. Sphere A ($+4.0\ \mu$C) is at the origin, sphere B ($-3.0\ \mu$C) is 0.30 m from A in the $+x$ direction, and sphere C ($+2.0\ \mu$C) is 0.40 m from A in the $+y$ direction.
+(a) Calculate the magnitude of the force exerted on A by B, and state its direction. [2]
+(b) Calculate the magnitude of the force exerted on A by C, and state its direction. [2]
+(c) Determine the magnitude and direction of the resultant electric force on A. [3]
+(d) State the force exerted by A on B. [1]
+= (a) Award [1] for: $F_{AB} = \dfrac{8.99\times10^{9}\times4.0\times10^{-6}\times3.0\times10^{-6}}{0.30^2} = 1.20$ N. Award [1] for: attractive, so in the $+x$ direction (towards B).
+(b) Award [1] for: $F_{AC} = \dfrac{8.99\times10^{9}\times4.0\times10^{-6}\times2.0\times10^{-6}}{0.40^2} = 0.45$ N. Award [1] for: repulsive, so in the $-y$ direction (away from C).
+(c) Award [1] for: the forces are perpendicular, so $F = \sqrt{1.20^2 + 0.45^2}$. Award [1] for: $F = 1.28$ N. Award [1] for: at $21^\circ$ below the $+x$ axis (towards $-y$), i.e. $\tan^{-1}\dfrac{0.45}{1.20}$. ECF from (a) and (b).
+(d) Award [1] for: 1.20 N towards A (in the $-x$ direction), by Newton's third law.
+
+@st 8 A charged drop between parallel plates
+Two horizontal parallel plates are 1.5 cm apart. The upper plate is at +2.4 kV and the lower plate is earthed. A tiny oil drop carrying a charge of $-3e$ is held stationary between the plates.
+(a) Calculate the electric field strength between the plates and state its direction. [2]
+(b) Calculate the electric force on the drop. [1]
+(c) Determine the mass of the drop. [2]
+(d) Describe the electric field lines between the plates, including near the edges. [2]
+(e) The plates are moved to a separation of 0.75 cm while the potential difference stays the same. State and explain the effect on the drop. [1]
+= (a) Award [1] for: $E = \dfrac{2400}{0.015} = 1.6\times10^{5}$ V m⁻¹ (N C⁻¹). Award [1] for: directed downwards (from the positive upper plate to the lower plate).
+(b) Award [1] for: $F = qE = 3\times1.60\times10^{-19}\times1.6\times10^{5} = 7.7\times10^{-14}$ N (upwards, since the drop is negative).
+(c) Award [1] for: $mg = qE$. Award [1] for: $m = \dfrac{7.7\times10^{-14}}{9.81} = 7.8\times10^{-15}$ kg. ECF from (b).
+(d) Award [1] for: straight, parallel, equally spaced lines from the upper plate to the lower plate, perpendicular to the plates. Award [1] for: near the edges the lines curve outwards (the field is weaker and non-uniform there).
+(e) Award [1] for: $E$ doubles, so the electric force doubles and exceeds the weight; the drop accelerates upwards.
+
+@st 7 Charged pith balls
+Two identical small pith balls, each of mass 0.20 g, hang from the same point on insulating threads of length 0.50 m. They are given equal charges and repel each other until each thread makes an angle of $10^\circ$ with the vertical.
+(a) Identify the three forces acting on one ball. [2]
+(b) Show that the electric force on each ball is about $3.5 \times 10^{-4}$ N. [2]
+(c) Calculate the separation of the balls. [1]
+(d) Determine the charge on each ball. [2]
+= (a) Award [2] for weight (vertically down), tension (along the thread) and the electric force (horizontal, away from the other ball). Award [1] for two correct forces.
+(b) Award [1] for: resolving: $T\cos10^\circ = mg$ and $T\sin10^\circ = F$, so $F = mg\tan10^\circ$. Award [1] for: $F = 2.0\times10^{-4}\times9.81\times\tan10^\circ = 3.46\times10^{-4}$ N.
+(c) Award [1] for: $r = 2\times0.50\sin10^\circ = 0.174$ m.
+(d) Award [1] for: $q = r\sqrt{\dfrac{F}{k}} = 0.174\sqrt{\dfrac{3.46\times10^{-4}}{8.99\times10^{9}}}$. Award [1] for: $q = 3.4\times10^{-8}$ C. ECF from (b) and (c).
+
+@st 7 The dome of an electrostatic generator
+The spherical metal dome of an electrostatic generator has a radius of 0.15 m and carries a charge of $+1.8\ \mu$C, spread uniformly over its surface.
+(a) Calculate the electric field strength just outside the surface of the dome. [2]
+(b) Calculate the electric field strength 0.45 m from the centre of the dome. [1]
+(c) Air becomes conducting (sparks occur) when the field strength exceeds about $3.0 \times 10^{6}$ V m⁻¹. Determine the maximum charge the dome can hold. [2]
+(d) A small uncharged metal ball on an insulating thread touches the dome and is then repelled from it. Explain why. [2]
+= (a) Award [1] for: outside a uniformly charged sphere it acts as a point charge at its centre, $E = \dfrac{kQ}{R^2} = \dfrac{8.99\times10^{9}\times1.8\times10^{-6}}{0.15^2}$. Award [1] for: $E = 7.2\times10^{5}$ N C⁻¹.
+(b) Award [1] for: three times the distance gives $\dfrac{1}{9}$ of the field: $8.0\times10^{4}$ N C⁻¹.
+(c) Award [1] for: $Q = \dfrac{ER^2}{k} = \dfrac{3.0\times10^{6}\times0.15^2}{8.99\times10^{9}}$. Award [1] for: $Q = 7.5\times10^{-6}$ C.
+(d) Award [1] for: on contact some of the positive charge is shared with the ball (electrons flow from the ball to the dome), so the ball becomes positively charged. Award [1] for: like charges repel, so the ball is pushed away from the dome.

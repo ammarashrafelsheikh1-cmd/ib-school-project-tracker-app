@@ -1,0 +1,263 @@
+title: E.5 Fusion and stars
+subject: IB Physics HL · Original question bank
+note: Original practice questions on nuclear fusion, the stability of stars, the Hertzsprung–Russell diagram (described in words and tables), stellar evolution, stellar parallax, luminosity and apparent brightness. Data booklet values: σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴, Wien constant b = 2.90 × 10⁻³ m K, k_B = 1.38 × 10⁻²³ J K⁻¹, 1 pc = 3.09 × 10¹⁶ m = 3.26 ly, solar luminosity L☉ = 3.83 × 10²⁶ W, solar radius R☉ = 6.96 × 10⁸ m, solar surface temperature 5800 K, 1 u = 931.5 MeV c⁻², mₚ = 1.673 × 10⁻²⁷ kg, c = 3.00 × 10⁸ m s⁻¹.
+intro: Fusion needs very high temperatures (about $10^7$ K in stellar cores) so that nuclei move fast enough to overcome their electrostatic repulsion, and high density so that collisions are frequent.
+intro: A main-sequence star is stable because the inward gravitational pressure is balanced by the outward pressure of radiation and hot gas produced by fusion of hydrogen into helium in its core.
+intro: Luminosity $L = \sigma A T^4 = 4\pi R^2 \sigma T^4$; apparent brightness $b = \dfrac{L}{4\pi d^2}$; Wien's law $\lambda_{\max}T = 2.90 \times 10^{-3}$ m K.
+intro: Stellar parallax: $d\,(\text{pc}) = \dfrac{1}{p\,(\text{arcsecond})}$, where $p$ is half the angular shift of a nearby star observed six months apart; it works only for relatively nearby stars.
+intro: Hertzsprung–Russell (HR) diagram: luminosity (upwards) against surface temperature (decreasing to the right). Main sequence from hot and luminous (top left) to cool and dim (bottom right); red giants and supergiants top right; white dwarfs bottom left.
+intro: Low-mass stars (up to about 8 solar masses) become red giants and end as white dwarfs; high-mass stars become red supergiants, explode as supernovae and leave neutron stars or black holes.
+
+@mc
+Why must the core of a star be at a very high temperature for nuclear fusion to take place?
+A. So that the nuclei have enough kinetic energy to come close enough for the strong force to act
+B. So that the electrons are removed and can take part in the fusion reactions
+C. So that the radiation pressure is high enough to push the nuclei together
+D. So that the nuclei have enough energy to split into protons and neutrons first
+= A | Nuclei are positively charged and repel each other; only at very high temperatures do they move fast enough to get within the short range of the strong nuclear force, which then binds them. Radiation pressure pushes outwards, not inwards, and fusion joins nuclei rather than splitting them.
+
+@mc
+Which statement explains why a main-sequence star neither expands nor contracts?
+A. The fusion reactions in the core have stopped, so no outward force acts.
+B. The inward gravitational pressure is balanced by the outward radiation and gas pressure.
+C. The strong nuclear force holds the outer layers of the star in place.
+D. The rate of energy production in the core is zero.
+= B | The star is in equilibrium: gravity pulls its matter inwards, and the pressure produced by the energy released in fusion pushes outwards with equal effect. Without fusion the star would contract; the strong force acts only over nuclear distances.
+
+@mc
+What is the main source of energy of a star on the main sequence?
+A. Gravitational contraction of the whole star
+B. Fusion of helium into carbon in the core
+C. Fusion of hydrogen into helium in the core
+D. Fission of heavy elements in the core
+= C | Main-sequence stars release energy by fusing hydrogen into helium in their cores. Helium fusion happens later, in red giants; gravitational contraction heats a forming star before fusion starts; and stars contain far too few heavy nuclei for fission to matter.
+
+@mc
+In a deuterium–tritium fusion reaction, {{^{2}_{1}H + ^{3}_{1}H -> ^{4}_{2}He + ^{1}_{0}n}}. The masses are: deuterium 2.013553 u, tritium 3.015500 u, helium-4 4.001506 u, neutron 1.008665 u. What energy is released in one reaction?
+A. 0.0189 MeV
+B. 17.6 MeV
+C. 957 MeV
+D. 4690 MeV
+= B | $\Delta m = 2.013553 + 3.015500 - 4.001506 - 1.008665 = 0.018882$ u, so $E = 0.018882 \times 931.5 = 17.6$ MeV. 0.0189 MeV is the mass difference in u written as MeV, 957 MeV forgets the mass of the neutron, and 4690 MeV is the rest energy of all the reactants.
+
+@mc
+A star has a parallax angle of 0.025 arc-seconds. What is its distance from the Earth?
+A. 0.025 pc
+B. 4.0 pc
+C. 40 pc
+D. 400 pc
+= C | $d = \dfrac{1}{p} = \dfrac{1}{0.025} = 40$ pc. 0.025 pc confuses the parallax angle with the distance, and 4.0 pc and 400 pc are errors of a factor of ten in the division.
+
+@mc
+Why can the stellar parallax method be used only for stars that are relatively close to the Earth?
+A. Distant stars move too quickly across the sky to be measured.
+B. The light from distant stars is redshifted, which changes their apparent position.
+C. Distant stars are too dim to be seen from the Earth at all.
+D. For distant stars the parallax angle is too small to measure accurately.
+= D | The parallax angle is inversely proportional to distance; beyond a few hundred parsecs (from the ground) it becomes smaller than the uncertainty in measuring angular positions. Many distant stars are perfectly visible, and stellar motions and redshift are not the limitation.
+
+@mc
+A star has a luminosity of $4.0 \times 10^{28}$ W and is 10 pc from the Earth. What is its apparent brightness?
+A. $3.3 \times 10^{-8}$ W m⁻²
+B. $4.2 \times 10^{-7}$ W m⁻²
+C. $1.0 \times 10^{10}$ W m⁻²
+D. $3.2 \times 10^{25}$ W m⁻²
+= A | $d = 10 \times 3.09 \times 10^{16} = 3.09 \times 10^{17}$ m and $b = \dfrac{L}{4\pi d^2} = \dfrac{4.0 \times 10^{28}}{4\pi (3.09 \times 10^{17})^2} = 3.3 \times 10^{-8}$ W m⁻². Leaving out $4\pi$ gives $4.2 \times 10^{-7}$, not squaring the distance gives $1.0 \times 10^{10}$, and leaving the distance in parsecs gives $3.2 \times 10^{25}$.
+
+@mc
+Two stars, X and Y, have the same apparent brightness. Star X is twice as far from the Earth as star Y. What is $\dfrac{\text{luminosity of X}}{\text{luminosity of Y}}$?
+A. 0.25
+B. 0.50
+C. 2.0
+D. 4.0
+= D | $L = 4\pi d^2 b$, so with equal $b$ the luminosity is proportional to $d^2$: $2^2 = 4$. 2.0 forgets to square the distance ratio, and 0.25 and 0.50 invert the relationship.
+
+@mc
+On a Hertzsprung–Russell diagram, where are white dwarfs found?
+A. Top right: cool and very luminous
+B. Bottom left: hot and of low luminosity
+C. Top left: hot and very luminous
+D. Bottom right: cool and of low luminosity
+= B | White dwarfs are hot but have very small surface areas, so their luminosity is low: they lie below the main sequence on the hot (left) side. Top right holds red giants and supergiants, top left holds hot massive main-sequence stars, and bottom right holds cool red dwarfs on the main sequence.
+
+@mc
+A red giant has a lower surface temperature than the Sun but a much greater luminosity. What does this show?
+A. The red giant is much closer to the Earth than the Sun is.
+B. The red giant produces energy by fission instead of fusion.
+C. The red giant has a much larger surface area than the Sun.
+D. The red giant has a higher temperature in its outer layers than at its core.
+= C | From $L = 4\pi R^2\sigma T^4$, a cooler star can only be more luminous if its radius, and therefore surface area, is much larger. Luminosity is the total power emitted and does not depend on distance from the Earth, and red giants still release energy by fusion.
+
+@mc
+What is the most likely final state of a star whose initial mass is 25 times the mass of the Sun?
+A. A white dwarf surrounded by a planetary nebula
+B. A main-sequence star that burns for ever
+C. A red giant that slowly cools
+D. A black hole or a neutron star, formed after a supernova
+= D | Massive stars become red supergiants, fuse elements up to iron in their cores, and then the core collapses in a supernova, leaving a neutron star or, for the most massive, a black hole. A white dwarf with a planetary nebula is the end of a low-mass star such as the Sun.
+
+@mc
+Two stars have the same surface temperature, but one is 100 times as luminous as the other. What is the ratio of their radii?
+A. 3.16
+B. 10.0
+C. 100
+D. 10 000
+= B | With equal $T$, $L \propto R^2$, so $\dfrac{R_1}{R_2} = \sqrt{100} = 10.0$. 100 assumes $L \propto R$, 3.16 takes a fourth root as if the temperatures differed, and 10 000 squares the ratio instead of taking its root.
+
+@mc
+The radiation emitted by a star has its peak intensity at a wavelength of 290 nm. What is the surface temperature of the star?
+A. $1.0 \times 10^{-5}$ K
+B. $5.0 \times 10^{3}$ K
+C. $1.0 \times 10^{4}$ K
+D. $1.0 \times 10^{7}$ K
+= C | $T = \dfrac{2.90 \times 10^{-3}}{290 \times 10^{-9}} = 1.0 \times 10^{4}$ K. Leaving the wavelength in nanometres gives $1.0 \times 10^{-5}$ K, and $1.0 \times 10^{7}$ K uses the Wien constant in mm K with the wavelength in metres; $5.0 \times 10^{3}$ K is half the correct value.
+
+@mc
+Two main-sequence stars are compared. Star P has a much greater mass than star Q. Which statement is correct?
+A. P is more luminous than Q and stays on the main sequence for a shorter time.
+B. P is more luminous than Q and stays on the main sequence for a longer time.
+C. P is less luminous than Q and stays on the main sequence for a shorter time.
+D. P is less luminous than Q and stays on the main sequence for a longer time.
+= A | A more massive star has a hotter, denser core, so it fuses hydrogen far faster and is much more luminous. Its luminosity rises much faster than its mass, so it uses its fuel more quickly and leaves the main sequence sooner, even though it has more fuel to start with.
+
+@mc
+Why does fusion in the core of a massive star stop producing energy once the core has been converted to iron?
+A. The temperature of the core is too low to fuse iron.
+B. Iron nuclei have no neutrons, so the strong force cannot bind them.
+C. Iron is not radioactive, so it cannot take part in nuclear reactions.
+D. Iron nuclei have the highest binding energy per nucleon, so fusing them would absorb energy.
+= D | The binding energy per nucleon peaks near iron, so building heavier nuclei from iron lowers the binding energy per nucleon: energy must be supplied instead of being released. Iron has 30 neutrons, and the core of a massive star at this stage is hotter than ever, so temperature is not the limit.
+
+@sa 2
+Explain why nuclear fusion requires both a very high temperature and a very high density.
+= Markscheme: high temperature means nuclei have high kinetic energy, enough to overcome / come close despite the electrostatic repulsion, so that the strong force can act [1]; high density makes collisions between nuclei frequent enough for the rate of fusion to be significant [1].
+
+@sa 3
+Explain how a main-sequence star remains in stable equilibrium.
+= Markscheme: gravity pulls the matter of the star inwards / gravitational pressure acts inwards [1]; fusion in the core releases energy, which produces outward radiation pressure and gas (thermal) pressure [1]; these pressures balance at every depth, and a small change is self-correcting: if the star contracts, the core heats, fusion speeds up and the pressure increases [1].
+
+@sa 2
+A star has a parallax angle of 0.0125 arc-seconds. Calculate its distance in parsecs, light years and metres.
+= Markscheme: $d = \dfrac{1}{0.0125} = 80$ pc [1]; $= 80 \times 3.26 = 261$ ly and $80 \times 3.09 \times 10^{16} = 2.5 \times 10^{18}$ m [1].
+
+@sa 3
+Describe how the parallax angle of a nearby star is measured.
+= Markscheme: the position of the star is measured against very distant background stars [1]; the measurement is repeated six months later, when the Earth is on the opposite side of its orbit [1]; the parallax angle is half the angular shift between the two observations, and the distance in pc is its reciprocal in arc-seconds [1].
+
+@sa 3
+A star 25 pc from the Earth has an apparent brightness of $2.1 \times 10^{-9}$ W m⁻². Calculate its luminosity in watts and as a multiple of the solar luminosity.
+= Markscheme: $d = 25 \times 3.09 \times 10^{16} = 7.73 \times 10^{17}$ m [1]; $L = 4\pi d^2 b = 4\pi (7.73 \times 10^{17})^2 \times 2.1 \times 10^{-9} = 1.6 \times 10^{28}$ W [1]; $\dfrac{1.6 \times 10^{28}}{3.83 \times 10^{26}} \approx 41$ L☉ [1].
+
+@sa 3
+A red giant has a luminosity of $1.5 \times 10^{30}$ W and a surface temperature of 3500 K. Determine its radius, as a multiple of the solar radius.
+= Markscheme: $R = \sqrt{\dfrac{L}{4\pi\sigma T^4}}$ [1]; $= \sqrt{\dfrac{1.5 \times 10^{30}}{4\pi \times 5.67 \times 10^{-8} \times 3500^4}} = 1.2 \times 10^{11}$ m [1]; $\dfrac{1.2 \times 10^{11}}{6.96 \times 10^{8}} \approx 170$ R☉ [1].
+
+@sa 3
+Outline the evolution of a star like the Sun after it leaves the main sequence.
+= Markscheme: when the hydrogen in the core runs out, the core contracts and heats while the outer layers expand and cool: the star becomes a red giant [1]; helium fuses into carbon (and oxygen) in the core [1]; the outer layers are ejected as a planetary nebula, leaving the hot, small core as a white dwarf that slowly cools [1].
+
+@sa 3
+Deuterium–tritium fusion releases 17.6 MeV per reaction. Calculate the energy released per kilogram of fuel (total mass of reactants 5.029 u), and compare it with the $8.2 \times 10^{13}$ J kg⁻¹ released by uranium-235 fission. Take 1 u = $1.661 \times 10^{-27}$ kg and 1 MeV = $1.60 \times 10^{-13}$ J.
+= Markscheme: mass of reactants $= 5.029 \times 1.661 \times 10^{-27} = 8.35 \times 10^{-27}$ kg [1]; energy per kg $= \dfrac{17.6 \times 1.60 \times 10^{-13}}{8.35 \times 10^{-27}} = 3.4 \times 10^{14}$ J kg⁻¹ [1]; about 4 times the energy per kilogram of fission [1].
+
+@sa 2
+Explain why main-sequence stars of greater mass have shorter lifetimes, even though they contain more hydrogen.
+= Markscheme: a greater mass gives a greater gravitational pressure, so the core is hotter and denser and fusion is much faster [1]; luminosity increases much more steeply than mass (roughly as $M^{3.5}$), so the hydrogen is used up in less time [1].
+
+@sa 2
+Explain why the cores of massive stars cannot release energy by fusing elements heavier than iron.
+= Markscheme: binding energy per nucleon is greatest near iron / iron is the most tightly bound nucleus [1]; fusing iron into heavier nuclei decreases the binding energy per nucleon, so energy is absorbed rather than released, and fusion can no longer support the core [1].
+
+@st 10 A Hertzsprung–Russell analysis
+The table gives data for five stars.
+| Star | Luminosity / L☉ | Surface temperature / K |
+|---|---|---|
+| Kestrel A | $1.0 \times 10^{4}$ | 25 000 |
+| Kestrel B | $5.0 \times 10^{-3}$ | 9000 |
+| Orrin | 800 | 3600 |
+| Velan | 1.0 | 5800 |
+| Tamsa | 0.010 | 3200 |
+(a) Identify the white dwarf, giving a reason. [2]
+(b) Identify the red giant. [1]
+(c) Show that the radius of Orrin is about 70 times the radius of Velan. [3]
+(d) Calculate the radius of Kestrel B as a fraction of the radius of Velan. [2]
+(e) Kestrel A and Tamsa both lie on the main sequence. Suggest, with a reason, which of them will end its life in a supernova. [2]
+= (a) Kestrel B [1]; it is hot but has a very low luminosity, so it must be very small [1].
+(b) Orrin [1].
+(c) $L \propto R^2T^4$, so $\dfrac{R_O}{R_V} = \sqrt{\dfrac{L_O}{L_V}} \times \left(\dfrac{T_V}{T_O}\right)^2$ [1]; $= \sqrt{800} \times \left(\dfrac{5800}{3600}\right)^2$ [1]; $= 28.3 \times 2.60 \approx 73$ [1].
+(d) $\sqrt{5.0 \times 10^{-3}} \times \left(\dfrac{5800}{9000}\right)^2$ [1]; $= 0.029$ [1].
+(e) Kestrel A [1]; its very high luminosity and temperature on the main sequence show it is very massive, and only massive stars (above about 8 solar masses) end in supernovae [1].
+
+@st 9 Distance and luminosity of a star
+A star has a parallax angle of 0.0080 arc-seconds. Its apparent brightness is $6.4 \times 10^{-10}$ W m⁻² and its surface temperature is 12 000 K.
+(a) Calculate the distance to the star in parsecs and in metres. [2]
+(b) Calculate the luminosity of the star. [2]
+(c) Express the luminosity as a multiple of the solar luminosity. [1]
+(d) Explain why the parallax method could not be used for a star 10 000 pc away. [2]
+(e) Determine the radius of the star. [2]
+= (a) $d = \dfrac{1}{0.0080} = 125$ pc [1]; $= 125 \times 3.09 \times 10^{16} = 3.86 \times 10^{18}$ m [1].
+(b) $L = 4\pi d^2 b = 4\pi (3.86 \times 10^{18})^2 \times 6.4 \times 10^{-10}$ [1]; $= 1.2 \times 10^{29}$ W [1].
+(c) $\dfrac{1.2 \times 10^{29}}{3.83 \times 10^{26}} \approx 310$ L☉ [1].
+(d) its parallax angle would be $\dfrac{1}{10\,000} = 1 \times 10^{-4}$ arc-seconds [1]; this is smaller than the precision with which angles can be measured / too small to measure [1].
+(e) $R = \sqrt{\dfrac{L}{4\pi\sigma T^4}} = \sqrt{\dfrac{1.2 \times 10^{29}}{4\pi \times 5.67 \times 10^{-8} \times 12\,000^4}}$ [1]; $= 2.8 \times 10^{9}$ m (about 4 R☉) [1].
+
+@st 10 The Sun's energy source
+In the core of the Sun, a series of reactions converts four protons into a helium-4 nucleus. The overall result is {{4 ^{1}_{1}p -> ^{4}_{2}He + 2 e+ + 2 \nu_e}}, and including the annihilation of the positrons, each helium-4 nucleus formed releases 26.7 MeV.
+(a) Explain why the Sun remains stable while this process continues. [2]
+(b) Calculate the number of helium-4 nuclei formed per second in the Sun. [2]
+(c) Calculate the mass of hydrogen converted into helium per second. [2]
+(d) Calculate the rate at which the Sun's mass decreases, and explain why this is much smaller than the answer to (c). [2]
+(e) Explain why the Sun will leave the main sequence long before all its hydrogen has been used. [2]
+= (a) the outward radiation and gas pressure from the energy released in the core balances the inward gravitational pressure [1]; the rate of fusion adjusts to keep the two in balance (a hydrostatic equilibrium) [1].
+(b) energy per reaction $= 26.7 \times 1.60 \times 10^{-13} = 4.27 \times 10^{-12}$ J [1]; $N = \dfrac{3.83 \times 10^{26}}{4.27 \times 10^{-12}} = 9.0 \times 10^{37}$ s⁻¹ [1].
+(c) mass of four protons $= 4 \times 1.673 \times 10^{-27} = 6.69 \times 10^{-27}$ kg [1]; $6.69 \times 10^{-27} \times 9.0 \times 10^{37} = 6.0 \times 10^{11}$ kg s⁻¹ [1]. ECF from (b).
+(d) $\dfrac{L}{c^2} = \dfrac{3.83 \times 10^{26}}{(3.00 \times 10^{8})^2} = 4.3 \times 10^{9}$ kg s⁻¹ [1]; only about 0.7% of the mass of the hydrogen is converted to energy; the rest stays in the Sun as helium [1].
+(e) fusion happens only in the core, where the temperature and density are high enough [1]; when the hydrogen in the core is used up, the star changes structure (becomes a red giant), although most hydrogen in the outer layers has never fused [1].
+
+@st 9 Two stellar life stories
+Star S has a mass equal to that of the Sun. Star T has a mass 15 times that of the Sun. Both are now on the main sequence.
+(a) State and explain which star is more luminous. [2]
+(b) Describe the stages through which star S will pass after it leaves the main sequence, up to its final state. [3]
+(c) Describe the stages through which star T will pass after it leaves the main sequence, up to its final state. [3]
+(d) Suggest why elements heavier than iron found on the Earth are evidence that the Solar System formed from material produced by earlier massive stars. [1]
+= (a) star T [1]; greater mass means greater gravitational pressure, so a hotter, denser core with a much higher rate of fusion [1].
+(b) red giant: core contracts and heats, outer layers expand and cool [1]; helium fuses to carbon in the core [1]; outer layers ejected as a planetary nebula, leaving a white dwarf that cools and fades [1].
+(c) red supergiant, fusing successively heavier elements up to iron in the core [1]; the iron core can no longer release energy by fusion and collapses, producing a supernova [1]; leaves a neutron star (or a black hole if the remaining core is massive enough) [1].
+(d) elements heavier than iron are produced only in supernovae (fusion in cores stops at iron), so the material must have been ejected by earlier massive stars [1].
+
+@st 10 Fusion on Earth
+Experimental fusion reactors heat a mixture of deuterium and tritium to a temperature of about $1.5 \times 10^{8}$ K. The resulting plasma is held away from the walls of the reactor by strong magnetic fields.
+(a) Calculate the average kinetic energy, in eV, of a nucleus in the plasma. [2]
+(b) Two hydrogen nuclei must come within about $3 \times 10^{-15}$ m of each other to fuse. Calculate their electric potential energy at this separation, in eV. [2]
+(c) Compare your answers to (a) and (b), and explain why fusion still takes place at a useful rate. [2]
+(d) Explain why the plasma must be kept at a high density for a long enough time. [2]
+(e) Explain why magnetic fields, rather than material walls, are used to contain the plasma. [2]
+= (a) $\bar E_k = \dfrac{3}{2}k_BT = 1.5 \times 1.38 \times 10^{-23} \times 1.5 \times 10^{8} = 3.1 \times 10^{-15}$ J [1]; $= 1.9 \times 10^{4}$ eV [1].
+(b) $E_p = \dfrac{ke^2}{r} = \dfrac{8.99 \times 10^{9} \times (1.60 \times 10^{-19})^2}{3 \times 10^{-15}} = 7.7 \times 10^{-14}$ J [1]; $= 4.8 \times 10^{5}$ eV [1].
+(c) the average kinetic energy is about 25 times smaller than the energy barrier [1]; but nuclei have a distribution of speeds and a small fraction have much more than the average energy (and quantum tunnelling allows some to fuse below the barrier), so enough collisions lead to fusion [1].
+(d) a high density makes collisions frequent [1]; the plasma must be confined long enough for the energy released by fusion to exceed the energy used to heat it [1].
+(e) a plasma at this temperature would melt / vaporise any material, and would itself be cooled on contact [1]; the plasma consists of charged particles, which magnetic forces can keep moving in paths away from the walls [1].
+
+@st 8 Reading a star's spectrum
+The continuous spectrum of a star has its maximum intensity at a wavelength of 480 nm. The luminosity of the star is $2.0 \times 10^{27}$ W.
+(a) Calculate the surface temperature of the star. [2]
+(b) Determine the radius of the star. [2]
+(c) Compare the star with the Sun, and suggest where it lies on a Hertzsprung–Russell diagram. [2]
+(d) Dark absorption lines cross the star's spectrum. State what they reveal about the star, and explain how they are produced. [2]
+= (a) $T = \dfrac{2.90 \times 10^{-3}}{480 \times 10^{-9}}$ [1]; $= 6.0 \times 10^{3}$ K [1].
+(b) $R = \sqrt{\dfrac{L}{4\pi\sigma T^4}} = \sqrt{\dfrac{2.0 \times 10^{27}}{4\pi \times 5.67 \times 10^{-8} \times (6.04 \times 10^{3})^4}}$ [1]; $= 1.5 \times 10^{9}$ m [1].
+(c) slightly hotter than the Sun, about 5 times as luminous and about twice the radius [1]; on or just above the main sequence, near and slightly above the Sun's position [1].
+(d) they identify the elements present in the star's outer layers [1]; atoms in the cooler outer layers absorb photons whose energies match their energy level differences, removing those wavelengths [1].
+
+@st 8 Main-sequence lifetimes
+For main-sequence stars, luminosity is related to mass approximately by $L \propto M^{3.5}$. The Sun will spend about $1.0 \times 10^{10}$ years on the main sequence. Assume that every main-sequence star uses the same fraction of its mass as fuel.
+(a) Show that the main-sequence lifetime $t$ of a star is proportional to $M^{-2.5}$. [2]
+(b) Calculate the main-sequence lifetime of a star of 5 solar masses. [2]
+(c) Calculate the luminosity of this star as a multiple of the solar luminosity. [1]
+(d) A star of 0.5 solar masses formed $1.3 \times 10^{10}$ years ago. Determine whether it is still on the main sequence. [2]
+(e) State one assumption in this model that may not be valid. [1]
+= (a) the energy available is proportional to the mass of fuel, which is proportional to $M$, and $t \propto \dfrac{\text{energy}}{L}$ [1]; $t \propto \dfrac{M}{M^{3.5}} = M^{-2.5}$ [1].
+(b) $t = 1.0 \times 10^{10} \times 5^{-2.5}$ [1]; $= 1.8 \times 10^{8}$ years [1].
+(c) $5^{3.5} \approx 280$ L☉ [1].
+(d) lifetime $= 1.0 \times 10^{10} \times 0.5^{-2.5} = 5.7 \times 10^{10}$ years [1]; this is longer than $1.3 \times 10^{10}$ years, so the star is still on the main sequence [1].
+(e) the exponent 3.5 is not the same for all masses / stars of different masses do not use the same fraction of their hydrogen / luminosity changes during the main-sequence life [1].

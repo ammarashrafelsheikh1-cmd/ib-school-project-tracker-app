@@ -1,0 +1,284 @@
+title: S2.4 From models to materials
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Questions marked (HL) go beyond the SL syllabus. Electronegativities (Pauling): Cs 0.8, K 0.8, Na 0.9, Mg 1.3, Al 1.6, Si 1.9, B 2.0, H 2.2, P 2.2, C 2.6, S 2.6, I 2.7, N 3.0, Br 3.0, Cl 3.2, O 3.4, F 4.0.
+intro: Bonding is a continuum. The bonding triangle places a binary substance using the average electronegativity (x-axis) and the electronegativity difference, Δχ (y-axis): large Δχ → ionic; small Δχ with low average χ → metallic; small Δχ with high average χ → covalent; in between → polar covalent.
+intro: Alloys are mixtures of a metal with other elements. Atoms of different sizes disrupt the regular layers, so alloys are usually harder and stronger than the pure metal.
+intro: Addition polymers form when the C=C double bond in each monomer breaks and the monomers join into a long chain. The repeating unit has the same atoms as the monomer. Atom economy is 100%.
+intro: Polymer properties depend on chain length, branching and intermolecular forces. Many plastics are not biodegradable because their C–C and C–H bonds are strong and non-polar.
+
+@mc
+Which pair of values would place a compound in the ionic region of the bonding triangle?
+A. Average χ = 3.0, Δχ = 0.2
+B. Average χ = 1.0, Δχ = 0.1
+C. Average χ = 2.4, Δχ = 3.2
+D. Average χ = 2.6, Δχ = 0.8
+= C | A large electronegativity difference means the electrons are transferred, not shared. (These are the values for CsF.) Small Δχ with high average χ is covalent; small Δχ with low average χ is metallic.
+
+@mc
+Which compound has the greatest ionic character?
+A. {{AlCl3}}
+B. {{MgCl2}}
+C. NaCl
+D. KF
+= D | Δχ: KF 3.2, NaCl 2.3, {{MgCl2}} 1.9, {{AlCl3}} 1.6.
+
+@mc
+What are the average electronegativity and electronegativity difference for silicon dioxide?
+A. 2.65 and 1.5
+B. 1.5 and 2.65
+C. 5.3 and 1.5
+D. 2.65 and 5.3
+= A | Average = (1.9 + 3.4)/2 = 2.65; Δχ = 3.4 − 1.9 = 1.5. This is in the polar covalent region.
+
+@mc
+Which substance is placed at the bottom left corner of the bonding triangle?
+A. Fluorine
+B. Caesium fluoride
+C. Caesium
+D. Carbon
+= C | Bottom left means low average electronegativity and Δχ = 0: a metallic element. Fluorine is at the bottom right (covalent) and CsF at the top (ionic).
+
+@mc
+Which statement about bonding as a continuum is correct?
+A. Every compound of a metal and a non-metal is purely ionic.
+B. Many compounds have bonding that is intermediate between ionic and covalent.
+C. Covalent bonds are always non-polar.
+D. Metallic bonding only occurs in pure elements.
+= B | Real bonds lie on a continuum. {{AlCl3}}, for example, is a metal–non-metal compound with mainly covalent bonding. Alloys show metallic bonding too.
+
+@mc
+Aluminium chloride sublimes at 180 °C, and its vapour consists of {{Al2Cl6}} molecules. What does this suggest about its bonding?
+A. It is purely ionic.
+B. It is predominantly polar covalent.
+C. It is metallic.
+D. It contains hydrogen bonds.
+= B | A low sublimation temperature and discrete molecules indicate covalent character. Δχ = 1.6 places it in the polar covalent region.
+
+@mc
+What is an alloy?
+A. A compound of two metals with a fixed formula
+B. A metal coated with another metal
+C. A pure metal that has been heated
+D. A mixture of a metal with one or more other elements
+= D | Alloys are mixtures, so their composition can vary. Most contain metals only, but steel contains carbon.
+
+@mc
+Why is bronze harder than pure copper?
+A. Tin atoms of a different size disrupt the layers of copper atoms, so they cannot slide easily.
+B. Bronze contains ionic bonds.
+C. Bronze has more delocalized electrons.
+D. Copper atoms lose electrons to tin atoms.
+= A | Atoms of different sizes break up the regular arrangement, making it harder for layers to slide.
+
+@mc
+Which metals are mixed in brass?
+A. Copper and tin
+B. Iron and chromium
+C. Iron and carbon
+D. Copper and zinc
+= D | Brass is copper with zinc. Copper and tin give bronze; iron and carbon give steel; chromium is added to steel to make stainless steel.
+
+@mc
+What is the repeating unit of poly(propene)?
+A. –CH₂–CH₂–
+B. –CH(CH₃)–CH(CH₃)–
+C. –CH₂–CH(CH₃)–
+D. –CH₂–CH₂–CH₂–
+= C | Propene, {{CH2=CHCH3}}, opens its double bond. The methyl group becomes a side chain on every second carbon of the backbone.
+
+@mc
+Which monomer forms poly(chloroethene), PVC?
+A. {{CH3CH2Cl}}
+B. {{CH2=CHCl}}
+C. {{CHCl=CHCl}}
+D. {{CH2Cl-CH2Cl}}
+= B | Only alkenes form addition polymers. The repeating unit of PVC is –CH₂–CHCl–.
+
+@mc
+What is the atom economy of an addition polymerization reaction?
+A. 50%
+B. Less than 100%, depending on the monomer
+C. 100%
+D. It depends on the yield.
+= C | All the atoms of the monomers end up in the polymer; there is no by-product.
+
+@mc
+A sample of poly(ethene) has an average molar mass of 56 000 g mol⁻¹. What is the approximate number of monomer units in each chain?
+A. 1000
+B. 2000
+C. 4000
+D. 28 000
+= B | M({{C2H4}}) = 28.06 g mol⁻¹; 56 000/28.06 ≈ 2000.
+
+@mc
+Which feature must a molecule have to act as a monomer for addition polymerization?
+A. An –OH group
+B. A C=C double bond
+C. A benzene ring
+D. Two different functional groups
+= B | The π part of the double bond breaks to allow the monomers to link. Two functional groups are needed for condensation polymerization (HL).
+
+@mc
+Why is low-density poly(ethene) softer and lower melting than high-density poly(ethene)?
+A. Its chains contain more double bonds.
+B. Its chains are branched, so they cannot pack closely, giving weaker London forces.
+C. Its chains are cross-linked.
+D. It contains polar C–Cl bonds.
+= B | HDPE has few branches, so chains pack closely and the London forces are stronger.
+
+@mc
+Why are most addition polymers not biodegradable?
+A. They are soluble in water.
+B. They are made from natural monomers.
+C. They contain ionic bonds.
+D. Their strong non-polar C–C and C–H bonds are not broken down by microorganisms.
+= D | Microorganisms do not have enzymes that break the long hydrocarbon chains, so the plastics persist in the environment.
+
+@mc
+Which property of PTFE, –CF₂–CF₂–, makes it suitable as a non-stick coating?
+A. It conducts electricity.
+B. It has strong hydrogen bonds to food.
+C. It is very unreactive and other substances adhere to it only weakly.
+D. It has a low melting point.
+= C | The strong C–F bonds make it chemically inert, and its surface forms only weak intermolecular interactions with food.
+
+@mc
+A substance has a melting point of 1610 °C, does not conduct electricity in any state, and is insoluble in water. What type of structure does it most likely have?
+A. Ionic lattice
+B. Metallic lattice
+C. Covalent network
+D. Simple molecular
+= C | A very high melting point with no conductivity even when molten points to a giant covalent network such as {{SiO2}}.
+
+@mc
+Which pair would form a substance in the metallic region of the bonding triangle?
+A. Copper and zinc
+B. Sodium and chlorine
+C. Carbon and oxygen
+D. Silicon and oxygen
+= A | Both elements have low electronegativity and Δχ is close to 0. Brass is a metallic alloy.
+
+@mc
+Which statement compares solder and pure lead?
+A. Solder has a lower melting point than either of its component metals.
+B. Solder conducts electricity better than lead.
+C. Solder is a compound of tin and lead.
+D. Solder has a higher melting point than lead.
+= A | Traditional tin–lead solder melts at about 183 °C, below both tin (232 °C) and lead (327 °C). This is why it is useful for joining wires.
+
+@mc
+Which polymer is formed from phenylethene (styrene), {{C6H5CH=CH2}}?
+A. Poly(styrene)
+B. Poly(ethene)
+C. Nylon
+D. Poly(chloroethene)
+= A | Poly(phenylethene), also called polystyrene, has repeating unit –CH₂–CH(C₆H₅)–.
+
+@mc
+Which statement explains why stainless steel resists corrosion?
+A. It contains no iron.
+B. It is a covalent network.
+C. It contains carbon, which reacts with oxygen first.
+D. Chromium forms a thin, protective oxide layer on the surface.
+= D | The chromium(III) oxide layer is unreactive and repairs itself if scratched, keeping oxygen and water away from the iron.
+
+@sa 2
+Calculate the average electronegativity and the electronegativity difference for magnesium oxide and predict the type of bonding.
+= Average = (1.3 + 3.4)/2 = 2.35; Δχ = 2.1 [1]. Predominantly ionic [1].
+
+@sa 2
+Use electronegativity values to compare the bonding in sodium chloride and in hydrogen chloride.
+= NaCl: Δχ = 2.3, ionic [1]. HCl: Δχ = 1.0, average 2.7, polar covalent [1].
+
+@sa 2
+Draw the structure of a section of poly(propene) showing three repeating units.
+= A continuous six-carbon backbone (–CH₂–CH(CH₃)–)₃ with continuation bonds at both ends [1]; a {{CH3}} group on every second carbon [1].
+
+@sa 2
+Deduce the structure of the monomer used to make the polymer with repeating unit –CH₂–C(CH₃)(COOCH₃)–.
+= {{CH2=C(CH3)COOCH3}} (methyl 2-methylpropenoate) [1]; the C=C forms between the two backbone carbons of the repeating unit [1].
+
+@sa 2
+Explain why alloys are usually harder than the pure metals from which they are made.
+= Atoms of the added element have a different size [1]; they disrupt the regular layers, so it is harder for the layers to slide over each other [1].
+
+@sa 2
+Explain why an addition polymer has the same empirical formula as its monomer.
+= No atoms are lost when the monomers join [1]; the polymer is n monomer units, so the ratio of atoms is unchanged [1].
+
+@sa 2
+Suggest two advantages and one disadvantage of using poly(ethene) for food packaging.
+= Advantages (any two): light/flexible/waterproof/unreactive/cheap/easily moulded [1]. Disadvantage: not biodegradable, so it persists as waste/made from crude oil, a non-renewable resource [1].
+
+@sa 2
+Suggest why the bonding in aluminium oxide is described as having both ionic and covalent character.
+= Δχ = 1.8 is intermediate, placing it between the ionic and polar covalent regions [1]; the small, highly charged {{Al^3+}} distorts the electron cloud of {{O^2-}}, so electron density is partly shared [1].
+
+@sa 2
+State the type of bonding expected in (a) {{SCl2}} and (b) CsF, using electronegativity data.
+= (a) {{SCl2}}: Δχ = 0.6, average 2.9, polar covalent (close to covalent) [1]. (b) CsF: Δχ = 3.2, ionic [1].
+
+@sa 2
+Explain why poly(chloroethene) is more rigid than poly(ethene).
+= C–Cl bonds are polar, so there are dipole–dipole forces between chains [1]; these are stronger than the London forces between poly(ethene) chains, so chains are held more tightly [1].
+
+@sa 2
+Outline one advantage and one disadvantage of incinerating plastic waste.
+= Advantage: reduces the volume going to landfill/energy can be recovered [1]. Disadvantage: produces {{CO2}} (greenhouse gas)/toxic gases such as HCl from PVC/CO from incomplete combustion [1].
+
+@sa 2
+(HL) Explain how a condensation polymer differs from an addition polymer.
+= A condensation polymer forms from monomers with two functional groups each [1]; a small molecule such as water or HCl is lost each time two monomers join, so atom economy is below 100% [1].
+
+@st 7 The bonding triangle
+Use electronegativity values to analyse four substances: {{Cl2}}, {{CCl4}}, {{AlCl3}} and KCl.
+(a) Calculate Δχ and the average electronegativity for each substance. [2]
+(b) Classify the bonding in each substance. [2]
+(c) Predict, with a reason, which substance has the highest melting point. [2]
+(d) Suggest why chemists describe bonding using a triangle rather than a straight line from ionic to covalent. [1]
+= (a) {{Cl2}}: 0, 3.2; {{CCl4}}: 0.6, 2.9; {{AlCl3}}: 1.6, 2.4; KCl: 2.4, 2.0 (all four correct [2], two or three correct [1]).
+(b) {{Cl2}} covalent (non-polar); {{CCl4}} polar covalent bonds (non-polar molecule) [1]; {{AlCl3}} polar covalent; KCl ionic [1].
+(c) KCl [1]; it is an ionic lattice with strong electrostatic attractions between ions, while the others are molecular with weak intermolecular forces [1].
+(d) A line from ionic to covalent cannot include metallic bonding; the triangle has ionic, covalent and metallic vertices [1].
+
+@st 7 Addition polymers
+Tetrafluoroethene, {{CF2=CF2}}, polymerizes to form PTFE.
+(a) Write an equation for the formation of PTFE from n monomer molecules. [2]
+(b) State the type of polymerization. [1]
+(c) Calculate the molar mass of the monomer and estimate the number of monomer units in a PTFE chain of molar mass 1.0 × 10⁶ g mol⁻¹. [2]
+(d) Explain why PTFE has a high melting point for a molecular substance. [2]
+= (a) n {{CF2=CF2}} → –(CF₂–CF₂)ₙ– [1]; correct repeating unit with continuation bonds [1].
+(b) Addition [1].
+(c) M = 2(12.01) + 4(19.00) = 100.02 g mol⁻¹ [1]; about 1.0 × 10⁴ units [1].
+(d) The chains are very long [1], so the total London forces between chains are large (and the chains pack regularly) [1].
+
+@st 7 Choosing a material
+A company wants a material for the frame of a bicycle. Options include steel, an aluminium alloy, and a carbon-fibre composite.
+(a) Explain why pure aluminium is not used, but an alloy of aluminium is. [2]
+(b) Explain why both steel and aluminium alloys can be bent without breaking. [2]
+(c) Carbon fibre is mostly graphite-like layers. Explain why it is very strong along the fibre. [2]
+(d) Suggest one property that makes aluminium alloy a better choice than steel. [1]
+= (a) Pure aluminium is soft/weak because its layers slide easily [1]; adding atoms of other elements (e.g. Cu, Mg) disrupts the layers and makes it stronger and harder [1].
+(b) Both have metallic bonding [1]; the layers of cations can move while the delocalized electrons still hold them together (non-directional bonding) [1].
+(c) Strong covalent bonds within the layers [1] run along the length of the fibre and must be broken for it to snap [1].
+(d) Lower density (lighter frame)/better corrosion resistance [1].
+
+@st 6 Polymer waste
+About 300 million tonnes of plastic are produced each year, much of it addition polymers such as poly(ethene) and poly(propene).
+(a) Explain why poly(ethene) is chemically unreactive. [2]
+(b) State one problem caused by plastic waste in the environment. [1]
+(c) Suggest why recycling poly(ethene) is easier than recycling a mixture of plastics. [1]
+(d) Bioplastics such as poly(lactic acid) are biodegradable. Suggest one disadvantage of switching to bioplastics. [1]
+(e) Outline why the combustion of poly(ethene) contributes to climate change. [1]
+= (a) It contains only strong C–C and C–H bonds [1], which are non-polar, so they are not attacked by most reagents [1].
+(b) Accumulates in landfill/harms wildlife (ingestion or entanglement)/microplastics in water and food chains [1].
+(c) A single type of polymer can be melted and remoulded without sorting/a mixture has different melting points and properties, so the product is weak [1].
+(d) They use agricultural land/crops for raw materials/they can contaminate the recycling of other plastics/they need specific conditions to biodegrade [1].
+(e) It releases {{CO2}}, a greenhouse gas, from fossil carbon [1].
+
+@st 5 Identifying bonding from properties
+Substance W conducts electricity as a solid and as a liquid. Substance X conducts only when molten or dissolved. Substance Y does not conduct in any state and melts at −23 °C.
+(a) Identify the type of bonding in W, X and Y. [3]
+(b) Explain why X conducts only when molten or dissolved. [2]
+= (a) W metallic [1]; X ionic [1]; Y covalent (simple molecular) [1].
+(b) X contains ions, which are fixed in the solid lattice [1]; in the molten state or in solution the ions are free to move and carry charge [1].

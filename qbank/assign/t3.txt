@@ -1,0 +1,14 @@
+Read /home/user/qbank/AGENT_SPEC.md first and follow it exactly. Your assignment:
+
+Agent ID: t3 (top-up). Course: IB Arabic A: Language and Literature, SL (current guide, first assessment 2021). Write EVERYTHING in correct Modern Standard Arabic. Subject line for every file: "اللغة العربية أ: اللغة والأدب (المستوى العادي) · بنك أسئلة أصلي".
+Folder: /home/user/qbank/work/t3. Lint with the RTL flag: node /home/user/qbank/tools/build.js /home/user/qbank/work/t3 /home/user/qbank/work/t3-out --no-pdf --rtl. File numbers 40–46.
+Target: at least 155 questions in total (aim ~165), over 6 files.
+
+Purpose: bring the Arabic bank to about 1000 questions. Do NOT repeat the topic files that exist already (ls /home/user/qbank/stage/ara and /home/user/qbank/work/a*). Write:
+- 40 مجموعة تدريبية ٤ للورقة الأولى: four new original non-literary texts of types not yet used (for example: تقرير صحفي، خطبة، مراجعة كتاب، نصّ إذاعي/بودكاست مكتوب).
+- 41 مجموعة تدريبية ٥ للورقة الأولى: four more original texts (for example: رسم كاريكاتيري موصوف، تغريدات/سلسلة منشورات، إعلان خدمة عامة، مقال رأي ساخر).
+- 42 مجموعة تدريبية للورقة الثانية: أسئلة مقارنة جديدة مع مخططات إجابة (a4 already covers the oral, the seven concepts and the areas of exploration in files 33-35: do not repeat them).
+- 43 النحو والصرف في خدمة التحليل: أثر الاختيارات النحوية (الجملة الاسمية والفعلية، المبني للمجهول، الأزمنة، الضمائر) في المعنى، على نصوص أصلية قصيرة.
+- 44 مراجعة شاملة: البلاغة والأسلوب في نصوص أدبية جديدة.
+- 45 مراجعة شاملة: تحليل النصوص غير الأدبية والكتابة التحليلية.
+Use the same question mix and rules as /home/user/qbank/assign/a2.txt. All texts must be original (no real writers, no published works, nothing attributed to real people). Avoid length cues: the correct MC option should be neither usually the longest nor usually the shortest. Save and lint each file as soon as it is complete. You may be stopped at any time by the usage limit; saved files are kept.

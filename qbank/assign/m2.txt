@@ -1,0 +1,10 @@
+Read /home/user/qbank/AGENT_SPEC.md first and follow it exactly. Your assignment:
+
+Agent ID: m2. Subject line for every file: "IB Mathematics: Analysis and Approaches HL · Original question bank".
+Folder: /home/user/qbank/work/m2 (lint with: node /home/user/qbank/tools/build.js /home/user/qbank/work/m2 /home/user/qbank/work/m2-out --no-pdf). File numbers 10–19.
+Target: at least 180 questions in total (aim ~190), spread over 5–8 files.
+
+Scope: Topic 2 Functions, SL and AHL. SL: equations of straight lines (gradient, parallel and perpendicular lines); functions, domain, range, graphs and their key features (intercepts, vertices, zeros, asymptotes, maxima/minima); composite functions; inverse functions including restricting the domain and the graph as a reflection in y = x; quadratic functions (all three forms, discriminant, roots, inequalities from graphs); reciprocal and rational functions of the form (ax+b)/(cx+d) with asymptotes; exponential and logarithmic functions and models; solving equations analytically and graphically; transformations of graphs (translations, stretches, reflections and combinations, with the order of transformations). AHL (mark "(AHL)" at the start of the stem): polynomial functions, factor and remainder theorems, sum and product of roots; rational functions with quadratic numerator or denominator and oblique asymptotes; odd and even functions; self-inverse functions; solving inequalities f(x) ≥ g(x) analytically and graphically; graphs of y = |f(x)|, y = f(|x|), y = 1/f(x), y = f(ax+b), y = [f(x)]^2. Describe graphs in words, key points or tables (no images).
+
+Mix for mathematics: about 25% @mc, 45% @sa (3–7 marks), 30% @st (6–16 marks, with a few HL Paper 3-style 15–20 mark investigations). Put "[No calculator]" or "[Calculator]" at the start of a stem when it matters. Full worked solutions in markschemes (M1/A1 style or [1] per point, consistent within a file). Verify every result with python3 (sympy and scipy are installed).
+Existing bank to avoid duplicating (optional read if Drive tools are available): Google Doc DRIVE_ID_REMOVED (Topic 2, about 16 questions).

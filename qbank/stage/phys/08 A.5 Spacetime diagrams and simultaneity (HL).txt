@@ -1,0 +1,222 @@
+title: A.5 Spacetime diagrams, simultaneity and muon decay (HL)
+subject: IB Physics HL · Original question bank
+note: HL only. Spacetime diagrams (described in words and coordinates), worldlines, the axes of a moving frame, the relativity of simultaneity, spacetime intervals and causality, and muon decay as evidence for special relativity. Take g = 9.81 m s⁻² and c = 3.00 × 10⁸ m s⁻¹. Spacetime diagrams have x on the horizontal axis and ct on the vertical axis, with equal scales. Frame S′ moves at speed v in the positive x-direction of frame S.
+intro: A worldline is the path of an object on a spacetime diagram. A body at rest has a vertical worldline; light has worldlines at 45° to the axes; a body moving at speed v has a straight worldline at angle $\theta$ to the ct axis, where $\tan\theta = v/c$.
+intro: The ct′ axis of frame S′ is the worldline of the origin of S′ (angle $\theta$ to the ct axis); the x′ axis is at the same angle $\theta$ above the x axis. Lines parallel to the x′ axis join events that are simultaneous in S′.
+intro: Events that are simultaneous in one frame but occur at different places are not simultaneous in a frame moving along the line joining them: $\Delta t' = -\gamma\dfrac{v\Delta x}{c^2}$ when $\Delta t = 0$.
+intro: The interval $(c\Delta t)^2 - (\Delta x)^2$ is invariant. If it is positive (time-like) one event can cause the other and the proper time between them is $\sqrt{(\Delta t)^2 - (\Delta x/c)^2}$; if it is negative (space-like) no signal can link them and their time order can differ between frames.
+intro: Muons made high in the atmosphere (proper mean lifetime 2.20 μs) reach sea level in far greater numbers than expected without relativity: in the Earth frame their lifetime is dilated; in the muon frame the atmosphere is contracted.
+
+@mc
+(HL) On a spacetime diagram of frame S, a spacecraft moves at 0.577c. What angle does its worldline make with the ct axis?
+A. 30.0°
+B. 35.2°
+C. 54.7°
+D. 60.0°
+= A | $\tan\theta = v/c = 0.577$, so $\theta = 30.0^\circ$ to the ct axis. 60.0° is the angle with the x axis, 35.2° uses $\sin\theta = v/c$ and 54.7° uses $\cos\theta = v/c$.
+
+@mc
+(HL) Which describes the worldline, on a spacetime diagram of frame S, of a lamp at rest in S at x = 200 m?
+A. A horizontal line through ct = 200 m
+B. A vertical line through x = 200 m
+C. A line at 45° through x = 200 m
+D. A single point at x = 200 m, ct = 0
+= B | The lamp stays at x = 200 m while ct increases, so its worldline is a vertical line through x = 200 m, parallel to the ct axis. A horizontal line would join events at the same time in different places (a line of simultaneity, not a worldline). A 45° line is the worldline of light, and a single point is one event, not a worldline.
+
+@mc
+(HL) The worldline of a probe passes through the origin and the event x = 450 m, ct = 750 m on a spacetime diagram of frame S. What is the speed of the probe in S?
+A. 0.400c
+B. 0.600c
+C. 0.800c
+D. 1.67c
+= B | $v/c = \Delta x/\Delta(ct) = 450/750 = 0.600$. 1.67c inverts the ratio (the gradient c/v of the worldline on the diagram) and is impossible for a body with mass, 0.800c is $\sqrt{1 - 0.600^2}$, and 0.400c is $1 - 0.600$.
+
+@mc
+(HL) Lightning strikes the two ends of a moving train at the same time according to an observer standing on the platform beside the midpoint of the train. According to a passenger at the midpoint of the train, what happens?
+A. The two strikes happen at the same time.
+B. The order of the strikes depends on the passenger's position.
+C. The strike at the rear of the train happens first.
+D. The strike at the front of the train happens first.
+= D | The passenger moves towards the light from the front strike and away from the light from the rear strike, so she receives the front signal first. In her own frame she is at rest at the midpoint and light travels at c in both directions, so she concludes that the front strike really did happen first. Simultaneity at different places is frame-dependent, and the order does not depend on where in her frame she stands.
+
+@mc
+(HL) On a spacetime diagram of frame S, the axes of frame S′ are drawn for v = 0.800c. What is the angle between the ct′ axis and the x′ axis?
+A. 12.7°
+B. 38.7°
+C. 77.3°
+D. 90.0°
+= A | Each S′ axis is tilted by $\theta = \tan^{-1}(0.800) = 38.7^\circ$ towards the 45° light line, so the angle between them is $90^\circ - 2(38.7^\circ) = 12.7^\circ$. 38.7° is the tilt of a single axis, 77.3° adds the two tilts instead of subtracting them from 90°, and 90.0° would be true only for v = 0.
+
+@mc
+(HL) Muons are produced 10.0 km above sea level and travel vertically downwards at 0.995c. Their mean lifetime in their rest frame is 2.20 μs. What fraction of the muons reaches sea level?
+A. 2.4 × 10⁻⁷
+B. 0.22
+C. 0.35
+D. 0.78
+= B | The travel time in the Earth frame is $10\,000/(0.995c) = 33.5$ μs and the dilated mean lifetime is $\gamma\tau = 10.0 \times 2.20 = 22.0$ μs, so the fraction surviving is $e^{-33.5/22.0} = 0.22$. 2.4 × 10⁻⁷ ignores time dilation, 0.35 treats 2.20 μs as a half-life, and 0.78 is the fraction that decays.
+
+@mc
+(HL) How does an observer moving with the muons explain why many muons reach sea level?
+A. In the muon frame the muons' lifetime is longer than 2.20 μs.
+B. In the muon frame the muons are at rest, so they never decay.
+C. In the muon frame the speed of the muons is greater than c.
+D. In the muon frame the thickness of the atmosphere is contracted.
+= D | In the muon frame the muons live their proper lifetime, 2.20 μs on average, but the atmosphere rushes past at 0.995c and its thickness is contracted by $\gamma$, so the ground arrives in a short time. A longer lifetime is the Earth-frame description; speeds greater than c never occur; muons at rest still decay with their proper lifetime.
+
+@mc
+(HL) Event A is at the origin of frame S. Event B occurs at x = 600 m, ct = 400 m. Which statement is correct?
+A. A can cause B because B occurs later than A in frame S.
+B. A can cause B because the interval between them is time-like.
+C. A cannot cause B because the interval between them is space-like.
+D. A cannot cause B because they are separated by more than 400 m.
+= C | $(c\Delta t)^2 - (\Delta x)^2 = 400^2 - 600^2 < 0$: the interval is space-like, B lies outside the light cone of A, and a signal from A would need to travel faster than light to reach B. B being later in S is not enough, since the order of space-like separated events can be reversed in other frames. Spatial separation alone does not decide causality; it is the comparison with $c\Delta t$ that matters.
+
+@mc
+(HL) Two events are simultaneous in frame S and 900 m apart along the x-axis. What is the magnitude of the time between them in frame S′, which moves at 0.600c along the x-axis?
+A. 1.44 μs
+B. 1.80 μs
+C. 2.25 μs
+D. 3.75 μs
+= C | With $\Delta t = 0$, $\Delta t' = \gamma\left(\Delta t - \dfrac{v\Delta x}{c^2}\right) = -1.25 \times \dfrac{0.600 \times 900}{3.00\times10^8} = -2.25$ μs (magnitude 2.25 μs). 1.80 μs omits $\gamma$, 1.44 μs divides by $\gamma$, and 3.75 μs uses $\Delta x/c$ multiplied by $\gamma$ without the factor v/c.
+
+@mc
+(HL) A clock moves at 0.600c through frame S. Between two events on its worldline, the clock records 4.00 μs. What time elapses between these events according to the synchronised clocks of frame S?
+A. 3.20 μs
+B. 4.00 μs
+C. 5.00 μs
+D. 6.25 μs
+= C | The moving clock is present at both events, so it measures the proper time; frame S measures the dilated time $\gamma\Delta t_0 = 1.25 \times 4.00 = 5.00$ μs. 3.20 μs divides by $\gamma$ (the reverse reasoning), 6.25 μs multiplies by $\gamma^2$, and 4.00 μs ignores time dilation.
+
+@mc
+(HL) A spacecraft passes the Earth at 0.800c and both a clock on the spacecraft and a clock on the Earth are set to zero at that instant. When the Earth clock reads 30.0 minutes, what does an Earth observer calculate the spacecraft clock to read at that same Earth-frame instant?
+A. 18.0 minutes
+B. 24.0 minutes
+C. 37.5 minutes
+D. 50.0 minutes
+= A | In the Earth frame the moving clock runs slow by $\gamma = 1.67$: it reads $30.0/1.67 = 18.0$ minutes. 50.0 minutes multiplies by $\gamma$ instead of dividing, 24.0 minutes multiplies by v/c, and 37.5 minutes divides by v/c.
+
+@mc
+(HL) On a spacetime diagram of frame S, which line represents the ct′ axis of frame S′?
+A. The set of events that occur at x = 0 in frame S
+B. The set of events that are simultaneous in frame S
+C. The worldline of a light pulse emitted from the origin
+D. The worldline of the origin of frame S′
+= D | The ct′ axis is the set of events with x′ = 0, which is the worldline of the origin of S′, tilted from the ct axis by $\tan^{-1}(v/c)$. Events simultaneous in S lie on horizontal lines, a light pulse from the origin travels along the 45° line, and events at x = 0 lie on the ct axis of S itself.
+
+@sa 2
+(HL) Explain what is meant by the relativity of simultaneity.
+= Award [1] for: two events that occur at the same time at different places in one inertial frame are not, in general, simultaneous in another inertial frame moving relative to the first (along the line joining them).
+Award [1] for: this follows because the speed of light is the same in all frames, so observers in different frames disagree on when distant clocks read the same time / on how to synchronise clocks.
+
+@sa 3
+(HL) Explain why, on a spacetime diagram with equal scales for x and ct, the worldline of any object makes an angle of less than 45° with the ct axis.
+= Award [1] for: the angle $\theta$ to the ct axis satisfies $\tan\theta = v/c$.
+Award [1] for: light has v = c, so its worldline is at exactly 45°.
+Award [1] for: no object with mass can reach c, so v < c and $\tan\theta < 1$, giving $\theta < 45^\circ$.
+
+@sa 3
+(HL) Muons travel 10.0 km in the Earth frame at 0.995c ($\gamma = 10.0$). Calculate the thickness of this layer of atmosphere in the muon frame and the time for the ground to reach the muons in that frame. Comment on the result using the proper mean lifetime of 2.20 μs.
+= Award [1] for: contracted thickness $= 10.0/10.0 = 1.00$ km (999 m).
+Award [1] for: time $= 999/(0.995 \times 3.00\times10^8) = 3.35$ μs.
+Award [1] for: this is only about 1.5 proper mean lifetimes, so a substantial fraction ($e^{-1.52} \approx 0.22$) survives, in agreement with the Earth-frame calculation.
+
+@sa 3
+(HL) Outline how the x′ and ct′ axes of a frame S′ moving at 0.500c are drawn on a spacetime diagram of frame S, and how the diagram shows which events are simultaneous in S′.
+= Award [1] for: the ct′ axis is the worldline of the origin of S′, drawn through the origin at $\tan^{-1}(0.500) = 26.6^\circ$ to the ct axis.
+Award [1] for: the x′ axis is drawn through the origin at 26.6° above the x axis (both S′ axes are tilted symmetrically towards the 45° light line).
+Award [1] for: events that lie on a line parallel to the x′ axis are simultaneous in S′.
+
+@sa 3
+(HL) Event A occurs at the origin of frame S. Event B occurs at x = 300 m, ct = 500 m. Show that the interval between the events is time-like, and determine the speed of a frame in which A and B occur at the same place.
+= Award [1] for: $(c\Delta t)^2 - (\Delta x)^2 = 500^2 - 300^2 = 1.60\times10^5$ m², which is positive, so the interval is time-like.
+Award [1] for: an observer travelling from A to B at constant velocity is present at both events.
+Award [1] for: $v = \Delta x/\Delta t = 300/(500/c) = 0.600c$.
+
+@sa 2
+(HL) Explain why the relativity of simultaneity means that observers in different frames can disagree about the length of a moving rod.
+= Award [1] for: to measure the length of a moving rod the positions of both ends must be recorded at the same time in the observer's frame.
+Award [1] for: events simultaneous in one frame (marking the two ends) are not simultaneous in the rod's rest frame, so the observers are measuring different pairs of events, and the lengths differ (the rest frame gives the proper length, the longest).
+
+@sa 3
+(HL) On a spacetime diagram of frame S, the worldline of a spacecraft runs in a straight line from the origin to the event x = 1200 m, ct = 1500 m. Calculate the speed of the spacecraft and the proper time recorded by the spacecraft's clock between these two events.
+= Award [1] for $v/c = 1200/1500$, so $v = 0.800c$.
+Award [1] for the interval: $(c\Delta t_0)^2 = 1500^2 - 1200^2 = 900^2$ m².
+Award [1] for $\Delta t_0 = 900/(3.00\times10^8) = 3.00$ μs. Accept $\Delta t_0 = \Delta t/\gamma = 5.00\ \mu\text{s}/1.67$.
+
+@st 10 Counting muons on a mountain
+A detector on a mountain, 1900 m above sea level, counts 568 muons per hour arriving vertically with speed 0.994c. An identical detector at sea level counts 412 such muons per hour. The proper mean lifetime of a muon is 2.20 μs.
+(a) Calculate the time taken, in the Earth frame, for a muon to travel from the mountain detector to sea level. [1]
+(b) Determine the count rate expected at sea level if there were no time dilation. [2]
+(c) Use the measured count rates to determine the mean lifetime of the muons in the Earth frame. [3]
+(d) Hence determine an experimental value of $\gamma$ and compare it with the value predicted for 0.994c. [2]
+(e) Suggest why the experimenters select only muons with a narrow range of speeds. [1]
+(f) State how the result would be explained by an observer moving with the muons. [1]
+= (a) $t = 1900/(0.994 \times 3.00\times10^8) = 6.37$ μs [1].
+(b) $N = 568\,e^{-6.37/2.20}$ [1] $= 31$ per hour [1].
+(c) $412 = 568\,e^{-6.37/\tau}$ [1]; $\tau = 6.37/\ln(568/412)$ [1] $= 19.8$ μs [1].
+(d) $\gamma_{exp} = 19.8/2.20 = 9.0$ [1]; predicted $\gamma = 1/\sqrt{1 - 0.994^2} = 9.1$, in good agreement [1].
+(e) The dilation factor depends on speed, so all detected muons must have (nearly) the same $\gamma$ and travel time for the comparison to be valid [1].
+(f) In the muon frame the 1900 m of atmosphere is contracted by $\gamma$ (to about 210 m), so the journey takes only about 0.7 μs of proper time [1].
+
+@st 10 Reading a spacetime diagram
+On a spacetime diagram of frame S, the axes of frame S′ are drawn for v = 0.500c ($\gamma = 1.15$). Event P is at x = 400 m, ct = 800 m and event Q is at x = 1000 m, ct = 500 m in frame S. Event O is at the origin.
+(a) Calculate the angle between the ct′ axis and the ct axis, and state the gradient of the ct′ axis on the diagram. [2]
+(b) Use the Lorentz transformations to determine the coordinates x′ and ct′ of event P, and hence state where P lies on the diagram. [3]
+(c) Determine the coordinates of event Q in S′ and state where Q lies on the diagram. [3]
+(d) Explain what your answer to (c) shows about events O and Q. [2]
+= (a) $\tan^{-1}(0.500) = 26.6^\circ$ [1]; gradient $= \Delta(ct)/\Delta x = c/v = 2.00$ [1].
+(b) $x' = \gamma(x - \tfrac{v}{c}ct) = 1.15(400 - 400) = 0$ [1]; $ct' = \gamma(ct - \tfrac{v}{c}x) = 1.15(800 - 200) = 693$ m [1]; P lies on the ct′ axis (on the worldline of the origin of S′) [1].
+(c) $x' = 1.15(1000 - 250) = 866$ m [1]; $ct' = 1.15(500 - 500) = 0$ [1]; Q lies on the x′ axis [1].
+(d) O and Q are simultaneous in S′ (both have t′ = 0) [1] but not in S, where Q occurs 500/c = 1.67 μs after O: simultaneity is relative [1].
+
+@st 9 A train in a tunnel
+A train has a proper length of 200 m and a tunnel has a proper length of 160 m. The train moves through the tunnel at 0.600c.
+(a) Calculate the length of the train in the frame of the tunnel. [1]
+(b) Calculate the length of the tunnel in the frame of the train. [1]
+(c) In the tunnel frame, the rear of the train enters the tunnel at the same instant as the front leaves it (event R and event F). Determine the time between these two events in the frame of the train, and which happens first. [3]
+(d) Confirm your answer to (c) using the lengths in the train frame. [2]
+(e) Explain why both observers' descriptions are correct. [2]
+= (a) $\gamma = 1.25$; $200/1.25 = 160$ m [1].
+(b) $160/1.25 = 128$ m [1].
+(c) $\Delta x = 160$ m and $\Delta t = 0$ in the tunnel frame [1]; $|\Delta t'| = \gamma v\Delta x/c^2 = 1.25 \times 0.600 \times 160/(3.00\times10^8) = 0.400$ μs [1]; the front leaves (event F) before the rear enters (event R) [1].
+(d) In the train frame the train (200 m) is longer than the tunnel (128 m); the tunnel must move a further 200 − 128 = 72 m between F and R [1]; $72/(0.600 \times 3.00\times10^8) = 0.400$ μs [1].
+(e) The two frames disagree on whether F and R are simultaneous (relativity of simultaneity) [1]; so "the train fits exactly" in one frame and "the train sticks out at both ends" in the other are consistent descriptions of the same events [1].
+
+@st 9 Flashes in a spacecraft
+A lamp is at the midpoint of a spacecraft of proper length 120 m. The spacecraft moves at 0.800c relative to a space station. The lamp emits a flash and detectors at the front and rear of the spacecraft record its arrival.
+(a) State and explain the order in which the flash reaches the detectors in the spacecraft frame. [2]
+(b) Calculate the length of the spacecraft in the station frame. [1]
+(c) In the station frame, determine the time after emission at which the flash reaches (i) the rear detector and (ii) the front detector. [3]
+(d) Hence determine the time between the two detections in the station frame. [1]
+(e) Show that the Lorentz transformation gives the same answer to (d). [2]
+= (a) Simultaneously [1]: the detectors are equal distances from the lamp and are at rest in this frame, and light travels at c in both directions [1].
+(b) $\gamma = 1.67$; $120/1.67 = 72.0$ m [1].
+(c) Each detector starts 36.0 m from the emission point [1]; (i) the rear moves towards the light: $t = 36.0/(c + 0.800c) = 6.67\times10^{-8}$ s [1]; (ii) the front moves away: $t = 36.0/(c - 0.800c) = 6.00\times10^{-7}$ s [1].
+(d) $6.00\times10^{-7} - 6.67\times10^{-8} = 5.33\times10^{-7}$ s, with the rear detection first [1].
+(e) In the spacecraft frame $\Delta t' = 0$ and $\Delta x' = 120$ m [1]; $\Delta t = \gamma\dfrac{v\Delta x'}{c^2} = 1.67 \times 0.800 \times 120/(3.00\times10^8) = 5.33\times10^{-7}$ s [1].
+
+@st 9 Cause and effect
+In the rest frame of a galaxy, a star explodes at event A (x = 0, t = 0). Event B is a flare on a star 5.00 ly away (in the positive x-direction) 3.00 years later. Event C is a flare on another star 3.00 ly away, also in the positive x-direction, 5.00 years after A. Use units of light-years and years, in which c = 1 ly y⁻¹.
+(a) Calculate the spacetime interval between A and B, and between A and C. [2]
+(b) Deduce which of the flares could have been caused by the explosion. [2]
+(c) Determine the speed of a frame in which A and B are simultaneous. [2]
+(d) Determine the proper time between A and C and the speed of the frame in which it is measured. [2]
+(e) State what an observer in a frame moving at 0.800c in the positive x-direction would conclude about the order of events A and B. [1]
+= (a) A to B: $3.00^2 - 5.00^2 = -16.0$ ly² [1]; A to C: $5.00^2 - 3.00^2 = +16.0$ ly² [1].
+(b) C could have been caused by A (time-like interval: a signal slower than light could travel 3.00 ly in 5.00 years) [1]; B could not (space-like: even light needs 5.00 years to travel 5.00 ly) [1].
+(c) $\Delta t' = 0$ when $v = c^2\Delta t/\Delta x$ [1] $= 3.00/5.00 = 0.600c$ [1].
+(d) Proper time $= \sqrt{16.0} = 4.00$ years [1], measured in a frame moving at 3.00/5.00 = 0.600c, in which A and C occur at the same place [1].
+(e) B happens before A ($\Delta t' = \gamma(3.00 - 0.800 \times 5.00) < 0$), which is allowed because A and B cannot be causally connected [1].
+
+@st 8 A signal from a departing spacecraft
+A spacecraft passes the Earth at 0.600c, moving directly away, and both clocks are set to zero at that instant. When the spacecraft clock reads 4.00 h, the crew send a radio signal back to the Earth.
+(a) Calculate the time on the Earth clock at which the signal is sent, in the Earth frame. [1]
+(b) Calculate the distance of the spacecraft from the Earth when the signal is sent, in the Earth frame, in light-hours. [1]
+(c) Calculate the Earth time at which the signal is received. [1]
+(d) Describe the spacetime diagram of the Earth frame for these events: the worldlines of the Earth, the spacecraft and the signal, and the coordinates (x, ct) of the emission and reception events in light-hours. [3]
+(e) The crew send a signal every 4.00 h by their clock. Explain why the Earth receives them at intervals of 8.00 h, which is longer than the time-dilated interval. [2]
+= (a) $\gamma = 1.25$; $1.25 \times 4.00 = 5.00$ h [1].
+(b) $0.600 \times 5.00 = 3.00$ light-hours [1].
+(c) The signal takes 3.00 h to return, so it arrives at 5.00 + 3.00 = 8.00 h [1].
+(d) The Earth's worldline is the ct axis (vertical); the spacecraft's worldline is a straight line from the origin at $\tan^{-1}(0.600) = 31.0^\circ$ to the ct axis [1]; the signal's worldline runs at 45° back from the emission event (3.00, 5.00) to the ct axis [1]; reception event at (0, 8.00) [1].
+(e) Between signals the dilated time is 5.00 h [1], but each signal also has 3.00 h further to travel because the spacecraft moves 3.00 light-hours further away in that time, so the arrival interval is 5.00 + 3.00 = 8.00 h [1].

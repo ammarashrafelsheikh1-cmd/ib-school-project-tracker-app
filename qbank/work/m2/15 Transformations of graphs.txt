@@ -1,0 +1,280 @@
+title: Transformations of graphs
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 2.11 (translations, stretches, reflections and composite transformations) and AHL 2.16 (the graphs of y = |f(x)|, y = f(|x|), y = 1/f(x), y = f(ax+b) and y = [f(x)]²). Questions marked (AHL) go beyond SL. Graphs are described in words, key points or tables. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given.
+intro: $y=f(x)+b$: vertical translation by $b$; $y=f(x-a)$: horizontal translation by $a$ (translation vector $\begin{pmatrix}a\\b\end{pmatrix}$).
+intro: $y=pf(x)$: vertical stretch, scale factor $p$; $y=f(qx)$: horizontal stretch, scale factor $\dfrac1q$.
+intro: $y=-f(x)$: reflection in the $x$-axis; $y=f(-x)$: reflection in the $y$-axis.
+intro: Order matters: for $y=pf(x)+b$ stretch first, then translate; for $y=f(qx-a)=f\left(q\left(x-\tfrac aq\right)\right)$ translate by $\tfrac aq$ after stretching by $\tfrac1q$ (or translate by $a$ first, then stretch).
+intro: (AHL) $y=|f(x)|$: parts below the $x$-axis are reflected in it. $y=f(|x|)$: the part for $x\geq0$ is kept and reflected in the $y$-axis.
+intro: (AHL) $y=\dfrac1{f(x)}$: zeros of $f$ become vertical asymptotes, $f(x)=\pm1$ gives invariant points, a maximum of $f$ (with $f\neq0$) becomes a minimum. $y=[f(x)]^2\geq0$: zeros of $f$ become points where the graph touches the axis.
+
+@mc
+The point $(1,5)$ lies on the graph of $y=f(x)$. Which point must lie on the graph of $y=f(x-3)+2$?
+A. $(-2,\ 7)$
+B. $(4,\ 7)$
+C. $(4,\ 3)$
+D. $(-2,\ 3)$
+= B | $f(x-3)$ shifts the graph 3 units to the right and $+2$ shifts it 2 units up, so $(1,5)\mapsto(4,7)$. $(-2,7)$ moves left instead of right (a common sign error with $x-3$); $(4,3)$ moves down; $(-2,3)$ makes both sign errors.
+
+@mc
+The point $(2,4)$ lies on the graph of $y=f(x)$. Which point must lie on the graph of $y=3f(x)-1$?
+A. $\left(\tfrac23,\ 11\right)$
+B. $(2,\ 9)$
+C. $(2,\ 11)$
+D. $(6,\ 3)$
+= C | The vertical stretch is applied first, then the translation: $y=3\times4-1=11$, and $x$ is unchanged. $(2,9)$ translates before stretching, giving $3(4-1)$; $(6,3)$ stretches horizontally instead of vertically; $\left(\tfrac23,11\right)$ also changes $x$ as if the transformation were $f(3x)$.
+
+@mc
+The graph of $y=f(x)$ is translated 4 units vertically upwards and then reflected in the $x$-axis. What is the equation of the resulting graph?
+A. $y=-f(x)-4$
+B. $y=-f(x)+4$
+C. $y=f(-x)+4$
+D. $y=-f(x+4)$
+= A | After the translation the graph is $y=f(x)+4$; reflecting in the $x$-axis changes the sign of every $y$-value, giving $y=-(f(x)+4)=-f(x)-4$. $-f(x)+4$ is the result if the reflection is done first; $f(-x)+4$ reflects in the $y$-axis; $-f(x+4)$ translates horizontally.
+
+@mc
+The graph of $y=f(x)$ has a minimum point at $(6,-3)$. Find the coordinates of the minimum point of $y=f(2x)$.
+A. $(12,\ -3)$
+B. $(6,\ -6)$
+C. $(3,\ -6)$
+D. $(3,\ -3)$
+= D | $y=f(2x)$ is a horizontal stretch with scale factor $\tfrac12$, so $x$-coordinates are halved and $y$-coordinates are unchanged. $(12,-3)$ uses scale factor $2$; $(6,-6)$ stretches vertically; $(3,-6)$ applies both a horizontal and a vertical change.
+
+@mc
+(AHL) A continuous function $f$ has range $-5\leq f(x)\leq2$. What is the range of $y=|f(x)|$?
+A. $0\leq y\leq2$
+B. $0\leq y\leq5$
+C. $2\leq y\leq5$
+D. $-5\leq y\leq5$
+= B | Negative values are reflected to positive ones, so values from $-5$ to $0$ become $0$ to $5$, which covers the original $0$ to $2$. The value $0$ is attained because a continuous function with values $-5$ and $2$ also takes the value $0$. $0\leq y\leq2$ ignores the reflected part; $2\leq y\leq5$ forgets that values near $0$ remain; $-5\leq y\leq5$ forgets that $|f(x)|\geq0$.
+
+@mc
+(AHL) The graph of $y=f(x)$ has a zero at $x=3$ and a local maximum at $(1,4)$. Which statement about the graph of $y=\dfrac{1}{f(x)}$ is true?
+A. It has a local maximum at $\left(1,\ \tfrac14\right)$.
+B. It has a zero at $x=3$.
+C. It has a local minimum at $(1,\ -4)$.
+D. It has a local minimum at $\left(1,\ \tfrac14\right)$.
+= D | Near $x=1$, $f(x)\leq4$ with $f>0$, so $\dfrac1{f(x)}\geq\tfrac14$: the maximum of $f$ becomes a minimum of $\dfrac1f$ at the same $x$, with $y$-value $\tfrac14$. Keeping it as a maximum is the main error; a zero of $f$ becomes a vertical asymptote, not a zero; $(1,-4)$ confuses the reciprocal with a reflection.
+
+@mc
+(AHL) Let $f(x)=x^2-4x$. How many zeros does the function $y=f(|x|)$ have?
+A. $1$
+B. $2$
+C. $3$
+D. $4$
+= C | $f(|x|)=|x|^2-4|x|=|x|\left(|x|-4\right)$, which is zero for $x=0$ and $x=\pm4$. Counting $2$ uses only the zeros $0$ and $4$ of $f$; counting $4$ reflects the zero at the origin as if it were a second point; $1$ keeps only $x=0$.
+
+@sa 3
+[No calculator] Describe a sequence of transformations that maps the graph of $y=x^2$ onto the graph of $y=2(x+1)^2-3$.
+= A translation of 1 unit to the left (horizontal translation by $-1$) A1
+A vertical stretch with scale factor 2 A1
+Then a translation of 3 units down A1
+Note: the stretch must come before the downward translation; accept a single translation by $\begin{pmatrix}-1\\-3\end{pmatrix}$ after the stretch.
+
+@sa 4
+[No calculator] The point $P(4,-2)$ lies on the graph of $y=f(x)$. Find the image of $P$ on the graph of
+(a) $y=f(2x-6)$; [2]
+(b) $y=-\tfrac12f(x)+1$. [2]
+= (a) Need $2x-6=4$ M1, so $x=5$ and the image is $(5,-2)$ A1
+(b) $y=-\tfrac12(-2)+1$ M1 $=2$, so the image is $(4,2)$ A1
+
+@sa 4
+[No calculator] Let $g(x)=\sqrt{4-x}$.
+(a) Describe two transformations, in order, that map the graph of $y=\sqrt x$ onto the graph of $y=g(x)$. [2]
+(b) Write down the domain and range of $g$. [2]
+= (a) $g(x)=\sqrt{-(x-4)}$: a reflection in the $y$-axis A1, then a translation of 4 units to the right A1
+Accept: a translation of 4 units to the left, then a reflection in the $y$-axis.
+(b) Domain $x\leq4$ A1; range $g(x)\geq0$ A1
+
+@sa 4
+[No calculator] The graph of $y=\mathrm{e}^x$ is stretched vertically with scale factor 3 and then translated by the vector $\begin{pmatrix}-2\\1\end{pmatrix}$.
+(a) Write down the equation of the new graph. [2]
+(b) Write down the equation of its asymptote and the coordinates of its $y$-intercept. [2]
+= (a) $y=3\mathrm{e}^{x+2}+1$ A1A1
+(b) $y=1$ A1; $\left(0,\ 3\mathrm{e}^2+1\right)$ A1
+
+@sa 5
+[No calculator] The graph of $y=x^2$ is transformed in two ways.
+Method 1: translate 2 units to the right, then stretch horizontally with scale factor 3.
+Method 2: stretch horizontally with scale factor 3, then translate 2 units to the right.
+(a) Find the equation of the image under each method. [3]
+(b) Find the coordinates of the point where the two images intersect. [2]
+= (a) Method 1: $y=(x-2)^2$, then $y=\left(\tfrac x3-2\right)^2$ M1A1
+Method 2: $y=\left(\tfrac x3\right)^2$, then $y=\left(\tfrac{x-2}{3}\right)^2$ A1
+(b) $\tfrac x3-2=\pm\tfrac{x-2}{3}$: the $+$ sign gives $x-6=x-2$ (no solution), the $-$ sign gives $x-6=2-x$ M1
+$x=4$, point $\left(4,\ \tfrac49\right)$ A1
+
+@sa 4
+Some values of a function $f$ are shown in the table.
+| $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ | $3$ |
+|---|---|---|---|---|---|---|
+| $f(x)$ | $5$ | $2$ | $1$ | $-1$ | $0$ | $4$ |
+Let $g(x)=2f(x+1)-3$.
+(a) Find $g(0)$ and $g(2)$. [2]
+(b) Find $g(-3)$. [1]
+(c) Find the value of $x$ for which $g(x)=-1$. [1]
+= (a) $g(0)=2f(1)-3=-5$ A1; $g(2)=2f(3)-3=5$ A1
+(b) $g(-3)=2f(-2)-3=7$ A1
+(c) $f(x+1)=1\Rightarrow x+1=0$, so $x=-1$ A1
+
+@sa 5
+(AHL) [No calculator] Let $f(x)=2x-4$.
+(a) Describe the graph of $y=|f(x)|$, giving the coordinates of its vertex and its $y$-intercept. [2]
+(b) Describe the graph of $y=f(|x|)$, giving the coordinates of its vertex and its $x$-intercepts. [2]
+(c) Solve $|f(x)|=3$. [1]
+= (a) A V shape with vertex $(2,0)$ on the $x$-axis A1; $y$-intercept $(0,4)$; gradient $-2$ for $x<2$ and $2$ for $x>2$ A1
+(b) A V shape symmetric about the $y$-axis, $y=2|x|-4$, with vertex $(0,-4)$ A1 and $x$-intercepts $(\pm2,\ 0)$ A1
+(c) $2x-4=\pm3\Rightarrow x=\tfrac12$ or $x=\tfrac72$ A1
+
+@sa 5
+(AHL) [No calculator] Let $f(x)=x^2-1$.
+(a) Write down the equations of the asymptotes of the graph of $y=\dfrac1{f(x)}$. [2]
+(b) Find the coordinates of the turning point of $y=\dfrac1{f(x)}$ and state its nature. [2]
+(c) Write down the range of $y=\dfrac1{f(x)}$. [1]
+= (a) $x=1$ and $x=-1$ A1; $y=0$ A1
+(b) $f$ has a minimum at $(0,-1)$, so $\dfrac1f$ has a local maximum at $(0,-1)$ M1A1
+(c) $y\leq-1$ or $y>0$ A1
+
+@sa 4
+(AHL) The graph of the quadratic function $y=f(x)$ crosses the $x$-axis at $x=-1$ and $x=4$ and has a minimum point at $(1.5,\ -6.25)$. Describe the graph of $y=[f(x)]^2$ by giving
+(a) the points where it meets the $x$-axis, and how it meets the axis there; [2]
+(b) the coordinates of its local maximum point; [1]
+(c) the $x$-values at which the graphs of $y=f(x)$ and $y=[f(x)]^2$ have the same $y$-coordinate, in terms of the solutions of two equations. [1]
+= (a) $(-1,0)$ and $(4,0)$ A1; the graph touches the axis there (local minima) because $[f(x)]^2\geq0$ R1
+(b) $(1.5,\ 39.0625)$ A1 (since $(-6.25)^2=39.0625$)
+(c) $[f(x)]^2=f(x)\iff f(x)=0$ or $f(x)=1$: the solutions of $f(x)=0$ and $f(x)=1$ A1
+
+@sa 3
+(AHL) The function $f$ has domain $-2\leq x\leq6$ and a maximum point at $(2,5)$. Let $g(x)=f(2x+4)$.
+(a) Find the domain of $g$. [2]
+(b) Find the coordinates of the maximum point of $g$. [1]
+= (a) $-2\leq2x+4\leq6$ M1, so $-3\leq x\leq1$ A1
+(b) $2x+4=2\Rightarrow x=-1$: maximum point $(-1,\ 5)$ A1
+
+@sa 3
+[No calculator] The graph of $y=x^3$ has rotational symmetry about the origin. Let $g(x)=3-(x-1)^3$.
+(a) Write down the centre of symmetry of the graph of $g$. [1]
+(b) Find the exact zero of $g$. [2]
+= (a) $(1,3)$ A1 (the origin is translated by $\begin{pmatrix}1\\3\end{pmatrix}$; the reflection in the $x$-axis keeps the symmetry)
+(b) $(x-1)^3=3$ M1, $x=1+3^{1/3}$ A1
+
+@sa 5
+(AHL) [No calculator] (a) Solve $|x^2-4|=3$. [3]
+(b) Find the values of $k$ for which the equation $|x^2-4|=k$ has exactly three solutions. [2]
+= (a) $x^2-4=3\Rightarrow x=\pm\sqrt7$ M1A1
+$x^2-4=-3\Rightarrow x=\pm1$ A1
+(b) The graph of $y=|x^2-4|$ touches $y=0$ at $x=\pm2$ and has a local maximum at $(0,4)$ M1
+Exactly three solutions when $k=4$ A1
+
+@st 8 Building a parabola from y = x²
+[No calculator] Let $f(x)=-2x^2+12x-10$.
+(a) Write $f(x)$ in the form $a(x-h)^2+k$. [2]
+(b) Describe a sequence of transformations that maps the graph of $y=x^2$ onto the graph of $y=f(x)$. [3]
+(c) Find the image of the point $(1,1)$ under this sequence, and verify that it lies on $y=f(x)$. [2]
+(d) Write down the range of $f$. [1]
+= (a) $f(x)=-2(x^2-6x)-10=-2(x-3)^2+8$ M1A1
+(b) Vertical stretch with scale factor 2 A1; reflection in the $x$-axis A1; translation by $\begin{pmatrix}3\\8\end{pmatrix}$ A1 (the stretch and reflection may be in either order, but both before the translation)
+(c) $(1,1)\to(1,2)\to(1,-2)\to(4,6)$ A1; $f(4)=-2(1)+8=6$ A1
+(d) $f(x)\leq8$ A1
+
+@st 9 A transformed exponential
+[No calculator] Let $f(x)=2^x$ and $g(x)=3-2^{x+1}$.
+(a) Describe a sequence of two transformations that maps the graph of $f$ onto the graph of $y=-2^{x+1}$. [2]
+(b) Hence describe the further transformation needed to obtain the graph of $g$. [1]
+(c) Write down the equation of the asymptote and the range of $g$. [2]
+(d) Find the exact coordinates of the intercepts of the graph of $g$ with the axes. [2]
+(e) Show that $g(x)=3-2f(x)$, and hence describe an alternative sequence of transformations from $f$ to $g$ that uses a stretch. [2]
+= (a) Translation 1 unit to the left A1, then reflection in the $x$-axis A1
+(b) Translation 3 units up A1
+(c) $y=3$ A1; $g(x)<3$ A1
+(d) $g(0)=3-2=1$, so $(0,1)$ A1; $2^{x+1}=3\Rightarrow x=\log_23-1$, so $(\log_23-1,\ 0)$ A1
+(e) $2^{x+1}=2\cdot2^x$, so $g(x)=3-2f(x)$ A1
+Vertical stretch with scale factor 2, reflection in the $x$-axis, then translation 3 units up A1
+
+@st 12 Modulus transformations of a quadratic
+(AHL) [No calculator] Let $f(x)=x^2-2x-3$.
+(a) Find the zeros of $f$ and the coordinates of the vertex of its graph. [2]
+(b) Describe the graph of $y=|f(x)|$, giving the coordinates of its local maximum point and of the points where it touches the $x$-axis. [2]
+(c) Solve $|f(x)|=2$, giving exact answers. [4]
+(d) Write down the number of solutions of $|f(x)|=k$ for $k>4$, $k=4$ and $0<k<4$. [2]
+(e) Find the zeros of $y=f(|x|)$. [2]
+= (a) $(x-3)(x+1)$, zeros $x=-1$ and $x=3$ A1; vertex $(1,-4)$ A1
+(b) The part of the graph between $x=-1$ and $x=3$ is reflected above the axis; local maximum $(1,4)$ A1; touches the axis at $(-1,0)$ and $(3,0)$ (as sharp corners) A1
+(c) $x^2-2x-3=2\Rightarrow x^2-2x-5=0\Rightarrow x=1\pm\sqrt6$ M1A1
+$x^2-2x-3=-2\Rightarrow x^2-2x-1=0\Rightarrow x=1\pm\sqrt2$ M1A1
+(d) $k>4$: 2 solutions; $k=4$: 3 solutions A1; $0<k<4$: 4 solutions A1
+(e) $|x|^2-2|x|-3=0\Rightarrow(|x|-3)(|x|+1)=0$ M1, so $|x|=3$ and $x=\pm3$ A1
+
+@st 11 The reciprocal of a quadratic
+(AHL) [No calculator] Let $f(x)=x^2-6x+5$.
+(a) Find the zeros of $f$ and the coordinates of the vertex of its graph. [2]
+(b) Hence write down the equations of the asymptotes of the graph of $y=\dfrac1{f(x)}$, and the coordinates and nature of its turning point. [4]
+(c) Write down the range of $y=\dfrac1{f(x)}$. [1]
+(d) Find the exact $x$-coordinates of the points where the graphs of $y=f(x)$ and $y=\dfrac1{f(x)}$ meet. [4]
+= (a) $(x-1)(x-5)$: zeros $1$ and $5$ A1; vertex $(3,-4)$ A1
+(b) Vertical asymptotes $x=1$ and $x=5$ A1; horizontal asymptote $y=0$ A1
+Local maximum A1 at $\left(3,\ -\tfrac14\right)$ A1
+(c) $y\leq-\tfrac14$ or $y>0$ A1
+(d) $f(x)=\dfrac1{f(x)}\iff[f(x)]^2=1\iff f(x)=\pm1$ M1
+$x^2-6x+4=0\Rightarrow x=3\pm\sqrt5$ A1
+$x^2-6x+6=0\Rightarrow x=3\pm\sqrt3$ M1A1
+
+@st 17 Investigation: invariant points
+(AHL) [No calculator] A point on the graph of $y=f(x)$ is invariant under a transformation if it also lies on the transformed graph with the same coordinates.
+(a) For $y=pf(x)$, $p\neq1$, show that the invariant points are exactly the points where $f(x)=0$. [2]
+(b) Explain why $y=f(x)+c$, $c\neq0$, has no invariant points. [1]
+(c) State the invariant points of $y=\dfrac1{f(x)}$ and of $y=[f(x)]^2$ in terms of the values of $f(x)$. [3]
+In the rest of the question, $f(x)=x^2-2x$.
+(d) Find all the invariant points of $y=\dfrac1{f(x)}$. [3]
+(e) Find all the invariant points of $y=[f(x)]^2$. [2]
+(f) Find the set of $x$-values of the invariant points of $y=f(|x|)$. [3]
+(g) Find the invariant points of $y=f(2x)$. [3]
+= (a) Invariant means $pf(x)=f(x)$ M1, i.e. $(p-1)f(x)=0$, so $f(x)=0$ since $p\neq1$ A1 AG
+(b) $f(x)+c=f(x)$ would need $c=0$ R1
+(c) $\dfrac1{f(x)}=f(x)\iff f(x)=\pm1$ A1
+$[f(x)]^2=f(x)\iff f(x)=0$ or $f(x)=1$ A1A1
+(d) $x^2-2x=1\Rightarrow x=1\pm\sqrt2$ M1A1
+$x^2-2x=-1\Rightarrow(x-1)^2=0$, so $x=1$; points $(1+\sqrt2,\ 1)$, $(1-\sqrt2,\ 1)$ and $(1,\ -1)$ A1
+(e) $f(x)=0$: $(0,0)$ and $(2,0)$; $f(x)=1$: $(1\pm\sqrt2,\ 1)$ A1A1
+(f) For $x\geq0$, $f(|x|)=f(x)$, so every point with $x\geq0$ is invariant A1
+For $x<0$: $x^2+2x=x^2-2x$ M1 gives $x=0$, a contradiction, so the set is $x\geq0$ A1
+(g) $4x^2-4x=x^2-2x$ M1
+$3x^2-2x=0\Rightarrow x=0$ or $x=\tfrac23$ A1
+Points $(0,0)$ and $\left(\tfrac23,\ -\tfrac89\right)$ A1
+
+@st 8 Shaping a satellite dish
+[No calculator] The cross-section of a satellite dish is modelled by part of the parabola $y=kx^2$, where $x$ and $y$ are in metres. The dish is 2.4 m wide and 0.5 m deep.
+(a) Show that $k=\dfrac{25}{72}$. [2]
+(b) A second dish has a cross-section that is the image of the first under a horizontal stretch with scale factor 1.5. Write down the equation of its cross-section and find its depth when it is cut to a width of 2.4 m. [3]
+(c) The first dish is mounted so that its lowest point is at $(3,\ 2)$. Write down the equation of the cross-section in this position, and its domain. [3]
+= (a) The rim is at $x=1.2$, $y=0.5$ M1; $k=\dfrac{0.5}{1.44}=\dfrac{50}{144}=\dfrac{25}{72}$ A1 AG
+(b) $y=\dfrac{25}{72}\left(\dfrac x{1.5}\right)^2=\dfrac{25}{162}x^2$ A1
+Depth at $x=1.2$: $\dfrac{25}{162}\times1.44$ M1 $=\dfrac29\approx0.222$ m A1
+(c) $y=\dfrac{25}{72}(x-3)^2+2$ A1A1, $1.8\leq x\leq4.2$ A1
+
+@st 10 Transforming a zigzag
+[No calculator] The graph of $y=f(x)$, for $-2\leq x\leq4$, consists of three line segments joining the points $(-2,0)$, $(0,4)$, $(2,0)$ and $(4,2)$ in that order.
+(a) Write down the range of $f$. [1]
+(b) Let $g(x)=f(2x-2)$. Find the domain of $g$ and the images of the four given points. [3]
+(c) Let $h(x)=2-f(x+1)$. Find the images of the four points and the range of $h$. [3]
+(d) Find the values of $x$ for which $h(x)=0$. [2]
+(e) State whether $f$ has an inverse function, giving a reason. [1]
+= (a) $0\leq f(x)\leq4$ A1
+(b) $-2\leq2x-2\leq4\Rightarrow0\leq x\leq3$ A1
+Each point $(a,b)$ maps to $\left(\dfrac{a+2}{2},\ b\right)$ M1: $(0,0)$, $(1,4)$, $(2,0)$, $(3,2)$ A1
+(c) Each point $(a,b)$ maps to $(a-1,\ 2-b)$ M1: $(-3,2)$, $(-1,-2)$, $(1,2)$, $(3,0)$ A1
+Range $-2\leq h(x)\leq2$ A1
+(d) $h(x)=0\iff f(x+1)=2$ M1; $f(t)=2$ at $t=-1$, $t=1$ and $t=4$, so $x=-2$, $x=0$, $x=3$ A1
+(e) No: $f$ is not one-to-one (e.g. $f(-2)=f(2)=0$) R1
+
+@st 8 A logarithmic graph two ways
+[No calculator] Let $g(x)=\ln\left(\mathrm{e}^2x^3\right)$, $x>0$.
+(a) Show that $g(x)=2+3\ln x$. [2]
+(b) Hence describe two transformations that map the graph of $y=\ln x$ onto the graph of $y=g(x)$. [2]
+(c) Show that $g(x)=3\ln\left(\mathrm{e}^{2/3}x\right)$, and hence describe a different pair of transformations that also maps $y=\ln x$ onto $y=g(x)$. [2]
+(d) Find the exact $x$-intercept of the graph of $g$. [2]
+= (a) $\ln\mathrm{e}^2+\ln x^3$ M1 $=2+3\ln x$ A1 AG
+(b) Vertical stretch with scale factor 3, then translation 2 units up A1A1
+(c) $3\ln\left(\mathrm{e}^{2/3}x\right)=3\left(\tfrac23+\ln x\right)=2+3\ln x$ A1
+A horizontal stretch with scale factor $\mathrm{e}^{-2/3}$, then a vertical stretch with scale factor 3 A1
+(d) $3\ln x=-2$ M1, $x=\mathrm{e}^{-2/3}$ A1

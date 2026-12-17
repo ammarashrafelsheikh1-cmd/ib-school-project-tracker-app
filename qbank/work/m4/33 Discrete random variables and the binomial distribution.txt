@@ -1,0 +1,277 @@
+title: Discrete random variables and the binomial distribution
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 4.7–4.8 and AHL 4.14: discrete probability distributions, expected value, fair games, the binomial distribution with its mean and variance; (AHL) variance of a discrete random variable and $\mathrm{E}(aX+b)$, $\mathrm{Var}(aX+b)$. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given. Give probabilities to 3 s.f.
+intro: For a discrete random variable, $\sum \mathrm{P}(X=x)=1$ and $\mathrm{E}(X)=\sum x\,\mathrm{P}(X=x)$. A game is fair when the expected gain of a player is $0$.
+intro: If $X\sim \mathrm{B}(n,p)$ then $\mathrm{P}(X=r)=\binom{n}{r}p^r(1-p)^{n-r}$, $\mathrm{E}(X)=np$ and $\mathrm{Var}(X)=np(1-p)$.
+intro: The binomial model needs a fixed number of independent trials, each with the same probability of success.
+intro: (AHL) $\mathrm{Var}(X)=\mathrm{E}(X^2)-[\mathrm{E}(X)]^2$; $\mathrm{E}(aX+b)=a\mathrm{E}(X)+b$ and $\mathrm{Var}(aX+b)=a^2\mathrm{Var}(X)$.
+
+@mc
+[No calculator] A discrete random variable has $\mathrm{P}(X=x)=kx$ for $x=1,2,3,4$. Find the value of $k$.
+A. $\tfrac{1}{10}$
+B. $\tfrac{1}{6}$
+C. $\tfrac{1}{4}$
+D. $10$
+= A | The probabilities must sum to 1: $k(1+2+3+4)=10k=1$, so $k=\tfrac1{10}$. $\tfrac14$ assumes the four values are equally likely, $\tfrac16$ sums only $1+2+3$, and $10$ is the reciprocal of the correct value.
+
+@mc
+[No calculator] The probability distribution of $X$ is shown.
+| $x$ | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| $\mathrm{P}(X=x)$ | 0.1 | 0.3 | 0.4 | 0.2 |
+Find $\mathrm{E}(X)$.
+A. $1.5$
+B. $1.7$
+C. $2$
+D. $3.7$
+= B | $\mathrm{E}(X)=0(0.1)+1(0.3)+2(0.4)+3(0.2)=1.7$. $1.5$ is the plain mean of the values $0,1,2,3$, which ignores the probabilities, $3.7$ is $\mathrm{E}(X^2)$, and $2$ is the most likely value (the mode), not the expected value.
+
+@mc
+[No calculator] In a game a player wins \$10 with probability $0.15$, wins \$4 with probability $0.3$, and otherwise wins nothing. What entry fee makes the game fair?
+A. \$2.70
+B. \$4.50
+C. \$7.00
+D. \$14.00
+= A | Expected winnings $=10(0.15)+4(0.3)=2.70$ dollars, so the game is fair if the entry fee is \$2.70. \$4.50 multiplies the total probability $0.45$ by \$10, \$7.00 is the mean of the two prizes and \$14.00 is their sum; neither uses the probabilities correctly.
+
+@mc
+[Calculator] $X\sim\mathrm{B}(8,\ 0.3)$. Find $\mathrm{P}(X=2)$.
+A. $0.0106$
+B. $0.296$
+C. $0.552$
+D. $0.745$
+= B | $\mathrm{P}(X=2)=\binom82(0.3)^2(0.7)^6=0.296$. $0.0106$ omits the factor $\binom82=28$, $0.552$ is $\mathrm{P}(X\le2)$, and $0.745$ is $\mathrm{P}(X\ge2)$.
+
+@mc
+[No calculator] $X\sim\mathrm{B}(n,\ p)$ with $\mathrm{E}(X)=6$ and $\mathrm{Var}(X)=4.2$. Find $n$.
+A. $8.57$
+B. $10.2$
+C. $14$
+D. $20$
+= D | $\dfrac{\mathrm{Var}(X)}{\mathrm{E}(X)}=1-p=0.7$, so $p=0.3$ and $n=\dfrac{6}{0.3}=20$. $8.57$ uses $p=0.7$ (confusing $p$ with $1-p$) and is not even an integer, $14$ is $20\times0.7$, and $10.2$ adds the mean and the variance.
+
+@mc
+[No calculator] (AHL) $\mathrm{Var}(X)=5$. Find $\mathrm{Var}(3X-2)$.
+A. $15$
+B. $43$
+C. $45$
+D. $49$
+= C | $\mathrm{Var}(3X-2)=3^2\times5=45$; subtracting a constant does not change the variance. $15$ multiplies by $3$ instead of $3^2$, $43$ subtracts the constant $2$, and $49$ adds $2^2$.
+
+@mc
+[No calculator] $X\sim\mathrm{B}(5,\ 0.2)$. Find $\mathrm{P}(X\ge1)$.
+A. $0.328$
+B. $0.410$
+C. $0.672$
+D. $0.737$
+= C | $\mathrm{P}(X\ge1)=1-\mathrm{P}(X=0)=1-0.8^5=0.672$. $0.328$ is $\mathrm{P}(X=0)$ itself, $0.410$ is $\mathrm{P}(X=1)$, and $0.737$ is $\mathrm{P}(X\le1)$.
+
+@mc
+[No calculator] (AHL) A random variable $X$ has $\mathrm{E}(X)=2$ and $\mathrm{Var}(X)=3$. Find $\mathrm{E}(X^2)$.
+A. $1$
+B. $4$
+C. $5$
+D. $7$
+= D | $\mathrm{E}(X^2)=\mathrm{Var}(X)+[\mathrm{E}(X)]^2=3+4=7$. $4$ is $[\mathrm{E}(X)]^2$ only, $5$ adds $\mathrm{E}(X)$ instead of its square, and $1$ subtracts the mean from the variance.
+
+@sa 5
+[No calculator] The probability distribution of $X$ is shown, and $\mathrm{E}(X)=2.4$.
+| $x$ | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| $\mathrm{P}(X=x)$ | 0.2 | $p$ | $q$ | 0.1 |
+Find $p$ and $q$.
+= $p+q=0.7$ [A1]; $0.2+2p+3q+0.4=2.4$ [M1], so $2p+3q=1.8$ [A1]; solving, $q=0.4$ [A1], $p=0.3$ [A1].
+
+@sa 5
+[No calculator] Two fair six-sided dice are rolled and $D$ is the positive difference between the scores (0 if they are equal).
+(a) Find the probability distribution of $D$. [3]
+(b) Find $\mathrm{E}(D)$. [2]
+= (a) Values $0,1,2,3,4,5$ [A1]; probabilities $\tfrac{6}{36},\tfrac{10}{36},\tfrac{8}{36},\tfrac{6}{36},\tfrac{4}{36},\tfrac{2}{36}$ [A1A1] (A1 for at least three correct).
+(b) $\mathrm{E}(D)=\dfrac{0+10+16+18+16+10}{36}$ [M1] $=\dfrac{70}{36}=\dfrac{35}{18}$ [A1].
+
+@sa 4
+[No calculator] A player pays \$3 to roll two fair dice. If the dice show a double, the player receives \$$k$; otherwise the player receives nothing.
+(a) Find $k$ so that the game is fair. [2]
+(b) The organiser wants to make an expected profit of \$0.50 per game. Find the new value of $k$. [2]
+= (a) $\mathrm{P}(\text{double})=\tfrac16$ [A1]; expected gain $\tfrac{k}{6}-3=0$, so $k=18$ [A1].
+(b) $\tfrac{k}{6}-3=-0.5$ [M1], $k=15$ [A1].
+
+@sa 5
+[Calculator] A basketball player scores a free throw with probability $0.72$, independently of other throws. She takes 10 free throws.
+(a) Find the probability that she scores exactly 8. [2]
+(b) Find the probability that she scores at least 8. [2]
+(c) Write down the expected number of scores. [1]
+= (a) $X\sim\mathrm{B}(10,0.72)$ [M1]; $\mathrm{P}(X=8)=0.255$ [A1].
+(b) $1-\mathrm{P}(X\le7)$ [M1] $=0.438$ [A1].
+(c) $7.2$ [A1].
+
+@sa 4
+[Calculator] Each ticket in a promotion independently wins a prize with probability $0.12$. Find the least number of tickets a customer must buy for the probability of winning at least one prize to exceed $0.95$.
+= $1-0.88^n>0.95$ [M1], $0.88^n<0.05$ [A1]; $n>\dfrac{\ln0.05}{\ln0.88}=23.4$ [A1]; least $n=24$ [A1].
+
+@sa 5
+[Calculator] (AHL) The probability distribution of $X$ is shown.
+| $x$ | $-1$ | 0 | 2 | 5 |
+|---|---|---|---|---|
+| $\mathrm{P}(X=x)$ | 0.3 | 0.2 | 0.4 | 0.1 |
+(a) Find $\mathrm{E}(X)$ and $\mathrm{Var}(X)$. [3]
+(b) Find $\mathrm{E}(5-2X)$ and $\mathrm{Var}(5-2X)$. [2]
+= (a) $\mathrm{E}(X)=-0.3+0.8+0.5=1$ [A1]; $\mathrm{E}(X^2)=0.3+1.6+2.5=4.4$ [M1]; $\mathrm{Var}(X)=4.4-1=3.4$ [A1].
+(b) $\mathrm{E}(5-2X)=3$ [A1]; $\mathrm{Var}(5-2X)=4(3.4)=13.6$ [A1].
+
+@sa 4
+[Calculator] $X\sim\mathrm{B}(9,\ 0.25)$. Find $\mathrm{P}(X=3\mid X\ge2)$.
+= $\mathrm{P}(X=3)=0.2336$ [A1]; $\mathrm{P}(X\ge2)=1-\mathrm{P}(X\le1)=0.6997$ [A1]; $\dfrac{0.2336}{0.6997}$ [M1] $=0.334$ [A1].
+
+@sa 5
+[Calculator] (AHL) A stall sells 20 hand-made lamps per week to separate customers, each of whom independently pays by card with probability $0.4$. Let $X$ be the number of card payments in a week. The owner's weekly profit, in euros, from a card-payment bonus scheme is modelled as $P=12X-30$.
+(a) Find $\mathrm{E}(P)$. [2]
+(b) Find the standard deviation of $P$. [3]
+= (a) $\mathrm{E}(X)=20(0.4)=8$ [A1]; $\mathrm{E}(P)=12(8)-30=66$ euros [A1].
+(b) $\mathrm{Var}(X)=20(0.4)(0.6)=4.8$ [A1]; $\mathrm{Var}(P)=144(4.8)=691.2$ [M1]; $\mathrm{SD}(P)=26.3$ euros [A1].
+
+@sa 5
+[No calculator] A box holds 4 red and 2 blue pens. Two pens are taken at random without replacement, and $X$ is the number of blue pens taken.
+(a) Find the probability distribution of $X$. [3]
+(b) Find $\mathrm{E}(X)$. [2]
+= (a) $\mathrm{P}(X=0)=\tfrac46\cdot\tfrac35=\tfrac25$ [A1]; $\mathrm{P}(X=1)=2\cdot\tfrac46\cdot\tfrac25=\tfrac{8}{15}$ [A1]; $\mathrm{P}(X=2)=\tfrac26\cdot\tfrac15=\tfrac1{15}$ [A1].
+(b) $\mathrm{E}(X)=\tfrac{8}{15}+\tfrac{2}{15}$ [M1] $=\tfrac23$ [A1].
+
+@sa 4
+[Calculator] $X\sim\mathrm{B}(12,\ 0.35)$.
+(a) Find $\mathrm{P}(X=3)$, $\mathrm{P}(X=4)$ and $\mathrm{P}(X=5)$. [2]
+(b) Hence write down the most likely value of $X$, and compare it with $\mathrm{E}(X)$. [2]
+= (a) $0.195,\ 0.237,\ 0.204$ [A2] (A1 for two correct).
+(b) $X=4$ [A1]; $\mathrm{E}(X)=4.2$, close to but not equal to the mode [A1].
+
+@sa 5
+[Calculator] A test has 20 multiple-choice questions, each with four options of which one is correct. A student guesses every answer at random.
+(a) Find the expected number of correct answers. [1]
+(b) The pass mark is 10. Find the probability that the student passes. [2]
+(c) Explain why the binomial model is reasonable here. [2]
+= (a) $20\times0.25=5$ [A1].
+(b) $\mathrm{P}(X\ge10)=1-\mathrm{P}(X\le9)$ [M1] $=0.0139$ [A1].
+(c) A fixed number (20) of independent guesses [R1], each with the same probability $0.25$ of success [R1].
+
+@sa 3
+State, with a reason, whether a binomial model is appropriate in each case.
+(a) The number of aces when 5 cards are dealt from a standard 52-card pack. [1]
+(b) The number of sixes when a fair die is rolled 30 times. [1]
+(c) The number of rolls of a fair die needed to obtain the first six. [1]
+= (a) Not binomial: cards are dealt without replacement, so trials are not independent and $p$ changes [R1].
+(b) Binomial, $\mathrm{B}(30,\tfrac16)$: fixed number of independent trials with constant $p$ [R1].
+(c) Not binomial: the number of trials is not fixed [R1].
+
+@sa 4
+[No calculator] $X\sim\mathrm{B}(n,\ p)$ with $\mathrm{E}(X)=3.6$ and standard deviation $1.2$.
+(a) Find $p$ and $n$. [3]
+(b) Write down $\mathrm{E}(n-X)$. [1]
+= (a) $np(1-p)=1.44$ [A1]; $1-p=\dfrac{1.44}{3.6}=0.4$, so $p=0.6$ [A1]; $n=\dfrac{3.6}{0.6}=6$ [A1].
+(b) $n-X$ is the number of failures: $\mathrm{E}=6-3.6=2.4$ [A1].
+
+@sa 4
+[Calculator] $X\sim\mathrm{B}(15,\ p)$ and $\mathrm{P}(X=0)=0.035$.
+(a) Find $p$. [2]
+(b) Hence find $\mathrm{P}(X\ge5)$. [2]
+= (a) $(1-p)^{15}=0.035$ [M1]; $p=1-0.035^{1/15}=0.200$ [A1].
+(b) $1-\mathrm{P}(X\le4)$ with $p=0.20028$ [M1] $=0.165$ [A1].
+
+@sa 4
+[No calculator] (AHL) A spinner gives a score $X$ of 1, 2 or 3 with probabilities $0.5$, $0.3$ and $0.2$. In a game, a player's points are $S=10-3X$. Find $\mathrm{E}(S)$ and $\mathrm{Var}(S)$.
+= $\mathrm{E}(X)=0.5+0.6+0.6=1.7$ [A1]; $\mathrm{E}(X^2)=0.5+1.2+1.8=3.5$, $\mathrm{Var}(X)=3.5-2.89=0.61$ [A1]; $\mathrm{E}(S)=10-5.1=4.9$ [A1]; $\mathrm{Var}(S)=9(0.61)=5.49$ [A1].
+
+@st 11 (AHL) The larger of two dice
+Two fair six-sided dice are rolled and $X$ is the larger of the two scores (or the common score if they are equal).
+(a) Show that $\mathrm{P}(X=x)=\dfrac{2x-1}{36}$ for $x=1,2,\dots,6$. [3]
+(b) Find $\mathrm{E}(X)$. [2]
+(c) Find $\mathrm{Var}(X)$. [3]
+(d) A player pays \$4 to play and receives \$$X$. Find the expected gain of the player, and state whether the game favours the player. [2]
+(e) Find the variance of the player's gain. [1]
+= (a) $\mathrm{P}(X\le x)=\left(\tfrac{x}{6}\right)^2$ [M1]; $\mathrm{P}(X=x)=\dfrac{x^2-(x-1)^2}{36}$ [M1] $=\dfrac{2x-1}{36}$ [A1] AG. (Or count: $2x-1$ outcomes have maximum $x$.)
+(b) $\dfrac{1(1)+2(3)+3(5)+4(7)+5(9)+6(11)}{36}$ [M1] $=\dfrac{161}{36}\approx4.47$ [A1].
+(c) $\mathrm{E}(X^2)=\dfrac{791}{36}$ [A1]; $\mathrm{Var}(X)=\dfrac{791}{36}-\left(\dfrac{161}{36}\right)^2$ [M1] $=\dfrac{2555}{1296}\approx1.97$ [A1].
+(d) $\mathrm{E}(X-4)=\dfrac{161}{36}-4=\dfrac{17}{36}\approx0.47$ dollars [A1]; positive, so the game favours the player [R1].
+(e) $\mathrm{Var}(X-4)=\mathrm{Var}(X)\approx1.97$ [A1].
+
+@st 10 Accepting batches of bolts
+A factory makes bolts, 5% of which are defective, independently. A batch is accepted if a random sample of 10 bolts contains at most one defective bolt.
+(a) [Calculator] Find the probability that a batch is accepted. [3]
+(b) Six batches are tested. Find the probability that at least five are accepted. [3]
+(c) Find the expected number of batches rejected out of six. [2]
+(d) The factory improves so that $p$, the proportion defective, falls. Explain the effect on the probability in (a). [2]
+= (a) $X\sim\mathrm{B}(10,0.05)$ [M1]; $\mathrm{P}(X\le1)$ [M1] $=0.914$ [A1].
+(b) $Y\sim\mathrm{B}(6,0.91386)$ [M1]; $\mathrm{P}(Y\ge5)=1-\mathrm{P}(Y\le4)$ [M1] $=0.912$ [A1].
+(c) $6(1-0.91386)$ [M1] $=0.517$ [A1].
+(d) With fewer defectives, $\mathrm{P}(X\le1)$ increases [A1], since the distribution of $X$ shifts towards 0 [R1].
+
+@st 10 (AHL) A quadratic distribution
+$X$ takes the values $0,1,2,3$ with $\mathrm{P}(X=x)=k(x^2+1)$.
+(a) Show that $k=\dfrac1{18}$. [2]
+(b) Find $\mathrm{E}(X)$. [2]
+(c) Find $\mathrm{Var}(X)$. [3]
+(d) Find $\mathrm{E}(6X-1)$ and $\mathrm{Var}(6X-1)$. [2]
+(e) Find $\mathrm{P}(X>\mathrm{E}(X))$. [1]
+= (a) $k(1+2+5+10)=1$ [M1A1], $k=\dfrac1{18}$ AG.
+(b) $\dfrac{0+2+10+30}{18}$ [M1] $=\dfrac73$ [A1].
+(c) $\mathrm{E}(X^2)=\dfrac{0+2+20+90}{18}=\dfrac{56}{9}$ [A1]; $\mathrm{Var}(X)=\dfrac{56}{9}-\dfrac{49}{9}$ [M1] $=\dfrac79$ [A1].
+(d) $\mathrm{E}=6\cdot\tfrac73-1=13$ [A1]; $\mathrm{Var}=36\cdot\tfrac79=28$ [A1].
+(e) $\mathrm{P}(X=3)=\dfrac{10}{18}=\dfrac59$ [A1].
+
+@st 12 (AHL) Paper 3 style: waiting for the first success
+Independent trials each succeed with probability $p$, $0<p<1$, and $q=1-p$. Let $X$ be the number of the trial on which the first success occurs.
+(a) Explain why $\mathrm{P}(X=x)=q^{x-1}p$ for $x=1,2,3,\dots$. [1]
+(b) Show that $\sum_{x=1}^{\infty}\mathrm{P}(X=x)=1$. [2]
+(c) By differentiating $\sum_{x=0}^{\infty}t^x=\dfrac{1}{1-t}$ for $|t|<1$, show that $\mathrm{E}(X)=\dfrac1p$. [4]
+(d) Find $\mathrm{P}(X>n)$ in terms of $q$ and $n$. [2]
+(e) For $p=0.2$, show that $\mathrm{P}(X>7\mid X>3)=\mathrm{P}(X>4)$ and interpret this result. [3]
+= (a) The first $x-1$ trials fail and the $x$th succeeds; trials are independent [R1].
+(b) $p(1+q+q^2+\cdots)$ [M1] $=\dfrac{p}{1-q}=1$ [A1] AG.
+(c) $\sum_{x=1}^{\infty}xt^{x-1}=\dfrac{1}{(1-t)^2}$ [M1A1]; $\mathrm{E}(X)=p\sum xq^{x-1}=\dfrac{p}{(1-q)^2}$ [M1] $=\dfrac{p}{p^2}=\dfrac1p$ [A1] AG.
+(d) The first $n$ trials all fail [M1]: $q^n$ [A1].
+(e) $\dfrac{0.8^7}{0.8^3}=0.8^4=0.4096=\mathrm{P}(X>4)$ [M1A1]. Having already waited 3 failures does not change the chance of waiting 4 more: the process has no memory [R1].
+
+@st 10 Germinating seeds
+A packet of seeds states that each seed germinates with probability $0.85$, independently. A gardener plants 12 seeds in a tray.
+(a) [Calculator] Find the probability that exactly 10 seeds germinate. [2]
+(b) Find the probability that at least 10 seeds germinate. [2]
+(c) The gardener plants 5 such trays. Find the probability that every tray has at least 10 seeds germinating. [2]
+(d) Find the mean and variance of the number of seeds that fail to germinate in one tray. [2]
+(e) Suggest why the independence assumption may not hold. [2]
+= (a) $X\sim\mathrm{B}(12,0.85)$, $\mathrm{P}(X=10)=0.292$ [M1A1].
+(b) $1-\mathrm{P}(X\le9)=0.736$ [M1A1].
+(c) $0.73582^5$ [M1] $=0.216$ [A1].
+(d) Failures $\sim\mathrm{B}(12,0.15)$: mean $1.8$ [A1], variance $1.53$ [A1].
+(e) Seeds in the same tray share soil, water and temperature [R1], so if conditions are poor, several seeds fail together [R1].
+
+@st 9 Drawing until red
+A bag holds 3 red and 2 blue balls. Balls are drawn at random, one at a time without replacement, until a red ball is drawn. $X$ is the number of balls drawn.
+(a) Find the probability distribution of $X$. [3]
+(b) Find $\mathrm{E}(X)$. [2]
+(c) A player pays \$2 and receives \$$X^2$. Determine whether the game is fair. [2]
+(d) Instead the player pays \$2 and receives \$$cX$. Find $c$ so that the game is fair. [2]
+= (a) $\mathrm{P}(X=1)=\tfrac35$ [A1]; $\mathrm{P}(X=2)=\tfrac25\cdot\tfrac34=\tfrac3{10}$ [A1]; $\mathrm{P}(X=3)=\tfrac25\cdot\tfrac14=\tfrac1{10}$ [A1].
+(b) $\tfrac35+\tfrac6{10}+\tfrac3{10}$ [M1] $=1.5$ [A1].
+(c) $\mathrm{E}(X^2)=\tfrac35+\tfrac{12}{10}+\tfrac9{10}=2.7$ [A1]; expected gain $2.7-2=0.70\ne0$ dollars, so the game is not fair (it favours the player) [R1].
+(d) $1.5c=2$ [M1], $c=\tfrac43$ [A1].
+
+@st 11 (AHL) Paper 3 style: the most likely value of a binomial variable
+Let $X\sim\mathrm{B}(n,p)$ with $0<p<1$, $q=1-p$, and write $p_r=\mathrm{P}(X=r)$.
+(a) Show that $\dfrac{p_{r+1}}{p_r}=\dfrac{(n-r)p}{(r+1)q}$ for $0\le r<n$. [3]
+(b) Hence show that $p_{r+1}>p_r$ if and only if $r<(n+1)p-1$. [3]
+(c) Use this result to find the mode of $\mathrm{B}(12,0.35)$. [2]
+(d) [Calculator] For $\mathrm{B}(9,0.4)$, show that $(n+1)p$ is an integer and that the distribution has two modes. State them. [3]
+= (a) $\dfrac{\binom{n}{r+1}p^{r+1}q^{n-r-1}}{\binom{n}{r}p^rq^{n-r}}$ [M1]; $\dfrac{\binom{n}{r+1}}{\binom nr}=\dfrac{n-r}{r+1}$ [A1]; result [A1] AG.
+(b) $p_{r+1}>p_r\iff(n-r)p>(r+1)(1-p)$ [M1]; expanding, $np-rp>r+1-rp-p$, so $np+p-1>r$ [A1]; that is $r<(n+1)p-1$ [A1] AG.
+(c) $(n+1)p=4.55$; $p_{r+1}>p_r$ for $r\le3$ and $p_{r+1}<p_r$ for $r\ge4$ [M1]; mode $4$ [A1].
+(d) $(n+1)p=10(0.4)=4$ [A1]; then $\dfrac{p_4}{p_3}=\dfrac{6(0.4)}{4(0.6)}=1$, so $p_3=p_4=0.251$ [M1]; modes $3$ and $4$ [A1].
+
+@st 9 (AHL) Pricing an insurance policy
+For a one-year phone insurance policy, the claim amount $X$ (in euros) is $0$ with probability $0.9$, $500$ with probability $0.08$ and $5000$ with probability $0.02$.
+(a) Find $\mathrm{E}(X)$. [2]
+(b) Find the standard deviation of $X$. [3]
+(c) The insurer charges a premium of 180 euros. Find the mean and standard deviation of the insurer's profit $180-X$ on one policy. [2]
+(d) Find the premium that gives an expected profit equal to 25% of the premium. [2]
+= (a) $0.08(500)+0.02(5000)$ [M1] $=140$ [A1].
+(b) $\mathrm{E}(X^2)=0.08(250000)+0.02(25000000)=520000$ [A1]; $\mathrm{Var}(X)=520000-140^2=500400$ [M1]; $\mathrm{SD}=707$ euros [A1].
+(c) Mean $40$ euros [A1]; standard deviation $707$ euros (unchanged) [A1].
+(d) $P-140=0.25P$ [M1], $P=186.67$ euros [A1].

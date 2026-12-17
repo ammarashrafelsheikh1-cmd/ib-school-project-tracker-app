@@ -1,0 +1,298 @@
+title: Quadratic functions, equations and inequalities
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 2.6–2.7: the three forms of a quadratic, vertices and axes of symmetry, the discriminant, quadratic equations and inequalities, and quadratic models. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given.
+intro: Three forms: $f(x)=ax^2+bx+c$ (y-intercept $c$), $f(x)=a(x-p)(x-q)$ (zeros $p$ and $q$), $f(x)=a(x-h)^2+k$ (vertex $(h,k)$).
+intro: The axis of symmetry is $x=-\dfrac{b}{2a}$, halfway between the zeros. If $a>0$ the vertex is a minimum; if $a<0$ it is a maximum.
+intro: Quadratic formula: $x=\dfrac{-b\pm\sqrt{\Delta}}{2a}$ with discriminant $\Delta=b^2-4ac$.
+intro: $\Delta>0$: two distinct real roots; $\Delta=0$: one repeated root (the graph touches the $x$-axis); $\Delta<0$: no real roots.
+intro: A line meets a curve where their equations are equal; the line is a tangent when the resulting quadratic has $\Delta=0$.
+intro: To solve $f(x)>0$ or $f(x)\leq0$, find the zeros and read the sign from the shape of the graph.
+
+@mc
+[No calculator] Which of the following is $f(x)=-2x^2+12x-7$ written in the form $a(x-h)^2+k$?
+A. $-2(x+3)^2+11$
+B. $-2(x-3)^2+11$
+C. $-2(x-3)^2+2$
+D. $-2(x-3)^2-25$
+= B | $-2x^2+12x-7=-2(x^2-6x)-7=-2\left[(x-3)^2-9\right]-7=-2(x-3)^2+11$. The constant $+2$ comes from adding $9$ without multiplying it by $-2$; $-25$ comes from subtracting $18$ instead of adding it; $(x+3)^2$ has the wrong sign inside the bracket and would put the vertex at $x=-3$.
+
+@mc
+[No calculator] Find the set of values of $k$ for which the equation $x^2+(k-2)x+9=0$ has no real roots.
+A. $-4<k<8$
+B. $-8<k<4$
+C. $k<-4$ or $k>8$
+D. $-6<k<6$
+= A | No real roots requires $\Delta<0$: $(k-2)^2-36<0$, so $-6<k-2<6$, giving $-4<k<8$. $k<-4$ or $k>8$ is the condition for two distinct real roots; $-8<k<4$ comes from using $k+2$ instead of $k-2$; $-6<k<6$ stops before adding $2$.
+
+@mc
+The graph of $y=f(x)$ is a parabola with vertex $(1.5,\ 6.25)$ that crosses the $x$-axis at $x=-1$ and $x=4$. What is the solution set of $f(x)>0$?
+A. $x<-1$ or $x>4$
+B. $-1\leq x\leq4$
+C. $-1<x<4$
+D. $x<6.25$
+= C | The vertex lies above the $x$-axis and the parabola crosses the axis, so it opens downwards and is positive only between its zeros: $-1<x<4$. The inequality is strict, so the zeros themselves are excluded. $x<-1$ or $x>4$ describes where $f(x)<0$, and $x<6.25$ confuses the maximum value with a set of $x$-values.
+
+@mc
+[No calculator] The line $y=mx-1$ is a tangent to the curve $y=x^2+3$. Find the possible values of $m$.
+A. $m=\pm2$
+B. $m=\pm2\sqrt2$
+C. $m=4$
+D. $m=\pm4$
+= D | Equating gives $x^2-mx+4=0$, and a tangent needs a repeated root: $\Delta=m^2-16=0$, so $m=\pm4$ (one tangent on each side of the $y$-axis). $\pm2\sqrt2$ comes from the slip $3-1=2$, giving $m^2=8$; $\pm2$ comes from $m^2=4$, forgetting the factor $4$ in $4ac$; keeping only $m=4$ discards the negative root.
+
+@mc
+[No calculator] A parabola crosses the $x$-axis at $x=-6$ and $x=2$ and crosses the $y$-axis at $(0,6)$. Find the maximum value of the quadratic function.
+A. $6$
+B. $8$
+C. $16$
+D. $32$
+= B | $f(x)=a(x-2)(x+6)$ and $f(0)=-12a=6$, so $a=-\tfrac12$. The axis of symmetry is $x=-2$ and $f(-2)=-\tfrac12(-4)(4)=8$. $6$ is only the $y$-intercept; $16$ uses $a=-1$; $32$ comes from inverting the division to get $a=-2$.
+
+@mc
+The quadratic function $f(x)=ax^2+bx+c$ satisfies $f(-3)=f(7)$. Which of the following must be true?
+A. $b=-4a$
+B. $b=4a$
+C. $b=-2a$
+D. $b=2a$
+= A | Two inputs with equal outputs are symmetric about the axis, so the axis is $x=\dfrac{-3+7}{2}=2$. Then $-\dfrac{b}{2a}=2$ gives $b=-4a$. $b=4a$ puts the axis at $x=-2$ (a sign slip), and $b=\pm2a$ come from using $-\dfrac{b}{a}$ instead of $-\dfrac{b}{2a}$.
+
+@mc
+The quadratic function $f(x)=ax^2+bx+c$ has $a<0$ and $c>0$. Which statement about the graph of $y=f(x)$ must be true?
+A. It has two positive $x$-intercepts.
+B. It has no $x$-intercepts.
+C. It has two $x$-intercepts of opposite signs.
+D. Its vertex lies on the $y$-axis.
+= C | The $y$-intercept $c$ is above the $x$-axis and the parabola opens downwards, so the graph must come down and cross the axis once on each side of the $y$-axis. (Algebraically, $ac<0$ makes $\Delta=b^2-4ac>0$, and the product of the roots $\tfrac{c}{a}$ is negative.) Two positive intercepts would need the graph to be below the axis at $x=0$ or to open upwards; no intercepts is impossible since $\Delta>0$; the vertex is on the $y$-axis only when $b=0$.
+
+@sa 4
+[No calculator] Let $f(x)=3x^2-12x+5$.
+(a) Write $f(x)$ in the form $a(x-h)^2+k$. [2]
+(b) Write down the coordinates of the vertex and the equation of the axis of symmetry. [1]
+(c) Write down the range of $f$. [1]
+= (a) $3(x^2-4x)+5=3\left[(x-2)^2-4\right]+5$ M1
+$f(x)=3(x-2)^2-7$ A1
+(b) Vertex $(2,-7)$; axis $x=2$ A1
+(c) $f(x)\geq-7$ A1
+
+@sa 5
+[No calculator] A parabola has vertex $(-1,4)$ and passes through the point $(1,-4)$.
+(a) Find its equation in the form $y=a(x-h)^2+k$. [2]
+(b) Find the exact $x$-intercepts of the parabola. [3]
+= (a) $y=a(x+1)^2+4$ and $-4=a(2)^2+4$ M1
+$a=-2$, so $y=-2(x+1)^2+4$ A1
+(b) $-2(x+1)^2+4=0\Rightarrow(x+1)^2=2$ M1
+$x+1=\pm\sqrt2$ A1
+$x=-1+\sqrt2$ or $x=-1-\sqrt2$ A1
+
+@sa 4
+[No calculator] (a) Solve the inequality $2x^2-5x-3<0$. [3]
+(b) Hence write down the number of integers that satisfy the inequality. [1]
+= (a) $(2x+1)(x-3)<0$ M1
+Critical values $x=-\tfrac12$ and $x=3$ A1
+The parabola opens upwards, so it is negative between the roots: $-\tfrac12<x<3$ A1
+(b) The integers $0,1,2$: three integers A1
+
+@sa 4
+[No calculator] Consider the equation $kx^2+(k+3)x+1=0$, where $k\neq0$. Show that the equation has two distinct real roots for every non-zero value of $k$.
+= $\Delta=(k+3)^2-4\times k\times1$ M1
+$=k^2+6k+9-4k=k^2+2k+9$ A1
+$=(k+1)^2+8$ M1
+$(k+1)^2\geq0$, so $\Delta\geq8>0$ for all $k$; hence there are always two distinct real roots R1 AG
+
+@sa 5
+[No calculator] The line $y=2x+c$ is a tangent to the curve $y=x^2-4x+10$.
+(a) Find the value of $c$. [3]
+(b) Find the coordinates of the point of contact. [2]
+= (a) $x^2-4x+10=2x+c\Rightarrow x^2-6x+10-c=0$ M1
+Tangent: $\Delta=36-4(10-c)=0$ M1
+$c=1$ A1
+(b) $x^2-6x+9=0\Rightarrow(x-3)^2=0$, so $x=3$ M1
+Point of contact $(3,7)$ A1
+
+@sa 4
+[No calculator] The graph of $y=ax^2+bx+c$ has its vertex at $(2,-9)$ and passes through the point $(5,0)$.
+(a) Find the values of $a$, $b$ and $c$. [3]
+(b) Write down the other $x$-intercept of the graph. [1]
+= (a) $y=a(x-2)^2-9$ and $0=9a-9$ M1, so $a=1$ A1
+$y=(x-2)^2-9=x^2-4x-5$, so $a=1$, $b=-4$, $c=-5$ A1
+(b) By symmetry about $x=2$: $x=-1$ A1 (accept $(-1,0)$)
+
+@sa 6
+[Calculator] A ball is thrown upwards from a balcony. Its height above the ground, in metres, $t$ seconds after it is thrown is modelled by $h(t)=-4.9t^2+18t+1.5$.
+(a) Write down the height from which the ball is thrown. [1]
+(b) Find the maximum height of the ball and the time at which it occurs. [3]
+(c) Find the time at which the ball hits the ground. [2]
+= (a) $1.5$ m A1
+(b) $t=-\dfrac{18}{2(-4.9)}$ M1 $=1.84$ s A1
+Maximum height $h(1.84)=18.0$ m (18.03…) A1
+(c) Solving $h(t)=0$ M1
+$t=3.75$ s (reject the negative root $-0.0815$) A1
+
+@sa 5
+[No calculator] Find the set of values of $k$ for which the equation $x^2-2kx+3k=0$ has two distinct real roots.
+= $\Delta=(-2k)^2-4(1)(3k)$ M1
+$4k^2-12k>0$ M1
+$4k(k-3)>0$, critical values $k=0$ and $k=3$ A1
+The expression is positive outside the roots R1
+$k<0$ or $k>3$ A1
+
+@sa 5
+[No calculator] Find the set of values of $m$ for which the line $y=mx-2$ does not meet the curve $y=x^2+x+2$.
+= $x^2+x+2=mx-2\Rightarrow x^2+(1-m)x+4=0$ M1
+No intersection: $\Delta<0$ M1
+$(1-m)^2-16<0$ A1
+$-4<1-m<4$ M1
+$-3<m<5$ A1
+
+@sa 5
+[No calculator] A farmer has 60 m of fencing to build a rectangular pen against a long straight wall. The wall forms one side of the pen and the fence forms the other three sides. Let $x$ m be the length of each of the two sides perpendicular to the wall.
+(a) Show that the area of the pen is $A=60x-2x^2$ square metres. [1]
+(b) Find the value of $x$ that maximizes the area, and the maximum area. [3]
+(c) State the domain of $A$ for this model. [1]
+= (a) The side parallel to the wall is $60-2x$, so $A=x(60-2x)=60x-2x^2$ A1 AG
+(b) $x=-\dfrac{60}{2(-2)}$ M1 $=15$ A1
+Maximum area $A(15)=15\times30=450\ \text{m}^2$ A1
+(c) $0<x<30$ A1
+
+@sa 5
+[No calculator] Let $f(x)=x^2+bx+c$. The graph of $f$ is symmetric about the line $x=3$ and the minimum value of $f$ is $-4$.
+(a) Find the values of $b$ and $c$. [3]
+(b) Solve $f(x)\leq0$. [2]
+= (a) $f(x)=(x-3)^2-4$ M1
+$=x^2-6x+5$, so $b=-6$ A1 and $c=5$ A1
+Accept $-\tfrac{b}{2}=3$ and $f(3)=-4$ used directly.
+(b) $f(x)=(x-1)(x-5)$, zeros $1$ and $5$ M1
+The parabola opens upwards, so $f(x)\leq0$ for $1\leq x\leq5$ A1
+
+@sa 6
+[No calculator] Solve the equation $(x^2-2x)^2-11(x^2-2x)+24=0$.
+= Let $u=x^2-2x$, so $u^2-11u+24=0$ M1
+$(u-3)(u-8)=0$, so $u=3$ or $u=8$ A1
+$x^2-2x-3=0\Rightarrow(x-3)(x+1)=0$ M1
+$x=3$ or $x=-1$ A1
+$x^2-2x-8=0\Rightarrow(x-4)(x+2)=0$, so $x=4$ or $x=-2$ A1
+All four solutions: $x=-2,\ -1,\ 3,\ 4$ A1
+
+@st 10 A parabolic arch bridge
+[Calculator] The underside of a road bridge forms a parabolic arch. The arch meets the ground at two points 40 m apart and its highest point is 12 m above the ground. Place the origin at the left foot of the arch, with the $x$-axis along the ground, so that the arch has equation $y=a\,x(x-40)$.
+(a) Find the value of $a$. [2]
+(b) Find the height of the arch 5 m from the left foot. [2]
+(c) A truck 4 m wide and 10 m tall drives along the centre line under the arch. Determine whether the truck can pass under the arch. [3]
+(d) Find the width of the region beneath the arch in which the height of the arch is at least 10 m. [3]
+= (a) The highest point is at $x=20$: $a(20)(-20)=12$ M1
+$a=-0.03$ A1
+(b) $y=-0.03(5)(-35)$ M1 $=5.25$ m A1
+(c) The truck occupies $18\leq x\leq22$; the arch is lowest above the truck at its edges M1
+$y(18)=-0.03(18)(-22)=11.88$ m A1
+$11.88>10$, so the truck can pass R1
+(d) Solving $-0.03x(x-40)=10$ M1
+$x=11.835$ or $x=28.165$ A1
+Width $=16.3$ m A1
+
+@st 10 Pricing a concert ticket
+[No calculator] A concert organiser finds that if each ticket costs $p$ dollars, then $500-20p$ tickets are sold, where $5\leq p\leq25$. The organiser's costs are a fixed \$1500 plus \$5 for each ticket sold.
+(a) Show that the profit, $P$ dollars, is given by $P=-20p^2+600p-4000$. [3]
+(b) Find the ticket price that maximizes the profit, the maximum profit and the number of tickets sold at that price. [4]
+(c) Find the range of ticket prices for which the organiser makes a profit (more than \$0). [3]
+= (a) Revenue $=p(500-20p)$ A1; cost $=1500+5(500-20p)$ A1
+$P=500p-20p^2-1500-2500+100p=-20p^2+600p-4000$ A1 AG
+(b) $p=-\dfrac{600}{2(-20)}$ M1 $=15$, so \$15 A1
+$P(15)=-4500+9000-4000=500$, so \$500 A1
+Tickets sold: $500-20\times15=200$ A1
+(c) $-20p^2+600p-4000=0\Rightarrow p^2-30p+200=0$ M1
+$(p-10)(p-20)=0$ A1
+Profit when $10<p<20$ A1
+
+@st 9 A family of parabolas
+[No calculator] For each real number $k$, let $f_k(x)=x^2-2kx+k+6$.
+(a) Write $f_k(x)$ in the form $(x-h)^2+q$, giving $h$ and $q$ in terms of $k$. [2]
+(b) Find the values of $k$ for which the graph of $f_k$ touches the $x$-axis. [3]
+(c) Find the set of values of $k$ for which $f_k(x)>0$ for all real $x$. [1]
+(d) Show that, as $k$ varies, every vertex lies on the curve $y=-x^2+x+6$. [3]
+= (a) $f_k(x)=(x-k)^2-k^2+k+6$ M1, so $h=k$ and $q=-k^2+k+6$ A1
+(b) Touches the axis when the minimum value is $0$: $-k^2+k+6=0$ M1 (or $\Delta=4k^2-4(k+6)=0$)
+$k^2-k-6=0\Rightarrow(k-3)(k+2)=0$ M1
+$k=3$ or $k=-2$ A1
+(c) $-k^2+k+6>0$, i.e. $-2<k<3$ A1
+(d) The vertex is $(k,\ -k^2+k+6)$ A1
+Writing $x=k$ M1 gives $y=-x^2+x+6$ A1 AG
+
+@st 9 Stopping distances
+[Calculator] The stopping distance, $d$ metres, of a car travelling at $v$ km h⁻¹ on a dry road is modelled by $d=0.006v^2+0.2v$, for $0\leq v\leq130$.
+(a) Find the stopping distance at 50 km h⁻¹. [2]
+(b) A driver sees an obstacle 50 m ahead and brakes. Find the greatest speed at which the car can stop in time. [3]
+(c) On a wet road the model becomes $d=0.009v^2+0.2v$. Find the percentage increase in stopping distance at 80 km h⁻¹ when the road is wet. [3]
+(d) Explain why the model is not valid for negative values of $v$ even though the formula can be evaluated there. [1]
+= (a) $d=0.006(2500)+0.2(50)$ M1 $=25$ m A1
+(b) $0.006v^2+0.2v=50$ M1
+Roots $v=76.1$ and $v=-109$; reject the negative root R1
+Greatest speed $76.1$ km h⁻¹ A1
+(c) Dry: $0.006(6400)+16=54.4$ m A1; wet: $0.009(6400)+16=73.6$ m A1
+Increase $=\dfrac{73.6-54.4}{54.4}\times100=35.3\%$ A1
+(d) Speed is a magnitude, so $v<0$ has no meaning here (and the formula gives negative distances for $-33.3<v<0$) R1
+
+@st 16 Tangents to the parabola y = x²
+[No calculator] This question investigates tangents to the parabola $y=x^2$ using the discriminant only.
+(a) Show that the line $y=mx+c$ meets $y=x^2$ where $x^2-mx-c=0$. [1]
+(b) Hence show that $y=mx+c$ is a tangent to $y=x^2$ if and only if $m^2+4c=0$. [2]
+(c) Hence show that the tangent at the point $(t,t^2)$ has equation $y=2tx-t^2$. [3]
+(d) Show that the tangents to $y=x^2$ that pass through the point $(1,-2)$ touch the parabola where $t^2-2t-2=0$, and find the exact values of $t$. [3]
+(e) Find the product of the gradients of these two tangents. [2]
+(f) Show that the two tangents from the point $(p,q)$, where $q<p^2$, are perpendicular if and only if $q=-\tfrac14$. [5]
+= (a) Equating $x^2=mx+c$ gives $x^2-mx-c=0$ A1 AG
+(b) A tangent meets the curve at exactly one point, so the quadratic has a repeated root R1
+$\Delta=(-m)^2-4(1)(-c)=m^2+4c=0$ A1 AG
+(c) If the tangent touches at $x=t$, the repeated root is $x=\dfrac{m}{2}=t$ M1, so $m=2t$ A1
+$c=-\dfrac{m^2}{4}=-t^2$, so the tangent is $y=2tx-t^2$ A1 AG
+(d) Substituting $(1,-2)$: $-2=2t-t^2$ M1, so $t^2-2t-2=0$ A1
+$t=\dfrac{2\pm\sqrt{12}}{2}=1\pm\sqrt3$ A1
+(e) Gradients $2(1+\sqrt3)$ and $2(1-\sqrt3)$ M1
+Product $=4(1-3)=-8$ A1
+(f) Substituting $(p,q)$: $q=2tp-t^2$, i.e. $t^2-2pt+q=0$ M1
+$\Delta=4p^2-4q>0$ because $q<p^2$, so there are two tangents, with parameters $t_1$, $t_2$ R1
+$t_1t_2=q$ (product of roots, or by expanding $(t-t_1)(t-t_2)$) A1
+Product of gradients $=4t_1t_2=4q$ M1
+Perpendicular $\iff4q=-1\iff q=-\tfrac14$ A1 AG
+(The line $y=-\tfrac14$ is the directrix of the parabola.)
+
+@st 8 A rectangle inside a triangle
+[No calculator] A right-angled triangle $OAB$ has $O$ at the origin, $A(8,0)$ and $B(0,6)$. A rectangle has one vertex at $O$, two sides along the axes and its fourth vertex $P(x,y)$ on the side $AB$.
+(a) Find the equation of the line $AB$. [2]
+(b) Show that the area of the rectangle is $R=6x-\tfrac34x^2$. [2]
+(c) Find the maximum area of the rectangle and the coordinates of $P$ when it occurs. [3]
+(d) Write down the fraction of the area of the triangle that this maximum rectangle covers. [1]
+= (a) Gradient $=-\dfrac68=-\dfrac34$ A1; $y=6-\tfrac34x$ A1
+(b) $R=xy$ M1 $=x\left(6-\tfrac34x\right)=6x-\tfrac34x^2$ A1 AG
+(c) $x=-\dfrac{6}{2\left(-\tfrac34\right)}=4$ M1
+$R(4)=24-12=12$ A1
+$P(4,3)$ A1
+(d) Triangle area $=24$, so the rectangle covers $\tfrac12$ A1
+
+@st 9 A ball thrown up a slope
+[No calculator] A ball is thrown from a point $O$ at the bottom of a straight hillside. With $O$ as the origin, the path of the ball is $y=-0.05x^2+1.2x+2$, and the hillside is the line $y=0.3x$, where $x$ and $y$ are in metres.
+(a) Find the coordinates of the point where the ball lands on the hillside. [3]
+(b) Find the greatest height of the ball above the horizontal through $O$. [2]
+(c) Find the greatest vertical distance between the ball and the hillside during the flight, and the value of $x$ at which it occurs. [4]
+= (a) $-0.05x^2+1.2x+2=0.3x\Rightarrow-0.05x^2+0.9x+2=0$ M1
+$x^2-18x-40=0\Rightarrow(x-20)(x+2)=0$ A1
+$x=20$ (the ball moves forwards), landing at $(20,\ 6)$ A1
+(b) $x=-\dfrac{1.2}{2(-0.05)}=12$ M1; $y=-7.2+14.4+2=9.2$ m A1
+(c) Vertical distance $D=-0.05x^2+0.9x+2$ M1
+Maximum at $x=-\dfrac{0.9}{2(-0.05)}=9$ A1
+$9$ lies within $0\leq x\leq20$, so this is during the flight R1
+$D(9)=-4.05+8.1+2=6.05$ m A1
+
+@st 10 Two parabolas
+[No calculator] Let $f(x)=x^2-4x+3$ and $g(x)=-x^2+2x+11$.
+(a) Find the coordinates of the points of intersection of the graphs of $f$ and $g$. [4]
+(b) Hence solve $f(x)>g(x)$. [2]
+(c) For $-1\leq x\leq4$, find the greatest vertical distance between the two graphs. [4]
+= (a) $x^2-4x+3=-x^2+2x+11$ M1
+$2x^2-6x-8=0\Rightarrow x^2-3x-4=0$ A1
+$(x-4)(x+1)=0$, so $x=4$ or $x=-1$ A1
+Points $(-1,\ 8)$ and $(4,\ 3)$ A1
+(b) $f-g=2(x-4)(x+1)>0$ M1
+$x<-1$ or $x>4$ A1
+(c) Distance $g(x)-f(x)=-2x^2+6x+8$ M1
+Maximum at $x=\dfrac{-6}{2(-2)}=1.5$ A1
+$-2(2.25)+9+8$ M1 $=12.5$ A1

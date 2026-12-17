@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+# build output (PDFs/HTML and lint output)
+qbank/out/
+qbank/work/*-out/
+qbank/work/*-out-*/

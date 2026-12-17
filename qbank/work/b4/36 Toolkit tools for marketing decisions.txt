@@ -1,0 +1,245 @@
+title: Toolkit tools for marketing decisions
+subject: IB Business Management SL · Original question bank
+note: Business management toolkit tools at SL applied to marketing: SWOT analysis, STEEPLE analysis, the Ansoff matrix, descriptive statistics (mean, median, mode, range, percentages and charts), circular business models and business plans. (The BCG matrix is covered in the product file.) All organizations, places and data are invented.
+intro: SWOT analysis: strengths and weaknesses are internal to the organization; opportunities and threats are external.
+intro: STEEPLE analysis examines external factors: social, technological, economic, environmental (ecological), political, legal and ethical.
+intro: Ansoff matrix: market penetration (existing products, existing markets), product development (new products, existing markets), market development (existing products, new markets), diversification (new products, new markets); risk rises from penetration to diversification.
+intro: Mean = total ÷ number of values; median = middle value when values are in order; mode = most frequent value; range = highest − lowest. The median is less affected by extreme values (outliers) than the mean.
+intro: Circular business models keep resources in use: circular supply (renewable, recycled or biodegradable inputs), resource recovery (turning waste into new inputs), product life extension (repair, refurbishment, resale), sharing models, and product service systems (customers pay for use while the firm keeps ownership).
+intro: A business plan sets out a business's aims and objectives, products, target market, marketing plan, operations, human resources and financial forecasts; it is used to plan and to raise finance.
+
+@mc
+Which of the following would appear as a threat in a SWOT analysis of an independent café?
+A. The café's staff have little experience of making speciality coffee
+B. A large coffee chain has announced that it will open on the same street
+C. The café's owner has built a strong reputation for homemade cakes
+D. The café has a small seating area, which limits sales at busy times
+= B | A rival opening nearby is an external factor that could harm the café, so it is a threat. Inexperienced staff and limited seating are internal weaknesses, and a reputation for homemade cakes is an internal strength.
+
+@mc
+In a STEEPLE analysis, which category does an ageing population belong to?
+A. Social
+B. Economic
+C. Political
+D. Ethical
+= A | Demographic change, such as an ageing population, is a social factor because it concerns the structure, habits and needs of society. It may have economic effects, but it is classified as social; it is not a government decision (political) or a question of moral principles (ethical).
+
+@mc
+A yoghurt company launches a new range of plant-based yoghurts and sells them to its existing customers through the same supermarkets. According to the Ansoff matrix, which strategy is this?
+A. Market penetration
+B. Market development
+C. Product development
+D. Diversification
+= C | A new product sold in an existing market is product development. Market penetration sells existing products more intensively in existing markets, market development takes existing products to new markets, and diversification combines new products with new markets.
+
+@mc
+According to the Ansoff matrix, which growth strategy usually carries the greatest risk?
+A. Selling the existing range to existing customers through loyalty discounts
+B. Selling the existing range in a neighbouring country for the first time
+C. Launching an improved version of a product for current customers
+D. Launching a new type of product in a market the firm has never served
+= D | Diversification (new products in new markets) is the riskiest strategy because the firm lacks experience of both the product and the customers. Loyalty discounts are market penetration, the lowest-risk option; a neighbouring country is market development and an improved product is product development, each with only one unfamiliar element.
+
+@mc
+A toy shop recorded the number of board games sold on seven days: 22, 9, 14, 18, 30, 14, 12. What is the median number of games sold?
+A. 14
+B. 17
+C. 18
+D. 21
+= A | In order the values are 9, 12, 14, 14, 18, 22, 30, so the middle (fourth) value is 14. 17 is the mean (119 ÷ 7), 18 is the middle value of the list before it is put in order, and 21 is the range (30 − 9).
+
+@mc
+A survey asked 100 customers how many items they bought on their last visit: 20 bought 1 item, 35 bought 2, 30 bought 3 and 15 bought 4. What is the mean number of items bought?
+A. 2.0
+B. 2.4
+C. 2.5
+D. 25
+= B | Total items = 1 × 20 + 2 × 35 + 3 × 30 + 4 × 15 = 240, and 240 ÷ 100 = 2.4. 2.0 is the median (and the mode), 2.5 is the mean of the values 1, 2, 3 and 4 ignoring their frequencies, and 25 is the mean of the frequencies.
+
+@mc
+Lumora Lighting installs and maintains LED lights in offices. Clients pay a monthly fee for the light they use, while Lumora keeps ownership of the lights and takes them back to refurbish or recycle. Which circular business model is this?
+A. Circular supply model
+B. Sharing model
+C. Product service system
+D. Resource recovery model
+= C | Customers pay for the use of a product while the business keeps ownership and responsibility for it, which is a product service system. Circular supply concerns using renewable or recycled inputs, a sharing model lets many users share under-used assets, and resource recovery turns waste into new inputs.
+
+@mc
+A brewery sells its spent grain, a waste product, to a bakery that dries it and turns it into high-fibre flour. Which circular business model does this illustrate?
+A. Product life extension
+B. Resource recovery
+C. Sharing model
+D. Product service system
+= B | Recovering value from waste by turning it into an input for another product is resource recovery. Product life extension repairs or refurbishes products, sharing models increase the use of existing products, and product service systems sell use rather than ownership.
+
+@mc
+What is the main reason a bank asks a start-up for a business plan before lending it money?
+A. To check that the start-up has already made a profit in its first year
+B. To confirm that the owners will not need any further finance later
+C. To make sure the business will not face any competition in its market
+D. To judge whether the business is viable and can repay the loan
+= D | A business plan sets out the market, strategy and financial forecasts, which help the bank judge viability and the ability to repay. A start-up has no trading history to show profit, no plan can rule out competition, and plans often show that further finance will be needed.
+
+@mc
+Which statement about a SWOT analysis is most accurate?
+A. It provides precise numerical forecasts of future sales and profit
+B. It is objective, because every factor is based on measured data
+C. It is a snapshot that can quickly become outdated as conditions change
+D. It identifies only external factors in the business environment
+= C | A SWOT analysis reflects a point in time, so it needs updating as the market changes. It is a qualitative tool, not a numerical forecast; it often relies on managers' judgements, so it can be subjective; and it includes internal strengths and weaknesses as well as external factors.
+
+@sa 2
+Distinguish between strengths and opportunities in a SWOT analysis.
+= Strengths are internal features of the organization that give it an advantage, such as a strong brand or skilled staff [1]; opportunities are external factors or trends in the environment that the organization could exploit, such as a growing market [1].
+
+@sa 2
+Define the term *diversification* as used in the Ansoff matrix.
+= Award [1] for a partial definition and [2] for a full definition, for example: a growth strategy in which a business develops new products [1] for new markets, so it is the highest-risk strategy in the Ansoff matrix [1].
+
+@sa 2
+Outline why market penetration is usually the least risky strategy in the Ansoff matrix.
+= The business sells existing products in existing markets [1], so it already knows the product, the customers and the competitors, which reduces uncertainty and investment [1].
+
+@sa 2
+In a market worth \$80 million, Brenna Juices has a 25% share and Coldwater Drinks a 15% share. The market shares are to be shown in a pie chart. Calculate the angle of the sectors for Brenna Juices and for Coldwater Drinks.
+= Brenna: 25% × 360° = 90° [1]; Coldwater: 15% × 360° = 54° [1].
+
+@sa 3
+Ten customers rated a new menu on a scale from 1 to 10: 6, 8, 7, 9, 8, 5, 8, 10, 7, 8. Calculate the mean, the median and the mode of the ratings.
+= Mean = 76 ÷ 10 = 7.6 [1]; median: ordered values 5, 6, 7, 7, 8, 8, 8, 8, 9, 10, so the median = (8 + 8) ÷ 2 = 8 [1]; mode = 8 [1].
+
+@sa 4
+The amounts spent by eight customers at a gift shop on one morning were: \$18, \$22, \$25, \$20, \$19, \$24, \$21 and \$250. Calculate the mean and the median amount spent, and explain which is the better measure of a typical customer's spending.
+= Mean = \$399 ÷ 8 = \$49.88 [1]; median = (\$21 + \$22) ÷ 2 = \$21.50 [1].
+Explanation, up to [2]: the median is better [1] because the single \$250 purchase is an outlier that raises the mean far above what seven of the eight customers spent [1].
+
+@sa 4
+Explain two STEEPLE factors that could affect an electric scooter-sharing business operating in a large city.
+= Award [1] for each factor (with its category) and [1] for its explanation, up to [4]. For example:
+- Legal: new laws on speed limits, helmets or where scooters may be parked could raise costs or reduce use.
+- Technological: better batteries extend range and reduce charging costs.
+- Environmental: concern about car pollution increases demand for low-emission transport.
+- Social: younger city residents are more willing to use shared rather than owned transport.
+- Economic: rising fuel prices make scooters more attractive than driving.
+
+@sa 4
+Explain two circular business models that a clothing company could adopt.
+= Award [1] for each model correctly identified and [1] for its application to clothing, up to [4]. For example:
+- Product life extension: a repair service or a resale platform for used garments keeps clothes in use for longer.
+- Resource recovery: collecting old garments and recycling the fibres into new fabric.
+- Circular supply: using organic, recycled or biodegradable materials.
+- Sharing / product service system: renting out formal or designer clothing instead of selling it.
+
+@sa 4
+Explain two reasons why a business plan is useful to the owners of a new business.
+= Award [1] for each reason and [1] for its explanation, up to [4]. For example:
+- It helps raise finance, because lenders and investors can assess viability.
+- It forces owners to research the market and think through risks before committing money.
+- It sets objectives and targets against which performance can be measured.
+- It co-ordinates functions (marketing, operations, finance, human resources) so that they work towards the same aims.
+
+@sa 4
+Explain two limitations of the Ansoff matrix as a tool for choosing a growth strategy.
+= Award [1] for each limitation and [1] for its explanation, up to [4]. For example:
+- It shows only the general level of risk of each strategy, not the actual costs, profits or chances of success of a particular option.
+- It ignores competitors' likely reactions and other external factors, so it should be combined with tools such as STEEPLE or SWOT.
+- The boundaries are not always clear: a modified product or a slightly different segment may be hard to classify as "new" or "existing".
+- It does not consider whether the business has the finance, skills or capacity to carry out the strategy.
+
+@st 18 Ruvo Roasters: what next?
+Ruvo Roasters is a small coffee-roasting business in the city of Amberlee. It roasts beans from farms it visits personally and sells them online and to 35 local cafés. The owners have collected the following information:
+- Ruvo's beans have won two national taste awards, and customers praise its detailed online guides.
+- Ruvo has only one roasting machine, which runs at full capacity in the weeks before holidays.
+- The number of people in Amberlee who make speciality coffee at home has grown rapidly since 2022.
+- The global price of green (unroasted) coffee beans rose by 40% last year because of droughts.
+- Ruvo's website is slow, and 18% of shoppers abandon their online basket before paying.
+- A national supermarket chain has asked whether Ruvo would supply a premium own-label coffee.
+- A large coffee company has launched a subscription service delivering freshly roasted beans to homes.
+Ruvo's online sales were \$420 000 in 2025, compared with \$350 000 in 2024. The owners want to decide on a strategy for the next three years.
+(a) Define the term *SWOT analysis*. [2]
+(b) Calculate the percentage growth in Ruvo's online sales from 2024 to 2025. [2]
+(c) Using the information, construct a SWOT analysis for Ruvo Roasters. [4]
+(d) Using your SWOT analysis, discuss whether Ruvo Roasters should accept the supermarket's request. [10]
+= (a) A tool that analyses an organization's internal strengths and weaknesses [1] and the external opportunities and threats it faces, to support strategic decisions [1].
+(b) (420 000 − 350 000) ÷ 350 000 × 100 [1] = 20% [1].
+(c) [1] for each correctly completed category, up to [4]: Strengths: award-winning beans, direct relationships with farms, helpful online guides. Weaknesses: one roasting machine at full capacity at peak times, slow website with 18% basket abandonment. Opportunities: growth in home speciality coffee, supermarket request. Threats: 40% rise in green bean prices, a large company's subscription service.
+(d) For accepting: uses the opportunity to reach many more customers; a large contract gives regular revenue and could fund a second roaster; awards support a premium own-label line.
+Against: capacity is already full at peak times; own-label hides the Ruvo brand, so its awards and story are not promoted; supermarket buyers have strong bargaining power, which may squeeze margins, especially as bean prices have risen by 40%; Ruvo could instead fix its website (a quick weakness to address) and launch its own subscription to compete with the large company.
+Judgement: a strong answer may recommend declining or delaying until capacity is increased, or accepting only with a price that reflects higher bean costs and an investment in a second machine. Accept any justified conclusion that uses the SWOT.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] both sides using the SWOT and data; [7–8] balanced with a judgement; [9–10] judgement fully justified, matching strengths to opportunities and addressing weaknesses and threats.
+
+@st 18 Talisa Bikes: which way to grow?
+Talisa Bikes makes high-quality children's bicycles in the country of Corvia, where it has a 22% market share. Its revenue grew from \$6.4 million in 2024 to \$7.6 million in 2025, but the Corvian market for children's bikes is expected to grow by only 2% a year as the birth rate falls.
+The directors are considering three strategies:
+- Option 1: selling its existing children's bikes in the neighbouring country of Esteria, where cycling is popular and incomes are similar. Talisa would need a distributor there.
+- Option 2: launching a range of electric bikes for adults in Corvia, using its engineering skills. Adult e-bikes are a fast-growing market with several established competitors.
+- Option 3: increasing promotion and offering a "trade-in" scheme in Corvia so that families buy a larger Talisa bike as their child grows.
+(a) Identify the Ansoff matrix strategy represented by Option 1 and by Option 2. [2]
+(b) Calculate the percentage growth in Talisa's revenue from 2024 to 2025. [2]
+(c) Explain one advantage and one disadvantage of Option 3 for Talisa Bikes. [4]
+(d) Using the Ansoff matrix, recommend which option Talisa Bikes should choose. [10]
+= (a) Option 1: market development [1]; Option 2: diversification [1].
+(b) (7.6 − 6.4) ÷ 6.4 × 100 [1] = 18.75% (accept 18.8%) [1].
+(c) Advantage [2]: market penetration is the least risky option, as Talisa knows its products and customers, and the trade-in scheme builds loyalty and repeat purchases. Disadvantage [2]: the Corvian market is growing by only 2% a year and Talisa already has a 22% share, so the scope for further growth is limited; rivals may respond with similar schemes.
+(d) Option 1 (market development): existing product, similar incomes and a cycling culture reduce risk; access to a new market offsets slow growth at home; but unknown customers and competitors, reliance on a distributor, transport costs.
+Option 2 (diversification): fast-growing market and use of engineering skills; but highest risk: new product and new customers (adults), established competitors, high development cost, and the brand is associated with children.
+Option 3 (penetration): lowest risk and cheap; but limited growth because of the falling birth rate.
+Judgement: a strong answer may recommend Option 1 as a balance between growth potential and risk, perhaps alongside Option 3, or argue for Option 2 if the directors accept higher risk for higher growth. Accept any justified recommendation.
+Level guide: [1–2] generic; [3–4] some application, one option; [5–6] several options analysed using Ansoff and data; [7–8] balanced with a recommendation; [9–10] recommendation fully justified, weighing risk and growth.
+
+@st 18 Verdane Mobile: phones as a service
+Verdane Mobile sells mid-range smartphones in the region of Kalmor for \$600 each. Most customers replace their phones after about two years, and old phones are usually thrown away or left in drawers. Verdane wants to adopt a circular business model and is considering two options:
+- Option 1 (product service system): customers lease a phone for \$22 a month on a 24-month contract. Verdane keeps ownership, repairs faults free of charge and takes the phone back at the end, then refurbishes it and leases it again at a lower price.
+- Option 2 (product life extension): Verdane continues to sell phones but opens repair centres and buys back old phones to refurbish and resell them with a one-year guarantee.
+Verdane's research shows that 45% of customers under 30 would consider leasing, but only 15% of customers over 50 would. Leasing would require Verdane to finance a large stock of phones and to collect payments monthly. Government proposals would require phone makers to make spare parts available for at least seven years.
+(a) Outline what is meant by a *circular business model*. [2]
+(b) Calculate the total amount a customer would pay over a 24-month lease, and compare it with the purchase price. [2]
+(c) Explain two benefits to Verdane Mobile of adopting a circular business model. [4]
+(d) Discuss which circular business model Verdane Mobile should adopt. [10]
+= (a) A way of doing business that keeps products and materials in use for as long as possible [1], for example by repairing, reusing, sharing or recycling them, reducing waste and the use of new resources [1].
+(b) \$22 × 24 = \$528 [1], which is \$72 less than the \$600 purchase price (12% less), although the customer does not own the phone at the end [1].
+(c) Award [1] for each benefit and [1] for its application, up to [4]: improves the brand's environmental image and appeals to sustainability-conscious customers; generates repeat revenue from the same phone through refurbishment and resale or re-leasing; builds long-term customer relationships (leases, repairs); prepares Verdane for proposed spare-parts regulations.
+(d) Option 1: regular monthly revenue and long-term relationships; each phone earns revenue more than once; strong appeal to under-30s (45%); Verdane controls the return of phones, guaranteeing supply for refurbishment. But requires large finance for stock, risk of non-payment, low appeal to over-50s (15%), and \$528 is below the sale price, so profit depends on re-leasing.
+Option 2: simpler, keeps the existing sales model and cash from sales; repair centres meet the proposed spare-parts rules; refurbished phones reach price-sensitive customers. But Verdane has less control over the return of old phones; repair centres need investment and skilled staff.
+Judgement: a strong answer may recommend starting with Option 2 for all customers and piloting Option 1 for under-30s, or adopting Option 1 if Verdane can finance the stock. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one option; [5–6] both options with data; [7–8] balanced with a judgement; [9–10] judgement fully justified, weighing finance, customer segments, regulation and sustainability.
+
+@st 18 Nordahl Hotels: a STEEPLE review
+Nordahl Hotels runs eight budget hotels in the country of Fennmark and plans to open four hotels in the coastal region of Sarnova, a popular area for international tourists. Its research has found that:
+- the national currency has fallen in value, making holidays in Fennmark cheaper for foreign tourists;
+- a new law will require all hotels to publish their energy use and to cut carbon emissions by 30% by 2030;
+- local residents in Sarnova have protested that hotel development is pushing up housing costs;
+- most guests now book through mobile apps and expect contactless check-in;
+- a general election next year may bring a government that plans a tourist tax of \$4 per night;
+- coastal flooding has damaged two hotels in a nearby region in the last three years.
+Nordahl's managers expect occupancy in Sarnova of 80% in the first year, compared with 68% in its existing hotels.
+(a) Define the term *STEEPLE analysis*. [2]
+(b) Calculate the difference, in percentage points, between expected occupancy in Sarnova and occupancy in Nordahl's existing hotels, and state this difference as a percentage increase. [2]
+(c) Classify four of the factors above using STEEPLE categories. [4]
+(d) Using the information, discuss whether Nordahl Hotels should expand into Sarnova. [10]
+= (a) A framework for analysing the external environment of a business [1] in terms of social, technological, economic, environmental, political, legal and ethical factors [1].
+(b) 80% − 68% = 12 percentage points [1]; 12 ÷ 68 × 100 = 17.6% increase [1].
+(c) [1] for each correctly classified factor, up to [4]: fall in currency: economic; carbon-emission law: legal (accept environmental); residents' protests over housing costs: ethical or social; mobile booking and contactless check-in: technological; possible tourist tax: political; coastal flooding: environmental.
+(d) For: a weaker currency increases foreign demand; Sarnova is popular and expected occupancy (80%) exceeds current levels; new hotels can be built with energy-efficient design and contactless technology from the start.
+Against: possible tourist tax (\$4 per night) may hurt a budget chain whose customers are price-sensitive; carbon rules raise costs; residents' protests create reputational and ethical risks and possible planning opposition; flooding risk could damage hotels and raise insurance costs; the 80% forecast may be optimistic.
+Judgement: a strong answer may recommend expanding more slowly (for example one or two hotels away from flood-prone sites), engaging with the community and designing for low emissions, or delaying until after the election. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] several factors analysed in context; [7–8] balanced with a judgement; [9–10] judgement fully justified, weighing the most significant factors.
+
+@st 18 Sefa's Kitchen: a plan for the bank
+Sefa Mensah runs a market stall in the town of Dorrington selling West African street food. She wants to open a small restaurant and needs a \$45 000 bank loan. Her bank has asked for a business plan.
+Her daily takings from the stall last week were:
+| Day | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+|---|---|---|---|---|---|---|---|
+| Takings (\$) | 420 | 380 | 510 | 460 | 390 | 1 250 | 440 |
+Saturday's takings were unusually high because of a town festival. In her draft plan, Sefa has written: "Average daily takings are \$550, so a restaurant open seven days a week will take at least \$200 000 a year." Her plan includes a description of the menu, the location and her experience, but no information on competitors, staffing or monthly costs.
+(a) State two items, other than financial forecasts, that should be included in a business plan. [2]
+(b) Calculate the mean and the median of Sefa's daily takings. [2]
+(c) Explain why the median may be a better guide than the mean to Sefa's typical daily takings. [4]
+(d) Evaluate how useful Sefa's draft business plan is likely to be in persuading the bank to lend her \$45 000. [10]
+= (a) Any two, [1] each: business aims and objectives; description of products or services; market research and target market; marketing plan; competitor analysis; operations (location, suppliers); human resources (staffing, skills of the owner); legal structure.
+(b) Mean = \$3 850 ÷ 7 = \$550 [1]; median: ordered values 380, 390, 420, 440, 460, 510, 1 250, so median = \$440 [1].
+(c) Up to [4]: Saturday's \$1 250 is an outlier caused by a one-off festival [1]; it raises the mean to \$550, above six of the seven days' takings [1]; the median (\$440) is not affected by the extreme value [1], so forecasts based on the mean are likely to overstate typical revenue and the restaurant's ability to repay the loan [1].
+(d) Strengths: includes menu, location and Sefa's experience; takings data show existing demand; shows commitment.
+Weaknesses: the forecast uses the mean, inflated by a festival; one week of data is too little and may be unrepresentative (season, weather); \$200 000 assumes a restaurant would take what a stall takes and ignores different costs and customer numbers (550 × 365 = \$200 750); no information on competitors, staffing or monthly costs, so the bank cannot judge profit, cash flow or repayment.
+Judgement: a strong answer is likely to conclude that the draft plan is not yet persuasive; it needs more data, realistic forecasts using the median, cost and cash-flow forecasts, and competitor research. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] strengths and weaknesses using the data; [7–8] balanced evaluation with a judgement; [9–10] judgement fully justified, using the statistics and the bank's needs.

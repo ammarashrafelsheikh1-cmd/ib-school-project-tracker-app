@@ -1,0 +1,255 @@
+title: Probability, Venn and tree diagrams and conditional probability
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 4.5–4.6 and AHL 4.13: sample spaces, Venn diagrams, tree diagrams, tables of outcomes, combined, mutually exclusive and independent events, conditional probability and Bayes' theorem. Questions marked (AHL) use Bayes' theorem with several hypotheses or go beyond SL. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given. Give exact answers where possible, otherwise 3 s.f.
+intro: $\mathrm{P}(A\cup B)=\mathrm{P}(A)+\mathrm{P}(B)-\mathrm{P}(A\cap B)$; $\mathrm{P}(A')=1-\mathrm{P}(A)$.
+intro: Mutually exclusive: $\mathrm{P}(A\cap B)=0$. Independent: $\mathrm{P}(A\cap B)=\mathrm{P}(A)\,\mathrm{P}(B)$, equivalently $\mathrm{P}(A\mid B)=\mathrm{P}(A)$.
+intro: Conditional probability: $\mathrm{P}(A\mid B)=\dfrac{\mathrm{P}(A\cap B)}{\mathrm{P}(B)}$.
+intro: (AHL) Bayes' theorem: $\mathrm{P}(B_i\mid A)=\dfrac{\mathrm{P}(B_i)\mathrm{P}(A\mid B_i)}{\sum_j \mathrm{P}(B_j)\mathrm{P}(A\mid B_j)}$, where $B_1,B_2,\dots$ are mutually exclusive and cover the sample space.
+
+@mc
+[No calculator] For events $E$ and $F$, $\mathrm{P}(E)=0.4$, $\mathrm{P}(F)=0.5$ and $\mathrm{P}(E\cap F)=0.15$. Find $\mathrm{P}(E\cup F)$.
+A. $0.2$
+B. $0.25$
+C. $0.75$
+D. $0.9$
+= C | $\mathrm{P}(E\cup F)=0.4+0.5-0.15=0.75$. $0.9$ forgets to subtract the overlap, $0.2$ is $\mathrm{P}(E)\mathrm{P}(F)$, which would be $\mathrm{P}(E\cap F)$ only for independent events, and $0.25$ is $\mathrm{P}(E'\cap F')=1-0.75$.
+
+@mc
+[No calculator] Events $E$ and $F$ are independent, with $\mathrm{P}(E)=0.3$ and $\mathrm{P}(F)=0.6$. Find $\mathrm{P}(E\cup F)$.
+A. $0.18$
+B. $0.72$
+C. $0.82$
+D. $0.9$
+= B | $\mathrm{P}(E\cap F)=0.3\times0.6=0.18$, so $\mathrm{P}(E\cup F)=0.3+0.6-0.18=0.72$. $0.9$ treats the events as mutually exclusive, $0.18$ is the intersection, and $0.82$ is $1-0.18$.
+
+@mc
+Events $E$ and $F$ are mutually exclusive, with $\mathrm{P}(E)>0$ and $\mathrm{P}(F)>0$. Which statement must be true?
+A. $\mathrm{P}(E\cap F)=\mathrm{P}(E)\,\mathrm{P}(F)$
+B. $\mathrm{P}(E\mid F)=\mathrm{P}(E)$
+C. $\mathrm{P}(E\cup F)=1$
+D. $E$ and $F$ are not independent
+= D | Mutually exclusive means $\mathrm{P}(E\cap F)=0$, but $\mathrm{P}(E)\mathrm{P}(F)>0$, so the independence condition fails: the events are not independent. For the same reason $\mathrm{P}(E\cap F)\ne\mathrm{P}(E)\mathrm{P}(F)$ and $\mathrm{P}(E\mid F)=0\ne\mathrm{P}(E)$. $\mathrm{P}(E\cup F)=\mathrm{P}(E)+\mathrm{P}(F)$, which need not equal 1.
+
+@mc
+[No calculator] The table shows the options chosen by 100 students.
+| | Music | Art | Drama |
+|---|---|---|---|
+| Year 11 | 18 | 24 | 8 |
+| Year 12 | 22 | 16 | 12 |
+A student who chose Art is selected at random. Find the probability that the student is in Year 11.
+A. $0.24$
+B. $0.4$
+C. $0.48$
+D. $0.6$
+= D | Restricting to the $24+16=40$ Art students gives $\dfrac{24}{40}=0.6$. $0.24$ divides by all 100 students, $0.48$ is $\mathrm{P}(\text{Art}\mid\text{Year 11})=\tfrac{24}{50}$ (the condition reversed), and $0.4$ is the Year 12 proportion of Art students.
+
+@mc
+[No calculator] Two fair six-sided dice are rolled. What is the probability that the total score is $8$?
+A. $\tfrac{1}{11}$
+B. $\tfrac{1}{9}$
+C. $\tfrac{5}{36}$
+D. $\tfrac{1}{6}$
+= C | The 36 outcomes are equally likely and five give a total of 8: $(2,6),(3,5),(4,4),(5,3),(6,2)$, so the probability is $\tfrac5{36}$. $\tfrac1{11}$ treats the 11 possible totals as equally likely, $\tfrac19=\tfrac4{36}$ counts $(4,4)$ wrongly or misses one ordering, and $\tfrac16$ is the probability of a total of 7.
+
+@mc
+[No calculator] A bag contains 5 red and 3 blue counters. Two counters are taken at random without replacement. Find the probability that both counters are the same colour.
+A. $\tfrac{5}{14}$
+B. $\tfrac{13}{28}$
+C. $\tfrac{17}{32}$
+D. $\tfrac{15}{28}$
+= B | $\mathrm{P}=\tfrac58\cdot\tfrac47+\tfrac38\cdot\tfrac27=\tfrac{20+6}{56}=\tfrac{13}{28}$. $\tfrac{17}{32}$ assumes replacement, $\tfrac5{14}$ counts only two reds, and $\tfrac{15}{28}$ is the probability of different colours.
+
+@mc
+[Calculator] (AHL) A disease affects 2% of a population. A test detects the disease in 95% of people who have it, and gives a positive result for 8% of people who do not have it. A person tests positive. Find the probability that the person has the disease.
+A. $0.195$
+B. $0.805$
+C. $0.920$
+D. $0.950$
+= A | $\mathrm{P}(D\mid +)=\dfrac{0.02(0.95)}{0.02(0.95)+0.98(0.08)}=\dfrac{0.019}{0.0974}=0.195$. $0.95$ confuses $\mathrm{P}(+\mid D)$ with $\mathrm{P}(D\mid +)$, $0.920$ is $1-0.08$, and $0.805$ is the probability that a positive person does not have the disease.
+
+@mc
+[No calculator] For events $E$ and $F$, $\mathrm{P}(E\cap F)=0.12$, $\mathrm{P}(E)=0.5$ and $\mathrm{P}(F)=0.3$. Find $\mathrm{P}(E\mid F)$.
+A. $0.4$
+B. $0.5$
+C. $0.88$
+D. $2.5$
+= A | $\mathrm{P}(E\mid F)=\dfrac{0.12}{0.3}=0.4$. $0.5$ is $\mathrm{P}(E)$, which would be correct only if the events were independent (they are not, since $0.5\times0.3=0.15\ne0.12$), $2.5$ inverts the fraction and cannot be a probability, and $0.88$ is $1-0.12$.
+
+@sa 5
+[No calculator] In a class of 30 students, 17 play football, 12 play basketball and 6 play neither.
+(a) Find the number of students who play both sports. [2]
+(b) A student is chosen at random. Find the probability that the student plays football only. [1]
+(c) A student who plays football is chosen at random. Find the probability that the student also plays basketball. [2]
+= (a) $17+12-x+6=30$ [M1], $x=5$ [A1].
+(b) $\dfrac{12}{30}=\dfrac25$ [A1].
+(c) $\dfrac{5}{17}$ [M1A1].
+
+@sa 4
+[No calculator] For events $A$ and $B$, $\mathrm{P}(A)=0.35$, $\mathrm{P}(B)=0.4$ and $\mathrm{P}(A\cup B)=0.61$. Determine whether $A$ and $B$ are independent.
+= $\mathrm{P}(A\cap B)=0.35+0.4-0.61=0.14$ [M1A1]; $\mathrm{P}(A)\mathrm{P}(B)=0.35\times0.4=0.14$ [A1]; these are equal, so $A$ and $B$ are independent [R1].
+
+@sa 6
+[Calculator] On a school day the probability of rain is $0.3$. If it rains, the probability that Lina's bus is late is $0.4$; if it does not rain, the probability is $0.1$.
+(a) Find the probability that the bus is late. [3]
+(b) Given that the bus is late, find the probability that it rained. [3]
+= (a) Tree diagram or $0.3(0.4)+0.7(0.1)$ [M1A1] $=0.19$ [A1].
+(b) $\dfrac{0.3(0.4)}{0.19}$ [M1A1] $=\dfrac{12}{19}=0.632$ [A1].
+
+@sa 5
+[No calculator] Events $A$ and $B$ are independent with $\mathrm{P}(B)=2\,\mathrm{P}(A)$ and $\mathrm{P}(A\cup B)=0.52$. Find $\mathrm{P}(A)$.
+= Let $\mathrm{P}(A)=x$: $x+2x-x(2x)=0.52$ [M1A1]; $2x^2-3x+0.52=0$ [A1]; $x=\dfrac{3\pm2.2}{4}$, so $x=0.2$ or $1.3$ [A1]; $x=1.3$ is rejected since a probability cannot exceed 1 (and $2x\le1$), so $\mathrm{P}(A)=0.2$ [R1].
+
+@sa 4
+[No calculator] A box holds 4 green and 6 yellow tokens. Three tokens are taken at random without replacement. Find the probability that at least one token is green.
+= Use the complement: $\mathrm{P}(\text{no green})=\dfrac{6}{10}\cdot\dfrac59\cdot\dfrac48$ [M1A1] $=\dfrac16$ [A1]; $\mathrm{P}(\text{at least one green})=\dfrac56$ [A1].
+
+@sa 4
+[No calculator] Events $A$ and $B$ are mutually exclusive with $\mathrm{P}(A)=0.25$ and $\mathrm{P}(B)=0.4$.
+(a) Find $\mathrm{P}(A'\cap B')$. [2]
+(b) Find $\mathrm{P}(A\mid A\cup B)$. [2]
+= (a) $\mathrm{P}(A\cup B)=0.65$ [A1]; $\mathrm{P}(A'\cap B')=1-0.65=0.35$ [A1].
+(b) $\dfrac{\mathrm{P}(A)}{\mathrm{P}(A\cup B)}=\dfrac{0.25}{0.65}$ [M1] $=\dfrac{5}{13}$ [A1].
+
+@sa 4
+[No calculator] Two fair six-sided dice are rolled. Given that the total is at least $9$, find the probability that at least one die shows a $6$.
+= Totals of at least 9: $4+3+2+1=10$ equally likely outcomes [M1A1]. Those with a 6: $(3,6),(6,3),(4,6),(6,4),(5,6),(6,5),(6,6)$, which is 7 [A1]. Probability $\dfrac{7}{10}$ [A1].
+
+@sa 5
+[Calculator] (AHL) A factory has three machines. Machine A makes 50% of the items, machine B 30% and machine C 20%. The proportions of defective items are 2% for A, 3% for B and 5% for C. An item is chosen at random and found to be defective.
+(a) Find the probability that a random item is defective. [2]
+(b) Find the probability that the defective item was made by machine C. [3]
+= (a) $0.5(0.02)+0.3(0.03)+0.2(0.05)$ [M1] $=0.029$ [A1].
+(b) $\dfrac{0.2(0.05)}{0.029}$ [M1A1] $=\dfrac{10}{29}=0.345$ [A1].
+
+@sa 4
+(AHL) Events $A$ and $B$ are independent. Prove that $A'$ and $B'$ are independent.
+= $\mathrm{P}(A'\cap B')=1-\mathrm{P}(A\cup B)$ [M1] $=1-\mathrm{P}(A)-\mathrm{P}(B)+\mathrm{P}(A)\mathrm{P}(B)$ [A1] $=(1-\mathrm{P}(A))(1-\mathrm{P}(B))$ [A1] $=\mathrm{P}(A')\mathrm{P}(B')$, so $A'$ and $B'$ are independent [R1].
+
+@sa 5
+[No calculator] (AHL) Amir and Bea take turns to roll a fair six-sided die, starting with Amir. The first person to roll a $6$ wins. Find the probability that Amir wins.
+= Amir wins on his 1st, 2nd, 3rd, ... turn with probabilities $\tfrac16,\ \left(\tfrac56\right)^2\tfrac16,\ \left(\tfrac56\right)^4\tfrac16,\dots$ [M1A1]. This is a geometric series with $r=\tfrac{25}{36}$ [A1]; sum $=\dfrac{1/6}{1-25/36}$ [M1] $=\dfrac{6}{11}$ [A1].
+
+@sa 3
+[No calculator] Events $A$ and $B$ have non-zero probabilities and $\mathrm{P}(A\mid B)=\mathrm{P}(B\mid A)$. Show that $\mathrm{P}(A)=\mathrm{P}(B)$, provided $\mathrm{P}(A\cap B)>0$.
+= $\dfrac{\mathrm{P}(A\cap B)}{\mathrm{P}(B)}=\dfrac{\mathrm{P}(A\cap B)}{\mathrm{P}(A)}$ [M1]; since $\mathrm{P}(A\cap B)\neq0$, divide both sides by it [R1]; $\mathrm{P}(A)=\mathrm{P}(B)$ [A1] AG.
+
+@sa 4
+[No calculator] Two fair spinners are spun. Spinner 1 shows $1,2,3$ and spinner 2 shows $1,2,3,4$, each number equally likely. The score is the product of the two numbers.
+(a) Find the probability that the score is even. [2]
+(b) Find the probability that the score is greater than $5$, given that it is even. [2]
+= (a) Odd only when both are odd: $\tfrac23\cdot\tfrac24=\tfrac13$ [M1]; $\mathrm{P}(\text{even})=\tfrac23$, that is 8 of 12 outcomes [A1].
+(b) Even products: $2,4$ (from 1), $2,4,6,8$ (from 2), $6,12$ (from 3) [M1]; greater than 5: $6,8,6,12$, so $\dfrac48=\dfrac12$ [A1].
+
+@sa 4
+[Calculator] A security system has two independent alarms. Alarm 1 works with probability $0.92$ and alarm 2 with probability $0.85$. An intruder is detected if at least one alarm works.
+(a) Find the probability that the intruder is detected. [2]
+(b) Find the least number of identical independent alarms with probability $0.85$ each needed for the detection probability to exceed $0.9999$. [2]
+= (a) $1-0.08\times0.15$ [M1] $=0.988$ [A1].
+(b) $1-0.15^n>0.9999$, so $0.15^n<0.0001$ [M1]; $n>\dfrac{\ln0.0001}{\ln0.15}=4.85$, so $n=5$ [A1].
+
+@st 10 Three sciences
+Of 62 students, each studies some of Physics ($P$), Chemistry ($C$) and Biology ($B$), or none. The Venn diagram regions contain: all three $x$; $P$ and $C$ only $7$; $P$ and $B$ only $5$; $C$ and $B$ only $6$; $P$ only $10$; $C$ only $8$; $B$ only $2x$; none $5$.
+(a) Find $x$. [2]
+(b) A student is chosen at random. Find the probability that the student studies Biology. [2]
+(c) Given that the student studies Chemistry, find the probability that the student also studies Physics. [2]
+(d) Determine whether the events "studies Physics" and "studies Chemistry" are independent. [2]
+(e) Given that the student studies exactly one science, find the probability that it is Biology. [2]
+= (a) $7+5+6+10+8+2x+x+5=62$ [M1], $3x=21$, $x=7$ [A1].
+(b) $n(B)=14+5+6+7=32$ [A1]; $\dfrac{32}{62}=\dfrac{16}{31}$ [A1].
+(c) $n(C)=8+7+6+7=28$, $n(P\cap C)=14$ [M1]; $\dfrac{14}{28}=\dfrac12$ [A1].
+(d) $\mathrm{P}(P)=\tfrac{29}{62}$; $\mathrm{P}(P)\mathrm{P}(C)=\tfrac{29}{62}\cdot\tfrac{28}{62}=0.211$ but $\mathrm{P}(P\cap C)=\tfrac{14}{62}=0.226$ [M1]; not equal, so not independent [R1]. (Alternatively compare $\mathrm{P}(P\mid C)=0.5$ with $\mathrm{P}(P)=0.468$.)
+(e) Exactly one: $10+8+14=32$ [M1]; $\dfrac{14}{32}=\dfrac{7}{16}$ [A1].
+
+@st 10 Inspecting components
+In a factory, 6% of components are defective. An inspector rejects 90% of defective components, and also wrongly rejects 3% of components that are not defective.
+(a) Draw a tree diagram to represent this information. [2]
+(b) Find the probability that a component is rejected. [2]
+(c) Find the probability that a rejected component is actually defective. [3]
+(d) [Calculator] Find the probability that an accepted component is defective. [3]
+= (a) First branches defective $0.06$, not defective $0.94$; second branches rejected/accepted $0.9/0.1$ and $0.03/0.97$ [A1A1].
+(b) $0.06(0.9)+0.94(0.03)$ [M1] $=0.0822$ [A1].
+(c) $\dfrac{0.054}{0.0822}$ [M1A1] $=0.657$ [A1].
+(d) $\mathrm{P}(\text{accepted})=1-0.0822=0.9178$ [A1]; $\dfrac{0.06(0.1)}{0.9178}$ [M1] $=0.00654$ [A1].
+
+@st 12 (AHL) Repeating a screening test
+A condition affects 1% of a population. A screening test gives a positive result for 98% of people with the condition and for 5% of people without it.
+(a) [Calculator] A randomly chosen person tests positive. Show that the probability that they have the condition is $0.165$, correct to 3 s.f. [3]
+(b) The person takes the test again. The results of the two tests are independent given whether or not the person has the condition. Given that the second test is also positive, find the probability that they have the condition. [3]
+(c) Explain why a single positive result is weak evidence even though the test is "98% accurate". [2]
+(d) The test is used instead in a clinic where a proportion $p$ of patients have the condition. Find the least value of $p$ for which a positive result means the patient is more likely than not to have the condition. [4]
+= (a) $\mathrm{P}(+)=0.01(0.98)+0.99(0.05)=0.0593$ [M1A1]; $\dfrac{0.0098}{0.0593}=0.16526\ldots=0.165$ [A1] AG.
+(b) Use $0.16526$ as the new prior [M1]: $\dfrac{0.16526(0.98)}{0.16526(0.98)+0.83474(0.05)}$ [A1] $=0.795$ [A1]. (Equivalently $\dfrac{0.01(0.98)^2}{0.01(0.98)^2+0.99(0.05)^2}$.)
+(c) The condition is rare, so false positives from the large healthy group ($0.0495$) far outnumber true positives ($0.0098$) [R1R1].
+(d) Need $\dfrac{0.98p}{0.98p+0.05(1-p)}>0.5$ [M1], so $0.98p>0.05(1-p)$ [A1]; $1.03p>0.05$ [A1]; $p>0.0485$ [A1].
+
+@st 9 Exercise and sleep
+A survey of 200 adults recorded whether they exercise regularly ($E$) and whether they sleep well ($S$).
+| | Sleep well | Do not sleep well |
+|---|---|---|
+| Exercise regularly | 72 | 28 |
+| Do not exercise regularly | 48 | 52 |
+(a) Find $\mathrm{P}(S)$. [1]
+(b) Find $\mathrm{P}(S\mid E)$ and $\mathrm{P}(S\mid E')$. [3]
+(c) Determine whether $E$ and $S$ are independent. [2]
+(d) Find $\mathrm{P}(E\mid S)$. [2]
+(e) A newspaper claims that exercise causes good sleep. Comment. [1]
+= (a) $\dfrac{120}{200}=0.6$ [A1].
+(b) $\mathrm{P}(S\mid E)=\dfrac{72}{100}=0.72$ [M1A1]; $\mathrm{P}(S\mid E')=\dfrac{48}{100}=0.48$ [A1].
+(c) $\mathrm{P}(S\mid E)=0.72\neq\mathrm{P}(S)=0.6$ [M1], so not independent [R1].
+(d) $\dfrac{72}{120}=0.6$ [M1A1].
+(e) The survey shows an association only; it cannot show causation (for example, age or health may affect both) [R1].
+
+@st 9 A tennis match
+In a match, Ana plays sets against Ben until one of them has won two sets. Ana wins each set with probability $0.6$, independently.
+(a) Find the probability that the match lasts exactly two sets. [2]
+(b) Show that the probability that Ana wins the match is $0.648$. [3]
+(c) Given that Ana wins the match, find the probability that she won the first set. [3]
+(d) State one assumption in the model that may be unrealistic. [1]
+= (a) $0.6^2+0.4^2$ [M1] $=0.52$ [A1].
+(b) Ana wins in two sets: $0.36$ [A1]; in three sets (WLW or LWW): $2(0.6)(0.4)(0.6)=0.288$ [M1]; total $0.648$ [A1] AG.
+(c) $\mathrm{P}(\text{first set and match})=0.36+0.6(0.4)(0.6)=0.504$ [M1A1]; $\dfrac{0.504}{0.648}=\dfrac79=0.778$ [A1].
+(d) Sets are unlikely to be independent with a constant probability (tiredness, confidence after winning a set) [R1].
+
+@st 10 Paper 3 style: matching project topics
+In a class of $n$ students, each student chooses one of 20 project topics at random, independently, with each topic equally likely.
+(a) Show that the probability that all $n$ students choose different topics is $\dfrac{20\times19\times\cdots\times(21-n)}{20^n}$. [2]
+(b) [Calculator] Find the probability that at least two of 5 students choose the same topic. [2]
+(c) [Calculator] Find the least $n$ for which the probability that at least two students choose the same topic is greater than $0.5$. [3]
+(d) Explain why the answer to (c) is much smaller than $10$, half the number of topics. [2]
+(e) Write down the least $n$ for which this probability is certain to equal 1. [1]
+= (a) The first student may choose any topic, the second must avoid one topic ($\tfrac{19}{20}$), the third two topics ($\tfrac{18}{20}$), and so on [M1]; multiplying gives the result [A1] AG.
+(b) $1-\dfrac{20\cdot19\cdot18\cdot17\cdot16}{20^5}$ [M1] $=0.419$ [A1].
+(c) $n=5$: $0.419$; $n=6$: $0.564$ [M1A1]; least $n=6$ [A1].
+(d) A match can occur between any pair of students, and the number of pairs, $\binom{n}{2}$, grows quickly: 6 students already form 15 pairs [R1R1].
+(e) $n=21$ (pigeonhole principle) [A1].
+
+@st 10 (AHL) Three coins in a box
+A box contains three coins: a fair coin, a coin with heads on both sides, and a biased coin for which $\mathrm{P}(\text{head})=0.75$. A coin is chosen at random and tossed twice.
+(a) Find the probability of obtaining two heads. [3]
+(b) Given that two heads were obtained, find the probability that the two-headed coin was chosen. [3]
+(c) Given that two heads were obtained, find the probability that the third toss of the same coin is also a head. [4]
+= (a) $\tfrac13\left(\tfrac14+1+\tfrac{9}{16}\right)$ [M1A1] $=\tfrac13\cdot\tfrac{29}{16}=\dfrac{29}{48}$ [A1].
+(b) $\dfrac{\tfrac13(1)}{29/48}$ [M1A1] $=\dfrac{16}{29}=0.552$ [A1].
+(c) Posterior probabilities: fair $\tfrac{4}{29}$, two-headed $\tfrac{16}{29}$, biased $\tfrac{9}{29}$ [M1A1]; $\mathrm{P}(H)=\tfrac{4}{29}(0.5)+\tfrac{16}{29}(1)+\tfrac{9}{29}(0.75)$ [M1] $=\dfrac{24.75}{29}=\dfrac{99}{116}=0.853$ [A1].
+
+@st 8 Finding unknown probabilities
+Events $A$ and $B$ are independent, with $\mathrm{P}(A)>\mathrm{P}(B)$, $\mathrm{P}(A\cap B)=0.12$ and $\mathrm{P}(A\cup B)=0.58$.
+(a) Show that $\mathrm{P}(A)+\mathrm{P}(B)=0.7$. [1]
+(b) Find $\mathrm{P}(A)$ and $\mathrm{P}(B)$. [4]
+(c) Find $\mathrm{P}(A\mid B')$. [2]
+(d) Find the probability that exactly one of $A$ and $B$ occurs. [1]
+= (a) $\mathrm{P}(A)+\mathrm{P}(B)=0.58+0.12=0.7$ [A1] AG.
+(b) $pq=0.12$ and $p+q=0.7$ [M1]; $p^2-0.7p+0.12=0$ [A1]; $p=0.4$ or $0.3$ [A1]; since $\mathrm{P}(A)>\mathrm{P}(B)$, $\mathrm{P}(A)=0.4$, $\mathrm{P}(B)=0.3$ [A1].
+(c) $A$ and $B'$ are independent [R1], so $\mathrm{P}(A\mid B')=\mathrm{P}(A)=0.4$ [A1]. (Or $\dfrac{0.4-0.12}{0.7}=0.4$.)
+(d) $0.58-0.12=0.46$ [A1].
+
+@st 10 An archer's three shots
+An archer hits the target with her first shot with probability $0.7$. After a hit, the probability that her next shot hits is $0.8$; after a miss, it is $0.5$. She takes three shots.
+(a) Find the probability that she hits with all three shots. [2]
+(b) Show that the probability that she hits exactly twice is $0.302$. [4]
+(c) Given that she hits exactly twice, find the probability that her first shot was a hit. [3]
+(d) Explain why the shots are not independent in this model. [1]
+= (a) $0.7\times0.8\times0.8$ [M1] $=0.448$ [A1].
+(b) HHM: $0.7(0.8)(0.2)=0.112$; HMH: $0.7(0.2)(0.5)=0.07$; MHH: $0.3(0.5)(0.8)=0.12$ [M1A1A1]; total $0.302$ [A1] AG.
+(c) $\dfrac{0.112+0.07}{0.302}$ [M1A1] $=0.603$ [A1].
+(d) The probability of a hit depends on the result of the previous shot [R1].

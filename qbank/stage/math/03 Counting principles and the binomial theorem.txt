@@ -1,0 +1,257 @@
+title: Counting principles and the binomial theorem
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: The binomial theorem for positive integer $n$ is SL content. Questions marked (AHL) are additional higher level: counting principles, permutations and combinations, and arrangements with restrictions. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given; ECF = error carried forward.
+intro: $(a+b)^{n}=\displaystyle\sum_{r=0}^{n}\binom nr a^{n-r}b^{r}$, with general term $\binom nr a^{n-r}b^{r}$ and $\binom nr={}^{n}C_{r}=\dfrac{n!}{r!(n-r)!}$.
+intro: (AHL) Multiplication principle: if one choice can be made in $m$ ways and then a second in $n$ ways, the pair can be made in $mn$ ways. Addition principle for mutually exclusive cases.
+intro: (AHL) Permutations (order matters): ${}^{n}P_{r}=\dfrac{n!}{(n-r)!}$. Combinations (order does not matter): ${}^{n}C_{r}=\dfrac{{}^{n}P_{r}}{r!}$.
+intro: (AHL) Arrangements of $n$ objects with $p$ alike of one kind and $q$ alike of another: $\dfrac{n!}{p!\,q!}$.
+intro: (AHL) Restrictions: "together" means treat the group as one block, then arrange inside it; "not together" is usually easiest as total minus together.
+
+@mc
+(AHL) Find the number of different arrangements of the letters of the word TOFFEE.
+A. $90$
+B. $180$
+C. $360$
+D. $720$
+= B | There are $6$ letters with F repeated twice and E repeated twice, so the number of arrangements is $\dfrac{6!}{2!\,2!}=180$. $720=6!$ treats all letters as different; $360=\dfrac{6!}{2!}$ allows for only one repeated letter; $90$ divides by an extra $2!$ that does not correspond to any repeated letter.
+
+@mc
+(AHL) A committee of $4$ is chosen from $7$ men and $5$ women. Find the number of committees containing exactly $2$ women.
+A. $31$
+B. $210$
+C. $495$
+D. $840$
+= B | Choose the women in $\binom52=10$ ways and the men in $\binom72=21$ ways; by the multiplication principle there are $210$ committees. $31$ adds the two counts instead of multiplying; $495=\binom{12}{4}$ ignores the restriction; $840={}^{5}P_{2}\times{}^{7}P_{2}$ counts ordered selections, but the members of a committee are not ordered.
+
+@mc
+[No calculator] Find the coefficient of $x^{3}$ in the expansion of $(2-x)^{7}$.
+A. $-560$
+B. $-280$
+C. $280$
+D. $560$
+= A | The term in $x^{3}$ is $\binom73 2^{4}(-x)^{3}=35\times16\times(-1)x^{3}=-560x^{3}$. $560$ loses the sign of $(-x)^{3}$; $-280$ uses $2^{3}$ instead of $2^{7-3}=2^{4}$; $280$ makes both errors.
+
+@mc
+For positive integers $n$ and $r$ with $r\leq n$, which expression is always equal to $\binom nr$?
+A. $r!\times{}^{n}P_{r}$
+B. $\dfrac{n!}{r!}$
+C. $\binom{n}{n-r}$
+D. $\binom{n+1}{r+1}$
+= C | $\binom{n}{n-r}=\dfrac{n!}{(n-r)!\,r!}=\binom nr$: choosing $r$ objects to take is the same as choosing $n-r$ objects to leave. $\dfrac{n!}{r!}$ is missing the factor $(n-r)!$ in the denominator; ${}^{n}P_{r}$ must be divided by $r!$, not multiplied; $\binom{n+1}{r+1}$ is the sum $\binom nr+\binom n{r+1}$ from Pascal's triangle, not $\binom nr$ alone.
+
+@mc
+(AHL) Six people stand in a row for a photograph. Find the number of arrangements in which two particular people, Ines and Tomas, are not next to each other.
+A. $240$
+B. $360$
+C. $480$
+D. $600$
+= C | Total arrangements $6!=720$. With Ines and Tomas together, treat them as one block: $5!\times2!=240$ arrangements. Not together: $720-240=480$. $240$ is the number with them together; $600=720-5!$ forgets that the pair can be in either order; $360$ assumes, wrongly, that exactly half the arrangements are acceptable.
+
+@mc
+[No calculator] Find the term independent of $x$ in the expansion of $\left(2x-\dfrac1x\right)^{6}$.
+A. $-160$
+B. $-20$
+C. $20$
+D. $160$
+= A | The general term is $\binom6r(2x)^{6-r}\left(-\dfrac1x\right)^{r}$, which has power $x^{6-2r}$; this is $x^{0}$ when $r=3$. The term is $20\times2^{3}\times(-1)^{3}=-160$. $160$ ignores the sign; $\pm20$ give only the binomial coefficient and omit the factor $2^{3}$.
+
+@mc
+(AHL) Four different mathematics books and three different physics books are placed on a shelf. Find the number of arrangements in which the four mathematics books are next to each other.
+A. $144$
+B. $210$
+C. $288$
+D. $576$
+= D | Treat the mathematics books as one block: the block and the $3$ physics books can be arranged in $4!$ ways, and the books inside the block in $4!$ ways, giving $576$. $144=4!\times3!$ keeps both subjects in blocks in a fixed order of blocks; $288$ is the number with both subjects in blocks; $210=\dfrac{7!}{4!}$ treats the mathematics books as identical.
+
+@sa 4
+[No calculator] Expand $(2x-3)^{4}$ and simplify each term.
+= Use of the binomial theorem with coefficients $1,4,6,4,1$ M1
+$(2x)^{4}+4(2x)^{3}(-3)+6(2x)^{2}(-3)^{2}+4(2x)(-3)^{3}+(-3)^{4}$ A1
+$=16x^{4}-96x^{3}+216x^{2}-216x+81$ A2
+Award A1 for three or four correct terms.
+
+@sa 4
+[No calculator] Find the coefficient of $x^{3}$ in the expansion of $\left(x^{2}+\dfrac2x\right)^{6}$.
+= General term $\binom6r\left(x^{2}\right)^{6-r}\left(\dfrac2x\right)^{r}=\binom6r2^{r}x^{12-3r}$ M1A1
+$12-3r=3\Rightarrow r=3$ A1
+Coefficient $=20\times8=160$ A1
+
+@sa 4
+[No calculator] Find the coefficient of $x^{2}$ in the expansion of $(1+2x)^{5}(3-x)^{2}$.
+= $(1+2x)^{5}=1+10x+40x^{2}+\ldots$ A1
+$(3-x)^{2}=9-6x+x^{2}$ A1
+Coefficient of $x^{2}$: $1\times1+10\times(-6)+40\times9$ M1
+$=301$ A1
+
+@sa 4
+[No calculator] The coefficient of $x^{2}$ in the expansion of $(1+3x)^{n}$ is $189$, where $n$ is a positive integer. Find $n$.
+= $\binom n2\times3^{2}=189$ M1A1
+$\dfrac{n(n-1)}{2}=21\Rightarrow n^{2}-n-42=0$ A1
+$(n-7)(n+6)=0$, and $n>0$, so $n=7$ A1
+
+@sa 4
+[No calculator] Find the exact value of $\left(\sqrt3+1\right)^{4}+\left(\sqrt3-1\right)^{4}$.
+= When the two expansions are added, the terms with odd powers of $1$ in the second expansion cancel (they have opposite signs) M1
+Sum $=2\left(\left(\sqrt3\right)^{4}+6\left(\sqrt3\right)^{2}+1\right)$ A1A1
+$=2(9+18+1)=56$ A1
+
+@sa 5
+(AHL) The eight letters of the word PLUMBING are all different.
+(a) Find the number of arrangements of the eight letters. [1]
+(b) Find the number of arrangements that begin with a vowel and end with a consonant. [2]
+(c) Find the number of arrangements in which the two vowels are not next to each other. [2]
+= (a) $8!=40\,320$ A1
+(b) $2$ vowels for the first place, $6$ consonants for the last, then $6!$ for the rest M1; $2\times6\times720=8640$ A1
+(c) Vowels together: $7!\times2!=10\,080$ M1; not together: $40\,320-10\,080=30\,240$ A1
+
+@sa 4
+(AHL) Eight students are to be divided into groups for a project.
+(a) Find the number of ways of dividing them into two groups of $4$. [2]
+(b) Find the number of ways of dividing them into two groups of $3$ and one group of $2$. [2]
+= (a) $\dfrac{\binom84}{2}$ M1 $=35$ A1 (the two groups are not labelled, so each division is counted twice by $\binom84$)
+(b) $\dfrac{\binom83\binom53}{2!}$ M1 $=\dfrac{56\times10}{2}=280$ A1
+
+@sa 5
+(AHL) Four-digit numbers are formed from the digits $1,2,3,4,5,6$, with no digit used more than once.
+(a) Find the number of such numbers that are even. [2]
+(b) Find the number of such numbers that are even and greater than $4000$. [3]
+= (a) Last digit $2$, $4$ or $6$ (3 ways), then $5\times4\times3$ M1; $180$ A1
+(b) Cases by first digit M1
+First digit $5$: last digit $3$ ways, middle $4\times3$: $36$; first digit $4$ or $6$: last digit $2$ ways each, middle $4\times3$: $24+24$ A1
+Total $=84$ A1
+
+@sa 3
+(AHL) [No calculator] Show that $\binom n2+\binom{n+1}2=n^{2}$ for all integers $n\geq2$.
+= $\dfrac{n(n-1)}{2}+\dfrac{(n+1)n}{2}$ M1A1
+$=\dfrac{n(n-1+n+1)}{2}=\dfrac{2n^{2}}{2}=n^{2}$ A1 AG
+
+@sa 3
+(AHL) [No calculator] Solve $\binom n3=4\binom n2$ for the integer $n\geq3$.
+= $\dfrac{n(n-1)(n-2)}{6}=\dfrac{4n(n-1)}{2}$ M1
+Since $n(n-1)\neq0$: $\dfrac{n-2}{6}=2$ A1
+$n=14$ A1
+
+@sa 4
+[No calculator]
+(a) Find the first three terms, in ascending powers of $x$, of the expansion of $(1-2x)^{8}$. [2]
+(b) Hence find an approximation for $0.98^{8}$, correct to 4 decimal places. [2]
+= (a) $1-16x+112x^{2}$ A1A1 (A1 for two correct terms)
+(b) $x=0.01$ M1: $1-0.16+0.0112=0.8512$ A1
+
+@sa 4
+(AHL) A city map is a square grid. A courier walks from $O(0,0)$ to $P(5,3)$, each step being one unit east or one unit north.
+(a) Find the number of different routes. [2]
+(b) Find the number of routes that pass through the point $(2,1)$. [2]
+= (a) A route is an arrangement of $5$ E steps and $3$ N steps M1: $\binom83=56$ A1
+(b) $O$ to $(2,1)$: $\binom31=3$; $(2,1)$ to $(5,3)$: $\binom52=10$ M1; $30$ A1
+
+@st 9 Choosing a school committee
+(AHL) A committee of $5$ is chosen from $6$ teachers and $8$ students.
+(a) Find the number of possible committees. [1]
+(b) Find the number of committees with at least $2$ teachers. [3]
+(c) Two of the students, Lena and Omar, refuse to serve together. Find the number of committees with exactly $2$ teachers that do not contain both Lena and Omar. [3]
+(d) One member of the committee is to be the chair, and the chair must be a teacher. Find the number of ways of choosing the committee together with its chair. [2]
+= (a) $\binom{14}{5}=2002$ A1
+(b) $0$ teachers: $\binom85=56$; $1$ teacher: $6\times\binom84=420$ M1A1
+$2002-56-420=1526$ A1
+Accept direct addition of the cases with $2,3,4,5$ teachers: $15\times56+20\times28+15\times8+6=1526$.
+(c) Teachers: $\binom62=15$. Students: $\binom83=56$ minus those containing both Lena and Omar, $\binom61=6$ M1A1
+$15\times50=750$ A1
+(d) Choose the chair: $6$ ways; then the other $4$ members from the remaining $13$ people: $\binom{13}{4}=715$ M1
+$4290$ A1
+
+@st 7 Finding unknowns in a binomial expansion
+[No calculator] In the expansion of $(1+ax)^{n}$, where $n$ is a positive integer, the coefficient of $x$ is $20$ and the coefficient of $x^{2}$ is $150$.
+(a) Write down two equations in $a$ and $n$. [2]
+(b) Find the value of $n$ and the value of $a$. [3]
+(c) Find the coefficient of $x^{3}$. [2]
+= (a) $na=20$ A1; $\dfrac{n(n-1)}{2}a^{2}=150$ A1
+(b) $\dfrac{n-1}{2n}(na)^{2}=150\Rightarrow\dfrac{n-1}{2n}\times400=150$ M1
+$200(n-1)=150n\Rightarrow n=4$ A1; $a=5$ A1
+(c) $\binom43a^{3}=4\times125$ M1 $=500$ A1
+
+@st 10 Children in a row
+(AHL) Four boys and three girls, all different, stand in a row.
+(a) Find the number of possible arrangements. [1]
+(b) Find the number of arrangements in which the three girls stand together. [2]
+(c) Find the number of arrangements in which no two girls stand next to each other. [3]
+(d) Find the number of arrangements in which boys and girls alternate. [2]
+(e) Two of the children are twins. The children line up in a random order. Find the probability that the twins stand next to each other. [2]
+= (a) $7!=5040$ A1
+(b) Block of girls plus $4$ boys: $5!$, girls within block $3!$ M1; $720$ A1
+(c) Arrange the boys: $4!$; choose $3$ of the $5$ gaps between and around them: $\binom53$; arrange the girls in those gaps: $3!$ M1A1
+$24\times10\times6=1440$ A1
+(d) The pattern must be BGBGBGB M1; $4!\times3!=144$ A1
+(e) Twins together: $6!\times2!=1440$ M1; probability $=\dfrac{1440}{5040}=\dfrac27$ A1
+
+@st 10 Identities from Pascal's triangle
+[No calculator]
+(a) Show algebraically that $\binom nr+\binom n{r+1}=\binom{n+1}{r+1}$ for integers $0\leq r<n$. [4]
+(b) By choosing a suitable value of $x$ in the expansion of $(1+x)^{n}$, show that $\displaystyle\sum_{r=0}^{n}\binom nr=2^{n}$. [2]
+(c) Show that $\displaystyle\sum_{r=0}^{n}(-1)^{r}\binom nr=0$ for $n\geq1$. [2]
+(d) Hence find the value of $\binom{10}0+\binom{10}2+\binom{10}4+\ldots+\binom{10}{10}$. [2]
+= (a) $\dfrac{n!}{r!(n-r)!}+\dfrac{n!}{(r+1)!(n-r-1)!}$ M1
+$=\dfrac{n!}{(r+1)!(n-r)!}\left((r+1)+(n-r)\right)$ M1A1 (common denominator $(r+1)!(n-r)!$)
+$=\dfrac{(n+1)!}{(r+1)!(n-r)!}=\binom{n+1}{r+1}$ A1 AG
+(b) $(1+x)^{n}=\displaystyle\sum_{r=0}^{n}\binom nrx^{r}$; put $x=1$ M1: $2^{n}=\displaystyle\sum_{r=0}^{n}\binom nr$ A1 AG
+(c) Put $x=-1$ M1: $\displaystyle\sum(-1)^{r}\binom nr=0^{n}=0$ for $n\geq1$ A1 AG
+(d) Adding (b) and (c) with $n=10$: $2\left(\binom{10}0+\binom{10}2+\ldots+\binom{10}{10}\right)=2^{10}$ M1
+Sum $=512$ A1
+
+@st 8 Expansions with surds
+[No calculator]
+(a) Expand $(2+x)^{5}$. [2]
+(b) Hence show that $(2+x)^{5}-(2-x)^{5}=160x+80x^{3}+2x^{5}$. [2]
+(c) Hence find the exact value of $\left(2+\sqrt3\right)^{5}-\left(2-\sqrt3\right)^{5}$, giving your answer in the form $k\sqrt3$. [3]
+(d) Given that $0<2-\sqrt3<1$, deduce that $\left(2+\sqrt3\right)^{5}$ lies strictly between $418\sqrt3$ and $418\sqrt3+1$. [1]
+= (a) $32+80x+80x^{2}+40x^{3}+10x^{4}+x^{5}$ A2 (A1 for at least four correct terms)
+(b) $(2-x)^{5}=32-80x+80x^{2}-40x^{3}+10x^{4}-x^{5}$ M1
+Subtracting, even powers cancel: $160x+80x^{3}+2x^{5}$ A1 AG
+(c) $x=\sqrt3$: $160\sqrt3+80\times3\sqrt3+2\times9\sqrt3$ M1A1
+$=418\sqrt3$ A1
+(d) $\left(2+\sqrt3\right)^{5}=418\sqrt3+\left(2-\sqrt3\right)^{5}$, and $0<\left(2-\sqrt3\right)^{5}<1$, so it lies strictly between $418\sqrt3$ and $418\sqrt3+1$ R1
+
+@st 8 Passwords
+(AHL) [Calculator] A password has $6$ characters, each chosen from the $26$ lower-case letters and the $10$ digits.
+(a) Find the number of possible passwords if characters may be repeated. [1]
+(b) Find the number of passwords, with repetition allowed, that contain at least one digit. [2]
+(c) Find the number of passwords with no repeated character that contain exactly two digits. [3]
+(d) A password is generated at random, with repetition allowed. Find the probability that it contains exactly two digits. [2]
+= (a) $36^{6}=2\,176\,782\,336$ ($2.18\times10^{9}$) A1
+(b) $36^{6}-26^{6}$ M1 $=1\,867\,866\,560$ ($1.87\times10^{9}$) A1
+(c) Choose the positions of the digits: $\binom62=15$ M1; the digits in order: ${}^{10}P_{2}=90$; the letters in order: ${}^{26}P_{4}=358\,800$ M1
+$15\times90\times358\,800=484\,380\,000$ A1
+(d) $\dfrac{\binom62\times10^{2}\times26^{4}}{36^{6}}$ M1 $=0.315$ A1
+
+@st 8 Equal coefficients
+[No calculator] In the expansion of $(2+x)^{n}$, where $n\geq3$ is an integer, the coefficients of $x^{2}$ and $x^{3}$ are equal.
+(a) Show that $n=8$. [3]
+(b) Find the value of this common coefficient. [1]
+(c) Let $c_r$ be the coefficient of $x^{r}$ in the expansion of $(2+x)^{8}$. Show that $\dfrac{c_{r+1}}{c_r}=\dfrac{8-r}{2(r+1)}$, and hence find the greatest coefficient in the expansion, stating which power(s) of $x$ it multiplies. [4]
+= (a) $\binom n22^{n-2}=\binom n32^{n-3}$ M1
+$\dfrac{n(n-1)}{2}\times2=\dfrac{n(n-1)(n-2)}{6}$ A1
+$n-2=6\Rightarrow n=8$ A1 AG
+(b) $\binom82\times2^{6}=1792$ A1
+(c) $\dfrac{c_{r+1}}{c_r}=\dfrac{\binom8{r+1}2^{7-r}}{\binom8r2^{8-r}}=\dfrac{8-r}{r+1}\times\dfrac12$ M1A1
+The ratio is greater than $1$ when $8-r>2r+2$, i.e. $r<2$; it equals $1$ when $r=2$ R1
+So the coefficients increase to $c_2$, then $c_3=c_2$, then decrease: the greatest coefficient is $1792$, for both $x^{2}$ and $x^{3}$ A1
+
+@st 15 Investigation: Vandermonde's identity
+(AHL) [No calculator]
+(a) On a square grid, routes go from $(0,0)$ to $(m,n)$ using unit steps east or north. Explain why the number of routes is $\binom{m+n}{n}$. [2]
+(b) By considering the coefficient of $x^{r}$ on each side of $(1+x)^{m}(1+x)^{n}=(1+x)^{m+n}$, show that $\displaystyle\sum_{k=0}^{r}\binom mk\binom n{r-k}=\binom{m+n}r$, where $\binom ab=0$ if $b>a$. [4]
+(c) Give a counting argument for the same identity by considering a committee of $r$ people chosen from $m$ women and $n$ men. [3]
+(d) Hence show that $\displaystyle\sum_{k=0}^{n}\binom nk^{2}=\binom{2n}n$. [3]
+(e) Verify the result in (d) for $n=4$. [2]
+(f) Hence write down the number of routes from $(0,0)$ to $(4,4)$. [1]
+= (a) Each route has $m+n$ steps, of which $n$ are north M1; choosing which $n$ steps are north determines the route, giving $\binom{m+n}n$ R1
+(b) $(1+x)^{m}(1+x)^{n}=\left(\displaystyle\sum_{k}\binom mkx^{k}\right)\left(\displaystyle\sum_{j}\binom njx^{j}\right)$ M1
+Terms in $x^{r}$ arise from $j=r-k$ M1, so the coefficient on the left is $\displaystyle\sum_{k=0}^{r}\binom mk\binom n{r-k}$ A1
+On the right it is $\binom{m+n}r$; equating coefficients gives the identity R1 AG
+(c) Directly, there are $\binom{m+n}r$ committees A1
+Alternatively, split by the number $k$ of women: $\binom mk$ ways to choose the women and $\binom n{r-k}$ ways to choose the men M1
+These cases are mutually exclusive, so the total is the sum over $k$ R1
+(d) Put $m=n$ and $r=n$ M1: $\displaystyle\sum_{k=0}^{n}\binom nk\binom n{n-k}=\binom{2n}n$ A1
+Since $\binom n{n-k}=\binom nk$, the result follows R1 AG
+(e) $1^{2}+4^{2}+6^{2}+4^{2}+1^{2}=70$ A1; $\binom84=70$ A1
+(f) $70$ A1

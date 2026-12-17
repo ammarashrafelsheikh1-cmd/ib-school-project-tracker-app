@@ -1,0 +1,341 @@
+title: Final accounts: statement of financial position, intangible assets and depreciation
+subject: IB Business Management SL · Original question bank
+note: Original practice questions for 3.4 Final accounts (statement of financial position, intangible assets, straight-line depreciation). All businesses and figures are invented. Only the straight-line method of depreciation is used (the units of production method is HL only). Each 10-mark part has expected points and a brief level guide.
+intro: The statement of financial position shows what a business owns (assets), what it owes (liabilities) and how it is financed (equity) at one point in time.
+intro: Layout: net non-current assets (non-current assets − accumulated depreciation) + current assets (cash, debtors, stock) = total assets; current liabilities (overdraft, creditors, other short-term liabilities) + non-current liabilities (borrowing, other long-term liabilities) = total liabilities.
+intro: Net assets = total assets − total liabilities = total equity (share capital + retained earnings).
+intro: Intangible assets are non-physical non-current assets with value to the business: patents, copyrights, trademarks, brand value and goodwill (the amount paid for a business above the value of its net assets).
+intro: Straight-line depreciation: annual depreciation = (original cost − residual value) ÷ useful life (years). Net book value = original cost − accumulated depreciation.
+
+@mc
+Sorrel Print buys a folding machine for \$48 000. It expects to use it for 7 years and then sell it for \$6 000. Using the straight-line method, what is the annual depreciation?
+A. \$6 000
+B. \$6 857
+C. \$7 714
+D. \$42 000
+= A | Annual depreciation = (\$48 000 − \$6 000) ÷ 7 = \$6 000. \$6 857 ignores the residual value, \$7 714 adds the residual value instead of subtracting it, and \$42 000 is the total depreciation over the machine's whole life.
+
+@mc
+A delivery van cost \$30 000 and is expected to last 5 years, with a residual value of \$4 000. What is its net book value after 3 years using straight-line depreciation?
+A. \$10 400
+B. \$12 000
+C. \$14 400
+D. \$15 600
+= C | Annual depreciation = (\$30 000 − \$4 000) ÷ 5 = \$5 200; accumulated depreciation after 3 years = \$15 600; net book value = \$30 000 − \$15 600 = \$14 400. \$15 600 is the accumulated depreciation, \$10 400 subtracts it from \$26 000 instead of from the original cost, and \$12 000 ignores the residual value.
+
+@mc
+Which of the following is an intangible asset for Wren Cosmetics Ltd?
+A. Its fleet of delivery vans
+B. Its stock of unsold lipsticks
+C. Its registered trademark and logo
+D. Money owed by its retail customers
+= C | A trademark has no physical form but gives the firm long-term value, so it is an intangible non-current asset. Vans are tangible non-current assets, while stock and money owed by customers (debtors) are current assets.
+
+@mc
+Elmstead Ltd has total assets of \$860 000, current liabilities of \$140 000 and non-current liabilities of \$300 000. What are its net assets?
+A. \$420 000
+B. \$560 000
+C. \$720 000
+D. \$1 300 000
+= A | Net assets = total assets − total liabilities = \$860 000 − (\$140 000 + \$300 000) = \$420 000. \$720 000 deducts only current liabilities, \$560 000 deducts only non-current liabilities, and \$1 300 000 adds liabilities to assets.
+
+@mc
+Which of the following is a current liability?
+A. Share capital
+B. A bank loan repayable in five years
+C. Money owed by customers
+D. A bank overdraft
+= D | An overdraft is repayable on demand, so it is a current liability. A loan repayable in five years is a non-current liability, money owed by customers (debtors) is a current asset, and share capital is part of equity.
+
+@mc
+Which statement about a statement of financial position is correct?
+A. It records revenue and costs over the year
+B. Net assets are equal to total equity
+C. Total assets are equal to total liabilities
+D. Depreciation is added to non-current assets
+= B | Net assets (total assets − total liabilities) are financed by the owners, so they always equal total equity. Revenue and costs are in the statement of profit or loss, total assets exceed total liabilities in a solvent firm, and accumulated depreciation is deducted from non-current assets.
+
+@mc
+Four years ago Halberd Engineering bought a lathe for \$75 000. It is depreciated by the straight-line method over a useful life of 8 years and its net book value today is \$43 000. What residual value did Halberd estimate?
+A. \$8 000
+B. \$11 000
+C. \$32 000
+D. \$43 000
+= B | Annual depreciation = (\$75 000 − \$43 000) ÷ 4 = \$8 000, so over 8 years depreciation is \$64 000 and the residual value is \$75 000 − \$64 000 = \$11 000. \$8 000 is the annual depreciation, \$32 000 the accumulated depreciation so far, and \$43 000 the current net book value.
+
+@mc
+Fable Toys has cash of \$12 500, debtors of \$31 000, stock of \$46 500 and creditors of \$28 000. What are its total current assets?
+A. \$43 500
+B. \$62 000
+C. \$77 500
+D. \$90 000
+= D | Total current assets = cash + debtors + stock = \$12 500 + \$31 000 + \$46 500 = \$90 000. Creditors are a current liability, so \$62 000 wrongly deducts them; \$77 500 leaves out cash and \$43 500 leaves out stock.
+
+@mc
+Arden Ltd buys all of Belmont Ltd for \$2.4 million. Belmont's net assets are valued at \$1.9 million. How should Arden record the \$0.5 million difference?
+A. As retained earnings
+B. As goodwill
+C. As depreciation
+D. As share capital
+= B | Goodwill is the amount paid for a business above the value of its net assets, reflecting its reputation, customer base and other unrecorded strengths. It is an intangible asset, not a profit (retained earnings), a cost of using assets (depreciation) or money raised from shareholders.
+
+@sa 2
+Define the term statement of financial position.
+= A financial statement showing the assets, liabilities and equity of a business [1] at a particular point in time (usually the end of the financial year) [1].
+
+@sa 2
+Define the term intangible asset, giving one example.
+= A non-current asset that has no physical form but has value to the business [1], e.g. a patent, copyright, trademark, brand or goodwill [1].
+
+@sa 4
+Crumbworks bought a bread oven for \$18 500. It expects to use the oven for 4 years and then sell it for \$2 500. Calculate the annual depreciation and the net book value of the oven at the end of each of the 4 years, using the straight-line method.
+= Annual depreciation = (\$18 500 − \$2 500) ÷ 4 [1] = \$4 000 [1].
+Net book values: Year 1 \$14 500; Year 2 \$10 500 [1]; Year 3 \$6 500; Year 4 \$2 500 (equal to the residual value) [1]. ECF from the annual depreciation.
+
+@sa 4
+Explain two reasons why businesses depreciate their non-current assets.
+= Award [2] for each reason explained, up to [4]:
+- To show a fair value of assets in the statement of financial position, because assets lose value through wear and tear and obsolescence [2].
+- To spread the cost of an asset over the years in which it helps to earn revenue, so profit each year is not distorted by one large purchase [2].
+- To reflect the true cost of using assets in the statement of profit or loss, which helps managers to set prices and plan for replacement [2].
+
+@sa 4
+State whether each of the following items for Pinnacle Outdoor Ltd is a non-current asset, a current asset, a current liability or a non-current liability.
+(i) Money owed to Pinnacle by retailers
+(ii) A 20-year mortgage on its warehouse
+(iii) Money owed by Pinnacle to fabric suppliers, due in 60 days
+(iv) A patent on its waterproof zip design
+= (i) Current asset (debtors) [1].
+(ii) Non-current liability (long-term borrowing) [1].
+(iii) Current liability (creditors) [1].
+(iv) Non-current asset (intangible) [1].
+
+@sa 3
+Rook and Raven Ltd has net non-current assets of \$310 000, current assets of \$95 000, current liabilities of \$61 000 and non-current liabilities of \$150 000. Its share capital is \$120 000. Calculate its net assets and its retained earnings.
+= Total assets = \$310 000 + \$95 000 = \$405 000; total liabilities = \$61 000 + \$150 000 = \$211 000 [1].
+Net assets = \$405 000 − \$211 000 = \$194 000 [1].
+Retained earnings = total equity − share capital = \$194 000 − \$120 000 = \$74 000 [1].
+
+@sa 4
+Explain two difficulties a business faces when valuing an intangible asset such as a brand.
+= Award [2] for each difficulty explained, up to [4]:
+- There is no physical asset and often no market price, so the value depends on estimates of future earnings that are subjective [2].
+- The value can change quickly, e.g. a product recall or bad publicity can destroy brand value overnight [2].
+- Managers may be tempted to overvalue intangible assets to make the statement of financial position look stronger, which is an ethical issue [2].
+
+@sa 2
+Thornfield Ltd buys a \$40 000 van and pays for it immediately from its bank account. Explain the effect on Thornfield's statement of financial position.
+= Non-current assets rise by \$40 000 and cash (a current asset) falls by \$40 000 [1], so total assets, total liabilities and net assets are unchanged; only the type of assets has changed [1].
+
+@sa 2
+A packaging machine cost \$64 000 and has an estimated residual value of \$8 000. Its annual straight-line depreciation is \$7 000. Calculate the useful life the business has assumed for the machine.
+= Total depreciation = \$64 000 − \$8 000 = \$56 000 [1]; useful life = \$56 000 ÷ \$7 000 = 8 years [1].
+
+@sa 2
+Explain why the net book value of a machine shown in the statement of financial position may differ from the price the machine could be sold for.
+= Net book value is based on the original cost minus depreciation using estimates of useful life and residual value [1]; the market price depends on current demand for second-hand machines, its condition and technological change, so it may be higher or lower [1].
+
+@sa 2
+At the start of the year Ivybridge Ltd's retained earnings were \$210 000. During the year its profit for period was \$88 000 and it paid dividends of \$35 000. Calculate its retained earnings at the end of the year.
+= Retained profit for the year = \$88 000 − \$35 000 = \$53 000 [1]; closing retained earnings = \$210 000 + \$53 000 = \$263 000 [1].
+
+@sa 3
+Explain why a supplier would examine the statement of financial position of Glimmer Ltd before offering it 60 days' trade credit.
+= Trade credit means the supplier is waiting to be paid, so it is effectively lending to Glimmer [1]. The statement shows Glimmer's current assets (especially cash) and current liabilities [1], so the supplier can judge whether Glimmer has enough liquid assets to pay its short-term debts on time, and whether it already owes a lot to other creditors [1].
+
+@st 10 Harlow and Penn Ltd: building the statement of financial position
+The following balances are taken from the records of Harlow and Penn Ltd, a furniture retailer, at 31 March 2026.
+| Item | \$ |
+|---|---|
+| Property | 420 000 |
+| Equipment and vehicles | 160 000 |
+| Accumulated depreciation | 95 000 |
+| Cash | 18 000 |
+| Debtors | 42 000 |
+| Stock | 57 000 |
+| Overdraft | 9 000 |
+| Creditors | 48 000 |
+| Other short-term liabilities (tax owed) | 15 000 |
+| Long-term borrowing | 180 000 |
+| Share capital | 200 000 |
+(a) Define the term current liabilities. [2]
+(b) Construct a statement of financial position for Harlow and Penn Ltd at 31 March 2026, showing the retained earnings. [6]
+(c) State two limitations of the statement of financial position for judging the value of the business. [2]
+= (a) Debts that a business must repay within 12 months [1], e.g. an overdraft or money owed to suppliers (creditors) [1].
+(b)
+| Harlow and Penn Ltd, statement of financial position at 31 March 2026 | \$ |
+|---|---|
+| Non-current assets | 580 000 |
+| Accumulated depreciation | 95 000 |
+| Net non-current assets | 485 000 |
+| Cash | 18 000 |
+| Debtors | 42 000 |
+| Stock | 57 000 |
+| Total current assets | 117 000 |
+| Total assets | 602 000 |
+| Overdraft | 9 000 |
+| Creditors | 48 000 |
+| Other short-term liabilities | 15 000 |
+| Total current liabilities | 72 000 |
+| Borrowing | 180 000 |
+| Total non-current liabilities | 180 000 |
+| Total liabilities | 252 000 |
+| Net assets | 350 000 |
+| Share capital | 200 000 |
+| Retained earnings | 150 000 |
+| Total equity | 350 000 |
+Award [1] net non-current assets; [1] total current assets; [1] total assets; [1] total liabilities; [1] net assets; [1] retained earnings of \$150 000 with total equity equal to net assets. ECF.
+(c) Any two, [1] each: it is a snapshot at one date and may change quickly; asset values are book values, not market values; it omits valuable assets such as staff skills and an unrecorded brand; it may be window-dressed.
+
+@st 10 Tarn Valley Buses: depreciating the fleet
+Tarn Valley Buses buys a new electric bus for \$240 000. The company expects to use it for 6 years and then sell it for \$30 000. Profit before depreciation, interest and tax is expected to be about \$90 000 a year.
+(a) Define the term depreciation. [2]
+(b) Using the straight-line method, calculate:
+(i) the annual depreciation charge; [2]
+(ii) the net book value of the bus after 4 years. [2]
+(c) Explain how Tarn Valley's statement of profit or loss and statement of financial position would be affected if the bus actually lasts only 4 years and is then sold for a much lower price. [4]
+= (a) The fall in the value of a non-current asset over time [1], due to wear and tear or obsolescence, charged as an expense each year [1].
+(b) (i) (\$240 000 − \$30 000) ÷ 6 [1] = \$35 000 per year [1].
+(ii) \$240 000 − (4 × \$35 000) [1] = \$100 000 [1]. ECF from (i).
+(c) The annual charge of \$35 000 was too low, so profit in each of the four years was overstated [1] and the bus's net book value (\$100 000 after 4 years) was higher than its real value [1]. When the bus is sold for less than \$100 000 the difference is a loss that reduces profit in that year [1], and non-current assets and net assets fall sharply, giving stakeholders a less favourable picture than earlier accounts suggested [1].
+
+@st 20 Lumen Labs Ltd: a young biotech company
+Lumen Labs Ltd develops diagnostic test kits. Its first test kit was launched this year; most of its value lies in a patent on its testing method. Balances at 31 December 2025:
+| Item | \$ |
+|---|---|
+| Patent | 120 000 |
+| Laboratory equipment | 340 000 |
+| Accumulated depreciation on equipment | 110 000 |
+| Cash | 64 000 |
+| Debtors | 38 000 |
+| Stock | 21 000 |
+| Creditors | 27 000 |
+| Other short-term liabilities | 13 000 |
+| Long-term loan | 150 000 |
+| Share capital | 300 000 |
+An investor, Selin Okafor, is considering buying new shares in Lumen Labs.
+(a) Define the term intangible asset. [2]
+(b) Construct the statement of financial position for Lumen Labs Ltd at 31 December 2025. [6]
+(c) Explain why Lumen Labs' retained earnings figure is negative. [2]
+(d) Discuss the usefulness of Lumen Labs' statement of financial position to Selin when deciding whether to invest. [10]
+= (a) A non-current asset that has no physical form [1] but gives the business value over more than one year, e.g. a patent [1].
+(b) Non-current assets \$460 000; accumulated depreciation \$110 000; net non-current assets \$350 000 [1]. Total current assets \$123 000 [1]. Total assets \$473 000 [1]. Total current liabilities \$40 000; non-current liabilities \$150 000; total liabilities \$190 000 [1]. Net assets \$283 000 [1]. Share capital \$300 000; retained earnings −\$17 000; total equity \$283 000 [1]. Accept a correctly laid-out table. ECF.
+(c) Net assets (\$283 000) are lower than the \$300 000 shareholders invested [1], meaning the company has made accumulated losses so far, as expected for a firm that spent heavily on research before its first product was launched [1].
+(d) Expected points:
+- Useful: shows the company is solvent (net assets \$283 000) with a strong cash balance of \$64 000 and current assets of \$123 000 well above current liabilities of \$40 000, so it is not in immediate danger.
+- Useful: shows the level of debt (\$150 000 long-term loan), so Selin can judge financial risk.
+- Useful: the patent (\$120 000) shows that the firm owns protected intellectual property, which may be the main source of future profit.
+- Limitations: the patent's value is an estimate and could be much higher or lower depending on the success of the test kit; book values do not show market value.
+- It is a snapshot at one date and shows past results (accumulated losses), not future sales prospects; Selin needs the statement of profit or loss, cash flow forecasts and market information.
+- It does not show qualitative factors such as the skills of the scientists, competition and regulatory approval.
+Conclusion: useful for judging financial risk and solvency, but limited for valuing a young company whose worth depends on future success; Selin should use it with other information.
+Level guide: 9–10 = balanced discussion using figures from the statement and context, well-supported judgement; 7–8 = balanced with some use of data; 5–6 = usefulness and limitations with limited data; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Orchid Teas Ltd: buying a rival
+Orchid Teas Ltd, a tea importer, has bought all of Silverleaf Ltd, a smaller rival with a loyal customer base and a well-known label, for \$1.6 million. The net assets of Silverleaf were valued at \$1.15 million.
+(a) Define the term goodwill. [2]
+(b) Calculate the goodwill that Orchid Teas should record. [2]
+(c) Explain two other types of intangible asset that Orchid Teas might own. [4]
+(d) Explain one reason why the value of this goodwill might fall in the future. [2]
+= (a) The value of a business above the value of its net assets [1], arising from its reputation, customer loyalty and contacts; it is recorded when a business is bought [1].
+(b) \$1 600 000 − \$1 150 000 [1] = \$450 000 [1].
+(c) Award [2] for each, up to [4]: a trademark or brand name such as the Silverleaf label, which customers recognise and trust [2]; copyright on its packaging designs or marketing material [2]; a patent on a tea-processing method [2].
+(d) If Silverleaf's loyal customers switch to rivals after the takeover (e.g. because the label or quality changes), the reputation Orchid paid for is lost [1], so the goodwill is worth less than \$450 000 [1].
+
+@st 10 Copperleaf Ltd: three transactions
+Copperleaf Ltd's statement of financial position at 1 May is summarised below.
+| Item | \$ |
+|---|---|
+| Net non-current assets | 200 000 |
+| Cash | 30 000 |
+| Debtors | 25 000 |
+| Stock | 15 000 |
+| Creditors | 20 000 |
+| Long-term loan | 80 000 |
+| Share capital | 120 000 |
+| Retained earnings | 50 000 |
+On 2 May three transactions took place:
+- A machine costing \$40 000 was bought, paying \$10 000 in cash and borrowing the rest as a long-term loan.
+- Customers paid \$12 000 of the money they owed.
+- Copperleaf paid \$8 000 to suppliers that it owed.
+(a) Define the term current assets. [2]
+(b) Construct a revised statement of financial position after the three transactions. [6]
+(c) Explain why Copperleaf's net assets have not changed. [2]
+= (a) Assets that are expected to be turned into cash within 12 months [1], e.g. cash, debtors and stock [1].
+(b) Net non-current assets \$240 000 [1]. Cash = \$30 000 − \$10 000 + \$12 000 − \$8 000 = \$24 000 [1]; debtors \$13 000; stock \$15 000; total current assets \$52 000 [1]; total assets \$292 000 [1]. Creditors \$12 000; long-term loan \$110 000; total liabilities \$122 000 [1]. Net assets \$170 000 = share capital \$120 000 + retained earnings \$50 000 [1].
+(c) None of the transactions involved revenue, costs or new shares [1]; each one swapped one asset for another or increased (or reduced) an asset and a liability by the same amount, so equity, and therefore net assets, stayed at \$170 000 [1].
+
+@st 10 Quarry Hill Ltd: finding the missing figures
+Some figures in Quarry Hill Ltd's statement of financial position are missing.
+| Item | \$ |
+|---|---|
+| Non-current assets | 310 000 |
+| Accumulated depreciation | 70 000 |
+| Cash | 9 000 |
+| Debtors | 36 000 |
+| Stock | ? |
+| Total current liabilities | 58 000 |
+| Total non-current liabilities | 120 000 |
+| Share capital | 100 000 |
+| Retained earnings | 52 000 |
+(a) Define the term net assets. [2]
+(b) Calculate Quarry Hill's total equity, total assets and value of stock. [4]
+(c) Explain why stock is a less liquid asset than cash for Quarry Hill. [4]
+= (a) The value of total assets minus total liabilities [1], which is equal to total equity [1].
+(b) Total equity = \$100 000 + \$52 000 = \$152 000 [1]. Total assets = net assets + total liabilities = \$152 000 + \$58 000 + \$120 000 = \$330 000 [1]. Current assets = \$330 000 − (\$310 000 − \$70 000) = \$90 000 [1]; stock = \$90 000 − \$9 000 − \$36 000 = \$45 000 [1].
+(c) Liquidity is how quickly an asset can be turned into cash without loss of value [1]. Stock must first be sold, and if customers buy on credit it then becomes a debtor before cash is received [1]; it may take weeks or months [1], and stock can become damaged or out of date, so it may only be sold at a discount [1].
+
+@st 10 Verdant Print Ltd: choosing the depreciation estimates
+Verdant Print Ltd has bought a printing press for \$150 000. The production manager estimates it will last 10 years with a residual value of \$30 000. The managing director, whose bonus depends on profit, insists on an estimate of 15 years with a residual value of \$45 000. Verdant's profit before depreciation, interest and tax is expected to be \$62 000 this year.
+(a) Define the term residual value. [2]
+(b) Using the straight-line method, calculate for each estimate:
+(i) the annual depreciation; [2]
+(ii) the net book value of the press after 3 years. [2]
+(c) Explain why the managing director's estimate raises an ethical concern. [4]
+= (a) The estimated value of a non-current asset at the end of its useful life [1], e.g. the amount it could be sold for as scrap or second-hand [1].
+(b) (i) Production manager: (\$150 000 − \$30 000) ÷ 10 = \$12 000 [1]; managing director: (\$150 000 − \$45 000) ÷ 15 = \$7 000 [1].
+(ii) Production manager: \$150 000 − \$36 000 = \$114 000 [1]; managing director: \$150 000 − \$21 000 = \$129 000 [1].
+(c) The lower charge raises profit before interest and tax from \$50 000 to \$55 000 this year [1] and makes the press look more valuable in the statement of financial position [1]. The director benefits personally through a bonus [1], while shareholders and lenders are given an over-optimistic picture; estimates should be prudent and made by the person best informed about the asset, not chosen to meet a target [1].
+
+@st 20 Brightfield Ltd: a weaker position?
+Brightfield Ltd makes garden equipment. Its statements of financial position for two years are summarised below.
+| Item | 2025 (\$) | 2026 (\$) |
+|---|---|---|
+| Net non-current assets | 520 000 | 610 000 |
+| Cash | 45 000 | 6 000 |
+| Debtors | 60 000 | 94 000 |
+| Stock | 70 000 | 118 000 |
+| Overdraft | 0 | 35 000 |
+| Creditors | 55 000 | 82 000 |
+| Long-term borrowing | 200 000 | 320 000 |
+| Share capital | 300 000 | 300 000 |
+During 2026 Brightfield built a new warehouse and began selling to large garden centres on 90 days' credit.
+(a) Define the term retained earnings. [2]
+(b) Calculate Brightfield's net assets and retained earnings in each year. [4]
+(c) Explain two changes in Brightfield's current assets and current liabilities between 2025 and 2026. [4]
+(d) Evaluate whether Brightfield's financial position was weaker in 2026 than in 2025. [10]
+= (a) The accumulated profits a company has kept in the business since it started, after paying dividends [1]; part of equity [1].
+(b) 2025: total assets \$695 000, total liabilities \$255 000 [1], net assets \$440 000, retained earnings \$140 000 [1].
+2026: total assets \$828 000, total liabilities \$437 000 [1], net assets \$391 000, retained earnings \$91 000 [1].
+(c) Award [2] for each change explained, up to [4]:
+- Cash fell from \$45 000 to \$6 000 and an overdraft of \$35 000 appeared, possibly because cash was used for the warehouse and to finance credit sales [2].
+- Debtors rose by \$34 000 because garden centres take 90 days to pay [2].
+- Stock rose by \$48 000, tying up cash; creditors rose by \$27 000, so Brightfield is relying more on suppliers' credit [2].
+(d) Expected points:
+- Weaker: retained earnings fell by \$49 000, meaning a loss or dividends greater than profit; net assets fell from \$440 000 to \$391 000.
+- Weaker: liquidity has deteriorated: current assets less current liabilities fell from \$120 000 to \$101 000, cash is almost exhausted and the business now depends on an overdraft that can be withdrawn.
+- Weaker: borrowing rose by \$120 000, increasing interest costs and risk.
+- Stronger or neutral: net non-current assets rose by \$90 000 (the new warehouse), which may increase capacity and future profit; selling to large garden centres may bring large, regular orders.
+- Debtors and stock are still assets; if garden centres pay reliably, cash should recover.
+- Limitations: only two years; no statement of profit or loss to explain the fall in retained earnings; the position at one date may be seasonal (garden equipment stock is built before spring).
+Conclusion: on balance weaker, particularly in liquidity and debt, though partly due to investment that may pay off; Brightfield should control stock and debtors and avoid further borrowing.
+Level guide: 9–10 = balanced evaluation using calculations and context, justified judgement; 7–8 = balanced with some use of data; 5–6 = analysis with limited data or weak judgement; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Nimbus Drone Tours Ltd: the first year
+Nimbus Drone Tours Ltd films property and events using drones. In its first year it bought drones for \$36 000 (useful life 3 years, residual value \$6 000) and a van for \$24 000 (useful life 4 years, residual value \$4 000). Both are depreciated by the straight-line method. At the end of the first year it had cash of \$7 500, debtors of \$3 200 and stock of spare parts of \$1 300. It owed \$4 000 to suppliers and had a long-term loan of \$25 000. Share capital is \$20 000.
+(a) Identify the two items that make up Nimbus's total equity. [2]
+(b) Calculate the total depreciation for the first year. [2]
+(c) Construct Nimbus's statement of financial position at the end of the first year. [6]
+= (a) Share capital [1] and retained earnings [1].
+(b) Drones: (\$36 000 − \$6 000) ÷ 3 = \$10 000; van: (\$24 000 − \$4 000) ÷ 4 = \$5 000 [1]; total = \$15 000 [1].
+(c) Non-current assets \$60 000; accumulated depreciation \$15 000; net non-current assets \$45 000 [1]. Total current assets \$12 000 [1]; total assets \$57 000 [1]. Current liabilities (creditors) \$4 000; non-current liabilities (borrowing) \$25 000; total liabilities \$29 000 [1]. Net assets \$28 000 [1]. Share capital \$20 000 + retained earnings \$8 000 = total equity \$28 000 [1]. ECF from (b).

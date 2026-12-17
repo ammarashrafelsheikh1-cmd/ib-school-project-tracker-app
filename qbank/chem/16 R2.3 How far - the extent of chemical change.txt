@@ -1,0 +1,359 @@
+title: R2.3 How far? The extent of chemical change
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Questions marked (HL) go beyond the SL syllabus.
+intro: Dynamic equilibrium (closed system): forward and reverse reactions continue at equal rates, so the concentrations of reactants and products stay constant (not necessarily equal).
+intro: For $a\text{A} + b\text{B} \rightleftharpoons c\text{C} + d\text{D}$: $K_c = \dfrac{[\text{C}]^c[\text{D}]^d}{[\text{A}]^a[\text{B}]^b}$ (equilibrium concentrations). Pure solids and liquids such as water as solvent are left out.
+intro: K ≫ 1: equilibrium lies far to the right (mostly products). K ≪ 1: mostly reactants. K depends only on temperature.
+intro: Le Chatelier's principle: a system at equilibrium responds to a change so as to partly oppose it. Increasing pressure favours the side with fewer gas molecules. Increasing temperature favours the endothermic direction (and changes K). A catalyst does not shift the position of equilibrium; it reaches equilibrium faster.
+intro: Reversing an equation gives K' = 1/K; doubling the coefficients gives K' = K².
+
+@mc
+Which statement is true for a system at dynamic equilibrium?
+A. The forward and reverse reactions have stopped.
+B. The concentrations of reactants and products are equal.
+C. The rates of the forward and reverse reactions are equal.
+D. The reaction has gone to completion.
+= C | Both reactions continue at the same rate, so the concentrations stay constant, but they are rarely equal.
+
+@mc
+What is the equilibrium constant expression for {{N2(g) + 3H2(g) <=> 2NH3(g)}}?
+A. $K_c = \dfrac{[\text{NH}_3]}{[\text{N}_2][\text{H}_2]}$
+B. $K_c = \dfrac{2[\text{NH}_3]}{[\text{N}_2]3[\text{H}_2]}$
+C. $K_c = \dfrac{[\text{N}_2][\text{H}_2]^3}{[\text{NH}_3]^2}$
+D. $K_c = \dfrac{[\text{NH}_3]^2}{[\text{N}_2][\text{H}_2]^3}$
+= D | Products over reactants, each raised to the power of its coefficient.
+
+@mc
+For {{2SO2(g) + O2(g) <=> 2SO3(g)}} ΔH = −198 kJ, which change increases the equilibrium yield of {{SO3}}?
+A. Increasing the temperature
+B. Decreasing the pressure
+C. Increasing the pressure
+D. Adding a catalyst
+= C | Three gas molecules on the left, two on the right. Higher pressure favours the side with fewer gas molecules.
+
+@mc
+What is the effect of a catalyst on a reaction at equilibrium?
+A. It shifts the position of equilibrium to the right.
+B. It increases the value of K.
+C. It increases the rates of the forward and reverse reactions equally.
+D. It increases the yield.
+= C | Equilibrium is reached faster, but the position and K are unchanged.
+
+@mc
+The value of K for a reaction is 1 × 10⁻¹⁵ at 298 K. What does this indicate?
+A. The reaction is very fast.
+B. The equilibrium mixture contains mostly reactants.
+C. The equilibrium mixture contains mostly products.
+D. The reaction is exothermic.
+= B | A very small K means the products are a tiny fraction of the equilibrium mixture. K says nothing about the rate.
+
+@mc
+For {{N2O4(g) <=> 2NO2(g)}} ΔH = +57 kJ, the colour darkens (more brown {{NO2}}) when the mixture is heated. Which statement explains this?
+A. Heating favours the endothermic forward reaction, so K increases.
+B. Heating favours the exothermic direction.
+C. Heating increases the pressure, which favours {{NO2}}.
+D. Heating decreases K.
+= A | The forward reaction is endothermic. Increasing temperature shifts the equilibrium in the direction that absorbs energy.
+
+@mc
+Which change alters the value of the equilibrium constant?
+A. Changing the concentration of a reactant
+B. Changing the pressure
+C. Changing the temperature
+D. Adding a catalyst
+= C | K depends only on temperature for a given reaction.
+
+@mc
+For {{H2(g) + I2(g) <=> 2HI(g)}}, what is the effect of increasing the pressure?
+A. The equilibrium shifts to the right.
+B. The equilibrium shifts to the left.
+C. K increases.
+D. The position of equilibrium does not change.
+= D | There are two gas molecules on each side, so pressure does not favour either side. The rates of both reactions increase.
+
+@mc
+The equilibrium constant for {{A <=> B}} is 50. What is K for {{B <=> A}} at the same temperature?
+A. −50
+B. 0.020
+C. 50
+D. 2500
+= B | K for the reverse reaction is 1/K = 1/50 = 0.020.
+
+@mc
+K for {{A <=> 2B}} is 4.0. What is K for {{2A <=> 4B}}?
+A. 2.0
+B. 4.0
+C. 8.0
+D. 16
+= D | Doubling all coefficients squares K: 4.0² = 16.
+
+@mc
+Which condition is needed for a dynamic equilibrium to be established?
+A. An open system
+B. A high temperature
+C. A catalyst
+D. A closed system
+= D | In an open system, products could escape and the reverse reaction could not keep pace.
+
+@mc
+For {{Fe^3+(aq) + SCN-(aq) <=> FeSCN^2+(aq)}}, where {{FeSCN^2+}} is blood red, what is observed when more {{Fe^3+}} is added?
+A. The red colour deepens.
+B. The colour becomes paler.
+C. No change.
+D. A precipitate forms.
+= A | The equilibrium shifts to the right to use up some of the added {{Fe^3+}}, producing more {{FeSCN^2+}}.
+
+@mc
+For the exothermic reaction {{CO(g) + 2H2(g) <=> CH3OH(g)}}, which set of conditions gives the highest equilibrium yield of methanol?
+A. High temperature, high pressure
+B. Low temperature, low pressure
+C. High temperature, low pressure
+D. Low temperature, high pressure
+= D | Low temperature favours the exothermic forward direction; high pressure favours the side with fewer gas molecules (1 compared with 3).
+
+@mc
+Why is the Haber process carried out at about 450 °C rather than at a lower temperature, even though a lower temperature gives a higher equilibrium yield?
+A. The reaction is endothermic.
+B. At lower temperatures the rate would be too slow.
+C. K increases with temperature.
+D. The catalyst only works below 300 °C.
+= B | 450 °C is a compromise between a reasonable rate and an acceptable yield.
+
+@mc
+What is the equilibrium constant expression for {{CaCO3(s) <=> CaO(s) + CO2(g)}}?
+A. $K_c = \dfrac{[\text{CaO}][\text{CO}_2]}{[\text{CaCO}_3]}$
+B. $K_c = [\text{CO}_2]$
+C. $K_c = \dfrac{1}{[\text{CO}_2]}$
+D. $K_c = [\text{CaO}][\text{CO}_2]$
+= B | Pure solids have constant "concentrations" and are left out of the expression.
+
+@mc
+In the equilibrium {{2CrO4^2-(aq) + 2H+(aq) <=> Cr2O7^2-(aq) + H2O(l)}}, chromate is yellow and dichromate is orange. What happens when NaOH(aq) is added?
+A. The solution turns more orange.
+B. The value of K increases.
+C. No change, because NaOH is not in the equation.
+D. The solution turns more yellow.
+= D | {{OH-}} removes {{H+}}, so the equilibrium shifts left to replace it, forming more yellow chromate.
+
+@mc
+A reaction at equilibrium has K = 1.0. Which statement must be true?
+A. Neither products nor reactants are strongly favoured.
+B. All concentrations are equal to 1 mol dm⁻³.
+C. The reaction is very slow.
+D. No reaction is taking place.
+= A | K ≈ 1 means significant amounts of both reactants and products are present at equilibrium.
+
+@mc
+Which change shifts {{2NO2(g) <=> N2O4(g)}} ΔH = −57 kJ to the right?
+A. Increasing the temperature
+B. Decreasing the pressure
+C. Decreasing the temperature
+D. Adding a catalyst
+= C | The forward reaction is exothermic; lowering T favours it. Lower pressure favours the side with more gas molecules ({{NO2}}).
+
+@mc
+In the Contact process, why is a pressure only slightly above atmospheric pressure used?
+A. The equilibrium yield is already high at low pressure, so the extra cost of high pressure is not justified.
+B. High pressure would decrease the yield.
+C. The catalyst does not work at high pressure.
+D. The reaction is endothermic.
+= A | About 99% conversion is achieved at 1–2 atm with a catalyst, so high pressure is not economical.
+
+@mc
+Which graph shape best represents the concentration of product against time as a reversible reaction approaches equilibrium (starting with only reactants)?
+A. A curve rising steeply at first and then levelling off at a constant value
+B. A straight line rising forever
+C. A curve rising and then falling to zero
+D. A horizontal line at zero
+= A | The product concentration increases until the forward and reverse rates are equal, then stays constant.
+
+@mc
+{{[CoCl4]^2-}} (blue) + 6{{H2O}} ⇌ {{[Co(H2O)6]^2+}} (pink) + 4{{Cl-}}. Adding concentrated hydrochloric acid turns the solution blue. Why?
+A. HCl increases [{{Cl-}}], shifting the equilibrium to the left.
+B. HCl acts as a catalyst.
+C. HCl removes water from the equilibrium.
+D. HCl increases the temperature.
+= A | The added chloride ions are partly removed by the reverse reaction, which forms more blue {{[CoCl4]^2-}}.
+
+@mc
+The equilibrium constant for {{2SO2 + O2 <=> 2SO3}} decreases as the temperature increases. What can be deduced?
+A. The forward reaction is endothermic.
+B. The forward reaction is exothermic.
+C. The reaction rate decreases with temperature.
+D. Pressure has no effect.
+= B | Increasing T favours the endothermic (reverse) direction, so less {{SO3}} at equilibrium and a smaller K.
+
+@mc
+Which statement about the rates of the forward and reverse reactions is correct when a reactant is added to a system at equilibrium?
+A. Both rates fall to zero.
+B. The forward rate increases immediately; the system reaches a new equilibrium where both rates are again equal.
+C. Only the reverse rate increases.
+D. The equilibrium constant increases.
+= B | More reactant means more forward collisions. As products build up, the reverse rate rises until the rates are equal again.
+
+@mc
+(HL) A mixture of 1.00 mol {{H2}} and 1.00 mol {{I2}} in a 1.00 dm³ flask reaches equilibrium with 1.56 mol HI. What is $K_c$ for {{H2 + I2 <=> 2HI}}?
+A. 7.1
+B. 32
+C. 50
+D. 64
+= C | At equilibrium: {{H2}} = {{I2}} = 1.00 − 0.78 = 0.22 mol dm⁻³. $K_c = 1.56^2/(0.22)^2 = 50$.
+
+@mc
+(HL) For a reaction with K = 400, a mixture has Q = 50. What happens?
+A. The reaction proceeds in the forward direction until Q = K.
+B. The reaction proceeds in the reverse direction.
+C. The system is at equilibrium.
+D. K decreases to 50.
+= A | Q < K, so the ratio of products to reactants must increase.
+
+@mc
+Which change would increase the yield of ethyl ethanoate in {{CH3COOH(l) + C2H5OH(l) <=> CH3COOC2H5(l) + H2O(l)}}?
+A. Adding water
+B. Removing ethanol
+C. Adding a catalyst
+D. Using an excess of ethanol
+= D | Excess ethanol shifts the equilibrium to the right, using up more of the acid. Adding water shifts it left.
+
+@mc
+Which of these is NOT an example of an equilibrium in a closed system?
+A. Bromine liquid and vapour in a sealed flask
+B. A saturated solution with undissolved solid
+C. Water evaporating from an open beaker
+D. {{N2O4}} and {{NO2}} in a sealed syringe
+= C | Vapour escapes from an open beaker, so the rate of condensation can never equal the rate of evaporation.
+
+@mc
+For the reaction {{A(g) + B(g) <=> C(g)}} at constant temperature, the volume of the container is halved. Which statement is correct when the new equilibrium is reached?
+A. The amount of C has decreased.
+B. The amount of C has increased.
+C. K has doubled.
+D. K has halved.
+= B | The pressure increases; equilibrium shifts to the side with fewer gas molecules (C). K is unchanged at constant temperature.
+
+@mc
+Why are most industrial equilibria not allowed to reach equilibrium in the reactor?
+A. Products are removed continuously and unreacted gases are recycled, giving a better overall yield per unit time.
+B. Equilibrium yields are always 100%.
+C. Catalysts stop equilibrium being reached.
+D. Equilibrium is never established in the gas phase.
+= A | Continuously removing products (e.g. liquefying ammonia) keeps the forward reaction going.
+
+@sa 2
+State two characteristics of a system in dynamic equilibrium.
+= Rates of the forward and reverse reactions are equal [1]; concentrations of reactants and products remain constant/macroscopic properties constant (closed system) [1].
+
+@sa 3
+Write equilibrium constant expressions for (a) {{2NO(g) + O2(g) <=> 2NO2(g)}} (b) {{CH4(g) + H2O(g) <=> CO(g) + 3H2(g)}} (c) {{Cu^2+(aq) + 4NH3(aq) <=> [Cu(NH3)4]^2+(aq)}}.
+= (a) $K_c = [\text{NO}_2]^2/([\text{NO}]^2[\text{O}_2])$ [1]. (b) $K_c = [\text{CO}][\text{H}_2]^3/([\text{CH}_4][\text{H}_2\text{O}])$ [1]. (c) $K_c = [\text{Cu(NH}_3)_4^{2+}]/([\text{Cu}^{2+}][\text{NH}_3]^4)$ [1].
+
+@sa 2
+State Le Chatelier's principle.
+= When a system at equilibrium is subjected to a change in conditions [1], the position of equilibrium shifts to partially oppose/minimize the change [1].
+
+@sa 3
+For {{N2(g) + 3H2(g) <=> 2NH3(g)}} ΔH = −92 kJ, predict and explain the effect on the equilibrium yield of ammonia of (a) increasing pressure and (b) increasing temperature.
+= (a) Yield increases [1]; equilibrium shifts towards fewer gas molecules (2 vs 4) [1]. (b) Yield decreases; equilibrium shifts in the endothermic (reverse) direction to absorb energy [1].
+
+@sa 2
+Explain why a catalyst does not change the position of equilibrium.
+= A catalyst lowers the activation energy of both the forward and reverse reactions equally [1]; both rates increase by the same factor, so the equilibrium concentrations are unchanged (it is just reached sooner) [1].
+
+@sa 2
+Explain the effect on the value of K of increasing the temperature for an exothermic reaction.
+= K decreases [1]; the equilibrium shifts in the endothermic (reverse) direction, reducing the ratio of products to reactants [1].
+
+@sa 2
+Explain why, in the Haber process, the ammonia is removed by cooling and the unreacted gases are recycled.
+= Removing ammonia shifts the equilibrium to the right/prevents the reverse reaction [1]; recycling unreacted {{N2}} and {{H2}} means that eventually almost all is converted (about 98% overall), even though conversion per pass is only about 15% [1].
+
+@sa 2
+The equilibrium constant for a reaction at 298 K is 1.2 × 10⁸. State what this tells you about the equilibrium position and what it does not tell you.
+= The equilibrium lies far to the right/the reaction goes almost to completion [1]. It gives no information about the rate at which equilibrium is reached [1].
+
+@sa 2
+Explain, in terms of rates, what happens when the pressure of {{2NO2(g) <=> N2O4(g)}} is suddenly increased.
+= The concentrations of both gases increase; the forward rate (two {{NO2}} molecules colliding) increases more than the reverse rate [1]; more {{N2O4}} forms until the rates are equal again at a new equilibrium position with a higher proportion of {{N2O4}} [1].
+
+@sa 2
+A sealed syringe contains brown {{NO2}} and colourless {{N2O4}}. The plunger is pushed in quickly. Describe and explain the colour changes observed.
+= The colour darkens immediately because the {{NO2}} is more concentrated (smaller volume) [1]; then it becomes paler as the equilibrium shifts towards {{N2O4}} (fewer gas molecules) [1].
+
+@sa 2
+(HL) 1.00 mol of ethanoic acid and 1.00 mol of ethanol are mixed and reach equilibrium with 0.667 mol of ethyl ethanoate. Calculate $K_c$.
+= At equilibrium: acid = ethanol = 0.333 mol; ester = water = 0.667 mol [1]; $K_c = (0.667)^2/(0.333)^2 = 4.0$ (volume cancels) [1].
+
+@sa 2
+(HL) A 1.00 dm³ flask initially contains 0.100 mol of {{N2O4}}. At equilibrium, 20.0% has dissociated: {{N2O4 <=> 2NO2}}. Calculate $K_c$.
+= [{{N2O4}}] = 0.0800 mol dm⁻³; [{{NO2}}] = 0.0400 mol dm⁻³ [1]; $K_c = 0.0400^2/0.0800 = 0.0200$ [1].
+
+@sa 2
+Explain why changing the concentration of a reactant does not change K.
+= The system responds by shifting position: the concentrations of all species change [1] until the ratio in the K expression returns to the same value (K depends only on temperature) [1].
+
+@sa 2
+Suggest why, in the manufacture of methanol, {{CO(g) + 2H2(g) <=> CH3OH(g)}} ΔH = −91 kJ, a temperature of about 250 °C is used with a catalyst.
+= Lower temperature favours the exothermic forward reaction (higher yield) [1], but too low a temperature makes the rate too slow, so 250 °C with a catalyst is a compromise [1].
+
+@sa 2
+Describe what happens at the molecular level when bromine liquid and bromine vapour are at equilibrium in a sealed flask.
+= Molecules continue to evaporate from the liquid surface [1] and vapour molecules condense at the same rate, so the amount of each phase stays constant [1].
+
+@sa 1
+Explain why the K value for a reaction must always be quoted with the temperature.
+= K changes with temperature (it is constant only at a fixed temperature) [1].
+
+@st 9 The Contact process
+In the Contact process: {{2SO2(g) + O2(g) <=> 2SO3(g)}} ΔH = −198 kJ. Typical conditions are 450 °C, 1–2 atm and a vanadium(V) oxide catalyst.
+(a) Write the equilibrium constant expression. [1]
+(b) Predict the effect of increasing temperature on the yield of {{SO3}} and on the value of K. [2]
+(c) Explain why 450 °C is used. [2]
+(d) Explain why a high pressure is not used, even though it would increase the yield. [2]
+(e) State the effect of the catalyst on the yield and on the rate. [1]
+(f) Suggest why excess air is used. [1]
+= (a) $K_c = [\text{SO}_3]^2/([\text{SO}_2]^2[\text{O}_2])$ [1].
+(b) Yield decreases [1]; K decreases (forward reaction exothermic) [1].
+(c) Lower temperature gives a higher yield, but the rate would be too slow [1]; 450 °C is a compromise between rate and yield [1].
+(d) The conversion is already very high (over 95%) at low pressure [1]; high pressure equipment is expensive and uses more energy [1].
+(e) No effect on yield; increases the rate (equilibrium reached faster) [1].
+(f) Increasing [{{O2}}] shifts the equilibrium to the right, so more {{SO2}} is converted [1].
+
+@st 8 Cobalt chloride equilibrium
+A pink solution contains the equilibrium {{[Co(H2O)6]^2+(aq) + 4Cl-(aq) <=> [CoCl4]^2-(aq) + 6H2O(l)}}, where {{[Co(H2O)6]^2+}} is pink and {{[CoCl4]^2-}} is blue. The solution turns blue when heated.
+(a) Deduce the sign of ΔH for the forward reaction, explaining your answer. [2]
+(b) Predict the colour change when concentrated hydrochloric acid is added, and explain. [2]
+(c) Predict the colour change when water is added, and explain. [2]
+(d) Write the equilibrium constant expression (omit water). [1]
+(e) State how K changes when the solution is heated. [1]
+= (a) Positive/endothermic [1]: heating shifts the equilibrium to the right (blue), the endothermic direction [1].
+(b) Becomes blue [1]: added {{Cl-}} shifts the equilibrium to the right to use up some of it [1].
+(c) Becomes pink [1]: adding water dilutes the ions and shifts the equilibrium to the left (water is a product; the side with more aqueous particles is favoured) [1].
+(d) $K_c = [\text{CoCl}_4^{2-}]/([\text{Co(H}_2\text{O)}_6^{2+}][\text{Cl}^-]^4)$ [1].
+(e) K increases [1].
+
+@st 8 The Haber process
+{{N2(g) + 3H2(g) <=> 2NH3(g)}} ΔH = −92 kJ. The table shows illustrative equilibrium yields.
+| Pressure / atm | 100 | 200 | 400 |
+| % {{NH3}} at 350 °C | 50 | 63 | 75 |
+| % {{NH3}} at 450 °C | 25 | 36 | 52 |
+(a) Use the data to describe the effect of pressure and temperature on the yield. [2]
+(b) Explain the effect of pressure. [2]
+(c) Explain the effect of temperature. [2]
+(d) Suggest why 200 atm, rather than 400 atm, is usually chosen. [1]
+(e) State the function of the iron catalyst. [1]
+= (a) Yield increases with increasing pressure [1] and decreases with increasing temperature [1].
+(b) Higher pressure favours the side with fewer gas molecules [1]; 2 mol of gas on the right compared with 4 on the left [1].
+(c) The forward reaction is exothermic [1]; increasing temperature shifts equilibrium in the endothermic (reverse) direction, lowering the yield and K [1].
+(d) Higher pressure needs stronger, more expensive equipment and more energy for compression; the gain in yield is not worth the cost/safety risk [1].
+(e) Increases the rate of reaching equilibrium (by lowering $E_a$), so a lower temperature can be used [1].
+
+@st 6 Esterification equilibrium
+Ethanoic acid and ethanol react with a few drops of concentrated sulfuric acid: {{CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O}}.
+(a) State the role of the sulfuric acid. [1]
+(b) Write the $K_c$ expression. [1]
+(c) Suggest two ways of increasing the yield of ester. [2]
+(d) Explain why the value of $K_c$ does not depend on the total volume of the mixture. [2]
+= (a) Catalyst [1].
+(b) $K_c = [\text{CH}_3\text{COOC}_2\text{H}_5][\text{H}_2\text{O}]/([\text{CH}_3\text{COOH}][\text{C}_2\text{H}_5\text{OH}])$ [1].
+(c) Use an excess of one reactant (e.g. ethanol) [1]; remove the ester (or water) as it forms, e.g. by distillation [1].
+(d) There are equal numbers of moles on each side [1], so the volume terms cancel in the expression [1].

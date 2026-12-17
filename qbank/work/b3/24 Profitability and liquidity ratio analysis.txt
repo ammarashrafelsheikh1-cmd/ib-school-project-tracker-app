@@ -1,0 +1,310 @@
+title: Profitability and liquidity ratio analysis
+subject: IB Business Management SL · Original question bank
+note: Original practice questions for 3.5 Profitability and liquidity ratio analysis. All businesses and figures are invented. Percentages are given to 1 decimal place and ratios to 2 decimal places unless stated. Profit margin uses profit before interest and tax, as on the IB formulae sheet. Each 10-mark part has expected points and a brief level guide.
+intro: Gross profit margin (GPM) = (gross profit ÷ sales revenue) × 100. Profit margin (PM) = (profit before interest and tax ÷ sales revenue) × 100.
+intro: Return on capital employed (ROCE) = (profit before interest and tax ÷ capital employed) × 100, where capital employed = non-current liabilities + total equity.
+intro: Current ratio = current assets ÷ current liabilities (often quoted as x : 1; about 1.5–2 is commonly seen as comfortable).
+intro: Acid-test (quick) ratio = (current assets − stock) ÷ current liabilities; a value below 1 means the firm cannot pay its current liabilities from its liquid assets alone.
+intro: Ratios must be interpreted against previous years, competitors and the industry; they use historical data, ignore qualitative factors and can be distorted by seasonality or window dressing.
+
+@mc
+Calder Sound Ltd had sales revenue of \$450 000, cost of sales of \$288 000 and expenses of \$90 000. What was its gross profit margin?
+A. 16.0%
+B. 36.0%
+C. 56.3%
+D. 64.0%
+= B | Gross profit = \$450 000 − \$288 000 = \$162 000, and \$162 000 ÷ \$450 000 × 100 = 36.0%. 16.0% is the profit margin (after expenses), 64.0% is cost of sales as a percentage of revenue, and 56.3% divides gross profit by cost of sales instead of revenue.
+
+@mc
+Brackwater Ltd's profit before interest and tax was \$84 000. It has non-current liabilities of \$150 000, total equity of \$450 000 and current liabilities of \$200 000. What is its return on capital employed?
+A. 14.0%
+B. 18.7%
+C. 28.0%
+D. 56.0%
+= A | Capital employed = non-current liabilities + total equity = \$150 000 + \$450 000 = \$600 000, so ROCE = \$84 000 ÷ \$600 000 × 100 = 14.0%. 18.7% uses equity only, 56.0% uses non-current liabilities only, and 28.0% subtracts the liabilities from equity instead of adding them.
+
+@mc
+Gullwing Kites has current assets of \$96 000, of which \$40 000 is stock. Its current liabilities are \$64 000. What is its acid-test ratio?
+A. 0.63 : 1
+B. 0.88 : 1
+C. 1.50 : 1
+D. 2.40 : 1
+= B | Acid-test ratio = (\$96 000 − \$40 000) ÷ \$64 000 = 0.875, about 0.88 : 1. 1.50 : 1 is the current ratio (stock not removed), 0.63 : 1 divides stock instead of liquid assets by current liabilities, and 2.40 : 1 divides current assets by stock.
+
+@mc
+Which action would increase a firm's acid-test ratio?
+A. Writing off a debt owed by a bankrupt customer
+B. Buying more stock on 30 days' credit
+C. Using an overdraft to pay for a new machine
+D. Selling surplus stock for cash at its cost price
+= D | Selling stock for cash replaces stock (excluded from the acid test) with cash (included), so liquid assets rise while current liabilities are unchanged. Buying stock on credit and using an overdraft both raise current liabilities without raising liquid assets, and writing off a debt reduces debtors.
+
+@mc
+Rosemoor Ltd's sales revenue was \$250 000, its gross profit margin was 40% and its expenses were \$55 000. What was its profit margin?
+A. 18.0%
+B. 22.0%
+C. 40.0%
+D. 58.0%
+= A | Gross profit = 40% × \$250 000 = \$100 000; profit before interest and tax = \$100 000 − \$55 000 = \$45 000; profit margin = \$45 000 ÷ \$250 000 × 100 = 18.0%. 22.0% is expenses as a percentage of revenue, 40.0% is the gross profit margin, and 58.0% adds the expenses instead of subtracting them.
+
+@mc
+Halcyon Ltd's current ratio has fallen from 1.8 : 1 to 0.7 : 1. What is the most likely implication?
+A. Halcyon's gross profit margin must have fallen
+B. Halcyon's non-current assets have lost value
+C. Halcyon is now holding too much cash and stock
+D. Halcyon may struggle to pay its short-term debts
+= D | A current ratio below 1 means current liabilities exceed current assets, so the firm may not be able to meet debts due within a year. The current ratio says nothing directly about margins or non-current assets, and a falling ratio indicates too few liquid assets rather than too many.
+
+@mc
+Sunreach Ltd has a current ratio of 2 : 1, current liabilities of \$45 000 and stock of \$38 000. What is its acid-test ratio?
+A. 0.84 : 1
+B. 1.16 : 1
+C. 2.00 : 1
+D. 2.84 : 1
+= B | Current assets = 2 × \$45 000 = \$90 000; acid-test ratio = (\$90 000 − \$38 000) ÷ \$45 000 = 1.16 : 1. 0.84 : 1 divides stock by current liabilities, 2.00 : 1 is the current ratio, and 2.84 : 1 adds stock to current assets instead of removing it.
+
+@mc
+Which strategy would most directly improve a clothing retailer's gross profit margin?
+A. Cutting the advertising budget for the next year
+B. Repaying a bank loan to reduce interest charges
+C. Negotiating lower purchase prices from suppliers
+D. Issuing new shares to raise more capital
+= C | Lower purchase prices reduce cost of sales, so gross profit rises as a proportion of revenue. Advertising is an expense, which affects the profit margin but not the gross profit margin; interest and share issues do not affect gross profit at all.
+
+@mc
+Four firms in the same industry report the following data. Which firm has the highest return on capital employed?
+| Firm | Profit before interest and tax (\$) | Capital employed (\$) |
+|---|---|---|
+| Pell | 60 000 | 400 000 |
+| Quin | 90 000 | 750 000 |
+| Ross | 45 000 | 250 000 |
+| Sato | 120 000 | 800 000 |
+A. Pell
+B. Quin
+C. Ross
+D. Sato
+= C | ROCE: Pell 15%, Quin 12%, Ross 18%, Sato 15%. Ross earns the most profit per dollar of capital employed, even though Sato and Quin earn more profit in absolute terms; comparing profit alone ignores the size of the investment.
+
+@sa 2
+Define the term liquidity.
+= The ability of a business to pay its short-term debts (current liabilities) as they fall due [1], i.e. how easily its assets can be turned into cash [1].
+
+@sa 4
+Sable and Thorn Ltd had sales revenue of \$720 000, cost of sales of \$432 000 and expenses of \$198 000. Calculate its gross profit margin and its profit margin.
+= Gross profit = \$720 000 − \$432 000 = \$288 000 [1]; GPM = \$288 000 ÷ \$720 000 × 100 = 40.0% [1].
+Profit before interest and tax = \$288 000 − \$198 000 = \$90 000 [1]; PM = \$90 000 ÷ \$720 000 × 100 = 12.5% [1]. ECF.
+
+@sa 3
+Ironbark Ltd's profit before interest and tax was \$138 000. Its statement of financial position shows: share capital \$400 000; retained earnings \$290 000; long-term loan \$230 000; current liabilities \$85 000. Calculate Ironbark's return on capital employed.
+= Capital employed = \$230 000 + \$400 000 + \$290 000 [1] = \$920 000 [1] (current liabilities are not included).
+ROCE = \$138 000 ÷ \$920 000 × 100 = 15.0% [1]. ECF.
+
+@sa 4
+Mistral Bikes has cash of \$14 000, debtors of \$27 000, stock of \$49 000 and current liabilities of \$60 000. Calculate its current ratio and its acid-test ratio.
+= Current assets = \$14 000 + \$27 000 + \$49 000 = \$90 000 [1]; current ratio = \$90 000 ÷ \$60 000 = 1.50 : 1 [1].
+Acid-test ratio = (\$90 000 − \$49 000) ÷ \$60 000 [1] = 0.68 : 1 [1].
+
+@sa 2
+Explain why the acid-test ratio is a stricter test of liquidity than the current ratio.
+= The acid-test ratio excludes stock from current assets [1], because stock may take a long time to sell or may only be sold at a discount, so it is the least liquid current asset [1].
+
+@sa 4
+Explain two strategies a restaurant could use to improve its gross profit margin.
+= Award [2] for each strategy explained, up to [4]:
+- Raise menu prices, especially on popular dishes with little competition, so revenue per meal rises more than cost of sales [2].
+- Reduce the cost of ingredients, e.g. by buying in bulk, changing suppliers or using seasonal produce [2].
+- Reduce food waste through better stock control and portion control, lowering cost of sales [2].
+- Change the sales mix towards higher-margin items such as drinks and desserts [2].
+
+@sa 4
+Explain two strategies a manufacturer could use to improve its current ratio.
+= Award [2] for each strategy explained, up to [4]:
+- Sell off surplus or non-current assets for cash, raising current assets [2].
+- Convert a bank overdraft into a long-term loan, so current liabilities fall [2].
+- Raise long-term finance (e.g. new shares) and hold part of it as cash [2].
+- Retain more profit as cash instead of paying dividends [2].
+Do not accept strategies that only swap one current asset for another (e.g. chasing debtors), as these do not change the current ratio; credit them under the acid-test ratio only if the answer explains this.
+
+@sa 4
+Explain two limitations of using ratio analysis to judge a firm's performance.
+= Award [2] for each limitation explained, up to [4]:
+- Ratios use historical data, which may not reflect current or future conditions [2].
+- They ignore qualitative factors such as staff morale, brand reputation or the quality of management [2].
+- Comparisons with other firms can be misleading if they use different accounting policies or operate in different markets [2].
+- Statements show one date, so ratios can be distorted by seasonal patterns or window dressing [2].
+
+@sa 3
+Hollowell Ltd has a current ratio of 4.2 : 1. Explain why this may not be a good sign.
+= A very high current ratio suggests too many resources are tied up in current assets [1], e.g. large amounts of idle cash that could be invested, or excess stock that may become obsolete and costs money to store [1]. These resources could earn a higher return elsewhere, so profitability (e.g. ROCE) may be lower than it could be [1].
+
+@sa 3
+Over two years Tamsin Optical's gross profit margin stayed at 45% but its profit margin fell from 14% to 9%. Explain what this suggests about the business.
+= Since GPM is unchanged, the relationship between selling prices and cost of sales has not changed [1]. The fall in PM must be due to expenses rising faster than sales revenue [1], e.g. higher rent, salaries or marketing, so managers should examine and control overheads [1].
+
+@sa 2
+Corran Ltd has capital employed of \$2.4 million and a current profit before interest and tax of \$300 000. The board's target is a ROCE of 15%. Calculate the increase in profit before interest and tax needed to meet the target, assuming capital employed does not change.
+= Required profit before interest and tax = 15% × \$2 400 000 = \$360 000 [1]; increase needed = \$360 000 − \$300 000 = \$60 000 [1].
+
+@sa 3
+Explain why a large supermarket chain can safely operate with an acid-test ratio well below 1.
+= A supermarket sells most of its goods for cash, so it has very few debtors [1], and its stock sells very quickly, so it is turned into cash within days [1]. It also receives long credit periods from suppliers, so it can pay creditors from the cash generated by sales before the bills fall due [1].
+
+@sa 3
+Ladera Tiles' profit margin is 6%; the industry average is 11%. Outline three possible reasons for the difference.
+= Award [1] for each reason, up to [3]: Ladera charges lower prices than competitors [1]; its cost of sales is higher, e.g. less efficient production or weaker bargaining power with suppliers [1]; its expenses are higher, e.g. expensive premises or heavy marketing [1]. Accept: Ladera is at an earlier stage of growth or targets a different market segment.
+
+@st 10 Vireo Cycles Ltd: profitability ratios
+Vireo Cycles Ltd makes city bicycles. Extracts from its final accounts for the year ended 31 December 2025:
+| Item | \$ |
+|---|---|
+| Sales revenue | 1 260 000 |
+| Cost of sales | 756 000 |
+| Expenses | 371 000 |
+| Interest | 18 000 |
+| Share capital | 500 000 |
+| Retained earnings | 310 000 |
+| Long-term borrowing | 240 000 |
+(a) Define the term capital employed. [2]
+(b) Calculate Vireo's gross profit margin and profit margin. [4]
+(c) Calculate Vireo's return on capital employed. [2]
+(d) Vireo's bank pays 3% interest on savings. Comment on Vireo's ROCE. [2]
+= (a) The total long-term finance invested in the business [1], i.e. non-current liabilities plus total equity [1].
+(b) Gross profit = \$504 000; GPM = \$504 000 ÷ \$1 260 000 × 100 = 40.0% [1][1]. Profit before interest and tax = \$504 000 − \$371 000 = \$133 000 [1]; PM = 10.6% [1].
+(c) Capital employed = \$240 000 + \$500 000 + \$310 000 = \$1 050 000 [1]; ROCE = \$133 000 ÷ \$1 050 000 × 100 = 12.7% [1]. ECF.
+(d) 12.7% is well above the 3% return from savings, so the capital is being used reasonably productively [1]; however, it should be compared with competitors and with the risk of the business before concluding it is good [1].
+
+@st 10 Marlow Pharmacy: a liquidity squeeze
+Marlow Pharmacy Ltd's current assets and current liabilities at the end of two years are shown below.
+| Item | 2025 (\$) | 2026 (\$) |
+|---|---|---|
+| Cash | 22 000 | 3 000 |
+| Debtors | 8 000 | 9 000 |
+| Stock | 64 000 | 88 000 |
+| Creditors | 41 000 | 52 000 |
+| Overdraft | 0 | 14 000 |
+| Other short-term liabilities | 6 000 | 6 000 |
+(a) Define the term acid-test ratio. [2]
+(b) Calculate Marlow's current ratio and acid-test ratio for both years. [4]
+(c) Explain two strategies Marlow could use to improve its liquidity. [4]
+= (a) A measure of liquidity comparing current assets excluding stock with current liabilities [1]; it shows whether a firm can pay its short-term debts without relying on selling stock [1].
+(b) 2025: current ratio = \$94 000 ÷ \$47 000 = 2.00 : 1 [1]; acid-test = \$30 000 ÷ \$47 000 = 0.64 : 1 [1].
+2026: current ratio = \$100 000 ÷ \$72 000 = 1.39 : 1 [1]; acid-test = \$12 000 ÷ \$72 000 = 0.17 : 1 [1].
+(c) Award [2] for each strategy explained, up to [4]:
+- Reduce stock levels (stock rose by \$24 000) by ordering smaller quantities more often or returning slow-moving lines, releasing cash [2].
+- Negotiate longer credit with wholesalers or convert the overdraft into a medium-term loan, reducing current liabilities [2].
+- Sell off slow-moving stock such as seasonal items at a discount to raise cash [2].
+
+@st 20 Calloway Coffee Roasters Ltd: growth through supermarkets
+Calloway Coffee Roasters Ltd used to sell premium coffee to cafés. In 2026 it began supplying a supermarket chain with own-label coffee at lower prices, financed by a new long-term loan. ROCE was 13.0% in 2025 and 11.3% in 2026.
+| Item | 2025 (\$) | 2026 (\$) |
+|---|---|---|
+| Sales revenue | 2 000 000 | 2 400 000 |
+| Cost of sales | 1 100 000 | 1 440 000 |
+| Expenses | 640 000 | 690 000 |
+| Current assets | 380 000 | 410 000 |
+| of which stock | 160 000 | 230 000 |
+| Current liabilities | 200 000 | 290 000 |
+(a) Define the term profit margin. [2]
+(b) Calculate Calloway's gross profit margin and profit margin for 2025 and 2026. [4]
+(c) Calculate Calloway's current ratio and acid-test ratio for 2025 and 2026. [4]
+(d) Evaluate the decision to supply the supermarket chain, using your answers and the data. [10]
+= (a) A profitability ratio showing profit before interest and tax as a percentage of sales revenue [1]; it shows how much of each \$1 of sales is left as profit after all costs except interest and tax [1].
+(b) 2025: GPM 45.0% [1]; PM = \$260 000 ÷ \$2 000 000 = 13.0% [1].
+2026: GPM 40.0% [1]; PM = \$270 000 ÷ \$2 400 000 = 11.3% (accept 11.25%) [1].
+(c) 2025: current ratio 1.90 : 1; acid-test = \$220 000 ÷ \$200 000 = 1.10 : 1 [1][1].
+2026: current ratio 1.41 : 1; acid-test = \$180 000 ÷ \$290 000 = 0.62 : 1 [1][1].
+(d) Expected points:
+- Revenue rose by 20% and profit before interest and tax rose slightly (\$260 000 to \$270 000), so the deal added volume and some profit.
+- But all profitability ratios fell: GPM from 45% to 40% (lower prices to the supermarket), PM from 13.0% to 11.3% and ROCE from 13.0% to 11.3%; the extra capital earned a low return (\$10 000 more profit on \$400 000 more capital employed, i.e. 2.5%).
+- Liquidity worsened: the acid-test ratio fell below 1 (0.62) as stock rose by \$70 000 and current liabilities by \$90 000, possibly because supermarkets demand long credit terms and large stock levels.
+- Risks: dependence on one powerful buyer that can force prices down further; possible damage to the premium brand image with cafés.
+- Benefits not shown: economies of scale may come later; the first year may include set-up costs; the contract may provide stable volume.
+- Limitations: only two years of data; no information on interest on the new loan, which reduces profit before tax further.
+Conclusion: e.g. the decision has so far reduced profitability and liquidity; Calloway should renegotiate prices or stock terms, or limit the share of output sold to the supermarket. Accept a justified positive judgement if supported by data and long-term reasoning.
+Level guide: 9–10 = balanced evaluation integrating profitability and liquidity ratios with the context, justified judgement; 7–8 = balanced with some use of ratios; 5–6 = analysis with limited use of ratios or weak judgement; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Two bakeries: artisan or volume?
+Hearth and Grain is an artisan bakery selling through its own shops. Millbank Bakeries supplies supermarkets with sliced bread.
+| Item | Hearth and Grain (\$) | Millbank Bakeries (\$) |
+|---|---|---|
+| Sales revenue | 800 000 | 1 500 000 |
+| Cost of sales | 360 000 | 975 000 |
+| Expenses | 352 000 | 330 000 |
+(a) Define the term gross profit margin. [2]
+(b) Calculate the gross profit margin and profit margin of each bakery. [4]
+(c) Explain why Hearth and Grain has the higher gross profit margin but the lower profit margin. [4]
+= (a) Gross profit expressed as a percentage of sales revenue [1]; it shows how well a firm controls its cost of sales relative to its prices [1].
+(b) Hearth and Grain: GPM = \$440 000 ÷ \$800 000 = 55.0% [1]; PM = \$88 000 ÷ \$800 000 = 11.0% [1].
+Millbank: GPM = \$525 000 ÷ \$1 500 000 = 35.0% [1]; PM = \$195 000 ÷ \$1 500 000 = 13.0% [1].
+(c) Hearth and Grain charges premium prices for hand-made bread, so its prices are high relative to ingredient costs, giving a high GPM [1]; Millbank sells to supermarkets that negotiate low prices, giving a low GPM [1]. However, running its own shops gives Hearth and Grain high expenses (rent, shop staff), 44% of revenue [1], whereas Millbank's expenses are only 22% of revenue because it sells large volumes to a few buyers, so more of its gross profit is left as profit [1].
+
+@st 10 Kestrel Hardware: selling slow-moving stock
+Kestrel Hardware has cash of \$6 000, debtors of \$18 000 and stock of \$96 000. Its current liabilities are an overdraft of \$30 000 and creditors of \$50 000. The owner plans to sell \$40 000 (at cost) of slow-moving stock to a discount retailer at 25% below cost, for cash.
+(a) Outline why stock is excluded from the acid-test ratio. [2]
+(b) Calculate Kestrel's current ratio and acid-test ratio:
+(i) before the stock sale; [2]
+(ii) after the stock sale. [2]
+(c) Explain whether the stock sale is a sensible way to improve Kestrel's liquidity. [4]
+= (a) Stock is the least liquid current asset [1]; it must be sold, possibly on credit, before it becomes cash, and may have to be discounted [1].
+(b) (i) Current ratio = \$120 000 ÷ \$80 000 = 1.50 : 1 [1]; acid-test = \$24 000 ÷ \$80 000 = 0.30 : 1 [1].
+(ii) Cash received = 75% × \$40 000 = \$30 000, so cash = \$36 000 and stock = \$56 000. Current ratio = \$110 000 ÷ \$80 000 = 1.38 : 1 [1]; acid-test = \$54 000 ÷ \$80 000 = 0.68 : 1 [1].
+(c) Sensible because the acid-test ratio more than doubles and the cash could reduce the overdraft, saving interest [1]; the stock is slow-moving and may lose more value or cost money to store [1]. However, Kestrel makes a loss of \$10 000 on the sale, reducing profit, and the current ratio falls [1]; it is a one-off fix, so Kestrel must also improve stock control to stop the problem recurring [1].
+
+@st 20 Sandpiper Boats Ltd: should the bank lend?
+Sandpiper Boats Ltd builds small sailing boats. It has applied for a five-year bank loan of \$500 000 at 8% interest to build a larger workshop. Extracts from its latest accounts and industry averages are shown below.
+| Item | \$ |
+|---|---|
+| Sales revenue | 3 200 000 |
+| Cost of sales | 2 240 000 |
+| Expenses | 704 000 |
+| Non-current liabilities | 860 000 |
+| Total equity | 1 700 000 |
+| Current assets | 520 000 |
+| of which stock | 390 000 |
+| Current liabilities | 480 000 |
+| Ratio | Industry average |
+|---|---|
+| Gross profit margin | 32% |
+| Profit margin | 9% |
+| ROCE | 12% |
+| Current ratio | 1.5 : 1 |
+| Acid-test ratio | 0.8 : 1 |
+(a) Define the term current ratio. [2]
+(b) Calculate Sandpiper's gross profit margin, profit margin and ROCE. [4]
+(c) Calculate Sandpiper's current ratio and acid-test ratio. [4]
+(d) Evaluate whether the bank should lend Sandpiper \$500 000. [10]
+= (a) A liquidity ratio comparing current assets with current liabilities [1], showing whether a firm can cover its short-term debts with its current assets [1].
+(b) GPM = \$960 000 ÷ \$3 200 000 = 30.0% [1]; PBIT = \$256 000, PM = 8.0% [1]; capital employed = \$2 560 000 [1]; ROCE = 10.0% [1].
+(c) Current ratio = \$520 000 ÷ \$480 000 = 1.08 : 1 [1][1]; acid-test = \$130 000 ÷ \$480 000 = 0.27 : 1 [1][1].
+(d) Expected points:
+- Sandpiper is profitable (PBIT \$256 000) and its profitability is only slightly below the industry average (GPM 30% vs 32%, PM 8% vs 9%, ROCE 10% vs 12%).
+- Extra annual interest would be 8% × \$500 000 = \$40 000, which PBIT covers more than six times, although capital repayments of about \$100 000 a year must also be met from cash.
+- ROCE of 10% is only just above the 8% loan rate, so the new workshop must raise returns for the borrowing to be worthwhile.
+- Liquidity is weak: the current ratio (1.08) and especially the acid-test ratio (0.27) are well below industry averages; a large amount is tied up in stock (\$390 000), typical of boat-building but risky if demand falls.
+- Existing long-term debt is already \$860 000; adding \$500 000 increases risk.
+- The bank needs more information: cash flow forecasts, security (e.g. the workshop), the order book and management quality.
+Conclusion: e.g. lend, but with conditions (security over the workshop, a plan to reduce stock, possibly a smaller loan), because profitability is sound but liquidity is weak. Accept a justified refusal.
+Level guide: 9–10 = balanced evaluation using the ratios, industry comparison and context, with a justified decision; 7–8 = balanced with some use of ratios; 5–6 = analysis with limited data or weak decision; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Ember Lighting: buying stock on credit
+Ember Lighting Ltd has current assets of \$150 000, including stock of \$70 000, and current liabilities of \$100 000. Before its busy season it buys \$20 000 of extra stock on credit. A week later a customer pays a \$10 000 debt in cash.
+(a) Define the term current assets. [2]
+(b) Calculate Ember's current ratio and acid-test ratio before and after the purchase of stock on credit. [4]
+(c) Explain the effect of the customer's payment on both ratios. [2]
+(d) Explain why Ember's managers should not judge its liquidity using a single ratio at one date. [2]
+= (a) Assets that are cash or are expected to be turned into cash within one year [1], such as cash, debtors and stock [1].
+(b) Before: current ratio = 1.50 : 1 [1]; acid-test = \$80 000 ÷ \$100 000 = 0.80 : 1 [1].
+After: current ratio = \$170 000 ÷ \$120 000 = 1.42 : 1 [1]; acid-test = \$80 000 ÷ \$120 000 = 0.67 : 1 [1].
+(c) Debtors fall by \$10 000 and cash rises by \$10 000, so total current assets, liquid assets and current liabilities are unchanged [1]; neither ratio changes [1].
+(d) The figures are taken just before the busy season, when stock and creditors are temporarily high, so the ratios may be unrepresentative [1]; trends over time and comparisons with similar firms are needed to judge liquidity [1].
+
+@st 10 Hayes Garden Centre: working back from ratios
+Hayes Garden Centre Ltd's sales revenue for the year was \$900 000. Its gross profit margin was 38%, its profit margin was 9% and its ROCE was 12%.
+(a) Outline what ROCE measures. [2]
+(b) Calculate Hayes's gross profit, cost of sales and expenses. [3]
+(c) Calculate Hayes's capital employed. [2]
+(d) Explain one strategy Hayes could use to increase its ROCE. [3]
+= (a) How efficiently a business uses its long-term capital to generate profit [1], as profit before interest and tax per \$100 of capital employed [1].
+(b) Gross profit = 38% × \$900 000 = \$342 000 [1]; cost of sales = \$558 000 [1]; PBIT = 9% × \$900 000 = \$81 000, so expenses = \$342 000 − \$81 000 = \$261 000 [1].
+(c) Capital employed = \$81 000 ÷ 0.12 [1] = \$675 000 [1]. ECF.
+(d) Increase profit with the same capital, e.g. use the existing site more intensively by opening a café or running workshops [1], which raises profit before interest and tax [1] without increasing capital employed, so ROCE rises [1]. Accept: sell under-used non-current assets and repay long-term debt, reducing capital employed, if explained.

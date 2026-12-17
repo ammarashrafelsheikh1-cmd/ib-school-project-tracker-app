@@ -1,0 +1,276 @@
+title: E.3 Nuclear stability, binding energy and decay modes
+subject: IB Physics HL · Original question bank
+note: Original practice questions on isotopes, nuclear stability, the strong nuclear force, mass defect and binding energy, the binding energy per nucleon curve, and alpha, beta-minus, beta-plus and gamma decay with their properties. Data booklet values: mₚ = 1.007276 u, mₙ = 1.008665 u, mₑ = 0.000549 u, 1 u = 931.5 MeV c⁻², e = 1.60 × 10⁻¹⁹ C, k = 8.99 × 10⁹ N m² C⁻². Masses given in questions are nuclear masses unless stated.
+intro: Isotopes of an element have the same proton number $Z$ but different neutron numbers $N$.
+intro: Mass defect $\Delta m = Zm_p + Nm_n - m_{\text{nucleus}}$; binding energy $E_b = \Delta m c^2$, the energy needed to separate a nucleus completely into its nucleons. With masses in u, $E_b = \Delta m \times 931.5$ MeV.
+intro: The binding energy per nucleon is greatest (about 8.8 MeV) near iron-56 and nickel-62; energy is released when light nuclei fuse or heavy nuclei split, moving towards the peak.
+intro: Alpha decay: $Z$ falls by 2 and $A$ by 4. Beta-minus: $\text{n} \to \text{p} + \text{e}^- + \bar\nu_e$. Beta-plus: $\text{p} \to \text{n} + \text{e}^+ + \nu_e$. Gamma: a nucleus loses energy with no change in $Z$ or $A$.
+intro: Alpha particles are the most ionising and least penetrating (stopped by paper or a few cm of air); beta particles are stopped by a few mm of aluminium; gamma rays are only reduced by several cm of lead.
+
+@mc
+Which statement about the nuclei of two isotopes of the same element is correct?
+A. They have the same nucleon number but different numbers of protons.
+B. They have the same number of protons but different numbers of neutrons.
+C. They have the same number of neutrons but different numbers of protons.
+D. They have the same number of nucleons and the same number of protons.
+= B | Isotopes are atoms of the same element, so they have the same proton number $Z$, but their neutron numbers, and therefore nucleon numbers, differ. Nuclei with the same nucleon number but different $Z$ are different elements, and identical $Z$ and $A$ describe the same nuclide.
+
+@mc
+Carbon-14 decays by beta-minus emission. Which equation represents this decay?
+A. {{^{14}_{6}C -> ^{14}_{7}N + e- + \nu_e}}
+B. {{^{14}_{6}C -> ^{14}_{5}B + e+ + \nu_e}}
+C. {{^{14}_{6}C -> ^{14}_{7}N + e- + \bar{\nu}_e}}
+D. {{^{14}_{6}C -> ^{13}_{6}C + ^{1}_{0}n}}
+= C | In beta-minus decay a neutron becomes a proton, so $Z$ rises from 6 to 7 while $A$ stays 14, and an electron and an electron antineutrino are emitted, conserving lepton number. Emitting a neutrino instead of an antineutrino violates lepton number conservation, the boron equation describes beta-plus decay, and neutron emission is a different process.
+
+@mc
+What happens inside a nucleus during beta-plus decay?
+A. A proton changes into a neutron, emitting a positron and an electron neutrino.
+B. A neutron changes into a proton, emitting a positron and an electron antineutrino.
+C. A proton changes into a neutron, emitting an electron and an electron antineutrino.
+D. An orbital electron combines with a proton, emitting a positron.
+= A | In beta-plus decay $\text{p} \to \text{n} + \text{e}^+ + \nu_e$: the charge $+e$ is carried away by the positron, and the neutrino balances lepton number. A neutron changing into a proton is beta-minus decay, which emits an electron and an antineutrino.
+
+@mc
+Radium-226 ({{^{226}_{88}Ra}}) decays by alpha emission. What are the proton number and nucleon number of the daughter nucleus?
+A. proton number 90, nucleon number 230
+B. proton number 86, nucleon number 226
+C. proton number 87, nucleon number 222
+D. proton number 86, nucleon number 222
+= D | An alpha particle is {{^{4}_{2}He}}, so $Z$ falls by 2 to 86 and $A$ falls by 4 to 222 (radon-222). Adding instead of subtracting gives 90 and 230; keeping $A$ at 226 forgets the mass of the alpha particle, and $Z = 87$ subtracts only one proton.
+
+@mc
+A nucleus in an excited state emits a gamma-ray photon. What happens to its proton number and its nucleon number?
+A. The proton number falls by one and the nucleon number is unchanged.
+B. Both are unchanged.
+C. The proton number is unchanged and the nucleon number falls by one.
+D. Both fall by one.
+= B | A gamma photon has no charge and no mass, so the nucleus keeps the same $Z$ and $A$; it only moves from a higher to a lower nuclear energy level. Changes in $Z$ need the emission of a charged particle, and changes in $A$ need the emission of a nucleon.
+
+@mc
+Which list places alpha, beta and gamma radiation in order of decreasing ionising ability?
+A. alpha, beta, gamma
+B. gamma, beta, alpha
+C. beta, alpha, gamma
+D. alpha, gamma, beta
+= A | Alpha particles have the largest charge and lowest speed, so they ionise most strongly and lose their energy fastest; beta particles ionise less, and uncharged gamma photons least. The order of penetrating power is the reverse, which is the trap in the reversed list.
+
+@mc
+Why did physicists propose the existence of the neutrino to explain beta-minus decay?
+A. The emitted electrons have a much greater mass than expected.
+B. Beta-minus decay would otherwise create electric charge.
+C. The daughter nucleus would otherwise have the wrong nucleon number.
+D. The emitted electrons have a continuous range of kinetic energies up to a maximum.
+= D | Each decay releases the same energy, so if only the electron and the nucleus shared it, every electron would have almost the same kinetic energy. A continuous spectrum shows that a third, undetected particle carries away the rest of the energy (and momentum). Charge and nucleon number already balance without the neutrino.
+
+@mc
+The mass of a helium-4 nucleus is 4.001506 u. What is its binding energy?
+A. 0.0304 MeV
+B. 7.07 MeV
+C. 28.3 MeV
+D. 3730 MeV
+= C | $\Delta m = 2(1.007276) + 2(1.008665) - 4.001506 = 0.030376$ u, so $E_b = 0.030376 \times 931.5 = 28.3$ MeV. 7.07 MeV is the binding energy per nucleon, 0.0304 is the mass defect in u written as MeV, and 3730 MeV is the rest energy of the whole nucleus.
+
+@mc
+Which of these nuclei has the greatest binding energy per nucleon?
+A. {{^{4}_{2}He}}
+B. {{^{12}_{6}C}}
+C. {{^{56}_{26}Fe}}
+D. {{^{235}_{92}U}}
+= C | The binding energy per nucleon curve peaks at about 8.8 MeV near iron-56. Uranium-235 has the largest total binding energy but only about 7.6 MeV per nucleon, and helium-4 (7.1 MeV) and carbon-12 (7.7 MeV) lie below the peak, although helium-4 is unusually high for a light nucleus.
+
+@mc
+Stable heavy nuclei contain more neutrons than protons. What is the reason?
+A. Neutrons are heavier than protons, so they increase the binding energy per unit mass.
+B. The strong force acts only between neutrons, not between protons.
+C. Extra neutrons add strong-force attraction without adding electrostatic repulsion.
+D. Neutrons cancel the positive charge of the protons.
+= C | Protons repel each other electrostatically over the whole nucleus, while the attractive strong force acts only between neighbouring nucleons, protons and neutrons alike. Extra neutrons increase the attraction without increasing the repulsion. Neutrons are uncharged, so they cannot cancel charge, and the strong force acts between all pairs of nucleons.
+
+@mc
+A nucleus lies above the line of stability on a graph of neutron number $N$ against proton number $Z$; that is, it has too many neutrons to be stable. By which process is it most likely to decay?
+A. alpha decay
+B. beta-plus decay
+C. gamma decay
+D. beta-minus decay
+= D | Beta-minus decay turns a neutron into a proton, reducing $N$ by one and increasing $Z$ by one, which moves the nucleus towards the stability line. Beta-plus decay does the opposite and is typical of proton-rich nuclei; alpha decay is typical of very heavy nuclei, and gamma decay changes neither $N$ nor $Z$.
+
+@mc
+Which statement about the strong nuclear force is correct?
+A. It acts between protons only, and its range is about the size of an atom.
+B. It is attractive between nucleons up to about $3 \times 10^{-15}$ m and repulsive at much shorter distances.
+C. It decreases with distance as an inverse-square law, like the electric force.
+D. It acts between all charged particles, including electrons.
+= B | The strong force acts between all nucleons, is strongly attractive at separations up to about 3 fm, falls to almost nothing beyond that, and becomes repulsive below about 0.5 fm, which prevents the nucleus from collapsing. It is not an inverse-square force and does not act on electrons.
+
+@mc
+Uranium-238 ({{^{238}_{92}U}}) decays through a series of alpha and beta-minus decays to lead-206 ({{^{206}_{82}Pb}}). How many alpha and beta-minus decays occur in the series?
+A. 8 alpha and 6 beta-minus
+B. 8 alpha and 10 beta-minus
+C. 6 alpha and 8 beta-minus
+D. 10 alpha and 6 beta-minus
+= A | Only alpha decay changes $A$: $\dfrac{238 - 206}{4} = 8$ alpha decays. These lower $Z$ by 16, to 76, but the final $Z$ is 82, so $82 - 76 = 6$ beta-minus decays must raise it again. Ten beta-minus decays is the result of taking the fall in $Z$ (10) as the number of beta decays.
+
+@mc
+The total binding energies of three nuclei are: parent nucleus ($A = 210$) 1645.2 MeV; daughter nucleus ($A = 206$) 1622.3 MeV; alpha particle 28.3 MeV. The parent decays into the daughter by emitting an alpha particle. What is the energy released?
+A. 5.4 MeV
+B. 22.9 MeV
+C. 28.3 MeV
+D. 51.2 MeV
+= A | Energy released = binding energy of products − binding energy of parent $= (1622.3 + 28.3) - 1645.2 = 5.4$ MeV. 22.9 MeV ignores the binding energy of the alpha particle, 28.3 MeV is that binding energy alone, and 51.2 MeV adds the parent's and the alpha particle's binding energies with the wrong signs.
+
+@mc
+How do the proton number $Z$ and the nucleon number $A$ of a nucleus change when it undergoes beta-plus decay?
+A. $Z$ increases by 1 and $A$ is unchanged.
+B. $Z$ decreases by 1 and $A$ decreases by 1.
+C. $Z$ increases by 1 and $A$ increases by 1.
+D. $Z$ decreases by 1 and $A$ is unchanged.
+= D | A proton becomes a neutron, so $Z$ falls by one while the total number of nucleons stays the same. An increase in $Z$ with $A$ unchanged is beta-minus decay; a change in $A$ would require a nucleon to leave or join the nucleus.
+
+@sa 2
+Define the mass defect and the binding energy of a nucleus.
+= Markscheme: mass defect: the difference between the total mass of the separated nucleons and the mass of the nucleus [1]; binding energy: the energy needed to separate the nucleus completely into its individual nucleons / the energy released when the nucleus is formed from them (equal to the mass defect × $c^2$) [1].
+
+@sa 3
+The mass of an oxygen-16 nucleus ({{^{16}_{8}O}}) is 15.990526 u. Calculate the binding energy per nucleon of oxygen-16, in MeV.
+= Markscheme: $\Delta m = 8 \times 1.007276 + 8 \times 1.008665 - 15.990526 = 0.137002$ u [1]; $E_b = 0.137002 \times 931.5 = 127.6$ MeV [1]; per nucleon $= \dfrac{127.6}{16} = 7.98$ MeV [1].
+
+@sa 3
+Identify the particle or nuclide X in each of these nuclear equations.
+(i) {{^{218}_{84}Po -> X + ^{4}_{2}He}}
+(ii) {{^{40}_{19}K -> ^{40}_{20}Ca + X + \bar{\nu}_e}}
+(iii) {{^{11}_{6}C -> ^{11}_{5}B + X + \nu_e}}
+= Markscheme: (i) {{^{214}_{82}Pb}} (lead-214) [1]; (ii) an electron / beta-minus particle, {{^{0}_{-1}e}} [1]; (iii) a positron / beta-plus particle, {{^{0}_{+1}e}} [1].
+
+@sa 3
+Beta-minus particles emitted by a particular nuclide have kinetic energies ranging from almost zero up to 1.71 MeV. Explain this observation and what it implies.
+= Markscheme: the energy released in each decay is the same, fixed by the difference in mass/energy between parent and products [1]; the energy is shared between the electron and an antineutrino (the recoil of the nucleus is negligible) in varying proportions [1]; 1.71 MeV is the total energy released / the electron has the maximum energy when the antineutrino receives almost none [1].
+
+@sa 3
+Explain why alpha particles are more strongly ionising than beta particles, and why this makes them less penetrating.
+= Markscheme: alpha particles have twice the charge of beta particles [1]; and, for similar energies, move much more slowly, so they spend longer near each atom and exert larger forces on its electrons [1]; each ionisation removes energy, so alpha particles lose their kinetic energy in a short distance (a few cm of air) [1].
+
+@sa 3
+The nuclear masses of hydrogen-3 (tritium) and helium-3 are 3.015500 u and 3.014931 u. Tritium decays to helium-3 by beta-minus emission. Determine the energy released in one decay, in keV.
+= Markscheme: {{^{3}_{1}H -> ^{3}_{2}He + e- + \bar{\nu}_e}} [1]; $\Delta m = 3.015500 - 3.014931 - 0.000549 = 0.000020$ u [1]; $E = 0.000020 \times 931.5 = 0.0186$ MeV $\approx 19$ keV [1]. Award [2 max] if the electron mass is not subtracted (530 keV).
+
+@sa 3
+Use the shape of the binding energy per nucleon curve to explain why energy is released both when light nuclei fuse and when very heavy nuclei split.
+= Markscheme: binding energy per nucleon rises steeply for light nuclei to a maximum near iron-56 and then falls slowly for heavier nuclei [1]; fusing light nuclei or splitting heavy ones produces nuclei closer to the peak, with greater binding energy per nucleon [1]; the products have a greater total binding energy / smaller total mass than the reactants, and the difference is released as energy [1].
+
+@sa 3
+A student has a radioactive source that emits one type of radiation. Describe how she could use absorbers and a GM tube to identify the type of radiation.
+= Markscheme: measure the background count rate, then the count rate with the source close to the GM tube [1]; place a sheet of paper, then a few mm of aluminium, then several cm of lead between source and tube [1]; alpha if the count falls to background with paper; beta if paper has little effect but aluminium reduces it to background; gamma if only lead reduces it significantly [1].
+
+@sa 2
+Fluorine-18 ({{^{18}_{9}F}}), used in medical imaging, decays by beta-plus emission. Write the nuclear equation for the decay.
+= Markscheme: {{^{18}_{9}F -> ^{18}_{8}O + ^{0}_{+1}e + \nu_e}}; daughter {{^{18}_{8}O}} with correct $Z$ and $A$ [1]; positron and electron neutrino [1].
+
+@sa 2
+Explain why very heavy nuclei, such as those with $Z > 83$, are all unstable.
+= Markscheme: the electrostatic repulsion acts between every pair of protons, so it grows roughly as $Z^2$, while the short-range strong force acts only between neighbouring nucleons [1]; in very large nuclei the repulsion cannot be balanced even with extra neutrons, so the nuclei decay (often by alpha emission) [1].
+
+@st 12 Binding energy per nucleon
+The table gives the binding energy per nucleon for six nuclides.
+| Nuclide | Binding energy per nucleon / MeV |
+|---|---|
+| {{^{2}_{1}H}} | 1.11 |
+| {{^{4}_{2}He}} | 7.07 |
+| {{^{7}_{3}Li}} | 5.61 |
+| {{^{12}_{6}C}} | 7.68 |
+| {{^{56}_{26}Fe}} | 8.79 |
+| {{^{235}_{92}U}} | 7.59 |
+(a) Outline why binding energy per nucleon, rather than total binding energy, is used to compare the stability of nuclei. [2]
+(b) Identify, with a reason, the most stable nuclide in the table. [1]
+(c) Calculate the total binding energy of a uranium-235 nucleus. [1]
+(d) Two deuterium nuclei ({{^{2}_{1}H}}) fuse to form a helium-4 nucleus. Calculate the energy released. [3]
+(e) Helium-4 lies above the general trend of the curve. State what this suggests about the helium-4 nucleus. [1]
+(f) A uranium-235 nucleus absorbs a neutron and splits into two nuclei of nucleon numbers about 95 and 139, each with a binding energy per nucleon of about 8.5 MeV. Estimate the energy released. [3]
+(g) Compare the energies released per nucleon in (d) and (f). [1]
+= (a) total binding energy grows with the number of nucleons, so large nuclei always have large values [1]; the binding energy per nucleon is the average energy needed to remove a nucleon, so a higher value means a more tightly bound / more stable nucleus [1].
+(b) iron-56, as it has the greatest binding energy per nucleon [1].
+(c) $235 \times 7.59 = 1.78 \times 10^{3}$ MeV [1].
+(d) binding energy of products $= 4 \times 7.07 = 28.28$ MeV [1]; binding energy of reactants $= 2 \times 2 \times 1.11 = 4.44$ MeV [1]; energy released $= 23.8$ MeV [1].
+(e) it is particularly tightly bound / very stable (which is why alpha particles are emitted as a unit) [1].
+(f) binding energy of products $\approx 234 \times 8.5 = 1989$ MeV (the two fragments contain 234 nucleons; the free neutrons contribute nothing) [1]; binding energy of uranium-235 $= 1784$ MeV [1]; energy released $\approx 2.0 \times 10^{2}$ MeV [1]. Accept 190–210 MeV.
+(g) fusion: $\dfrac{23.8}{4} \approx 6$ MeV per nucleon; fission: $\dfrac{200}{236} \approx 0.9$ MeV per nucleon, so fusion releases much more energy per nucleon (per unit mass of fuel) [1].
+
+@st 8 Binding energy of iron-56
+The atomic mass of iron-56 ({{^{56}_{26}Fe}}) is 55.934936 u. The atomic mass includes the mass of 26 electrons.
+(a) Calculate the mass of the iron-56 nucleus. [1]
+(b) Calculate the mass defect of the nucleus. [2]
+(c) Determine the binding energy per nucleon of iron-56, in MeV. [2]
+(d) Calculate the binding energy in joules, and the mass defect in kilograms, and show that they are consistent with $E = mc^2$. Take 1 u = $1.661 \times 10^{-27}$ kg. [3]
+= (a) $55.934936 - 26 \times 0.000549 = 55.920662$ u [1].
+(b) $26 \times 1.007276 + 30 \times 1.008665 = 56.449126$ u [1]; $\Delta m = 56.449126 - 55.920662 = 0.528464$ u [1].
+(c) $E_b = 0.528464 \times 931.5 = 492.3$ MeV [1]; per nucleon $= \dfrac{492.3}{56} = 8.79$ MeV [1].
+(d) $E_b = 492.3 \times 1.60 \times 10^{-13} = 7.88 \times 10^{-11}$ J [1]; $\Delta m = 0.528464 \times 1.661 \times 10^{-27} = 8.78 \times 10^{-28}$ kg [1]; $\Delta m c^2 = 8.78 \times 10^{-28} \times (3.00 \times 10^{8})^2 = 7.90 \times 10^{-11}$ J, which agrees to within rounding [1].
+
+@st 9 Identifying radiation by absorption
+A student investigates a source that may emit more than one type of radiation. She places absorbers between the source and a GM tube 3 cm away. The background count rate is 30 counts per minute.
+| Absorber | Count rate / min⁻¹ |
+|---|---|
+| none | 2650 |
+| thin paper | 1480 |
+| 3 mm aluminium | 452 |
+| 6 mm aluminium | 448 |
+| 25 mm lead | 230 |
+(a) Calculate the corrected count rate with the paper absorber. [1]
+(b) Deduce, giving reasons, which types of radiation the source emits. [4]
+(c) Estimate the corrected count rate due to the beta radiation alone. [2]
+(d) Suggest why the count rate with 25 mm of lead is still well above background. [1]
+(e) State one safety precaution the student should take. [1]
+= (a) $1480 - 30 = 1450$ min⁻¹ [1].
+(b) paper reduces the count rate significantly, so alpha particles are present [1]; 3 mm of aluminium causes a further large reduction, so beta particles are present [1]; increasing to 6 mm aluminium makes almost no difference, so the remaining radiation is very penetrating [1]; the count falls with lead but stays above background, so gamma rays are present [1].
+(c) beta count = count with paper − count with 3 mm aluminium [1]; $= 1480 - 452 \approx 1.0 \times 10^{3}$ min⁻¹ [1]. (Background cancels in the difference.)
+(d) gamma rays are only partially absorbed by lead / their intensity decreases gradually with thickness, so 25 mm is not enough to stop them all [1].
+(e) handle the source with tongs / keep it at a distance / minimise exposure time / never point it at people / store it in a lead-lined box [1].
+
+@st 9 Beta-plus decay of sodium-22
+Sodium-22 decays by beta-plus emission to an excited state of neon-22, which then emits a gamma-ray photon of energy 1.27 MeV. The nuclear masses are: sodium-22, 21.988398 u; neon-22, 21.985895 u.
+(a) Write the equation for the beta-plus decay. [2]
+(b) Determine the total energy released in the decay, including the gamma photon. [3]
+(c) Hence estimate the maximum kinetic energy of the positrons. [1]
+(d) The positron soon meets an electron and the two annihilate, producing two photons. Explain why two photons, rather than one, are produced, and calculate the minimum energy of each photon. [3]
+= (a) {{^{22}_{11}Na -> ^{22}_{10}Ne + ^{0}_{+1}e + \nu_e}} [1]; correct $Z$ and $A$ for every particle, with a neutrino (not antineutrino) [1].
+(b) $\Delta m = 21.988398 - 21.985895 - 0.000549$ [1]; $= 0.001954$ u [1]; energy $= 0.001954 \times 931.5 = 1.82$ MeV [1].
+(c) $1.82 - 1.27 = 0.55$ MeV (shared with the neutrino, so this is the maximum) [1].
+(d) the electron–positron pair has almost zero total momentum, so the photons must move in opposite directions to conserve momentum [1]; a single photon would carry momentum [1]; each photon has at least the rest energy of one electron, 0.511 MeV ($0.000549 \times 931.5$) [1].
+
+@st 8 Stability of the isotopes of an element
+The table lists some isotopes of an element with $Z = 11$ and their modes of decay.
+| Nucleon number $A$ | Neutron number $N$ | Mode of decay |
+|---|---|---|
+| 21 | 10 | beta-plus |
+| 22 | 11 | beta-plus |
+| 23 | 12 | stable |
+| 24 | 13 | beta-minus |
+| 25 | 14 | beta-minus |
+(a) Explain the pattern of decay modes in the table. [3]
+(b) Write the nuclear equation for the decay of the isotope with $A = 24$, using X for the element with $Z = 11$ and Y for the daughter element. [2]
+(c) Compare the ratio $\dfrac{N}{Z}$ of the stable isotope here with that of a stable heavy nucleus such as lead-208 ($Z = 82$, $N = 126$), and explain the difference. [3]
+= (a) isotopes with fewer neutrons than the stable isotope are proton-rich [1]; they decay by beta-plus, which turns a proton into a neutron [1]; neutron-rich isotopes decay by beta-minus, which turns a neutron into a proton; both move the nucleus towards the stable $N:Z$ ratio [1].
+(b) {{^{24}_{11}X -> ^{24}_{12}Y + ^{0}_{-1}e + \bar{\nu}_e}}; daughter with $Z = 12$, $A = 24$ [1]; electron and antineutrino [1].
+(c) $\dfrac{12}{11} = 1.09$ compared with $\dfrac{126}{82} = 1.54$ [1]; in heavy nuclei the electrostatic repulsion between the many protons is much larger [1]; extra neutrons are needed to provide additional strong-force attraction without adding repulsion [1].
+
+@st 8 Forces inside the nucleus
+Two protons in a nucleus are $2.0 \times 10^{-15}$ m apart.
+(a) Calculate the electrostatic force between them. [2]
+(b) Calculate the electric potential energy of the pair, in MeV. [2]
+(c) The binding energy per nucleon of most nuclei is about 8 MeV. Use your answer to (b) to explain why a nucleus can only be stable if another force acts between nucleons. [2]
+(d) State two properties of this other force. [2]
+= (a) $F = \dfrac{ke^2}{r^2} = \dfrac{8.99 \times 10^{9} \times (1.60 \times 10^{-19})^2}{(2.0 \times 10^{-15})^2}$ [1]; $= 58$ N [1].
+(b) $E_p = \dfrac{ke^2}{r} = 1.15 \times 10^{-13}$ J [1]; $= \dfrac{1.15 \times 10^{-13}}{1.60 \times 10^{-13}} = 0.72$ MeV [1].
+(c) the electrostatic interaction is repulsive and would push the protons apart, adding positive potential energy [1]; nucleons are bound by about 8 MeV each, so a much stronger attractive force must act between nucleons at these distances [1].
+(d) any two of: attractive up to about 3 fm / very short range, negligible beyond a few fm / repulsive below about 0.5 fm / acts between all nucleons, protons and neutrons alike / much stronger than the electrostatic force at nuclear separations [2].
+
+@st 8 A radioactive decay series
+Thorium-232 ({{^{232}_{90}Th}}) is the parent of a decay series that ends with stable lead-208 ({{^{208}_{82}Pb}}). The first two steps are an alpha decay followed by a beta-minus decay.
+(a) Write the equation for the first step, giving the nucleon and proton numbers of the radium (Ra) daughter. [2]
+(b) Determine the proton and nucleon numbers of the nuclide formed after the second step. [1]
+(c) Determine the total number of alpha decays and beta-minus decays in the whole series. [3]
+(d) Rocks containing thorium also contain helium gas trapped in them. Suggest where this helium comes from. [2]
+= (a) {{^{232}_{90}Th -> ^{228}_{88}Ra + ^{4}_{2}He}}; $A = 228$, $Z = 88$ [1]; alpha particle shown as {{^{4}_{2}He}} [1].
+(b) $Z = 89$, $A = 228$ (actinium-228) [1].
+(c) number of alpha decays $= \dfrac{232 - 208}{4} = 6$ [1]; these lower $Z$ by 12, to 78 [1]; so $82 - 78 = 4$ beta-minus decays [1].
+(d) each alpha particle is a helium nucleus [1]; the alpha particles from the series slow down, gain two electrons and become helium atoms trapped in the rock [1].

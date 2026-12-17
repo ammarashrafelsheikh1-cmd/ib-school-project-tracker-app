@@ -1,0 +1,384 @@
+title: 1.1 Introduction to business
+subject: IB Business Management SL · Original question bank
+note: Original questions for Unit 1.1 of the current IB Business Management guide (first assessment 2024), SL content only. All businesses, people and places are invented, and amounts are in dollars unless stated. Section C follows the Paper 1 and Paper 2 pattern; 10-mark parts include indicative content and a level guide.
+intro: A business combines human, physical and financial resources (inputs) through processes to create goods and services (outputs). **Added value** = selling price − cost of bought-in inputs.
+intro: The four business functions (human resources, finance and accounts, marketing, operations) depend on each other: a decision in one affects the others.
+intro: Sectors: primary (extracting natural resources), secondary (manufacturing and construction), tertiary (services), quaternary (knowledge- and information-based services such as research, ICT and consultancy).
+intro: Sectoral change: as economies develop, output and employment shift from the primary and secondary sectors towards the tertiary and quaternary sectors (deindustrialization).
+intro: An **entrepreneur** spots an opportunity, organizes resources and bears the risk of a new venture; an **intrapreneur** acts entrepreneurially as an employee inside an existing organization.
+intro: Start-up motives include income, independence, a gap in the market, a passion, security after redundancy and social purpose. Common start-up problems: finance and cash flow, building a customer base, competition, location costs, legal requirements and lack of experience.
+
+@mc
+A furniture workshop buys sawn timber, employs two carpenters and has a \$20 000 bank loan. Which of the following is a *process* in this business?
+A. Timber delivered to the workshop by a sawmill
+B. Cutting, joining and varnishing the timber
+C. Finished dining chairs sold to customers
+D. The bank loan used to buy a new lathe
+= B | A process transforms inputs into outputs: cutting, joining and varnishing turn timber into furniture. The timber and the loan are inputs (a physical and a financial resource), and the finished chairs are the output.
+
+@mc
+Kezia is opening a bicycle-repair shop. She has (1) her mechanical skills, (2) a set of workshop tools and (3) a \$6 000 loan from her uncle. How should these three resources be classified?
+A. (1) human, (2) physical, (3) financial
+B. (1) human, (2) financial, (3) physical
+C. (1) physical, (2) physical, (3) financial
+D. (1) financial, (2) physical, (3) human
+= A | Skills and knowledge are human resources, tools and equipment are physical resources, and money from a loan is a financial resource. Calling the tools financial confuses an asset with the money used to buy it, and skills are not physical resources.
+
+@mc
+A pottery studio buys clay, glaze and kiln energy costing \$7.50 per bowl and sells each bowl for \$22.00. What is the added value created by selling 300 bowls?
+A. \$2 250
+B. \$4 350
+C. \$6 600
+D. \$8 850
+= B | Added value = (price − cost of bought-in inputs) × quantity = (\$22.00 − \$7.50) × 300 = \$4 350. The figure of \$6 600 is sales revenue, \$2 250 is the cost of the inputs, and \$8 850 wrongly adds the input cost to revenue.
+
+@mc
+Which business operates mainly in the secondary sector?
+A. A trawler company that catches and lands cod
+B. An agency that analyses shopping data for retailers
+C. A courier firm that delivers parcels to homes
+D. A plant that bottles fruit juice for supermarkets
+= D | Bottling juice is manufacturing (processing raw materials into finished goods), which is secondary-sector activity. Catching fish is primary (extraction), parcel delivery is a tertiary service, and analysing data is a knowledge-based quaternary service.
+
+@mc
+A chocolate supply chain includes the four activities below. Which activity belongs to the tertiary sector?
+A. Harvesting cocoa pods on a plantation
+B. Building an extension to the chocolate factory
+C. Selling the bars in a railway-station kiosk
+D. Roasting cocoa beans and moulding them into bars
+= C | Retailing provides a service, so it is tertiary. Construction, such as building a factory extension, is secondary-sector activity just like manufacturing (roasting and moulding), and harvesting a crop is primary.
+
+@mc
+The table shows the share of employment by sector in Varnland.
+| Sector | 1995 (% of workforce) | 2025 (% of workforce) |
+|---|---|---|
+| Primary | 41 | 12 |
+| Secondary | 27 | 21 |
+| Tertiary | 26 | 46 |
+| Quaternary | 6 | 21 |
+Which conclusion is supported by the data?
+A. By 2025 most workers were in tertiary or quaternary jobs.
+B. The quaternary sector's share of jobs more than quadrupled.
+C. The primary sector's share of jobs fell by less than half.
+D. Varnland went through a period of industrialization.
+= A | In 2025, 46% + 21% = 67% of workers were in tertiary or quaternary jobs, a majority. The quaternary share rose from 6% to 21%, which is 3.5 times its 1995 level, not more than four times. The primary share fell from 41% to 12%, a fall of about 71% of its original level, so more than half. The secondary share fell, which shows deindustrialization rather than industrialization.
+
+@mc
+Which situation is the best example of intrapreneurship?
+A. A bank clerk resigns to open a bakery with her own savings
+B. A retired teacher buys a franchise from a national tutoring chain
+C. A shop assistant leads a new delivery service for her employer
+D. An investor buys a 10% stake in a young software company
+= C | Intrapreneurship is entrepreneurial behaviour by an employee inside an existing organization, using its resources. The bank clerk and the franchisee become owners who bear their own risk (entrepreneurship), and buying shares is investment, not intrapreneurship.
+
+@mc
+Which statement best distinguishes an entrepreneur from an intrapreneur?
+A. Only an entrepreneur needs to be creative and willing to take initiative.
+B. An intrapreneur cannot share in any profit from the ideas they develop.
+C. An entrepreneur always works alone, while an intrapreneur leads a team.
+D. An entrepreneur bears the financial risk; an intrapreneur's employer does.
+= D | The key difference is ownership and risk: the entrepreneur invests in and owns the venture, while the intrapreneur uses the employer's resources, so the organization bears most of the risk. Both need creativity, intrapreneurs are often rewarded with bonuses or profit shares, and entrepreneurs frequently build teams.
+
+@mc
+In its first three months, a new event-catering business took orders worth \$48 000. Corporate clients pay 60 days after each event, food suppliers must be paid within 7 days, and the owner is struggling to pay wages. Which start-up problem does this illustrate most clearly?
+A. Too little demand for its services
+B. Cash-flow problems from payment timing
+C. A poorly chosen business location
+D. Strong rivalry from established caterers
+= B | Orders are strong, so demand is not the problem. Cash flows out to suppliers and staff long before it flows in from clients on 60-day credit, a classic start-up cash-flow problem that can hit even a profitable business. Nothing in the information refers to location or competitors.
+
+@mc
+Which of the following is a *non-financial* reason for starting a business?
+A. To be independent and make one's own decisions
+B. To build wealth that can be passed on to the family
+C. To earn more than the owner could as an employee
+D. To generate a second income alongside a salary
+= A | Independence (being your own boss) is a non-financial motive. Building family wealth, earning more than an employee and creating a second income are all about money, so they are financial motives.
+
+@mc
+At a toy manufacturer, which task belongs mainly to the operations function?
+A. Setting the prices of a new range of board games
+B. Preparing the monthly cash-flow forecast
+C. Scheduling production and checking product quality
+D. Designing the system used to appraise staff
+= C | Operations management plans and controls the transformation of inputs into outputs, including production scheduling and quality control. Pricing is a marketing decision, cash-flow forecasting belongs to finance and accounts, and staff appraisal is a human resources task.
+
+@mc
+Which change is most likely to reduce the share of a country's workforce employed in the secondary sector?
+A. A government subsidy for domestic car production
+B. Rising world demand for the country's manufactured exports
+C. Lower energy prices that cut the running costs of factories
+D. Automation of factories and relocation of production abroad
+= D | Automation replaces factory labour and relocation moves manufacturing jobs to lower-cost countries, so the secondary sector's share of employment falls (deindustrialization). Subsidies, stronger export demand and cheaper energy would all tend to support manufacturing jobs.
+
+@sa 2
+Define the term *quaternary sector*.
+= Award [1] for the idea of knowledge- or information-based services (intellectual activity) and [1] for further detail or an example, e.g. a subsection of the tertiary sector covering research and development, ICT, consultancy or data analysis.
+Accept "the sector of the economy providing knowledge-based services such as scientific research and ICT" for [2].
+
+@sa 3
+State **one** human resource, **one** physical resource and **one** financial resource that a new dental clinic would need.
+= Award [1] for each, e.g.
+- Human: a qualified dentist; a dental nurse; a receptionist's administrative skills.
+- Physical: a dental chair; X-ray equipment; the clinic premises.
+- Financial: the owner's savings; a bank loan; a start-up grant.
+Do not accept "money" as a physical resource or equipment as a financial resource.
+
+@sa 4
+Distinguish between *entrepreneurship* and *intrapreneurship*.
+= Award up to [2] for each concept explained:
+- Entrepreneurship: an individual identifies an opportunity and organizes resources to set up a new business of their own [1]; they bear the financial risk and receive the profit [1].
+- Intrapreneurship: entrepreneurial behaviour (innovation, initiative, calculated risk-taking) by an employee inside an existing organization [1]; the organization provides the resources, owns the idea and bears most of the risk [1].
+For [4] the answer must make at least one difference explicit (ownership of the venture, who bears the risk, or who receives the rewards).
+
+@sa 4
+Explain **one** advantage and **one** disadvantage for a large company of encouraging intrapreneurship among its employees.
+= Award [1] for each point identified and [1] for its explanation, for one advantage and one disadvantage.
+Advantages, e.g.: new ideas come from staff who know customers and processes well, which can improve products or efficiency and give a competitive advantage; ambitious staff are more likely to stay instead of leaving to set up rival businesses; responsibility and recognition can raise motivation.
+Disadvantages, e.g.: time and money are spent on projects that fail; staff may neglect their normal duties, reducing productivity; disputes about who owns or is rewarded for successful ideas; managers may lose some control over priorities.
+
+@sa 4
+Explain how the marketing and operations functions of a business depend on each other when a new product is launched.
+= Award up to [2] for each direction of dependence explained, e.g.
+- Operations depends on marketing: market research and sales forecasts tell operations how many units to make and what features and quality customers want, so it can plan capacity, order materials and avoid stock shortages or waste.
+- Marketing depends on operations: launch dates and promotions only work if operations can deliver the right quantity and quality on time; production costs influence the price marketing can charge.
+Accept other relevant links, e.g. a failed launch damaging both functions.
+
+@sa 4
+Explain **two** reasons why the share of employment in the tertiary sector usually rises as an economy develops.
+= Award [1] for each reason identified and [1] for its explanation, ×2, e.g.
+- Rising incomes: as people become richer they spend a growing share of income on services such as tourism, leisure, health and finance.
+- Productivity gains: mechanization in farming and automation in factories mean fewer workers are needed there, releasing labour for services.
+- Globalization: as wages rise, manufacturing moves to lower-cost countries.
+- A more educated workforce and the expansion of public services such as education and healthcare.
+
+@sa 4
+The table shows employment data for Corvania.
+| Year | Total workforce (millions) | Workers in the secondary sector (millions) |
+|---|---|---|
+| 2015 | 12.0 | 2.4 |
+| 2025 | 15.0 | 2.1 |
+(a) Calculate the secondary sector's share of total employment in 2015 and in 2025. [2]
+(b) Explain whether these data show deindustrialization in Corvania. [2]
+= (a) 2015: 2.4 ÷ 12.0 × 100 = 20% [1]; 2025: 2.1 ÷ 15.0 × 100 = 14% [1].
+(b) Award [1] for a judgement linked to the falling share (from 20% to 14%, a fall of 6 percentage points), which indicates deindustrialization. Award [1] for further explanation, e.g. the number of secondary-sector workers also fell (2.4 million to 2.1 million) even though the workforce grew by 3 million; or a valid limitation, e.g. employment data alone do not show output, which may have risen through automation.
+
+@sa 4
+Explain **two** ways in which the decline of manufacturing in a region could affect local businesses in the tertiary sector.
+= Award [1] for each effect identified and [1] for its explanation, ×2, e.g.
+- Lower demand: unemployment and falling incomes reduce spending in local shops, restaurants and leisure businesses, so their sales and profits fall and some may close.
+- Lost business customers: firms that supplied services to factories (transport, cleaning, catering, maintenance) lose contracts.
+- New opportunities: cheaper premises and a large pool of available workers may attract call centres or logistics firms, and training providers may see higher demand for retraining.
+Answers may give two negative effects or one negative and one positive effect.
+
+@sa 4
+Explain **two** ways in which entrepreneurs can benefit an economy.
+= Award [1] for each benefit identified and [1] for its explanation, ×2, e.g.
+- Job creation: new firms employ people, reducing unemployment and raising incomes.
+- Innovation: new products and processes widen consumer choice and raise productivity.
+- Competition: new entrants challenge established firms, putting pressure on prices and quality.
+- Tax revenue and exports: profitable firms pay taxes and may earn foreign currency by selling abroad.
+
+@sa 4
+Explain **two** ways in which a new business could reduce the risk of running out of cash in its first year.
+= Award [1] for each method identified and [1] for its explanation, ×2, e.g.
+- Prepare a realistic cash-flow forecast and update it monthly, so that shortfalls are spotted early.
+- Lease or rent equipment instead of buying it, reducing the large outflow at the start.
+- Negotiate trade credit with suppliers, so cash is paid out later.
+- Ask customers for deposits or payment on delivery, so cash comes in sooner.
+- Arrange an overdraft facility before trading starts; start small or part-time; keep the owner's drawings low.
+
+@sa 2
+Outline why a lack of customer awareness is a problem for many new businesses.
+= Award [1] for the idea that a new firm has no reputation or established customer base, so customers do not know or trust it and early sales are low. Award [1] for the consequence, e.g. it must spend heavily on promotion when finance is most limited, which can lead to losses or cash-flow problems.
+
+@sa 3
+A tailor sells a made-to-measure jacket for \$240. The added value is \$165 per jacket.
+(a) Calculate the cost of the bought-in inputs for each jacket. [1]
+(b) Outline **one** way in which the tailor could increase the added value per jacket. [2]
+= (a) \$240 − \$165 = \$75 [1].
+(b) Award [1] for a method and [1] for how it raises added value, e.g. offer personalised extras such as embroidered linings or a faster service that customers will pay more for, so the price rises by more than input costs; or buy cloth in bulk or negotiate with suppliers to cut input costs without lowering quality.
+
+@sa 2
+Define the term *deindustrialization*.
+= Award [1] for a decline in the manufacturing (secondary) sector and [1] for measuring this as a fall in its relative importance, i.e. its share of a country's output or employment, usually as the tertiary sector grows.
+
+@st 20 Harbourline Seafoods
+Harbourline Seafoods (HS) is a family business in the fishing town of Port Merrow. For 30 years the Duval family has operated two trawlers and sold the catch each morning at the town's fish market. New fishing quotas now limit the catch, and market prices often vary by more than 30% from one week to the next.
+Elise Duval has just completed a degree in food technology and wants HS to add more value to its catch. She has proposed two options:
+- Option 1: open a small processing unit that smokes, slices and vacuum-packs fish for delicatessens in the capital city, 200 km away.
+- Option 2: open a 40-seat seafood restaurant on the harbour front, where tourist visits have grown every year since 2019.
+The table shows how employment in Port Merrow has changed.
+| Sector | 2015 (% of local jobs) | 2025 (% of local jobs) |
+|---|---|---|
+| Primary | 34 | 21 |
+| Secondary | 18 | 16 |
+| Tertiary | 44 | 56 |
+| Quaternary | 4 | 7 |
+(a) Define the term *primary sector*. [2]
+(b) With reference to the table, explain **two** ways in which sectoral change in Port Merrow may affect HS. [4]
+(c) Explain **two** problems HS could face in starting the restaurant (Option 2). [4]
+(d) Recommend which option HS should choose. [10]
+= (a) The part of the economy that extracts or harvests natural resources [1], e.g. fishing, farming, mining or forestry [1].
+(b) Award [1] for each relevant use of the data and [1] for explaining its effect on HS, ×2, e.g.
+- The primary share of jobs fell from 34% to 21%: HS's core activity is in a shrinking sector, so crew may be harder to recruit and income from fishing is likely to keep falling under the quotas, which strengthens the case for adding value.
+- The tertiary share rose from 44% to 56%: more local activity is in services such as tourism, which supports demand for a harbour-front restaurant but also means more competition for staff and customers.
+- The secondary share is small and slightly falling (18% to 16%): there are few local processors, so Option 1 faces little local competition, but few workers have food-processing skills.
+(c) Award [1] for each problem identified and [1] for its explanation in the context of HS, ×2, e.g. the family has no hospitality experience; high set-up costs (kitchen equipment, harbour-front rent) must be financed; tourist demand is seasonal, causing cash-flow problems in winter; building a customer base against established restaurants; recruiting skilled chefs and waiting staff; meeting hygiene and licensing rules.
+(d) Indicative content.
+Option 1 (processing):
+- Uses Elise's food-technology knowledge, a key strength of the family.
+- Smoked, vacuum-packed fish keeps for longer, so HS is less exposed to weekly swings of over 30% in market prices; delicatessens provide steady, year-round demand in a much larger market.
+- But: investment in smoking and packing equipment and hygiene certification; transport costs over 200 km; dependence on a few wholesale buyers who may push prices down; output is still limited by the quotas.
+Option 2 (restaurant):
+- Tertiary jobs and tourist visits are growing, so demand is rising; a restaurant meal earns the highest added value per fish and gives HS direct contact with customers.
+- But: no hospitality experience; strong competition; seasonal demand; high rent and wage costs; a very different business needing new skills.
+Conclusion: either option can be recommended if justified, e.g. Option 1 because it builds on existing skills and reduces exposure to volatile prices, while Option 2 depends on seasonal tourism and skills the family lacks. Strong answers state what further information is needed (cost of each option, size of delicatessen demand, length of the tourist season).
+Level guide: 1–2 generic points with no use of the case; 3–4 description of one or both options with little use of the data; 5–6 some analysis of both options with some use of the case, weak or unsupported conclusion; 7–8 balanced analysis using case evidence and a conclusion with some justification; 9–10 balanced, well-integrated case evidence and a clear, well-justified recommendation.
+
+@st 18 Corvel Logistics
+Corvel Logistics is a parcel-delivery company in Ardenna with 1 400 employees. Last year Nadia Okafor, a warehouse supervisor, used her own time and the company's delivery data to build a route-planning app. A six-month trial at one depot gave the following results.
+| Measure | Before the trial | After the trial |
+|---|---|---|
+| Deliveries per driver per day (average) | 92 | 104 |
+| Fuel cost per delivery | \$0.85 | \$0.74 |
+| Late deliveries (% of all deliveries) | 6.0 | 3.5 |
+Corvel's chief executive now wants to create an "innovation lab". Twenty employees from across the company would spend one day a week on projects of their own, and the best ideas would receive up to \$50 000 of development funding each. Some managers are concerned: they estimate that the lab would cost about \$260 000 a year in lost working time, and they believe most projects will fail. Meanwhile, a rival delivery firm has offered Nadia a senior job if she brings her ideas with her.
+(a) Define the term *intrapreneur*. [2]
+(b) Calculate the percentage change in deliveries per driver per day during the trial. [2]
+(c) Explain **two** benefits to Corvel of encouraging intrapreneurs such as Nadia. [4]
+(d) Evaluate the chief executive's proposal to create the innovation lab. Refer to the key concept of creativity in your answer. [10]
+= (a) An employee [1] who behaves like an entrepreneur inside an existing organization, developing and leading new ideas, products or processes with the organization's resources [1].
+(b) (104 − 92) ÷ 92 × 100 [1] = 13.0% increase [1]. Accept 13%.
+(c) Award [1] for each benefit identified and [1] for its explanation using the case, ×2, e.g. higher productivity (deliveries per driver up about 13%); lower costs (fuel cost per delivery down from \$0.85 to \$0.74, about 13%); better service and reputation (late deliveries down from 6.0% to 3.5%); keeping talented staff such as Nadia, who might otherwise take her ideas to a rival; higher motivation across the workforce.
+(d) Indicative content.
+For the lab:
+- The trial shows what staff creativity can achieve: one employee's idea raised productivity, cut fuel costs and nearly halved late deliveries; if rolled out to all depots the savings could far exceed the lab's cost.
+- Employees understand Corvel's operations and customers, so their ideas are practical; a lab makes creativity systematic instead of relying on staff using their spare time.
+- It signals that Corvel values ideas, helping it retain people like Nadia, who has been approached by a rival.
+Against the lab:
+- About \$260 000 a year in lost working time plus up to \$50 000 per funded project; many projects will fail.
+- Results from one depot over six months may not be repeated across the company.
+- The great majority of the 1 400 employees will not be chosen and may feel excluded; selecting projects and protecting ideas needs management time.
+- Corvel could reward Nadia and roll out her app without creating a permanent lab.
+Conclusion: a justified judgement, e.g. go ahead with a one-year pilot with clear selection criteria and targets, reward Nadia's success immediately, and review the lab against measurable savings.
+Level guide: 1–2 little understanding, no use of the case; 3–4 some relevant points, one-sided, little case data; 5–6 points for and against with some use of the data, limited link to creativity; 7–8 balanced evaluation using the data and the concept of creativity, conclusion partly justified; 9–10 balanced, well-supported evaluation with an effective link to creativity and a clear, justified conclusion.
+
+@st 18 Lumen & Wick
+Amara Pillay, a chemistry teacher in the city of Selvara, set up Lumen & Wick as a sole trader a year ago. She makes scented soy-wax candles in her apartment and sells them online and at weekend craft markets. She started the business because she enjoys making candles and had noticed that gift shops in Selvara sold almost no eco-friendly candles. She used \$4 000 of her savings to start the business.
+| Quarter | Sales revenue (\$) | Total costs (\$) | Cash at end of quarter (\$) |
+|---|---|---|---|
+| 1 | 2 300 | 3 900 | 2 400 |
+| 2 | 3 800 | 4 100 | 2 100 |
+| 3 | 5 200 | 4 600 | 2 700 |
+| 4 | 9 100 | 6 900 | 4 900 |
+Amara works about 25 hours a week on the business on top of her teaching job. A department store has offered to stock her candles if she can supply 1 500 candles before the next holiday season. To do this she would need to rent a small workshop, and she is thinking of leaving teaching to run Lumen & Wick full time.
+(a) State **two** reasons why Amara started Lumen & Wick. [2]
+(b) Calculate Lumen & Wick's profit for its first year. [2]
+(c) Using the data, explain **two** problems Lumen & Wick has faced as a start-up. [4]
+(d) Recommend whether Amara should leave teaching to run Lumen & Wick full time. [10]
+= (a) Award [1] each for: she enjoys making candles (a hobby or passion); she spotted a gap in the market for eco-friendly candles.
+(b) Revenue = 2 300 + 3 800 + 5 200 + 9 100 = \$20 400; costs = 3 900 + 4 100 + 4 600 + 6 900 = \$19 500 [1]. Profit = \$20 400 − \$19 500 = \$900 [1].
+(c) Award [1] for each problem identified and [1] for its explanation using the data, ×2, e.g.
+- Building a customer base: costs exceeded revenue in quarters 1 and 2 (losses of \$1 600 and \$300) while the business was unknown.
+- Limited finance and cash: cash fell from the \$4 000 of savings to \$2 100 by the end of quarter 2, leaving little to fund growth.
+- Seasonal or uneven demand: revenue jumped to \$9 100 in quarter 4, probably because of holiday gift buying, which makes planning difficult.
+- Lack of time and capacity: 25 hours a week alongside teaching and production in an apartment limit output.
+(d) Indicative content.
+For leaving teaching:
+- Revenue has grown every quarter, from \$2 300 to \$9 100 (almost four times); the business became profitable from quarter 3.
+- The department-store order (1 500 candles) could greatly raise sales and brand awareness; full-time work and a workshop would provide the capacity to meet it.
+- Non-financial rewards: independence and doing work she enjoys.
+Against leaving teaching:
+- Profit for the whole year was only \$900, far below a teacher's salary; quarter 4 may be a seasonal peak rather than a trend.
+- Renting a workshop raises fixed costs; as a sole trader she has unlimited liability, and cash is only \$4 900.
+- The store order may be a one-off, and relying on one big buyer is risky; she would lose a secure income.
+Conclusion: a justified recommendation, e.g. accept the store order but keep teaching (perhaps part-time) for another year to test whether growth continues outside the holiday season; or leave only if the store offers a longer-term contract.
+Level guide: 1–2 generic points, no use of the case; 3–4 one-sided answer with limited use of the data; 5–6 arguments on both sides with some use of the data, weak conclusion; 7–8 balanced analysis of the data and the store offer, conclusion with some justification; 9–10 balanced, data-based analysis with a clear recommendation justified by the evidence (e.g. noting the seasonal quarter 4 and the low annual profit).
+
+@st 22 Brannock Valley heritage mine
+For over a century the Brannock Valley in Kestria depended on coal mining. The last mine closed in 2019: the remaining coal had become expensive to extract, and power stations had switched to gas, wind and solar energy. About 2 300 jobs were lost, and unemployment in the valley is now 11%, compared with 5% nationally.
+Rhian Morgan, a former mining engineer, plans to turn the old Brannock Colliery into a heritage attraction with underground tours led by former miners, a museum and a café. Set-up costs are estimated at \$2.8 million. Rhian expects 60 000 visitors a year and plans to employ 45 people, most of them local. The government offers grants covering up to 40% of the set-up costs of projects that create jobs in former mining areas, but only if a detailed safety plan for the underground tours is approved. A national road scheme will cut the drive from the capital to the valley from three hours to under two. Some residents, however, say they would prefer the valley to "look forward rather than back".
+(a) Define the term *tertiary sector*. [2]
+(b) Explain **two** reasons for the decline of coal mining in the Brannock Valley. [4]
+(c) Using a STEEPLE framework, analyse **two** external factors that may affect Rhian's project. [6]
+(d) Discuss whether Rhian should go ahead with the heritage attraction. [10]
+= (a) The part of the economy that provides services rather than goods [1], e.g. tourism, retail, banking or transport [1].
+(b) Award [1] for each reason identified and [1] for its explanation, ×2, e.g.
+- Rising costs: the remaining coal was expensive to extract, so the mines could not sell coal at a competitive price.
+- Falling demand: power stations switched to gas, wind and solar energy, a technological and environmental change that reduced the need for coal.
+Accept other relevant reasons, e.g. environmental regulation of coal use.
+(c) For each of two factors: [1] for identifying a relevant factor in the correct STEEPLE category and up to [2] for analysing its effect on the project using the case, e.g.
+- Political: the grant could cover up to \$1.12 million (40% of \$2.8 million), leaving Rhian to raise \$1.68 million, but it depends on approval of the safety plan.
+- Economic: high unemployment (11%) means local workers are available, but low local incomes limit spending by local visitors.
+- Social: former miners give the tours authenticity and residents may value the heritage, but some prefer the valley to "look forward rather than back".
+- Technological/infrastructure: the road scheme cuts travel time from the capital to under two hours, widening the market for day visitors.
+- Legal: health and safety law for underground tours raises costs and may delay opening.
+- Environmental or ethical: the site may need clean-up; the miners' history must be presented respectfully.
+(d) Indicative content.
+For going ahead:
+- Creates 45 jobs in an area with 11% unemployment, which also helps secure the government grant.
+- A distinctive attraction with authentic guides; the shift towards tertiary activity suits tourism.
+- Better road access widens the market; the grant could reduce the finance needed to \$1.68 million.
+Against going ahead:
+- High set-up costs and uncertain visitor numbers: the forecast of 60 000 visitors a year is Rhian's estimate, not tested demand.
+- Tourism is seasonal and sensitive to economic conditions; underground tours carry safety risks and strict regulation; the grant is not guaranteed.
+- Some local opposition could affect recruitment and reputation.
+Conclusion: a justified judgement, e.g. go ahead only after market research supports the visitor forecast and the grant is confirmed, possibly opening the museum and café first and adding underground tours once the safety plan is approved.
+Level guide: 1–2 generic points, no use of the case; 3–4 one-sided or descriptive, limited case use; 5–6 arguments on both sides with some use of the case, weak conclusion; 7–8 balanced discussion using case information (grant, unemployment, road scheme), conclusion partly justified; 9–10 balanced, well-supported discussion with a clear, justified conclusion that considers conditions or timing.
+
+@st 12 Highmoor Roasters
+Highmoor Roasters, a small business in Norhaven, buys green (unroasted) coffee beans from importers, roasts them in a gas-fired roaster and sells the roasted coffee in two ways: in bulk to local cafés, and in 250 g bags through its own website. The owner, Callum Reid, worked as a barista for ten years before starting the business. He now employs two roasters and a part-time packer. Website customers pay by card when they order, but each bag has to be posted separately, so packaging and delivery cost much more than for café orders. The table shows figures per kilogram of roasted coffee sold.
+| Per kg of roasted coffee | Cafés (bulk) | Website (250 g bags) |
+|---|---|---|
+| Selling price | \$24.00 | \$48.00 |
+| Green coffee beans | \$11.00 | \$11.00 |
+| Gas for roasting | \$0.80 | \$0.80 |
+| Packaging and delivery | \$1.50 | \$6.50 |
+| Monthly sales (kg) | 600 | 150 |
+The roaster can produce at most 750 kg a month. Callum wants to grow the website business, but the cafés buy every week, pay within 30 days and recommend Highmoor's coffee to their own customers.
+(a) Identify **one** human resource and **one** physical resource used by Highmoor Roasters. [2]
+(b) Calculate the added value per kg for each sales channel. [2]
+(c) Explain **two** ways in which Highmoor could increase the added value of the coffee it sells to cafés. [4]
+(d) Explain **one** reason why Callum should not switch all of Highmoor's output to website sales. [4]
+= (a) [1] for a human resource, e.g. the roasters' skills, the packer, Callum's management. [1] for a physical resource, e.g. the roaster, the premises, the green coffee beans.
+(b) Cafés: \$24.00 − (\$11.00 + \$0.80 + \$1.50) = \$10.70 per kg [1]. Website: \$48.00 − (\$11.00 + \$0.80 + \$6.50) = \$29.70 per kg [1].
+(c) Award [1] for each method and [1] for explaining how it raises added value, ×2, e.g. raise the price by offering exclusive house blends, single-origin or ethically sourced coffee that cafés can promote; include extra services such as barista training; reduce input costs by buying green beans in larger quantities or directly from farms; cut packaging and delivery costs with reusable bulk containers.
+(d) Award [1] for a relevant reason, [1] for applying it to Highmoor and up to [2] for explaining the consequences, e.g. website demand is unproven: sales would have to rise from 150 kg to 750 kg a month (five times the current level) to replace the 600 kg now sold to cafés, needing heavy marketing spending; meanwhile Highmoor would lose regular weekly orders, prompt payment and the free promotion the cafés provide, so total sales and cash flow could fall.
+
+@st 18 Tavira Bikes
+Tavira Bikes assembles electric bicycles in the city of Belmora. It buys frames, batteries and motors from suppliers, assembles and tests the bikes in its own factory, and sells them through 60 independent bike shops. After the city opened 80 km of new cycle lanes, orders rose sharply.
+| | 2024 | 2025 |
+|---|---|---|
+| Orders received (bikes) | 5 200 | 7 800 |
+| Bikes delivered | 5 150 | 6 400 |
+| Average customer waiting time (weeks) | 2 | 7 |
+| Assembly workers | 40 | 41 |
+The operations manager says the factory could make 8 000 bikes a year with 12 more trained assemblers, but the human resources manager reports that trained assemblers are hard to find and take three months to train. The finance manager warns that holding more batteries in stock would use most of the company's cash. Meanwhile, the marketing manager wants to launch a new cargo e-bike for families and delivery firms next year, and several bike shops have complained about long waiting times.
+(a) Outline the role of the human resources function at Tavira Bikes. [2]
+(b) Calculate the percentage increase in orders received from 2024 to 2025. [2]
+(c) Explain how **two** business functions at Tavira Bikes depend on each other in responding to the rise in orders. [4]
+(d) Discuss whether Tavira Bikes should launch the cargo e-bike next year. [10]
+= (a) Human resources plans the workforce: recruiting, selecting and training staff [1], e.g. finding and training the 12 extra assemblers the factory needs [1].
+(b) (7 800 − 5 200) ÷ 5 200 × 100 [1] = 50% [1].
+(c) Award up to [2] for each well-explained link between two named functions, e.g. operations cannot raise output to 8 000 bikes until human resources recruits and trains 12 assemblers (three months); operations needs finance to fund extra battery stock, but finance warns this would use most of the cash; marketing's sales promises and new launch depend on operations having the capacity to deliver.
+(d) Indicative content.
+For launching:
+- Cycling is growing in Belmora (new cycle lanes, orders up 50%); a cargo e-bike targets new segments (families, delivery firms) and spreads risk across products.
+- Launching early could give Tavira a first-mover advantage before rivals.
+Against launching next year:
+- Tavira cannot meet current demand: 1 400 orders were not delivered in 2025 (7 800 orders, 6 400 deliveries) and waiting times rose from 2 to 7 weeks; shops are already complaining.
+- Trained assemblers are scarce and take three months to train, and extra stock would use most of the cash, so a new model would stretch operations, people and finance further.
+- Further delays could damage relationships with the 60 shops and the brand.
+Conclusion: a justified judgement, e.g. delay the launch until capacity reaches about 8 000 bikes a year, or launch in small numbers through pre-orders once waiting times fall; this shows how the functions must work together.
+Level guide: 1–2 generic points, no use of the case; 3–4 one-sided, little use of the data; 5–6 points for and against with some use of the data, weak conclusion; 7–8 balanced discussion using the data and the links between functions, conclusion partly justified; 9–10 balanced, well-supported discussion with a clear, justified conclusion (e.g. conditions or timing for the launch).
+
+@st 10 PJ Additive
+After 18 years as an engineer at an aircraft-parts factory in Halvik, Pieter Janssen was made redundant when the factory moved its production to a lower-cost country. He used his redundancy payment of \$35 000 to set up PJ Additive. Using three industrial 3D printers, the business makes small batches of replacement parts for vintage cars and old farm machinery, designed to each customer's specification. Pieter also runs paid online workshops that teach hobbyists how to design parts with 3D-modelling software.
+In its first year PJ Additive had 64 customers, most of whom found it through an online forum for vintage-car owners. Pieter works alone: he spends about a third of his time on design, a third on printing and finishing parts, and a third on administration, marketing and emails. Some customers have complained about slow replies, and Pieter has had little time to look for new customers.
+(a) With reference to PJ Additive, outline why a business can operate in more than one sector of the economy. [2]
+(b) Explain **two** reasons why Pieter started PJ Additive. [4]
+(c) Explain **two** problems PJ Additive faces as a new business. [4]
+= (a) Making the parts is manufacturing, which is secondary-sector activity [1]; designing parts and running online workshops are services (tertiary, and the knowledge-based design teaching could be seen as quaternary) [1].
+(b) Award [1] for each reason and [1] for its explanation from the case, ×2, e.g. he needed a new source of income and security after redundancy, with few similar jobs as manufacturing moved abroad; he could use his engineering skills and experience; he spotted a gap in the market, since parts for vintage cars and old machinery are no longer made; independence or interest in the work.
+(c) Award [1] for each problem and [1] for its explanation from the case, ×2, e.g. limited time and capacity because he works alone, causing slow replies that may damage his reputation; a narrow customer base that depends on one online forum, with no time for marketing; limited finance after spending the redundancy payment on equipment; administration and business skills that an engineer may lack.

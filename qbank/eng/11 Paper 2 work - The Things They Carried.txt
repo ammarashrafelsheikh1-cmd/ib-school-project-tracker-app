@@ -1,0 +1,466 @@
+title: The Things They Carried (Tim O'Brien)
+subject: IB English A: Language and Literature HL · Paper 2 literary work
+note: Questions test knowledge of the stories, characters, structure and metafictional choices, and how to use them in a comparative essay. "O'Brien" means the author; "Tim" or "the narrator" means the character who shares his name.
+intro: A cycle of linked stories (1990) narrated by a fictional "Tim O'Brien", a middle-aged writer remembering the men of Alpha Company in Vietnam.
+intro: Central idea: "story-truth" can be truer than "happening-truth". Stories keep the dead alive and let the living carry what they cannot put down.
+intro: Key techniques: catalogues and lists, repetition and retelling, non-linear structure, shifts between third and first person, metafiction, dark humour, irony and understatement.
+intro: Burdens are physical and emotional: weapons and rations, but also fear, guilt, love, memory and shame.
+
+@mc
+What kind of work is The Things They Carried?
+A. A conventional novel with a single, chronological plot
+B. A factual memoir that reports events exactly as they happened
+C. A cycle of linked stories narrated mainly by a fictional "Tim O'Brien"
+D. An anthology of unrelated stories told by different soldiers
+= C | The stories share characters and a narrator, move back and forth in time and comment on each other. The blurred line between memoir and fiction is itself one of the book's subjects.
+
+@mc
+What does Lieutenant Jimmy Cross carry that distracts him in the title story?
+A. Letters and photographs from Martha, a college student he loves, and a pebble she sent him
+B. A diary in which he records the platoon's movements and casualties
+C. His grandfather's hunting hatchet and an illustrated New Testament
+D. His girlfriend's pantyhose, which he ties around his neck before patrols
+= A | Cross's daydreams about Martha pull him away from the war. After Ted Lavender is killed, he blames himself and burns her letters and photographs. The hatchet, New Testament and pantyhose belong to Kiowa and Henry Dobbins.
+
+@mc
+What is the pebble that Jimmy Cross carries?
+A. A stone Martha found on the Jersey shore, where land meets water at high tide, and sent him in a letter
+B. A smooth stone Kiowa gave him from a riverbank, which he keeps for luck
+C. A stone from his family's garden, carried as a reminder of home
+D. A pebble from the place where Ted Lavender was killed, kept as a memorial
+= A | Martha writes that she picked it up where the land touched the water, a place where things come together but also separate. For Cross it becomes a symbol of a closeness that exists mainly in his imagination.
+
+@mc
+How is Ted Lavender killed in the title story?
+A. He steps on a booby-trapped artillery round while playing catch.
+B. He drowns while the platoon crosses a river on patrol.
+C. He is hit during a night mortar attack on a field beside a river.
+D. He is shot in the head on his way back from relieving himself.
+= D | Lavender's sudden, almost casual death is told and retold through the story and becomes the turning point for Jimmy Cross's sense of responsibility. The booby-trapped round and the mortar attack belong to the deaths of Curt Lemon and Kiowa.
+
+@mc
+What does Jimmy Cross do after Ted Lavender's death?
+A. He asks for a transfer away from the front line and leaves the platoon.
+B. He writes to Martha asking her to marry him after the war.
+C. He burns Martha's letters and photographs and resolves to be a stricter leader.
+D. He sends the pebble and Martha's letters to Lavender's family.
+= C | Cross tries to replace love and fantasy with discipline and procedure, but the book suggests that his guilt is something he will keep carrying.
+
+@mc
+In the title story, what is significant about the way O'Brien lists what the soldiers carry?
+A. The lists show that the soldiers' physical loads matter more to the story than their feelings.
+B. The lists are mainly comic, mocking the army's obsession with equipment and procedure.
+C. The lists take the place of a plot, since nothing actually happens in the title story.
+D. Precise lists of weights and equipment sit beside intangible burdens such as fear, grief and love, suggesting the emotional weight cannot be measured.
+= D | The catalogue contrasts measurable loads with immeasurable ones, and the repeated verb "carried" gathers literal and figurative meanings. The story does have a central event, Lavender's death, so the lists work alongside the plot rather than replacing it.
+
+@mc
+Which of the following does Kiowa carry?
+A. The platoon's radio and a supply of condoms
+B. An illustrated New Testament, moccasins and his grandfather's hunting hatchet
+C. Comic books and the medic's kit
+D. A slingshot and a diary
+= B | Kiowa's items reflect his Christian faith and his Native American heritage. His moccasins return in "Field Trip", when the narrator goes back to the field where Kiowa died. The other items are carried by other men in the platoon.
+
+@mc
+What does Henry Dobbins wear around his neck as a comforter?
+A. His girlfriend's pantyhose
+B. A string of good-luck charms sent from home
+C. A rosary given to him by his mother
+D. His dog tags and a lock of his girlfriend's hair
+= A | In "Stockings", Dobbins keeps wearing them even after his girlfriend leaves him, believing the magic still works. The detail shows how soldiers cling to talismans in a world they cannot control.
+
+@mc
+In the title story, the narrator names "the soldier's greatest fear". What is it, and which later story returns to it?
+A. The fear of blushing, of being shamed in front of others, which returns in "On the Rainy River"
+B. The fear of being captured, which returns in "Sweetheart of the Song Tra Bong"
+C. The fear of dying alone in the dark, which returns in "In the Field"
+D. The fear of going home changed, which returns in "Speaking of Courage"
+= A | The title story says men killed and died because they were embarrassed not to. The narrator later confesses the same motive for going to war in "On the Rainy River", so shame links the soldiers' courage to his own.
+
+@mc
+In "On the Rainy River", why does the narrator drive north towards the Canadian border in the summer of 1968?
+A. He has been told to report to an army training camp in the north.
+B. He is visiting an old family friend who owns a fishing lodge.
+C. He has received his draft notice and is thinking of fleeing to Canada to avoid the war.
+D. He has deserted from basic training and is hiding from the military police.
+= C | The story is presented as a confession of a moral failure: the narrator believes the war is wrong but cannot bring himself to resist it. Before the trip he has been working at a meatpacking plant in his hometown.
+
+@mc
+Who is Elroy Berdahl in "On the Rainy River"?
+A. The narrator's father, who quietly encourages him to enlist
+B. The elderly owner of the Tip Top Lodge, who quietly gives the narrator space to decide
+C. A retired soldier who warns him about what the war will do to him
+D. A local draft-board official who follows him towards the border
+= B | Berdahl never asks direct questions. On their fishing trip he takes the narrator close to the Canadian shore, a silent test that forces a decision.
+
+@mc
+How does "On the Rainy River" end?
+A. The narrator returns home and goes to the war, concluding "I was a coward. I went to the war."
+B. The narrator crosses into Canada and stays there until the war is over.
+C. The narrator decides to stay at the Tip Top Lodge until he is called up.
+D. The narrator is stopped by the border police and sent home.
+= A | The ending inverts the usual idea of courage: going to war was cowardice, because he went out of shame and fear of what others would think.
+
+@mc
+Why, according to "On the Rainy River", does the narrator finally go to the war?
+A. Because, after long thought, he decides the war is just
+B. Because he is embarrassed not to, afraid of his community's judgement
+C. Because he wants material for the war stories he plans to write
+D. Because Elroy Berdahl persuades him that running away would be wrong
+= B | The narrator says he would go to the war, would kill and maybe die, because he was embarrassed not to. Social pressure, not conviction, drives his choice, and Berdahl never tells him what to do.
+
+@mc
+How does Curt Lemon die in "How to Tell a True War Story"?
+A. He is shot by a sniper while standing watch at night.
+B. He steps on a booby-trapped artillery round while playing catch with Rat Kiley using a smoke grenade.
+C. He drowns in the river during the monsoon rains.
+D. He is hit in a mortar attack on the field where the platoon camps.
+= B | The absurd, almost playful circumstances of his death are told several times, with the sunlight and the trees, which shows how memory keeps returning to the moment.
+
+@mc
+In "The Dentist", what does Curt Lemon do after fainting during an army dental inspection?
+A. He refuses all further dental treatment and is mocked by the platoon for weeks.
+B. He goes back that night and insists on having a healthy tooth pulled, to prove he is not afraid.
+C. He asks Rat Kiley to treat his teeth instead of the army dentist.
+D. He complains about the dentist and is moved to another unit.
+= B | Lemon's need to erase his embarrassment links to the book's idea that soldiers fear shame more than pain. The story also complicates the narrator's mourning for Lemon: he admits he did not much like him.
+
+@mc
+What does Rat Kiley do to a baby water buffalo after Curt Lemon's death?
+A. He refuses to let anyone hurt it, in a gesture of mercy.
+B. He tortures and shoots it in a fit of grief and rage while the others watch.
+C. He kills it with a single shot to end its suffering.
+D. He leads it back to the village and leaves it with an old farmer.
+= B | The disturbing scene shows grief turning into violence, and nobody stops him. O'Brien refuses to give the scene a moral or explain it away.
+
+@mc
+According to "How to Tell a True War Story", what is true of a true war story?
+A. It teaches a clear lesson about right and wrong.
+B. It should leave readers inspired by the soldiers' courage.
+C. It must keep exactly to the facts as they happened.
+D. It is never moral; if it seems to uplift you, you have been told a lie.
+= D | The narrator rejects heroic, uplifting war stories. Truth lies in contradiction, gut feeling and the refusal of easy lessons, and he admits that the facts themselves may be changed.
+
+@mc
+Who tells the story of Mary Anne Bell in "Sweetheart of the Song Tra Bong"?
+A. Mitchell Sanders, who insists the story is entirely accurate
+B. The narrator, who saw the events himself at the medical post
+C. Jimmy Cross, in a letter he never sends to Martha
+D. Rat Kiley, whose reputation for exaggeration makes the story's reliability uncertain
+= D | The layers of storytelling (Rat telling, Mitchell Sanders objecting to how he tells it, the narrator retelling) make the tale a story about storytelling as well as about war's power to transform.
+
+@mc
+What happens to Mary Anne Bell in "Sweetheart of the Song Tra Bong"?
+A. She is absorbed by the war, joins the Green Berets on ambushes and finally disappears into the mountains.
+B. She marries Mark Fossie and returns safely to Cleveland Heights.
+C. She is captured by enemy soldiers and released in a prisoner exchange.
+D. She stays at the medical post as a nurse until the end of the war.
+= A | In the final image she still wears her culottes and pink sweater, now with a necklace of human tongues: innocence and horror together. The story suggests that the war can change anyone and complicates ideas of innocence and gender.
+
+@mc
+In "The Man I Killed", how does the narrator respond to the body of the young Vietnamese soldier?
+A. He talks to Kiowa at length, explaining why he threw the grenade.
+B. He searches the body for maps and documents to report to Jimmy Cross.
+C. He stares at the body and imagines the young man's whole life, from childhood to his studies.
+D. He looks away at once and refuses to go back to the trail.
+= C | The repeated physical details and the imagined biography show shock and guilt. Kiowa's attempts to comfort him ("Tim, it's a war") get no reply.
+
+@mc
+In "Ambush", what question does the narrator's daughter Kathleen ask, and how does he answer at the time?
+A. "Were you scared?" He tells her he was never afraid.
+B. "Did you ever kill anyone?" He tells her "Of course not."
+C. "Why did you go?" He tells her he believed in the cause.
+D. "Do you miss your friends?" He changes the subject.
+= B | The lie protects her, and the story that follows is the truthful answer, addressed to her as if she were grown up. The scene raises the question of what adults owe children about violence.
+
+@mc
+At the end of "Good Form", the narrator imagines Kathleen asking whether he ever killed anybody. What does he say he can answer?
+A. That he can say, honestly, "Of course not", or say, honestly, "Yes"
+B. That he will tell her the truth only when she is old enough to understand it
+C. That he must say "Yes", because the story-truth requires it
+D. That he will refuse to answer, since no answer could be true
+= A | Both answers are "honest" because one fits the happening-truth and the other the story-truth. The ending looks back to "Ambush" and shows the book's idea of truth at work.
+
+@mc
+In "Speaking of Courage", what does Norman Bowker do on the Fourth of July after returning home?
+A. He marches in the town's Independence Day parade.
+B. He visits Kiowa's family to tell them how Kiowa died.
+C. He drives his father's car around a lake again and again, imagining conversations he cannot have.
+D. He gives a speech about the war at the local veterans' hall.
+= C | The circling car is an image of a man stuck in a loop, unable to tell his story to anyone. The holiday's patriotic setting adds irony.
+
+@mc
+What happened to Kiowa, as recalled in "Speaking of Courage" and "In the Field"?
+A. He sank into the mud of a riverside field, used as a latrine, during a night mortar attack.
+B. He was shot during an ambush on a mountain trail.
+C. He drowned while the platoon crossed the river at night.
+D. He was killed by a booby trap in an abandoned village.
+= A | The undignified death in a "shit field" is one of the book's most important events, retold from several perspectives.
+
+@mc
+In "Speaking of Courage", Norman Bowker imagines explaining why he did not win the Silver Star. What reason does he give himself?
+A. He was wounded early in the attack and could not reach Kiowa.
+B. He stayed with the radio, as he had been ordered to.
+C. He was too far away in the dark to see what had happened.
+D. When he grabbed Kiowa in the mud, the smell overwhelmed him and he let go.
+= D | Bowker's private shame centres on a moment of physical revulsion. "Notes" later reveals that this failure was the narrator's invention, which shifts the guilt towards the narrator himself.
+
+@mc
+In "Notes", what does the narrator reveal about Norman Bowker?
+A. Bowker asked never to be written about, and the narrator agreed.
+B. Bowker never existed and was invented to stand for all returning veterans.
+C. Bowker sent him a long letter about failing to find meaning after the war, suggesting a story, and later hanged himself in a YMCA locker room.
+D. Bowker went back to Vietnam years later and settled there.
+= C | "Notes" exposes the making of "Speaking of Courage". The narrator also admits that Bowker's failure to save Kiowa was his own addition to the story.
+
+@mc
+In "In the Field", why does a young soldier blame himself for Kiowa's death?
+A. He fell asleep on guard duty during the attack.
+B. He let go of Kiowa when he tried to pull him out of the mud.
+C. He chose the field as the place to camp for the night.
+D. He switched on a flashlight to show Kiowa a photograph of his girlfriend and believes it drew the mortar fire.
+= D | The story spreads responsibility across several men, including Jimmy Cross, who led the platoon into the field, and Azar, who joked about the death. Blame becomes shared and diffused.
+
+@mc
+What does Jimmy Cross do in "In the Field" as the men search for Kiowa's body?
+A. He blames the young soldier with the flashlight and reports him.
+B. He calls off the search until the river goes down, to keep the men safe.
+C. He mentally composes a letter to Kiowa's father and wrestles with his own responsibility for camping in the field.
+D. He tells the men that Kiowa's death was nobody's fault but the enemy's.
+= C | Cross's struggle shows a leader trying to accept responsibility while knowing that, in war, blame is everywhere and nowhere.
+
+@mc
+In "Good Form", what does the narrator admit and claim?
+A. That every detail of the book is literally true, though the order has changed
+B. That almost everything is invented, but that "story-truth is truer sometimes than happening-truth"
+C. That he never served in Vietnam and learned about the war from friends
+D. That he has changed only the soldiers' names, to protect their families
+= B | This metafictional confession asks readers to value emotional truth over factual accuracy. It changes how we read every earlier story.
+
+@mc
+In "Good Form", how does the narrator describe his responsibility for the young man's death in contrasting ways?
+A. He says he was ordered to kill him and was only following orders.
+B. He first says he did not kill him but was present, "and my presence was guilt enough", and later offers a version in which he did.
+C. He says that Azar killed the man while he only watched.
+D. He says the man was killed by artillery fire, not by any soldier.
+= B | Presenting contradictory versions shows that guilt is not only about what literally happened. The emotional truth of responsibility stays the same in every version.
+
+@mc
+In "Field Trip", what does the narrator do when he returns to Vietnam with his daughter?
+A. He leaves a letter for Kiowa's father at the edge of the field.
+B. He buries Kiowa's hunting hatchet beside the river.
+C. He finds the grave of the young man he killed and stands beside it.
+D. He wades into the field where Kiowa died and places Kiowa's moccasins in the mud.
+= D | The quiet ritual is an attempt at closure. Kathleen's puzzled view of her father shows the gap between generations in understanding the war.
+
+@mc
+In "The Lives of the Dead", who is Linda?
+A. The narrator's older sister, who still lives in Minnesota
+B. A nurse at the medical post in "Sweetheart of the Song Tra Bong"
+C. A Vietnamese girl who danced among the ruins of a burned village
+D. A girl the narrator loved when he was nine, who died of a brain tumour
+= D | The final story links the deaths in Vietnam to the narrator's first experience of death. In his dreams and stories Linda remains alive, which shows the power of storytelling.
+
+@mc
+What does the narrator conclude about storytelling at the end of "The Lives of the Dead"?
+A. That, as an adult writer, he is trying to save his childhood self with a story
+B. That stories can never make up for the people he has lost
+C. That he writes these stories mainly so that Kathleen will understand the war
+D. That telling the story has finally let him stop dreaming about Linda
+= A | The closing image ("Tim trying to save Timmy's life with a story") joins the child and the adult narrator. Storytelling becomes a way of surviving and of keeping the dead, and the younger self, alive.
+
+@mc
+In "Spin", which disturbing event involving Azar is described?
+A. Azar steals Kiowa's moccasins and refuses to give them back.
+B. Azar refuses to help search the field for Kiowa.
+C. Azar shoots a baby water buffalo after a friend's death.
+D. Azar straps Ted Lavender's adopted puppy to a Claymore mine and detonates it.
+= D | The casual cruelty, followed by Azar's "I mean, Christ, I'm just a boy", shows how the war damages young men's moral sense. The water buffalo belongs to Rat Kiley's story.
+
+@mc
+What do Dave Jensen and Lee Strunk agree in "Friends"?
+A. To share their rations equally for the rest of their tour
+B. That if either is badly wounded, facing life in a wheelchair, the other will kill him
+C. To desert together at the end of the year
+D. To write to each other's families if either dies
+= B | When Strunk loses a leg he begs Jensen not to kill him, and Jensen is relieved when he hears Strunk has died. The story exposes how pacts made in fear collapse in reality.
+
+@mc
+Why does Dave Jensen break his own nose in "Enemies"?
+A. To be sent home on medical grounds
+B. To make things even with Lee Strunk, whose nose he broke in a fight over a missing jackknife
+C. As a punishment ordered by Jimmy Cross
+D. After losing a bet with Rat Kiley
+= B | Jensen's paranoia and guilt show how fear and violence turn inward among the soldiers themselves.
+
+@mc
+In "The Ghost Soldiers", why does the narrator want revenge on Bobby Jorgenson?
+A. Jorgenson read his letters from home aloud to the platoon.
+B. Jorgenson made jokes about Kiowa's death.
+C. Jorgenson, the new medic, treated his second gunshot wound badly, failing to treat him for shock, and the wound became infected.
+D. Jorgenson reported him to Jimmy Cross for cowardice.
+= C | The revenge plot shows the narrator becoming cruel and then ashamed, a further step in his moral confusion.
+
+@mc
+What happens to Rat Kiley in "Night Life"?
+A. He volunteers for every night ambush to prove his courage.
+B. He is killed during a night patrol in the mountains.
+C. He refuses to go on patrol and is arrested by the military police.
+D. Overwhelmed by fear and sleeplessness, he shoots himself in the foot to be sent away from the war.
+= D | Rat's breakdown shows the psychological cost of constant fear, and the men's sympathetic response suggests they understand. The narrator was not there and tells it secondhand.
+
+@mc
+In "Love", what does Jimmy Cross ask when he visits the narrator many years after the war?
+A. To be shown as a good, brave platoon leader, and for something private not to be mentioned
+B. For the narrator's help in writing to Ted Lavender's family at last
+C. For the narrator to stop writing about the platoon altogether
+D. For the story of Kiowa's death to be told without changing anything
+= A | Cross's request shows his vulnerability and his wish for dignity. By writing the story, request included, the narrator breaks a promise: storytelling has ethical costs.
+
+@mc
+What is the main effect of O'Brien retelling events such as Ted Lavender's and Kiowa's deaths several times across the book?
+A. It mimics the way traumatic memories return, and each retelling adds a new perspective, guilt or detail.
+B. It establishes a clear chronological sequence, so readers can follow events in the order they happened.
+C. It settles the facts of each death beyond doubt, so readers know exactly what took place.
+D. It shows that the soldiers grew indifferent to death once they had seen it many times.
+= A | Retelling is central to the book's structure. Each return shows memory and storytelling as ongoing processes rather than finished accounts, and the versions often disagree.
+
+@mc
+The narrator is named "Tim O'Brien" and shares many details with the author. Why is this an important authorial choice?
+A. It signals that the book is a factual memoir, so every event can be taken as literally true.
+B. It lets O'Brien distance himself completely from the events, since the narrator is clearly someone else.
+C. It blurs fiction and memoir, so readers cannot be sure what "happened", which enacts the book's argument about story-truth.
+D. It is a convention of war writing that has little effect on how the stories are read.
+= C | The book itself admits invention ("Good Form"), so the shared name cannot be taken as proof that events happened. The overlap makes readers question what truth means in war writing.
+
+@mc
+How do the soldiers use language to cope with death, according to the title story?
+A. They speak of death in formal, respectful terms, as their officers expect.
+B. They avoid mentioning death at all, as if silence could keep it away.
+C. They use a hard, slangy vocabulary ("greased", "offed", "zapped") and dark jokes to make death seem smaller.
+D. They describe each death in full detail, to make sure no one forgets it.
+= C | The narrator explains that they used a hard vocabulary to contain the terror. This links to the book's interest in how words shape experience.
+
+@sa 2
+Explain the double meaning of "carried" in the title story.
+= Literally, it lists physical loads: weapons, rations, letters, equipment, with specific weights [1]. Figuratively, it includes emotional burdens: fear, grief, love, guilt and the reputation of not being a coward, which the soldiers "carried" in a different and heavier way [1].
+
+@sa 3
+Explain how O'Brien uses Jimmy Cross's love for Martha in the title story.
+= Award up to [3]:
+- Martha represents escape, innocence and home; Cross's daydreams about her contrast with the war's reality [1].
+- His distraction is linked to Lavender's death, so love becomes a source of guilt [1].
+- Burning the letters is a symbolic attempt to remove a burden, but the narrative suggests that guilt cannot be burned, so Cross carries it for life [1].
+
+@sa 2
+Explain how "On the Rainy River" redefines courage and cowardice.
+= Conventionally, going to war is brave and fleeing is cowardly [1]. The narrator reverses this: he went to war because he was too ashamed to resist social pressure, so "I was a coward. I went to the war" makes conformity the real cowardice [1].
+
+@sa 2
+Explain the significance of Elroy Berdahl's silence.
+= He never asks the narrator what is wrong or tells him what to do, which gives him the dignity of making his own choice [1]. By taking him close to the Canadian shore, Berdahl creates a silent test that forces the narrator to face his decision, so his silence is a form of understanding and care [1].
+
+@sa 3
+Explain how the opening line "This is true." works in "How to Tell a True War Story".
+= Award up to [3]:
+- It claims authority and factual accuracy [1].
+- The story then questions what "true" means, contradicting itself and admitting invention [1].
+- So the opening becomes ironic: it prepares readers to accept a different kind of truth, emotional rather than factual [1].
+
+@sa 2
+Explain why the narrator says that a true war story is "never moral".
+= Real war experience is chaotic, contradictory and often senseless, so neat moral lessons falsify it [1]. Stories that uplift readers or praise virtue risk glamorising war, so refusing a moral is a form of honesty and protest [1].
+
+@sa 2
+Explain how the older woman who speaks to the narrator after a reading (in "How to Tell a True War Story") comments on the reader's role.
+= She is moved by the baby water buffalo and tells him to put the war behind him, missing that, for the narrator, it was a love story about Rat Kiley's grief for Curt Lemon [1]. The narrator suggests that readers can fail to listen and see only the obvious violence, so the episode challenges readers of the book to listen more carefully [1].
+
+@sa 2
+Explain what Mary Anne Bell's transformation suggests about war.
+= She arrives innocent and girlish (culottes, a pink sweater) and is last seen still wearing them with a necklace of human tongues [1]. Her story suggests that the war can transform anyone, regardless of gender or innocence, and it challenges the idea that only soldiers are changed by war [1].
+
+@sa 2
+Explain the effect of the narrator imagining the life of the man he killed.
+= Imagining the young man's childhood, studies and fears humanises an "enemy" and makes the narrator's guilt vivid [1]. The repeated physical details show shock and obsession; the imagined biography also projects the narrator's own fears onto the dead man, making him a mirror [1].
+
+@sa 2
+Explain how "Ambush" uses the relationship between father and daughter.
+= Kathleen's direct question forces the narrator to confront his past; his "Of course not" protects her but is a lie [1]. Writing the story for her as an adult becomes a delayed, honest answer, which shows how stories allow truths that cannot be spoken in the moment [1].
+
+@sa 2
+Explain how the ending of "Good Form" looks back to "Ambush".
+= In "Ambush" the narrator told Kathleen "Of course not"; in "Good Form" he says he can answer her question honestly either way [1]. Both answers can be true in different senses (happening-truth and story-truth), so the earlier answer is reframed rather than simply exposed as a lie [1].
+
+@sa 2
+Explain the symbolism of Norman Bowker circling the lake.
+= Driving around and around shows that he is stuck, unable to move forward or to escape his memories [1]. The lake, peaceful and familiar, contrasts with the field where Kiowa sank, and the Fourth of July setting contrasts patriotic celebration with his private trauma, emphasising isolation [1].
+
+@sa 3
+Explain how "Notes" changes the reader's understanding of "Speaking of Courage".
+= Award up to [3]:
+- It reveals that the story was written in response to Bowker's letter [1].
+- It admits that the most important element, Bowker's failure to save Kiowa, was invented by the narrator [1].
+- Readers must reconsider whose guilt the story carries (perhaps the narrator's own), which shows how fiction can tell an emotional truth that the facts do not [1].
+
+@sa 2
+Explain why O'Brien spreads the blame for Kiowa's death across several characters in "In the Field".
+= Jimmy Cross, the young soldier with the flashlight and Azar all feel responsible in different ways, which presents guilt as collective [1]. This suggests that war makes individual responsibility impossible to isolate: blame belongs to everyone and to no one, including the society that sent them [1].
+
+@sa 2
+Explain the meaning of "story-truth is truer sometimes than happening-truth".
+= Happening-truth is factual accuracy; story-truth is an invented narrative that conveys the emotional reality of an experience [1]. The narrator argues that invented details can make readers feel what he felt (guilt, fear, grief) more truly than a factual report could [1].
+
+@sa 2
+Explain the significance of Kiowa's moccasins in "Field Trip".
+= The moccasins are a physical link to Kiowa and his heritage; placing them in the field is a ritual of burial and farewell [1]. The act suggests an attempt at closure, though the narrator's understated reaction suggests grief that can be eased but never fully resolved [1].
+
+@sa 2
+Explain how "The Lives of the Dead" frames the whole book.
+= It connects the narrator's childhood loss of Linda to his war experience, showing that his storytelling began long before Vietnam [1]. Its claim that stories keep the dead alive gives a purpose to the whole cycle: the book itself is an act of remembrance [1].
+
+@sa 2
+Explain how dark humour functions in the book.
+= Jokes and slang (the hard vocabulary of "greased" and "zapped", or Azar's jokes about Kiowa's death) let the soldiers distance themselves from terror and grief [1]. O'Brien also shows its cost: Azar's jokes leave him ashamed, so humour is both a survival tool and a sign of damage [1].
+
+@sa 2
+Explain why the book's non-linear structure suits its subject.
+= Trauma and memory are not chronological; the structure mirrors how the narrator's mind returns to certain moments [1]. It also lets O'Brien juxtapose past and present, war and home, so readers see how the war continues to live in the characters' later lives [1].
+
+@sa 2
+Explain the significance of Cross's request in "Love" and the narrator's decision to include it.
+= Cross asks the narrator to present him well and not to mention something private, which shows his vulnerability and desire for dignity [1]. By including the request, the narrator raises ethical questions about storytelling: telling the truth may betray the people whose stories are told [1].
+
+@sa 2
+Explain one way the book criticises the society that sent the soldiers to war.
+= "On the Rainy River" shows the narrator's hometown as complacent and judgemental, pressuring young men to fight a war it does not understand [1]. Or: "Speaking of Courage" shows the town's indifference on the Fourth of July; nobody wants to hear Bowker's story, so society demands sacrifice but refuses to listen [1].
+
+@st 8 The title story
+(a) Identify two items carried by different soldiers and explain what each reveals about its owner. [4]
+(b) Explain how the shift from physical to emotional burdens works in the title story. [2]
+(c) Explain the effect of the story's repeated return to Ted Lavender's death. [2]
+= (a) Award [2] per item ([1] accurate item, [1] valid inference), e.g.: Kiowa's illustrated New Testament and hunting hatchet (faith, and Native American heritage); Dave Jensen's toothbrush, dental floss and soap (a need for order and cleanliness amid chaos); Ted Lavender's tranquilisers (fear and the need to escape); Henry Dobbins's extra rations (his size and appetite, a kind of steadiness); Rat Kiley's comic books (youth); Norman Bowker's diary (a need to record and remember).
+(b) Award up to [2]: the precise lists of equipment and weights build a factual rhythm that is then extended to intangible loads (grief, terror, love, longing, reputation) [1]; the contrast shows that the heaviest burdens cannot be weighed and gives the title its full meaning [1].
+(c) Award up to [2]: the repetition mimics a traumatic memory that keeps returning [1]; each return deepens Cross's guilt and makes Lavender's death the moral centre of the story [1].
+
+@st 8 Metafiction and truth
+(a) Define metafiction and give two examples of it in the book. [3]
+(b) Explain how metafiction affects the reader's trust in the narrator. [3]
+(c) Evaluate whether this uncertainty strengthens or weakens the book's portrayal of war. [2]
+= (a) Metafiction is fiction that draws attention to its own status as fiction and comments on how it is made [1]. Any two examples, [1] each: "How to Tell a True War Story"; "Notes", which explains the making of "Speaking of Courage"; "Good Form", which admits invention; the narrator's comments on remembering and storytelling in "Spin"; the layered telling of "Sweetheart of the Song Tra Bong".
+(b) Award up to [3]: readers are told that events may be invented, so they cannot rely on factual accuracy [1]; at the same time the honesty about invention builds a different kind of trust: in the narrator's emotional truth [1]; the reader becomes actively involved in judging what "truth" means [1].
+(c) Award up to [2] for a balanced evaluation, e.g. it strengthens the portrayal because war itself is confusing and contradictory, and the uncertainty makes readers feel that confusion [1]; some readers may feel manipulated or distanced, yet this discomfort may be part of O'Brien's purpose [1].
+
+@st 8 Kiowa's death across the book
+(a) Briefly describe the circumstances of Kiowa's death. [2]
+(b) Explain how three different characters respond to his death. [3]
+(c) Explain why O'Brien returns to this event in several stories. [3]
+= (a) During a night mortar attack, the platoon is camped in a field beside a river that the villagers used as a latrine; Kiowa is hit and sinks into the mud [1]. His body is found the next day by the men searching the field, sunk deep in the mud [1].
+(b) Award [1] each for three accurate responses, e.g.: Jimmy Cross blames himself for camping in the field and mentally composes a letter to Kiowa's father; the young soldier blames his flashlight and the photograph; Azar jokes, then feels ashamed; Norman Bowker (as the narrator imagines him) carries the shame of having let go; the narrator himself returns to the field twenty years later.
+(c) Award up to [3]: the death is undignified and senseless, which challenges heroic war stories [1]; retelling it from many angles shows how guilt spreads and how memory keeps returning [1]; it becomes a symbol of the war itself, a field of waste in which everyone is implicated [1].
+
+@st 8 Courage and shame
+(a) Explain how two different stories present the relationship between courage and shame. [4]
+(b) Explain how this theme could be compared with A Doll's House. [4]
+= (a) Award [2] per story ([1] reference, [1] analysis), e.g.: "On the Rainy River": the narrator goes to war out of shame, so courage and cowardice are reversed; "Speaking of Courage": Bowker's shame over letting go of Kiowa keeps him silent; "The Things They Carried": soldiers carry the fear of blushing, of being seen as cowards; "The Dentist": Curt Lemon has a healthy tooth pulled to erase his embarrassment; "Night Life": Rat Kiley's breakdown shows the limits of courage.
+(b) Award up to [4]: a similarity [1], e.g. in both works characters act to avoid social shame (Nora hides the loan to protect Torvald's pride and her reputation; the narrator goes to war to avoid his town's judgement); a difference [1], e.g. Nora's final act of courage is to defy social expectation by leaving, while the narrator's "courage" was conformity he still regrets; a comparison of authorial methods [1], e.g. Ibsen stages the moment of choice as a dramatic climax, whereas O'Brien narrates it as a confession decades later; a link to a rich idea [1], e.g. both works suggest that real courage lies in resisting social expectations rather than performing them.

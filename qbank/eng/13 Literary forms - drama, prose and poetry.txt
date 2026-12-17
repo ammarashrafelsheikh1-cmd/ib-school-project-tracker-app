@@ -1,0 +1,759 @@
+title: Literary forms: drama, prose and poetry
+subject: IB English A: Language and Literature HL · Literary forms and their conventions
+note: Form shapes meaning: each form gives the writer different tools. Analyse a play as theatre, a novel or story through its narration, and a poem through its lines, sounds and structure. The three source texts are original and written for this bank.
+intro: Drama: stage directions, dialogue and subtext, soliloquy and aside, dramatic irony, exposition, props and stage space; tragic terms (hamartia, peripeteia, anagnorisis, catharsis).
+intro: Prose fiction: narrator and focaliser, perspective, time (analepsis, prolepsis), characterisation, frame narratives, epistolary and cycle forms, epiphany.
+intro: Non-fiction as literature: memoir, personal essay, creative non-fiction; memory and reconstruction.
+intro: Poetry: line and stanza, metre (iamb, trochee, anapest, dactyl, spondee), rhyme types, enjambment and caesura, sonnet, villanelle, ode, elegy, ballad, dramatic monologue; the speaker is not the poet.
+
+@text Text 1: "The Night Ferry" (a sonnet)
+> The ferry leaves at ten. The harbour lights
+> grow small and gold behind the churning wake;
+> my father stands, as on a thousand nights,
+> and counts the miles of water we must take.
+> He never says the word that means goodbye;
+> he talks of engines, weather, rope and tide,
+> and lets the gulls and diesel fill the sky
+> with everything he cannot say inside.
+> My mother grips the rail. The children sleep.
+> The radio is murmuring of rain.
+> Whatever we have promised, we will keep,
+> or so we tell ourselves, and tell again.
+> The coastline that we leave is only stone;
+> it is the leaving that we call our own.
+
+@text Text 2: "Clearing the Flat" (opening of a one-act play)
+[A small flat. Cardboard boxes everywhere. Upstage, an upright piano under a dust sheet. A wall clock has stopped at ten past four. ELENA, forty, is taping a box shut. Her younger brother MARCO, thirty-four, stands in the doorway in his coat.]
+**MARCO:** You started without me.
+**ELENA:** You said eleven.
+**MARCO:** Traffic.
+**ELENA:** There's always traffic. *(She tears off far more tape than she needs.)*
+**MARCO:** *(Lifting a corner of the dust sheet)* You're selling it.
+**ELENA:** A man is coming on Thursday.
+**MARCO:** Dad wouldn't—
+**ELENA:** Dad isn't here. *(Pause.)* Someone has to decide things.
+[MARCO lets the sheet fall. He crosses to the clock and taps the glass. Nothing.]
+**MARCO:** It's stopped.
+**ELENA:** Months ago. He never noticed.
+**MARCO:** Or he didn't want it to go on.
+[ELENA stops taping. For a moment neither of them moves. Then she holds out the roll of tape to him.]
+**ELENA:** The kitchen's still full.
+[MARCO looks at the tape. He takes off his coat.]
+
+@text Text 3: "The Letter" (opening of a short story)
+By the time the letter arrived, Hana had already sold the house. She read it standing in the empty kitchen, where the outline of the fridge still showed on the tiles like a ghost that had not been told to leave. *Dear Hana*, it began, in her aunt's careful hand, which meant it had been written before the stroke, which meant it had been sitting in some sorting office for— She did the arithmetic. Eleven months. Eleven months in which she had decided, alone, that there was nobody left to ask.
+
+@mc
+In a play script, what are stage directions mainly used for?
+A. A narrator's commentary that is spoken aloud to the audience during the performance
+B. Instructions about setting, movement, gesture, sound and lighting, which also shape how a reader imagines and interprets the scene
+C. The playwright's private notes, which are not meant to influence how the play is performed
+D. Lines given to a chorus, who comment on the action between scenes
+= B | Stage directions are part of the playwright's craft and can be analysed like any other choice: Ibsen's stripped Christmas tree and the door slam carry meaning. They are not normally spoken aloud.
+
+@mc
+A character alone on stage speaks her thoughts aloud, revealing a decision she has hidden from everyone else. What is this called?
+A. An aside
+B. A monologue addressed to another character
+C. A soliloquy
+D. A dramatic monologue
+= C | A soliloquy gives the audience direct access to a character's private thoughts. An aside is a brief remark while others are present, a monologue may be addressed to other characters, and a dramatic monologue is a kind of poem.
+
+@mc
+During a dinner-party scene, a guest compliments the host's cooking, then turns slightly towards the audience and murmurs, "I'd rather eat the tablecloth." What is the murmured line?
+A. A soliloquy
+B. A stage direction
+C. An aside
+D. Stichomythia
+= C | By convention an aside is heard by the audience but not by the other characters, which creates dramatic irony and often comedy.
+
+@mc
+In a play, a woman glances at a packed suitcase by the door and says to her husband, "Lovely evening for a walk." What is the meaning that lies beneath her words called?
+A. Pathos
+B. Exposition
+C. Denouement
+D. Subtext
+= D | Subtext is what a character means or feels but does not say. Audiences infer it from context, gesture and props; here the suitcase hints at leaving.
+
+@mc
+Two characters exchange a rapid series of single short lines, each picking up and twisting the other's words. What is this technique, and what does it often suggest?
+A. An aside, which often suggests secrecy shared with the audience
+B. Stichomythia, which often suggests conflict or rising tension
+C. A soliloquy, which often suggests private doubt
+D. Exposition, which often suggests calm background information
+= B | Stichomythia comes from Greek tragedy. The quick, matched lines create rhythm and a sense of verbal duelling.
+
+@mc
+Early in Act 1 of A Doll's House, Nora tells Kristine about the secret loan. In terms of dramatic structure, what is this conversation mainly doing?
+A. Delivering exposition: background the audience needs, presented naturally through dialogue
+B. Resolving the main conflict well before the climax
+C. Providing comic relief to lighten the tragic ending
+D. Creating a sudden reversal of fortune for the protagonist
+= A | Ibsen gives Nora a confidant so that the past can be revealed without a narrator. The scene also creates dramatic irony, because the audience now knows more than Torvald.
+
+@mc
+In Aristotle's account of tragedy, what is peripeteia?
+A. The hero's moment of recognition or discovery
+B. A sudden reversal of fortune or circumstance
+C. The hero's error or flaw of judgement
+D. The audience's release of pity and fear
+= B | Aristotle's terms often work together: a reversal (peripeteia) may coincide with a recognition (anagnorisis) caused by the hero's error (hamartia), producing catharsis.
+
+@mc
+A king learns, at the height of his power, that the stranger he has been hunting is his own lost son. Which term describes this moment of discovery?
+A. Hamartia
+B. Catharsis
+C. Anagnorisis
+D. Deus ex machina
+= C | Anagnorisis is a moment of recognition, often of a truth about the hero's own identity or actions, and it usually brings or follows a reversal.
+
+@mc
+Which description best fits hamartia?
+A. The moment at which the protagonist discovers the truth
+B. A god or device that arrives from outside to solve the plot
+C. The emotional release felt by the audience at the end of a tragedy
+D. An error of judgement or flaw that contributes to the protagonist's downfall
+= D | Hamartia is often translated as "tragic flaw", but many critics prefer "error", since it can be a mistaken action rather than a fixed trait of character.
+
+@mc
+What does Aristotle mean by catharsis in tragedy?
+A. The final scene in which the hero is rewarded for suffering
+B. The chorus's summary of the moral at the end of the play
+C. The rule that a tragedy must take place within a single day
+D. The purging or release of pity and fear that the audience experiences
+= D | Catharsis concerns the audience's emotional experience; critics still debate whether it means purging, purifying or clarifying those emotions.
+
+@mc
+A character in a realist drama suddenly turns and asks the audience directly, "Would you have stayed?" What has the playwright done?
+A. Used a deus ex machina
+B. Broken the fourth wall
+C. Observed the unity of place
+D. Written a soliloquy in verse
+= B | Realist theatre treats the stage as a room with one invisible wall through which the audience watches. Breaking that wall makes the audience complicit or forces it to reflect.
+
+@mc
+Why did Bertolt Brecht use techniques such as placards, songs and actors stepping out of role?
+A. To create an alienation effect that keeps the audience thinking critically about society rather than simply feeling with the characters
+B. To make the audience forget it is watching a play and become absorbed in the illusion
+C. To follow the neoclassical unities of time, place and action as strictly as possible
+D. To imitate the style of Greek tragedy as closely as modern audiences would allow
+= A | Brecht's Verfremdungseffekt works against the illusion that realist theatre such as Ibsen's creates. Comparing the two approaches helps explain how drama positions its audience.
+
+@mc
+Which feature is most typical of nineteenth-century stage realism, as in A Doll's House?
+A. Verse dialogue spoken by kings, gods and heroes
+B. Masked actors and a chorus that addresses the audience directly
+C. A recognisable domestic setting, everyday prose dialogue and contemporary social problems
+D. Bare stages and placards announcing the theme of each scene
+= C | Realism aimed to show ordinary life convincingly, often in a "box set" room. Its familiarity made its social criticism harder for audiences to dismiss.
+
+@mc
+The "well-made play", associated with the French dramatist Eugène Scribe, typically depends on which features?
+A. Improvised dialogue, no fixed plot and direct audience participation
+B. Secrets known to the audience, letters and documents, carefully timed reversals and a climactic confrontation
+C. A single long monologue with no other characters on stage
+D. Episodic scenes linked only by theme, with no secrets or reversals
+= B | Ibsen used these mechanics (the forged bond, Krogstad's letter, the letterbox) but replaced the expected tidy ending with a serious discussion and an open departure.
+
+@mc
+What are the neoclassical "three unities", drawn from readings of Aristotle?
+A. Unity of character, theme and setting
+B. Unity of tone, language and genre
+C. Unity of time, place and action
+D. Unity of plot, chorus and verse
+= C | A play observing the unities has one main plot, one location and a short time span. A Doll's House comes close: one room, about three days, one central action.
+
+@mc
+A play's hero is about to be executed when a long-lost uncle appears, with no earlier hint, and pardons everyone. Which term describes this resolution, and why is it usually criticised?
+A. Comic relief; the tension is lowered too early in the play
+B. Catharsis; the audience is given too much emotional relief
+C. Anagnorisis; the hero recognises his own mistake too late
+D. Deus ex machina; the problem is solved by an improbable outside force rather than by the plot's own logic
+= D | The phrase means "god from the machine", after the crane that lowered gods onto the Greek stage. Ibsen deliberately refuses such a rescue: "the most wonderful thing" never happens.
+
+@mc
+In a tragedy, two gravediggers joke and sing just before a funeral. What is the most likely purpose of this scene?
+A. To turn the play into a comedy from that point onwards
+B. To act as the climax of the play
+C. To deliver exposition about the characters' past
+D. To provide comic relief that releases tension briefly and can sharpen the tragedy by contrast
+= D | Comic relief makes the audience laugh at a dark moment, which can make the surrounding seriousness feel heavier.
+
+@mc
+Why might a playwright keep a death or violent event offstage?
+A. To focus attention on characters' reactions and let the audience imagine the event, and sometimes for practical reasons
+B. Because theatre conventions have always forbidden showing violence on stage
+C. Because offstage events are always less important than onstage ones
+D. To make sure the audience never learns what happened
+= A | Rank's death in A Doll's House is signalled by a card with a black cross rather than shown, which keeps the focus on the Helmers' marriage.
+
+@mc
+Which description best fits the Theatre of the Absurd, as in Samuel Beckett's Waiting for Godot?
+A. Tightly plotted realist drama about contemporary social problems
+B. Historical dramas that recreate famous battles accurately
+C. Comedies of manners in which mistaken identities are resolved by marriage
+D. Plays in which characters wait, repeat themselves and struggle to communicate in a world without clear meaning or purpose
+= D | The term was popularised by the critic Martin Esslin. Absurdist plays often use circular structure and repetitive dialogue to stage the search for meaning.
+
+@mc
+In a production, two characters who have just argued sit at opposite ends of a long table, while a third stands between them. What is this use of stage space called, and what does it suggest?
+A. Proxemics; the physical distance mirrors emotional distance, with the third character caught in the middle
+B. Stichomythia; the characters speak in short, sharp lines
+C. Exposition; the audience learns about the characters' past
+D. Denouement; the conflict between them has been resolved
+= A | Proxemics, the meaningful use of distance between bodies on stage, lets directors and playwrights show relationships without words.
+
+@mc
+Which order matches the five-part dramatic structure often called Freytag's pyramid?
+A. Exposition, rising action, climax, falling action, denouement (or catastrophe)
+B. Climax, exposition, rising action, falling action, denouement
+C. Rising action, exposition, falling action, climax, denouement
+D. Exposition, climax, rising action, denouement, falling action
+= A | Gustav Freytag described this shape in the nineteenth century. It is a tool for discussing tension, not a rule every work follows: O'Brien's story cycle, for example, has no single climax.
+
+@mc
+In Greek tragedy, what was the main function of the chorus?
+A. To perform the fight scenes that the main actors could not
+B. To operate the scenery and stage machinery
+C. To comment on the action, express communal views and react on behalf of the audience
+D. To speak only the prologue before the main action begins
+= C | Later playwrights adapted the idea: a narrator figure, a group of townspeople or even a single commentator can perform a chorus-like role.
+
+@mc
+Which ending is most typical of traditional comedy?
+A. The death of the protagonist after a reversal of fortune
+B. A final soliloquy in which the hero recognises his own flaw
+C. An open ending in which the protagonist walks out alone
+D. Restored order, often through reunion or marriage, after confusion and misunderstanding
+= D | A Doll's House plays against this expectation: its festive Christmas setting leads not to a marriage forming but to one dissolving.
+
+@mc
+"Ana believed the house was empty. In the attic, the man who had bought it that morning was asleep on a rolled-up rug, dreaming of the sea." Which narrative perspective is used?
+A. First-person retrospective
+B. Third-person limited to Ana
+C. Third-person omniscient
+D. Second-person
+= C | The narrator knows what Ana believes and also what she cannot know (the man in the attic and his dream), moving freely between minds and spaces. A limited narrator would stay within Ana's knowledge.
+
+@mc
+What is the difference between the narrator and the focaliser of a story?
+A. There is no difference; the terms are interchangeable.
+B. The narrator describes setting, while the focaliser reports only dialogue.
+C. The narrator is always a character, while the focaliser is always the author.
+D. The narrator is the voice that tells the story; the focaliser is the character whose perception the events are filtered through.
+= D | A third-person narrator can tell a story focalised through a child, for example, so readers see adult events through a child's partial understanding. Separating the two makes analysis more precise.
+
+@mc
+A novel opens with sailors gathered on a boat at dusk, and one of them begins to tell a long story about a journey he once made. Most of the novel is his tale. What is this structure called?
+A. A frame narrative
+B. An epistolary novel
+C. A bildungsroman
+D. Stream of consciousness
+= A | The frame creates a listener and a teller, which raises questions of reliability and interpretation. "Sweetheart of the Song Tra Bong" uses a similar layering, with Rat Kiley telling and others listening.
+
+@mc
+A chapter set during a wedding suddenly shifts to the bride, aged seven, hiding under a kitchen table during a storm, before returning to the wedding. What is this shift called?
+A. Prolepsis
+B. Analepsis (flashback)
+C. In medias res
+D. Foreshadowing
+= B | Analepsis moves back in time; it can explain a present emotion or let the past interrupt the present, as memory does.
+
+@mc
+"Years later, she would remember that morning as the last ordinary one." What is this sentence an example of?
+A. Analepsis
+B. Stream of consciousness
+C. Prolepsis (flash-forward)
+D. An unreliable narrator
+= C | Prolepsis reveals something about the future, creating suspense about how and why the ordinary morning ends, rather than whether it will.
+
+@mc
+A novel is made up entirely of a teenager's emails to her older brother, who is working abroad. What form is this?
+A. A frame narrative
+B. An allegory
+C. A novella
+D. An epistolary novel
+= D | Epistolary fiction (letters, diaries, emails or messages) gives intimate first-person access but only one side of a conversation, so readers must infer what is missing.
+
+@mc
+Which novel would best be described as a bildungsroman?
+A. A novel told entirely through the letters of two elderly friends
+B. A novel set during a single afternoon at a busy train station
+C. A novel in which animals on a farm represent political leaders
+D. A novel following one girl from childhood in a fishing village to adulthood in the city, tracing how her values and identity form
+= D | The bildungsroman, or coming-of-age novel, traces psychological and moral growth, often through conflict with family or society.
+
+@mc
+At the end of a short story, a woman who has spent the day preparing a surprise party for her sister realises, watching her sister laugh with strangers, that they no longer need each other. Which term, associated with James Joyce, describes this sudden moment of insight?
+A. Epiphany
+B. Peripeteia
+C. Deus ex machina
+D. Denouement
+= A | Many modern short stories end on an epiphany rather than a resolved plot: what changes is the character's understanding.
+
+@mc
+According to E. M. Forster's terms, what is a flat character?
+A. A character who changes significantly during the story
+B. A character who narrates the story in the first person
+C. A character built around a single idea or quality, who can often be summed up in a sentence
+D. A character who appears only in flashbacks
+= C | Forster contrasted flat characters with round ones, who are complex enough to surprise the reader convincingly. Flat characters are not necessarily weak; they can serve a clear function.
+
+@mc
+Which statement about Nora in A Doll's House is the clearest evidence that she is a dynamic character?
+A. She remains cheerful and obedient from the first scene to the last.
+B. She moves from playful dependence to a decision to educate herself and leave her home.
+C. She is surrounded by characters who change while she stays the same.
+D. She keeps the same secret throughout the play and never reveals it.
+= B | A dynamic character undergoes significant inner change. Torvald, by contrast, is arguably static: his final hope shows he has not understood her.
+
+@mc
+"He tipped the waiter exactly ten per cent, checked the calculation twice, then folded the receipt into his wallet." How is character mainly presented here?
+A. Direct characterisation: the narrator states the man's personality
+B. Indirect characterisation: the man's actions let readers infer his carefulness or meanness
+C. Stream of consciousness: readers hear his unfiltered thoughts
+D. Dialogue: the man reveals himself through what he says
+= B | Readers infer traits from behaviour ("showing"), which invites interpretation: is he careful, insecure or mean? Direct characterisation would simply say that he was careful with money.
+
+@mc
+"milk bread the bus at four no five why did she say that about my coat it was my mother's coat anyway the milk" Which technique does this passage illustrate?
+A. Stream of consciousness
+B. Free indirect discourse
+C. Omniscient narration
+D. Epistolary form
+= A | Stream of consciousness imitates the flow of thought, with associative leaps and little punctuation. Free indirect discourse keeps the narrator's grammar (third person, past tense) while taking on a character's voice.
+
+@mc
+In a novel set in an ordinary fishing town, a grandmother's ghost helps with the cooking every Sunday, and the family simply lays an extra plate. What mode does this suggest?
+A. Magical realism
+B. Science fiction
+C. Gothic horror
+D. Naturalism
+= A | Magical realism presents extraordinary events in a matter-of-fact way within a realistic world, often to express memory, grief or collective experience. It is associated with writers such as Gabriel García Márquez.
+
+@mc
+Why is George Orwell's Animal Farm usually called an allegory?
+A. Because its animals can speak and behave like humans
+B. Because it is set on a farm in England that readers can identify
+C. Because its characters and events consistently stand for figures and events beyond the story, such as the Russian Revolution and its aftermath
+D. Because it ends with a clear moral stated directly by the narrator
+= C | In allegory the surface story maps onto another level of meaning throughout. Talking animals or a single symbol do not by themselves make a work an allegory.
+
+@mc
+What distinguishes a short story cycle, such as The Things They Carried, from a collection of unrelated stories?
+A. A cycle always has one narrator who speaks in every story.
+B. The stories are linked by recurring characters, places or themes, so each story gains meaning from the others.
+C. A cycle must be read in strict chronological order to make sense.
+D. Each story in a cycle must be roughly the same length.
+= B | Linked stories can be read alone but echo and revise one another: O'Brien retells Kiowa's death in several stories. The title story of O'Brien's cycle, for instance, is narrated largely in the third person.
+
+@mc
+What usually distinguishes a memoir from an autobiography?
+A. A memoir is written in the third person, while an autobiography uses the first person.
+B. A memoir can only be published after the writer's death.
+C. An autobiography is written by someone other than its subject.
+D. A memoir focuses on a particular theme, relationship or period of the writer's life rather than the whole life story.
+= D | Memoirists select and shape experience around an idea, which makes their choices (what to include, how to order it) open to analysis. A life written by someone else is a biography.
+
+@mc
+Which feature is most typical of the personal essay as a literary form?
+A. A reflective first-person voice that explores an idea through personal experience, moving between anecdote and generalisation
+B. A neutral, impersonal voice that avoids the writer's own experience
+C. A strict structure of numbered sections, headings and a bibliography
+D. A plot with a climax and resolution, told by an invented narrator
+= A | The personal essay tests ideas through lived experience. Analysis can focus on how the writer moves from the particular to the general.
+
+@mc
+A journalist writes about a flood using scene-setting, dialogue reconstructed from interviews and a carefully shaped narrative arc. What kind of writing is this?
+A. Creative (literary) non-fiction
+B. Magical realism
+C. Allegory
+D. A news report in inverted-pyramid form
+= A | Creative non-fiction uses literary techniques to tell true stories. Its reconstructed dialogue and shaping raise questions about accuracy that readers should consider.
+
+@mc
+A memoirist reconstructs a conversation from thirty years ago word for word. How should a careful reader respond?
+A. Accept it as an exact record, since memoirs are factual by definition.
+B. Ignore the dialogue and analyse only the descriptive passages.
+C. Dismiss the whole memoir as fiction because of this passage.
+D. Treat it as a reconstruction shaped by memory and purpose, and consider why the writer presents it this way.
+= D | Memory reconstructs rather than records. O'Brien's "Good Form" pushes this question further by admitting invention outright.
+
+@mc
+Which metrical pattern does this line follow? "And all the town lay silent under snow"
+A. Trochaic tetrameter
+B. Iambic pentameter
+C. Anapestic trimeter
+D. Dactylic hexameter
+= B | The line has five iambs (unstressed, stressed): and ALL / the TOWN / lay SI / lent UN / der SNOW. Iambic pentameter is the most common line in English verse and can sound close to natural speech.
+
+@mc
+"Darkness falling, hunters calling" is built from which kind of foot?
+A. Iamb (unstressed, stressed)
+B. Anapest (unstressed, unstressed, stressed)
+C. Trochee (stressed, unstressed)
+D. Spondee (stressed, stressed)
+= C | DARK-ness FALL-ing HUNT-ers CALL-ing: four trochees. Trochaic rhythm starts on the beat and can sound insistent, like a chant or spell.
+
+@mc
+"And the rain on the roof and the wind at the door" has a galloping rhythm. Which foot creates it?
+A. The spondee (two stressed syllables together)
+B. The trochee (a stressed syllable then an unstressed one)
+C. The iamb (an unstressed syllable then a stressed one)
+D. The anapest (two unstressed syllables then a stressed one)
+= D | and the RAIN / on the ROOF / and the WIND / at the DOOR: four anapests. Triple rhythms often create speed or momentum.
+
+@mc
+A poem about a car crash contains the phrase "black ice, dead stop". What is the effect of these stressed syllables placed together?
+A. They create a light, skipping rhythm that lifts the mood.
+B. They form spondees, slowing the line and giving the words a heavy, abrupt force.
+C. They form an internal rhyme that links the words by sound.
+D. They create enjambment across two lines.
+= B | Spondaic stress (BLACK ICE, DEAD STOP) interrupts any regular rhythm, so the sound imitates the sudden halt it describes.
+
+@mc
+What is the difference between blank verse and free verse?
+A. Blank verse leaves some lines empty; free verse uses rhyme wherever the poet likes.
+B. Blank verse is unrhymed iambic pentameter; free verse has no regular metre or rhyme scheme.
+C. Blank verse rhymes in couplets; free verse rhymes in quatrains.
+D. There is no difference; the two terms are interchangeable.
+= B | The two are often confused. Much of Shakespeare's dialogue is blank verse; free verse shapes rhythm through line breaks, repetition and syntax rather than a fixed metre.
+
+@mc
+Which lines use enjambment?
+A. "The gate is shut. / The field is bare."
+B. "Goodbye, goodbye, / goodbye, my friend."
+C. "She opened the letter and the room / went quiet as a held breath."
+D. "Night. / Snow. / Silence."
+= C | The sentence runs over the line break, so "the room" hangs for a moment before readers learn what happened to it. The other examples pause at each line end (end-stopped lines).
+
+@mc
+"I called your name. No answer. Then the rain." What do the full stops inside this line create?
+A. Enjambment
+B. A refrain
+C. Feminine rhyme
+D. Caesurae (pauses within the line)
+= D | The mid-line pauses break the rhythm into silences, mimicking the waiting between the call and the reply that never comes.
+
+@mc
+How is a Petrarchan (Italian) sonnet usually structured?
+A. Three quatrains and a couplet, rhyming ABAB CDCD EFEF GG
+B. Five tercets and a final quatrain, with two refrains
+C. An octave rhyming ABBAABBA followed by a sestet (often CDECDE or CDCDCD), with a turn at the start of the sestet
+D. Fourteen unrhymed lines of free verse
+= C | The octave often sets out a problem or situation, and the sestet responds to it. The other descriptions fit the Shakespearean sonnet, the villanelle and free verse.
+
+@mc
+Where does the turn usually come in a Shakespearean (English) sonnet?
+A. After the very first line
+B. Nowhere: the form never includes a turn
+C. Only in the middle of the seventh line
+D. Often at the final rhyming couplet, which comments on, sums up or reverses what came before
+= D | The couplet's compression gives it the force of a conclusion, a twist or an epigram. Some Shakespearean sonnets also shift at line 9.
+
+@mc
+Which form uses nineteen lines (five tercets and a final quatrain), two repeating refrains and only two rhyme sounds?
+A. The sonnet
+B. The ballad
+C. The villanelle
+D. The ode
+= C | Dylan Thomas's "Do not go gentle into that good night" is a well-known villanelle. The returning refrains suit obsession, grief or insistence.
+
+@mc
+What is an ode?
+A. A short three-line poem built on a seasonal image
+B. A poem spoken by a character to a silent listener
+C. A long narrative poem about a hero's battles and journeys
+D. A formal lyric that addresses and celebrates or meditates on a person, object or idea
+= D | Odes often use elevated language and apostrophe (direct address), for example to an object, a season or an abstract idea.
+
+@mc
+A poem mourns a dead friend, moves through grief and ends with a kind of consolation. Which form or mode is this?
+A. Elegy
+B. Ballad
+C. Haiku
+D. Satire
+= A | Elegies traditionally move from lament towards consolation, though many modern elegies refuse comfort, which is itself a meaningful choice.
+
+@mc
+Which features are most typical of a traditional ballad?
+A. Three lines following a 5-7-5 syllable pattern
+B. Fourteen lines of iambic pentameter with a turn
+C. A story told in quatrains, often rhyming ABCB, with simple language and a refrain, from an oral folk tradition
+D. Unrhymed lines arranged on the page in the shape of an object
+= C | Ballads were sung and passed on orally, so repetition and regular rhythm helped memory. Many tell stories of love, death or betrayal.
+
+@mc
+In Robert Browning's "My Last Duchess", a duke speaks to a visitor about a portrait of his late wife and, without meaning to, reveals his jealousy and cruelty. What form is this?
+A. A dramatic monologue
+B. A sonnet
+C. An ode
+D. A soliloquy from a play
+= A | In a dramatic monologue a speaker who is not the poet addresses a silent listener, and the reader learns more than the speaker intends: a kind of dramatic irony in verse.
+
+@mc
+Why do careful readers usually write "the speaker" rather than the poet's name when analysing a poem?
+A. Because poets never write about their own experience
+B. Because examiners do not allow writers' names in essays
+C. Because the voice in a poem is a constructed persona that may differ from the poet, even when the poem seems personal
+D. Because the speaker of a poem is always a fictional character
+= C | Separating speaker and poet allows analysis of the poet's choices in creating the voice. "The poet presents a speaker who..." is often a precise formulation.
+
+@mc
+Which pair of line endings forms a half rhyme (slant rhyme)?
+A. "stone" / "bone"
+B. "light" / "night"
+C. "room" / "home"
+D. "falling" / "calling"
+= C | The final consonant matches but the vowels differ, so the sound almost rhymes. Half rhyme can suggest unease, incompleteness or something that does not quite fit.
+
+@mc
+"The wind in the pines, the whine of the lines" — what sound device links "pines" and "lines"?
+A. Eye rhyme
+B. Internal rhyme
+C. Half rhyme
+D. Enjambment
+= B | Internal rhyme places rhyming words within a line, creating a tight, musical texture. "Whine" rhymes with both words too, and echoes "wind" through alliteration.
+
+@mc
+What is a feminine rhyme?
+A. A rhyme on a single stressed final syllable, as in "stone" / "alone"
+B. A rhyme of a stressed syllable followed by an unstressed one, as in "falling" / "calling"
+C. A rhyme that works only on the page, as in "love" / "move"
+D. A rhyme between a word in the middle of a line and one at its end
+= B | The traditional terms "masculine" and "feminine" describe where the rhyme falls. Feminine rhymes have a falling, softer close; masculine rhymes land firmly on the beat.
+
+@mc
+What are four-line, six-line and eight-line stanzas called?
+A. Tercet, quatrain, octave
+B. Quatrain, sestet, octave
+C. Couplet, sestet, cinquain
+D. Quatrain, octave, sestet
+= B | Learning the terms makes analysis exact: a couplet has two lines, a tercet three, a quatrain four, a sestet six and an octave (or octet) eight.
+
+@mc
+In a poem about a mother waiting at a station, the line "and still the trains came in" returns at the end of every stanza. What is the most likely effect of this refrain?
+A. It marks a change of speaker at the end of each stanza.
+B. It signals that the poem follows the sonnet form.
+C. It creates a sense of time passing in an unchanging pattern, emphasising long and perhaps hopeless waiting.
+D. It creates suspense about whether one particular train will be cancelled.
+= C | Refrains gain meaning through repetition: the same words can feel different as the poem's situation develops.
+
+@mc
+Which description best fits the haiku as adapted in English?
+A. A poem of any length that rhymes in couplets
+B. Fourteen lines with a turn between octave and sestet
+C. A long narrative poem written in quatrains
+D. Three short lines, often following a 5-7-5 syllable pattern, presenting a concentrated image often linked to a season
+= D | Japanese haiku count sound units rather than English syllables and traditionally include a seasonal reference (kigo). English adaptations vary, but the focus on a single sharp image remains.
+
+@mc
+A poem about rain is printed so that its words run down the page in thin vertical lines. What is this called?
+A. A prose poem
+B. Blank verse
+C. A villanelle
+D. Concrete (shape) poetry
+= D | In concrete poetry the visual layout is part of the meaning, so analysis should consider how the poem looks as well as how it sounds.
+
+@mc
+What is a prose poem?
+A. A poem translated from another language into plain prose
+B. A short story that has been given a rhyming title
+C. A poem written in paragraphs without line breaks, which still uses the compression, imagery and rhythm of poetry
+D. A play written entirely in verse
+= C | Without line breaks, the prose poem relies on sentence rhythm, imagery and sound. It blurs the boundary between forms, which can itself be a subject for analysis.
+
+@mc
+In Text 1, what are the rhyme scheme and form?
+A. ABAB CDCD EFEF GG: a Shakespearean sonnet
+B. ABBA ABBA CDE CDE: a Petrarchan sonnet
+C. AABB CCDD EEFF GG: rhyming couplets throughout
+D. No regular rhyme: free verse
+= A | Three quatrains and a closing couplet ("stone" / "own") follow the English sonnet pattern, so the couplet carries the final turn.
+
+@mc
+In Text 1, what does the line "My mother grips the rail. The children sleep." contain?
+A. A caesura that separates two images: the mother's tension and the children's unawareness
+B. Enjambment that carries the sentence into the next line
+C. An internal rhyme between "rail" and "sleep"
+D. A trochaic rhythm that speeds the line up
+= A | The full stop mid-line splits the line into two worlds: the adult who understands what is happening and the children who do not.
+
+@mc
+In Text 1, why does the father talk "of engines, weather, rope and tide"?
+A. He is giving the children practical instructions for the crossing.
+B. The list of practical topics fills the silence and lets him avoid the emotional subject of leaving.
+C. He is boasting about his knowledge of ships to the other passengers.
+D. He wants to warn the family about the dangers of the sea.
+= B | The poem says he "never says the word that means goodbye"; his list of practical nouns displaces feeling. The steady rhythm of the list mirrors his controlled manner.
+
+@mc
+In Text 1, which lines run across the line break (enjambment)?
+A. "it is the leaving that we call our own."
+B. "My mother grips the rail. The children sleep."
+C. "The radio is murmuring of rain."
+D. "and lets the gulls and diesel fill the sky / with everything he cannot say inside."
+= D | The sentence spills over, so "fill the sky" leads to the unexpected "with everything he cannot say inside": the noise stands in for unspoken feeling.
+
+@mc
+What is the main effect of the final couplet of Text 1?
+A. It introduces a new character into the scene on the ferry.
+B. It turns from description to reflection: what the family keeps is not the place but the experience of leaving.
+C. It describes the ferry arriving at its destination the next morning.
+D. It shifts into free verse to show the family's confusion.
+= B | The couplet's generalisation ("we call our own") gives the scene a wider meaning about migration and identity, typical of a Shakespearean turn.
+
+@mc
+In Text 2, the opening stage directions include a clock that "has stopped at ten past four". What is its most likely function?
+A. It suggests time standing still in the flat, linked to the father's final months and the siblings' frozen grief, and prepares for Marco's comment later.
+B. It tells the audience the exact time of day at which the scene takes place.
+C. It shows that Elena has been careless about looking after the flat.
+D. It is a practical detail for the set designer, with no symbolic role.
+= A | Realist props often carry symbolic weight. Marco's "Or he didn't want it to go on" turns the clock into a comment on the father's last months.
+
+@mc
+In Text 2, the exchange "You said eleven." / "Traffic." / "There's always traffic." is an example of what, and what does it suggest?
+A. Stichomythia, suggesting long-standing tension over Marco's unreliability
+B. A soliloquy, revealing Elena's private thoughts
+C. An aside, sharing a secret with the audience
+D. Exposition, giving neutral background about the city's roads
+= A | The short, clipped lines are a verbal duel. "There's always traffic" suggests a pattern of lateness, and perhaps absence during the father's illness: that is the subtext.
+
+@mc
+In Text 2, why is Marco's line "Dad wouldn't—" broken off?
+A. Marco forgets what he was going to say.
+B. Elena interrupts him, showing her control and her refusal to let their father's wishes be used against her.
+C. The script requires a pause for a sound effect.
+D. Marco is speaking an aside to the audience.
+= B | The dash marks an interruption. Elena's blunt reply ("Dad isn't here") and the pause that follows let the audience feel what is not said.
+
+@mc
+What does the final stage direction of Text 2 ("He takes off his coat.") suggest?
+A. Marco commits to staying and helping: a silent reconciliation that replaces an apology.
+B. Marco is about to leave the flat.
+C. Marco feels too warm in the crowded flat.
+D. Marco is getting ready to play the piano.
+= A | Throughout the scene Marco has stood in the doorway in his coat, half in and half out. Removing it is a gesture of commitment that the dialogue never states.
+
+@mc
+Text 3 opens: "By the time the letter arrived, Hana had already sold the house." What is the effect of the past perfect "had already sold"?
+A. It reveals that the letter arrived too late, creating situational irony and suggesting a decision taken without crucial information.
+B. It shows that Hana is lying to the reader about the house.
+C. It signals that the story will be told in the second person.
+D. It indicates that the letter has been sent from the future.
+= A | The tense places the sale before the letter, so the story begins after a point of no return. Readers immediately want to know what the letter would have changed.
+
+@mc
+In Text 3, what is "the outline of the fridge still showed on the tiles like a ghost that had not been told to leave", and why is it effective?
+A. A metaphor that describes the colour of the old fridge
+B. A simile that turns an ordinary mark into an image of lingering presence, linking the empty house to memory and loss
+C. Onomatopoeia that recreates the sounds of the kitchen
+D. Hyperbole that exaggerates the size of the kitchen
+= B | The ghost image prepares for the aunt's voice arriving from the past in the letter: something from the house's history has not left.
+
+@mc
+In Text 3, how are the sentences "She did the arithmetic. Eleven months." best described?
+A. A soliloquy spoken aloud by Hana
+B. Free indirect discourse: Hana's thoughts in the narrator's third-person voice, with a short, shocked rhythm
+C. Direct speech quoted from the aunt's letter
+D. Stream of consciousness without punctuation
+= B | The narrator's voice merges with Hana's mind; the short sentences enact the moment of calculation and shock.
+
+@sa 2
+Explain one way in which reading a play differs from watching it in performance, and why this matters for analysis.
+= A reader has the stage directions as written text, while an audience sees only their result, interpreted by a director and actors [1]. In an essay, analyse directions as the playwright's choices (for example the stopped clock in Text 2) while recognising that performance can change emphasis, so effects on an "audience" should be discussed with care [1].
+
+@sa 2
+Using an original example, explain how enjambment can create meaning.
+= Award [1] for a valid original example in which a sentence runs over a line break, e.g. "I promised I would never leave / the house without you." [1] for explaining the effect, e.g. the line break first suggests a promise never to leave at all, then the next line narrows and changes it, creating surprise or irony.
+
+@sa 2
+Explain how the turn (volta) in a sonnet can shape meaning.
+= The volta marks a shift in argument, tone or perspective, for example from problem to response or from description to reflection [1]. It creates a structural "before and after" within a short form, so meaning often depends on the relationship between the two parts, as when the final couplet of Text 1 turns the ferry scene into a statement about identity [1].
+
+@sa 2
+In retrospective first-person narration, explain the difference between the "experiencing self" and the "narrating self", and why the gap matters.
+= The experiencing self is the younger character living through events; the narrating self is the older person telling the story later, with hindsight [1]. The gap allows irony, regret and reflection: readers see what the younger self did not know, as when O'Brien's narrator looks back on the summer of 1968 [1].
+
+@sa 2
+Give two methods a dramatist can use to reveal a character's inner life without a narrator.
+= Any two, [1] each, with brief explanation: soliloquy or aside (direct access to thoughts); subtext in dialogue; stage directions for gesture, movement or pauses; props or costume (e.g. Nora's change of clothes); proxemics; a confidant character to whom secrets are told.
+
+@sa 2
+Using an original example, explain how a change in metre can create an effect.
+= Award [1] for a valid original example of a metrical variation, e.g. a regular iambic line followed by "Stop. Look. The bridge is gone." [1] for explaining the effect, e.g. the sudden stresses break the established rhythm, mirroring shock or interruption.
+
+@sa 2
+In Text 1, explain the effect of the phrase "the word that means goodbye".
+= It is a roundabout way of naming "goodbye" (periphrasis), so the poem itself avoids saying the word, just as the father does [1]. The avoidance suggests that the word is too painful to say and makes the silence between the family members part of the poem's meaning [1].
+
+@sa 3
+In Text 1, explain how the poem presents the father and the mother differently.
+= Award up to [3]:
+- The father is shown through steady routine ("as on a thousand nights") and practical talk, hiding emotion behind control [1].
+- The mother is shown in one physical gesture, "grips the rail", which reveals tension without words [1].
+- Both are presented through action rather than direct statement of feeling, but the father's feeling is displaced into talk and noise while the mother's shows in her body [1].
+
+@sa 2
+In Text 2, explain how the piano under a dust sheet could work symbolically.
+= The covered piano suggests something from the family's past that has been hidden or put away, perhaps the father's music or shared memories [1]. Marco lifting the sheet uncovers the conflict (the sale), so the prop links physical clearing to emotional uncovering [1].
+
+@sa 2
+In Text 2, explain the subtext of Elena's line "Someone has to decide things."
+= On the surface it is practical, about selling the piano [1]. Beneath it lies resentment: Elena implies that she has carried the responsibility, perhaps through the father's illness, while Marco was absent [1].
+
+@sa 2
+In Text 2, explain the significance of the roll of tape.
+= Elena tearing off "far more tape than she needs" shows anger expressed through a task [1]. When she offers the roll to Marco, the same object becomes an invitation to share the work, a peace offering that neither sibling puts into words [1].
+
+@sa 2
+In Text 3, explain the effect of the repeated "which meant".
+= The repetition traces Hana's mind making deductions step by step, each one more painful (the letter came before the stroke, so it has been delayed for a long time) [1]. The chain builds momentum until it breaks off at the dash, enacting her realisation [1].
+
+@sa 2
+In Text 3, explain what the final sentence suggests about Hana.
+= "Decided, alone" stresses her isolation; the commas isolate "alone" just as she was isolated [1]. "Nobody left to ask" is now ironic, because the letter shows that her aunt was there to ask, which suggests regret and a misjudgement she cannot undo [1].
+
+@sa 3
+Explain why literary form matters when comparing a play and a short story cycle in Paper 2.
+= Award up to [3]:
+- Each form offers different tools: a play works through dialogue, action, props and stage directions; a story cycle works through narrative voice, structure and retelling [1].
+- Comparing authorial choices means comparing how each tool creates meaning, e.g. Ibsen's dramatic irony with O'Brien's direct confession [1].
+- Awareness of form avoids treating both works as if they were novels and earns credit for analysis of the writer's craft [1].
+
+@sa 2
+Explain one ethical question raised by memoir or creative non-fiction.
+= Award [2] for a developed point, e.g. reconstructing dialogue or compressing events may mislead readers who expect factual truth [1]; writing about real people can expose them without consent, as Jimmy Cross's request in "Love" dramatises [1]. Award [1] for a point stated without development.
+
+@st 10 Analysing Text 1
+(a) Identify the form and metre of Text 1, with evidence. [2]
+(b) Analyse how the poem presents what is left unsaid. [4]
+(c) Analyse the effect of the final couplet. [2]
+(d) Write a one-sentence thesis answering the guiding question "How does the poet present the experience of leaving?" [2]
+= (a) A Shakespearean sonnet: fourteen lines rhyming ABAB CDCD EFEF GG [1]; iambic pentameter, e.g. "the FER-ry LEAVES at TEN" [1].
+(b) Award up to [4] for analysed evidence, e.g.: periphrasis in "the word that means goodbye" avoids the word itself [1]; the father's list "engines, weather, rope and tide" displaces emotion into practical talk [1]; the enjambed "fill the sky / with everything he cannot say inside" makes noise a substitute for speech [1]; the mother's gesture and the caesura in line 9 show tension in silence [1]; "or so we tell ourselves" admits doubt behind the family's promises [1].
+(c) Award up to [2]: the couplet turns from description to reflection [1]; it suggests that identity lies in the shared experience of leaving rather than in the place left behind ("only stone") [1].
+(d) Award [2] for a thesis that names technique and idea, e.g. "Through a restrained sonnet whose speakers avoid naming their grief, the poet presents leaving as an experience that a family shares in silence and comes to treat as part of its identity." Award [1] for a thesis that is relevant but general.
+
+@st 10 Analysing Text 2
+(a) Explain what two stage directions reveal about the characters or situation. [4]
+(b) Analyse how the dialogue creates conflict. [3]
+(c) Explain how the scene moves towards reconciliation without stating it. [3]
+= (a) Award [2] per direction ([1] reference, [1] interpretation), e.g.: Marco "stands in the doorway in his coat" (half-committed, an outsider); Elena tears off "far more tape than she needs" (suppressed anger); the piano "under a dust sheet" (hidden past); the stopped clock (frozen time and grief); "Pause" after "Dad isn't here" (unspoken grief).
+(b) Award up to [3]: stichomythia (short, clipped exchanges) creates a verbal duel [1]; the interrupted "Dad wouldn't—" shows Elena's control [1]; subtext of blame in "There's always traffic" and "Someone has to decide things" [1].
+(c) Award up to [3]: Marco's softer line "Or he didn't want it to go on" shows understanding [1]; the silence in which "neither of them moves" marks a shift [1]; the gestures of offering the tape and taking off the coat show reconciliation through action rather than apology [1].
+
+@st 8 Analysing Text 3
+(a) Identify the narrative perspective of Text 3 and explain one effect. [2]
+(b) Analyse two techniques that create a sense of loss. [4]
+(c) Suggest two ideas the rest of the story might explore, with reference to the extract. [2]
+= (a) Third-person limited, focalised through Hana, moving into free indirect discourse [1]; readers share her shock as she works things out, while the narrator's past-perfect framing adds irony [1].
+(b) Award [2] per technique ([1] reference, [1] analysis), e.g.: the ghost simile for the fridge outline (absence that lingers); the repeated "which meant" building to a broken-off dash (realisation); the short sentence "Eleven months." repeated (shock, time lost); the commas around "alone" (isolation); situational irony of the late letter.
+(c) Award [1] per relevant idea linked to the extract, e.g.: regret and decisions made too late; family ties and isolation; home and belonging after a house is gone; the gap between what we know and what we assume.
+
+@st 8 The same event in different forms
+A father leaves his home country by night ferry with his family. Text 1 presents this event as a sonnet.
+(a) Explain two ways the event could be presented differently in a scene from a play. [4]
+(b) Explain two ways it could be presented differently in a first-person short story. [4]
+= (a) Award [2] per way ([1] technique, [1] effect), e.g.: the father's silence could be staged through pauses and stage directions rather than described; the ferry's noise could become sound effects that drown out dialogue; the mother's grip on the rail becomes a visible gesture for the audience; a character could speak a soliloquy expressing what the father cannot say; proxemics could show the family's distance at the rail.
+(b) Award [2] per way ([1] technique, [1] effect), e.g.: a child narrator could show events with partial understanding while an older narrating self adds hindsight; analepsis could move back to the life being left; interior thought or free indirect discourse could reveal feelings the sonnet only implies; a longer narrative could develop the "promises" the poem only mentions; prolepsis could reveal how the family's life turns out.

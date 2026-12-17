@@ -1,0 +1,332 @@
+title: Comparing A Doll's House and The Things They Carried
+subject: IB English A: Language and Literature HL · Paper 2 comparative practice
+note: These questions practise the comparisons examiners reward: paired evidence, similarities with differences inside them, and comparisons of authorial choices (form, structure, point of view, symbols, language), not only of content. Translations of Ibsen differ, so learn quotations from your class edition.
+intro: Shared ground: social pressure and shame, secrets and the burdens they create, performance of a role (doll-wife, brave soldier), the stories people tell about themselves, and courage that means defying expectation.
+intro: Key differences of form: a three-act realist play, one room, three days, dramatic irony, stage directions; against a non-linear cycle of stories, a first-person narrator, retelling, metafiction and direct address to "you".
+intro: Strong pairings: macaroons and the letterbox / things carried; "skylark" and "squirrel" / "greased" and "zapped"; the bond in the stove / Martha's letters burned; Nora's departure / the narrator who could not cross the river.
+
+@mc
+Which comparison of the two works' structures is most accurate?
+A. Both works tell their stories in strict chronological order, but over very different lengths of time.
+B. A Doll's House compresses events into three days in one room, while The Things They Carried moves across decades and places in a non-linear sequence of stories.
+C. A Doll's House moves between past and present through staged flashbacks, while The Things They Carried keeps to one continuous day.
+D. Both works are set mainly in a single location that the characters are unable to leave.
+= B | Ibsen's compression builds pressure towards one confrontation; O'Brien's fragmentation imitates memory. Ibsen reveals the past through dialogue, not flashbacks, and O'Brien's stories range from Minnesota to Vietnam to Massachusetts.
+
+@mc
+How do the two works let their audiences learn characters' secrets?
+A. Ibsen uses dramatic irony, so the audience knows of Nora's forgery before Torvald does, while O'Brien's narrator confesses directly and even admits to inventing parts of his stories.
+B. Both works keep every secret from the audience until the final scene or the final page.
+C. Ibsen uses a narrator who comments on Nora's secrets, while O'Brien relies only on dialogue between soldiers.
+D. Both works reveal their secrets mainly through letters that are read aloud in full.
+= A | The audience of the play watches Torvald walk towards a discovery it already expects; the reader of O'Brien is told secrets, then told that some were made up. A play has no narrator, and O'Brien's book is full of narratorial comment.
+
+@mc
+Which pairing best supports the idea that, in both works, language shrinks what characters cannot face directly?
+A. Kristine's account of her loveless marriage and Rat Kiley's letter to Curt Lemon's sister
+B. Nora's speech about her duties to herself and the narrator's confession at the end of "On the Rainy River"
+C. Torvald's pet names for Nora ("little skylark", "squirrel") and the soldiers' slang for death ("greased", "zapped")
+D. Rank's calling card with a black cross and the list of weights in the title story
+= C | Both use small, belittling words to contain something large: an adult wife, or death. The difference is who benefits: Torvald's words control another person, while the soldiers' words protect themselves.
+
+@mc
+Torvald throws the returned bond into the stove, and Jimmy Cross burns Martha's letters. Which comparison of these acts is most precise?
+A. Both men burn the papers to protect the women who wrote or signed them.
+B. Both try to destroy a burden by destroying paper, but Torvald acts to protect his reputation, while Cross acts out of guilt over a death.
+C. Both acts end the characters' problems completely, giving each work a neat resolution.
+D. Torvald burns the papers in anger at Nora, while Cross burns his to hide evidence from his superiors.
+= B | Torvald's relief ("I'm saved!") shows that his concern is himself; Cross's act is self-punishment. Neither act ends the problem: Nora still leaves, and Cross still carries his guilt.
+
+@mc
+Which statement best compares how the two works present performance?
+A. Both works present performance as harmless entertainment that relieves tension.
+B. Both works show performances that the other characters see through immediately.
+C. Nora performs only for Kristine, while the soldiers perform only for their families at home.
+D. Nora performs the role of a playful doll-wife, most vividly in the tarantella, while the soldiers perform courage because they fear being seen as cowards.
+= D | In both works a public role hides fear: Nora dances wildly to stop Torvald opening the letterbox, and the soldiers carry "the soldier's greatest fear", the fear of blushing. Torvald never sees through Nora until the letter does it for him.
+
+@mc
+For the question "How do two works present attempts to escape?", which pairing gives the strongest contrast?
+A. Nora escapes to Italy with Torvald, while Norman Bowker escapes the draft by going to Canada.
+B. Nora walks out of her home at the end of the play, while the narrator of "On the Rainy River" comes within reach of Canada but cannot cross.
+C. Nora and the narrator both escape successfully, which makes the two works very similar.
+D. Kristine escapes her marriage by leaving her husband, while Rat Kiley escapes the war by deserting.
+= B | One character finds the courage to leave; the other cannot defy his community. The Italy trip was for Torvald's health, Bowker goes to war and comes home, Kristine was widowed, and Rat shoots himself in the foot.
+
+@mc
+Which comparison of the endings is most accurate?
+A. A Doll's House ends with Torvald leaving Nora, while The Things They Carried ends with the narrator going to war.
+B. Both works end with a reunion that restores the characters' original relationships.
+C. A Doll's House ends with Nora's departure and the door slamming, leaving the future open, while The Things They Carried ends with the narrator keeping the dead alive through stories.
+D. Both works end with the death of a main character on stage or on the page.
+= C | One ending is a break with the past; the other is a way of living with it. The narrator's decision to go to war ends "On the Rainy River", not the book.
+
+@mc
+Which comparison of Nora and Mary Anne Bell is most defensible?
+A. Mary Anne's story is told by herself, while Nora's is told through Torvald's eyes.
+B. Both stay within traditional feminine roles until the end of their stories.
+C. Both are destroyed by men who control them and are given no choices of their own.
+D. Both break out of the roles expected of them, but Nora moves towards self-knowledge while Mary Anne is absorbed by the war's violence.
+= D | The similarity (escaping a role) contains a difference (where the escape leads). Mary Anne's story is told by Rat Kiley, and Nora's is shown directly on stage.
+
+@mc
+Nora hopes for "the most wonderful thing": Torvald nobly taking the blame for her. How can this be compared with The Things They Carried?
+A. Both works reward characters who believe in heroic ideals and punish those who doubt them.
+B. Both works show that heroic sacrifice is rewarded once the truth comes out.
+C. Both works present the miracle as delayed rather than denied, arriving after the ending.
+D. Both works expose comforting, heroic stories as illusions: Torvald does not sacrifice himself, and the narrator insists that a true war story is never moral.
+= D | Nora's ideal collapses when Torvald thinks only of his reputation; O'Brien rejects uplifting war stories as "a very old and terrible lie". Each author dismantles a myth its audience wanted to believe.
+
+@mc
+Which statement best compares the presentation of silence and speech?
+A. Nora and Bowker both choose to stay silent at the end of their stories.
+B. Norman Bowker cannot tell anyone his story and circles the lake, whereas Nora finally insists that she and Torvald sit down and talk seriously, perhaps for the first time.
+C. Torvald and Bowker both speak openly about their failures to the people closest to them.
+D. Nora says almost nothing throughout the play, while Bowker speaks constantly.
+= B | Speech is liberation for Nora and the thing Bowker cannot reach. O'Brien's narrator does the talking for him, which "Notes" presents as both a gift and a failure.
+
+@mc
+Which authorial choice is available to O'Brien but not, in the same way, to Ibsen?
+A. Irony that lets the audience know more than a character does
+B. Dialogue that reveals character through what people say to each other
+C. Symbolic objects that carry emotional meaning
+D. A first-person narrator who addresses the reader as "you" and comments on how the story is told
+= D | Ibsen's play has no narrator: meaning comes through dialogue, action, props and stage directions. Both writers use dialogue, symbols and irony.
+
+@mc
+Which pairing best supports a comparison about the power of reputation?
+A. The Christmas tree in Act 2 and Martha's pebble
+B. Nora's tarantella and Kiowa's moccasins in "Field Trip"
+C. Torvald's cry "I'm saved!" when the bond is returned, and the narrator going to war because he is embarrassed not to
+D. Kristine's marriage for money and Mary Anne's necklace of tongues
+= C | In both moments, fear of what others think outweighs moral conviction. The other pairs are valid evidence for other topics (performance, grief, inner states, transformation).
+
+@mc
+Which use of context is most appropriate in a Paper 2 essay on these works?
+A. A paragraph listing the dates and major battles of the Vietnam War before any analysis begins
+B. A brief clause noting that a married woman like Nora could not legally borrow money on her own, used to explain why her forgery is both a crime and an act of love
+C. A detailed account of Ibsen's life and travels, followed by a summary of the play's plot
+D. No context at all, since examiners do not reward any reference to history
+= B | Context earns credit when it sharpens interpretation of the work. Long background paragraphs replace analysis, but a total ban on context is also wrong.
+
+@mc
+Which secondary character acts most clearly as a foil to the narrator of The Things They Carried, in the way Kristine Linde acts as a foil to Nora?
+A. Mark Fossie, who brings his girlfriend out to Vietnam
+B. Martha, who writes to Jimmy Cross but never says she loves him
+C. Elroy Berdahl, who never mentions the war or the draft
+D. Norman Bowker, who survives the war but cannot tell his story, while the narrator turns his memories into stories
+= D | Kristine has lived the hard, independent life Nora is about to choose; Bowker shows what happens to a veteran without the outlet of storytelling. "Notes" links his fate directly to the narrator's.
+
+@mc
+Which statement best compares how the past returns in the two works?
+A. In A Doll's House the past returns through Krogstad and the forged bond within the play's three days, while in The Things They Carried the narrator keeps returning to the past through memory and retelling.
+B. In both works the past is forgotten by the end, which allows characters to begin again.
+C. In A Doll's House the past is shown in staged flashbacks, while The Things They Carried avoids the past.
+D. In both works the past is revealed only in the final scene or story.
+= A | Ibsen's past arrives from outside, as a threat at the door; O'Brien's past lives inside the narrator. This is a difference in structure as well as content.
+
+@mc
+How does the treatment of death differ between the works?
+A. Ibsen keeps Dr Rank's coming death offstage, signalled by a calling card with a black cross, while O'Brien returns again and again to the physical details of deaths such as Kiowa's.
+B. Both works show several deaths directly, on stage or on the page.
+C. Ibsen shows Rank dying in the final scene, while O'Brien never describes a death.
+D. Both works avoid death entirely and focus only on the living.
+= A | Ibsen's restraint keeps the focus on the marriage and on Rank's dignity; O'Brien's repetition shows death as something the survivors cannot stop seeing.
+
+@mc
+In both works, who controls a character's story is a central issue. Which pairing supports this idea?
+A. Kristine's new job at the bank and Kiowa's illustrated New Testament
+B. Torvald's view of Nora as his helpless "little" wife until she speaks for herself, and Jimmy Cross asking the narrator to make him look good in "Love"
+C. The stripped Christmas tree and Curt Lemon's death in the sunlight
+D. Rank's love for Nora and Henry Dobbins's pantyhose
+= B | Nora takes control of her own story at the end; Cross tries to control his, and the narrator overrides him. Storytelling is power in both works.
+
+@mc
+Which thesis best answers "How do two works present the burden of secrets?"
+A. "While Ibsen writes for the stage and O'Brien writes short stories, both writers are interested in the past."
+B. "Ibsen presents Nora's secret loan as a burden that slowly destroys her marriage and forces her to grow up."
+C. "Both works explore secrets, guilt and storytelling through symbolism, structure and characterisation."
+D. "Ibsen and O'Brien both present secrets as burdens that grow heavier the longer they are carried, but while Nora's secret is forced into the open and frees her, O'Brien's narrator turns his into stories he can never finish telling."
+= D | The best thesis is comparative, answers the question and makes an argument with a difference inside the similarity. The others discuss one work only, list techniques without an argument, or drift from the question.
+
+@mc
+Which rich idea is best supported by both works?
+A. Marriage is the main source of happiness and security in society.
+B. War is the only experience that changes a person's identity.
+C. Conforming to social expectation can be a form of cowardice, and real courage may mean defying it.
+D. Telling the truth always repairs damaged relationships.
+= C | Nora defies her society by leaving; the narrator conforms and calls himself a coward. The other ideas fail for at least one work: A Doll's House has no war, and Nora's truth ends her marriage.
+
+@mc
+Which comparison of love in the two works is most precise?
+A. In both works the person who is loved fully understands the sacrifice made for them.
+B. In both works love is presented as a purely positive force that protects characters from harm.
+C. In both works love leads to a hidden act or feeling that becomes a burden: Nora secretly borrows to save Torvald's life, while Cross's longing for Martha becomes tied to his guilt over Lavender.
+D. In both works love is the main reason the central character leaves home.
+= C | Love creates secrets in both works. Torvald does not understand Nora's sacrifice, Martha never returns Cross's feelings, and Nora leaves to find herself, not for love.
+
+@mc
+Which statement about climax and resolution is most accurate?
+A. Both works build towards a battle or violent confrontation as their climax.
+B. Ibsen builds tension towards one climactic confrontation in Act 3, while O'Brien's cycle has no single climax, since key events are revisited in different stories.
+C. The Things They Carried has a single climax in "On the Rainy River", after which little else happens.
+D. A Doll's House has no climax, since each act ends in the same way.
+= B | The well-made structure of Ibsen's play drives towards the letter and the final discussion; O'Brien's structure circles back. Many stories follow "On the Rainy River", including Kiowa's death.
+
+@mc
+The title story speaks of "they", while other stories speak as "I". Which comparison with A Doll's House is most useful?
+A. Ibsen uses a third-person narrator to describe Nora's thoughts.
+B. Both works are narrated entirely in the first person.
+C. O'Brien moves between distance and intimacy through point of view, while Ibsen creates intimacy through private conversations on stage, such as Nora's scenes with Kristine and Rank.
+D. Both writers avoid giving any insight into characters' private feelings.
+= C | Each writer has a different tool for intimacy. In drama, private feeling appears in confidences, asides of action and stage directions; in prose, through narrative voice.
+
+@mc
+How do the titles of the two works compare?
+A. Both titles refer to a single event in the final scene or the final pages.
+B. Both titles name the place where all of the action happens.
+C. Both titles point to an image (a doll's house, the things carried) that grows from a literal meaning into a symbol of the characters' lives.
+D. Both titles are simply ironic, meaning the opposite of what the works show.
+= C | Nora's home is revealed as a doll's house in her final speech; "carried" expands from equipment to grief and guilt. The Things They Carried moves between many places.
+
+@mc
+Which contrast in the works' relationship to time is accurate and useful?
+A. Ibsen set his play in his own time, so his first audiences saw homes like their own on stage, while O'Brien's narrator looks back on the war about twenty years later, so hindsight shapes every story.
+B. Both works are historical fiction set long before their authors were born.
+C. Ibsen looks back on events from his own childhood, while O'Brien wrote during the war itself.
+D. Both works are set in the future in order to warn readers about society.
+= A | Ibsen's immediacy made the play a public scandal; O'Brien's distance makes memory itself a subject. Both points can be linked to authorial purpose.
+
+@mc
+Which comparative sentence best evaluates rather than only describes?
+A. "Ibsen uses a door and O'Brien uses stories, which are both techniques."
+B. "A Doll's House ends with a door, and The Things They Carried ends with a story about Linda."
+C. "Both works have endings that are important to their meanings."
+D. "Ibsen's single slammed door is arguably more forceful than O'Brien's many retellings, because it forces the audience to decide what happens next, whereas O'Brien leaves the reader to carry an unresolved memory."
+= D | Evaluation weighs the effect of choices against each other and gives a reason. The other sentences report content or state that something matters without saying how.
+
+@mc
+Which pairing best supports the topic "the cost of being a good daughter, wife or son"?
+A. Kristine marrying for money to support her mother and brothers, and the narrator going to war rather than disappoint his family and town
+B. Nora eating macaroons, and Ted Lavender carrying tranquilisers
+C. Rank's inherited illness, and Mitchell Sanders carrying the radio
+D. Torvald's promotion at the bank, and Kiowa's moccasins
+= A | Both characters sacrifice their own wishes to family duty or expectation. The other pairs belong to topics such as secrecy, fear, inheritance or memory.
+
+@mc
+Which pairing could support an essay on how inheritance from parents shapes characters?
+A. Torvald's claim that Nora inherited her father's carelessness with money, and Kiowa carrying his grandfather's hatchet and his father's gift of a New Testament
+B. Nora's tarantella costume, and Mary Anne's pink sweater
+C. Krogstad's dismissal from the bank, and Dave Jensen's broken nose
+D. The letterbox key, and the smoke grenade Curt Lemon throws
+= A | Both works show what is passed down: Torvald (and Rank, with his inherited illness) show inheritance as a burden, while Kiowa's objects show it as faith and identity. A strong essay would explore this difference.
+
+@sa 3
+Explain one similarity and one difference in how the two works present guilt.
+= Award up to [3]:
+- Similarity: in both works guilt grows from love and secrecy, e.g. Nora's forgery is done to save Torvald; Cross's guilt is tied to his love for Martha [1].
+- Difference: Nora does not feel guilty about the forgery (she is proud of having saved Torvald's life) and is judged by Torvald and the law, whereas O'Brien's characters punish themselves, often for things they did not literally do [1].
+- Development: a link to method, e.g. Ibsen externalises judgement in a confrontation; O'Brien internalises it through retelling and confession [1].
+
+@sa 3
+Compare how each work uses a recurring object to build tension or meaning.
+= Award up to [3]:
+- A Doll's House: the letterbox (to which only Torvald has the key) holds Krogstad's letter in full view of the audience, so tension rises every time a character goes near it [1].
+- The Things They Carried: e.g. Martha's letters or Kiowa's moccasins return across stories, gathering meaning (love and guilt; grief and farewell) [1].
+- Comparison: Ibsen's object builds suspense towards a single event; O'Brien's objects accumulate memory over time [1].
+
+@sa 4
+Explain how each author presents society's role in shaping individual choices.
+= Award up to [4], [2] per work:
+- Ibsen: the law and business world (the bank, Krogstad's dismissal, the forged signature) and Torvald's obsession with respectability limit what Nora can do and show society's judgement of women and of those who break its rules [2].
+- O'Brien: the narrator's hometown and the draft press young men into the war; he goes "because he was embarrassed not to", and the town later ignores returning veterans such as Bowker [2].
+
+@sa 3
+Compare how men in each work see the women they claim to love.
+= Award up to [3]:
+- Torvald sees Nora as a possession and a pet ("skylark", "squirrel") and imagines rescuing her, but abandons her when his reputation is threatened [1].
+- Jimmy Cross idealises Martha, imagining a relationship that she does not share; the men's version of Mary Anne is also shaped by Rat Kiley's storytelling [1].
+- Comparison: in both works the men love an image rather than the woman herself; Nora eventually rejects the image, while Martha and Mary Anne remain partly beyond the men's understanding [1].
+
+@sa 2
+A student's paragraph begins: "Nora is brave when she leaves Torvald." Turn this into a topic sentence that compares courage in both works and says something about each author's method.
+= Award [2] for a sentence that names both works or authors, makes a claim about courage and includes a comparison of method or meaning, e.g. "While Ibsen stages courage as a single act of defiance, Nora's decision to leave her family, O'Brien presents it through a confession of failure, in which going to war is redefined as cowardice." Award [1] for a sentence that compares content only.
+
+@sa 3
+Explain how the stage and the page create different relationships with the audience in these works.
+= Award up to [3]:
+- In the theatre, the audience watches events unfold in real time in the Helmers' living room; it sees Nora hide the macaroons and watches the letterbox, so dramatic irony creates suspense [1].
+- On the page, O'Brien's narrator speaks directly to "you", guides the reader's responses and even admits his inventions, creating intimacy and doubt [1].
+- Comparison: Ibsen's audience judges what it sees; O'Brien's reader must judge what he or she is told [1].
+
+@sa 3
+Explain how the stripped Christmas tree in Act 2 and Kiowa's moccasins in "Field Trip" both show inner states through objects.
+= Award up to [3]:
+- The tree, stripped of decorations with burnt-down candles, mirrors Nora's anxiety once her secret is threatened and the festive performance falls apart [1].
+- The moccasins, placed in the mud by the narrator, carry his grief and his attempt at farewell [1].
+- Comparison: Ibsen's object is a stage image the audience sees without comment; O'Brien's object is chosen by the narrator as a deliberate ritual, so meaning is made visible in different ways [1].
+
+@sa 2
+Give one piece of evidence from each work for the question "How do two works present characters who are trapped?"
+= A Doll's House: e.g. Nora is trapped by the law, by her debt to Krogstad and by her role as a "doll-wife"; the single room on stage reinforces her confinement [1]. The Things They Carried: e.g. the narrator is trapped by shame in "On the Rainy River", or Norman Bowker circles the lake, trapped in memory [1].
+
+@sa 4
+Explain how each work's ending challenges its audience.
+= Award up to [4], [2] per work:
+- A Doll's House: Nora leaves her husband and children, and the door slams; nineteenth-century audiences were forced to consider a wife's duty to herself, and the play offers no reconciliation, only Torvald's hope for "the most wonderful thing" [2].
+- The Things They Carried: the final story turns from war to a childhood death and claims that stories can keep the dead alive, challenging readers to see storytelling as survival rather than entertainment [2].
+
+@sa 2
+Explain one difference between Nora's lies and the narrator's inventions.
+= Nora lies to protect her secret inside her marriage (the macaroons, the loan), and the lies are exposed as part of what traps her [1]. The narrator invents openly, as a method for reaching an emotional truth ("story-truth"), and he tells the reader that he is doing it [1].
+
+@sa 3
+Explain how each work presents children and what adults owe them.
+= Award up to [3]:
+- A Doll's House: after Torvald claims that lying mothers corrupt their children, Nora avoids her own children; in the end she leaves them, believing she is not yet fit to raise them [1].
+- The Things They Carried: Kathleen's question in "Ambush" raises what a father should tell his child about violence; the childhood story of Linda shows a child's first meeting with death [1].
+- Comparison: both works treat children as a test of adult honesty, but Nora chooses absence over a false example, while the narrator answers his daughter through stories [1].
+
+@sa 2
+Explain how each author uses a confidant to reveal a character's secrets.
+= Ibsen uses Kristine Linde, to whom Nora proudly reveals the loan in Act 1, so the audience learns the secret through natural conversation [1]. O'Brien makes the reader the confidant: the narrator addresses "you" directly, and in some stories Kathleen plays this role [1].
+
+@sa 2
+Write a comparative thesis for the question "In what ways do two works present the gap between appearance and reality?"
+= Award [2] for a thesis that names both works, answers the question and makes an argument with a difference inside the similarity, e.g. "Both Ibsen and O'Brien expose the gap between how lives appear and what they contain, but while Ibsen's comfortable household hides a debt that destroys the marriage once revealed, O'Brien's stories admit their own inventions, suggesting that reality can only be reached through a kind of appearance." Award [1] for a relevant but descriptive or one-sided thesis.
+
+@sa 3
+Evaluate which work offers more hope, with a reason from each.
+= Award up to [3] for a reasoned judgement, e.g.: A Doll's House is hopeful in Nora's self-discovery and her refusal to live a lie, although her future is uncertain [1]; The Things They Carried offers hope through storytelling that keeps the dead alive, although the narrator's guilt and Bowker's suicide remain [1]; a clear comparative judgement with a reason, e.g. Ibsen's hope is a beginning, O'Brien's is a way of continuing [1].
+
+@sa 2
+Compare how the two works use repetition.
+= Torvald repeats his diminutive names ("little skylark", "squirrel"), showing a fixed view of Nora that her final speech breaks [1]. O'Brien repeats "they carried" and retells deaths, showing burdens and memories that cannot be put down [1].
+
+@st 10 Planning a full comparative essay
+Question: "Discuss how two works you have studied present the difficulty of telling the truth."
+(a) Write a comparative thesis that answers the question. [2]
+(b) Outline three body paragraphs. For each, give a comparative point and one piece of evidence from each work. [6]
+(c) Write the "So what?" sentence for the conclusion. [2]
+= (a) Award [2] for a comparative thesis with an argument, e.g. "Ibsen and O'Brien both show that truth is hard to tell because it threatens the identities people have built, but while Nora's truth destroys a false marriage and frees her, O'Brien's narrator can only approach the truth by inventing stories." Award [1] for a relevant but descriptive thesis.
+(b) Award [2] per paragraph ([1] clear comparative point, [1] accurate evidence from both works), e.g.:
+- Truth hidden to protect others: Nora hides the loan to protect Torvald's pride / the narrator tells Kathleen "Of course not" in "Ambush".
+- Truth hidden to protect reputation: Torvald's "I'm saved!" / the narrator goes to war because he is embarrassed not to.
+- Truth reached through a new kind of speech: Nora's demand for a serious conversation / "story-truth is truer sometimes than happening-truth" in "Good Form".
+(c) Award [2] for a sentence that synthesises both works and states a wider significance, e.g. "Together, the works suggest that honesty is not a single confession but a painful process of unlearning the stories that society teaches us to tell." Award [1] for a summary without wider significance.
+
+@st 8 Comparing openings
+(a) Describe what the audience sees and hears in the opening of A Doll's House. [2]
+(b) Describe how the title story of The Things They Carried opens. [2]
+(c) Compare how the two openings introduce a character who hides an inner life behind objects or rituals. [4]
+= (a) Nora enters with Christmas parcels and a tree, tips the porter generously and secretly eats macaroons; Torvald calls her his "little skylark" and his "spendthrift" from his study [1]. The cosy, festive scene hides tension: the forbidden sweets and Torvald's teasing control hint at secrets and power [1].
+(b) It opens with First Lieutenant Jimmy Cross carrying letters from Martha, a college student he loves, before moving into catalogues of what each soldier carries [1]. The precise, list-like style seems factual but quickly reveals emotional burdens [1].
+(c) Award up to [4]: both openings use objects (macaroons, Christmas parcels / letters, photographs, a pebble) to reveal private desires and secrets [1]; Nora performs cheerfulness for Torvald, while Cross retreats into fantasy away from his men [1]; difference in method: Ibsen shows the gap through action and dialogue, O'Brien tells it through a narrator's catalogue [1]; both openings plant a secret that drives the work (the debt / Cross's distraction and Lavender's death) [1].
+
+@st 8 Comparing endings
+(a) Explain what happens at the end of A Doll's House and why the final sound matters. [3]
+(b) Explain how "The Lives of the Dead" closes The Things They Carried. [2]
+(c) Compare what each ending suggests about the possibility of change. [3]
+= (a) Nora explains that she has been a doll-wife, that she must educate herself and that she has duties to herself; she returns her ring and leaves [2]. The slam of the door from below, heard after she exits, is a sharp, final sound that marks her break and leaves Torvald, and the audience, alone with the question [1].
+(b) It moves from Vietnam to the narrator's childhood love for Linda, who died at nine; he says that in stories the dead can be brought back, and ends with an image of the adult trying to save his younger self through storytelling [2].
+(c) Award up to [3]: Ibsen suggests that change requires a decisive break with the past and with social roles [1]; O'Brien suggests that change comes not by escaping the past but by carrying it in a different way, through stories [1]; comparison of method: a dramatic event versus a reflective narration, so one ending opens the future and the other makes peace with the past [1].

@@ -1,0 +1,329 @@
+title: Introduction to finance and sources of finance
+subject: IB Business Management SL · Original question bank
+note: Original practice questions for 3.1 Introduction to finance and 3.2 Sources of finance. All businesses, people and figures are invented. Where interest is calculated it is simple interest on the amount borrowed. Structured questions follow the Paper 2 style; the markscheme for each 10-mark part lists the expected points and gives a brief level guide.
+intro: Capital expenditure is spending on non-current assets that will be used for more than one year (premises, machinery, vehicles, equipment). Revenue expenditure is spending on day-to-day running costs that are used up within the year (wages, rent, stock, utilities, repairs and maintenance).
+intro: Internal sources of finance: personal funds (for sole traders), retained profit and sale of assets.
+intro: External sources of finance: share capital, loan capital, overdrafts, trade credit, grants, subsidies, debt factoring, leasing, crowdfunding, microfinance providers and business angels.
+intro: Short-term finance (normally repaid within 12 months) suits working capital needs; long-term finance suits capital expenditure. Matching the source to the purpose avoids liquidity problems.
+intro: When choosing finance, consider the purpose and time period, the amount needed, the cost (interest, fees, dividends), the legal form of the business, existing debt, control and ownership, risk and the state of the economy.
+
+@mc
+Brightsmile Dental Clinic made four payments in March. Which payment is capital expenditure?
+A. \$9 400 for a new X-ray unit expected to last eight years
+B. \$2 100 for gloves, masks and other single-use supplies
+C. \$1 350 to repair the motor of a dental chair bought in 2019
+D. \$6 800 for the receptionists' salaries for the month
+= A | The X-ray unit is a non-current asset that will be used for several years, so buying it is capital expenditure. Repairing an existing chair only keeps it working, so it is revenue expenditure even though it involves a non-current asset; supplies and salaries are day-to-day running costs.
+
+@mc
+In its first year, Fuego Food Truck spent \$38 000 on the truck, \$12 500 on cooking equipment fitted inside it, \$4 200 on fuel, \$21 300 on ingredients and \$16 000 on wages. What was its capital expenditure for the year?
+A. \$41 500
+B. \$50 500
+C. \$54 700
+D. \$92 000
+= B | The truck and the fitted equipment are non-current assets: \$38 000 + \$12 500 = \$50 500. \$41 500 is the revenue expenditure (fuel, ingredients and wages), \$54 700 wrongly adds the fuel because it is used by the truck, and \$92 000 is all of the spending.
+
+@mc
+Which of the following is an internal source of finance for Corvale Ltd, a private limited company?
+A. Issuing new shares to the founders' relatives
+B. Agreeing an overdraft facility with its bank
+C. Receiving a start-up grant from the city council
+D. Selling a delivery van it no longer needs
+= D | Sale of assets raises money from resources the business already owns, so it is internal. Share capital is an external source even when the buyers are relatives of the founders, and overdrafts and grants come from outside organisations.
+
+@mc
+Ostra Wholesale sells \$80 000 of customer invoices to a factoring company. The factor pays 80% of the invoice value immediately and pays the rest, minus a fee of 4% of the invoice value, when Ostra's customers settle their bills. How much does Ostra receive from the factor in total?
+A. \$61 440
+B. \$64 000
+C. \$76 800
+D. \$79 360
+= C | Fee = 4% × \$80 000 = \$3 200, so Ostra receives \$80 000 − \$3 200 = \$76 800 in total (\$64 000 now and \$12 800 later). \$64 000 is only the advance, \$79 360 charges the fee on the 20% balance only, and \$61 440 takes 4% off the advance instead of off the invoice value.
+
+@mc
+Ristretto, a new café, leases its espresso machine for \$310 a month instead of buying it for \$9 000. What is the main financial advantage of leasing for Ristretto?
+A. It avoids a large cash outflow just as the café opens
+B. Ristretto becomes the legal owner after the first payment
+C. Total lease payments are always lower than the purchase price
+D. Lease payments do not reduce the café's profit
+= A | Leasing spreads the cost over time, which protects the café's cash when it is most needed. The leasing company keeps ownership, over a long lease the payments usually exceed the purchase price (36 months × \$310 = \$11 160), and lease payments are an expense that reduces profit.
+
+@mc
+Amani makes baskets as a sole trader in a rural village. She needs \$300 to buy a second loom, but she has no collateral and no credit history. Which source of finance is most appropriate?
+A. Investment from a business angel
+B. A loan from a microfinance provider
+C. Issuing shares to people in the village
+D. Debt factoring of her invoices
+= B | Microfinance providers lend small sums to low-income entrepreneurs who cannot borrow from commercial banks. Business angels invest larger sums in high-growth firms in return for equity, a sole trader cannot issue shares, and factoring requires a large volume of unpaid customer invoices.
+
+@mc
+Which statement best describes a business angel?
+A. A government body giving non-repayable funds to firms that set up in poorer regions
+B. An organisation lending very small sums to entrepreneurs who are on low incomes
+C. A company buying a firm's unpaid customer invoices for less than their full value
+D. A wealthy individual investing in a small, high-potential firm, usually for equity
+= D | A business angel is a private investor who puts their own money (and often expertise) into a small business in return for a share of ownership. The other descriptions are of a grant, microfinance and debt factoring.
+
+@mc
+The three founders of Nexo Ltd own all 60 000 of its shares between them. A business angel then buys 40 000 newly issued shares. What percentage of Nexo do the founders own after the share issue?
+A. 33.3%
+B. 40%
+C. 60%
+D. 100%
+= C | After the issue there are 60 000 + 40 000 = 100 000 shares, so the founders own 60 000 ÷ 100 000 = 60%. 40% is the angel's stake, 33.3% wrongly calculates 1 − 40 000 ÷ 60 000, and 100% ignores dilution: the founders keep the same number of shares, but they are now a smaller part of a larger total.
+
+@sa 4
+Snowline Rentals hires out skis and snowboards at a mountain resort. Classify each of the following as capital expenditure or revenue expenditure for Snowline.
+(i) A snowmobile used to move equipment around the resort
+(ii) Waxing and sharpening the existing skis before the season
+(iii) A new shop counter and display racks
+(iv) The shop's electricity bill for December
+= Award [1] for each correct classification:
+(i) Capital expenditure: a non-current asset used over several seasons [1].
+(ii) Revenue expenditure: maintaining existing assets is a running cost; it does not create a new asset [1].
+(iii) Capital expenditure: fixtures that will be used for more than one year [1].
+(iv) Revenue expenditure: a day-to-day running cost used up within the period [1].
+
+@sa 4
+Pellucid Glass Ltd made a profit for period of \$84 000 in its latest financial year. The board paid 35% of this profit to shareholders as dividends.
+(i) Calculate Pellucid's retained profit for the year. [2]
+(ii) Explain one reason why the board might prefer to retain profit rather than pay a higher dividend. [2]
+= (i) Dividends = 35% × \$84 000 = \$29 400 [1]; retained profit = \$84 000 − \$29 400 = \$54 600 [1]. Accept 65% × \$84 000 = \$54 600 for [2].
+(ii) Retained profit is an internal source of finance with no interest, no repayments and no dilution of ownership [1], so it can fund investment such as a new furnace without taking on debt or issuing shares [1]. Accept other valid reasons, e.g. building a cash buffer against a downturn.
+
+@sa 4
+Meridian Couriers plans to buy three new delivery vans using its bank overdraft. Explain why an overdraft is an inappropriate source of finance for this purchase.
+= Award [1] for each valid point, up to [4]:
+- An overdraft is short-term finance that the bank can ask to be repaid at short notice (on demand) [1].
+- The vans are non-current assets that will earn revenue for several years, so the source does not match the time period of the use [1].
+- If the bank reduces the limit, Meridian may have to repay a large sum quickly, causing a liquidity crisis [1].
+- Overdraft interest rates are usually higher than rates on longer-term loans, so using an overdraft for several years is expensive [1].
+Accept a reasoned suggestion of a more suitable source (e.g. a loan repaid over the life of the vans, or leasing) as part of the explanation.
+
+@sa 2
+Define the term trade credit.
+= An agreement under which a supplier allows a business to receive goods or services now and pay for them later [1], typically within 30–90 days, so it acts as a short-term source of finance [1].
+
+@sa 4
+Bluefin Toys is a wholesaler. Its retail customers pay 90 days after delivery, but Bluefin must pay its own suppliers within 30 days. Explain one advantage and one disadvantage for Bluefin of using debt factoring.
+= Advantage [2]: the factor pays most of the invoice value (e.g. 80–90%) immediately [1], so Bluefin has cash to pay its suppliers within 30 days and to buy stock before busy periods, closing the gap between paying out and receiving cash [1].
+Disadvantage [2]: the factor charges a fee [1], so Bluefin receives less than the full invoice value, which reduces its profit on each sale [1]. Accept: retailers may dislike being chased for payment by a third party, which could damage relationships.
+
+@sa 4
+Juno Events needs a van for the next three years. It has two options.
+- Option 1: lease a van for \$650 per month for 36 months and then return it.
+- Option 2: buy the van for \$21 000 with a three-year loan at 6% per year simple interest on the amount borrowed, then sell the van at the end of the three years for \$7 500.
+Calculate the net cost to Juno of each option.
+= Option 1: \$650 × 36 [1] = \$23 400 [1].
+Option 2: interest = \$21 000 × 6% × 3 = \$3 780 [1]; net cost = \$21 000 + \$3 780 − \$7 500 = \$17 280 [1].
+(Option 2 is \$6 120 cheaper, although Juno bears the risk that the van's resale value is lower than expected; not required for the marks.)
+
+@sa 4
+Tabletop Forge is a start-up that designs board games. It plans to raise \$35 000 through a rewards-based crowdfunding campaign. Explain one advantage and one disadvantage of crowdfunding for Tabletop Forge.
+= Advantage [2]: backers receive a reward (such as an early copy of the game) rather than shares or interest [1], so the founders keep full ownership and have no loan repayments [1]. Accept: the campaign tests demand and builds a community of early customers before production starts.
+Disadvantage [2]: if the campaign does not reach its \$35 000 target the firm may receive nothing [1], after spending time and money promoting it [1]. Accept: publishing the idea online allows competitors to copy it; platform fees reduce the amount received.
+
+@sa 4
+Qubitry is a two-year-old software start-up that has not yet made a profit. Explain two reasons why a business angel may be a more appropriate source of finance than a bank loan for Qubitry.
+= Award [2] for each reason explained, up to [4]:
+- A loss-making firm has no profit or reliable cash flow to meet interest and loan repayments, whereas an angel takes a share of ownership instead of requiring repayment [2].
+- Banks usually require collateral and a trading record, which a young software firm may not have; an angel is willing to accept high risk in return for potential growth [2].
+- An angel often brings experience, contacts and mentoring that can help Qubitry grow, which a bank does not provide [2].
+
+@sa 2
+Define the term microfinance provider.
+= An organisation that provides small loans and other financial services [1] to people on low incomes, or without access to commercial banks, so that they can start or expand small businesses [1].
+
+@sa 4
+Greenmead Recycling is opening a plant in a region with high unemployment. The regional government has offered Greenmead a grant. Explain one advantage and one disadvantage for Greenmead of using the grant as a source of finance.
+= Advantage [2]: a grant does not have to be repaid and carries no interest [1], so it lowers the cost of building the plant without diluting the owners' control [1].
+Disadvantage [2]: grants come with conditions, e.g. creating a set number of jobs or staying in the region for several years [1]; if Greenmead fails to meet them it may have to repay the money. Accept: the application process can be slow and competitive, delaying the project [1].
+
+@sa 3
+Petal & Stem, a florist, borrows \$18 000 for four years at 7.5% per year simple interest on the amount borrowed. The loan is repaid in equal monthly instalments. Calculate:
+(i) the total amount Petal & Stem will repay; [2]
+(ii) the monthly instalment. [1]
+= (i) Interest = \$18 000 × 7.5% × 4 = \$5 400 [1]; total repaid = \$18 000 + \$5 400 = \$23 400 [1].
+(ii) \$23 400 ÷ 48 = \$487.50 per month [1]. ECF from (i).
+
+@sa 4
+Distinguish between short-term and long-term sources of finance, giving one example of each that would be appropriate for a hotel.
+= Short-term finance is repayable within about 12 months and is used for working capital needs [1], e.g. an overdraft or trade credit to pay for food and drink stock before the peak season [1].
+Long-term finance is repaid over several years (or, for share capital, not at all) and funds capital expenditure [1], e.g. a long-term loan or new share capital to build an extension with more rooms [1].
+
+@st 20 Ferrovia Cycles: financing a second workshop
+Ferrovia Cycles Ltd repairs bicycles and converts ordinary bicycles into e-bikes. Its two founders, Ines and Matteo, own all of the shares. They want to open a second workshop, which will need \$150 000: \$110 000 for equipment and fitting out the premises, and \$40 000 for an initial stock of e-bike conversion kits.
+Selected data for the year ended 31 March 2026:
+| Item | \$ |
+|---|---|
+| Sales revenue | 486 000 |
+| Profit before interest and tax | 62 000 |
+| Cash at bank | 12 000 |
+| Existing long-term bank loan | 45 000 |
+The founders are considering two options.
+- Option 1: a bank loan of \$150 000 over five years at 8% per year simple interest on the amount borrowed, repaid in equal annual instalments and secured on the existing workshop.
+- Option 2: a business angel, Odile Varga, who has run two e-bike shops, will invest \$150 000 in return for 30% of Ferrovia's shares and a seat on the board.
+(a) Define the term capital expenditure. [2]
+(b) For Option 1, calculate:
+(i) the total interest payable; [2]
+(ii) the annual repayment (capital plus interest). [2]
+(c) Explain one advantage and one disadvantage of Option 2 for Ines and Matteo. [4]
+(d) Recommend which option Ferrovia should choose. [10]
+= (a) Spending on non-current assets, such as equipment or premises [1], which will be used in the business for more than one year [1].
+(b) (i) \$150 000 × 8% × 5 [1] = \$60 000 [1].
+(ii) (\$150 000 + \$60 000) ÷ 5 [1] = \$42 000 per year [1]. ECF from (i).
+(c) Advantage: no interest or repayments, so cash is not drained while the second workshop builds up customers [1]; Odile's experience of running e-bike shops can improve decisions and marketing [1].
+Disadvantage: the founders' ownership falls from 100% to 70% [1], so they give up 30% of future profits and dividends and share control with a board member who may disagree with them [1].
+(d) Expected points:
+- Option 1 keeps 100% ownership and all future profits, and its cost is known (\$60 000 of interest).
+- However, the annual repayment of \$42 000 is about 68% of last year's PBIT of \$62 000, on top of the existing \$45 000 loan. With only \$12 000 of cash, a slow start at the new workshop could cause cash-flow problems, and the existing workshop is at risk because it secures the loan.
+- \$40 000 of the need is working capital (stock), which could be financed separately, e.g. by trade credit from kit suppliers, reducing the amount borrowed.
+- Option 2 involves no repayments, protecting cash flow, and brings Odile's industry expertise and contacts.
+- However, selling 30% for \$150 000 values Ferrovia at \$500 000; if the e-bike market grows, 30% of future profits could be worth far more than \$60 000 of interest, and a board seat means shared decision-making and possible conflict.
+- A combination (a smaller loan plus a smaller equity stake, or trade credit for the stock) may be possible.
+Conclusion: either option may be recommended if justified, e.g. Option 2, because the low cash balance and existing debt make \$42 000 a year of repayments risky while Odile's expertise reduces the risk of expansion; or Option 1, if the founders value control and are confident the new workshop will generate strong cash flows quickly.
+Level guide: 9–10 = balanced evaluation of both options using the calculations and the case data, with a clear, justified recommendation; 7–8 = balanced, some use of data, recommendation supported; 5–6 = both options analysed but limited use of data or a weakly justified conclusion; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Tamarind Table: getting ready to open
+Priya Raman is opening Tamarind Table, a restaurant, as a sole trader. Her planned spending before and during the first month is shown below.
+| Item | \$ |
+|---|---|
+| Kitchen ovens and refrigerators | 28 000 |
+| Dining tables and chairs | 14 500 |
+| First month's rent | 3 200 |
+| Opening stock of food and drink | 6 800 |
+| Wages paid to staff during training | 2 400 |
+| Card payment terminals | 3 600 |
+| Advertising for the launch | 1 900 |
+Priya has \$20 000 of personal savings to put into the business.
+(a) Define the term revenue expenditure. [2]
+(b) Calculate Priya's total capital expenditure and total revenue expenditure. [4]
+(c) Explain one appropriate source of finance for the capital expenditure and one appropriate source for the revenue expenditure. [4]
+= (a) Spending on the day-to-day running costs of a business [1], which are used up within the year, e.g. wages or stock [1].
+(b) Capital expenditure = \$28 000 + \$14 500 + \$3 600 [1] = \$46 100 [1].
+Revenue expenditure = \$3 200 + \$6 800 + \$2 400 + \$1 900 [1] = \$14 300 [1].
+(c) Capital expenditure: e.g. a medium- or long-term bank loan, or leasing the ovens and refrigerators [1], because these assets are used for several years, so payments can be spread over their useful life [1].
+Revenue expenditure: e.g. trade credit from food suppliers, a small overdraft or Priya's own savings [1], because these are short-term needs that takings should cover once the restaurant is open [1].
+Credit use of the total of \$60 400, which leaves about \$40 400 to finance after Priya's savings.
+
+@st 10 Kinetic Climb: crowdfunding a bouldering wall
+Kinetic Climb Ltd runs an indoor climbing centre. It wants to build a bouldering wall costing \$45 000 and has run a 30-day rewards-based crowdfunding campaign with a target of \$45 000. The campaign was "all-or-nothing": if the target had not been reached, no money would have been collected. The platform deducts a 5% fee and a further 3% payment-processing charge from the total pledged. The pledges at the end of the campaign are shown below.
+| Reward | Pledge per backer (\$) | Number of backers |
+|---|---|---|
+| Thank-you postcard | 10 | 520 |
+| One-month climbing pass | 45 | 310 |
+| Ten-session card and T-shirt | 120 | 140 |
+| Name on the wall and annual pass | 500 | 22 |
+(a) Define the term crowdfunding. [2]
+(b) (i) Calculate the total value of the pledges. [2]
+(ii) Calculate the amount Kinetic Climb will receive after the platform fee and processing charge. [2]
+(c) Explain one advantage and one disadvantage for Kinetic Climb of using crowdfunding rather than a bank loan. [4]
+= (a) Raising finance by collecting (usually small) amounts of money from a large number of people [1], typically through an online platform, often in return for rewards or a stake in the business [1].
+(b) (i) \$5 200 + \$13 950 + \$16 800 + \$11 000 [1] = \$46 950 [1].
+(ii) Fees = 8% × \$46 950 = \$3 756 [1]; amount received = \$46 950 − \$3 756 = \$43 194 [1]. Accept 92% × \$46 950. ECF from (i).
+(c) Advantage: no interest or repayments and no shares given away [1]; the campaign also builds loyalty and pre-sells passes to 992 backers [1].
+Disadvantage: although the target was met, after fees Kinetic Climb receives only \$43 194, which is \$1 806 less than the cost of the wall [1]; also, many rewards are climbing passes, which reduce future revenue or cost money to provide [1]. Accept: the risk of receiving nothing if the target had been missed.
+
+@st 20 Orchard Lane Cider: an autumn cash squeeze
+Orchard Lane Cider Ltd makes cider and sells it to supermarkets, which pay 60 days after delivery. Every autumn the company must pay farmers in cash for apples and hire seasonal workers, so its bank balance falls sharply. At the start of October it has \$120 000 of unpaid invoices from supermarkets, all due in 60 days, and it needs about \$100 000 of cash immediately. Two short-term options are available.
+- Option 1, debt factoring: a factor will pay 85% of the \$120 000 of invoices now and pay the remaining 15%, minus a fee of 3% of the invoice value, when the supermarkets pay.
+- Option 2, overdraft: the bank will raise Orchard Lane's overdraft limit to \$110 000 at an interest rate of 14% per year, charged on the amount overdrawn. The bank can reduce the limit at short notice.
+(a) Define the term overdraft. [2]
+(b) Calculate:
+(i) the cash Orchard Lane would receive immediately from the factor; [1]
+(ii) the total fee paid to the factor; [1]
+(iii) the interest cost of borrowing the same amount as the factor's advance on overdraft for 60 days (use a 365-day year). [2]
+(c) Explain two reasons why Orchard Lane can be short of cash in autumn even though it is profitable over the year. [4]
+(d) Evaluate whether Orchard Lane should use debt factoring or the overdraft to deal with its autumn cash shortage. [10]
+= (a) An arrangement with a bank that allows a business to withdraw more money than it has in its account, up to an agreed limit [1]; interest is charged on the amount overdrawn and the bank can demand repayment at short notice [1].
+(b) (i) 85% × \$120 000 = \$102 000 [1].
+(ii) 3% × \$120 000 = \$3 600 [1].
+(iii) \$102 000 × 14% × 60 ÷ 365 [1] = \$2 347 (accept \$2 347.40) [1]. ECF from (i).
+(c) Award [2] for each reason explained, up to [4]:
+- Timing mismatch: supermarkets pay 60 days after delivery, but apples and seasonal wages must be paid in cash immediately [2].
+- Seasonality: costs are concentrated in autumn, when apples are harvested and stock is built up, while cash from sales arrives over the rest of the year [2].
+- Profit counts credit sales as revenue when the sale is made, even though the cash has not yet been received [2].
+(d) Expected points:
+- The overdraft is cheaper: about \$2 347 of interest compared with a \$3 600 factoring fee, and interest is charged only on the amount actually overdrawn, so the true cost could be lower still.
+- The \$110 000 limit covers the \$100 000 need, but the bank can reduce or withdraw it at short notice, which is risky in the busiest period; 14% is a high rate and could rise.
+- Factoring gives \$102 000 immediately with certainty and passes the job of collecting payment to the factor; supermarkets are reliable payers, so this is a low-risk use of factoring.
+- Factoring reduces the total cash received (\$116 400 instead of \$120 000), which cuts profit; some supermarkets may dislike dealing with a factor.
+- The problem recurs every autumn, so a longer-term solution (e.g. negotiating shorter credit terms with supermarkets, credit from farmers, or a seasonal facility agreed in advance) may be better than either option.
+Conclusion: e.g. the overdraft, because it is cheaper and flexible and the need is temporary, provided the bank confirms the limit for the whole autumn; or factoring, if certainty of cash matters more than the extra cost of about \$1 253.
+Level guide: 9–10 = balanced evaluation of both options using the calculations and the context, with a clear, justified judgement; 7–8 = balanced, some use of data, judgement supported; 5–6 = both options analysed but limited use of data or weak judgement; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Azul Pottery Collective: borrowing from a microfinance provider
+Twelve potters in a remote village have formed the Azul Pottery Collective. Each potter wants to borrow \$250 to upgrade her kiln, which will reduce breakages and allow her to sell to tourist shops in the nearest city. Commercial banks have refused to lend to them. A microfinance provider offers each potter a 12-month loan of \$250. Each borrower pays a flat charge of 18% of the amount borrowed, and the total (loan plus charge) is repaid in 50 equal weekly instalments. Members of the collective guarantee each other's loans: if one potter cannot pay, the others must cover her instalments.
+(a) Outline two reasons why commercial banks may be unwilling to lend to the potters. [2]
+(b) Calculate:
+(i) the total charge paid by the whole collective; [2]
+(ii) the weekly instalment paid by each potter. [2]
+(c) Explain one advantage and one disadvantage of the group-guarantee system for the potters. [4]
+= (a) Any two, [1] each: the loans are very small, so administration costs are high compared with the interest earned; the potters have no collateral or credit history; their incomes are low and irregular, so the risk of default seems high; the village is remote and far from bank branches.
+(b) (i) Charge per potter = 18% × \$250 = \$45 [1]; total = 12 × \$45 = \$540 [1].
+(ii) (\$250 + \$45) ÷ 50 [1] = \$5.90 per week [1]. ECF from (i).
+(c) Advantage: peer pressure and mutual support encourage regular repayment [1], which allows the potters to borrow without collateral and to build a repayment record for larger loans later [1].
+Disadvantage: if one potter's kiln fails or she falls ill, the others must pay her instalments [1], which reduces their own income and could cause tension within the collective [1].
+
+@st 20 Helix Robotics: the angel's offer
+Helix Robotics Ltd designs small robots that pick items in warehouses. Its three founders each own 40 000 shares, so there are 120 000 shares in total. Last year Helix had sales revenue of \$80 000 and made a loss of \$140 000. It needs \$300 000 to build and test five prototypes.
+- A business angel, Kofi Mensah, offers \$300 000 in exchange for newly issued shares equal to 25% of the enlarged company. He previously built and sold a logistics software company and has contacts with several warehouse operators.
+- A bank has offered a loan of \$300 000 over four years at 11% per year simple interest on the amount borrowed, provided the founders give personal guarantees.
+(a) Define the term share capital. [2]
+(b) (i) Calculate the number of new shares Kofi will receive. [2]
+(ii) Calculate each founder's percentage shareholding after the share issue. [2]
+(c) Explain two reasons why the bank loan may be unsuitable for Helix. [4]
+(d) Discuss whether the founders should accept Kofi's offer. [10]
+= (a) Money raised by a company by selling shares (units of ownership) to investors [1]; it does not have to be repaid, and shareholders may receive dividends and have voting rights [1].
+(b) (i) The 120 000 existing shares will be 75% of the enlarged total, so the total = 120 000 ÷ 0.75 = 160 000 shares [1]; new shares = 160 000 − 120 000 = 40 000 [1].
+(ii) 40 000 ÷ 160 000 × 100 [1] = 25% each [1]. ECF from (i).
+(c) Award [2] for each reason explained, up to [4]:
+- Helix is loss-making (a loss of \$140 000), so it has no profit from which to pay interest of \$33 000 a year (11% × \$300 000) and repay \$75 000 of the loan each year [2].
+- Personal guarantees put the founders' own homes and savings at risk if the prototypes fail [2].
+- The product is unproven, so the revenue needed to make the repayments is highly uncertain [2].
+(d) Expected points:
+- For: no interest or repayments while Helix is loss-making; Kofi's experience and warehouse contacts may help win the first customers; his offer values Helix at \$1 200 000 (\$300 000 ÷ 25%), a sign of confidence in the idea; the founders avoid personal guarantees.
+- Against: each founder's stake falls from 33.3% to 25%, so Kofi will own as much as any founder and could influence decisions, possibly siding with one founder; future profits and dividends are shared; if Helix succeeds, 25% of the company could be worth far more than the loan's total interest of \$132 000.
+- Alternatives: negotiate a smaller stake, raise part of the money from innovation grants or crowdfunding, or take the investment in stages linked to prototype results.
+Conclusion: e.g. accept, because a loss-making start-up cannot safely service \$300 000 of debt and Kofi's expertise reduces commercial risk, but negotiate terms (e.g. voting arrangements or board structure) that protect the founders' control.
+Level guide: 9–10 = balanced discussion using the share and cost calculations and the context, with a reasoned conclusion; 7–8 = balanced, some use of data, conclusion supported; 5–6 = both sides analysed but limited use of data or a weak conclusion; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Sahel Pumps: grant plus borrowing
+Sahel Pumps Ltd makes solar-powered irrigation pumps for small farms. It plans to build a new workshop costing \$85 000. A regional development agency will give a grant covering 40% of the cost, on condition that Sahel creates at least ten new jobs in the region within two years; otherwise the grant must be repaid. Sahel will use \$18 000 of retained profit and borrow the rest of the money.
+(a) Define the term grant. [2]
+(b) Calculate:
+(i) the value of the grant; [1]
+(ii) the amount Sahel must borrow; [2]
+(iii) the percentage of the workshop's cost that will be financed by borrowing. [1]
+(c) Explain two risks for Sahel of relying on the grant. [4]
+= (a) A sum of money given to a business, usually by a government or public agency, for a specific purpose [1], which does not normally have to be repaid [1].
+(b) (i) 40% × \$85 000 = \$34 000 [1].
+(ii) \$85 000 − \$34 000 − \$18 000 [1] = \$33 000 [1].
+(iii) \$33 000 ÷ \$85 000 × 100 = 38.8% [1]. ECF from (ii).
+(c) Award [2] for each risk explained, up to [4]:
+- If Sahel does not create ten jobs within two years it must repay \$34 000, which could cause a cash-flow crisis [2].
+- Hiring ten workers to keep the grant may raise costs before sales are high enough to justify them [2].
+- The grant may be delayed, or the agency's budget cut, leaving a funding gap after work on the workshop has started [2].
+
+@st 20 Vantage Freight: lorries for a low-emission zone
+Vantage Freight Ltd is a road haulage company. A city it serves will ban diesel lorries from its centre in four months, so Vantage needs four electric lorries costing \$400 000 in total. It has three options.
+- Option 1: sell an unused depot. An estate agent values it at \$420 000, but a sale could take six to nine months. The empty depot currently costs \$18 000 a year in security and maintenance.
+- Option 2: a five-year bank loan of \$400 000 at 7% per year simple interest on the amount borrowed. Vantage expects to sell the four lorries for \$100 000 in total at the end of the five years.
+- Option 3: lease the four lorries for \$9 500 per month in total for five years. Maintenance is included and the lorries are returned at the end of the lease.
+(a) Define the term leasing. [2]
+(b) Calculate the total cost over five years of:
+(i) Option 2, after allowing for the sale of the lorries; [2]
+(ii) Option 3. [2]
+(c) Explain one advantage and one disadvantage of Option 1 as a source of finance. [4]
+(d) Recommend which option Vantage Freight should choose. [10]
+= (a) An arrangement in which a business pays regular amounts to use an asset owned by another firm (the lessor) for an agreed period [1], without buying the asset [1].
+(b) (i) Interest = \$400 000 × 7% × 5 = \$140 000 [1]; net cost = \$400 000 + \$140 000 − \$100 000 = \$440 000 [1].
+(ii) \$9 500 × 60 [1] = \$570 000 [1].
+(c) Advantage: it is an internal source, so there is no interest, no repayment and no loss of ownership; it also removes \$18 000 a year of costs on an unused asset [2].
+Disadvantage: the sale could take six to nine months, but the lorries are needed within four months; the price may be below \$420 000 if the property market is weak; once sold, the depot cannot be used if the business expands [2].
+(d) Expected points:
+- Option 1 is the cheapest in the long run (no interest or lease payments, and it saves \$18 000 a year), but timing is the main problem: the lorries are needed in four months and the sale may take nine, and the selling price is uncertain.
+- Option 2 costs \$140 000 in interest, or \$440 000 net of the resale value; Vantage owns the lorries, but repayments of \$108 000 a year (\$540 000 ÷ 5) are a major commitment, and the resale value of electric lorries is uncertain because battery technology changes quickly.
+- Option 3 is the most expensive (\$570 000) and Vantage never owns the lorries, but maintenance is included, costs are predictable and Vantage avoids the risk of the lorries losing value as technology improves.
+- Other factors: Vantage's existing debt, cash and profitability (not given), and whether more electric lorries will be needed later.
+Conclusion: e.g. take the bank loan now to meet the four-month deadline, then sell the depot and use the proceeds to repay the loan early, combining the low cost of Option 1 with the speed of borrowing.
+Level guide: 9–10 = all three options weighed using the calculations and the timing constraint, with a clear, justified recommendation; 7–8 = balanced, some use of data, recommendation supported; 5–6 = at least two options analysed with limited use of data or weak justification; 3–4 = mainly descriptive; 1–2 = isolated relevant points.

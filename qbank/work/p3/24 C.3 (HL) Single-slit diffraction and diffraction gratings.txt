@@ -1,0 +1,182 @@
+title: C.3 (HL) Single-slit diffraction and diffraction gratings
+subject: IB Physics HL · Original question bank
+note: All questions in this file are additional higher level (HL) content: single-slit diffraction with the first minimum at $\theta = \lambda/b$, intensity patterns, the effect of the single-slit envelope on double-slit fringes, multiple slits and diffraction gratings $n\lambda = d\sin\theta$. Angles in $\theta = \lambda/b$ are in radians (small-angle approximation).
+intro: (HL) Single slit of width $b$: the first minimum is at $\theta = \dfrac{\lambda}{b}$ from the centre; the central maximum is twice as wide as the other maxima and much brighter.
+intro: (HL) The double-slit fringes lie under a single-slit "envelope": their intensity follows the single-slit pattern, and a fringe that falls on an envelope minimum is missing.
+intro: (HL) Increasing the number of slits (same spacing) keeps the positions of the principal maxima but makes them much sharper and brighter.
+intro: (HL) Diffraction grating: $n\lambda = d\sin\theta$, where $d$ is the line spacing ($d = 1/N$ for $N$ lines per unit length). The highest order satisfies $n \leq d/\lambda$.
+
+@mc
+(HL) Light of wavelength 590 nm passes through a single slit of width 0.12 mm. What is the angle between the centre of the central maximum and the first minimum?
+A. 4.9 × 10⁻⁶ rad
+B. 2.5 × 10⁻³ rad
+C. 4.9 × 10⁻³ rad
+D. 9.8 × 10⁻³ rad
+= C | $\theta = \lambda/b = 590 \times 10^{-9} / 0.12 \times 10^{-3} = 4.9 \times 10^{-3}$ rad. Leaving the slit width in millimetres gives $4.9 \times 10^{-6}$ rad, $9.8 \times 10^{-3}$ rad is the angular width of the whole central maximum, and $2.5 \times 10^{-3}$ rad is half the correct angle.
+
+@mc
+(HL) Which describes the intensity pattern produced on a distant screen by monochromatic light passing through a single narrow slit?
+A. Equally bright fringes of equal width, with dark fringes midway between them
+B. A dark central region with bright maxima of equal width either side of it
+C. A bright central maximum with the same width as the other maxima, which are equally bright
+D. A bright central maximum twice as wide as the other maxima, which are much less bright
+= D | The central maximum extends from $-\lambda/b$ to $+\lambda/b$, twice the angular width of each subsidiary maximum, and it is far brighter; the subsidiary maxima become fainter further out. Equally bright, equally spaced fringes describe the double-slit fringes without the envelope, and the centre of a single-slit pattern is bright, not dark.
+
+@mc
+(HL) The width of a single slit is reduced while the wavelength stays the same. What happens to the central maximum of the diffraction pattern?
+A. It becomes wider and less bright.
+B. It becomes wider and brighter.
+C. It becomes narrower and less bright.
+D. It becomes narrower and brighter.
+= A | Since $\theta = \lambda/b$, a smaller $b$ gives a larger angle to the first minimum, so the central maximum widens. Less light passes through the narrower slit and it is spread over a wider region, so the pattern is dimmer.
+
+@mc
+(HL) A diffraction grating has 600 lines per millimetre. Light of wavelength 520 nm is incident normally on it. What is the angle of the first-order maximum from the straight-through direction?
+A. 0.31°
+B. 18.2°
+C. 38.6°
+D. 71.8°
+= B | $d = 1/600$ mm $= 1.67 \times 10^{-6}$ m, so $\sin\theta = 520 \times 10^{-9}/1.67 \times 10^{-6} = 0.312$ and $\theta = 18.2°$. Quoting the sine itself as an angle gives 0.31°, 38.6° is the second-order angle, and 71.8° is the angle measured from the grating surface.
+
+@mc
+(HL) Light of wavelength 520 nm falls normally on a grating with 600 lines per millimetre. How many bright maxima are produced in total, including the central maximum?
+A. 3
+B. 4
+C. 6
+D. 7
+= D | $d/\lambda = 1.67 \times 10^{-6}/520 \times 10^{-9} = 3.2$, so the highest order is $n = 3$. There are orders 1, 2 and 3 on each side plus the central maximum: 7 in total. Counting only one side gives 3, rounding 3.2 up gives 4 for one side, and 6 forgets the central maximum.
+
+@mc
+(HL) A double slit is replaced by a grating with many slits that have the same spacing as the double slit. How do the principal maxima change?
+A. They stay in the same positions but become much sharper and brighter.
+B. They move further apart and become much sharper and brighter.
+C. They stay in the same positions but become wider and dimmer.
+D. They move closer together and become wider and dimmer.
+= A | The positions of the principal maxima depend only on $n\lambda = d\sin\theta$, and $d$ is unchanged. With many slits, light from all slits is in phase only very close to these angles, so the maxima are narrow, and more light gets through, so they are brighter.
+
+@mc
+(HL) White light is incident normally on a diffraction grating. Which statement describes the pattern?
+A. The central maximum is a spectrum with violet in the centre and red at the edges.
+B. In each order the red light is deviated more than the violet light.
+C. In each order the violet light is deviated more than the red light.
+D. All colours are deviated by the same angle, so each order is white.
+= B | From $\sin\theta = n\lambda/d$, longer wavelengths are deviated through larger angles, so red is furthest from the centre in each order. The central maximum ($n = 0$) has $\theta = 0$ for every wavelength, so it is white.
+
+@mc
+(HL) In a double-slit experiment the slit separation is three times the width of each slit. Which bright fringe, counted from the central fringe as order 0, is the lowest-order fringe missing from the pattern?
+A. 1st order
+B. 2nd order
+C. 3rd order
+D. 6th order
+= C | The 3rd-order fringe occurs at $\sin\theta = 3\lambda/d = \lambda/b$, exactly at the first minimum of the single-slit envelope, so it is missing. The 6th order is also missing (second envelope minimum) but it is not the lowest. The 1st and 2nd orders lie inside the central envelope maximum.
+
+@mc
+(HL) The tracks on a compact disc act as a reflection grating with a spacing of 1.6 μm. Red laser light of wavelength 650 nm strikes the disc normally. At what angle to the normal is the first-order maximum?
+A. 0.41°
+B. 24.0°
+C. 54.3°
+D. 66.0°
+= B | $\sin\theta = \lambda/d = 650 \times 10^{-9}/1.6 \times 10^{-6} = 0.406$, so $\theta = 24.0°$. 0.41° quotes the sine as the angle, 54.3° is the second-order angle and 66.0° is measured from the surface.
+
+@mc
+(HL) Visible light from 400 nm to 700 nm falls normally on a diffraction grating. Which statement about the second- and third-order spectra is correct?
+A. They overlap, because the red end of the second order is at a larger angle than the violet end of the third order.
+B. They do not overlap, because each order is separated from the next by a dark region.
+C. They overlap, because the violet end of the second order is at a larger angle than the red end of the third order.
+D. They do not overlap, because the third order is always at more than twice the angle of the second order.
+= A | Red end of the second order: $\sin\theta = 2 \times 700/d = 1400/d$; violet end of the third order: $\sin\theta = 3 \times 400/d = 1200/d$. Since $1400 > 1200$, the two spectra overlap whatever the grating spacing. The violet end of the second order ($800/d$) is at a smaller angle, not a larger one, than the red end of the third order ($2100/d$).
+
+@mc
+(HL) Light of wavelength 650 nm passes through a single slit. On a screen 3.0 m away, the central maximum (between the two first minima) is 12 mm wide. What is the width of the slit?
+A. 0.033 mm
+B. 0.16 mm
+C. 0.33 mm
+D. 0.65 mm
+= C | The first minimum is 6.0 mm from the centre, so $\theta = 6.0 \times 10^{-3}/3.0 = 2.0 \times 10^{-3}$ rad and $b = \lambda/\theta = 650 \times 10^{-9}/2.0 \times 10^{-3} = 3.3 \times 10^{-4}$ m. Using the full width of 12 mm as the distance to the first minimum gives 0.16 mm; using $\theta = 2\lambda/b$ for the first minimum gives 0.65 mm, and 0.033 mm is a power-of-ten slip in converting the units.
+
+@sa 3
+(HL) Describe the variation of intensity with angle in the diffraction pattern produced by monochromatic light passing through a single slit.
+= Maximum intensity at the centre ($\theta = 0$) [1]. Intensity falls to zero at the first minima, at $\theta = \pm\lambda/b$, so the central maximum has angular width $2\lambda/b$ [1]. Further subsidiary maxima, each about half the width of the central maximum and of rapidly decreasing intensity, separated by minima [1].
+
+@sa 3
+(HL) Yellow light of wavelength 590 nm passes through a single slit of width 0.12 mm onto a screen 2.5 m away. Calculate the width of the central maximum on the screen.
+= $\theta = \lambda/b = 590 \times 10^{-9}/0.12 \times 10^{-3} = 4.9 \times 10^{-3}$ rad [1]. Distance from the centre to the first minimum $= D\theta = 2.5 \times 4.9 \times 10^{-3} = 12.3$ mm [1]. Width $= 2 \times 12.3 = 25$ mm (24.6 mm) [1].
+
+@sa 3
+(HL) Explain why the first minimum of the single-slit diffraction pattern occurs where the path difference between light from the two edges of the slit is one wavelength.
+= Divide the slit into two halves (top and bottom) [1]. When the path difference between the edges is $\lambda$, light from each point in the top half has a path difference of $\lambda/2$ from the corresponding point in the bottom half [1]. Every such pair arrives in antiphase and cancels, so the total intensity is zero [1].
+
+@sa 2
+(HL) Explain why a diffraction grating produces much sharper bright maxima than a double slit with the same slit spacing.
+= With many slits, the waves from all slits arrive in phase only at the angles where $n\lambda = d\sin\theta$ exactly [1]. At a slightly different angle, the small phase differences between neighbouring slits add up across many slits, so contributions from slits across the grating cancel and the intensity quickly drops to zero [1].
+
+@sa 2
+(HL) A grating with 300 lines per millimetre produces a second-order maximum at 20.5° from the straight-through direction. Calculate the wavelength of the light.
+= $d = 1/300$ mm $= 3.33 \times 10^{-6}$ m [1]. $\lambda = \dfrac{d\sin\theta}{n} = \dfrac{3.33 \times 10^{-6} \times \sin 20.5°}{2} = 5.84 \times 10^{-7}$ m (584 nm) [1].
+
+@sa 2
+(HL) A double slit has slit width $b$ and slit separation $d = 4b$. Identify the bright fringes that are missing from the pattern and explain why.
+= Orders 4, 8, … are missing (the 4th order is the first) [1]. At these angles $\sin\theta = 4\lambda/d = \lambda/b$ (or multiples), which coincide with the minima of the single-slit diffraction envelope, so neither slit sends light in that direction [1].
+
+@sa 3
+(HL) Microwaves of wavelength 2.8 cm pass through a single gap of width 6.0 cm.
+(a) Use $\theta = \lambda/b$ to estimate the angle of the first minimum, in degrees. [1]
+(b) The exact condition is $\sin\theta = \lambda/b$. Calculate the exact angle. [1]
+(c) Comment on the use of $\theta = \lambda/b$ in this situation. [1]
+= (a) $\theta = 2.8/6.0 = 0.47$ rad $= 26.7°$ [1].
+(b) $\theta = \sin^{-1}(0.467) = 27.8°$ [1].
+(c) The small-angle approximation underestimates the angle by about 1° (4%); it is only accurate when $\lambda \ll b$, which is not the case here [1].
+
+@sa 2
+(HL) Explain why bright maxima from a diffraction grating are formed at angles where $n\lambda = d\sin\theta$.
+= The path difference between waves from adjacent slits travelling at angle $\theta$ is $d\sin\theta$ [1]. When this equals a whole number of wavelengths, waves from all slits arrive in phase and interfere constructively [1].
+
+@st 10 Hydrogen spectrum with a grating
+A student views light from a hydrogen discharge tube through a diffraction grating with 500 lines per millimetre, mounted on a spectrometer. For the red line she measures the angle of the second-order image on the left as 41.0° and on the right as 40.8° from the straight-through position.
+(a) Calculate the line spacing of the grating. [1]
+(b) Suggest why she measures the angle on both sides. [1]
+(c) Determine the wavelength of the red line. [2]
+(d) Calculate the angle of the first-order image of this line. [2]
+(e) Determine the highest order in which the red line can be seen. [2]
+(f) Compare the second-order images of the red line (656 nm) and the blue line (486 nm) in terms of their positions. [2]
+= (a) $d = 1/500$ mm $= 2.0 \times 10^{-6}$ m [1].
+(b) Averaging the two angles reduces the effect of the grating not being exactly perpendicular to the beam (a systematic error) [1].
+(c) Mean angle $= 40.9°$ [1]. $\lambda = \dfrac{d\sin\theta}{2} = \dfrac{2.0 \times 10^{-6} \times \sin 40.9°}{2} = 6.55 \times 10^{-7}$ m (655 nm) [1].
+(d) $\sin\theta = \lambda/d = 6.55 \times 10^{-7}/2.0 \times 10^{-6} = 0.327$ [1], $\theta = 19.1°$ [1].
+(e) $n \leq d/\lambda = 2.0 \times 10^{-6}/6.55 \times 10^{-7} = 3.05$ [1], so the third order is the highest (at about 80°) [1].
+(f) Blue: $\sin\theta = 2 \times 486 \times 10^{-9}/2.0 \times 10^{-6} = 0.486$, $\theta = 29.1°$ [1]. The blue line is closer to the straight-through position than the red line (shorter wavelength, smaller deviation) [1].
+
+@st 9 Double-slit fringes under a single-slit envelope
+Light of wavelength 600 nm falls on two slits, each of width 0.10 mm, with centres 0.30 mm apart. The pattern is observed on a screen 2.0 m away.
+(a) Calculate the spacing of the double-slit fringes. [2]
+(b) Calculate the distance from the centre of the pattern to the first minimum of the single-slit envelope. [2]
+(c) Hence determine the number of bright fringes visible within the central maximum of the envelope. [3]
+(d) Describe how the brightness of these fringes varies across the central maximum of the envelope. [2]
+= (a) $s = \lambda D/d = 600 \times 10^{-9} \times 2.0/0.30 \times 10^{-3}$ [1] $= 4.0$ mm [1].
+(b) $\theta = \lambda/b = 6.0 \times 10^{-3}$ rad [1]; distance $= D\theta = 12$ mm [1].
+(c) Fringes at 0, ±4, ±8, ±12 mm [1]; the fringes at ±12 mm coincide with the envelope minima and are missing [1]; so 5 bright fringes are visible [1].
+(d) The central fringe is brightest [1]; the fringes become dimmer towards the edges of the envelope, following the single-slit intensity curve [1].
+
+@st 8 Measuring the track spacing of a CD
+A red laser pointer of wavelength 650 nm is aimed normally at a compact disc, which acts as a reflection grating. A central reflected spot and first-order spots are seen on a wall parallel to the disc, 0.500 m from it. Each first-order spot is 0.223 m from the central spot.
+(a) Calculate the angle of the first-order beams to the normal. [1]
+(b) Determine the track spacing of the disc. [2]
+(c) Calculate the number of tracks per millimetre. [1]
+(d) Determine whether a second-order spot can be seen. [2]
+(e) The laser is replaced with a green laser. State and explain the change in the positions of the first-order spots. [2]
+= (a) $\tan\theta = 0.223/0.500$, $\theta = 24.0°$ [1].
+(b) $d = \lambda/\sin\theta = 650 \times 10^{-9}/\sin 24.0°$ [1] $= 1.6 \times 10^{-6}$ m [1].
+(c) $1/1.6 \times 10^{-3} = 6.3 \times 10^2$ tracks per mm (about 630) [1].
+(d) $\sin\theta = 2\lambda/d = 0.81$ [1], which is less than 1, so a second order exists (at about 54°) [1]. ECF from (b).
+(e) The spots move closer to the central spot [1], because green light has a shorter wavelength, so $\sin\theta = \lambda/d$ is smaller [1].
+
+@st 8 Measuring the diameter of a hair
+A thin hair produces the same diffraction pattern as a single slit of the same width. A student places a hair in a red laser beam of wavelength 650 nm and observes the pattern on a screen 2.00 m away. The distance between the two first minima on either side of the centre is 29 mm, measured to ±1 mm. The distance to the screen is measured to ±0.01 m.
+(a) Determine the diameter of the hair. [3]
+(b) Determine the percentage uncertainty in the diameter. [2]
+(c) State one advantage of placing the screen further away. [1]
+(d) Explain why a hair of larger diameter would make the measurement less precise. [2]
+= (a) Distance from the centre to the first minimum $= 14.5$ mm, so $\theta = 14.5 \times 10^{-3}/2.00 = 7.25 \times 10^{-3}$ rad [1]. $b = \lambda/\theta$ [1] $= 650 \times 10^{-9}/7.25 \times 10^{-3} = 9.0 \times 10^{-5}$ m (90 μm) [1].
+(b) $\dfrac{1}{29} \times 100 + \dfrac{0.01}{2.00} \times 100 = 3.4\% + 0.5\%$ [1] $= 3.9\%$, about 4% [1].
+(c) The pattern is wider, so the percentage uncertainty in the measured width is smaller [1].
+(d) A larger diameter gives a smaller angle, so the minima are closer together [1]; the same ±1 mm uncertainty is then a larger percentage of the measured distance [1].

@@ -1,0 +1,235 @@
+title: Promotion, place and the service Ps
+subject: IB Business Management SL · Original question bank
+note: Syllabus 4.5 (promotion, place, people, processes, physical evidence): above- and below-the-line promotion, the promotional mix, guerrilla marketing, social media marketing, distribution channels and intermediaries, and the three extra Ps of service marketing. All organizations, places and data are invented; currency amounts are in dollars (\$).
+intro: Above-the-line (ATL) promotion uses paid mass media (television, radio, newspapers, cinema, billboards, online display adverts); below-the-line (BTL) promotion is more targeted and controlled by the firm (sales promotions, direct mail, sponsorship, trade shows, public relations, loyalty schemes).
+intro: The promotional mix is the combination of promotional methods a business uses to reach its target market within its budget.
+intro: Guerrilla marketing uses unconventional, often low-cost and surprising methods in public places to gain attention and word of mouth. Social media marketing uses social platforms to target, engage and interact with customers.
+intro: Distribution channels: zero-level (producer to consumer), one-level (producer, retailer, consumer), two-level (producer, wholesaler, retailer, consumer). Intermediaries add a mark-up, so prices rise along the channel.
+intro: Service marketing adds people (staff who deliver the service), processes (the systems and steps by which it is delivered) and physical evidence (the tangible surroundings and signs of quality).
+
+@mc
+Which of the following is an example of above-the-line promotion?
+A. Sponsoring a local youth football team's kit
+B. A national television advertising campaign
+C. Giving free samples to shoppers in a store
+D. Sending personalised offers to loyalty-card holders
+= B | Television advertising is paid mass-media promotion, so it is above the line. Sponsorship, free samples and personalised offers are below-the-line methods that the business controls directly and that target particular groups.
+
+@mc
+To promote its opening, a climbing gym paints chalk handprints that lead up the walls of buildings in the town centre to a sign with its address. Which type of promotion is this?
+A. Guerrilla marketing
+B. Direct marketing
+C. Sales promotion
+D. Above-the-line advertising
+= A | An unconventional, low-cost and surprising message placed in public spaces to create attention and word of mouth is guerrilla marketing. Direct marketing contacts individual customers, sales promotions offer short-term incentives such as discounts, and above-the-line advertising uses paid mass media.
+
+@mc
+What is the main advantage of social media marketing compared with a newspaper advertisement for a small business?
+A. It guarantees that every customer who sees it will make a purchase
+B. It allows precise targeting and direct two-way contact with customers
+C. It cannot be affected by negative comments from dissatisfied customers
+D. It removes the need for any other form of promotion for the business
+= B | Social media allows a small business to target specific groups (by age, interests or location) and to interact with them through comments and messages, often at low cost. No promotion guarantees purchases, social media is especially exposed to negative comments, and most businesses still use a mix of methods.
+
+@mc
+A campaign costing \$18 000 reached 120 000 people and gained 1 200 new customers. What was the cost of the campaign per new customer?
+A. \$0.15
+B. \$1.50
+C. \$15.00
+D. \$150.00
+= C | \$18 000 ÷ 1 200 = \$15.00 per new customer. \$0.15 is the cost per person reached (\$18 000 ÷ 120 000), and \$1.50 and \$150.00 come from decimal slips.
+
+@mc
+A family farm sells its cheese only through its own website and delivers directly to customers' homes. Which distribution channel is this?
+A. A one-level channel through a retailer
+B. A two-level channel through a wholesaler and retailer
+C. A one-level channel through an agent
+D. A zero-level (direct) channel
+= D | The producer sells straight to the final consumer with no intermediary, so it is a zero-level, or direct, channel. Selling through a retailer or agent adds one level, and using a wholesaler and retailer adds two.
+
+@mc
+Which function is a wholesaler most likely to perform for small independent shops?
+A. Designing the brand and packaging for the manufacturer's products
+B. Setting the final retail price that consumers pay for each product
+C. Buying in bulk and selling smaller quantities to each shop
+D. Manufacturing the goods to the shops' own specifications
+= C | Wholesalers "break bulk": they buy large quantities from manufacturers and sell smaller quantities to retailers that cannot buy in bulk. Design and branding are usually done by the manufacturer, the retailer sets the final price, and manufacturing is not a wholesaler's role.
+
+@mc
+A manufacturer sells a product to a wholesaler for \$20. The wholesaler adds a mark-up of 25% when selling to retailers, and retailers add a mark-up of 40%. What is the retail price?
+A. \$25.00
+B. \$28.00
+C. \$33.00
+D. \$35.00
+= D | Wholesaler's price = \$20 × 1.25 = \$25; retail price = \$25 × 1.40 = \$35.00. \$25.00 is the wholesaler's price, \$28.00 applies only the retailer's mark-up to \$20, and \$33.00 adds the two percentages (65%) to \$20 instead of applying them in turn.
+
+@mc
+A hotel chain trains all reception staff to greet guests by name and to resolve complaints within ten minutes. Which element of the marketing mix is mainly being improved?
+A. People
+B. Physical evidence
+C. Place
+D. Product positioning
+= A | Training the staff who deliver the service is the "people" element. Physical evidence refers to tangible features such as décor and uniforms, place to how and where the service is made available, and product positioning to how the brand is perceived relative to rivals.
+
+@mc
+Which of the following is an example of physical evidence for a dental clinic?
+A. An online booking system that lets patients choose a time
+B. Hygienists who explain each treatment clearly to patients
+C. A clean, modern waiting room with qualification certificates on display
+D. A 10% discount for patients who book their next check-up in advance
+= C | The waiting room and visible certificates are tangible cues that help patients judge the quality of a service they cannot see in advance. The booking system is a process, the hygienists are people, and the discount is a pricing decision.
+
+@mc
+A bank redesigns its loan application so that customers complete it online in 15 minutes instead of visiting a branch twice. Which element of the extended marketing mix does this change most directly?
+A. Promotion
+B. Physical evidence
+C. People
+D. Processes
+= D | The steps and systems by which the service is delivered are processes, and simplifying them improves customers' experience. No promotion, change in tangible surroundings or staff behaviour is mainly involved.
+
+@sa 2
+Define the term *above-the-line promotion*.
+= Award [1] for a partial definition and [2] for a full definition, for example: promotion through paid-for mass media such as television, radio, newspapers, billboards or online display adverts [1], where the business pays an independent media owner to reach a large audience [1].
+
+@sa 2
+Define the term *guerrilla marketing*.
+= Award [1] for a partial definition and [2] for a full definition, for example: an unconventional, often low-cost form of promotion [1] that uses surprise or creativity in public places to attract attention and generate word of mouth or social media sharing [1].
+
+@sa 2
+Define the term *intermediary*.
+= Award [1] for a partial definition and [2] for a full definition, for example: a business or person in the distribution channel between the producer and the final consumer [1], such as a wholesaler, retailer or agent, that helps get the product to customers [1].
+
+@sa 2
+A sponsored social media advert was shown 250 000 times. 2% of people who saw it clicked on it, and 15% of those who clicked bought the product at \$40. Calculate the revenue generated by the advert.
+= Purchases = 250 000 × 2% × 15% = 750 [1]; revenue = 750 × \$40 = \$30 000 [1].
+
+@sa 2
+A cosmetics producer sells a cream to a wholesaler, which adds a 25% mark-up and sells it to a retailer for \$32. The retailer sells it for \$48. Calculate the percentage of the retail price received by the producer.
+= Producer's price = \$32 ÷ 1.25 = \$25.60 [1]; 25.60 ÷ 48 × 100 = 53.3% [1].
+
+@sa 4
+Explain two advantages of social media marketing for a small business.
+= Award [1] for each advantage and [1] for its explanation, up to [4]. For example:
+- Low cost compared with traditional media, which suits a small budget.
+- Precise targeting by age, location and interests, so less money is wasted.
+- Two-way communication builds relationships and gives instant feedback.
+- Results (views, clicks, sales) can be measured, so campaigns can be adjusted quickly.
+- Content can be shared by customers, giving free word-of-mouth promotion.
+
+@sa 4
+Explain two disadvantages of guerrilla marketing.
+= Award [1] for each disadvantage and [1] for its explanation, up to [4]. For example:
+- Results are unpredictable: a campaign may be ignored or misunderstood.
+- It may break local rules (for example on public property), leading to fines or bad publicity.
+- It may annoy or offend the public, damaging the brand.
+- It is often short-lived and hard to measure, so return on spending is uncertain.
+
+@sa 4
+Explain two reasons why a manufacturer of snack foods might sell through wholesalers rather than directly to thousands of small shops.
+= Award [1] for each reason and [1] for its explanation, up to [4]. For example:
+- Wholesalers break bulk, so the manufacturer handles a few large orders instead of thousands of small ones, cutting administration and delivery costs.
+- Wholesalers already serve many shops, giving wide distribution coverage quickly.
+- Wholesalers hold stock, reducing the manufacturer's storage costs.
+- The manufacturer can concentrate on production and marketing rather than logistics.
+
+@sa 4
+Explain why the "people" element of the marketing mix is especially important for a hair salon.
+= Award up to [4], for example: the service is produced and consumed at the same time, so the stylist is part of the product [1]; customer satisfaction depends on stylists' skills and attitude [1]; good service builds loyalty and word-of-mouth recommendations, which are key for small service firms [1]; staff behaviour is hard for rivals to copy, so well-trained people can be a source of differentiation [1].
+
+@sa 4
+Explain how physical evidence can help a new boutique hotel attract customers who have never stayed there.
+= Award up to [4], for example: customers cannot test a service before buying, so they look for tangible signs of quality [1]; photographs of rooms and the building on the website, and online reviews and ratings, reduce perceived risk [1]; attractive décor, clean facilities and branded items support a premium price [1]; consistent design (logo, uniforms, signage) reinforces the brand image [1].
+
+@sa 4
+Explain two factors a business should consider when choosing its promotional mix.
+= Award [1] for each factor and [1] for its explanation, up to [4]. For example:
+- The marketing budget: television may be unaffordable for a small firm.
+- The target market and the media it uses (for example social media for young adults).
+- The stage of the product life cycle (awareness at launch, reminders in maturity).
+- The nature of the product (technical products may need personal selling).
+- Competitors' promotion and legal restrictions (for example on advertising to children).
+
+@st 18 Thornbury Outdoor: TV or events?
+Thornbury Outdoor makes mid-priced hiking boots and jackets in the country of Rellmark. Its sales have been flat for three years while two rivals have grown. Its customers are mainly aged 30–55. Thornbury has a promotional budget of \$240 000 for the coming year and must choose between two plans.
+- Plan A (above the line): a four-week national television campaign, expected to reach 1.8 million viewers.
+- Plan B (below the line): sponsoring 12 regional hiking festivals, giving discount vouchers to festival visitors, running free boot-fitting days in partner stores and creating a loyalty scheme. Organisers expect about 90 000 people to attend the festivals.
+Thornbury's last television campaign, five years ago, raised awareness but sales returned to their previous level within two months. Market research shows that 72% of buyers of hiking boots try boots on before buying and that recommendations from other hikers strongly influence choice.
+(a) Define the term *below-the-line promotion*. [2]
+(b) Calculate the cost of Plan A per thousand viewers reached. [2]
+(c) Explain two advantages of Plan B for Thornbury Outdoor. [4]
+(d) Recommend which promotional plan Thornbury Outdoor should choose. [10]
+= (a) Promotion that does not use paid mass media [1] and is controlled more directly by the business, targeting particular groups, for example sales promotions, sponsorship, direct mail or public relations [1].
+(b) \$240 000 ÷ 1 800 (thousand viewers) [1] = \$133.33 per thousand viewers [1].
+(c) Award [1] for each advantage and [1] for its application, up to [4]: reaches the actual target market (active hikers) rather than everyone; boot-fitting days fit the 72% who try boots on before buying; festivals encourage word of mouth and recommendations among hikers; vouchers and the loyalty scheme encourage purchases and repeat buying, with measurable results.
+(d) Plan A: very wide reach (1.8 million), builds national awareness and brand image; but much of the audience are not hikers; the previous campaign's effect faded within two months; expensive for a short four-week campaign.
+Plan B: smaller reach (about 90 000) but highly targeted; fits buying behaviour (trying on, recommendations); vouchers and loyalty scheme give longer-lasting effects and data; but depends on festival attendance and partner stores; may not reach new customers who are not yet keen hikers.
+Judgement: a strong answer is likely to recommend Plan B, or mainly Plan B with some low-cost social media to extend reach, because evidence suggests that awareness alone did not raise sales. Accept any justified recommendation.
+Level guide: [1–2] generic; [3–4] some application, one plan; [5–6] both plans analysed with data; [7–8] balanced with a recommendation; [9–10] recommendation fully justified with reference to evidence on buying behaviour and past results.
+
+@st 18 Mossgate Farm: box scheme or supermarket?
+Mossgate Farm grows organic vegetables near the town of Ellery. For five years it has sold weekly vegetable boxes directly to 1 200 households at \$28 per box. Delivery costs Mossgate \$6 per box, and customers order through its website. Many customers have been loyal for years and like receiving newsletters about the farm.
+A national supermarket chain has offered to buy enough vegetables to fill 4 000 boxes a week, paying the equivalent of \$15 per box, with Mossgate's name shown on the packaging. The contract would require Mossgate to rent extra land, meet strict size and appearance standards, and deliver to the supermarket's distribution centre six days a week. The supermarket can end the contract with one month's notice.
+Mossgate's owners would not be able to supply both the box scheme and the supermarket at current production levels.
+(a) Identify the type of distribution channel Mossgate currently uses. [2]
+(b) Calculate the percentage by which Mossgate's net revenue per box after delivery from the box scheme exceeds the supermarket's price per box. [2]
+(c) Explain two advantages to Mossgate of selling through the supermarket. [4]
+(d) Discuss whether Mossgate Farm should accept the supermarket's offer. [10]
+= (a) A zero-level, or direct, channel [1]: it sells straight to consumers with no intermediary [1].
+(b) Net revenue per box = \$28 − \$6 = \$22 [1]; (22 − 15) ÷ 15 × 100 = 46.7% higher [1].
+(c) Award [1] for each advantage and [1] for its application, up to [4]: much larger volume (4 000 boxes against 1 200), so economies of scale may be possible; no delivery to individual homes; national brand exposure from Mossgate's name on the packaging; one large customer reduces marketing and administration costs.
+(d) For accepting: weekly revenue would be about 4 000 × \$15 = \$60 000 compared with 1 200 × \$22 = \$26 400 net of delivery; growth and brand awareness; less work on individual orders and customer service.
+Against: much lower price per box (46.7% less than the box scheme's net revenue); extra land, strict standards and daily deliveries raise costs, which reduce the gap in profit; the supermarket has strong bargaining power and can end the contract with one month's notice, after the box customers have gone; loss of the loyal customer relationship and direct feedback; strict appearance standards may lead to waste.
+Judgement: a strong answer may conclude that Mossgate should not give up its loyal direct channel for a risky contract unless it can grow production to serve both, or may accept if the profit (not just revenue) is clearly higher and the contract terms are improved. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] both sides with data; [7–8] balanced with a judgement; [9–10] judgement fully justified, weighing revenue against costs, risk and bargaining power.
+
+@st 18 Brightline Dental: more than teeth
+Brightline Dental operates three clinics in the city of Corram. Its dentists are highly qualified, but a survey of 1 500 patients found that 34% had complained about waiting times, 28% said the waiting rooms felt "old and uncomfortable", and 22% said reception staff were "unhelpful on the phone". Only 8% were unhappy with the quality of treatment itself.
+A new competitor, SmileWorks, has opened nearby with online booking, text reminders, modern glass-fronted clinics and staff trained to explain prices clearly. Brightline has lost 9% of its patients in a year.
+The managing partner has \$300 000 to invest and is considering three options:
+- refurbishing the waiting rooms (\$180 000);
+- introducing an online booking and reminder system and redesigning appointment scheduling (\$90 000);
+- customer-service training for all reception staff (\$30 000).
+(a) Define the term *physical evidence* in the marketing mix. [2]
+(b) Calculate the number of surveyed patients who complained about waiting times. [2]
+(c) Explain why the processes element of the marketing mix matters to Brightline's patients. [4]
+(d) Discuss how Brightline Dental should use its \$300 000 to improve its extended marketing mix. [10]
+= (a) The tangible elements that customers see when buying a service [1], such as the building, décor, equipment, uniforms and documents, which act as evidence of quality [1].
+(b) 34% × 1 500 [1] = 510 patients [1].
+(c) Up to [4]: processes are the systems and steps by which the service is delivered, such as booking, waiting and payment [1]; patients judge the whole experience, not only the treatment [1]; 34% complained about waiting times, the most common complaint [1]; SmileWorks offers online booking and reminders, so Brightline's slower processes put it at a disadvantage [1].
+(d) Processes (\$90 000): addresses the largest complaint (34%) and matches SmileWorks; reminders reduce missed appointments, raising efficiency; relatively cheap.
+People (\$30 000): cheapest option; addresses 22% of complaints; better explanation of prices builds trust; but staff turnover may reduce benefits.
+Physical evidence (\$180 000): addresses 28%; modern clinics signal quality and compete with SmileWorks' image; but most expensive, and treatment quality (already good) is the core product.
+Judgement: a strong answer may recommend all three if the total (\$300 000) is affordable, or prioritise processes and people (\$120 000) as they address the most complaints at lowest cost, refurbishing in stages. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one element; [5–6] several elements analysed using the data; [7–8] balanced with a judgement; [9–10] judgement fully justified, linking survey data, costs and competition.
+
+@st 18 Locked In: a guerrilla launch
+Locked In is a new escape-room business opening in the city of Varden. Its founders have only \$6 000 for launch promotion. They plan a guerrilla campaign: overnight, they will chain 50 old wooden chests to lampposts across the city centre, each with a padlock and a riddle. Solving the riddle reveals a code for a free game. They expect people to share photos online.
+A friend who works in marketing warns that the city council has strict rules on objects attached to public property, and that a similar stunt in another city was reported to the police as a "suspicious objects" alert. She suggests instead spending the money on targeted social media adverts aimed at people aged 18–35 within 10 km of Varden, which she estimates would reach 120 000 people.
+The founders believe the guerrilla stunt fits their brand of "mystery and adventure", and that it could be covered by local news.
+(a) Outline one reason why guerrilla marketing may suit a start-up such as Locked In. [2]
+(b) Calculate the cost per person reached of the social media adverts, if the whole \$6 000 is spent on them. [2]
+(c) Explain two ethical or legal concerns about the planned guerrilla stunt. [4]
+(d) Evaluate whether Locked In should use the guerrilla stunt or targeted social media adverts for its launch. [10]
+= (a) For example: it is low cost compared with mass-media advertising [1], and a surprising stunt can generate free publicity and word of mouth, which a start-up with a small budget needs [1].
+(b) \$6 000 ÷ 120 000 [1] = \$0.05 per person [1].
+(c) Award [1] for each concern and [1] for its application, up to [4]: attaching objects to lampposts may break council rules, leading to fines and removal; unidentified chests may cause public alarm or police alerts, wasting emergency resources; possible damage to public property; negative publicity could damage the new brand before it opens.
+(d) Guerrilla stunt: fits the "mystery and adventure" brand; highly shareable; potential free news coverage; memorable. But legal and reputational risks; results unpredictable; difficult to measure; may be removed quickly.
+Social media adverts: precise targeting of 18–35s near Varden; measurable reach and cost (\$0.05 per person); low risk; but less distinctive and may be ignored among many adverts.
+Judgement: a strong answer may recommend a modified stunt with council permission (for example a riddle trail in partner cafés) combined with social media adverts, or social media alone if risks are judged too high. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one option; [5–6] both options analysed; [7–8] balanced evaluation with a judgement; [9–10] judgement fully justified, weighing reach, risk, cost and brand fit.
+
+@st 18 Hollis Furniture: closing the showrooms?
+Hollis Furniture sells sofas and beds through six showrooms in the region of Ambermere and through its website. A sofa that costs \$640 in its showrooms costs \$520 online, because showroom rents and staff are expensive. Online sales have grown from 25% to 45% of total sales in three years, and four of the six showrooms now make a loss.
+The finance director proposes closing all six showrooms and becoming online-only, saving \$2.1 million a year. The marketing director disagrees: research shows that 60% of online buyers visited a showroom to try a sofa before ordering online, and that returns of large items cost Hollis \$85 per item. A rival that became online-only last year has seen its return rate rise from 4% to 11%.
+The marketing director suggests keeping two showrooms in the largest cities, redesigned as "experience centres" where customers can test furniture, use design software with trained staff, and order online.
+(a) Outline one function of a retail showroom as part of the distribution channel. [2]
+(b) Calculate how much more expensive the sofa is in the showroom than online, as a percentage of the online price. [2]
+(c) Explain two ways in which the people and physical evidence elements of the marketing mix would be affected if Hollis closed all its showrooms. [4]
+(d) Discuss whether Hollis Furniture should close all its showrooms and become online-only. [10]
+= (a) For example: it lets customers see, touch and test products before buying [1], which reduces the risk of buying expensive items and may reduce returns [1]. Accept displaying the range or providing advice.
+(b) (640 − 520) ÷ 520 × 100 [1] = 23.1% [1].
+(c) Award [1] for each way and [1] for its application, up to [4]: people: loss of trained sales staff who advise on comfort, size and design, so customers rely on online information and chat; physical evidence: customers can no longer see and test the quality of materials, so the website, photos, reviews and packaging must provide all evidence of quality; risk of lower perceived quality and more returns.
+(d) For online-only: saves \$2.1 million a year; online sales are already 45% and rising; four showrooms make losses; could allow lower prices than rivals.
+Against: 60% of online buyers first visited a showroom, so closing all of them could reduce online sales; returns cost \$85 per item and the rival's return rate nearly tripled; loss of brand presence and customer experience; staff redundancies.
+Judgement: a strong answer may support the marketing director's compromise of two experience centres, keeping most of the cost savings while supporting online sales, or argue for full closure if savings clearly exceed lost sales and extra returns. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] both sides with data; [7–8] balanced with a judgement; [9–10] judgement fully justified, weighing costs, customer behaviour and returns.

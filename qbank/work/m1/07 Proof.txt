@@ -1,0 +1,273 @@
+title: Proof: deductive proof, induction, contradiction and counterexample
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: Simple deductive proof (LHS to RHS) is SL content. Questions marked (AHL) are additional higher level: proof by mathematical induction, proof by contradiction and disproof by counterexample. No calculator is needed. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given. In induction proofs the final R1 is for a complete concluding statement and is awarded only if at least four of the earlier marks have been gained.
+intro: Deductive proof of an identity: start from one side (usually the more complicated one) and transform it step by step into the other; do not work on both sides at once.
+intro: (AHL) Induction: prove $P(1)$ (base case); assume $P(k)$ for some $k\in\mathbb{Z}^{+}$ and use it to prove $P(k+1)$; conclude that $P(n)$ is true for all $n\in\mathbb{Z}^{+}$.
+intro: (AHL) Contradiction: assume the negation of the statement and deduce something impossible.
+intro: (AHL) One counterexample is enough to disprove a statement about "all" cases; checking many examples never proves one.
+intro: Useful forms: even numbers $2m$, odd numbers $2m+1$, consecutive integers $n$, $n+1$; the product of $k$ consecutive integers is divisible by $k!$.
+
+@mc
+(AHL) The statement "$n^{2}+n+41$ is prime for every positive integer $n$" is false. Which value of $n$ is a counterexample?
+A. $1$
+B. $10$
+C. $39$
+D. $40$
+= D | When $n=40$, $n^{2}+n+41=40\times41+41=41^{2}=1681$, which is not prime. For $n=1$, $10$ and $39$ the values $43$, $151$ and $1601$ are all prime. The example shows that a pattern which holds for many consecutive cases can still fail, so checking cases is not a proof.
+
+@mc
+(AHL) A student proves that, for all $k\in\mathbb{Z}^{+}$, if $P(k)$ is true then $P(k+1)$ is true, but does not check any particular case. What can be concluded about $P(n)$ for $n\in\mathbb{Z}^{+}$?
+A. Nothing: $P(n)$ might be false for every $n$.
+B. $P(n)$ is true for all $n\geq2$.
+C. $P(n)$ is true for all $n\geq1$.
+D. $P(n)$ is true for $n=1$ only.
+= A | Without a base case the chain of implications never starts. For example, $P(n)$: "$n=n+1$" satisfies "$P(k)\Rightarrow P(k+1)$" (adding $1$ to both sides), yet it is false for every $n$. The inductive step alone gives neither $n\geq1$ nor $n\geq2$, and it gives no information about $n=1$.
+
+@mc
+(AHL) A proof by contradiction that $\sqrt2$ is irrational begins by assuming which statement?
+A. $2=\dfrac{p^{2}}{q^{2}}$ for some real numbers $p$ and $q$, with $q\neq0$.
+B. $\sqrt2=\dfrac pq$ for some integers $p$ and $q$ that are both even.
+C. $\sqrt2$ is not a rational number, so it cannot be written as a fraction.
+D. $\sqrt2=\dfrac pq$ for some integers $p$ and $q$, $q\neq0$, with no common factor other than $1$.
+= D | The negation of "$\sqrt2$ is irrational" is "$\sqrt2$ is rational", and any rational number can be written in lowest terms; the contradiction is then that $p$ and $q$ both turn out to be even. Assuming both are even is the conclusion, not the assumption; assuming irrationality assumes what is to be proved; allowing real $p$ and $q$ makes the statement trivially true and gives no contradiction.
+
+@mc
+(AHL) Which value of $n$ is a counterexample to the statement "$2^{n}>n^{2}$ for all $n\in\mathbb{Z}^{+}$"?
+A. $1$
+B. $3$
+C. $5$
+D. $6$
+= B | For $n=3$, $2^{3}=8<9=3^{2}$, so the statement fails. For $n=1$, $2>1$; for $n=5$, $32>25$; for $n=6$, $64>36$: these satisfy the inequality. (The statement also fails at $n=2$ and $n=4$, where the two sides are equal.)
+
+@mc
+Which statement is true for every integer $n$?
+A. $n^{3}-n$ is divisible by $4$.
+B. $n^{2}+1$ is even.
+C. $n^{2}-n$ is even.
+D. $n^{2}+n+1$ is prime.
+= C | $n^{2}-n=n(n-1)$ is a product of two consecutive integers, one of which is even. The others have counterexamples: $n=2$ gives $n^{2}+1=5$; $n=2$ gives $n^{3}-n=6$, not divisible by $4$; $n=4$ gives $n^{2}+n+1=21=3\times7$.
+
+@mc
+(AHL) In the inductive step of a proof that $7^{n}-1$ is divisible by $6$ for all $n\in\mathbb{Z}^{+}$, which rewriting of $7^{k+1}-1$ allows the assumption to be used?
+A. $7\left(7^{k}-1\right)+1$
+B. $7\left(7^{k}-1\right)+6$
+C. $7\left(7^{k}-1\right)-6$
+D. $\left(7^{k}-1\right)+6$
+= B | $7^{k+1}-1=7\times7^{k}-7+6=7\left(7^{k}-1\right)+6$: both terms are divisible by $6$ when $7^{k}-1$ is. Expanding the version with $+1$ gives $7^{k+1}-6$ and with $-6$ gives $7^{k+1}-13$, so they are not equal to $7^{k+1}-1$; $\left(7^{k}-1\right)+6=7^{k}+5$, which loses the factor $7$.
+
+@mc
+(AHL) A proof by contradiction of "for every real number $x$, $x^{2}\geq x$" would begin by assuming which statement? (The statement is in fact false.)
+A. There exists a real number $x$ such that $x^{2}\leq x$.
+B. For every real number $x$, $x^{2}<x$.
+C. There exists a real number $x$ such that $x^{2}<x$.
+D. For every real number $x$, $x^{2}\leq x$.
+= C | The negation of "for all $x$, $Q(x)$" is "there exists $x$ for which $Q(x)$ is false", and the negation of $x^{2}\geq x$ is $x^{2}<x$. Negating with "for every" is too strong; "$\leq$" includes equality, which does not contradict $x^{2}\geq x$. Indeed $x=\tfrac12$ satisfies $x^{2}<x$, which is why the original statement is false.
+
+@sa 3
+[No calculator] Prove that the sum of any three consecutive integers is divisible by $3$.
+= Let the integers be $n$, $n+1$, $n+2$, $n\in\mathbb{Z}$ M1
+Sum $=3n+3$ A1 $=3(n+1)$, a multiple of $3$ since $n+1\in\mathbb{Z}$ R1
+
+@sa 5
+[No calculator]
+(a) Show that $\dfrac{1}{\sqrt n+\sqrt{n+1}}=\sqrt{n+1}-\sqrt n$ for $n\geq0$. [2]
+(b) Hence find the exact value of $\displaystyle\sum_{n=1}^{99}\dfrac{1}{\sqrt n+\sqrt{n+1}}$. [3]
+= (a) LHS $=\dfrac{\sqrt{n+1}-\sqrt n}{\left(\sqrt{n+1}+\sqrt n\right)\left(\sqrt{n+1}-\sqrt n\right)}$ M1 $=\dfrac{\sqrt{n+1}-\sqrt n}{(n+1)-n}=$ RHS A1 AG
+(b) Sum $=\left(\sqrt2-\sqrt1\right)+\left(\sqrt3-\sqrt2\right)+\ldots+\left(\sqrt{100}-\sqrt{99}\right)$ M1
+Terms cancel in pairs, leaving $\sqrt{100}-\sqrt1$ A1 $=9$ A1
+
+@sa 6
+(AHL) Prove by mathematical induction that $\displaystyle\sum_{r=1}^{n}r(r+1)=\dfrac{n(n+1)(n+2)}{3}$ for all $n\in\mathbb{Z}^{+}$.
+= $n=1$: LHS $=2$, RHS $=\dfrac{1\times2\times3}{3}=2$, so true for $n=1$ A1
+Assume true for $n=k$: $\displaystyle\sum_{r=1}^{k}r(r+1)=\dfrac{k(k+1)(k+2)}{3}$ M1
+For $n=k+1$: $\displaystyle\sum_{r=1}^{k+1}r(r+1)=\dfrac{k(k+1)(k+2)}{3}+(k+1)(k+2)$ M1
+$=\dfrac{(k+1)(k+2)(k+3)}{3}$ A1A1 (A1 for the common factor, A1 for the result)
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$; hence true for all $n\in\mathbb{Z}^{+}$ R1
+
+@sa 6
+(AHL) Prove by mathematical induction that $5^{n}+3$ is divisible by $4$ for all $n\in\mathbb{Z}^{+}$.
+= $n=1$: $5+3=8=4\times2$, true A1
+Assume $5^{k}+3=4m$ for some $m\in\mathbb{Z}$ M1
+$5^{k+1}+3=5\times5^{k}+3=5(4m-3)+3$ M1
+$=20m-12=4(5m-3)$ A1, divisible by $4$ since $5m-3\in\mathbb{Z}$ A1
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$; hence true for all $n\in\mathbb{Z}^{+}$ R1
+
+@sa 5
+(AHL) Prove by contradiction that $\sqrt3$ is irrational.
+= Assume $\sqrt3=\dfrac pq$, $p,q\in\mathbb{Z}$, $q\neq0$, with no common factor other than $1$ M1
+$p^{2}=3q^{2}$, so $3\mid p^{2}$, hence $3\mid p$ (since $3$ is prime) A1
+Let $p=3m$: $9m^{2}=3q^{2}$, so $q^{2}=3m^{2}$ and $3\mid q$ A1
+$p$ and $q$ have the common factor $3$ R1
+This contradicts the assumption, so $\sqrt3$ is irrational R1
+
+@sa 5
+(AHL) Prove by contradiction that there are no positive integers $x$ and $y$ such that $x^{2}-y^{2}=6$.
+= Assume such integers exist: $(x-y)(x+y)=6$ M1
+$x+y$ and $x-y$ differ by $2y$, so they have the same parity R1
+If both are odd, their product is odd, but $6$ is even A1
+If both are even, their product is divisible by $4$, but $4\nmid6$ A1
+Either way there is a contradiction, so no such integers exist R1
+
+@sa 3
+(AHL) Disprove each statement by giving a counterexample.
+(a) If $p$ and $q$ are irrational, then $p+q$ is irrational. [1]
+(b) If $p$ and $q$ are irrational, then $pq$ is irrational. [1]
+(c) For all real numbers $a$ and $b$, $\sqrt{a^{2}+b^{2}}=a+b$. [1]
+= (a) e.g. $p=\sqrt2$, $q=-\sqrt2$: $p+q=0$, which is rational A1
+(b) e.g. $p=q=\sqrt2$: $pq=2$, which is rational A1
+(c) e.g. $a=3$, $b=4$: $\sqrt{25}=5\neq7$ A1
+Accept any valid counterexample, with the values checked.
+
+@sa 6
+(AHL) Prove by mathematical induction that $\dfrac{\mathrm{d}^{n}}{\mathrm{d}x^{n}}\left(xe^{x}\right)=(x+n)e^{x}$ for all $n\in\mathbb{Z}^{+}$.
+= $n=1$: $\dfrac{\mathrm{d}}{\mathrm{d}x}\left(xe^{x}\right)=e^{x}+xe^{x}=(x+1)e^{x}$, true A1
+Assume $\dfrac{\mathrm{d}^{k}}{\mathrm{d}x^{k}}\left(xe^{x}\right)=(x+k)e^{x}$ M1
+$\dfrac{\mathrm{d}^{k+1}}{\mathrm{d}x^{k+1}}\left(xe^{x}\right)=\dfrac{\mathrm{d}}{\mathrm{d}x}\left((x+k)e^{x}\right)$ M1
+$=e^{x}+(x+k)e^{x}$ A1 $=\left(x+(k+1)\right)e^{x}$ A1
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$; hence true for all $n\in\mathbb{Z}^{+}$ R1
+
+@sa 4
+Prove that $n^{3}-n$ is divisible by $6$ for every integer $n$.
+= $n^{3}-n=n\left(n^{2}-1\right)=(n-1)n(n+1)$ M1A1
+This is a product of three consecutive integers, so one factor is even and one factor is a multiple of $3$ R1
+As $2$ and $3$ are coprime, the product is divisible by $6$ R1
+
+@sa 6
+(AHL) Prove by mathematical induction that $(\cos\theta+i\sin\theta)^{n}=\cos n\theta+i\sin n\theta$ for all $n\in\mathbb{Z}^{+}$.
+= $n=1$: both sides equal $\cos\theta+i\sin\theta$ A1
+Assume $(\cos\theta+i\sin\theta)^{k}=\cos k\theta+i\sin k\theta$ M1
+$(\cos\theta+i\sin\theta)^{k+1}=(\cos k\theta+i\sin k\theta)(\cos\theta+i\sin\theta)$ M1
+$=\left(\cos k\theta\cos\theta-\sin k\theta\sin\theta\right)+i\left(\sin k\theta\cos\theta+\cos k\theta\sin\theta\right)$ A1
+$=\cos(k+1)\theta+i\sin(k+1)\theta$ (compound angle identities) A1
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$; hence true for all $n\in\mathbb{Z}^{+}$ R1
+
+@sa 4
+(AHL) Prove by contradiction that $\log_{2}3$ is irrational.
+= Assume $\log_23=\dfrac pq$ with $p,q\in\mathbb{Z}^{+}$ (it is positive since $3>1$) M1
+$2^{p/q}=3\Rightarrow2^{p}=3^{q}$ A1
+$2^{p}$ is even and $3^{q}$ is odd, since $p,q\geq1$ R1
+An even number cannot equal an odd number, a contradiction, so $\log_23$ is irrational R1
+
+@sa 4
+Let $a$ and $b$ be non-negative real numbers. Prove that $\dfrac{a+b}{2}\geq\sqrt{ab}$, and state when equality holds.
+= $\dfrac{a+b}{2}-\sqrt{ab}=\dfrac{a-2\sqrt{ab}+b}{2}$ M1
+$=\dfrac{\left(\sqrt a-\sqrt b\right)^{2}}{2}$ A1
+A square is never negative, so $\dfrac{a+b}2-\sqrt{ab}\geq0$ R1
+Equality when $\sqrt a=\sqrt b$, i.e. $a=b$ A1
+
+@st 8 A telescoping sum two ways
+(AHL)
+(a) Show that $\dfrac1{r(r+1)}=\dfrac1r-\dfrac1{r+1}$, and hence show that $\displaystyle\sum_{r=1}^{n}\dfrac{1}{r(r+1)}=\dfrac{n}{n+1}$. [3]
+(b) Prove the same result by mathematical induction. [5]
+= (a) $\dfrac1r-\dfrac1{r+1}=\dfrac{(r+1)-r}{r(r+1)}=\dfrac1{r(r+1)}$ A1
+Sum $=\left(1-\dfrac12\right)+\left(\dfrac12-\dfrac13\right)+\ldots+\left(\dfrac1n-\dfrac1{n+1}\right)$ M1
+$=1-\dfrac{1}{n+1}=\dfrac n{n+1}$ A1 AG
+(b) $n=1$: LHS $=\dfrac12=$ RHS A1
+Assume $\displaystyle\sum_{r=1}^{k}\dfrac1{r(r+1)}=\dfrac k{k+1}$; then $\displaystyle\sum_{r=1}^{k+1}\dfrac1{r(r+1)}=\dfrac k{k+1}+\dfrac1{(k+1)(k+2)}$ M1
+$=\dfrac{k(k+2)+1}{(k+1)(k+2)}=\dfrac{(k+1)^{2}}{(k+1)(k+2)}$ A1
+$=\dfrac{k+1}{k+2}$ A1
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$; hence true for all $n\in\mathbb{Z}^{+}$ R1
+
+@st 9 Powers of 2 and squares
+(AHL)
+(a) Find the values of $n\in\{1,2,3,4,5\}$ for which $2^{n}>n^{2}$. [2]
+(b) Show that $(k+1)^{2}<2k^{2}$ for all integers $k\geq3$. [2]
+(c) Prove by mathematical induction that $2^{n}>n^{2}$ for all integers $n\geq5$. [5]
+= (a) $n=1$: $2>1$; $n=2$: $4=4$; $n=3$: $8<9$; $n=4$: $16=16$; $n=5$: $32>25$ M1; so $n=1$ and $n=5$ A1
+(b) $2k^{2}-(k+1)^{2}=k^{2}-2k-1=(k-1)^{2}-2$ M1
+For $k\geq3$, $(k-1)^{2}\geq4>2$, so $2k^{2}-(k+1)^{2}>0$ A1
+(c) $n=5$: $32>25$, true A1
+Assume $2^{k}>k^{2}$ for some $k\geq5$ M1
+$2^{k+1}=2\times2^{k}>2k^{2}$ A1
+$>(k+1)^{2}$ by (b), since $k\geq5\geq3$ R1
+True for $n=5$, and true for $n=k$ implies true for $n=k+1$; hence true for all $n\geq5$ R1
+
+@st 8 A recurrence relation
+(AHL) A sequence is defined by $u_1=2$ and $u_{n+1}=3u_n-2$ for $n\geq1$.
+(a) Find $u_2$, $u_3$ and $u_4$. [2]
+(b) Prove by mathematical induction that $u_n=3^{n-1}+1$ for all $n\in\mathbb{Z}^{+}$. [4]
+(c) Hence prove that every term of the sequence is even. [2]
+= (a) $u_2=4$, $u_3=10$, $u_4=28$ A2 (A1 for two correct)
+(b) $n=1$: $3^{0}+1=2=u_1$ A1
+Assume $u_k=3^{k-1}+1$; then $u_{k+1}=3\left(3^{k-1}+1\right)-2$ M1 $=3^{k}+1$ A1
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$; hence true for all $n\in\mathbb{Z}^{+}$ R1
+(c) $3^{n-1}$ is a product of odd numbers, so it is odd R1; odd $+1$ is even A1
+
+@st 10 Fibonacci identities
+(AHL) The Fibonacci sequence is defined by $F_1=F_2=1$ and $F_{n+2}=F_{n+1}+F_n$ for $n\geq1$.
+(a) Write down $F_3,\ldots,F_8$. [1]
+(b) Prove by mathematical induction that $\displaystyle\sum_{r=1}^{n}F_r=F_{n+2}-1$ for all $n\in\mathbb{Z}^{+}$. [4]
+(c) Prove by mathematical induction that $\displaystyle\sum_{r=1}^{n}F_r^{2}=F_nF_{n+1}$ for all $n\in\mathbb{Z}^{+}$. [4]
+(d) Verify the result in (c) for $n=6$. [1]
+= (a) $2,3,5,8,13,21$ A1
+(b) $n=1$: $F_1=1=F_3-1$ A1
+Assume $\displaystyle\sum_{r=1}^{k}F_r=F_{k+2}-1$; then $\displaystyle\sum_{r=1}^{k+1}F_r=F_{k+2}-1+F_{k+1}$ M1
+$=F_{k+3}-1$ by the recurrence A1
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$; hence true for all $n\in\mathbb{Z}^{+}$ R1
+(c) $n=1$: $F_1^{2}=1=F_1F_2$ A1
+Assume $\displaystyle\sum_{r=1}^{k}F_r^{2}=F_kF_{k+1}$; then the sum to $k+1$ is $F_kF_{k+1}+F_{k+1}^{2}$ M1
+$=F_{k+1}\left(F_k+F_{k+1}\right)=F_{k+1}F_{k+2}$ A1
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$; hence true for all $n\in\mathbb{Z}^{+}$ R1
+(d) $1+1+4+9+25+64=104=8\times13$ A1
+
+@st 9 Infinitely many primes
+(AHL)
+(a) Suppose that there are only finitely many primes, $p_1,p_2,\ldots,p_k$. Let $N=p_1p_2\cdots p_k+1$. Show that none of $p_1,\ldots,p_k$ divides $N$. [2]
+(b) Hence complete a proof by contradiction that there are infinitely many primes. [3]
+(c) A student claims that $2\times3\times5\times\cdots\times p+1$ is always prime, where the product is of all primes up to $p$. Given that $59\times509=30\,031$, disprove the claim. [2]
+(d) Explain why (c) does not affect the validity of the proof in (b). [2]
+= (a) Dividing $N$ by any $p_i$ leaves remainder $1$ M1, since $p_i$ divides the product; so $p_i\nmid N$ A1
+(b) $N>1$, so $N$ has at least one prime factor M1
+That prime factor is not in the list $p_1,\ldots,p_k$ R1
+This contradicts the assumption that the list contains all primes, so there are infinitely many primes R1
+(c) $2\times3\times5\times7\times11\times13+1=30\,031=59\times509$ A1, which is not prime R1
+(d) The proof only needs a prime factor of $N$ outside the list, not that $N$ itself is prime R1; here $59$ and $509$ are both primes not in the list $2,\ldots,13$ R1
+
+@st 9 Divisibility by 64
+(AHL)
+(a) Prove by mathematical induction that $9^{n}-8n-1$ is divisible by $64$ for all $n\in\mathbb{Z}^{+}$. [6]
+(b) Give an alternative proof by writing $9^{n}=(1+8)^{n}$ and using the binomial theorem. [3]
+= (a) $n=1$: $9-8-1=0=64\times0$, true A1
+Assume $9^{k}-8k-1=64m$, $m\in\mathbb{Z}$ M1
+$9^{k+1}-8(k+1)-1=9\times9^{k}-8k-9$ M1
+$=9(64m+8k+1)-8k-9=576m+64k$ A1 $=64(9m+k)$ A1
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$; hence true for all $n\in\mathbb{Z}^{+}$ R1
+(b) $(1+8)^{n}=1+8n+\dbinom n28^{2}+\dbinom n38^{3}+\ldots+8^{n}$ M1A1
+So $9^{n}-8n-1=64\left(\dbinom n2+\dbinom n3\times8+\ldots\right)$, a multiple of $64$ R1
+
+@st 10 Odd squares
+(a) Prove that the square of any odd integer is one more than a multiple of $8$. [4]
+(b) (AHL) Hence prove by contradiction that if $a$ and $b$ are odd integers, then $a^{2}+b^{2}$ is not a perfect square. You may use the fact that the square of an even integer is a multiple of $4$. [4]
+(c) (AHL) Disprove the converse statement "if $a^{2}+b^{2}$ is even, then $a$ and $b$ are both odd". [2]
+= (a) Let $n=2m+1$, $m\in\mathbb{Z}$ M1
+$n^{2}=4m^{2}+4m+1=4m(m+1)+1$ A1
+$m(m+1)$ is a product of consecutive integers, so it is even R1
+Hence $4m(m+1)$ is a multiple of $8$ and $n^{2}=8j+1$ A1
+(b) Assume $a^{2}+b^{2}=c^{2}$ for some integer $c$ M1
+By (a), $a^{2}+b^{2}=8j+1+8l+1=8(j+l)+2$ A1, which is even, so $c$ is even R1
+Then $c^{2}$ is a multiple of $4$, but $8(j+l)+2$ leaves remainder $2$ when divided by $4$, a contradiction R1
+(c) e.g. $a=b=2$: $a^{2}+b^{2}=8$ is even but $a$ and $b$ are not odd A2
+
+@st 16 Investigation: sums of cubes
+(AHL) Let $T_n=1+2+\ldots+n=\dfrac{n(n+1)}{2}$, the $n$th triangular number.
+(a) Copy and complete the table, and suggest a relationship between $\displaystyle\sum_{r=1}^{n}r^{3}$ and $T_n$. [3]
+|$n$|1|2|3|4|5|
+|---|---|---|---|---|---|
+|$\sum r^{3}$|1|9| | | |
+|$T_n$|1|3| | | |
+(b) Prove by mathematical induction that $\displaystyle\sum_{r=1}^{n}r^{3}=\dfrac{n^{2}(n+1)^{2}}{4}$ for all $n\in\mathbb{Z}^{+}$. [6]
+(c) Show deductively that $T_n^{2}-T_{n-1}^{2}=n^{3}$ for $n\geq2$. [3]
+(d) Hence give a second proof of the result in (b) by summing the identity in (c). [2]
+(e) Hence find $\displaystyle\sum_{r=11}^{20}r^{3}$. [2]
+= (a) $\sum r^{3}$: $36,100,225$; $T_n$: $6,10,15$ A2 (A1 for one correct row)
+$\displaystyle\sum_{r=1}^{n}r^{3}=T_n^{2}$ A1
+(b) $n=1$: $1=\dfrac{1\times4}{4}$, true A1
+Assume $\displaystyle\sum_{r=1}^{k}r^{3}=\dfrac{k^{2}(k+1)^{2}}{4}$; then $\displaystyle\sum_{r=1}^{k+1}r^{3}=\dfrac{k^{2}(k+1)^{2}}{4}+(k+1)^{3}$ M1
+$=\dfrac{(k+1)^{2}\left(k^{2}+4k+4\right)}{4}$ M1A1
+$=\dfrac{(k+1)^{2}(k+2)^{2}}{4}$ A1
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$; hence true for all $n\in\mathbb{Z}^{+}$ R1
+(c) $T_n^{2}-T_{n-1}^{2}=\left(T_n-T_{n-1}\right)\left(T_n+T_{n-1}\right)$ M1
+$T_n-T_{n-1}=n$ and $T_n+T_{n-1}=\dfrac{n(n+1)+(n-1)n}{2}=n^{2}$ A1A1, so the product is $n^{3}$ AG
+(d) $\displaystyle\sum_{r=2}^{n}r^{3}=\sum_{r=2}^{n}\left(T_r^{2}-T_{r-1}^{2}\right)=T_n^{2}-T_1^{2}$ (telescoping) M1
+Adding $1^{3}=T_1^{2}$: $\displaystyle\sum_{r=1}^{n}r^{3}=T_n^{2}=\dfrac{n^{2}(n+1)^{2}}{4}$ A1
+(e) $T_{20}^{2}-T_{10}^{2}=210^{2}-55^{2}$ M1 $=44\,100-3025=41\,075$ A1

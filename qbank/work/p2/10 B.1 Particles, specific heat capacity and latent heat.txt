@@ -1,0 +1,231 @@
+title: B.1 Particles, temperature, specific heat capacity and latent heat
+subject: IB Physics HL · Original question bank
+note: Covers the particle model, density, temperature and the kelvin scale, internal energy, specific heat capacity and specific latent heat (B.1, SL and HL). Data-booklet constants used: Boltzmann constant k_B = 1.38 × 10⁻²³ J K⁻¹ and Avogadro constant N_A = 6.02 × 10²³ mol⁻¹. Take T/K = θ/°C + 273 and the specific heat capacity of water as 4180 J kg⁻¹ K⁻¹ unless a question states otherwise.
+intro: Density $\rho = \dfrac{m}{V}$. Solids and liquids have similar densities; a gas at atmospheric pressure is roughly 1000 times less dense, so its particles are roughly 10 times further apart.
+intro: Temperature in kelvin: $T/\text{K} = \theta/^\circ\text{C} + 273$. The mean translational kinetic energy of a particle is $\bar{E}_k = \frac{3}{2}k_BT$.
+intro: Internal energy = total random kinetic energy of the particles + total intermolecular potential energy. Thermal energy flows from higher to lower temperature, not from more to less internal energy.
+intro: Without a change of phase, $Q = mc\Delta T$. During a change of phase at constant temperature, $Q = mL$: the potential energy of the particles changes, their mean kinetic energy does not.
+intro: With a heater of constant power P and no losses, $P = mc\dfrac{\Delta T}{\Delta t}$ while heating and $P = L\dfrac{\Delta m}{\Delta t}$ while changing phase.
+
+@mc
+The density of liquid nitrogen at its boiling point is 810 kg m⁻³. At the same temperature and atmospheric pressure, the density of nitrogen gas is 4.4 kg m⁻³. What is the best estimate of $\dfrac{\text{mean separation of molecules in the gas}}{\text{mean separation of molecules in the liquid}}$?
+A. 0.18
+B. 5.7
+C. 14
+D. 184
+= B | Each molecule occupies a volume proportional to $1/\rho$, so the separation is proportional to $(1/\rho)^{1/3}$: $(810/4.4)^{1/3} = 184^{1/3} = 5.7$. The value 184 is the ratio of the volumes, not of the distances; 14 uses a square root instead of a cube root; 0.18 inverts the ratio.
+
+@mc
+The mean translational kinetic energy of the molecules of a gas at 87 °C is E. At what temperature is the mean translational kinetic energy equal to 1.5E?
+A. 131 °C
+B. 168 °C
+C. 267 °C
+D. 540 °C
+= C | $\bar{E}_k \propto T$ in kelvin, so $T = 1.5 \times 360\ \text{K} = 540\ \text{K} = 267\ ^\circ\text{C}$. Multiplying 87 by 1.5 treats the Celsius scale as absolute; 540 forgets to convert back from kelvin; 168 assumes that $\bar{E}_k \propto T^2$.
+
+@mc
+A small metal block X at 80 °C is placed in contact with a much larger block Y at 30 °C. Block Y has the greater internal energy. The blocks are isolated from their surroundings. Which describes the transfer of thermal energy between the blocks?
+A. From X to Y, until the two blocks reach the same temperature
+B. From Y to X, because Y has the greater internal energy
+C. From X to Y, until the two blocks have the same internal energy
+D. From Y to X, until the two blocks reach the same temperature
+= A | The direction of the net transfer of thermal energy is set only by temperature: from the hotter body to the colder one, until thermal equilibrium (equal temperatures) is reached. Internal energy also depends on the number of particles, so equal internal energies is not the condition for equilibrium, and the larger internal energy of Y does not make energy flow out of it.
+
+@mc
+Liquid X has mass m and liquid Y has mass 2m. They are heated by identical heaters and no energy is lost. The temperature of X rises at one-third of the rate at which the temperature of Y rises. What is $\dfrac{c_X}{c_Y}$, the ratio of their specific heat capacities?
+A. 0.17
+B. 1.5
+C. 3.0
+D. 6.0
+= D | $P = mc\dfrac{\Delta T}{\Delta t}$ with equal P gives $m_Xc_X\left(\dfrac{\Delta T}{\Delta t}\right)_X = m_Yc_Y\left(\dfrac{\Delta T}{\Delta t}\right)_Y$, so $\dfrac{c_X}{c_Y} = \dfrac{m_Y}{m_X} \times \dfrac{(\Delta T/\Delta t)_Y}{(\Delta T/\Delta t)_X} = 2 \times 3 = 6.0$. Ignoring the masses gives 3.0; inverting the mass ratio gives 1.5; 0.17 inverts the whole answer.
+
+@mc
+A 0.150 kg aluminium block at 100 °C is placed in 0.200 kg of water at 20.0 °C. The specific heat capacity of aluminium is 900 J kg⁻¹ K⁻¹. No energy is lost to the surroundings. What is the final temperature?
+A. 31.1 °C
+B. 54.3 °C
+C. 60.0 °C
+D. 82.2 °C
+= A | Energy lost by the aluminium = energy gained by the water: $0.150 \times 900 \times (100 - T) = 0.200 \times 4180 \times (T - 20.0)$, so $135(100 - T) = 836(T - 20.0)$ and $T = 31.1\ ^\circ\text{C}$. Ignoring the specific heat capacities gives 54.3, the simple average of the two temperatures is 60.0, and swapping the two specific heat capacities gives 82.2.
+
+@mc
+A pure solid is melting at its melting point. Which describes the changes in the mean kinetic energy and the mean potential energy of its particles?
+A. Kinetic energy constant; potential energy increases
+B. Kinetic energy increases; potential energy constant
+C. Kinetic energy increases; potential energy increases
+D. Kinetic energy constant; potential energy constant
+= A | The temperature is constant during melting, so the mean random kinetic energy of the particles is constant. The energy supplied (latent heat) increases the intermolecular potential energy as the ordered structure breaks down. If neither energy changed, the internal energy would stay the same even though energy is being supplied.
+
+@mc
+A 0.40 kg sample of a solid is heated at a constant rate of 50 W. Its temperature rises steadily for 4.0 min until it reaches its melting point, and then stays constant for 12 min while the sample melts. No energy is lost. What is the specific latent heat of fusion of the solid?
+A. 1.50 × 10³ J kg⁻¹
+B. 1.44 × 10⁴ J kg⁻¹
+C. 9.00 × 10⁴ J kg⁻¹
+D. 1.20 × 10⁵ J kg⁻¹
+= C | Only the 12 min plateau is used: $L = \dfrac{Pt}{m} = \dfrac{50 \times 720}{0.40} = 9.00 \times 10^4$ J kg⁻¹. Including the 4.0 min of heating gives $1.20 \times 10^5$; multiplying by the mass instead of dividing gives $1.44 \times 10^4$; using 12 instead of 720 s gives $1.50 \times 10^3$.
+
+@mc
+A liquid in an open dish evaporates at room temperature and cools down. Which statement best explains the cooling?
+A. Molecules lose potential energy as they leave the surface, so the liquid loses internal energy.
+B. The fastest molecules escape from the surface, so the mean kinetic energy of those remaining falls.
+C. Evaporation lowers the specific heat capacity of the liquid, so its temperature drops.
+D. The remaining molecules move closer together, so their kinetic energy becomes potential energy.
+= B | Only molecules with enough kinetic energy to overcome the attraction of their neighbours can escape. Losing the most energetic molecules lowers the mean kinetic energy, and therefore the temperature, of the liquid left behind. Escaping molecules gain (not lose) potential energy, and the specific heat capacity is a property of the material that evaporation does not change.
+
+@mc
+What is the unit of specific latent heat expressed in SI base units?
+A. $\text{m}^2\,\text{s}^{-2}$
+B. $\text{m}^2\,\text{s}^{-2}\,\text{K}^{-1}$
+C. $\text{kg}\,\text{m}^2\,\text{s}^{-2}$
+D. $\text{kg}\,\text{m}^{-1}\,\text{s}^{-2}$
+= A | Specific latent heat is energy per unit mass: J kg⁻¹ = (kg m² s⁻²) kg⁻¹ = m² s⁻². Adding K⁻¹ gives the unit of specific heat capacity; kg m² s⁻² is the joule itself; kg m⁻¹ s⁻² is the pascal.
+
+@mc
+Which statement about the particles of a substance in its solid, liquid and gas phases is correct?
+A. Particles in the solid are stationary, while particles in the liquid vibrate about fixed positions.
+B. The mean separation of particles in the liquid is about ten times that in the solid.
+C. The forces between the particles are strongest in the liquid phase.
+D. The mean separation of particles in the gas is about ten times that in the liquid.
+= D | A gas at atmospheric pressure is about 1000 times less dense than the liquid, and $1000^{1/3} = 10$. Solids and liquids have similar densities, so their particle separations are similar. Particles in a solid vibrate about fixed positions (they are not stationary), and the forces between particles are strongest in the solid.
+
+@mc
+Water flows through an electric shower at a rate of 7.2 kg per minute. It enters at 12 °C and leaves at 40 °C. What is the minimum power of the heater?
+A. 14.0 W
+B. 14.0 kW
+C. 20.1 kW
+D. 843 kW
+= B | Mass flow rate = 7.2/60 = 0.12 kg s⁻¹, so $P = \dfrac{m}{t}c\Delta T = 0.12 \times 4180 \times 28 = 1.40 \times 10^4$ W. Using c = 4.18 (the value in J g⁻¹ K⁻¹) with the mass in kg gives 14.0 W; using 40 K instead of the temperature rise of 28 K gives 20.1 kW; not converting minutes to seconds gives 843 kW.
+
+@mc
+0.010 kg of steam at 100 °C is bubbled into 0.50 kg of water at 20 °C, where it all condenses. The specific latent heat of vaporisation of water is 2.26 × 10⁶ J kg⁻¹. No energy is lost to the surroundings. What is the final temperature of the water?
+A. 21.6 °C
+B. 30.8 °C
+C. 32.2 °C
+D. 60.0 °C
+= C | Energy released by the steam $= mL + mc(100 - T) = 22\,600 + 41.8(100 - T)$; energy gained by the cold water $= 0.50 \times 4180 \times (T - 20) = 2090(T - 20)$. Equating gives $2131.8T = 68\,580$, so $T = 32.2\ ^\circ\text{C}$. Forgetting that the condensed steam also cools from 100 °C leads to 30.8; ignoring the latent heat gives 21.6; 60.0 is the simple average.
+
+@mc
+A 60 W heater warms 0.50 kg of a liquid. The graph of the temperature of the liquid against time is a straight line of gradient 0.040 K s⁻¹. No energy is lost. What is the specific heat capacity of the liquid?
+A. 4.8 J kg⁻¹ K⁻¹
+B. 750 J kg⁻¹ K⁻¹
+C. 1500 J kg⁻¹ K⁻¹
+D. 3000 J kg⁻¹ K⁻¹
+= D | $P = mc\dfrac{\Delta T}{\Delta t}$, so $c = \dfrac{P}{m \times \text{gradient}} = \dfrac{60}{0.50 \times 0.040} = 3000$ J kg⁻¹ K⁻¹. Omitting the mass gives 1500; multiplying by the mass instead of dividing gives 750; 4.8 comes from $P \times \text{gradient}/m$.
+
+@sa 2
+Distinguish between the internal energy of a body and its temperature.
+= Internal energy is the total random kinetic energy of all the particles plus their total intermolecular potential energy [1]. Temperature (in kelvin) is a measure of the mean random kinetic energy of the particles and determines the direction of thermal energy transfer [1]. Accept: internal energy depends on the amount of substance, temperature does not.
+
+@sa 2
+Water is boiling steadily in a pan at atmospheric pressure while the burner supplies energy at a constant rate. Explain, in terms of particles, why the temperature of the water does not change.
+= The energy supplied increases the intermolecular potential energy as molecules separate from each other and escape into the vapour (it is absorbed as latent heat) [1]. The mean kinetic energy of the molecules does not change, so the temperature stays constant [1].
+
+@sa 3
+Copper has a density of 8960 kg m⁻³ and a molar mass of 0.0635 kg mol⁻¹. Estimate the mean separation of the atoms in solid copper.
+= Number of atoms per unit volume $= \dfrac{\rho N_A}{M} = \dfrac{8960 \times 6.02\times10^{23}}{0.0635} = 8.49\times10^{28}$ m⁻³ [1]. Volume per atom $= \dfrac{1}{8.49\times10^{28}} = 1.18\times10^{-29}$ m³ [1]. Separation $\approx (1.18\times10^{-29})^{1/3} = 2.3\times10^{-10}$ m [1].
+
+@sa 3
+An immersion heater of power 48 W is placed in 0.80 kg of oil. In 10.0 minutes the temperature of the oil rises from 18.0 °C to 35.5 °C. Calculate the specific heat capacity of the oil, and state, with a reason, whether the true value is likely to be larger or smaller than your answer.
+= $c = \dfrac{Pt}{m\Delta T} = \dfrac{48 \times 600}{0.80 \times 17.5}$ [1] $= 2.06\times10^3$ J kg⁻¹ K⁻¹ [1]. The true value is smaller: some of the energy from the heater is lost to the surroundings, so less than $Pt$ actually heated the oil [1].
+
+@sa 2
+During a long race a 65 kg runner loses 0.60 kg of water by the evaporation of sweat. The specific latent heat of vaporisation of water at skin temperature is 2.4 × 10⁶ J kg⁻¹ and the mean specific heat capacity of the human body is 3500 J kg⁻¹ K⁻¹. Estimate the rise in body temperature that would occur if this energy were not removed by evaporation.
+= Energy removed $Q = mL = 0.60 \times 2.4\times10^6 = 1.44\times10^6$ J [1]. $\Delta T = \dfrac{Q}{mc} = \dfrac{1.44\times10^6}{65 \times 3500} = 6.3$ K [1].
+
+@sa 3
+Water falls from the top of a waterfall into the pool below. Assume that all of its gravitational potential energy becomes internal energy of the water. Calculate the height of waterfall needed to raise the temperature of the water by 1.0 K, and suggest why the rise in temperature measured at a real waterfall is smaller than predicted. Take g = 9.8 m s⁻².
+= $mgh = mc\Delta T$, so $h = \dfrac{c\Delta T}{g}$ (the mass cancels) [1]; $h = \dfrac{4180 \times 1.0}{9.8} = 430$ m (427 m) [1]. Any one: energy is transferred to the air and rocks; some water evaporates; the water still has kinetic energy at the bottom; energy is carried away as sound [1].
+
+@sa 2
+A student claims that a temperature of −300 °C could be reached with a powerful enough refrigerator. Explain why the claim is wrong.
+= −300 °C is below absolute zero, 0 K = −273 °C [1]. At absolute zero the particles have the minimum possible random kinetic energy; the mean kinetic energy cannot be reduced further, so a kelvin temperature cannot be negative [1].
+
+@sa 3
+A freezer removes energy at a constant rate of 85 W from 0.25 kg of water that is initially at 15 °C. Calculate the time taken to turn the water into ice at −18 °C. Specific heat capacity of ice = 2100 J kg⁻¹ K⁻¹; specific latent heat of fusion of ice = 3.34 × 10⁵ J kg⁻¹.
+= Cooling the water to 0 °C: $0.25 \times 4180 \times 15 = 15\,675$ J; freezing: $0.25 \times 3.34\times10^5 = 83\,500$ J; cooling the ice to −18 °C: $0.25 \times 2100 \times 18 = 9450$ J [1 for any two correct terms]. Total $= 1.09\times10^5$ J [1]. $t = \dfrac{1.09\times10^5}{85} = 1.28\times10^3$ s (about 21 min) [1].
+
+@st 9 Specific heat capacity of aluminium
+A student places an electric heater in a hole drilled in a 1.00 kg aluminium block that is wrapped in insulation. A thermometer sits in a second hole. The potential difference across the heater is 12.0 V and the current in it is 3.50 A. The temperature of the block is recorded every two minutes.
+| t / min | 0 | 2 | 4 | 6 | 8 | 10 |
+|---|---|---|---|---|---|---|
+| θ / °C | 20.0 | 24.6 | 30.1 | 35.5 | 40.7 | 45.7 |
+(a) Calculate the power of the heater. [1]
+(b) Suggest why the temperature rises more slowly in the first two minutes than in the next two minutes. [1]
+(c) Use the data from t = 2 min to t = 6 min to determine the specific heat capacity of aluminium. [3]
+(d) Explain why the rate of temperature rise decreases after t = 6 min. [2]
+(e) The accepted value is 900 J kg⁻¹ K⁻¹. Calculate the percentage difference between this value and your answer to (c), and suggest one change to the method that would reduce the difference. [2]
+= (a) $P = VI = 12.0 \times 3.50 = 42.0$ W [1].
+(b) The heater and the thermometer must warm up first / energy takes time to be conducted through the block to the thermometer [1].
+(c) Gradient $= \dfrac{35.5 - 24.6}{240} = 0.0454$ K s⁻¹ [1]; $P = mc\dfrac{\Delta T}{\Delta t}$, so $c = \dfrac{42.0}{1.00 \times 0.0454}$ [1] $= 925$ J kg⁻¹ K⁻¹ [1]. Accept 920 to 930 J kg⁻¹ K⁻¹.
+(d) As the block becomes hotter than the room, the rate of energy transfer to the surroundings increases [1]; so a smaller part of the 42.0 W raises the temperature of the block [1].
+(e) $\dfrac{925 - 900}{900} \times 100 = 2.8\%$ (ECF from (c)) [1]. Any one: better insulation; a drop of oil in the thermometer hole for better thermal contact; start the same number of kelvin below room temperature as the final temperature is above it [1].
+
+@st 8 Specific latent heat of vaporisation
+An electric kettle of power 2.20 kW stands on an electronic balance. Once the water is boiling steadily, the balance reading is recorded every minute.
+| t / min | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| m / kg | 1.2500 | 1.1970 | 1.1440 | 1.0910 | 1.0380 |
+(a) Show that water is boiled away at a rate of about 8.8 × 10⁻⁴ kg s⁻¹. [1]
+(b) Calculate a value for the specific latent heat of vaporisation of water from these data. [2]
+(c) The accepted value is 2.26 × 10⁶ J kg⁻¹. Explain why the value from (b) is larger than the accepted value. [2]
+(d) The power of the kettle is reduced to 1.50 kW and water is now boiled away at 0.0344 kg per minute. Assuming that the rate of energy loss to the surroundings is the same in both cases, determine the specific latent heat of vaporisation of water. [3]
+= (a) Mass boiled away per minute = 0.0530 kg, so the rate is $0.0530/60 = 8.83\times10^{-4}$ kg s⁻¹ [1].
+(b) $L = \dfrac{P}{\Delta m/\Delta t} = \dfrac{2200}{8.83\times10^{-4}}$ [1] $= 2.49\times10^6$ J kg⁻¹ [1].
+(c) Part of the 2.20 kW is transferred to the surroundings (kettle body, air), so less than 2.20 kW actually vaporises water [1]; the mass boiled away per second is therefore smaller than with no losses, and $L = P/(\Delta m/\Delta t)$ is overestimated [1].
+(d) With h the rate of energy loss, $P_1 - h = L\left(\dfrac{\Delta m}{\Delta t}\right)_1$ and $P_2 - h = L\left(\dfrac{\Delta m}{\Delta t}\right)_2$; subtracting gives $L = \dfrac{P_1 - P_2}{(\Delta m/\Delta t)_1 - (\Delta m/\Delta t)_2}$ [1]. $L = \dfrac{2200 - 1500}{(0.0530 - 0.0344)/60} = \dfrac{700}{3.10\times10^{-4}}$ [1] $= 2.26\times10^6$ J kg⁻¹ [1].
+
+@st 9 Cooling curve and latent heat of fusion
+A test tube containing 0.080 kg of a molten organic compound is left to cool in a laboratory at 20 °C. The graph of temperature against time has three sections. From t = 0 to t = 7 min the temperature falls from 86 °C to 69 °C; just before t = 7 min the gradient of the graph is −2.0 K min⁻¹. From t = 7 min to t = 50 min the temperature stays at 69 °C. After t = 50 min the temperature falls again.
+(a) State the melting point of the compound. [1]
+(b) Explain, in terms of particles and energy, why the temperature stays constant from t = 7 min to t = 50 min although energy is being transferred to the surroundings. [3]
+(c) The specific heat capacity of the liquid compound is 2300 J kg⁻¹ K⁻¹. Show that the rate of energy transfer from the test tube at 69 °C is about 6 W. [2]
+(d) Estimate the specific latent heat of fusion of the compound. [2]
+(e) State one assumption you made in (d). [1]
+= (a) 69 °C [1].
+(b) The compound is solidifying: the molecules settle into the fixed arrangement of the solid, so their intermolecular potential energy decreases [1]. The energy released (latent heat) replaces the energy transferred to the surroundings [1]. The mean kinetic energy of the molecules stays the same, so the temperature is constant [1].
+(c) $P = mc\dfrac{\Delta T}{\Delta t} = 0.080 \times 2300 \times \dfrac{2.0}{60}$ [1] $= 6.1$ W [1].
+(d) Energy released $= 6.13 \times (43 \times 60) = 1.58\times10^4$ J [1]; $L = \dfrac{1.58\times10^4}{0.080} = 2.0\times10^5$ J kg⁻¹ [1]. Allow ECF from (c).
+(e) The rate of energy transfer to the surroundings stays the same throughout the solidification, because the temperature difference between the tube and the room does not change [1]. Accept: all of the compound solidifies at 69 °C.
+
+@st 7 Water and steam at 100 °C
+At 100 °C and atmospheric pressure the density of liquid water is 958 kg m⁻³ and the density of steam is 0.590 kg m⁻³. The molar mass of water is 0.0180 kg mol⁻¹.
+(a) Calculate the volume occupied by one mole of (i) liquid water and (ii) steam. [2]
+(b) Estimate the mean separation of the molecules in (i) liquid water and (ii) steam. [3]
+(c) The specific latent heat of vaporisation of water (2.26 × 10⁶ J kg⁻¹) is about seven times its specific latent heat of fusion (3.34 × 10⁵ J kg⁻¹). Explain this difference using your answers to (b). [2]
+= (a) (i) $V = \dfrac{M}{\rho} = \dfrac{0.0180}{958} = 1.88\times10^{-5}$ m³ [1]; (ii) $\dfrac{0.0180}{0.590} = 3.05\times10^{-2}$ m³ [1].
+(b) Volume per molecule $= V/N_A$ and the separation is about the cube root of this volume [1]. Liquid: $\left(\dfrac{1.88\times10^{-5}}{6.02\times10^{23}}\right)^{1/3} = 3.1\times10^{-10}$ m [1]. Steam: $\left(\dfrac{3.05\times10^{-2}}{6.02\times10^{23}}\right)^{1/3} = 3.7\times10^{-9}$ m [1].
+(c) On melting the molecules stay at almost the same separation, so only a small increase in potential energy is needed (only some of the bonds between molecules are broken) [1]. On boiling the separation increases about twelvefold, so the molecules must be pulled almost completely apart against the intermolecular forces (and work is done pushing back the atmosphere), which needs much more energy per kilogram [1].
+
+@st 8 Specific heat capacity by the method of mixtures
+A metal cylinder of mass 0.2500 kg is left in boiling water at 100.0 °C for several minutes. It is then transferred quickly to 0.1500 kg of water at 19.5 °C in an insulated cup. The highest temperature reached by the water in the cup is 30.5 °C. Each temperature reading has an uncertainty of ±0.5 °C and the uncertainties in the masses are negligible.
+(a) Calculate the energy gained by the water in the cup. [1]
+(b) Determine the specific heat capacity of the metal. [2]
+(c) Determine the absolute uncertainty in your answer to (b). [3]
+(d) The cylinder cools slightly while it is being transferred. State and explain the effect of this on the calculated specific heat capacity. [2]
+= (a) $Q = 0.1500 \times 4180 \times 11.0 = 6.90\times10^3$ J [1].
+(b) $6897 = 0.2500 \times c \times (100.0 - 30.5)$ [1]; $c = 397$ J kg⁻¹ K⁻¹ [1].
+(c) Temperature rise of the water $= 11.0 \pm 1.0$ K, i.e. 9.1% [1]; temperature fall of the metal $= 69.5 \pm 1.0$ K, i.e. 1.4% [1]; total 10.5%, so $c = 397 \pm 42$ J kg⁻¹ K⁻¹ (accept ±40) [1].
+(d) The cylinder enters the cup below 100.0 °C, so its true temperature fall is smaller than the 69.5 K used [1]; dividing the energy by too large a temperature change makes the calculated c too small (an underestimate) [1].
+
+@st 9 Cooling a drink with ice
+0.330 kg of a drink at 24.0 °C is in an insulated cup. 0.060 kg of ice at −12.0 °C is added. Specific heat capacity of the drink = 4000 J kg⁻¹ K⁻¹; specific heat capacity of ice = 2100 J kg⁻¹ K⁻¹; specific latent heat of fusion of ice = 3.34 × 10⁵ J kg⁻¹. Treat the melted ice as water.
+(a) Calculate the energy needed to warm the ice to 0 °C and then melt it. [2]
+(b) Show that all of the ice melts. [1]
+(c) Calculate the final temperature of the drink. [3]
+(d) Calculate the minimum mass of ice at −12.0 °C that would cool the drink to 0 °C. [2]
+(e) Suggest why crushed ice cools the drink faster than the same mass of ice in large cubes. [1]
+= (a) Warming: $0.060 \times 2100 \times 12.0 = 1512$ J; melting: $0.060 \times 3.34\times10^5 = 20\,040$ J [1]; total $= 2.16\times10^4$ J [1].
+(b) Cooling the drink to 0 °C would release $0.330 \times 4000 \times 24.0 = 3.17\times10^4$ J, which is more than $2.16\times10^4$ J, so all of the ice melts [1].
+(c) Energy left after the ice has melted $= 31\,680 - 21\,552 = 10\,128$ J [1]; this warms the drink and the melted ice from 0 °C: $(0.330 \times 4000 + 0.060 \times 4180)\,T = 10\,128$ [1]; $T = 6.45\ ^\circ\text{C}$ [1]. Award full marks for an equivalent single energy-balance equation.
+(d) $m(2100 \times 12.0 + 3.34\times10^5) = 31\,680$ [1]; $m = 0.088$ kg [1].
+(e) Crushed ice has a much larger surface area in contact with the drink, so the rate of energy transfer is greater [1].
+
+@st 8 Phase-change material in a wall
+A wall panel contains 12 kg of a paraffin wax that melts at 26 °C. Specific heat capacity of the solid wax = 2100 J kg⁻¹ K⁻¹; specific heat capacity of the liquid wax = 2400 J kg⁻¹ K⁻¹; specific latent heat of fusion = 1.8 × 10⁵ J kg⁻¹. During a hot day the wax warms from 18 °C to 30 °C.
+(a) Calculate the total energy absorbed by the wax. [3]
+(b) Calculate the mass of water that would absorb the same energy for the same rise in temperature. [2]
+(c) Explain, in terms of molecules, what happens to the energy absorbed by the wax while it melts. [2]
+(d) Suggest one advantage of the wax panel over a water store for keeping a room at a comfortable temperature. [1]
+= (a) Solid from 18 °C to 26 °C: $12 \times 2100 \times 8 = 2.02\times10^5$ J [1]; melting: $12 \times 1.8\times10^5 = 2.16\times10^6$ J [1]; liquid from 26 °C to 30 °C: $12 \times 2400 \times 4 = 1.15\times10^5$ J, giving a total of $2.48\times10^6$ J [1].
+(b) $m = \dfrac{2.48\times10^6}{4180 \times 12}$ [1] $= 49$ kg [1]. Allow ECF from (a).
+(c) The energy increases the intermolecular potential energy as the ordered solid structure breaks down and the molecules move further apart [1]; the mean kinetic energy, and so the temperature, stays constant [1].
+(d) Most of the energy is absorbed at an almost constant temperature (26 °C) close to a comfortable room temperature / it stores the same energy with about a quarter of the mass of water / it cannot leak like water [1].

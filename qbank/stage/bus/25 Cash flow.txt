@@ -1,0 +1,323 @@
+title: Cash flow
+subject: IB Business Management SL · Original question bank
+note: Original practice questions for 3.7 Cash flow. All businesses and figures are invented. Cash flow forecasts use the IB layout: opening balance, cash inflows, cash outflows, net cash flow, closing balance; negative balances are shown with a minus sign. Each 10-mark part has expected points and a brief level guide.
+intro: Profit is revenue minus costs in a period; cash flow is the money actually flowing into and out of the business. Credit sales, credit purchases, depreciation, loans and capital spending make the two differ.
+intro: Working capital = current assets − current liabilities. The working capital cycle is the time between paying out cash for inputs (stock, wages) and receiving cash from customers.
+intro: Net cash flow = total cash inflows − total cash outflows; closing balance = opening balance + net cash flow; each month's closing balance is the next month's opening balance.
+intro: Causes of cash flow problems: overtrading, overborrowing, overstocking, poor credit control, seasonal demand, unforeseen changes (e.g. a major customer failing to pay).
+intro: Strategies: reduce or delay outflows (negotiate longer credit, lease instead of buy, cut stock), improve inflows (shorter credit terms, early-payment discounts, debt factoring, sell assets), or find additional finance (overdraft, short-term loan).
+
+@mc
+In May, Nettle and Bloom had an opening cash balance of \$8 000, total cash inflows of \$42 000 and total cash outflows of \$47 500. What was its closing balance?
+A. −\$5 500
+B. \$2 500
+C. \$13 500
+D. \$97 500
+= B | Closing balance = \$8 000 + \$42 000 − \$47 500 = \$2 500. −\$5 500 is the net cash flow, \$13 500 adds the net outflow to the opening balance instead of subtracting it, and \$97 500 adds all three figures.
+
+@mc
+Which transaction increases a firm's profit this month but does not increase its cash this month?
+A. Selling goods to a customer on 60 days' credit
+B. Receiving a new five-year bank loan
+C. Paying a supplier for last month's stock
+D. Buying a new machine and paying in cash
+= A | A credit sale is recorded as revenue when it is made, so it raises profit, but the cash arrives 60 days later. A loan raises cash but is not revenue, paying a supplier reduces cash only, and buying a machine reduces cash without being an expense in full.
+
+@mc
+Bramble Electrical has current assets of \$145 000, including stock of \$60 000, and current liabilities of \$98 000. What is its working capital?
+A. −\$13 000
+B. \$47 000
+C. \$85 000
+D. \$243 000
+= B | Working capital = current assets − current liabilities = \$145 000 − \$98 000 = \$47 000. −\$13 000 wrongly removes stock as well (as in the acid test), \$85 000 is current assets excluding stock, and \$243 000 adds liabilities to assets.
+
+@mc
+Delphine Interiors receives 30% of each month's sales in cash in the month of sale and 70% one month later. Sales were \$60 000 in February and \$40 000 in March. What are the cash inflows from sales in March?
+A. \$12 000
+B. \$40 000
+C. \$46 000
+D. \$54 000
+= D | March inflows = 30% of March sales + 70% of February sales = \$12 000 + \$42 000 = \$54 000. \$46 000 applies the percentages to the wrong months, \$40 000 is March's sales, and \$12 000 is only the cash part of March's sales.
+
+@mc
+Which of the following is most likely to cause cash flow problems for a profitable, fast-growing business?
+A. Overtrading: expanding sales faster than cash is available to fund stock and credit
+B. Selling an unused warehouse and keeping the proceeds as cash
+C. Persuading customers to pay cash on delivery instead of after 30 days
+D. Persuading suppliers to extend their credit period from 30 to 60 days
+= A | Rapid growth means paying for more stock, staff and customer credit before cash from sales arrives, so a profitable firm can run out of cash. Selling an asset, faster payment by customers and longer supplier credit all improve cash flow.
+
+@mc
+Which action would most directly improve a business's cash inflows in the short term?
+A. Increasing the credit period offered to customers
+B. Buying stock in larger quantities to obtain a bulk discount
+C. Offering customers a small discount for paying early
+D. Replacing leased equipment with equipment bought outright
+= C | An early-payment discount encourages customers to pay sooner, bringing cash in earlier. A longer credit period delays inflows, bulk buying increases outflows now, and buying equipment outright needs a large immediate outflow.
+
+@mc
+Fennick Foods holds stock for an average of 40 days and gives customers 45 days to pay. It pays its own suppliers after 30 days. How many days pass between Fennick paying its suppliers and receiving cash from its customers?
+A. 25 days
+B. 55 days
+C. 85 days
+D. 115 days
+= B | From buying stock: 40 days in stock + 45 days' credit = 85 days until cash is received; suppliers are paid after 30 days, so the gap is 85 − 30 = 55 days. 85 days ignores the supplier credit, 115 days adds it, and 25 days subtracts the customer credit instead of the supplier credit.
+
+@mc
+In June, Larchway Tools had a closing balance of −\$3 000 (an overdraft). Its cash inflows were \$26 000 and its cash outflows were \$35 000. What was its opening balance for June?
+A. −\$12 000
+B. −\$9 000
+C. −\$3 000
+D. \$6 000
+= D | Net cash flow = \$26 000 − \$35 000 = −\$9 000, so opening balance = closing balance − net cash flow = −\$3 000 − (−\$9 000) = \$6 000. −\$12 000 subtracts the net outflow a second time, −\$9 000 is the net cash flow and −\$3 000 is the closing balance.
+
+@mc
+Which item would appear in a cash flow forecast but NOT in the statement of profit or loss?
+A. Depreciation of delivery vehicles
+B. Gross profit on sales
+C. A new bank loan received
+D. The value of closing stock
+= C | A loan is a cash inflow but not revenue, so it appears only in the cash flow forecast. Depreciation is a non-cash expense in the statement of profit or loss, and gross profit and closing stock are used to calculate profit, not cash flows.
+
+@sa 2
+Define the term cash flow.
+= The movement of money into and out of a business [1] over a period of time, e.g. receipts from customers and payments to suppliers [1].
+
+@sa 4
+Explain why a profitable business can still run out of cash.
+= Profit records sales when they are made, but customers buying on credit may not pay for weeks or months [1], so revenue can be high while cash has not yet arrived [1]. Meanwhile the firm must pay for stock, wages and capital spending (e.g. new machinery) immediately [1], and loan repayments and stock purchases reduce cash without being expenses in the profit calculation, so cash can run out even though a profit is made [1].
+
+@sa 2
+Define the term working capital.
+= The money available for the day-to-day running of the business [1], calculated as current assets minus current liabilities [1].
+
+@sa 4
+Outline the stages of the working capital cycle for a furniture manufacturer.
+= Award [1] for each stage, up to [4]: cash is used to buy raw materials such as timber (often on credit) [1]; materials are turned into finished furniture, paying wages and other costs [1]; finished furniture is held as stock and then sold, often on credit, creating debtors [1]; customers pay, turning debtors back into cash that can be used to restart the cycle [1].
+
+@sa 3
+Opal Studios has an opening cash balance of \$3 000 in January. Calculate its closing balance for each month.
+| | January (\$) | February (\$) | March (\$) |
+|---|---|---|---|
+| Total cash inflows | 12 000 | 15 000 | 9 000 |
+| Total cash outflows | 14 500 | 13 200 | 11 800 |
+= January: \$3 000 + \$12 000 − \$14 500 = \$500 [1].
+February: \$500 + \$1 800 = \$2 300 [1].
+March: \$2 300 − \$2 800 = −\$500 [1]. ECF from each previous month.
+
+@sa 4
+Explain two causes of cash flow problems for a small construction firm.
+= Award [2] for each cause explained, up to [4]:
+- Poor credit control: clients pay late or not at all, while the firm has already paid for materials and labour [2].
+- Overtrading: taking on too many projects at once, so it must buy materials and pay workers for all of them before any are completed and paid for [2].
+- Unforeseen changes: bad weather delays a project and therefore delays stage payments [2].
+- Overborrowing: high loan repayments drain cash every month [2].
+
+@sa 4
+Explain two ways a restaurant could reduce its cash outflows.
+= Award [2] for each way explained, up to [4]:
+- Negotiate longer credit terms with food suppliers, delaying payments until after diners have paid [2].
+- Lease kitchen equipment rather than buying it, spreading the cost instead of paying a large sum at once [2].
+- Order fresh ingredients more often in smaller quantities, so less cash is tied up in stock and less food is wasted [2].
+- Reduce staffing hours on quiet days by planning rotas around bookings [2].
+
+@sa 3
+Explain three reasons why a cash flow forecast for a new business may be inaccurate.
+= Award [1] for each reason, up to [3]: sales are hard to predict because there is no trading history [1]; costs may rise unexpectedly, e.g. energy or supplier prices [1]; customers may pay later than assumed or not at all [1]. Accept: external changes such as interest rates, exchange rates or a new competitor.
+
+@sa 3
+Tilsworth Tiles receives 20% of each month's sales in cash, 50% one month later and 30% two months later. Sales were \$24 000 in February, \$28 000 in March and \$30 000 in April. Calculate the cash inflow from sales in April.
+= 20% × \$30 000 = \$6 000 (April sales) [1]; 50% × \$28 000 = \$14 000 (March sales) [1]; 30% × \$24 000 = \$7 200 (February sales); total = \$27 200 [1].
+
+@sa 4
+In September, Quarto Office Supplies made sales of \$30 000, all on 60 days' credit. The stock it sold cost \$18 000, which it paid for in cash in September, and it paid expenses of \$7 000 in cash. No customer payments were received in September.
+(i) Calculate Quarto's profit for September. [2]
+(ii) Calculate Quarto's net cash flow for September. [2]
+= (i) \$30 000 − \$18 000 − \$7 000 [1] = \$5 000 profit [1].
+(ii) Inflows = \$0; outflows = \$18 000 + \$7 000 = \$25 000 [1]; net cash flow = −\$25 000 [1].
+
+@sa 2
+Explain the link between cash flow and investment appraisal.
+= Investment appraisal methods such as payback and average rate of return are based on the forecast net cash flows that an investment will generate [1]; a project may look profitable but be rejected if its cash returns come too slowly, as the firm must be able to fund the initial outflow and survive until cash comes back [1].
+
+@sa 4
+Snowdrift Ski School earns almost all its revenue between December and March. Explain two ways it could manage its negative cash flow during the rest of the year.
+= Award [2] for each way explained, up to [4]:
+- Arrange an overdraft in advance to cover the predictable gap, repaying it in the busy season [2].
+- Sell season passes or courses in advance (e.g. early-booking discounts in autumn), bringing cash in before the season [2].
+- Diversify into summer activities such as mountain biking to earn revenue all year [2].
+- Reduce outflows in the off-season, e.g. employ seasonal instructors only for the winter months [2].
+
+@sa 2
+State two reasons why a business might hold a high cash balance, and one disadvantage of doing so.
+= Any two reasons, e.g. to pay unexpected bills, to take advantage of opportunities or to reassure creditors [1]. Disadvantage: idle cash earns little or no return, so it could be used more productively, e.g. invested in the business [1].
+
+@st 10 Lark Florists: a three-month forecast
+Lark Florists has an opening cash balance of \$5 000 at the start of April. The owner expects the following.
+- Cash sales: April \$18 000, May \$22 000, June \$26 000.
+- A bank loan of \$10 000 will be received in May.
+- Purchases of flowers, paid in the same month: April \$8 000, May \$9 500, June \$11 000.
+- Wages of \$6 000 and rent of \$3 500 every month.
+- A deposit of \$12 000 for a delivery van will be paid in June.
+(a) Define the term cash flow forecast. [2]
+(b) Construct a cash flow forecast for Lark Florists for April to June. [5]
+(c) Explain why the closing balance falls in June even though sales are highest in that month. [3]
+= (a) A financial plan showing the expected cash inflows and cash outflows of a business [1] over a future period, usually month by month [1].
+(b)
+| | April (\$) | May (\$) | June (\$) |
+|---|---|---|---|
+| Opening balance | 5 000 | 5 500 | 18 500 |
+| Cash sales | 18 000 | 22 000 | 26 000 |
+| Bank loan | 0 | 10 000 | 0 |
+| Total cash inflows | 18 000 | 32 000 | 26 000 |
+| Flower purchases | 8 000 | 9 500 | 11 000 |
+| Wages | 6 000 | 6 000 | 6 000 |
+| Rent | 3 500 | 3 500 | 3 500 |
+| Van deposit | 0 | 0 | 12 000 |
+| Total cash outflows | 17 500 | 19 000 | 32 500 |
+| Net cash flow | 500 | 13 000 | −6 500 |
+| Closing balance | 5 500 | 18 500 | 12 000 |
+Award [1] inflows; [1] outflows; [1] net cash flow; [1] closing balances carried forward as opening balances; [1] correct final closing balance of \$12 000. ECF.
+(c) The \$12 000 van deposit is a one-off capital outflow [1] that makes total outflows (\$32 500) exceed inflows (\$26 000) in June [1]; the \$10 000 loan in May had raised the balance in advance, so the business still has \$12 000 at the end of June [1].
+
+@st 20 Tidepool Surf School: surviving the winter
+Tidepool Surf School is a private limited company on a coast where winter demand is low. Its bank has agreed an overdraft limit of \$10 000. The forecast for November to February is shown below.
+| | Nov (\$) | Dec (\$) | Jan (\$) | Feb (\$) |
+|---|---|---|---|---|
+| Opening balance | 4 000 | 3 900 | ? | ? |
+| Lesson fees | 6 000 | 3 000 | 2 500 | 4 000 |
+| Board hire | 1 500 | 800 | 700 | 1 200 |
+| Total cash inflows | 7 500 | 3 800 | 3 200 | 5 200 |
+| Wages | 5 200 | 5 200 | 5 200 | 5 200 |
+| Rent | 2 000 | 2 000 | 2 000 | 2 000 |
+| Insurance | 0 | 0 | 3 600 | 0 |
+| New wetsuits | 0 | 4 500 | 0 | 0 |
+| Marketing | 400 | 400 | 400 | 1 500 |
+| Total cash outflows | 7 600 | 12 100 | 11 200 | 8 700 |
+| Net cash flow | −100 | −8 300 | −8 000 | −3 500 |
+| Closing balance | 3 900 | ? | ? | ? |
+The manager is considering two changes: delaying the wetsuit purchase until March, when the season starts, and employing one fewer instructor from December to February, saving \$1 800 in wages each month.
+(a) Define the term overdraft. [2]
+(b) Complete the closing balances for December, January and February. [3]
+(c) Explain two possible causes of Tidepool's cash flow problem. [4]
+(d) Calculate the closing balances for December to February if both changes are made. [3]
+(e) Evaluate the two changes and other ways Tidepool could deal with its winter cash flow. [8]
+= (a) An arrangement with a bank allowing a business to spend more than it has in its account up to an agreed limit [1]; interest is charged on the amount overdrawn and it is repayable on demand [1].
+(b) December −\$4 400 [1]; January −\$12 400 [1]; February −\$15 900 [1]. ECF.
+(c) Award [2] for each, up to [4]: seasonal demand, with inflows falling to \$3 200–\$5 200 a month while fixed costs such as wages and rent continue [2]; large one-off payments (insurance, wetsuits) falling in the quietest months [2]; marketing for the new season paid before the revenue arrives [2].
+(d) December: \$3 900 − \$8 300 + \$4 500 + \$1 800 = \$1 900 [1]; January: \$1 900 − \$8 000 + \$1 800 = −\$4 300 [1]; February: −\$4 300 − \$3 500 + \$1 800 = −\$6 000 [1]. ECF.
+(e) Expected points:
+- Without changes the overdraft limit of \$10 000 is breached in January and February, so the bank could refuse payments; action is needed.
+- Delaying the wetsuits simply moves the outflow to March, when inflows should rise; risk that the wetsuits are not ready for the first customers or that prices rise.
+- Employing one fewer instructor saves \$5 400 over three months, but may reduce lesson capacity and quality on busy days and affect staff morale or retention.
+- With both changes the lowest balance is −\$6 000, within the limit, leaving a margin of \$4 000 for forecast errors.
+- Alternatives: pay insurance monthly instead of annually; sell gift vouchers or pre-paid summer courses in winter; lease wetsuits; negotiate a higher seasonal overdraft limit.
+Conclusion: e.g. make both changes and also spread the insurance payment, because this keeps the business within its limit with a safety margin while costing little in lost revenue.
+Level guide: 7–8 = balanced evaluation using the forecast figures, justified conclusion; 5–6 = analysis of both changes with some use of data; 3–4 = some analysis, limited data; 1–2 = isolated relevant points.
+
+@st 10 Orbit Bike Repairs: the missing figures
+Part of Orbit Bike Repairs' cash flow forecast is shown below.
+| | July (\$) | August (\$) | September (\$) |
+|---|---|---|---|
+| Opening balance | 2 400 | ? | 3 200 |
+| Total cash inflows | 9 600 | ? | 11 200 |
+| Total cash outflows | 10 500 | 8 900 | ? |
+| Net cash flow | ? | 1 700 | −1 300 |
+| Closing balance | ? | 3 200 | ? |
+(a) State the formula for the closing balance. [1]
+(b) Calculate the missing figures. [5]
+(c) Explain two reasons why Orbit should update this forecast regularly. [4]
+= (a) Closing balance = opening balance + net cash flow (where net cash flow = total inflows − total outflows) [1].
+(b) July net cash flow = −\$900 [1]; July closing balance = \$1 500, which is August's opening balance [1]; August inflows = \$8 900 + \$1 700 = \$10 600 [1]; September outflows = \$11 200 + \$1 300 = \$12 500 [1]; September closing balance = \$1 900 [1].
+(c) Award [2] for each reason, up to [4]: actual sales and costs will differ from estimates, so updating shows the real position and gives early warning of a shortfall [2]; it helps Orbit plan when it can afford new equipment or needs to arrange an overdraft [2]; a bank lending to Orbit may require up-to-date forecasts [2].
+
+@st 10 Quill and Ink Ltd: profit but no cash
+Quill and Ink Ltd is a stationery wholesaler that gives customers 60 days' credit. In September:
+- sales were \$60 000, all on credit; the cost of the goods sold was \$36 000;
+- cash received from customers for July's sales was \$45 000;
+- \$40 000 was paid to suppliers for goods bought in August and September;
+- expenses of \$14 000 were paid in cash, and depreciation of \$2 000 was charged.
+(a) Distinguish between profit and cash flow. [2]
+(b) Calculate Quill and Ink's profit and its net cash flow for September. [4]
+(c) Explain why the profit and the net cash flow are different. [4]
+= (a) Profit is the surplus of revenue over costs in a period, recorded when sales are made [1]; cash flow is the actual money received and paid out in that period [1].
+(b) Profit = \$60 000 − \$36 000 − \$14 000 − \$2 000 [1] = \$8 000 [1]. Net cash flow = \$45 000 − \$40 000 − \$14 000 [1] = −\$9 000 [1].
+(c) Award up to [4]: September's sales are counted in profit but the cash will not arrive until November [1]; the cash received relates to July's (lower) sales [1]; payments to suppliers include goods bought in August, which are not part of September's cost of sales [1]; depreciation reduces profit but involves no cash outflow [1].
+
+@st 10 Fennel Foods: shortening the cycle
+Fennel Foods distributes fresh and frozen food to restaurants. On average it holds stock for 25 days, restaurants pay 40 days after delivery, and Fennel pays its suppliers after 15 days. The finance manager proposes cutting average stock holding to 18 days and requiring restaurants to pay within 30 days.
+(a) Define the term working capital cycle. [2]
+(b) Calculate the number of days between Fennel paying its suppliers and receiving cash from customers, now and under the proposal. [2]
+(c) Explain how the proposal would affect Fennel's cash flow. [2]
+(d) Explain two risks of the proposal for Fennel. [4]
+= (a) The period of time between a business paying cash for its inputs (such as stock) [1] and receiving cash from the sale of its output [1].
+(b) Now: 25 + 40 − 15 = 50 days [1]; proposal: 18 + 30 − 15 = 33 days [1].
+(c) Cash is tied up for 17 fewer days [1], so Fennel needs less working capital (e.g. a smaller overdraft) and pays less interest to finance the gap [1].
+(d) Award [2] for each risk, up to [4]: restaurants may move to competitors that offer 40 days' credit, reducing sales [2]; lower stock levels raise the risk of running out of items and failing to deliver [2]; chasing restaurants for faster payment may damage relationships [2].
+
+@st 20 Juniper Kitchens Ltd: a start-up forecast
+Juniper Kitchens Ltd delivers meal kits to subscribers, who pay in the month they receive the kits. The founders will invest \$30 000 of share capital in month 1. Forecast data for the first four months:
+| Item | Month 1 | Month 2 | Month 3 | Month 4 |
+|---|---|---|---|---|
+| Sales (\$) | 4 000 | 9 000 | 14 000 | 18 000 |
+| Marketing (\$) | 3 000 | 2 000 | 2 000 | 2 000 |
+Other outflows: kitchen equipment \$26 000 (month 1); ingredients 45% of each month's sales; packaging and delivery 15% of each month's sales; wages \$5 000 a month; rent \$2 200 a month. The opening balance in month 1 is \$0.
+(a) Define the term cash inflow. [2]
+(b) Construct a cash flow forecast for Juniper Kitchens for months 1 to 4. [6]
+(c) Explain why the forecast for a new business like Juniper Kitchens may be unreliable. [2]
+(d) Recommend how Juniper Kitchens should finance its forecast cash shortfall. [10]
+= (a) Money received by a business [1], e.g. from sales, loans or the owners' investment [1].
+(b)
+| | Month 1 (\$) | Month 2 (\$) | Month 3 (\$) | Month 4 (\$) |
+|---|---|---|---|---|
+| Opening balance | 0 | −4 600 | −10 200 | −13 800 |
+| Share capital | 30 000 | 0 | 0 | 0 |
+| Sales | 4 000 | 9 000 | 14 000 | 18 000 |
+| Total cash inflows | 34 000 | 9 000 | 14 000 | 18 000 |
+| Equipment | 26 000 | 0 | 0 | 0 |
+| Ingredients | 1 800 | 4 050 | 6 300 | 8 100 |
+| Packaging and delivery | 600 | 1 350 | 2 100 | 2 700 |
+| Wages | 5 000 | 5 000 | 5 000 | 5 000 |
+| Rent | 2 200 | 2 200 | 2 200 | 2 200 |
+| Marketing | 3 000 | 2 000 | 2 000 | 2 000 |
+| Total cash outflows | 38 600 | 14 600 | 17 600 | 20 000 |
+| Net cash flow | −4 600 | −5 600 | −3 600 | −2 000 |
+| Closing balance | −4 600 | −10 200 | −13 800 | −15 800 |
+Award [1] ingredients and packaging; [1] total inflows; [1] total outflows; [1] net cash flow; [1] balances carried forward; [1] final balance −\$15 800. ECF.
+(c) There is no trading history, so the growth in subscribers is an estimate [1]; costs such as ingredient prices and delivery charges may differ from expectations [1].
+(d) Expected points:
+- The business needs about \$16 000 of extra finance (more, allowing for forecast errors); net cash flow is improving each month (−\$4 600 to −\$2 000), but it is still negative in month 4, so the shortfall continues beyond the forecast period.
+- Each month, 60% of sales goes on ingredients and packaging, leaving only 40% to cover \$9 200 of other monthly outflows (wages, rent and marketing); sales must exceed \$9 200 ÷ 0.4 = \$23 000 a month before net cash flow becomes positive.
+- Leasing the kitchen equipment instead of buying it would avoid the \$26 000 outflow in month 1 and keep the balance positive for longer; lease payments would be a smaller monthly outflow.
+- An overdraft is flexible and suits a temporary shortfall, but a new firm may struggle to get one, interest rates are high and it is repayable on demand.
+- More share capital from the founders or a business angel would avoid repayments but dilutes ownership; an angel may bring useful experience.
+- Cutting marketing would save cash but may slow subscriber growth, which is the source of future inflows.
+Conclusion: e.g. lease the equipment and arrange a small overdraft as a buffer, because this matches the finance to the need and keeps ownership; accept other justified recommendations.
+Level guide: 9–10 = balanced, uses the forecast figures and matches finance to the need, clear justified recommendation; 7–8 = balanced with some use of data; 5–6 = options analysed with limited data or weak justification; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
+
+@st 10 Rivet Workwear: changing credit terms
+Rivet Workwear sells protective clothing to building firms. Sales are steady at \$50 000 a month, and at present customers pay 2 months after the sale. From January, Rivet will offer customers a 2% discount if they pay 1 month after the sale; it expects all customers to accept. Sales made in November and December are paid on the old terms.
+(a) Define the term trade credit. [2]
+(b) Calculate Rivet's cash inflows from sales in January, February and March under the new terms. [4]
+(c) Explain whether the new credit terms are worthwhile for Rivet. [4]
+= (a) An arrangement in which a buyer receives goods now and pays for them later [1]; here Rivet gives credit to its customers, who pay after one or two months [1].
+(b) January: November's sales, \$50 000 [1]. February: December's sales \$50 000 plus January's sales at 98% (\$49 000) [1] = \$99 000 [1]. March: February's sales at 98% = \$49 000 [1].
+(c) In the first quarter Rivet receives \$198 000 instead of \$150 000, a one-off boost of \$48 000 [1] that could reduce an overdraft and interest costs [1]. However, the discount costs \$1 000 a month (\$12 000 a year), reducing profit permanently [1]; it is worthwhile if the cost of financing the extra month of credit (e.g. overdraft interest) is more than \$12 000 a year or if Rivet is short of cash, otherwise it may be better to chase late payers [1].
+
+@st 12 Velo Parts Ltd: growing too fast
+Velo Parts Ltd supplies bicycle components to shops. A new contract with a large retail chain helped its sales revenue rise by 80% in one year and its profit for period rose from \$48 000 to \$79 000. However, the bank has warned that its overdraft is close to the limit.
+| Item | 2025 (\$) | 2026 (\$) |
+|---|---|---|
+| Cash | 35 000 | 2 000 |
+| Debtors | 50 000 | 140 000 |
+| Stock | 70 000 | 165 000 |
+| Overdraft | 0 | 48 000 |
+| Creditors | 60 000 | 120 000 |
+(a) Define the term overtrading. [2]
+(b) Calculate Velo Parts' working capital in 2025 and 2026. [2]
+(c) Explain why Velo Parts is short of cash although its profit and working capital have increased. [4]
+(d) Explain two strategies Velo Parts could use to improve its cash flow. [4]
+= (a) When a business expands too quickly [1] without enough working capital (cash) to pay for the extra stock, wages and credit given to customers [1].
+(b) 2025: \$155 000 − \$60 000 = \$95 000 [1]; 2026: \$307 000 − \$168 000 = \$139 000 [1].
+(c) The extra working capital is tied up in debtors (up \$90 000) and stock (up \$95 000), not cash [1]; the retail chain probably takes a long time to pay, so cash from the extra sales has not arrived [1], while suppliers and staff have to be paid for the larger output now [1]. Cash has fallen to \$2 000 and the business relies on a \$48 000 overdraft, which the bank can withdraw [1].
+(d) Award [2] for each strategy, up to [4]: use debt factoring on the retail chain's invoices to receive most of the cash immediately [2]; reduce stock levels through better stock control or just-in-time ordering from suppliers [2]; negotiate longer credit from suppliers or a medium-term loan to replace the overdraft [2]; slow the rate of growth by not taking further large orders until cash recovers [2].

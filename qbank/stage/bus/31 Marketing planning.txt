@@ -1,0 +1,274 @@
+title: Marketing planning
+subject: IB Business Management SL · Original question bank
+note: Syllabus 4.2: marketing objectives and the marketing plan, target markets and market segments, consumer profiles, niche and mass markets, position maps (given as tables or text), unique selling points and differentiation. All organizations, places and data are invented.
+intro: A marketing plan sets out the marketing objectives, the target market, the marketing mix (the four Ps, or seven Ps for services), the budget and how results will be measured.
+intro: Marketing objectives should be SMART: specific, measurable, achievable, realistic (relevant) and time-bound.
+intro: Market segmentation divides a market into groups of customers with similar characteristics: demographic (age, income, gender), geographic (region, climate), psychographic (lifestyle, values, personality) and behavioural (usage rate, loyalty, benefits sought).
+intro: A target market is the segment(s) a business chooses to aim its marketing mix at; a consumer profile describes the typical customer in that segment.
+intro: A position map plots brands against two variables that matter to customers (for example price and quality) to show competitors' positions and possible gaps.
+intro: A unique selling point (USP) is a feature that makes a product different from its rivals and gives customers a reason to choose it; differentiation is how a business makes its product stand out.
+
+@mc
+Fortis Gyms runs a promotion aimed only at people who already attend fitness classes at least three times a week. Which type of segmentation is Fortis using?
+A. Behavioural segmentation, based on how often customers use the service
+B. Demographic segmentation, based on the age and income of customers
+C. Psychographic segmentation, based on customers' values and personality
+D. Geographic segmentation, based on where the customers live and work
+= A | Grouping customers by how frequently they use a service (usage rate) is behavioural segmentation. Attending classes three times a week says nothing directly about age or income, and although fitness may reflect a lifestyle, the criterion used is an observed buying behaviour rather than attitudes or values. No location is involved.
+
+@mc
+Which of the following marketing objectives is the best example of a SMART objective?
+A. To become the best-known organic juice brand in the region as soon as possible
+B. To grow the juice range's market share every year through better promotion
+C. To improve customer satisfaction with the juice range so that it beats rivals
+D. To increase online sales of the juice range by 12% by the end of next year
+= D | A 12% rise in online sales by a stated date is specific, measurable and time-bound. "Best-known" and "as soon as possible" cannot be measured or timed, "improve customer satisfaction" has no measure or deadline, and growing share "every year" has no target figure.
+
+@mc
+The town of Ellard has 240 000 residents. 18% of residents are aged 18–24, and 35% of the 18–24 age group are full-time students. A café chain wants to target full-time students aged 18–24. How many people are in this segment?
+A. 15 120
+B. 43 200
+C. 84 000
+D. 127 200
+= A | 240 000 × 0.18 = 43 200 people aged 18–24, and 35% of these is 43 200 × 0.35 = 15 120. 43 200 is the whole age group, 84 000 is 35% of the whole town, and 127 200 comes from adding the two percentages (53%) instead of multiplying them.
+
+@mc
+Which statement best describes a likely disadvantage of niche marketing for a small business?
+A. Its products cannot be sold at a higher price than mass-market products
+B. It must spend more on promotion because its customers are spread so widely
+C. It relies on one small market, so falling demand or a new rival hurts it
+D. It cannot build customer loyalty because the segment's needs are too varied
+= C | A niche business relies on a small, specific segment, so it is vulnerable if tastes change or a larger firm enters. Niche products can often charge premium prices, promotion can be focused on a well-defined group, and niche customers often have similar needs, which helps loyalty.
+
+@mc
+A position map of sandwich shops in Porthaven uses price (low to high) and freshness of ingredients (low to high). Most shops are either low price with low freshness or high price with high freshness, and no shop is low price with high freshness. What is the most valid conclusion?
+A. A low-price, high-freshness shop would definitely be profitable
+B. There may be a gap, but research is needed to check demand and costs
+C. Shops in the high-price, high-freshness area must be making losses
+D. Low-price, low-freshness shops should all move to higher prices
+= B | A position map shows where competitors are placed, not whether a gap is profitable: there may be no gap because it is too costly to supply fresh ingredients cheaply, or customers may not value the combination. "Definitely profitable" overstates what the map shows, and the map contains no information about profits or which strategy rivals should follow.
+
+@mc
+Which of the following is most likely to be a genuine unique selling point (USP)?
+A. A bakery that sells bread, cakes and sandwiches every day of the week
+B. A hotel that offers free Wi-Fi and breakfast to all guests who book online
+C. A shoe brand that offers lifetime free repairs to every pair it ever sells
+D. A phone shop that accepts payment by card and also by bank transfer
+= C | Lifetime free repairs is distinctive and gives customers a clear reason to choose the brand over rivals. Selling a standard range daily, free Wi-Fi and breakfast, and accepting card payments are features most competitors also offer, so they do not differentiate the business.
+
+@mc
+Kesta Pet Foods wants to win 4% of the spending of a segment of 15 000 households, each of which spends an average of \$48 a month on pet food. What annual revenue does Kesta's target represent?
+A. \$28 800
+B. \$345 600
+C. \$720 000
+D. \$8 640 000
+= B | Annual segment spending = 15 000 × \$48 × 12 = \$8 640 000, and 4% of this is \$345 600. \$28 800 is only one month's target, \$720 000 is the whole segment's spending for one month, and \$8 640 000 is the whole segment's annual spending rather than Kesta's 4%.
+
+@mc
+How is a consumer profile most likely to help a business plan its promotion?
+A. It shows the total size of the market and its rate of growth
+B. It shows the costs of producing each product in the range
+C. It shows how the business's prices compare with those of rivals
+D. It shows which media and messages will reach its customers
+= D | A consumer profile describes the typical customer (age, income, lifestyle, habits), so the business can choose suitable media, timing and messages. Market size and growth come from market data, price comparisons come from competitor research or position maps, and production costs are an operations and finance matter.
+
+@mc
+Arvo Kitchens differentiates its kitchen knives mainly through a special blade coating that rivals could copy within a year. What is the main risk of relying on this differentiation?
+A. The coating will make the knives too cheap to produce profitably
+B. Customers will not notice any difference between Arvo and rivals
+C. The advantage may disappear once rivals copy it, so prices may fall
+D. Arvo will be unable to promote the knives using the coating at all
+= C | Differentiation based on a feature that is easy to copy is not sustainable: once rivals match it, Arvo loses its reason to charge a premium and may face price competition. The coating adds cost rather than making production cheaper, customers can notice it at first, and Arvo can promote it until rivals catch up.
+
+@sa 2
+Define the term *target market*.
+= Award [1] for a partial definition and [2] for a full definition, for example: the particular group (segment) of customers [1] that a business aims its products and marketing mix at [1].
+
+@sa 2
+Define the term *unique selling point (USP)*.
+= Award [1] for a partial definition and [2] for a full definition, for example: a feature or benefit of a product that makes it different from those of competitors [1] and gives customers a reason to buy it rather than a rival's product [1].
+
+@sa 2
+Outline why a marketing objective should be measurable.
+= Award [1] for a relevant point and [2] for a developed point, for example: a measurable objective (for example "increase sales by 10%") lets managers compare actual results with the target [1], so they can judge whether the marketing plan has worked and take corrective action if it has not [1].
+
+@sa 2
+Mirelle Pet Grooming had 1 250 repeat bookings a month. Its marketing objective is to reach 1 450 repeat bookings a month within 12 months. Calculate the percentage increase in repeat bookings required.
+= (1 450 − 1 250) ÷ 1 250 × 100 [1] = 16% [1].
+
+@sa 2
+A streaming service has 40 000 subscribers. Its objective is to increase the number of subscribers by 15% a year for the next two years. Calculate the number of subscribers it is aiming for at the end of two years.
+= 40 000 × 1.15 × 1.15 [1] = 52 900 subscribers [1].
+Award [1] max for 40 000 × 1.30 = 52 000, which ignores compounding.
+
+@sa 4
+Explain two advantages of market segmentation for a business.
+= Award [1] for each advantage and [1] for each explanation, up to [4]. Possible advantages:
+- Better meeting customer needs: a marketing mix designed for one group's needs raises satisfaction and loyalty.
+- More efficient promotion: spending is focused on the media used by the target group, so less of the budget is wasted.
+- Identifying gaps: segmenting can reveal groups that rivals are not serving, creating new opportunities.
+- Price discrimination: different segments can be charged different prices, raising total revenue.
+
+@sa 4
+Explain two ways in which a small hotel could differentiate itself from larger rivals.
+= Award [1] for each way and [1] for each explanation applied to a small hotel, up to [4]. For example:
+- Personal service (people): staff remember guests' names and preferences, creating an experience large chains find hard to copy.
+- Distinctive physical evidence: unique décor or a historic building gives a memorable stay that justifies a higher price.
+- A specialist offer: for example walking holidays with guided routes, appealing to a niche that large hotels do not target.
+- Local products, such as breakfast from local farms, which supports a strong brand story.
+
+@sa 4
+The table rates five cafés in Lindmoor on price and on healthiness of food, each on a scale from 1 (low) to 10 (high).
+| Café | Price | Healthiness |
+|---|---|---|
+| Bean Corner | 3 | 2 |
+| Green Spoon | 8 | 9 |
+| Toastie Hut | 2 | 3 |
+| Olive Leaf | 9 | 8 |
+| Daily Grind | 4 | 3 |
+Using the table, identify one possible gap in the market and explain one reason why a new café should not enter it without further research.
+= Identification [1]: low price and high healthiness, since no café combines a price of 1–5 with healthiness of 6–10.
+Explanation up to [3]: the gap may exist because healthy, fresh ingredients cost more, so a low price may not cover costs [1]; or because there is too little demand at that position [1]; the ratings are only perceptions, perhaps from a small sample, so the map may not be reliable [1]; research would test whether enough customers want this combination and what they would pay [1].
+
+@sa 4
+Explain two disadvantages for a business of aiming a single product at the mass market.
+= Award [1] for each disadvantage and [1] for each explanation, up to [4]. For example:
+- Intense competition: mass markets usually contain large rivals, so the business may have to compete on price, squeezing profit margins.
+- Needs of particular groups are not fully met, so customers may switch to niche rivals offering more tailored products.
+- High costs of promotion: reaching a large, varied audience needs expensive above-the-line media.
+- Large production capacity is needed, raising fixed costs and risk if demand falls.
+
+@sa 4
+Explain how a consumer profile could help a new cinema in a suburban town plan its marketing.
+= Award up to [4] for an explanation applied to the cinema, for example:
+- The profile might show the typical customer is a family with children aged 5–12 and a middle income [1].
+- This would guide the films shown and the times of screenings, such as weekend matinees [1].
+- It would guide pricing, such as family tickets or discounts at quieter times [1].
+- It would guide promotion, such as advertising on local parenting social media groups or in schools [1].
+Accept other reasonable profiles and links to the marketing mix.
+
+@sa 4
+Explain two limitations of using a position map to make marketing decisions.
+= Award [1] for each limitation and [1] for each explanation, up to [4]. For example:
+- It uses only two variables, while customers base decisions on many factors (brand image, location, service).
+- Positions are often based on perceptions or managers' opinions, which may not reflect what most customers think.
+- A gap does not prove demand: it may exist because the position is unprofitable or unwanted.
+- It is a snapshot: competitors' positions and customer tastes change over time.
+
+@st 18 Lumo Tea: choosing a target segment
+Lumo Tea is a start-up in the city of Varrow that makes cold-brewed iced tea with no added sugar. Its founder, Priya Sandoval, has enough money to market the drink to only one segment in its first year. A market research agency gave her the following estimates for Varrow.
+| Segment | Number of people | % who buy bottled iced tea | Average monthly spend per buyer (\$) |
+|---|---|---|---|
+| Young professionals (25–39) | 52 000 | 30% | 22 |
+| Families with children | 38 000 | 45% | 15 |
+| Students (18–24) | 61 000 | 20% | 9 |
+The agency's report adds that young professionals are health-conscious and are heavy users of fitness apps and social media, but are also targeted by several large drinks brands. Families buy mostly in supermarkets, where shelf space is expensive and parents compare prices carefully. Students are price-sensitive and buy mainly from campus vending machines and convenience stores.
+Lumo's bottles will sell for \$3.20, about 25% more than the main rival brands.
+(a) Define the term *market segment*. [2]
+(b) Calculate the annual spending on bottled iced tea by the young professionals segment. [2]
+(c) Explain two reasons why a consumer profile of its chosen segment would be useful to Lumo Tea. [4]
+(d) Recommend which segment Lumo Tea should target in its first year. [10]
+= (a) A distinct group of customers within a market [1] who share similar characteristics, needs or buying habits, so they respond in a similar way to a marketing mix [1].
+(b) Buyers = 52 000 × 30% = 15 600 [1]; annual spending = 15 600 × \$22 × 12 = \$4 118 400 (about \$4.12 million) [1].
+(c) Award [1] for each reason and [1] for its application to Lumo, up to [4]. For example: it helps choose media (for example adverts on fitness apps if the target is young professionals); it helps set an acceptable price given the segment's incomes; it helps choose distribution outlets (gyms, offices, supermarkets); it helps design the message (health, no sugar).
+(d) Young professionals: largest annual spending (\$4.12m compared with \$3.08m for families and \$1.32m for students); health-conscious, so the no-sugar USP fits; higher incomes can bear a 25% price premium; can be reached cheaply through social media and fitness apps. But they are targeted by large brands, so competition is strong.
+Families: most buyers (17 100) and the highest buying rate (45%); but parents compare prices in supermarkets, so a premium price is a disadvantage, and supermarket shelf space is expensive for a start-up.
+Students: largest population but lowest spending (\$1.32m); very price-sensitive, so a premium-priced product fits poorly, although vending machines are a cheap channel and students may become loyal customers later.
+Judgement: a strong answer is likely to recommend young professionals because spending, health awareness and ability to pay all fit Lumo's product and price, while justifying how Lumo can compete with large brands (for example through its USP and targeted social media). Accept any well-justified recommendation, including families if supported by the data.
+Level guide: [1–2] generic points with little use of the case; [3–4] some application but mainly descriptive or one segment only; [5–6] analysis of at least two segments using the data, limited evaluation; [7–8] balanced comparison leading to a supported recommendation; [9–10] recommendation fully justified by weighing data, price fit and competition.
+
+@st 18 Corvella Hotel: moving up or down?
+Corvella Hotel is a 60-room independent hotel on the seafront at Marisol Bay. Its owner has collected information on its main rivals.
+| Hotel | Average nightly rate (\$) | Guest rating (out of 10) |
+|---|---|---|
+| Corvella | 180 | 7.1 |
+| Bayview Suites | 120 | 7.4 |
+| Hilltop Lodge | 95 | 6.2 |
+| Grand Marisol | 240 | 9.0 |
+| Sandstone Inn | 85 | 5.8 |
+Corvella's occupancy fell from 78% to 61% over two years. Online reviews praise its location but describe the rooms as "tired" and "overpriced for what you get". The owner is considering two options:
+- Option 1: reposition up-market by spending \$1.5 million refurbishing all rooms and adding a spa, aiming to compete with Grand Marisol.
+- Option 2: reposition as a mid-price hotel by cutting the average rate to \$130 and promoting value for money.
+(a) Define the term *position map*. [2]
+(b) Calculate Corvella's average nightly rate as a percentage above the average rate of its four rivals. [2]
+(c) Using the data, explain Corvella's current market position. [4]
+(d) Evaluate the two options for repositioning Corvella Hotel. [10]
+= (a) A diagram that shows how customers perceive brands or products [1] in relation to each other on two variables, such as price and quality [1].
+(b) Average of rivals = (120 + 95 + 240 + 85) ÷ 4 = \$135 [1]; (180 − 135) ÷ 135 × 100 = 33.3% above the average [1].
+(c) Up to [4]: Corvella is the second most expensive hotel [1] but its guest rating (7.1) is below that of Bayview Suites, which is \$60 cheaper [1]; so customers perceive it as poor value for money, which the reviews confirm [1]; this weak position helps explain the fall in occupancy from 78% to 61% [1].
+(d) Option 1 (up-market): refurbishment tackles the "tired rooms" complaint; a spa adds a USP; higher rates could raise revenue per room; the seafront location supports a premium image. But \$1.5 million is a large risk for an independent hotel; it would compete directly with Grand Marisol (rating 9.0), a well-established brand; results depend on reaching a high rating, which takes time.
+Option 2 (mid-price): \$130 is close to Bayview's \$120, so Corvella would offer the location at a fair price; quick and cheap to introduce; likely to raise occupancy. But a 28% price cut reduces revenue per room and may not cover costs; rooms remain "tired", so ratings may not improve; it may start a price war with Bayview.
+Judgement: a strong answer may suggest a staged approach, for example a lower rate now with a smaller refurbishment, or argue that Option 1 is only viable if finance and research on demand support it. Accept any justified conclusion.
+Level guide: [1–2] descriptive; [3–4] one option analysed or limited application; [5–6] both options analysed with use of data, limited evaluation; [7–8] balanced evaluation with a judgement; [9–10] judgement weighs risk, cost and evidence and is fully justified.
+
+@st 18 Nimbus Sportswear: is "recycled" enough?
+Nimbus Sportswear makes running clothing in Tolveth. Three years ago it launched the Loop range, made entirely from recycled plastic bottles, and promoted it as the only performance running range in the country made from 100% recycled fibre. The Loop range is priced 20% above Nimbus's standard range.
+In 2025, Nimbus's total revenue was \$14.4 million, of which \$3.6 million came from the Loop range. Loop sales have grown by more than 30% a year.
+However, two large international sportswear brands have announced recycled ranges for next year, and both have much bigger promotional budgets than Nimbus. Market research shows that 62% of Nimbus's Loop customers chose it "mainly because it is recycled", while 38% chose it mainly for comfort and fit.
+Nimbus's marketing director wants to keep recycled materials as the brand's main message. The operations director argues that Nimbus should instead develop a new differentiating feature: free custom fitting of running tights at its 12 stores.
+(a) Outline what is meant by *differentiation*. [2]
+(b) Calculate the percentage of Nimbus's 2025 revenue that came from the Loop range. [2]
+(c) Explain two reasons why the Loop range's USP may be under threat. [4]
+(d) Discuss whether Nimbus should keep recycled materials as its main point of differentiation. [10]
+= (a) Making a product stand out from competitors' products [1] through features, design, quality, service or branding that customers value, so they prefer it to rivals' products [1].
+(b) 3.6 ÷ 14.4 × 100 [1] = 25% [1].
+(c) Award [1] for each reason and [1] for its application, up to [4]: two large brands are launching recycled ranges, so the "only" claim will no longer be true; their bigger promotional budgets may make them better known for recycled clothing; recycled fibre is not legally protected and can be copied; 38% of customers already buy mainly for comfort and fit rather than recycling.
+(d) For keeping recycled materials: 62% of Loop customers chose it mainly for this reason; Nimbus was the first mover and has an established reputation; sustainability is a long-term trend; Loop is growing by over 30% a year and earns a 20% price premium.
+Against: the USP will soon be shared by bigger rivals with larger budgets; Nimbus could be forced to cut prices; custom fitting is harder to copy because it relies on stores and trained staff (people and processes); it builds on the 38% who value fit.
+Judgement: a strong answer may argue for combining both (recycled materials plus custom fitting) so that Nimbus keeps its existing customers while creating a harder-to-copy advantage, possibly considering the cost of training staff at 12 stores. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] both sides with use of data; [7–8] balanced discussion with a judgement; [9–10] fully justified judgement considering sustainability of the advantage.
+
+@st 18 Talvik Gyms: a new target market?
+Talvik Gyms operates one large gym in the town of Ostrava Vale. Its current members are mostly young adults: the gym is open 24 hours, plays loud music and promotes intense group classes on social media.
+| Age group | Number of members |
+|---|---|
+| 18–29 | 2 640 |
+| 30–44 | 1 440 |
+| 45–59 | 528 |
+| 60 and over | 192 |
+| Total | 4 800 |
+Census data show that people aged 60 and over make up 26% of the town's adult population, and this share is rising. A local doctors' group has said it would refer older patients to a gym that offered supervised exercise. Talvik's manager wants to target people aged 60 and over with daytime classes, quieter areas and trained instructors, but some current members have complained that the gym is already crowded at peak times. A competitor, Peak Fitness, recently opened a low-cost, no-frills gym nearby that is attracting young members.
+(a) Define the term *consumer profile*. [2]
+(b) Calculate the percentage of Talvik's members who are aged 45 or over. [2]
+(c) Explain two ways in which Talvik could change its marketing mix to attract members aged 60 and over. [4]
+(d) Discuss whether Talvik Gyms should target people aged 60 and over. [10]
+= (a) A description of the typical customer in a target market [1], including characteristics such as age, income, gender, lifestyle and buying habits [1].
+(b) (528 + 192) ÷ 4 800 × 100 [1] = 15% [1].
+(c) Award [1] for each change and [1] for its explanation, up to [4]: daytime classes when older people are free and the gym is quiet (product/process); trained instructors and quieter areas (people, physical evidence); promotion through doctors' referrals or local newspapers rather than only social media; off-peak membership prices.
+(d) For: only 4% of members (192 ÷ 4 800) are aged 60+, compared with 26% of the adult population, so there is large untapped demand; the segment is growing; daytime use fills quiet periods without adding to peak crowding; doctors' referrals provide low-cost promotion; reduces reliance on young members, who are being attracted by Peak Fitness.
+Against: the gym's brand (loud music, intense classes) may not appeal to older people; costs of trained instructors and new areas; current members may dislike changes; older customers may need more support, raising costs; limited demand if many older people prefer other activities.
+Judgement: a strong answer may conclude that Talvik should target the segment with separate daytime sessions and branding, which uses spare capacity and diversifies its membership, while protecting the experience of current members. Accept any well-justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] both sides with data; [7–8] balanced with a judgement; [9–10] judgement fully justified, weighing capacity, brand fit and competition.
+
+@st 18 Pendra Pet Care: is a marketing plan worth it?
+Pendra Pet Care is a new dog-walking and pet-sitting business in Holloway Green, set up by two former veterinary nurses. In its first six months it gained customers mostly through word of mouth. A business adviser has suggested that the owners write a formal marketing plan before applying for a \$40 000 bank loan to buy two vans.
+The owners have written their first marketing objective: "To grow the business and become the most popular pet-care service in the area." The adviser said this objective is not SMART.
+Pendra currently has 85 regular clients. The owners estimate there are 3 400 dog-owning households in Holloway Green and that about 20% of them use paid pet-care services. Two larger competitors operate in the area, both offering lower prices but using untrained staff.
+One owner thinks a marketing plan is "a waste of time for a business this small, because we know all our customers personally".
+(a) Identify two elements that are usually included in a marketing plan. [2]
+(b) Calculate Pendra's share of the paid pet-care market in Holloway Green by number of households. [2]
+(c) Explain why Pendra's marketing objective is not SMART, and suggest a SMART alternative. [4]
+(d) Discuss the usefulness of a formal marketing plan for Pendra Pet Care. [10]
+= (a) Any two, [1] each: marketing objectives; target market and segments; marketing mix (the Ps); marketing budget; market research findings or situation analysis; timeline and methods of measuring results.
+(b) Market = 3 400 × 20% = 680 households [1]; share = 85 ÷ 680 × 100 = 12.5% [1].
+(c) Up to [2] for explanation: "grow the business" is not specific or measurable [1]; "most popular" cannot easily be measured and there is no time limit [1]. Up to [2] for a SMART alternative, for example "to increase the number of regular clients from 85 to 120 by 31 December next year" [1] with a justification that it is measurable, time-bound and realistic given 680 households [1].
+(d) Useful: the bank is likely to require evidence that the loan can be repaid, and a plan shows demand and expected revenue; it forces owners to clarify objectives and the target market (for example owners who want trained staff); helps allocate a small budget efficiently; provides targets against which progress can be measured; helps differentiate from cheaper rivals by stating the USP (trained ex-veterinary nurses).
+Limitations: time spent planning takes the owners away from serving clients; a small market and word of mouth may be enough; forecasts in a new business may be unreliable; the plan must be flexible, as conditions change.
+Judgement: a strong answer may conclude that a short, simple plan is useful, especially to obtain the \$40 000 loan and to grow beyond word of mouth, although it need not be long or costly. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] both sides applied to Pendra; [7–8] balanced with a judgement; [9–10] judgement fully justified with reference to the loan, competition and size.
+
+@st 18 Ostin Books: leaving the niche?
+Ostin Books publishes children's books designed for readers with dyslexia, using special fonts, tinted paper and short chapters. It sells mainly online and through specialist teachers, and has built a loyal following among parents. Its books are priced at about \$14, compared with \$9 for typical children's books.
+The market for dyslexia-friendly children's books in the country of Pellmark grew from \$4.0 million in 2024 to \$4.8 million in 2025. Ostin's sales in 2025 were \$1.2 million. The total market for children's books in Pellmark is worth \$310 million.
+A national bookshop chain has offered to stock Ostin's books in all 140 of its stores if Ostin redesigns them to appeal to "all young readers" and cuts its price to \$10. This would require a new marketing plan, bigger print runs and a different brand image. One director says, "We could become a mass-market publisher." Another worries that "we will lose what makes us special".
+(a) Define the term *niche market*. [2]
+(b) Calculate the growth of the dyslexia-friendly book market from 2024 to 2025. [2]
+(c) Explain two advantages to Ostin Books of operating in a niche market. [4]
+(d) Discuss whether Ostin Books should accept the bookshop chain's offer and move towards the mass market. [10]
+= (a) A small, specialised segment of a larger market [1] with specific needs that are not fully served by mass-market products [1].
+(b) (4.8 − 4.0) ÷ 4.0 × 100 [1] = 20% [1].
+(c) Award [1] for each advantage and [1] for its application, up to [4]: less direct competition, so Ostin has a 25% share (1.2 ÷ 4.8); customers will pay a premium (\$14 against \$9) because the product meets specific needs; strong loyalty and word of mouth among parents and teachers; promotion can be precisely targeted.
+(d) For accepting: access to a \$310 million market, far larger than the \$4.8 million niche; 140 stores raise brand awareness; bigger print runs give economies of scale; reduces dependence on one small niche.
+Against: a \$10 price cuts margins; redesigning for "all readers" may remove features that dyslexic readers need, risking loyalty in a growing niche (20% growth); Ostin would face large publishers with much bigger budgets; dependence on one powerful retailer weakens its bargaining power; brand image may be confused.
+Judgement: a strong answer may suggest a compromise, for example keeping the dyslexia-friendly range unchanged while creating a separately branded mass-market line, or rejecting the offer because the niche is growing quickly and profitably. Accept any justified conclusion.
+Level guide: [1–2] generic; [3–4] some application, one-sided; [5–6] both sides with data; [7–8] balanced with a judgement; [9–10] judgement fully justified, weighing growth, margins and risk to the brand.

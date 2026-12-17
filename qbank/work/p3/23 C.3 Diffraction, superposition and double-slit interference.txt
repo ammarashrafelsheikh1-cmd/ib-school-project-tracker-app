@@ -1,0 +1,205 @@
+title: C.3 Diffraction, superposition and double-slit interference
+subject: IB Physics HL · Original question bank
+note: Original practice questions on diffraction (qualitative), the principle of superposition, two-source interference, path difference and phase difference conditions, and double-slit interference $s = \lambda D/d$. Single-slit and grating calculations (HL) are in the next file. Take the speed of sound in air as 340 m s⁻¹ unless stated. Patterns are described in words or tables.
+intro: Diffraction is the spreading of a wave as it passes through a gap or around an obstacle; it is most noticeable when the gap or obstacle is comparable in size to the wavelength.
+intro: Principle of superposition: where waves meet, the resultant displacement is the vector sum of the individual displacements.
+intro: For two coherent sources in phase: constructive interference where path difference $= n\lambda$; destructive interference where path difference $= (n + \tfrac12)\lambda$.
+intro: Coherent sources have the same frequency and a constant phase difference.
+intro: Double-slit fringe spacing: $s = \dfrac{\lambda D}{d}$, where $D$ is the slit-to-screen distance and $d$ the slit separation ($D \gg d$).
+
+@mc
+Which statement about diffraction is correct?
+A. Diffraction changes the wavelength of a wave as it passes through a narrow gap.
+B. Diffraction is most noticeable when the width of the gap is similar to the wavelength.
+C. Diffraction happens only to transverse waves, so sound waves cannot be diffracted.
+D. Diffraction is most noticeable when the width of the gap is much larger than the wavelength.
+= B | Spreading is greatest when the gap is comparable to the wavelength; a gap much wider than the wavelength lets the wave through with little spreading. The wavelength is unchanged by diffraction, and all waves, including longitudinal sound waves, diffract.
+
+@mc
+A person in a corridor can hear a conversation in a room through an open doorway but cannot see the people talking. What is the best explanation?
+A. Sound wavelengths are comparable to the width of the doorway, while light wavelengths are far smaller.
+B. Sound waves are longitudinal, and only longitudinal waves can be diffracted by a doorway.
+C. Sound waves travel more slowly than light waves, so they have more time to spread out.
+D. Sound waves are reflected by the walls of the corridor, while light waves are absorbed by them.
+= A | Sound wavelengths (roughly 0.02 m to 15 m) are similar to the doorway width, so sound diffracts strongly around it; light wavelengths (about $5 \times 10^{-7}$ m) are tiny compared with the doorway, so light hardly spreads. The amount of diffraction depends on the ratio of wavelength to gap, not on the speed or on whether the wave is longitudinal.
+
+@mc
+Two pulses travel towards each other along a rope. One has a displacement of +3.0 cm at its peak and the other has a displacement of −1.0 cm at its peak. What is the displacement of the rope at the instant the two peaks coincide?
+A. −2.0 cm
+B. +1.0 cm
+C. +2.0 cm
+D. +4.0 cm
+= C | By the principle of superposition the displacements add with their signs: $+3.0 + (-1.0) = +2.0$ cm. Adding the magnitudes gives +4.0 cm, and −2.0 cm gets the sign of the sum wrong. The pulses then pass through each other unchanged.
+
+@mc
+Which pair of sources is coherent?
+A. Two loudspeakers connected to the same signal generator
+B. Two identical light bulbs connected to the same mains supply
+C. Two violinists playing the same note from the same score
+D. Two car headlamps switched on by the same switch
+= A | Loudspeakers driven by one signal generator have exactly the same frequency and a fixed phase difference. Separate light bulbs or headlamps emit light in random, independent bursts, so their phase difference changes constantly; two violinists cannot keep exactly the same frequency and phase.
+
+@mc
+Two coherent sources oscillate in phase and emit waves of wavelength $\lambda$. At a point P the path difference is $2.5\lambda$. What is observed at P?
+A. Constructive interference, because the path difference is a whole number of half-wavelengths
+B. Destructive interference, because the waves arrive with a phase difference of $\pi$ rad
+C. Constructive interference, because the waves arrive with a phase difference of $5\pi$ rad, a multiple of $\pi$
+D. Destructive interference, because the waves arrive with a phase difference of $2.5\pi$ rad
+= B | A path difference of $2.5\lambda$ corresponds to a phase difference of $5\pi$ rad, which is equivalent to $\pi$ rad, so crest meets trough and the interference is destructive. Constructive interference needs a whole number of wavelengths, not half-wavelengths; and the phase difference is $2\pi \times 2.5 = 5\pi$ rad, not $2.5\pi$ rad.
+
+@mc
+Laser light of wavelength 633 nm passes through two slits 0.25 mm apart. The fringes are observed on a screen 2.0 m from the slits. What is the fringe spacing?
+A. 0.51 mm
+B. 2.5 mm
+C. 5.1 mm
+D. 10 mm
+= C | $s = \lambda D/d = 633 \times 10^{-9} \times 2.0 / 0.25 \times 10^{-3} = 5.1 \times 10^{-3}$ m. Reading the slit separation as 0.25 cm gives 0.51 mm, 2.5 mm is the distance from a bright fringe to the next dark fringe, and 10 mm is the distance from the central fringe to the second bright fringe.
+
+@mc
+In a double-slit experiment the slit separation is halved and the distance to the screen is doubled. The wavelength is unchanged. By what factor does the fringe spacing change?
+A. 0.25
+B. 1
+C. 2
+D. 4
+= D | $s = \lambda D/d$: doubling $D$ doubles $s$, and halving $d$ doubles it again, giving a factor of 4. A factor of 1 assumes the two changes cancel, and 0.25 inverts the dependence on both quantities.
+
+@mc
+In a double-slit pattern formed by light from two slits in phase, what is the path difference for light reaching the centre of the second dark fringe from the central bright fringe?
+A. $0.5\lambda$
+B. $1.5\lambda$
+C. $2.0\lambda$
+D. $2.5\lambda$
+= B | Dark fringes occur where the path difference is $(n + \tfrac12)\lambda$: the first at $0.5\lambda$ and the second at $1.5\lambda$. $2.0\lambda$ gives the second bright fringe, and $2.5\lambda$ is the third dark fringe.
+
+@mc
+Two loudspeakers are driven in phase by the same signal generator at 680 Hz. At a point P, the distances from the two loudspeakers differ by 1.25 m. What is heard at P, compared with nearby points?
+A. A loud sound, because the path difference is 2.5 wavelengths
+B. A loud sound, because the path difference is 5 half-wavelengths
+C. A quiet sound, because the path difference is 2.5 wavelengths
+D. A quiet sound, because the path difference is 1.25 wavelengths
+= C | $\lambda = 340/680 = 0.50$ m, so the path difference is $1.25/0.50 = 2.5$ wavelengths: the waves arrive in antiphase and interfere destructively, giving a minimum. An odd number of half-wavelengths gives a minimum, not a maximum, and 1.25 wavelengths treats the path difference in metres as a number of wavelengths.
+
+@mc
+A double-slit experiment is first carried out with red light and then with blue light, with everything else unchanged. How does the pattern change?
+A. The fringes move further apart, because blue light has a higher frequency.
+B. The fringes stay the same distance apart but become blue.
+C. The central fringe becomes dark, because blue light is more strongly diffracted.
+D. The fringes move closer together, because blue light has a shorter wavelength.
+= D | Fringe spacing is proportional to wavelength, and blue light has a shorter wavelength than red, so the fringes move closer together. The central fringe stays bright because the path difference there is zero for every wavelength.
+
+@mc
+Two sources emit waves of the same frequency but oscillate in antiphase. What is observed at points equidistant from the two sources?
+A. Destructive interference, because the waves arrive with a phase difference of $\pi$ rad.
+B. Constructive interference, because the path difference is zero.
+C. Constructive interference, because the waves arrive in phase.
+D. No stable pattern, because sources in antiphase are not coherent.
+= A | With zero path difference the waves keep their original phase difference of $\pi$ rad, so they cancel. The usual "zero path difference gives a maximum" rule applies only to sources in phase. Sources in antiphase still have a constant phase difference, so they are coherent.
+
+@mc
+Two dippers in a ripple tank vibrate in phase, producing waves of wavelength 15 mm. Point Q is 60 mm from one dipper and 90 mm from the other. Which describes the water at Q?
+A. It oscillates with large amplitude, because the path difference is a whole number of wavelengths.
+B. It is still, because the path difference of 30 mm is larger than one wavelength.
+C. It is still, because the path difference is an odd number of half-wavelengths.
+D. It oscillates with large amplitude, because it is closer to one dipper than to the other.
+= A | Path difference $= 90 - 60 = 30$ mm $= 2\lambda$, a whole number of wavelengths, so the waves arrive in phase and the amplitude is large. 30 mm is an even, not an odd, number of half-wavelengths, and the size of the path difference compared with one wavelength does not decide the outcome.
+
+@mc
+The two slits in a double-slit experiment are illuminated by a single laser. One slit is then covered with an opaque card. What is now seen on the screen?
+A. The same fringes as before, but half as bright
+B. A single central bright band with faint side bands, without the closely spaced fringes
+C. Complete darkness, because interference needs two slits
+D. Fringes twice as far apart as before
+= B | With one slit there is no two-source interference; the light from one slit still diffracts, so a single-slit diffraction pattern is seen: a broad bright central band with much fainter bands either side. The light from one slit does not disappear, and no double-slit fringes can form.
+
+@mc
+A student says that when two waves interfere destructively at a point, energy is destroyed. Which response is correct?
+A. The student is correct, because the amplitude at the point is zero.
+B. The student is correct, but the energy is replaced by heating of the medium.
+C. The student is wrong, because the waves stop travelling at that point.
+D. The student is wrong, because the energy is redistributed to points of constructive interference.
+= D | Interference does not destroy energy: the total energy is conserved, with less at the minima and correspondingly more at the maxima. The waves pass through the point of destructive interference and continue on unchanged.
+
+@sa 2
+State the principle of superposition.
+= When two or more waves meet at a point [1], the resultant displacement is the (vector) sum of the displacements due to each wave individually [1].
+
+@sa 2
+Outline what is meant by two coherent sources, and explain why two separate lamps cannot produce a visible interference pattern.
+= Coherent sources have the same frequency and a constant phase difference [1]. Light from separate lamps is emitted in short random bursts, so the phase difference changes rapidly and randomly and any pattern shifts too fast to be seen [1].
+
+@sa 3
+A double-slit arrangement with slit separation 0.40 mm is placed 1.5 m from a screen. The distance across 10 fringe spacings is 18 mm. Calculate the wavelength of the light.
+= $s = 18/10 = 1.8$ mm [1]. $\lambda = \dfrac{sd}{D} = \dfrac{1.8 \times 10^{-3} \times 0.40 \times 10^{-3}}{1.5}$ [1] $= 4.8 \times 10^{-7}$ m (480 nm) [1]. Award [2 max] for $4.8 \times 10^{-6}$ m (using 18 mm as one spacing).
+
+@sa 3
+Water waves of wavelength 2.0 cm approach a harbour wall with a gap of width 2.5 cm in one experiment and 20 cm in another. Compare the waves emerging from the two gaps.
+= The wavelength of the emerging waves is unchanged in both cases (2.0 cm) [1]. For the 2.5 cm gap (comparable to $\lambda$) the waves spread out strongly, with nearly circular wavefronts [1]. For the 20 cm gap the waves pass through mostly as straight wavefronts, with only slight spreading at the edges [1].
+
+@sa 3
+Two coherent sources S₁ and S₂ emit waves in phase with wavelength 4.0 cm. Point X is 32.0 cm from S₁ and 38.0 cm from S₂. Point Y is 30.0 cm from S₁ and 38.0 cm from S₂. Deduce the type of interference at X and at Y.
+= X: path difference $= 6.0$ cm $= 1.5\lambda$ [1], so destructive interference (minimum) [1]. Y: path difference $= 8.0$ cm $= 2\lambda$, so constructive interference (maximum) [1].
+
+@sa 2
+State the phase difference between two waves of the same wavelength $\lambda$ from sources in phase, when the path difference is (a) $\lambda/4$ and (b) $3\lambda/2$.
+= (a) $\pi/2$ rad (90°) [1].
+(b) $3\pi$ rad, which is equivalent to $\pi$ rad (180°) [1].
+
+@sa 3
+Describe the pattern seen on a screen when white light, instead of monochromatic light, passes through a double slit.
+= A white central fringe, because the path difference is zero for every wavelength so all colours interfere constructively there [1]. On each side, a few coloured fringes, with the blue/violet edge of each fringe nearer the centre and red further out [1], because the fringe spacing is proportional to wavelength; further out the colours overlap and the pattern fades to a uniform illumination [1].
+
+@sa 2
+Explain why noise-cancelling headphones produce a sound wave that is in antiphase with the incoming noise.
+= The two waves superpose at the ear with a phase difference of $\pi$ rad, so a compression of one coincides with a rarefaction of the other [1]. The resultant amplitude (pressure variation) is much reduced, so the noise is heard much more quietly [1].
+
+@sa 2
+In a double-slit experiment the fringe spacing is 3.6 mm. The slit separation is increased by a factor of 1.5 and the screen is moved from 1.2 m to 1.8 m from the slits. Determine the new fringe spacing.
+= $s \propto D/d$, so $s_{\text{new}} = 3.6 \times \dfrac{1.8/1.2}{1.5}$ [1] $= 3.6$ mm: unchanged [1].
+
+@st 10 Measuring the wavelength of laser light
+A student shines a laser through a double slit of separation $d$ = (0.50 ± 0.01) mm onto a wall a distance $D$ = (2.40 ± 0.01) m away. She measures the distance across 8 fringe spacings as (21.6 ± 0.5) mm.
+(a) Calculate the fringe spacing. [1]
+(b) Calculate the wavelength of the laser light. [2]
+(c) Determine the absolute uncertainty in the wavelength. [3]
+(d) Identify which measurement contributes most to the uncertainty and suggest one improvement. [2]
+(e) Explain why bright and dark fringes are formed. [2]
+= (a) $s = 21.6/8 = 2.70$ mm [1].
+(b) $\lambda = \dfrac{sd}{D} = \dfrac{2.70 \times 10^{-3} \times 0.50 \times 10^{-3}}{2.40}$ [1] $= 5.6 \times 10^{-7}$ m (563 nm) [1].
+(c) Percentage uncertainties: fringe distance $0.5/21.6 = 2.3\%$; $D$: $0.01/2.40 = 0.4\%$; $d$: $0.01/0.50 = 2.0\%$ [1]. Total $= 4.7\%$ [1]. $\Delta\lambda = 0.047 \times 5.63 \times 10^{-7} \approx 0.3 \times 10^{-7}$ m, so $\lambda = (5.6 \pm 0.3) \times 10^{-7}$ m [1].
+(d) The fringe distance (2.3%), closely followed by the slit separation (2.0%) [1]. Any valid improvement: measure across more fringes; increase $D$ to spread the fringes; use a travelling microscope or vernier calipers; measure $d$ with a microscope scale [1].
+(e) Light diffracts at each slit so the two beams overlap; the slits act as coherent sources [1]. Where the path difference is a whole number of wavelengths the waves arrive in phase and reinforce (bright); where it is an odd number of half-wavelengths they arrive in antiphase and cancel (dark) [1].
+
+@st 9 Two loudspeakers in a hall
+Two loudspeakers 1.2 m apart are connected to the same signal generator and emit sound in phase. A student walks along a line parallel to the line joining the speakers and 4.0 m from it. He hears loud and quiet regions; adjacent loud regions are 0.70 m apart. Assume $s = \lambda D/d$ applies.
+(a) Explain why loud and quiet regions are heard. [2]
+(b) Calculate the wavelength and frequency of the sound. [3]
+(c) At one loud point the student is 4.30 m from one speaker and 4.51 m from the other. Show that this is consistent with your answer to (b). [1]
+(d) The connections to one loudspeaker are reversed, so the speakers are in antiphase. Describe and explain the change heard at the point midway between the speakers' positions along the student's line. [2]
+(e) Suggest why the quiet regions are not completely silent in a real hall. [1]
+= (a) Waves from the two speakers superpose; at points where they arrive in phase (path difference $n\lambda$) they interfere constructively, giving loud regions [1]; where they arrive in antiphase (path difference $(n + \tfrac12)\lambda$) they interfere destructively, giving quiet regions [1].
+(b) $\lambda = \dfrac{sd}{D} = \dfrac{0.70 \times 1.2}{4.0}$ [1] $= 0.21$ m [1]. $f = 340/0.21 = 1.6 \times 10^3$ Hz [1].
+(c) Path difference $= 4.51 - 4.30 = 0.21$ m $= 1\lambda$, consistent with constructive interference [1].
+(d) The midpoint changes from loud to quiet [1]: the path difference is zero, so the waves now arrive with the phase difference of the sources, $\pi$ rad, and interfere destructively [1].
+(e) Any one: sound reflected from walls also reaches the point; the amplitudes from the two speakers are not equal at that point because the distances differ; background noise [1].
+
+@st 8 Interference of microwaves
+A microwave transmitter emits waves of wavelength 2.8 cm towards a metal sheet with two slits. A detector is moved along a line on the far side of the sheet. The detector reading is a maximum at point O on the centre line and falls to a minimum and then rises to the next maximum as the detector moves away from O.
+(a) State the path difference at the first minimum from O and at the first maximum from O. [2]
+(b) At point P the detector reads a maximum. P is 84.0 cm from slit 1 and 92.4 cm from slit 2. Determine the order of the maximum at P, counting the central maximum as order 0. [2]
+(c) The detector is moved to a point R where the path difference is 7.0 cm. Predict the reading at R. [2]
+(d) Explain why the slit separation must not be very much larger than the wavelength for a clear pattern. [2]
+= (a) First minimum: $\lambda/2 = 1.4$ cm [1]. First maximum: $\lambda = 2.8$ cm [1].
+(b) Path difference $= 92.4 - 84.0 = 8.4$ cm [1] $= 3\lambda$, so it is the third-order maximum (third maximum from O) [1].
+(c) $7.0/2.8 = 2.5$ wavelengths [1], so the waves arrive in antiphase: a minimum reading [1].
+(d) Fringe spacing is proportional to $\lambda/d$ [1]; if $d \gg \lambda$ the maxima are so close together that they cannot be resolved by the detector (and the diffracted beams from each slit spread little, so they barely overlap) [1].
+
+@st 7 Ripple-tank interference
+Two dippers attached to the same vibrating bar touch the water surface of a ripple tank 6.0 cm apart. The bar vibrates at 16 Hz, and the waves travel at 0.24 m s⁻¹.
+(a) Calculate the wavelength. [1]
+(b) Describe the appearance of the water along the perpendicular bisector of the line joining the dippers. [2]
+(c) Determine the number of lines of destructive interference (nodal lines) that cross the straight line joining the two dippers. [3]
+(d) State one change to the frequency that would increase the number of nodal lines. [1]
+= (a) $\lambda = v/f = 0.24/16 = 0.015$ m (1.5 cm) [1].
+(b) Along the bisector the path difference is zero [1], so the waves reinforce and the water oscillates with large amplitude (a line of maximum disturbance) [1].
+(c) Between the dippers the path difference ranges from $-6.0$ cm to $+6.0$ cm, that is from $-4\lambda$ to $+4\lambda$ [1]. Minima occur at path differences $\pm 0.5\lambda, \pm 1.5\lambda, \pm 2.5\lambda, \pm 3.5\lambda$ [1], giving 8 nodal lines [1].
+(d) Increase the frequency (shorter wavelength) [1].

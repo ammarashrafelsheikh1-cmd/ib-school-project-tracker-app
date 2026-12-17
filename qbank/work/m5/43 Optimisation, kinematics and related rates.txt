@@ -1,0 +1,250 @@
+title: Optimisation, kinematics and related rates
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL content: optimisation and kinematics (displacement, velocity, acceleration and distance travelled). Questions marked (AHL) cover related rates of change. Give inexact answers to 3 significant figures. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given.
+intro: $v=\dfrac{ds}{dt}$ and $a=\dfrac{dv}{dt}=\dfrac{d^{2}s}{dt^{2}}$; speed is $\lvert v\rvert$. A particle is at rest when $v=0$ and changes direction where $v$ changes sign.
+intro: Displacement from $t_1$ to $t_2$ is $\displaystyle\int_{t_1}^{t_2}v\,dt$; distance travelled is $\displaystyle\int_{t_1}^{t_2}\lvert v\rvert\,dt$.
+intro: A particle is speeding up when $v$ and $a$ have the same sign and slowing down when they have opposite signs.
+intro: Optimisation: express the quantity in one variable using the constraint, solve $f'(x)=0$, justify the nature (second derivative or sign test), and check the endpoints of the domain.
+intro: Related rates (AHL): link the variables by an equation, differentiate with respect to time using the chain rule, then substitute the values at the instant required.
+
+@mc
+[No calculator] The displacement of a particle from a fixed point is $s(t)=t^{3}-6t^{2}+9t$ metres at time $t$ seconds, $t\geq0$. At which times is the particle at rest?
+A. $t=1$ and $t=3$
+B. $t=0$ and $t=3$
+C. $t=2$ only
+D. $t=1$ only
+= A | $v=s'(t)=3t^{2}-12t+9=3(t-1)(t-3)$, which is zero at $t=1$ and $t=3$. The times $0$ and $3$ are where the displacement is zero (the particle is at the fixed point), $t=2$ is where the acceleration $6t-12$ is zero, and $t=1$ only misses the second root.
+
+@mc
+[No calculator] A particle moves in a straight line with velocity $v(t)=t-3$ m s⁻¹ for $0\leq t\leq4$. Find the distance travelled by the particle in these four seconds.
+A. $-4$ m
+B. $4$ m
+C. $4.5$ m
+D. $5$ m
+= D | The particle moves backwards for $0<t<3$ and forwards for $3<t<4$, so the distance is $\displaystyle\int_{0}^{3}(3-t)\,dt+\int_{3}^{4}(t-3)\,dt=4.5+0.5=5$ m. $-4$ m is the displacement $\displaystyle\int_0^4(t-3)\,dt$, $4$ m is its magnitude, and $4.5$ m ignores the motion after the particle stops at $t=3$.
+
+@mc
+At time $t=3$ a particle has velocity $v(3)=-2$ m s⁻¹ and acceleration $a(3)=5$ m s⁻². Which statement describes its motion at $t=3$?
+A. It is moving in the negative direction and speeding up.
+B. It is moving in the negative direction and slowing down.
+C. It is moving in the positive direction and slowing down.
+D. It is moving in the positive direction and speeding up.
+= B | The negative velocity means it is moving in the negative direction. Velocity and acceleration have opposite signs, so the speed $\lvert v\rvert$ is decreasing: it is slowing down. A positive acceleration does not mean speeding up; it means the velocity is increasing, here from $-2$ towards $0$. The positive-direction statements wrongly read the direction from the sign of the acceleration.
+
+@mc
+(AHL) [No calculator] The radius of a spherical balloon is increasing at $0.5$ cm s⁻¹. Find the rate of increase of its volume, in cm³ s⁻¹, at the instant when the radius is $10$ cm.
+A. $100\pi$
+B. $200\pi$
+C. $400\pi$
+D. $\dfrac{2000\pi}{3}$
+= B | $V=\dfrac43\pi r^{3}$, so $\dfrac{dV}{dt}=4\pi r^{2}\dfrac{dr}{dt}=4\pi\times100\times0.5=200\pi$. $400\pi$ omits the factor $\dfrac{dr}{dt}=0.5$, $100\pi$ uses the wrong derivative $2\pi r^{2}$, and $\dfrac{2000\pi}{3}$ multiplies the volume itself by $0.5$ instead of differentiating.
+
+@mc
+[No calculator] Two positive numbers $x$ and $y$ satisfy $x+y=12$. Find the maximum value of $xy^{2}$.
+A. $128$
+B. $216$
+C. $256$
+D. $384$
+= C | $P=(12-y)y^{2}$ gives $P'(y)=24y-3y^{2}=0$, so $y=8$ and $x=4$, and $P=4\times64=256$. $216$ comes from assuming the numbers are equal ($x=y=6$), $128$ swaps the values ($x=8$, $y=4$), and $384$ uses $y=8$ with $x=6$, which breaks the constraint.
+
+@mc
+(AHL) [No calculator] A ladder of length $5$ m leans against a vertical wall. Its foot slides away from the wall at $0.3$ m s⁻¹. Find the rate of change of the height of the top of the ladder, in m s⁻¹, when the foot is $3$ m from the wall.
+A. $-0.4$
+B. $-0.3$
+C. $-0.225$
+D. $0.225$
+= C | $x^{2}+y^{2}=25$ gives $x\dfrac{dx}{dt}+y\dfrac{dy}{dt}=0$; when $x=3$, $y=4$, so $\dfrac{dy}{dt}=-\dfrac{3}{4}\times0.3=-0.225$. $-0.4$ inverts the ratio ($-\dfrac43\times0.3$), $-0.3$ assumes the top moves as fast as the foot, and $0.225$ loses the sign: the top is moving down.
+
+@mc
+[No calculator] A particle oscillates so that its displacement from a point $O$ is $s(t)=2\sin(3t)$ cm. How far from $O$ is the particle at the instants when its speed is greatest?
+A. $0$ cm
+B. $1$ cm
+C. $\sqrt2$ cm
+D. $2$ cm
+= A | $v=6\cos(3t)$, so the speed is greatest ($6$ cm s⁻¹) when $\cos(3t)=\pm1$, and then $\sin(3t)=0$, so $s=0$: the particle is passing through $O$. At $2$ cm (the greatest displacement) the particle is momentarily at rest, and the values $1$ cm and $\sqrt2$ cm do not correspond to the maximum of $\lvert\cos3t\rvert$.
+
+@sa 5
+[No calculator] A particle moves in a straight line with acceleration $a(t)=6t-4$ m s⁻². At $t=0$ its velocity is $3$ m s⁻¹ and its displacement from a fixed point $O$ is $-1$ m. Find its displacement from $O$ when $t=2$.
+= $v=3t^{2}-4t+c$ M1; $v(0)=3$, so $v=3t^{2}-4t+3$ A1
+$s=t^{3}-2t^{2}+3t+d$ M1; $s(0)=-1$, so $s=t^{3}-2t^{2}+3t-1$ A1
+$s(2)=8-8+6-1=5$ m A1
+
+@sa 6
+[No calculator] A particle moves in a straight line with velocity $v(t)=e^{0.5t}-3$ m s⁻¹, for $0\leq t\leq4$.
+(a) Find the exact time at which the particle changes direction. [2]
+(b) Find the acceleration of the particle at that time. [2]
+(c) Find the exact displacement of the particle at $t=4$ from its position at $t=0$. [2]
+= (a) $e^{0.5t}=3$ M1, $t=2\ln3$ A1 ($v$ changes sign there because $e^{0.5t}$ is increasing)
+(b) $a=0.5e^{0.5t}$ M1; $a=0.5\times3=1.5$ m s⁻² A1
+(c) $\displaystyle\int_{0}^{4}\left(e^{0.5t}-3\right)dt=\left[2e^{0.5t}-3t\right]_{0}^{4}$ M1 $=2e^{2}-14$ m A1
+
+@sa 6
+[Calculator] An open-topped cylindrical container (a base but no lid) must hold $1000$ cm³. The radius is $r$ cm and the height $h$ cm.
+(a) Show that the outer surface area is $A=\pi r^{2}+\dfrac{2000}{r}$. [2]
+(b) Find the value of $r$ that minimises $A$, and the minimum area. [4]
+= (a) $\pi r^{2}h=1000$, so $h=\dfrac{1000}{\pi r^{2}}$ M1
+$A=\pi r^{2}+2\pi rh=\pi r^{2}+2\pi r\times\dfrac{1000}{\pi r^{2}}$ A1 $=\pi r^{2}+\dfrac{2000}{r}$ AG
+(b) $\dfrac{dA}{dr}=2\pi r-\dfrac{2000}{r^{2}}=0$ M1; $r^{3}=\dfrac{1000}{\pi}$, $r=6.83$ cm A1
+$\dfrac{d^{2}A}{dr^{2}}=2\pi+\dfrac{4000}{r^{3}}>0$, so this is a minimum R1
+$A=439$ cm² A1
+
+@sa 5
+[No calculator] Find the exact coordinates of the point on the curve $y=\sqrt{x}$ that is closest to the point $(3,\,0)$, and the shortest distance.
+= Distance squared from $\left(x,\sqrt x\right)$ to $(3,0)$: $D^{2}=(x-3)^{2}+x$ M1
+$\dfrac{d}{dx}D^{2}=2(x-3)+1=0$ M1, $x=\dfrac52$ A1 (a minimum, since the second derivative is $2>0$)
+Point $\left(\dfrac52,\,\sqrt{\dfrac52}\right)$ A1; shortest distance $\sqrt{\dfrac14+\dfrac52}=\dfrac{\sqrt{11}}{2}$ A1
+Award M1 for minimising $D^{2}$ instead of $D$ (same location of the minimum).
+
+@sa 5
+(AHL) [Calculator] A conical tank with its vertex pointing down has a top radius of $3$ m and a depth of $6$ m. Water is poured in at $0.5$ m³ per minute. Find the rate at which the depth of the water is increasing when the depth is $2$ m.
+= By similar triangles, the water surface radius is $r=\dfrac{h}{2}$ M1
+$V=\dfrac13\pi r^{2}h=\dfrac{\pi h^{3}}{12}$ A1
+$\dfrac{dV}{dt}=\dfrac{\pi h^{2}}{4}\dfrac{dh}{dt}$ M1
+$0.5=\dfrac{\pi\times4}{4}\dfrac{dh}{dt}$, $\dfrac{dh}{dt}=\dfrac{0.5}{\pi}=0.159$ m per minute A1A1
+
+@sa 5
+(AHL) [No calculator] A hot-air balloon rises vertically from a point on level ground at $3$ m s⁻¹. An observer stands on the ground $120$ m from the launch point. Find the rate of change of the angle of elevation of the balloon from the observer, in radians per second, when the balloon is $90$ m high.
+= $\tan\theta=\dfrac{h}{120}$ M1
+$\sec^{2}\theta\dfrac{d\theta}{dt}=\dfrac{1}{120}\dfrac{dh}{dt}$ M1A1
+When $h=90$: the hypotenuse is $150$, so $\cos\theta=\dfrac{120}{150}=0.8$ A1
+$\dfrac{d\theta}{dt}=0.64\times\dfrac{3}{120}=0.016$ rad s⁻¹ A1
+
+@sa 5
+[No calculator] A particle has displacement $s(t)=t+2\cos t$ metres for $0\leq t\leq2\pi$. Find the times at which the particle is at rest, and its acceleration at each of these times.
+= $v=1-2\sin t$ A1
+$\sin t=\dfrac12$ M1; $t=\dfrac{\pi}{6}$ and $t=\dfrac{5\pi}{6}$ A1
+$a=-2\cos t$ M1; $a\left(\dfrac{\pi}{6}\right)=-\sqrt3$ m s⁻² and $a\left(\dfrac{5\pi}{6}\right)=\sqrt3$ m s⁻² A1
+
+@sa 4
+[Calculator] A concert promoter models the revenue from ticket sales by $R(p)=600pe^{-0.04p}$ euros, where $p$ is the ticket price in euros. Find the price that maximises the revenue and the maximum revenue.
+= $R'(p)=600e^{-0.04p}-24pe^{-0.04p}=600e^{-0.04p}(1-0.04p)$ M1A1
+$R'(p)=0$ when $p=25$, so the price is €25 (and $R'$ changes from positive to negative) A1
+Maximum revenue $R(25)=15000e^{-1}=$ €5520 (3 s.f.) A1
+
+@sa 5
+(AHL) [No calculator] A woman $1.8$ m tall walks directly away from a street lamp at $1.4$ m s⁻¹. The light is $6$ m above the ground. Let $x$ be her distance from the base of the lamp and $s$ the length of her shadow.
+(a) Show that $s=\dfrac{3x}{7}$. [2]
+(b) Find the rate at which the length of her shadow is increasing, and the speed at which the tip of her shadow moves. [3]
+= (a) Similar triangles: $\dfrac{s}{1.8}=\dfrac{x+s}{6}$ M1; $6s=1.8x+1.8s$, $4.2s=1.8x$ A1, $s=\dfrac{3x}{7}$ AG
+(b) $\dfrac{ds}{dt}=\dfrac37\dfrac{dx}{dt}=\dfrac37\times1.4$ M1 $=0.6$ m s⁻¹ A1
+The tip is at distance $x+s$, moving at $1.4+0.6=2$ m s⁻¹ A1
+
+@sa 4
+[No calculator] Find the greatest and least values of $f(x)=x^{3}-3x$ on the interval $0\leq x\leq2$.
+= $f'(x)=3x^{2}-3=0$, $x=1$ in the interval M1A1
+Compare: $f(0)=0$, $f(1)=-2$, $f(2)=2$ M1
+Least value $-2$ (at $x=1$) and greatest value $2$ (at the endpoint $x=2$) A1
+
+@sa 5
+[No calculator] A rectangular poster must have a printed area of $600$ cm², with margins of $3$ cm at the top and bottom and $2$ cm at each side. Find the dimensions of the poster that use the least paper.
+= Let the printed region be $w$ cm wide, so it is $\dfrac{600}{w}$ cm high M1
+Paper area $A=(w+4)\left(\dfrac{600}{w}+6\right)=624+6w+\dfrac{2400}{w}$ A1
+$\dfrac{dA}{dw}=6-\dfrac{2400}{w^{2}}=0$ M1, $w=20$ A1 ($\dfrac{d^{2}A}{dw^{2}}=\dfrac{4800}{w^{3}}>0$, a minimum)
+The poster is $24$ cm wide and $36$ cm high (area $864$ cm²) A1
+
+@st 15 A particle that turns twice
+[No calculator] A particle moves in a straight line so that its velocity is $v(t)=2t^{2}-10t+8$ m s⁻¹ at time $t$ seconds, $0\leq t\leq6$. At $t=0$ it is at the fixed point $O$.
+(a) Find the times at which the particle is at rest. [2]
+(b) Find the acceleration of the particle at $t=3$. [2]
+(c) Determine whether the particle is speeding up or slowing down at $t=3$. Justify your answer. [2]
+(d) Find an expression for the displacement $s(t)$ of the particle from $O$. [2]
+(e) Find the total distance travelled by the particle for $0\leq t\leq6$. [4]
+(f) Find the exact times, other than $t=0$, at which the particle is at $O$. [3]
+= (a) $2(t-1)(t-4)=0$ M1; $t=1$ and $t=4$ A1
+(b) $a=4t-10$ M1; $a(3)=2$ m s⁻² A1
+(c) $v(3)=18-30+8=-4$ A1; $v$ and $a$ have opposite signs, so it is slowing down R1
+(d) $s(t)=\dfrac{2t^{3}}{3}-5t^{2}+8t+c$ M1; $s(0)=0$ gives $c=0$ A1
+(e) $s(1)=\dfrac{11}{3}$, $s(4)=-\dfrac{16}{3}$, $s(6)=12$ A1 (for any two correct)
+Distance $=\left\lvert s(1)-s(0)\right\rvert+\left\lvert s(4)-s(1)\right\rvert+\left\lvert s(6)-s(4)\right\rvert$ M1 $=\dfrac{11}{3}+9+\dfrac{52}{3}$ A1 $=30$ m A1
+(f) $t\left(\dfrac{2t^{2}}{3}-5t+8\right)=0$, so $2t^{2}-15t+24=0$ M1A1
+$t=\dfrac{15\pm\sqrt{33}}{4}$ A1 (both lie in $0\leq t\leq6$)
+
+@st 10 Rectangles under a parabola
+[No calculator] A rectangle is drawn with its base on the $x$-axis and its two upper vertices on the curve $y=12-x^{2}$. The rectangle is symmetric about the $y$-axis, and its upper right vertex is $\left(x,\,12-x^{2}\right)$, where $0<x<\sqrt{12}$.
+(a) Show that the area of the rectangle is $A=24x-2x^{3}$. [2]
+(b) Find the maximum area of the rectangle. [4]
+(c) Justify that your answer to (b) is a maximum. [1]
+(d) Find the maximum perimeter of such a rectangle, and comment on whether the rectangle with the greatest area also has the greatest perimeter. [3]
+= (a) Width $2x$, height $12-x^{2}$ M1; $A=2x\left(12-x^{2}\right)=24x-2x^{3}$ A1 AG
+(b) $A'(x)=24-6x^{2}$ A1; $=0$ when $x=2$ M1A1; $A=48-16=32$ A1
+(c) $A''(x)=-12x$, so $A''(2)=-24<0$: a maximum R1
+(d) $P=4x+2\left(12-x^{2}\right)$, $P'(x)=4-4x=0$ when $x=1$ M1; $P=26$ A1
+The greatest perimeter occurs at $x=1$, not at $x=2$, so the rectangle of greatest area does not have the greatest perimeter R1
+
+@st 10 Filling a water trough
+(AHL) [No calculator] A water trough is $4$ m long. Its cross-section is an isosceles triangle with the vertex at the bottom, $1.2$ m wide at the top and $0.8$ m deep. Water flows in at $0.06$ m³ per minute. When the depth of water is $h$ m, the volume is $V$ m³.
+(a) Show that $V=3h^{2}$. [2]
+(b) Find the rate at which the depth is increasing when $h=0.5$. [3]
+(c) Find the rate at which the area of the water surface is increasing when $h=0.5$. [2]
+(d) The trough starts empty. Find the time taken to fill it. [2]
+(e) Find the rate at which the depth is increasing at the instant the trough becomes full. [1]
+= (a) Width of the water surface $w=\dfrac{1.2}{0.8}h=1.5h$ M1
+$V=\dfrac12\times1.5h\times h\times4=3h^{2}$ A1 AG
+(b) $\dfrac{dV}{dt}=6h\dfrac{dh}{dt}$ M1; $0.06=3\dfrac{dh}{dt}$ M1; $\dfrac{dh}{dt}=0.02$ m per minute A1
+(c) Surface area $S=4\times1.5h=6h$, so $\dfrac{dS}{dt}=6\dfrac{dh}{dt}$ M1 $=0.12$ m² per minute A1
+(d) Full volume $3\times0.8^{2}=1.92$ m³ A1; time $=\dfrac{1.92}{0.06}=32$ minutes A1
+(e) $\dfrac{dh}{dt}=\dfrac{0.06}{6\times0.8}=0.0125$ m per minute A1
+
+@st 11 A garden on a fixed budget
+[No calculator] A gardener fences a rectangular plot against a long straight wall, so only three sides need fencing. The side parallel to the wall has length $x$ m and uses decorative fencing at €30 per metre. The two sides perpendicular to the wall each have length $y$ m and use fencing at €20 per metre. The total budget is €1800, all of which is spent.
+(a) Express $y$ in terms of $x$. [2]
+(b) Show that the area of the plot is $A=45x-0.75x^{2}$. [1]
+(c) Find the dimensions that maximise the area, and the maximum area. [4]
+(d) Justify that your answer to (c) is a maximum. [1]
+(e) The gardener later decides that each perpendicular side must be at least $25$ m long. Find the new maximum area. [3]
+= (a) $30x+2\times20y=1800$ M1; $y=\dfrac{1800-30x}{40}=45-0.75x$ A1
+(b) $A=xy=x(45-0.75x)=45x-0.75x^{2}$ A1 AG
+(c) $A'(x)=45-1.5x=0$ M1; $x=30$ A1; $y=22.5$ A1; $A=675$ m² A1
+(d) $A''(x)=-1.5<0$, so a maximum R1
+(e) $45-0.75x\geq25$ gives $x\leq\dfrac{80}{3}$ M1
+$A'(x)>0$ for $x<30$, so $A$ is increasing on the allowed interval and the maximum is at the endpoint $x=\dfrac{80}{3}$ R1
+$A=\dfrac{80}{3}\times25=\dfrac{2000}{3}\approx667$ m² A1
+
+@st 9 Tracking an aircraft
+(AHL) [No calculator] An aircraft flies horizontally at an altitude of $6$ km with a constant speed of $0.25$ km s⁻¹ along a path that passes directly over a radar station. At time $t$ the horizontal distance of the aircraft from the point above the station is $x$ km, where $x$ is increasing.
+(a) Find the rate at which the distance $D$ between the aircraft and the radar station is changing when $x=8$. [3]
+(b) Find the rate of change of the angle of elevation $\theta$ of the aircraft from the station when $x=8$. [4]
+(c) Find the position of the aircraft at which the angle of elevation is changing most rapidly. Justify your answer. [2]
+= (a) $D^{2}=x^{2}+36$, so $2D\dfrac{dD}{dt}=2x\dfrac{dx}{dt}$ M1
+$x=8$: $D=10$ A1; $\dfrac{dD}{dt}=\dfrac{8}{10}\times0.25=0.2$ km s⁻¹ A1
+(b) $\tan\theta=\dfrac{6}{x}$ M1; $\sec^{2}\theta\dfrac{d\theta}{dt}=-\dfrac{6}{x^{2}}\dfrac{dx}{dt}$ A1
+$\sec^{2}\theta=1+\dfrac{36}{x^{2}}$, so $\dfrac{d\theta}{dt}=-\dfrac{6}{x^{2}+36}\dfrac{dx}{dt}$ M1
+$x=8$: $\dfrac{d\theta}{dt}=-\dfrac{6\times0.25}{100}=-0.015$ rad s⁻¹ A1
+(c) $\left\lvert\dfrac{d\theta}{dt}\right\rvert=\dfrac{1.5}{x^{2}+36}$, which is greatest when $x^{2}$ is least R1
+so when $x=0$, directly above the station A1
+
+@st 10 A damped oscillation
+[Calculator] A particle moves in a straight line so that its velocity is $v(t)=4e^{-0.3t}\sin(1.5t)$ m s⁻¹ for $0\leq t\leq6$.
+(a) Find the first time after $t=0$ at which the particle is at rest. [2]
+(b) Find the maximum speed of the particle for $0\leq t\leq6$. [2]
+(c) Find the acceleration of the particle at $t=1$. [2]
+(d) Find the total distance travelled by the particle for $0\leq t\leq6$. [2]
+(e) Find the displacement of the particle at $t=6$ from its position at $t=0$. [2]
+= (a) $\sin(1.5t)=0$ M1; $t=\dfrac{2\pi}{3}=2.09$ s A1
+(b) Maximum of $\lvert v\rvert$ on the GDC M1; $2.98$ m s⁻¹ (at $t=0.916$) A1
+(c) $a=v'(1)$ M1 $=-0.572$ m s⁻² A1
+(d) $\displaystyle\int_{0}^{6}\lvert v(t)\rvert\,dt$ M1 $=7.11$ m A1
+(e) $\displaystyle\int_{0}^{6}v(t)\,dt$ M1 $=2.92$ m A1
+
+@st 17 Investigation: the lifeguard's route and the law of refraction
+[Calculator] A lifeguard stands on a straight beach at a point $L$, $30$ m from the water's edge. A swimmer in difficulty is at $S$, $40$ m out from the water's edge, and $60$ m further along the beach. The lifeguard runs at $6$ m s⁻¹ and swims at $2$ m s⁻¹. She runs in a straight line to a point $P$ on the water's edge, then swims in a straight line to $S$. Let $x$ m be the distance along the water's edge from the point nearest $L$ to $P$, where $0\leq x\leq60$.
+(a) Show that the total time taken is $T(x)=\dfrac{\sqrt{x^{2}+900}}{6}+\dfrac{\sqrt{(60-x)^{2}+1600}}{2}$ seconds. [2]
+(b) Find the time taken if she heads in a straight line from $L$ to $S$. [2]
+(c) Find the value of $x$ that minimises $T$, and the minimum time. [3]
+In general, suppose the lifeguard is $a$ m from the edge, the swimmer $b$ m from the edge and $d$ m further along it, with running speed $v_1$ and swimming speed $v_2$, so that $T(x)=\dfrac{\sqrt{x^{2}+a^{2}}}{v_1}+\dfrac{\sqrt{(d-x)^{2}+b^{2}}}{v_2}$.
+(d) Find $T'(x)$. [2]
+(e) Show that $T''(x)>0$ for all $x$, and explain why $T$ has at most one stationary point, which must be a minimum. [4]
+(f) Let $\alpha$ and $\beta$ be the angles that $LP$ and $PS$ make with the normal to the water's edge at $P$. Show that at the minimum, $\dfrac{\sin\alpha}{v_1}=\dfrac{\sin\beta}{v_2}$. [3]
+(g) Verify this relationship for your answer to (c). [1]
+= (a) $LP=\sqrt{x^{2}+30^{2}}$ and $PS=\sqrt{(60-x)^{2}+40^{2}}$ M1
+Time $=\dfrac{\text{distance}}{\text{speed}}$ for each stage A1 AG
+(b) The straight line crosses the edge where $\dfrac{x}{30}=\dfrac{60-x}{40}$, $x=\dfrac{180}{7}=25.7$ M1
+$T(25.7)=32.9$ s A1
+(c) Minimum of $T$ on the GDC, or solving $T'(x)=0$ M1; $x=48.2$ A1; $T=30.3$ s A1
+(d) $T'(x)=\dfrac{x}{v_1\sqrt{x^{2}+a^{2}}}-\dfrac{d-x}{v_2\sqrt{(d-x)^{2}+b^{2}}}$ M1A1
+(e) $T''(x)=\dfrac{a^{2}}{v_1\left(x^{2}+a^{2}\right)^{3/2}}+\dfrac{b^{2}}{v_2\left((d-x)^{2}+b^{2}\right)^{3/2}}$ M1A1
+Both terms are positive, so $T''(x)>0$ R1
+So $T'$ is strictly increasing and can be zero at most once; where it is zero, $T''>0$ makes it a (global) minimum R1
+(f) $\sin\alpha=\dfrac{x}{\sqrt{x^{2}+a^{2}}}$ and $\sin\beta=\dfrac{d-x}{\sqrt{(d-x)^{2}+b^{2}}}$ M1A1
+$T'(x)=0$ gives $\dfrac{\sin\alpha}{v_1}-\dfrac{\sin\beta}{v_2}=0$ R1 AG
+(g) $\dfrac{48.2}{6\sqrt{48.2^{2}+900}}=0.141$ and $\dfrac{11.8}{2\sqrt{11.8^{2}+1600}}=0.141$ A1

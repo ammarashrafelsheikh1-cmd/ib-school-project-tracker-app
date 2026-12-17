@@ -1,0 +1,214 @@
+title: B.5 Charge, current, resistance and electrical power
+subject: IB Physics HL · Original question bank
+note: Covers charge and current, potential difference and emf, resistance and resistivity, Ohm's law and non-ohmic devices, and electrical power and energy (B.5, SL and HL). Circuits are described in words. Elementary charge e = 1.60 × 10⁻¹⁹ C.
+intro: Current $I = \dfrac{\Delta q}{\Delta t}$; charge is the area under a current–time graph. The charge on an electron is $-1.60\times10^{-19}$ C.
+intro: Potential difference $V = \dfrac{W}{q}$ is the energy transferred per unit charge between two points; emf ε is the energy supplied by a source per unit charge driven round the complete circuit.
+intro: Resistance $R = \dfrac{V}{I}$ (always the ratio, never the gradient of the I–V graph). Ohm's law: for an ohmic conductor at constant temperature, I ∝ V.
+intro: Resistivity: $R = \dfrac{\rho L}{A}$, with A the cross-sectional area ($A = \pi r^2 = \dfrac{\pi d^2}{4}$ for a wire).
+intro: Power $P = VI = I^2R = \dfrac{V^2}{R}$; energy $E = Pt$. 1 kW h $= 3.6\times10^{6}$ J.
+
+@mc
+A steady current of 0.40 A flows in a wire for 5.0 minutes. How many electrons pass a point in the wire in this time?
+A. $1.9\times10^{-17}$
+B. $2.5\times10^{18}$
+C. $1.3\times10^{19}$
+D. $7.5\times10^{20}$
+= D | $q = It = 0.40 \times 300 = 120$ C and $N = \dfrac{120}{1.60\times10^{-19}} = 7.5\times10^{20}$. Using 5.0 s instead of 300 s gives $1.3\times10^{19}$; $2.5\times10^{18}$ is the number per second; $1.9\times10^{-17}$ multiplies the charge by e instead of dividing.
+
+@mc
+A copper wire has a length of 2.0 m and a diameter of 0.50 mm. The resistivity of copper is $1.7\times10^{-8}$ Ω m. What is the resistance of the wire?
+A. $4.3\times10^{-5}$ Ω
+B. $4.3\times10^{-2}$ Ω
+C. 0.17 Ω
+D. 0.54 Ω
+= C | $A = \pi(0.25\times10^{-3})^2 = 1.96\times10^{-7}$ m², so $R = \dfrac{\rho L}{A} = 0.17$ Ω. Using the diameter as the radius gives $4.3\times10^{-2}$ Ω; not squaring the radius gives $4.3\times10^{-5}$ Ω; omitting π gives 0.54 Ω.
+
+@mc
+A uniform wire is stretched so that its length doubles. Its volume and resistivity do not change. By what factor does its resistance change?
+A. 0.5
+B. 1
+C. 2
+D. 4
+= D | With constant volume, doubling L halves A, so $R = \dfrac{\rho L}{A}$ is multiplied by $2 \times 2 = 4$. 2 forgets that the area also changes; 1 and 0.5 come from assuming that a thinner wire has a lower resistance.
+
+@mc
+The current in a filament lamp increases as the potential difference across it increases, but the I–V graph curves towards the V axis. Which explains this?
+A. The filament gets hotter, so its ions vibrate more and electrons collide with them more often
+B. The filament gets hotter, so more free electrons are released and the resistance falls
+C. The filament gets longer as it expands, which is the main reason that its resistance increases
+D. The current is too large for Ohm's law, which only holds for currents below about 1 A
+= A | A larger current heats the filament; the greater lattice vibrations increase the rate of collisions of the charge carriers, so the resistance V/I increases. An increase in free electrons (as in a thermistor) would lower the resistance; thermal expansion is a very small effect; Ohm's law has no fixed current limit, only a requirement of constant temperature.
+
+@mc
+An electric kettle has a power of 2.4 kW when connected to a 230 V supply. What is the resistance of its heating element?
+A. 0.045 Ω
+B. 0.096 Ω
+C. 10 Ω
+D. 22 Ω
+= D | $R = \dfrac{V^2}{P} = \dfrac{230^2}{2400} = 22$ Ω. 10 is the current in amperes, not a resistance; 0.096 is $V/P$; 0.045 is $P/V^2$, the inverse of the correct result.
+
+@mc
+A 1.5 kW heater is switched on for 3.0 hours. How much energy does it transfer?
+A. 4.5 MJ
+B. 16 MJ
+C. 270 MJ
+D. 16 000 MJ
+= B | $E = Pt = 1500 \times 3.0 \times 3600 = 1.6\times10^{7}$ J $= 16$ MJ (4.5 kW h). 4.5 MJ confuses kW h with MJ; 270 MJ uses minutes as if they were seconds with kW; 16 000 MJ forgets the prefix of kW.
+
+@mc
+Which statement describes the I–V characteristic of a semiconductor diode?
+A. Above a small forward potential difference the current rises steeply; in reverse the current is almost zero
+B. The current is directly proportional to the potential difference in both the forward and reverse directions
+C. The current rises steeply for both polarities once the potential difference exceeds a small threshold value
+D. The current is almost zero in the forward direction and rises steeply once a small reverse threshold is passed
+= A | A diode conducts in the forward direction once the potential difference exceeds about 0.6 V (silicon) and has a very high resistance in reverse. Direct proportionality describes an ohmic resistor; symmetrical conduction would describe a filament lamp or resistor; the last option reverses the forward and reverse behaviour.
+
+@mc
+At a potential difference of 6.0 V the current in a component is 0.25 A. At this point the gradient of its I–V graph (I on the vertical axis) is 0.020 A V⁻¹. What is the resistance of the component at 6.0 V?
+A. 0.020 Ω
+B. 0.042 Ω
+C. 24 Ω
+D. 50 Ω
+= C | Resistance is defined as $R = \dfrac{V}{I} = \dfrac{6.0}{0.25} = 24$ Ω. 50 Ω is the reciprocal of the gradient, which is not the resistance of a non-ohmic component; 0.042 is $I/V$; 0.020 is the gradient itself.
+
+@mc
+Wire X has length L and diameter d. Wire Y is made of the same metal and has length 2L and diameter 2d. What is $\dfrac{R_Y}{R_X}$?
+A. 0.25
+B. 0.50
+C. 1.0
+D. 2.0
+= B | $R \propto \dfrac{L}{d^2}$, so $\dfrac{R_Y}{R_X} = \dfrac{2}{2^2} = 0.50$. 1.0 forgets to square the diameter; 2.0 ignores the area; 0.25 ignores the doubled length.
+
+@mc
+Which is the best definition of the emf of a cell?
+A. The energy transferred per unit charge from electrical to other forms in the external resistance
+B. The potential difference across the terminals of the cell when it delivers its largest possible current
+C. The energy transferred by the cell per unit charge that passes through it, in driving charge round the whole circuit
+D. The force with which the cell pushes each electron round the circuit, measured in volts
+= C | The emf is the work done per unit charge by the source on charge taken round the complete circuit. The terminal pd at large current is less than the emf because of internal resistance; energy transferred in the external resistance per unit charge is the terminal pd; emf is not a force, despite its name.
+
+@mc
+A 12 Ω resistor carries a current of 0.50 A for 2.0 minutes. How much energy is transferred in the resistor?
+A. 6.0 J
+B. 360 J
+C. 720 J
+D. 21 600 J
+= B | $E = I^2Rt = 0.50^2 \times 12 \times 120 = 360$ J. 720 J forgets to square the current ($IRt$); 6.0 J uses 2.0 s; 21 600 J uses 2.0 hours instead of 2.0 minutes.
+
+@mc
+The potential difference between two points in a circuit is 9.0 V. How much energy is transferred when $3.0\times10^{19}$ electrons move between the points?
+A. 0.53 J
+B. 4.3 J
+C. 4.8 J
+D. 43 J
+= D | Charge $= 3.0\times10^{19} \times 1.60\times10^{-19} = 4.8$ C and $W = qV = 4.8 \times 9.0 = 43$ J. 4.8 is the charge in coulombs, not the energy; 0.53 J divides by the pd; 4.3 J is a power-of-ten slip.
+
+@sa 2
+A charge of 45 C passes through a lamp in 1.5 minutes. Calculate the current and state the number of electrons passing per second.
+= $I = \dfrac{45}{90} = 0.50$ A [1]; $\dfrac{0.50}{1.60\times10^{-19}} = 3.1\times10^{18}$ electrons per second [1].
+
+@sa 3
+Explain, in terms of electrons and ions, why the resistance of a metal wire increases when its temperature increases.
+= Current in a metal is a drift of free electrons [1]; at a higher temperature the positive ions of the lattice vibrate with greater amplitude [1]; the electrons collide with the ions more frequently, so their drift is impeded more and the resistance (V/I) increases [1].
+
+@sa 3
+A student measures the diameter of a wire with a micrometer as 0.28 mm. A 0.75 m length of the wire has a resistance of 12.5 Ω. Determine the resistivity of the metal.
+= $A = \pi(0.14\times10^{-3})^2 = 6.16\times10^{-8}$ m² [1]; $\rho = \dfrac{RA}{L} = \dfrac{12.5 \times 6.16\times10^{-8}}{0.75}$ [1] $= 1.0\times10^{-6}$ Ω m [1].
+
+@sa 2
+Distinguish between the emf of a cell and the potential difference across a resistor connected to it.
+= The emf is the energy transferred from chemical (or other) forms into electrical energy per unit charge passing through the source [1]; the pd across the resistor is the energy transferred from electrical energy into other forms (thermal energy) per unit charge passing through the resistor [1].
+
+@sa 4
+A heating element for a 230 V, 1.2 kW heater is made from nichrome wire of diameter 0.40 mm. The resistivity of nichrome at the working temperature is $1.1\times10^{-6}$ Ω m. Determine the length of wire required.
+= $R = \dfrac{V^2}{P} = \dfrac{230^2}{1200} = 44$ Ω [1]; $A = \pi(0.20\times10^{-3})^2 = 1.26\times10^{-7}$ m² [1]; $L = \dfrac{RA}{\rho} = \dfrac{44.1 \times 1.26\times10^{-7}}{1.1\times10^{-6}}$ [1] $= 5.0$ m [1].
+
+@sa 3
+A power station supplies 50 MW to a town through cables of total resistance 2.0 Ω. Compare the power wasted in the cables when the power is transmitted at 25 kV with that when it is transmitted at 400 kV.
+= At 25 kV: $I = \dfrac{50\times10^6}{25\times10^3} = 2000$ A, so loss $= I^2R = 8.0$ MW [1]; at 400 kV: $I = 125$ A, so loss $= 3.1\times10^{4}$ W [1]; the loss is 256 times smaller at the higher voltage because the loss depends on $I^2$ and I is 16 times smaller [1].
+
+@sa 2
+The current in a circuit falls uniformly from 0.60 A to zero in 20 s. Calculate the charge that flows.
+= Charge = area under the current–time graph [1] $= \dfrac{1}{2} \times 0.60 \times 20 = 6.0$ C [1].
+
+@sa 3
+A torch lamp is marked "3.0 V, 0.60 W". Calculate the current in the lamp at its rated pd and its resistance when lit, and explain why its resistance measured with an ohmmeter at room temperature is much smaller.
+= $I = \dfrac{0.60}{3.0} = 0.20$ A [1]; $R = \dfrac{3.0}{0.20} = 15$ Ω [1]; the ohmmeter uses a very small current, so the filament stays cold, and the resistance of a metal is much lower at low temperature [1].
+
+@st 9 Measuring the resistivity of constantan
+A student measures the resistance R of different lengths L of constantan wire. The mean diameter of the wire is 0.32 mm.
+| L / m | 0.20 | 0.40 | 0.60 | 0.80 | 1.00 |
+|---|---|---|---|---|---|
+| R / Ω | 1.3 | 2.5 | 3.7 | 4.9 | 6.1 |
+(a) Show that the gradient of the graph of R against L is about 6 Ω m⁻¹. [2]
+(b) Determine the resistivity of constantan. [3]
+(c) The line of best fit does not pass through the origin. Calculate the intercept on the R axis and suggest a reason for it. [2]
+(d) Explain why the student measured the diameter at several points along the wire and in different orientations. [2]
+= (a) Gradient $= \dfrac{6.1 - 1.3}{1.00 - 0.20}$ [1] $= 6.0$ Ω m⁻¹ [1].
+(b) $\rho = \text{gradient} \times A$ [1]; $A = \pi(0.16\times10^{-3})^2 = 8.04\times10^{-8}$ m² [1]; $\rho = 6.0 \times 8.04\times10^{-8} = 4.8\times10^{-7}$ Ω m [1].
+(c) $R = 1.3 - 6.0 \times 0.20 = 0.10$ Ω [1]; resistance of the connecting leads and contacts / a zero error in the ohmmeter (a systematic error that does not affect the gradient) [1].
+(d) The wire may not be perfectly uniform or circular in cross-section [1]; averaging reduces the random uncertainty in d, which matters because the area depends on $d^2$ (doubling its percentage uncertainty) [1].
+
+@st 8 Characteristic of a filament lamp
+The table gives the current I in a filament lamp for different potential differences V.
+| V / V | 0 | 1.0 | 2.0 | 4.0 | 6.0 | 8.0 | 12.0 |
+|---|---|---|---|---|---|---|---|
+| I / A | 0 | 0.10 | 0.16 | 0.24 | 0.30 | 0.35 | 0.43 |
+(a) Calculate the resistance of the lamp at 1.0 V and at 12.0 V. [2]
+(b) Explain how the data show that the lamp is non-ohmic. [2]
+(c) Calculate the power of the lamp at 12.0 V. [1]
+(d) The potential difference is reversed. Describe the current at −6.0 V and explain your answer. [2]
+(e) Suggest why the current through a lamp is largest immediately after it is switched on. [1]
+= (a) 1.0 V: $R = \dfrac{1.0}{0.10} = 10$ Ω [1]; 12.0 V: $R = \dfrac{12.0}{0.43} = 28$ Ω [1].
+(b) For an ohmic conductor I ∝ V (constant ratio) [1]; here doubling V from 6.0 V to 12.0 V increases I by much less than a factor of 2 / the ratio V/I increases [1].
+(c) $P = 12.0 \times 0.43 = 5.2$ W [1].
+(d) $-0.30$ A (same size, opposite direction) [1]; the filament behaves the same way for either direction of current, so its characteristic is symmetrical [1].
+(e) The filament is cold, so its resistance is low until it heats up [1].
+
+@st 7 Choosing a resistor for an LED
+A light-emitting diode (LED) is to be operated from a 9.0 V battery of negligible internal resistance. When lit, the LED has a pd of 2.0 V across it and should carry a current of 20 mA. A resistor is connected in series with it.
+(a) Calculate the resistance of the series resistor. [2]
+(b) Calculate the power dissipated in the resistor and in the LED. [2]
+(c) Determine the fraction of the battery's output power that is delivered to the LED. [1]
+(d) The LED is connected the wrong way round. State and explain what happens. [2]
+= (a) pd across resistor $= 9.0 - 2.0 = 7.0$ V [1]; $R = \dfrac{7.0}{0.020} = 350$ Ω [1].
+(b) Resistor: $7.0 \times 0.020 = 0.14$ W [1]; LED: $2.0 \times 0.020 = 0.040$ W [1].
+(c) $\dfrac{0.040}{0.18} = 0.22$ [1].
+(d) The LED does not light / the current is almost zero [1]; in reverse bias a diode has a very high resistance [1].
+
+@st 8 Charging an electric car
+An electric car has a battery that stores 60 kW h when fully charged. It is charged from a home charger with a power of 7.2 kW at 240 V. The cable between the charger and the car has a total resistance of 0.050 Ω.
+(a) Calculate the current from the charger. [1]
+(b) Calculate the minimum time to charge the battery from empty, in hours. [1]
+(c) Calculate the total charge that passes through the cable in this time. [2]
+(d) Calculate the power dissipated in the cable and the energy it wastes during a full charge. [2]
+(e) In practice the charging takes about 10 % longer than the answer to (b). Suggest two reasons. [2]
+= (a) $I = \dfrac{7200}{240} = 30$ A [1].
+(b) $\dfrac{60}{7.2} = 8.3$ h [1].
+(c) $t = 8.33 \times 3600 = 3.0\times10^4$ s [1]; $q = 30 \times 3.0\times10^4 = 9.0\times10^5$ C [1].
+(d) $P = I^2R = 30^2 \times 0.050 = 45$ W [1]; $E = 45 \times 3.0\times10^4 = 1.4\times10^6$ J [1].
+(e) Any two: energy dissipated in the cable and in the car's charging electronics; internal resistance of the battery heats it; the charging current is reduced as the battery nears full charge; the battery management or cooling system uses power [2].
+
+@st 7 A lightning flash
+In a lightning flash, a mean current of 30 kA flows between a cloud and the ground for 0.50 ms. The potential difference between the cloud and the ground is $1.0\times10^8$ V.
+(a) Calculate the charge transferred. [1]
+(b) Calculate the number of electrons transferred. [1]
+(c) Calculate the energy transferred in the flash. [2]
+(d) Calculate the mean power of the flash. [1]
+(e) Comment on whether it would be practical to store the energy of lightning for domestic use. [2]
+= (a) $q = It = 30\times10^3 \times 0.50\times10^{-3} = 15$ C [1].
+(b) $\dfrac{15}{1.60\times10^{-19}} = 9.4\times10^{19}$ [1].
+(c) $E = qV$ [1] $= 15 \times 1.0\times10^8 = 1.5\times10^9$ J [1].
+(d) $P = \dfrac{1.5\times10^9}{0.50\times10^{-3}} = 3.0\times10^{12}$ W [1].
+(e) $1.5\times10^9$ J is only about 420 kW h, a few months' use for one home, and strikes are rare and unpredictable in place [1]; the enormous power over a very short time would be very hard to capture and store without damage, so it is not practical [1].
+
+@st 8 Resistivity of a graphite rod
+A student determines the resistivity of a pencil-lead graphite rod. Measurements: length $L = 0.120 \pm 0.001$ m; diameter $d = 2.00 \pm 0.02$ mm; pd $V = 1.50 \pm 0.01$ V; current $I = 0.250 \pm 0.005$ A.
+(a) Calculate the resistance of the rod. [1]
+(b) Determine the resistivity of graphite. [2]
+(c) Determine the absolute uncertainty in the resistivity. [3]
+(d) Identify the measurement that contributes most to the uncertainty and suggest how its contribution could be reduced. [2]
+= (a) $R = \dfrac{1.50}{0.250} = 6.00$ Ω [1].
+(b) $A = \pi(1.00\times10^{-3})^2 = 3.14\times10^{-6}$ m² [1]; $\rho = \dfrac{RA}{L} = \dfrac{6.00 \times 3.14\times10^{-6}}{0.120} = 1.57\times10^{-4}$ Ω m [1].
+(c) Percentage uncertainties: V 0.67 %, I 2.0 %, L 0.83 %, d 1.0 % [1]; area 2.0 %, total $0.67 + 2.0 + 0.83 + 2.0 = 5.5$ % [1]; $\Delta\rho = 0.055 \times 1.57\times10^{-4} = 0.09\times10^{-4}$ Ω m, so $\rho = (1.57 \pm 0.09)\times10^{-4}$ Ω m [1].
+(d) The current and the diameter (through $d^2$) each contribute 2.0 % [1]; use an ammeter with a finer resolution / a larger current, or measure the diameter at several places with a micrometer of higher resolution and average [1].

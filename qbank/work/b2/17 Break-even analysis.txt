@@ -1,0 +1,213 @@
+title: Break-even analysis
+subject: IB Business Management SL · Original question bank
+note: Unit 5.5: contribution per unit and total contribution, break-even quantity, margin of safety, target profit output, target price, the effects of changes in price or costs, and the limitations of break-even analysis. All organisations, people and places are invented. Round a break-even quantity up to the next whole unit when it is not a whole number, and show working.
+intro: Contribution per unit = selling price per unit − variable cost per unit. Total contribution = total revenue − total variable costs = contribution per unit × quantity sold.
+intro: Profit = total contribution − fixed costs. Break-even quantity = fixed costs ÷ contribution per unit (where total revenue = total costs and profit is zero).
+intro: Margin of safety = actual (or forecast) sales − break-even quantity. It can be given in units, in revenue (units × price) or as a percentage of sales.
+intro: Target profit output = (fixed costs + target profit) ÷ contribution per unit. Target price = variable cost per unit + (fixed costs + target profit) ÷ expected sales volume.
+intro: A higher price or lower variable cost raises contribution per unit and lowers the break-even quantity; higher fixed costs raise the break-even quantity. Break-even analysis assumes that costs and revenues are linear and that all output is sold.
+
+@mc
+Lunari Candles sells scented candles for \$40 each. The variable cost per candle is \$25 and fixed costs are \$45 000 a year. What is Lunari's annual break-even quantity?
+A. 1125 candles
+B. 1800 candles
+C. 3000 candles
+D. 4500 candles
+= C | Contribution per unit = \$40 − \$25 = \$15, so break-even = \$45 000 ÷ \$15 = 3000 candles. Dividing fixed costs by the price gives 1125, dividing by the variable cost gives 1800, and 4500 results from using a contribution of \$10 after a subtraction slip.
+
+@mc
+Fernhill Mugs has a break-even quantity of 3200 mugs a month and expects to sell 4000 mugs this month. What is its margin of safety as a percentage of forecast sales?
+A. 20%
+B. 25%
+C. 80%
+D. 125%
+= A | Margin of safety = 4000 − 3200 = 800 mugs, and 800 ÷ 4000 × 100 = 20% of forecast sales. 25% divides the margin by the break-even quantity instead of by sales, 80% is break-even as a share of sales, and 125% is sales as a share of break-even.
+
+@mc
+Which expression gives **total contribution**?
+A. Selling price per unit − variable cost per unit
+B. Total revenue − total variable costs
+C. Total revenue − total fixed and variable costs
+D. Fixed costs ÷ contribution per unit
+= B | Total contribution is the revenue left after paying all variable costs, which then goes towards fixed costs and profit. Price minus variable cost per unit is contribution per unit, revenue minus all costs is profit, and fixed costs divided by contribution per unit is the break-even quantity.
+
+@mc
+The landlord of Pasko Bakery raises its annual rent. Assuming nothing else changes, what happens to the bakery's contribution per loaf and its break-even quantity?
+A. Contribution per loaf falls; break-even quantity rises.
+B. Contribution per loaf falls; break-even quantity stays the same.
+C. Contribution per loaf rises; break-even quantity falls.
+D. Contribution per loaf stays the same; break-even quantity rises.
+= D | Rent is a fixed cost, so it does not affect price or variable cost per loaf and contribution per loaf is unchanged. With higher fixed costs, more loaves must be sold to cover them, so the break-even quantity rises. A fall in contribution per unit would follow from a higher variable cost or lower price, not higher rent.
+
+@mc
+Kesta Garden Tools has fixed costs of \$60 000 a year. Each tool sells for \$20 and has a variable cost of \$8. What profit does Kesta make if it sells 7000 tools?
+A. \$24 000
+B. \$60 000
+C. \$84 000
+D. \$140 000
+= A | Total contribution = 7000 × (\$20 − \$8) = \$84 000, and profit = \$84 000 − \$60 000 = \$24 000. \$84 000 is total contribution before fixed costs, \$140 000 is total revenue, and \$60 000 is the fixed cost.
+
+@mc
+Ravel Rucksacks expects to sell 6000 rucksacks next year. Fixed costs are \$90 000, the variable cost per rucksack is \$18 and the owners want a profit of \$30 000. What price should Ravel charge?
+A. \$20
+B. \$23
+C. \$33
+D. \$38
+= D | Required contribution per unit = (\$90 000 + \$30 000) ÷ 6000 = \$20, so price = \$18 + \$20 = \$38. \$33 covers fixed costs only (break-even price), \$23 adds only the target profit per unit to variable cost, and \$20 forgets to add the variable cost.
+
+@mc
+Tamsin Ceramics has fixed costs of \$120 000 and a variable cost of \$30 per vase. It raises its price from \$50 to \$60 per vase. By how many vases does its break-even quantity fall?
+A. 400
+B. 2000
+C. 4000
+D. 6000
+= B | Break-even falls from \$120 000 ÷ \$20 = 6000 to \$120 000 ÷ \$30 = 4000 vases, a fall of 2000. 6000 and 4000 are the old and new break-even quantities, and 400 results from dividing fixed costs by the price instead of by contribution per unit (2400 − 2000).
+
+@mc
+Which is a limitation of break-even analysis?
+A. It cannot show the effect of a change in fixed costs.
+B. It ignores the contribution made by each unit sold.
+C. It assumes that all units produced are sold at the same price.
+D. It can only be used by businesses that sell services.
+= C | Break-even analysis assumes a single price and that all output is sold, while in reality firms offer discounts and hold unsold stock. It can easily show the effect of changed fixed costs, it is built on contribution per unit, and it applies to goods and services alike.
+
+@mc
+Hadley Blinds sold 15 000 blinds last year, earning revenue of \$360 000. Fixed costs were \$99 000 and the variable cost per blind was \$13. What was Hadley's margin of safety in units?
+A. 6000
+B. 9000
+C. 10 875
+D. 15 000
+= A | Price = \$360 000 ÷ 15 000 = \$24, contribution per unit = \$24 − \$13 = \$11, break-even = \$99 000 ÷ \$11 = 9000 blinds, so margin of safety = 15 000 − 9000 = 6000. 9000 is the break-even quantity, 15 000 is actual sales, and 10 875 comes from dividing fixed costs by the price (4125) instead of by contribution per unit.
+
+@mc
+Which change would **lower** a firm's break-even quantity, other things being equal?
+A. A rise in the rent paid for its factory
+B. A fall in the cost of raw materials per unit
+C. A cut in the selling price per unit
+D. A pay rise for its salaried office staff
+= B | Cheaper raw materials reduce the variable cost per unit, so contribution per unit rises and fewer units are needed to cover fixed costs. Higher rent and higher salaries raise fixed costs, and a lower price reduces contribution per unit, so all three raise the break-even quantity.
+
+@mc
+Oakhurst Kites sells 2000 kites at \$15 each. The variable cost per kite is \$9 and fixed costs are \$10 000. What is Oakhurst's total contribution?
+A. \$2 000
+B. \$12 000
+C. \$18 000
+D. \$30 000
+= B | Total contribution = 2000 × (\$15 − \$9) = \$12 000. \$2 000 is profit (after also deducting fixed costs), \$18 000 is total variable cost (2000 × \$9), and \$30 000 is total revenue.
+
+@sa 2
+Define *contribution per unit*.
+= Markscheme: The selling price per unit minus the variable cost per unit [1]; the amount each unit sold contributes towards covering fixed costs and then to profit [1].
+
+@sa 2
+Define *margin of safety*.
+= Markscheme: The amount by which actual or forecast sales exceed the break-even level of output [1], showing how far sales could fall before the business makes a loss [1]. Accept units, revenue or percentage forms.
+
+@sa 2
+Outline the difference between total contribution and contribution per unit.
+= Markscheme: Contribution per unit is the price minus the variable cost for one unit [1]; total contribution is the contribution from all units sold (total revenue minus total variable costs, or contribution per unit × quantity) [1].
+
+@sa 4
+Grenfell Kayaks sells kayaks for \$85 each. The variable cost per kayak is \$52 and annual fixed costs are \$214 500. Forecast sales are 9000 kayaks. Calculate (a) the break-even quantity and (b) the margin of safety in units and in revenue.
+= Markscheme: (a) Contribution per unit = \$85 − \$52 = \$33 [1]; break-even = \$214 500 ÷ \$33 = 6500 kayaks [1].
+(b) Margin of safety = 9000 − 6500 = 2500 kayaks [1]; in revenue = 2500 × \$85 = \$212 500 [1]. ECF from (a).
+
+@sa 2
+Pinecrest Soap has fixed costs of \$156 000 a year. A bar sells for \$14.00 and has a variable cost of \$6.50. Calculate how many bars Pinecrest must sell to make a profit of \$45 000.
+= Markscheme: Contribution per bar = \$14.00 − \$6.50 = \$7.50 [1]; target output = (\$156 000 + \$45 000) ÷ \$7.50 = 26 800 bars [1].
+
+@sa 3
+A school cafeteria run by Brooklane Catering expects to sell 20 000 meals a term. Fixed costs are \$48 000 a term, the variable cost per meal is \$3.20 and the firm wants a profit of \$12 000 a term. Calculate the price per meal it should charge.
+= Markscheme: Fixed costs + target profit = \$48 000 + \$12 000 = \$60 000 [1]; required contribution per meal = \$60 000 ÷ 20 000 = \$3.00 [1]; price = \$3.20 + \$3.00 = \$6.20 [1].
+
+@sa 2
+Corrin Lamps breaks even at 2400 lamps. Its fixed costs are \$60 000 and the variable cost per lamp is \$15. Calculate the selling price of a lamp.
+= Markscheme: Contribution per unit = \$60 000 ÷ 2400 = \$25 [1]; price = \$25 + \$15 = \$40 [1].
+
+@sa 2
+Westby Printing sells 12 000 printed T-shirts a year with a contribution of \$4.50 per shirt. Its fixed costs are \$41 000. Calculate Westby's annual profit.
+= Markscheme: Total contribution = 12 000 × \$4.50 = \$54 000 [1]; profit = \$54 000 − \$41 000 = \$13 000 [1].
+
+@sa 4
+Explain **two** limitations of break-even analysis for a business that sells fresh fruit juice.
+= Markscheme: Award [1] for each limitation and [1] for application, up to [4]. For example:
+- Assumes all output is sold [1]: fresh juice spoils quickly, so unsold bottles are wasted and actual sales may be below output [1].
+- Assumes a single, constant price [1]: juice may be discounted near its sell-by date or sold more cheaply to supermarkets in bulk [1].
+- Assumes linear costs [1]: fruit prices change with harvests and the firm may get bulk discounts, so variable cost per unit is not constant [1].
+- Static and only as reliable as the data/forecasts [1].
+
+@sa 4
+Explain how a rise in the variable cost per unit affects a firm's break-even quantity and its margin of safety.
+= Markscheme: A rise in variable cost reduces contribution per unit (price − variable cost) [1], so each unit covers less of the fixed costs and more units are needed to break even: the break-even quantity rises [1]. If forecast sales are unchanged, the margin of safety falls [1], so the firm is closer to making a loss and profit at any given output is lower [1].
+
+@st 15 Tidewell Coffee Cart
+Tidewell Coffee Cart (TCC) is a sole trader business run by Jonah Ferris from a cart outside a busy railway station in Marbury. He sells coffee at \$4.50 a cup. Monthly costs are shown below.
+| Cost | Amount |
+|---|---|
+| Pitch licence (monthly) | \$2 100 |
+| Cart lease and insurance (monthly) | \$1 300 |
+| Jonah's assistant (fixed monthly wage) | \$2 200 |
+| Coffee, milk and cup (per cup) | \$1.30 |
+Jonah forecasts sales of 2400 cups next month. A new coffee shop is opening in the station, and Jonah is thinking of cutting his price to \$4.00 a cup, which he believes would raise sales to 2900 cups a month.
+(a) Define *break-even*. [2]
+(b) Calculate the contribution per cup and the monthly break-even quantity at the current price. [3]
+(c) Calculate the margin of safety at the current price and forecast sales. [2]
+(d) Calculate the new break-even quantity and the monthly profit if Jonah cuts the price to \$4.00 and sells 2900 cups. [4]
+(e) Explain **two** limitations of using break-even analysis to make Jonah's pricing decision. [4]
+= (a) The level of output or sales at which total revenue equals total costs [1], so that the business makes neither a profit nor a loss [1].
+(b) Fixed costs = \$2 100 + \$1 300 + \$2 200 = \$5 600 [1]; contribution per cup = \$4.50 − \$1.30 = \$3.20 [1]; break-even = \$5 600 ÷ \$3.20 = 1750 cups [1].
+(c) Margin of safety = 2400 − 1750 [1] = 650 cups (accept 27.1% of sales, or \$2 925 in revenue) [1]. ECF from (b).
+(d) New contribution per cup = \$4.00 − \$1.30 = \$2.70 [1]; new break-even = \$5 600 ÷ \$2.70 = 2074.07, so 2075 cups [1]; total contribution = 2900 × \$2.70 = \$7 830 [1]; profit = \$7 830 − \$5 600 = \$2 230 [1] (compared with \$2 080 at the current price). ECF.
+(e) Award [1] for each limitation and [1] for application, up to [4]. For example:
+- Sales forecasts are uncertain [1]: Jonah does not know how customers will respond to the new coffee shop; 2900 cups is only a belief, and sales may not rise [1].
+- Assumes costs are constant [1]: the assistant may need overtime to serve 2900 cups, or coffee prices may change [1].
+- Ignores competitors' reactions and qualitative factors [1]: the coffee shop may cut its own prices, or a price cut may damage his image of quality [1].
+
+@st 18 Orrin Bikes
+Orrin Bikes (OB) assembles city bicycles in the town of Halvik. It sells each bicycle to retailers for \$300. Currently, its fixed costs are \$420 000 a year and the variable cost per bicycle is \$180. OB sells 5000 bicycles a year.
+The production manager proposes buying robotic welding equipment. This would raise annual fixed costs to \$600 000 (mainly depreciation, maintenance and loan interest) but cut the variable cost per bicycle to \$140, because less labour and less wasted material would be needed. Six welders would be made redundant. The sales director expects demand to stay at about 5000 bicycles a year, but warns that the market for city bicycles is sensitive to the state of the economy and that two new rivals have recently entered it.
+(a) Define *fixed costs*. [2]
+(b) Calculate OB's break-even quantity (i) at present and (ii) with the robotic equipment. [4]
+(c) Calculate OB's annual profit at sales of 5000 bicycles with and without the robotic equipment. [2]
+(d) Calculate the margin of safety in both cases. [2]
+(e) Evaluate whether OB should buy the robotic welding equipment. [8]
+= (a) Costs that do not change with the level of output in the short run [1], such as rent, salaries, depreciation or loan interest, which must be paid even if output is zero [1].
+(b) (i) Contribution = \$300 − \$180 = \$120 [1]; break-even = \$420 000 ÷ \$120 = 3500 bicycles [1].
+(ii) Contribution = \$300 − \$140 = \$160 [1]; break-even = \$600 000 ÷ \$160 = 3750 bicycles [1].
+(c) Present: 5000 × \$120 − \$420 000 = \$180 000; with robots: 5000 × \$160 − \$600 000 = \$200 000 [1] for each correct profit, max [2]. ECF.
+(d) Present: 5000 − 3500 = 1500 bicycles; with robots: 5000 − 3750 = 1250 bicycles [1] for each, max [2]. ECF.
+(e) For buying:
+- Profit rises by \$20 000 a year at 5000 units, and each bicycle above break-even earns \$160 rather than \$120, so profit grows faster if sales rise.
+- Lower variable cost lets OB cut prices if the new rivals compete on price; less wasted material supports sustainability.
+- Robots may give more consistent welding quality.
+Against:
+- Break-even rises from 3500 to 3750 and margin of safety falls from 1500 to 1250: higher fixed costs increase risk if demand falls in a recession or rivals take sales. Below 4500 bicycles, the current method is more profitable (the two profit lines cross where 120Q − 420 000 = 160Q − 600 000, Q = 4500).
+- Loan interest adds financial risk; the gain is small (\$20 000).
+- Redundancy of six welders: redundancy costs, lower morale among remaining staff, possible reputational damage.
+- Forecast of 5000 is uncertain; break-even assumes all bicycles are sold at \$300.
+Conclusion: a justified judgement, e.g. only buy if OB is confident sales will stay well above 4500; consider leasing to keep fixed costs flexible.
+Level guide: [1–2] limited, descriptive; [3–4] some analysis, one-sided; [5–6] balanced analysis using the calculations; [7–8] balanced, well-applied evaluation with a substantiated conclusion.
+
+@st 10 Harrowfield Music Festival
+Harrowfield Music Festival is run by a charitable trust in the village of Harrowfield. It plans a two-day event next summer. Fixed costs (stage hire, performers' fees, security and insurance) are \$270 000. The average ticket price is \$45 per visitor, and the variable cost per visitor (wristband, toilets, cleaning and waste) is \$9. The site can hold 10 000 visitors. The trust wants a surplus of \$54 000 to fund music workshops in local schools.
+(a) Calculate the number of visitors needed to break even. [2]
+(b) Calculate the number of visitors needed to reach the target surplus. [2]
+(c) If 9000 tickets are sold, calculate the margin of safety as a percentage of tickets sold. [2]
+(d) Explain **two** reasons why break-even analysis may be unreliable for the festival. [4]
+= (a) Contribution per visitor = \$45 − \$9 = \$36 [1]; break-even = \$270 000 ÷ \$36 = 7500 visitors [1].
+(b) (\$270 000 + \$54 000) ÷ \$36 [1] = 9000 visitors [1].
+(c) Margin of safety = 9000 − 7500 = 1500 visitors [1]; 1500 ÷ 9000 × 100 = 16.7% [1]. ECF.
+(d) Award [1] for each reason and [1] for application, up to [4]. For example:
+- Ticket sales are uncertain [1]: they depend on weather, performers and rival events, so forecasts may be wrong [1].
+- Average ticket price is not constant [1]: early-bird, child and day tickets mean revenue per visitor varies [1].
+- Costs may not be linear [1]: extra security or toilets may be needed in steps as numbers rise [1].
+- Capacity limit of 10 000 [1] means the maximum possible surplus is only \$90 000 [1].
+
+@st 8 Selby Smoothies
+Selby Smoothies makes bottled smoothies. Its owner, Nadia Selby, has drawn a break-even chart for next year using these figures: fixed costs \$84 000, price \$3.50 per bottle, variable cost \$1.40 per bottle, forecast sales 55 000 bottles.
+(a) Calculate the break-even quantity. [2]
+(b) Calculate the forecast profit. [2]
+(c) A supplier raises the price of fruit, so the variable cost rises to \$1.75 per bottle. Calculate the new break-even quantity and comment on the change in the margin of safety. [4]
+= (a) Contribution per bottle = \$3.50 − \$1.40 = \$2.10 [1]; break-even = \$84 000 ÷ \$2.10 = 40 000 bottles [1].
+(b) Total contribution = 55 000 × \$2.10 = \$115 500 [1]; profit = \$115 500 − \$84 000 = \$31 500 [1].
+(c) New contribution = \$3.50 − \$1.75 = \$1.75 [1]; new break-even = \$84 000 ÷ \$1.75 = 48 000 bottles [1]. Margin of safety falls from 15 000 to 7000 bottles [1], so the business is much closer to making a loss if sales fall (profit falls to \$12 250) [1]. ECF.

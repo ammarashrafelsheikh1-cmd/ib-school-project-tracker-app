@@ -1,0 +1,236 @@
+title: Vector equations of lines: intersecting, parallel and skew lines
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: AHL 3.14–3.15: vector, parametric and Cartesian equations of lines in two and three dimensions, the angle between two lines, simple kinematics with constant velocity, and the classification of pairs of lines as coincident, parallel, intersecting or skew. All questions in this file are additional higher level content. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given.
+intro: Vector equation of a line through the point with position vector $\mathbf{a}$ with direction $\mathbf{b}$: $\mathbf{r}=\mathbf{a}+\lambda\mathbf{b}$. Parametric form: $x=x_0+\lambda l$, $y=y_0+\lambda m$, $z=z_0+\lambda n$.
+intro: Cartesian form: $\dfrac{x-x_0}{l}=\dfrac{y-y_0}{m}=\dfrac{z-z_0}{n}$, where $\begin{pmatrix}l\\m\\n\end{pmatrix}$ is a direction vector.
+intro: The acute angle between two lines with directions $\mathbf{b}_1$, $\mathbf{b}_2$ satisfies $\cos\theta=\dfrac{|\mathbf{b}_1\cdot\mathbf{b}_2|}{|\mathbf{b}_1||\mathbf{b}_2|}$.
+intro: Two lines in 3D: if the directions are parallel, the lines are coincident or parallel; otherwise solve for $\lambda$ and $\mu$ using two components and test the third: consistent means intersecting, inconsistent means skew.
+intro: Kinematics: $\mathbf{r}=\mathbf{r}_0+t\mathbf{v}$, where $\mathbf{r}_0$ is the initial position, $\mathbf{v}$ the (constant) velocity, and $|\mathbf{v}|$ the speed.
+
+@mc
+(AHL) [No calculator] Which point lies on the line $\mathbf{r}=\begin{pmatrix}1\\-2\\3\end{pmatrix}+\lambda\begin{pmatrix}2\\1\\-1\end{pmatrix}$?
+A. $(5,\ 0,\ 1)$
+B. $(3,\ -1,\ 4)$
+C. $(2,\ 1,\ -1)$
+D. $(4,\ -1,\ 1)$
+= A | $\lambda=2$ gives $(1+4,\ -2+2,\ 3-2)=(5,0,1)$. $(3,-1,4)$ uses $\lambda=1$ but adds $1$ instead of subtracting it in the $z$-component; $(2,1,-1)$ is the direction vector, not a point on the line; $(4,-1,1)$ needs $\lambda=1.5$ from $x$ but $\lambda=1$ from $y$.
+
+@mc
+(AHL) Which is a Cartesian equation of the line through $(2,-1,0)$ with direction $\begin{pmatrix}3\\4\\-5\end{pmatrix}$?
+A. $\dfrac{x-3}{2}=\dfrac{y-4}{-1}=\dfrac{z+5}{0}$
+B. $\dfrac{x-2}{3}=\dfrac{y+1}{4}=\dfrac{z}{-5}$
+C. $\dfrac{x+2}{3}=\dfrac{y-1}{4}=\dfrac{z}{-5}$
+D. $\dfrac{x-2}{3}=\dfrac{y-1}{4}=\dfrac{z}{5}$
+= B | The numerators are $x-x_0$, $y-y_0$, $z-z_0$ with $(x_0,y_0,z_0)=(2,-1,0)$, and the denominators are the direction components $3,4,-5$. Swapping the point and the direction gives a zero denominator and a different line; using $x+2$ and $y-1$ reverses the signs of the point; the last form has sign errors in both $y$ and the $z$-direction.
+
+@mc
+(AHL) [No calculator] What is the acute angle between lines with direction vectors $\begin{pmatrix}1\\1\\0\end{pmatrix}$ and $\begin{pmatrix}0\\1\\1\end{pmatrix}$?
+A. $30^\circ$
+B. $45^\circ$
+C. $60^\circ$
+D. $90^\circ$
+= C | $\cos\theta=\dfrac{0+1+0}{\sqrt2\sqrt2}=\dfrac12$, so $\theta=60^\circ$. $30^\circ$ takes $\sin\theta=\tfrac12$, $45^\circ$ divides by only one magnitude $\sqrt2$ ($\cos\theta=\tfrac{1}{\sqrt2}$), and $90^\circ$ assumes that vectors with a zero component are perpendicular.
+
+@mc
+(AHL) [No calculator] The lines $L_1:\ \mathbf{r}=\begin{pmatrix}1\\0\\2\end{pmatrix}+\lambda\begin{pmatrix}2\\-1\\4\end{pmatrix}$ and $L_2:\ \mathbf{r}=\begin{pmatrix}3\\1\\5\end{pmatrix}+\mu\begin{pmatrix}-4\\2\\-8\end{pmatrix}$ are
+A. intersecting at a single point
+B. skew
+C. the same line
+D. parallel but not coincident
+= D | The direction vectors satisfy $\begin{pmatrix}-4\\2\\-8\end{pmatrix}=-2\begin{pmatrix}2\\-1\\4\end{pmatrix}$, so the lines are parallel, which rules out intersecting at one point and skew. The point $(3,1,5)$ is not on $L_1$: $x$ needs $\lambda=1$, which gives $(3,-1,6)$. So the lines are parallel and distinct, not the same line.
+
+@mc
+(AHL) [No calculator] A particle moves so that its position vector, in metres, after $t$ seconds is $\mathbf{r}=\begin{pmatrix}3\\-1\end{pmatrix}+t\begin{pmatrix}4\\-3\end{pmatrix}$. What is its speed?
+A. $\sqrt{10}\ \text{m s}^{-1}$
+B. $5\ \text{m s}^{-1}$
+C. $7\ \text{m s}^{-1}$
+D. $25\ \text{m s}^{-1}$
+= B | The velocity is $\begin{pmatrix}4\\-3\end{pmatrix}$ and the speed is its magnitude, $\sqrt{16+9}=5$. $\sqrt{10}$ is the magnitude of the initial position vector, $7$ adds the absolute values of the components, and $25$ is the square of the speed.
+
+@mc
+(AHL) The line $L$ has parametric equations $x=2-t$, $y=3t$, $z=4+2t$. Which vector equation also represents $L$?
+A. $\mathbf{r}=\begin{pmatrix}-1\\3\\2\end{pmatrix}+s\begin{pmatrix}2\\0\\4\end{pmatrix}$
+B. $\mathbf{r}=\begin{pmatrix}1\\3\\6\end{pmatrix}+s\begin{pmatrix}-1\\3\\-2\end{pmatrix}$
+C. $\mathbf{r}=\begin{pmatrix}1\\3\\6\end{pmatrix}+s\begin{pmatrix}1\\-3\\-2\end{pmatrix}$
+D. $\mathbf{r}=\begin{pmatrix}2\\0\\4\end{pmatrix}+s\begin{pmatrix}2\\3\\4\end{pmatrix}$
+= C | $L$ passes through $(2,0,4)$ with direction $\begin{pmatrix}-1\\3\\2\end{pmatrix}$. The point $(1,3,6)$ is on $L$ ($t=1$), and $\begin{pmatrix}1\\-3\\-2\end{pmatrix}$ is $-1$ times the direction, so this describes the same line. The equation with $\begin{pmatrix}-1\\3\\-2\end{pmatrix}$ has the wrong sign in one component, so it is not parallel; the other two mix up the point and the direction (or add them).
+
+@sa 4
+(AHL) [No calculator] The points $A(2,-1,3)$ and $B(5,1,-1)$ lie on the line $L$.
+(a) Find a vector equation of $L$. [2]
+(b) Determine whether the point $C(11,5,-9)$ lies on $L$. [2]
+= (a) $\overrightarrow{AB}=\begin{pmatrix}3\\2\\-4\end{pmatrix}$ A1
+$\mathbf{r}=\begin{pmatrix}2\\-1\\3\end{pmatrix}+\lambda\begin{pmatrix}3\\2\\-4\end{pmatrix}$ A1 (accept any correct point and parallel direction)
+(b) From $x$: $2+3\lambda=11\Rightarrow\lambda=3$ M1
+Then $y=-1+6=5$ and $z=3-12=-9$, so $C$ lies on $L$ A1
+
+@sa 4
+(AHL) [No calculator] The line $L$ has Cartesian equation $\dfrac{x-1}{2}=\dfrac{y+3}{-1}=\dfrac{z-8}{4}$.
+(a) Write down a vector equation of $L$. [2]
+(b) Find the coordinates of the point where $L$ meets the plane $z=0$. [2]
+= (a) $\mathbf{r}=\begin{pmatrix}1\\-3\\8\end{pmatrix}+\lambda\begin{pmatrix}2\\-1\\4\end{pmatrix}$ A1A1
+(b) $8+4\lambda=0\Rightarrow\lambda=-2$ M1
+$(-3,\ -1,\ 0)$ A1
+
+@sa 4
+(AHL) [No calculator] Find the coordinates of the point of intersection of the lines $\mathbf{r}=\begin{pmatrix}1\\2\end{pmatrix}+\lambda\begin{pmatrix}3\\1\end{pmatrix}$ and $\mathbf{r}=\begin{pmatrix}4\\-1\end{pmatrix}+\mu\begin{pmatrix}1\\2\end{pmatrix}$.
+= $1+3\lambda=4+\mu$ and $2+\lambda=-1+2\mu$ M1
+From the second, $\lambda=2\mu-3$; substituting, $1+6\mu-9=4+\mu$ M1
+$\mu=\dfrac{12}{5}$, $\lambda=\dfrac95$ A1
+Point $\left(\dfrac{32}{5},\ \dfrac{19}{5}\right)$ A1
+
+@sa 5
+(AHL) [No calculator] Show that the lines $L_1:\ \mathbf{r}=\begin{pmatrix}1\\2\\3\end{pmatrix}+\lambda\begin{pmatrix}1\\-1\\2\end{pmatrix}$ and $L_2:\ \mathbf{r}=\begin{pmatrix}4\\1\\8\end{pmatrix}+\mu\begin{pmatrix}1\\1\\1\end{pmatrix}$ intersect, and find the point of intersection.
+= $1+\lambda=4+\mu$, $2-\lambda=1+\mu$, $3+2\lambda=8+\mu$ M1
+Adding the first two: $3=5+2\mu$, so $\mu=-1$ A1 and $\lambda=2$ A1
+Check in the third: $3+4=7$ and $8-1=7$, consistent R1
+Point $(3,\ 0,\ 7)$ A1
+
+@sa 5
+(AHL) [No calculator] Show that the lines $L_1:\ \mathbf{r}=\begin{pmatrix}0\\1\\2\end{pmatrix}+\lambda\begin{pmatrix}1\\2\\-1\end{pmatrix}$ and $L_2:\ \mathbf{r}=\begin{pmatrix}3\\0\\1\end{pmatrix}+\mu\begin{pmatrix}2\\1\\1\end{pmatrix}$ are skew.
+= The directions are not scalar multiples (ratios $\tfrac12\neq\tfrac21$), so the lines are not parallel R1
+$\lambda=3+2\mu$ and $1+2\lambda=\mu$ M1
+$1+6+4\mu=\mu\Rightarrow\mu=-\dfrac73$, $\lambda=-\dfrac53$ A1
+$z$: $2-\lambda=\dfrac{11}{3}$ but $1+\mu=-\dfrac43$ A1
+Inconsistent, so the lines do not meet; not parallel and not meeting means skew R1 AG
+
+@sa 4
+(AHL) [Calculator] Find the acute angle between the lines $\dfrac{x-1}{2}=\dfrac{y}{-2}=z+1$ and $x=3+t,\ y=1,\ z=2t$.
+= Directions $\begin{pmatrix}2\\-2\\1\end{pmatrix}$ and $\begin{pmatrix}1\\0\\2\end{pmatrix}$ A1A1
+$\cos\theta=\dfrac{2+0+2}{3\sqrt5}$ M1
+$\theta=53.4^\circ$ A1
+
+@sa 6
+(AHL) [No calculator] The line $L$ has equation $\mathbf{r}=\begin{pmatrix}1\\0\\0\end{pmatrix}+t\begin{pmatrix}1\\2\\2\end{pmatrix}$, and $P$ is the point $(5,5,2)$.
+(a) The point $F$ on $L$ is such that $PF$ is perpendicular to $L$. Find the coordinates of $F$. [4]
+(b) Hence find the shortest distance from $P$ to $L$. [2]
+= (a) $\overrightarrow{PF}=\begin{pmatrix}1+t-5\\2t-5\\2t-2\end{pmatrix}$ A1
+$\overrightarrow{PF}\cdot\begin{pmatrix}1\\2\\2\end{pmatrix}=0$ M1
+$t-4+4t-10+4t-4=0\Rightarrow9t=18$, $t=2$ A1
+$F(3,\ 4,\ 4)$ A1
+(b) $\overrightarrow{PF}=\begin{pmatrix}-2\\-1\\2\end{pmatrix}$ M1, distance $=3$ A1
+
+@sa 4
+(AHL) [No calculator] A ship's position vector, in kilometres relative to a port $O$, is $\mathbf{r}=\begin{pmatrix}2\\7\end{pmatrix}+t\begin{pmatrix}3\\-1\end{pmatrix}$ at time $t$ hours, where $\begin{pmatrix}1\\0\end{pmatrix}$ points east and $\begin{pmatrix}0\\1\end{pmatrix}$ points north.
+(a) Find the exact speed of the ship. [1]
+(b) Find the time at which the ship is due east of $O$, and its distance from $O$ at that time. [3]
+= (a) $\sqrt{9+1}=\sqrt{10}\ \text{km h}^{-1}$ A1
+(b) Due east means the north component is zero: $7-t=0$ M1
+$t=7$ hours A1
+Position $\begin{pmatrix}23\\0\end{pmatrix}$, so $23$ km from $O$ A1
+
+@sa 4
+(AHL) [No calculator] The lines $\mathbf{r}=\begin{pmatrix}1\\0\\k\end{pmatrix}+\lambda\begin{pmatrix}1\\1\\1\end{pmatrix}$ and $\mathbf{r}=\begin{pmatrix}0\\2\\0\end{pmatrix}+\mu\begin{pmatrix}1\\-1\\2\end{pmatrix}$ intersect. Find the value of $k$.
+= $1+\lambda=\mu$ and $\lambda=2-\mu$ M1
+$\mu=\tfrac32$, $\lambda=\tfrac12$ A1
+$z$: $k+\tfrac12=2\times\tfrac32$ M1
+$k=\dfrac52$ A1
+
+@sa 3
+(AHL) The line $L$ in two dimensions has Cartesian equation $3x-2y=6$.
+(a) Find a vector equation of $L$. [2]
+(b) [Calculator] Find the acute angle between $L$ and the $x$-axis. [1]
+= (a) $(2,0)$ is on $L$ and the gradient is $\tfrac32$, so a direction is $\begin{pmatrix}2\\3\end{pmatrix}$ A1
+$\mathbf{r}=\begin{pmatrix}2\\0\end{pmatrix}+t\begin{pmatrix}2\\3\end{pmatrix}$ A1
+(b) $\tan^{-1}\tfrac32=56.3^\circ$ A1
+
+@sa 3
+(AHL) [No calculator] Show that the line $L:\ \mathbf{r}=\begin{pmatrix}1\\1\\1\end{pmatrix}+t\begin{pmatrix}2\\-1\\3\end{pmatrix}$ and the line $M:\ \dfrac{x-3}{-4}=\dfrac{y}{2}=\dfrac{z-4}{-6}$ are the same line.
+= Direction of $M$ is $\begin{pmatrix}-4\\2\\-6\end{pmatrix}=-2\begin{pmatrix}2\\-1\\3\end{pmatrix}$, so the lines are parallel A1
+$(3,0,4)$ lies on $M$; on $L$, $t=1$ gives $(3,0,4)$ M1
+Parallel lines with a common point coincide R1 AG
+
+@st 12 Two intersecting lines
+(AHL) The lines $L_1:\ \mathbf{r}=\begin{pmatrix}1\\-1\\2\end{pmatrix}+\lambda\begin{pmatrix}2\\1\\-2\end{pmatrix}$ and $L_2:\ \mathbf{r}=\begin{pmatrix}1\\-2\\6\end{pmatrix}+\mu\begin{pmatrix}1\\1\\-3\end{pmatrix}$ are given.
+(a) [No calculator] Show that $L_1$ and $L_2$ intersect at the point $P(3,0,0)$. [4]
+(b) [Calculator] Find the acute angle $\theta$ between the lines. [3]
+(c) The point $Q$ on $L_1$ has $\lambda=4$. Find the coordinates of $Q$ and the distance $PQ$. [2]
+(d) Hence find the shortest distance from $Q$ to $L_2$. [3]
+= (a) $1+2\lambda=1+\mu$, $-1+\lambda=-2+\mu$ M1
+Subtracting: $2+\lambda=3$, so $\lambda=1$, $\mu=2$ A1
+$z$: $2-2=0$ and $6-6=0$, consistent R1
+$\lambda=1$ gives $(3,0,0)$ A1 AG
+(b) $\cos\theta=\dfrac{|2+1+6|}{3\sqrt{11}}=\dfrac{3}{\sqrt{11}}$ M1A1
+$\theta=25.2^\circ$ A1
+(c) $Q(9,\ 3,\ -6)$ A1; $PQ=\sqrt{36+9+36}=9$ A1
+(d) The shortest distance is $PQ\sin\theta$ M1
+$=9\times\sqrt{1-\tfrac{9}{11}}=9\sqrt{\tfrac{2}{11}}$ A1
+$=3.84$ A1 (exactly $\tfrac{9\sqrt{22}}{11}$)
+
+@st 11 Two drones
+(AHL) Two drones fly in straight lines at constant velocities. Distances are in kilometres and $t$ is the time in hours after 09:00. The position vectors of drones $A$ and $B$ are $\mathbf{r}_A=\begin{pmatrix}1\\2\\0\end{pmatrix}+t\begin{pmatrix}3\\0\\1\end{pmatrix}$ and $\mathbf{r}_B=\begin{pmatrix}-5\\4\\2\end{pmatrix}+t\begin{pmatrix}4\\1\\0\end{pmatrix}$.
+(a) [Calculator] Find the speed of drone $B$. [1]
+(b) [No calculator] Show that the paths of the two drones are skew lines. [4]
+(c) [No calculator] Show that the square of the distance between the drones at time $t$ is $3t^2-12t+44$. [3]
+(d) Hence find the time at which the drones are closest, and the minimum distance between them. [3]
+= (a) $\sqrt{16+1+0}=\sqrt{17}=4.12\ \text{km h}^{-1}$ A1
+(b) Paths: $\begin{pmatrix}1+3s\\2\\s\end{pmatrix}$ and $\begin{pmatrix}-5+4u\\4+u\\2\end{pmatrix}$, with different parameters M1
+Directions not parallel R1
+$y$: $2=4+u\Rightarrow u=-2$; $z$: $s=2$ A1
+$x$: $1+6=7$ but $-5-8=-13$; inconsistent, so the paths are skew R1
+(c) $\mathbf{r}_B-\mathbf{r}_A=\begin{pmatrix}t-6\\t+2\\2-t\end{pmatrix}$ M1A1
+$(t-6)^2+(t+2)^2+(2-t)^2=3t^2-12t+44$ A1 AG
+(d) $3(t-2)^2+32$, least at $t=2$, i.e. 11:00 M1A1
+Minimum distance $\sqrt{32}=4\sqrt2=5.66$ km A1
+Note: the drones use the same parameter $t$, but in (b) the paths must use independent parameters.
+
+@st 12 The common perpendicular of two skew lines
+(AHL) [No calculator] The lines $L_1:\ \mathbf{r}=\begin{pmatrix}1\\0\\0\end{pmatrix}+s\begin{pmatrix}1\\1\\0\end{pmatrix}$ and $L_2:\ \mathbf{r}=\begin{pmatrix}0\\0\\2\end{pmatrix}+t\begin{pmatrix}0\\1\\1\end{pmatrix}$ are given.
+(a) Show that $L_1$ and $L_2$ are skew. [4]
+(b) $P$ on $L_1$ and $Q$ on $L_2$ are such that $PQ$ is perpendicular to both lines. Write down $\overrightarrow{PQ}$ in terms of $s$ and $t$. [1]
+(c) Find the values of $s$ and $t$. [4]
+(d) Hence find the shortest distance between $L_1$ and $L_2$. [3]
+= (a) Directions are not parallel R1
+$1+s=0$, $s=t$, $0=2+t$ M1
+First two give $s=t=-1$ A1; third gives $t=-2$, contradiction, so skew R1
+(b) $\overrightarrow{PQ}=\begin{pmatrix}-1-s\\t-s\\2+t\end{pmatrix}$ A1
+(c) $\overrightarrow{PQ}\cdot\begin{pmatrix}1\\1\\0\end{pmatrix}=0$: $-1-2s+t=0$ M1
+$\overrightarrow{PQ}\cdot\begin{pmatrix}0\\1\\1\end{pmatrix}=0$: $2t-s+2=0$ A1
+Solving: $t=1+2s$, $2+4s-s+2=0$ M1
+$s=-\dfrac43$, $t=-\dfrac53$ A1
+(d) $\overrightarrow{PQ}=\begin{pmatrix}\tfrac13\\-\tfrac13\\\tfrac13\end{pmatrix}$ M1A1
+Shortest distance $=\dfrac{1}{\sqrt3}=\dfrac{\sqrt3}{3}$ A1
+
+@st 8 A laser beam
+(AHL) [No calculator] A laser beam travels along the line $\mathbf{r}=\begin{pmatrix}2\\-1\\5\end{pmatrix}+t\begin{pmatrix}1\\2\\-2\end{pmatrix}$ in a room. The floor is the plane $z=0$ and one wall is the plane $y=0$.
+(a) Find the point $W$ where the beam crosses the wall $y=0$. [2]
+(b) Find the point $F$ where the beam reaches the floor. [2]
+(c) Find the distance $WF$. [2]
+(d) Find the angle between the beam and the vertical direction $\begin{pmatrix}0\\0\\1\end{pmatrix}$. [2]
+= (a) $-1+2t=0\Rightarrow t=\tfrac12$ M1; $W\left(\tfrac52,\ 0,\ 4\right)$ A1
+(b) $5-2t=0\Rightarrow t=\tfrac52$ M1; $F\left(\tfrac92,\ 4,\ 0\right)$ A1
+(c) $\overrightarrow{WF}=2\begin{pmatrix}1\\2\\-2\end{pmatrix}$ M1, $WF=2\times3=6$ A1
+(d) $\cos\phi=\dfrac{-2}{3}$ M1; $\phi=\cos^{-1}\left(-\tfrac23\right)$, i.e. the beam makes an acute angle of $\cos^{-1}\tfrac23$ ($48.2^\circ$) with the downward vertical A1
+Accept $131.8^\circ$ with the upward vertical.
+
+@st 9 Interception at sea
+(AHL) [Calculator] Positions are in kilometres relative to a lighthouse $O$, with $\begin{pmatrix}1\\0\end{pmatrix}$ east and $\begin{pmatrix}0\\1\end{pmatrix}$ north; $t$ is in hours. A cargo ship has position $\mathbf{r}_C=t\begin{pmatrix}4\\3\end{pmatrix}$. At $t=0$ a patrol boat leaves the point $(20,0)$ with constant velocity $\mathbf{v}$.
+(a) Find the position of the cargo ship at $t=2$. [1]
+(b) Find $\mathbf{v}$ so that the patrol boat meets the cargo ship at $t=2$, and find the patrol boat's speed. [3]
+(c) The patrol boat instead travels with velocity $\begin{pmatrix}-6\\0\end{pmatrix}$. Show that the square of the distance between the boats is $109t^2-400t+400$, and find the minimum distance between them. [5]
+= (a) $\begin{pmatrix}8\\6\end{pmatrix}$ A1
+(b) $\begin{pmatrix}20\\0\end{pmatrix}+2\mathbf{v}=\begin{pmatrix}8\\6\end{pmatrix}$ M1, $\mathbf{v}=\begin{pmatrix}-6\\3\end{pmatrix}$ A1
+Speed $=\sqrt{45}=6.71\ \text{km h}^{-1}$ A1
+(c) $\mathbf{r}_C-\mathbf{r}_P=\begin{pmatrix}4t-20+6t\\3t\end{pmatrix}=\begin{pmatrix}10t-20\\3t\end{pmatrix}$ M1A1
+$d^2=(10t-20)^2+9t^2=109t^2-400t+400$ A1 AG
+Minimum at $t=\dfrac{400}{218}=1.83$ h M1
+$d_{\min}=\sqrt{33.03}=5.75$ km A1
+
+@st 15 Investigation: the medians of a triangle
+(AHL) [No calculator] A median of a triangle joins a vertex to the midpoint of the opposite side. Consider the triangle with vertices $A(2,1,0)$, $B(4,5,2)$ and $C(0,3,4)$.
+(a) Find the midpoints $M_A$ of $BC$ and $M_B$ of $AC$. [2]
+(b) Find vector equations of the medians $AM_A$ and $BM_B$, and find their point of intersection $G$. [5]
+(c) Show that $G$ also lies on the third median, from $C$ to the midpoint of $AB$. [2]
+(d) Show that $G$ is the point with position vector $\tfrac13(\mathbf{a}+\mathbf{b}+\mathbf{c})$, and that $AG:GM_A=2:1$. [2]
+(e) For a general triangle with vertices of position vectors $\mathbf{a}$, $\mathbf{b}$, $\mathbf{c}$, prove that the point dividing each median in the ratio $2:1$ from the vertex is $\tfrac13(\mathbf{a}+\mathbf{b}+\mathbf{c})$, and hence that the three medians of any triangle are concurrent. [4]
+= (a) $M_A(2,4,3)$ A1; $M_B(1,2,2)$ A1
+(b) $AM_A$: $\mathbf{r}=\begin{pmatrix}2\\1\\0\end{pmatrix}+\lambda\begin{pmatrix}0\\3\\3\end{pmatrix}$ A1; $BM_B$: $\mathbf{r}=\begin{pmatrix}4\\5\\2\end{pmatrix}+\mu\begin{pmatrix}-3\\-3\\0\end{pmatrix}$ A1
+$x$: $2=4-3\mu\Rightarrow\mu=\tfrac23$; $z$: $3\lambda=2\Rightarrow\lambda=\tfrac23$ M1A1
+Check $y$: $1+2=3$ and $5-2=3$; $G(2,3,2)$ A1
+(c) Midpoint of $AB$ is $(3,3,1)$; $\overrightarrow{CG}=\begin{pmatrix}2\\0\\-2\end{pmatrix}$ and $\overrightarrow{C M_C}=\begin{pmatrix}3\\0\\-3\end{pmatrix}$ M1
+$\overrightarrow{CG}=\tfrac23\overrightarrow{CM_C}$, so $G$ is on the third median A1
+(d) $\tfrac13(2+4+0,\ 1+5+3,\ 0+2+4)=(2,3,2)$ A1; $\lambda=\tfrac23$ means $AG=\tfrac23AM_A$, so $AG:GM_A=2:1$ A1
+(e) $\mathbf{m}_A=\tfrac12(\mathbf{b}+\mathbf{c})$; the point is $\mathbf{a}+\tfrac23\left(\tfrac12(\mathbf{b}+\mathbf{c})-\mathbf{a}\right)$ M1
+$=\tfrac13\mathbf{a}+\tfrac13\mathbf{b}+\tfrac13\mathbf{c}$ A1
+The expression is symmetric in $\mathbf{a}$, $\mathbf{b}$, $\mathbf{c}$, so the same point is obtained on every median R1
+Hence all three medians pass through $\tfrac13(\mathbf{a}+\mathbf{b}+\mathbf{c})$ R1

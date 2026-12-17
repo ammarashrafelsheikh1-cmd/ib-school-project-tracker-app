@@ -1,0 +1,248 @@
+title: Circular functions, graphs, modelling and inverse trigonometric functions
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 3.7 and AHL 3.9–3.10: graphs of $\sin$, $\cos$ and $\tan$, amplitude, period, phase and vertical shift, transformations and periodic models; questions marked (AHL) use inverse trigonometric functions and symmetry properties. Angles are in radians unless stated. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given.
+intro: For $y=a\sin\big(b(x-c)\big)+d$ (or with $\cos$), with $a,b>0$: amplitude $a$, period $\dfrac{2\pi}{b}$, horizontal shift $c$ to the right, principal axis $y=d$; maximum $d+a$ and minimum $d-a$.
+intro: $y=\tan\big(b(x-c)\big)$ has period $\dfrac{\pi}{b}$ and vertical asymptotes where the argument equals $\dfrac{\pi}{2}+k\pi$.
+intro: To build a model from data: $d=\dfrac{\max+\min}{2}$, $a=\dfrac{\max-\min}{2}$, $b=\dfrac{2\pi}{\text{period}}$; choose $c$ from the position of a maximum (for $\cos$) or of a point on the principal axis where the graph is rising (for $\sin$).
+intro: (AHL) $\arcsin x$: domain $[-1,1]$, range $\left[-\tfrac{\pi}{2},\tfrac{\pi}{2}\right]$; $\arccos x$: domain $[-1,1]$, range $[0,\pi]$; $\arctan x$: domain $\mathbb{R}$, range $\left]-\tfrac{\pi}{2},\tfrac{\pi}{2}\right[$.
+intro: (AHL) Symmetry: $\sin(\pi-\theta)=\sin\theta$, $\cos(-\theta)=\cos\theta$, $\sin(-\theta)=-\sin\theta$, $\cos\left(\tfrac{\pi}{2}-\theta\right)=\sin\theta$, $\sin(\pi+\theta)=-\sin\theta$, $\tan(\pi+\theta)=\tan\theta$.
+
+@mc
+[No calculator] What is the period of $y=3\sin(4x-\pi)+2$?
+A. $\dfrac{\pi}{4}$
+B. $\dfrac{\pi}{2}$
+C. $2\pi$
+D. $8\pi$
+= B | The period of $\sin(bx+k)$ is $\dfrac{2\pi}{b}=\dfrac{2\pi}{4}=\dfrac{\pi}{2}$; the phase shift, amplitude and vertical shift do not change it. $\tfrac{\pi}{4}$ is the size of the horizontal shift ($4x-\pi=4(x-\tfrac{\pi}{4})$), $2\pi$ ignores the factor $4$, and $8\pi$ multiplies by $4$ instead of dividing.
+
+@mc
+[No calculator] What is the range of $y=5-2\cos(3x)$?
+A. $-7\leq y\leq-3$
+B. $-2\leq y\leq2$
+C. $2\leq y\leq8$
+D. $3\leq y\leq7$
+= D | $-1\leq\cos3x\leq1$, so $-2\leq-2\cos3x\leq2$ and $3\leq y\leq7$. $-2\leq y\leq2$ ignores the vertical shift $5$, $2\leq y\leq8$ uses the $3$ inside the cosine as the amplitude, and $-7\leq y\leq-3$ comes from sign errors in the shift.
+
+@mc
+[No calculator] The graph of a function has a maximum point at $\left(\tfrac{\pi}{6},7\right)$, and the next minimum point to its right is $\left(\tfrac{2\pi}{3},1\right)$. Which equation could describe the graph?
+A. $y=3\cos\left(2\left(x-\tfrac{\pi}{6}\right)\right)+4$
+B. $y=3\cos\left(2\left(x+\tfrac{\pi}{6}\right)\right)+4$
+C. $y=6\cos\left(2\left(x-\tfrac{\pi}{6}\right)\right)+4$
+D. $y=3\cos\left(4\left(x-\tfrac{\pi}{6}\right)\right)+4$
+= A | The principal axis is $y=\tfrac{7+1}{2}=4$ and the amplitude is $\tfrac{7-1}{2}=3$. Maximum to minimum is half a period, $\tfrac{2\pi}{3}-\tfrac{\pi}{6}=\tfrac{\pi}{2}$, so the period is $\pi$ and $b=2$. A cosine curve starts at a maximum, so it is shifted $\tfrac{\pi}{6}$ to the right. The amplitude $6$ uses the full height from minimum to maximum, $b=4$ treats the half period as the whole period, and $x+\tfrac{\pi}{6}$ shifts the graph the wrong way.
+
+@mc
+(AHL) [No calculator] What is the value of $\arccos\left(\cos\left(-\dfrac{2\pi}{3}\right)\right)$?
+A. $-\dfrac{2\pi}{3}$
+B. $\dfrac{\pi}{3}$
+C. $\dfrac{2\pi}{3}$
+D. $\dfrac{4\pi}{3}$
+= C | $\cos\left(-\tfrac{2\pi}{3}\right)=\cos\tfrac{2\pi}{3}=-\tfrac12$, and $\arccos\left(-\tfrac12\right)$ is the angle in $[0,\pi]$ with cosine $-\tfrac12$, namely $\tfrac{2\pi}{3}$. $-\tfrac{2\pi}{3}$ assumes the functions simply cancel, but it lies outside the range of $\arccos$; $\tfrac{\pi}{3}$ has cosine $+\tfrac12$; $\tfrac{4\pi}{3}$ has the right cosine but lies outside $[0,\pi]$.
+
+@mc
+(AHL) What is the largest possible domain of $f(x)=\arccos(2x-1)$?
+A. $0\leq x\leq1$
+B. $-1\leq x\leq1$
+C. $0\leq x\leq\pi$
+D. $-1\leq x\leq0$
+= A | $\arccos$ needs its input in $[-1,1]$: $-1\leq2x-1\leq1$ gives $0\leq2x\leq2$, so $0\leq x\leq1$. $-1\leq x\leq1$ is the domain of $\arccos x$ itself, $0\leq x\leq\pi$ confuses the domain with the range of $\arccos$, and $-1\leq x\leq0$ comes from subtracting $1$ instead of adding it.
+
+@mc
+(AHL) [No calculator] Given that $\sin\theta=k$, what is the value of $\sin(\pi-\theta)+\cos\left(\dfrac{\pi}{2}+\theta\right)$?
+A. $-2k$
+B. $0$
+C. $k$
+D. $2k$
+= B | $\sin(\pi-\theta)=\sin\theta=k$ and $\cos\left(\tfrac{\pi}{2}+\theta\right)=-\sin\theta=-k$, so the sum is $0$. $2k$ takes $\cos\left(\tfrac{\pi}{2}+\theta\right)=+\sin\theta$, $-2k$ takes $\sin(\pi-\theta)=-\sin\theta$ as well, and $k$ treats the cosine term as zero.
+
+@sa 4
+[No calculator] Let $f(x)=-2\sin(3x)+1$.
+(a) Write down the amplitude and the period of $f$. [2]
+(b) Find the maximum value of $f$ and the smallest positive value of $x$ at which it occurs. [2]
+= (a) Amplitude $2$ A1; period $\dfrac{2\pi}{3}$ A1
+(b) Maximum $=3$, when $\sin3x=-1$ A1
+$3x=\dfrac{3\pi}{2}$, so $x=\dfrac{\pi}{2}$ A1
+
+@sa 4
+Describe a sequence of transformations that maps the graph of $y=\cos x$ onto the graph of $y=4\cos\left(2x+\tfrac{\pi}{3}\right)-1$.
+= Write $2x+\tfrac{\pi}{3}=2\left(x+\tfrac{\pi}{6}\right)$ M1
+Horizontal stretch with scale factor $\tfrac12$ A1
+then horizontal translation of $\tfrac{\pi}{6}$ to the left A1 (the order matters: translating by $\tfrac{\pi}{3}$ to the left first and then stretching also works)
+Vertical stretch with scale factor $4$, then vertical translation of $1$ down A1
+Accept equivalent orders that give the same final graph.
+
+@sa 6
+[Calculator] The depth of water in a harbour, $d$ metres, $t$ hours after midnight, is modelled by $d(t)=6+2.5\cos\left(\dfrac{\pi t}{6}\right)$, $0\leq t\leq24$.
+(a) Write down the maximum depth and the first time it occurs. [2]
+(b) Find the depth at 2:30 am. [1]
+(c) A boat needs a depth of at least $5$ m. Find, in hours to 3 s.f., the length of time between midnight and noon when the boat cannot use the harbour. [3]
+= (a) $8.5$ m A1 at midnight ($t=0$) A1
+(b) $d(2.5)=6.65$ m A1
+(c) $6+2.5\cos\dfrac{\pi t}{6}<5\Rightarrow\cos\dfrac{\pi t}{6}<-0.4$ M1
+$t=3.786$ and $t=8.214$ A1
+Time $=4.43$ hours A1
+
+@sa 5
+[No calculator] The function $f(x)=a\sin(bx)+c$, where $a,b>0$, has period $4\pi$, maximum value $9$ and minimum value $-3$.
+(a) Find the values of $a$, $b$ and $c$. [3]
+(b) Find the smallest positive value of $x$ for which $f(x)=0$. [2]
+= (a) $a=\dfrac{9-(-3)}{2}=6$ A1; $c=\dfrac{9+(-3)}{2}=3$ A1; $\dfrac{2\pi}{b}=4\pi\Rightarrow b=\dfrac12$ A1
+(b) $6\sin\dfrac{x}{2}=-3\Rightarrow\sin\dfrac{x}{2}=-\dfrac12$ M1
+$\dfrac{x}{2}=\dfrac{7\pi}{6}$ (the first positive solution), so $x=\dfrac{7\pi}{3}$ A1
+
+@sa 4
+(AHL) [No calculator] Find the exact value of
+(a) $\sin\left(\arccos\left(-\dfrac35\right)\right)$ [2]
+(b) $\tan\left(\arcsin\dfrac13\right)$ [2]
+= (a) Let $\alpha=\arccos\left(-\tfrac35\right)$, so $\tfrac{\pi}{2}<\alpha<\pi$ and $\sin\alpha\geq0$ M1
+$\sin\alpha=\sqrt{1-\tfrac{9}{25}}=\dfrac45$ A1
+(b) Let $\beta=\arcsin\tfrac13$, in the first quadrant; $\cos\beta=\sqrt{1-\tfrac19}=\dfrac{2\sqrt2}{3}$ M1
+$\tan\beta=\dfrac{1/3}{2\sqrt2/3}=\dfrac{1}{2\sqrt2}=\dfrac{\sqrt2}{4}$ A1
+
+@sa 4
+(AHL) [No calculator] Show that $\arctan\dfrac12+\arctan\dfrac13=\dfrac{\pi}{4}$.
+= Let $A=\arctan\tfrac12$ and $B=\arctan\tfrac13$ M1
+$\tan(A+B)=\dfrac{\tfrac12+\tfrac13}{1-\tfrac12\times\tfrac13}=\dfrac{5/6}{5/6}=1$ A1
+$0<A<\tfrac{\pi}{4}$ and $0<B<\tfrac{\pi}{4}$, so $0<A+B<\tfrac{\pi}{2}$ R1
+The only angle in this interval with tangent $1$ is $\tfrac{\pi}{4}$, so $A+B=\tfrac{\pi}{4}$ A1 AG
+
+@sa 5
+(AHL) Let $f(x)=\arcsin(x-1)$.
+(a) Find the largest possible domain of $f$, and write down its range. [3]
+(b) Find an expression for $f^{-1}(x)$, stating its domain. [2]
+= (a) $-1\leq x-1\leq1$ M1, so $0\leq x\leq2$ A1
+Range: $-\dfrac{\pi}{2}\leq f(x)\leq\dfrac{\pi}{2}$ A1
+(b) $y=\arcsin(x-1)\Rightarrow x=1+\sin y$, so $f^{-1}(x)=1+\sin x$ A1
+Domain of $f^{-1}$: $-\dfrac{\pi}{2}\leq x\leq\dfrac{\pi}{2}$ A1
+
+@sa 4
+(AHL) [No calculator] Let $s=\sin\dfrac{\pi}{5}$. Express each of the following in terms of $s$.
+(a) $\sin\dfrac{4\pi}{5}$ [1]
+(b) $\cos\dfrac{3\pi}{10}$ [1]
+(c) $\sin\dfrac{6\pi}{5}$ [1]
+(d) $\cos\dfrac{7\pi}{10}$ [1]
+= (a) $\sin\left(\pi-\tfrac{\pi}{5}\right)=s$ A1
+(b) $\cos\left(\tfrac{\pi}{2}-\tfrac{\pi}{5}\right)=s$ A1
+(c) $\sin\left(\pi+\tfrac{\pi}{5}\right)=-s$ A1
+(d) $\cos\left(\tfrac{\pi}{2}+\tfrac{\pi}{5}\right)=-s$ A1
+
+@sa 3
+[No calculator] Let $g(x)=\tan(2x)$, $0<x<\pi$.
+(a) Write down the period of $g$. [1]
+(b) Find the equations of the vertical asymptotes of the graph of $g$. [2]
+= (a) $\dfrac{\pi}{2}$ A1
+(b) $2x=\dfrac{\pi}{2}$ or $\dfrac{3\pi}{2}$ M1
+$x=\dfrac{\pi}{4}$ and $x=\dfrac{3\pi}{4}$ A1
+
+@sa 5
+[Calculator] In a northern city, the number of hours of daylight on day $t$ of the year is modelled by $H(t)=12+3.2\sin\left(\dfrac{2\pi(t-80)}{365}\right)$, where $t=1$ is 1 January.
+(a) Find the maximum number of hours of daylight and the day on which it occurs. [2]
+(b) Find the number of days in the year on which the model predicts more than $14$ hours of daylight. [3]
+= (a) $15.2$ hours A1 when $\dfrac{2\pi(t-80)}{365}=\dfrac{\pi}{2}$, i.e. $t=171.25$, day $171$ A1
+(b) $3.2\sin\left(\dfrac{2\pi(t-80)}{365}\right)>2$ M1
+$t=119.2$ and $t=223.3$ A1
+About $104$ days (accept $104$ or $105$, from days $120$ to $223$) A1
+
+@st 11 A Ferris wheel
+[Calculator] A Ferris wheel has diameter $40$ m and its centre is $23$ m above the ground. It turns at a constant rate, making one revolution every $8$ minutes. A passenger boards at the lowest point at $t=0$. Their height above the ground after $t$ minutes is $h(t)=a-b\cos(ct)$.
+(a) Write down the minimum and maximum heights of the passenger. [2]
+(b) Find the values of $a$, $b$ and $c$. [3]
+(c) Find the height of the passenger after $3$ minutes. [2]
+(d) Find the length of time, in each revolution, for which the passenger is more than $33$ m above the ground. Give your answer in minutes and seconds. [4]
+= (a) Minimum $3$ m A1; maximum $43$ m A1
+(b) $a=23$ A1; $b=20$ A1; $c=\dfrac{2\pi}{8}=\dfrac{\pi}{4}$ A1
+(c) $h(3)=23-20\cos\dfrac{3\pi}{4}$ M1 $=37.1$ m A1
+(d) $23-20\cos\dfrac{\pi t}{4}>33\Rightarrow\cos\dfrac{\pi t}{4}<-\dfrac12$ M1
+$\dfrac{2\pi}{3}<\dfrac{\pi t}{4}<\dfrac{4\pi}{3}$ A1
+$\dfrac83<t<\dfrac{16}{3}$ A1
+Time $=\dfrac83$ min $=2$ min $40$ s A1
+
+@st 10 Modelling monthly temperature
+[Calculator] In a coastal town the mean daily maximum temperature is highest in July, at $31^\circ$C, and lowest in January, at $9^\circ$C. Let $t$ be the month number, with $t=1$ for January. The temperature is modelled by $T(t)=a\cos\big(b(t-c)\big)+d$, where $a,b>0$ and $0\leq c<12$.
+(a) Find the values of $a$, $b$, $c$ and $d$. [4]
+(b) Use the model to predict the mean daily maximum temperature in April. [1]
+(c) Find the length of time, in months, for which the model predicts temperatures above $25^\circ$C. [3]
+(d) Suggest one reason why this model may not be suitable for predicting individual daily temperatures. [2]
+= (a) $a=\dfrac{31-9}{2}=11$ A1; $d=\dfrac{31+9}{2}=20$ A1
+Period $12$ months, so $b=\dfrac{2\pi}{12}=\dfrac{\pi}{6}$ A1; maximum at $t=7$, so $c=7$ A1
+(b) $T(4)=20+11\cos\left(-\dfrac{\pi}{2}\right)=20^\circ$C A1
+(c) $11\cos\left(\dfrac{\pi(t-7)}{6}\right)+20>25$ M1
+$t=4.90$ and $t=9.10$ A1
+About $4.20$ months A1
+(d) Any two reasonable points, e.g.: the model gives a smooth average, but daily temperatures vary randomly with the weather R1; real seasonal cycles need not be symmetric about July R1
+
+@st 10 Combining sine and cosine
+(AHL) Let $f(x)=3\sin x+4\cos x$, $0\leq x\leq2\pi$.
+(a) Use a compound angle identity to show that $f(x)$ can be written as $R\sin(x+\alpha)$, where $R=5$ and $\tan\alpha=\tfrac43$, with $0<\alpha<\tfrac{\pi}{2}$. [4]
+(b) [Calculator] Find the value of $\alpha$ to 3 s.f., and hence write down the maximum value of $f$ and the value of $x$ at which it occurs. [3]
+(c) [Calculator] Solve the equation $f(x)=2.5$. [3]
+= (a) $R\sin(x+\alpha)=R\sin x\cos\alpha+R\cos x\sin\alpha$ M1
+Comparing coefficients: $R\cos\alpha=3$, $R\sin\alpha=4$ A1
+$R^2=9+16$, $R=5$ A1; $\tan\alpha=\dfrac43$ A1 AG
+(b) $\alpha=0.927$ A1
+Maximum value $5$ A1 at $x+\alpha=\dfrac{\pi}{2}$, $x=0.644$ A1
+(c) $\sin(x+\alpha)=\dfrac12$, with $0.927\leq x+\alpha\leq7.21$ M1
+$x+\alpha=\dfrac{5\pi}{6}$ or $\dfrac{13\pi}{6}$ A1
+$x=1.69$ or $x=5.88$ A1
+
+@st 9 Inverse sine and inverse cosine together
+(AHL) [No calculator] Let $f(x)=\arcsin x$ and $g(x)=\arccos x$, for $-1\leq x\leq1$.
+(a) Write down $f(0)$, $g(0)$, $f(1)$ and $g(1)$. [2]
+(b) By considering $\theta=\arcsin x$ and the identity $\cos\left(\tfrac{\pi}{2}-\theta\right)=\sin\theta$, show that $f(x)+g(x)=\dfrac{\pi}{2}$ for all $x$ in the domain. [4]
+(c) Hence solve the equation $\arcsin x=2\arccos x$. [3]
+= (a) $f(0)=0$, $g(0)=\tfrac{\pi}{2}$ A1; $f(1)=\tfrac{\pi}{2}$, $g(1)=0$ A1
+(b) Let $\theta=\arcsin x$, so $\sin\theta=x$ and $-\tfrac{\pi}{2}\leq\theta\leq\tfrac{\pi}{2}$ M1
+$\cos\left(\tfrac{\pi}{2}-\theta\right)=\sin\theta=x$ A1
+$0\leq\tfrac{\pi}{2}-\theta\leq\pi$, which is the range of $\arccos$ R1
+so $\arccos x=\tfrac{\pi}{2}-\theta$, giving $\arcsin x+\arccos x=\tfrac{\pi}{2}$ A1 AG
+(c) $\arcsin x=2\left(\tfrac{\pi}{2}-\arcsin x\right)$ M1
+$3\arcsin x=\pi$, $\arcsin x=\dfrac{\pi}{3}$ A1
+$x=\dfrac{\sqrt3}{2}$ A1
+
+@st 9 A rotating beam
+[Calculator] A lighthouse $L$ is $50$ m from a long straight sea wall. The nearest point of the wall to $L$ is $N$. A beam from $L$ rotates at a constant rate, making one complete turn every $20$ seconds. At time $t=0$ the beam points at $N$. While the beam points at the wall, the spot of light on the wall is $x$ m from $N$, where $x=50\tan\left(\dfrac{\pi t}{10}\right)$.
+(a) Explain why the angle between the beam and $LN$ at time $t$ is $\dfrac{\pi t}{10}$ radians. [2]
+(b) Find the time at which the spot is first $50$ m from $N$. [2]
+(c) Find the distance of the spot from $N$ when $t=4$. [1]
+(d) Write down the equation of the vertical asymptote of the graph of $x$ against $t$ for $0\leq t<10$, and interpret it in context. [2]
+(e) State the length of time in each turn for which the spot of light is on the wall. [2]
+= (a) One turn is $2\pi$ radians in $20$ s M1, so the angle is $\dfrac{2\pi}{20}t=\dfrac{\pi t}{10}$ A1 AG
+(b) $\tan\dfrac{\pi t}{10}=1$ M1, $t=2.5$ s A1
+(c) $x=50\tan(0.4\pi)=154$ m A1
+(d) $t=5$ A1: the beam becomes parallel to the wall, so the spot moves off to infinity R1
+(e) The beam hits the wall only while the angle with $LN$ is less than $\tfrac{\pi}{2}$ either side M1
+$-5<t<5$ in each $20$ s turn, so $10$ seconds A1
+
+@st 8 Modelling blood pressure
+[Calculator] The pressure in an artery, $P$ mmHg, $t$ seconds after a measurement starts, is modelled by $P(t)=100+20\sin\left(\dfrac{5\pi t}{2}\right)$.
+(a) Write down the maximum and minimum pressure. [2]
+(b) Find the period of the model, and hence the pulse rate in beats per minute. [3]
+(c) Find the total time in the first $2$ seconds for which $P>115$. [3]
+= (a) Maximum $120$ A1; minimum $80$ A1
+(b) Period $=\dfrac{2\pi}{5\pi/2}=0.8$ s M1A1
+Pulse $=\dfrac{60}{0.8}=75$ beats per minute A1
+(c) $\sin\left(\dfrac{5\pi t}{2}\right)>0.75$ M1
+In the first cycle: $0.1080<t<0.2920$, giving $0.1840$ s per cycle A1
+$2$ s $=2.5$ periods; the third cycle begins at $t=1.6$ and its interval above $115$, $1.708<t<1.892$, ends before $t=2$, so there are $3$ full intervals: $3\times0.1840=0.552$ s A1
+
+@st 16 Investigation: the graph of $y=\arcsin(\sin x)$
+(AHL) [No calculator] Let $h(x)=\arcsin(\sin x)$, for $-\pi\leq x\leq2\pi$.
+(a) Find $h\left(\tfrac{\pi}{6}\right)$, $h\left(\tfrac{5\pi}{6}\right)$, $h(\pi)$ and $h\left(\tfrac{7\pi}{6}\right)$. [3]
+(b) Explain why $h(x)=x$ for $-\tfrac{\pi}{2}\leq x\leq\tfrac{\pi}{2}$, but not for all $x$. [2]
+(c) Show that $h(x)=\pi-x$ for $\tfrac{\pi}{2}\leq x\leq\tfrac{3\pi}{2}$. [3]
+(d) Find an expression for $h(x)$ for $\tfrac{3\pi}{2}\leq x\leq2\pi$, and one for $-\pi\leq x\leq-\tfrac{\pi}{2}$. [3]
+(e) Describe the shape of the graph of $h$, and state its range and its period. [3]
+(f) Solve $h(x)=\tfrac12$ for $-\pi\leq x\leq2\pi$. [2]
+= (a) $h\left(\tfrac{\pi}{6}\right)=\tfrac{\pi}{6}$, $h\left(\tfrac{5\pi}{6}\right)=\arcsin\tfrac12=\tfrac{\pi}{6}$ A1
+$h(\pi)=\arcsin0=0$ A1; $h\left(\tfrac{7\pi}{6}\right)=\arcsin\left(-\tfrac12\right)=-\tfrac{\pi}{6}$ A1
+(b) $\arcsin$ returns values only in $\left[-\tfrac{\pi}{2},\tfrac{\pi}{2}\right]$, where it undoes $\sin$ R1
+for other $x$, e.g. $x=\tfrac{5\pi}{6}$, $h(x)\neq x$ R1
+(c) $\sin x=\sin(\pi-x)$ M1
+For $\tfrac{\pi}{2}\leq x\leq\tfrac{3\pi}{2}$: $-\tfrac{\pi}{2}\leq\pi-x\leq\tfrac{\pi}{2}$ R1
+so $h(x)=\arcsin(\sin(\pi-x))=\pi-x$ A1 AG
+(d) $\sin x=\sin(x-2\pi)$ with $-\tfrac{\pi}{2}\leq x-2\pi\leq0$, so $h(x)=x-2\pi$ M1A1
+For $-\pi\leq x\leq-\tfrac{\pi}{2}$: $\sin x=\sin(-\pi-x)$ with $-\tfrac{\pi}{2}\leq-\pi-x\leq0$, so $h(x)=-\pi-x$ A1
+(e) A "zig-zag" (triangle wave) of straight segments with gradients $\pm1$ R1
+Range $-\tfrac{\pi}{2}\leq h(x)\leq\tfrac{\pi}{2}$ A1; period $2\pi$ A1
+(f) $x=\tfrac12$ and $x=\pi-\tfrac12$ A1 (from the pieces $h(x)=x$ and $h(x)=\pi-x$)
+The other pieces take only non-positive values, so there are no further solutions; $x=0.5$ or $x=2.64$ A1

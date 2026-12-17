@@ -1,0 +1,290 @@
+title: Reciprocal and rational functions
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL 2.8 (the reciprocal function and rational functions of the form (ax+b)/(cx+d)) and AHL 2.13 (rational functions with a quadratic numerator or denominator, oblique asymptotes). Questions marked (AHL) go beyond SL. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given.
+intro: $y=\dfrac1x$ has asymptotes $x=0$ and $y=0$, is self-inverse, and its graph is symmetric about $y=x$ and $y=-x$.
+intro: $y=\dfrac{ax+b}{cx+d}$ has vertical asymptote $x=-\dfrac dc$ and horizontal asymptote $y=\dfrac ac$; it can be written as $y=\dfrac ac+\dfrac{k}{cx+d}$, a transformation of $y=\dfrac1x$.
+intro: Find intercepts from $f(0)$ (the $y$-intercept) and from the zeros of the numerator (the $x$-intercepts).
+intro: (AHL) If the degree of the numerator is one more than the degree of the denominator, divide: $f(x)=mx+c+\dfrac{r}{x-p}$ gives the oblique asymptote $y=mx+c$.
+intro: (AHL) A factor common to the numerator and denominator gives a hole in the graph, not an asymptote.
+intro: (AHL) To find the range of $y=f(x)$, rearrange into a quadratic in $x$ and require the discriminant to be non-negative.
+
+@mc
+[No calculator] Find the equations of the asymptotes of the graph of $y=\dfrac{3x-2}{2x+5}$.
+A. $x=-\tfrac52$ and $y=\tfrac32$
+B. $x=\tfrac52$ and $y=\tfrac32$
+C. $x=-\tfrac52$ and $y=-\tfrac25$
+D. $x=\tfrac23$ and $y=\tfrac32$
+= A | The denominator is zero at $x=-\tfrac52$, and for large $|x|$ the function approaches the ratio of the leading coefficients, $\tfrac32$. A positive $\tfrac52$ is a sign slip in solving $2x+5=0$; $-\tfrac25$ divides the constants instead of the coefficients of $x$; $x=\tfrac23$ is the zero of the numerator, which gives the $x$-intercept, not an asymptote.
+
+@mc
+[No calculator] Find the $x$-intercept of the graph of $f(x)=2+\dfrac{4}{x-1}$.
+A. $-3$
+B. $-1$
+C. $1$
+D. $3$
+= B | $2+\dfrac{4}{x-1}=0\Rightarrow\dfrac{4}{x-1}=-2\Rightarrow x-1=-2$, so $x=-1$. $3$ comes from $x-1=2$ (dropping the minus sign); $1$ is the vertical asymptote, where $f$ is undefined; $-3$ comes from $x-1=-4$ (taking $-4$ instead of $-\tfrac42$).
+
+@mc
+The graph of a function of the form $y=\dfrac{ax+b}{x+c}$ has asymptotes $x=2$ and $y=-3$, and passes through the origin. Which function is it?
+A. $y=\dfrac{3x}{x-2}$
+B. $y=\dfrac{-3x}{x+2}$
+C. $y=\dfrac{-3x}{x-2}$
+D. $y=\dfrac{x-2}{-3x}$
+= C | The vertical asymptote $x=2$ needs denominator $x-2$; the horizontal asymptote $y=-3$ needs $a=-3$; passing through $(0,0)$ forces $b=0$. $\dfrac{3x}{x-2}$ has horizontal asymptote $y=3$; $\dfrac{-3x}{x+2}$ has its vertical asymptote at $x=-2$; $\dfrac{x-2}{-3x}$ is the reciprocal, with asymptotes $x=0$ and $y=-\tfrac13$.
+
+@mc
+(AHL) [No calculator] Find the equation of the oblique asymptote of the graph of $y=\dfrac{2x^2+3x-1}{x+1}$.
+A. $y=2x+3$
+B. $y=2x+1$
+C. $y=2x-1$
+D. $y=2x+5$
+= B | Dividing: $2x^2+3x-1=(x+1)(2x+1)-2$, so $y=2x+1-\dfrac{2}{x+1}$ and the fraction tends to $0$ as $|x|\to\infty$. $y=2x+3$ ignores the denominator and keeps the first two terms of the numerator; $y=2x+5$ adds instead of subtracting $2x$ at the first step of the division; $y=2x-1$ uses $x-1$ as the divisor.
+
+@mc
+(AHL) Find all the vertical asymptotes of the graph of $y=\dfrac{x-3}{x^2-x-6}$.
+A. $x=-2$
+B. $x=3$
+C. $x=-2$ and $x=3$
+D. $x=2$ and $x=-3$
+= A | $x^2-x-6=(x-3)(x+2)$, so for $x\neq3$ the function is $y=\dfrac{1}{x+2}$. At $x=3$ the factor cancels and the graph has a hole at $\left(3,\tfrac15\right)$, not an asymptote. Listing both $x=-2$ and $x=3$ ignores the cancellation; $x=2$ and $x=-3$ come from sign slips in the factorisation.
+
+@mc
+(AHL) Find the range of $f(x)=\dfrac{3x^2-1}{x^2+4}$, $x\in\mathbb{R}$.
+A. $y<3$
+B. $-\tfrac14<y\leq3$
+C. $y\geq-\tfrac14$
+D. $-\tfrac14\leq y<3$
+= D | $f(x)=3-\dfrac{13}{x^2+4}$. Since $x^2+4\geq4$, the fraction takes values in $\left(0,\tfrac{13}{4}\right]$, so $-\tfrac14\leq f(x)<3$: the minimum $-\tfrac14$ occurs at $x=0$ and the asymptote $y=3$ is never reached. $-\tfrac14<y\leq3$ swaps which end is included; $y<3$ ignores the minimum; $y\geq-\tfrac14$ ignores the horizontal asymptote.
+
+@mc
+For which value of $k$ does the equation $\dfrac{x+1}{x-1}=k$ have no solution?
+A. $-1$
+B. $0$
+C. $1$
+D. $2$
+= C | $y=\dfrac{x+1}{x-1}$ has horizontal asymptote $y=1$ and takes every other value exactly once, so the line $y=1$ never meets the graph (algebraically, $x+1=x-1$ is impossible). $k=-1$ gives $x=0$, $k=0$ gives $x=-1$ and $k=2$ gives $x=3$; the value $1$ is also the $x$-coordinate of the vertical asymptote, but that is a coincidence here.
+
+@sa 5
+[No calculator] Let $f(x)=\dfrac{2x+1}{x-3}$, $x\neq3$.
+(a) Write down the equations of the asymptotes of the graph of $f$. [2]
+(b) Find the coordinates of the intercepts with the axes. [2]
+(c) Describe the shape of the graph by stating which two regions cut out by the asymptotes contain its branches. [1]
+= (a) $x=3$ A1; $y=2$ A1
+(b) $x$-intercept $\left(-\tfrac12,\ 0\right)$ A1; $y$-intercept $\left(0,\ -\tfrac13\right)$ A1
+(c) $f(x)=2+\dfrac{7}{x-3}$, so one branch lies in the region $x>3,\ y>2$ and the other in the region $x<3,\ y<2$ (the latter passes through both intercepts) A1
+
+@sa 4
+[No calculator] (a) Write $\dfrac{3x+7}{x+2}$ in the form $a+\dfrac{b}{x+2}$. [2]
+(b) Hence describe the transformation that maps the graph of $y=\dfrac1x$ onto the graph of $y=\dfrac{3x+7}{x+2}$, and write down the range of the function. [2]
+= (a) $3x+7=3(x+2)+1$ M1, so $\dfrac{3x+7}{x+2}=3+\dfrac{1}{x+2}$ A1
+(b) A translation by the vector $\begin{pmatrix}-2\\3\end{pmatrix}$ (2 units left, 3 units up) A1
+Range $y\neq3$ A1
+
+@sa 3
+[No calculator] The function $f(x)=\dfrac{ax+b}{x+c}$ has asymptotes $x=-4$ and $y=2$, and $f(1)=1$. Find the values of $a$, $b$ and $c$.
+= $c=4$ A1 and $a=2$ A1
+$\dfrac{2+b}{5}=1\Rightarrow b=3$ A1
+
+@sa 4
+[No calculator] Find the coordinates of the points of intersection of the graph of $y=\dfrac{x+2}{x-1}$ and the line $y=2x$.
+= $x+2=2x(x-1)$ M1
+$2x^2-3x-2=0$ A1
+$(2x+1)(x-2)=0$, so $x=-\tfrac12$ or $x=2$ A1
+Points $\left(-\tfrac12,\ -1\right)$ and $(2,\ 4)$ A1
+
+@sa 5
+[No calculator] A small printing firm has fixed costs of \$500 for a job plus \$4 for each poster printed. The average cost per poster when $n$ posters are printed is $A(n)=\dfrac{500+4n}{n}$.
+(a) Find $A(100)$. [1]
+(b) Write down the equation of the horizontal asymptote of the graph of $A$ and interpret it in context. [2]
+(c) Find the least number of posters for which the average cost is less than \$6. [2]
+= (a) $A(100)=\dfrac{900}{100}=9$, so \$9 A1
+(b) $A(n)=4+\dfrac{500}{n}$, so $y=4$ A1; for very large orders the average cost approaches the \$4 printing cost per poster, because the fixed cost is shared by more posters A1
+(c) $4+\dfrac{500}{n}<6\Rightarrow n>250$ M1
+251 posters A1
+
+@sa 6
+(AHL) [No calculator] Let $f(x)=\dfrac{x^2+x-2}{x-3}$, $x\neq3$.
+(a) Find the equations of all the asymptotes of the graph of $f$. [3]
+(b) Find the coordinates of the intercepts with the axes. [3]
+= (a) Vertical asymptote $x=3$ A1
+$x^2+x-2=(x-3)(x+4)+10$ M1, so oblique asymptote $y=x+4$ A1
+(b) $x^2+x-2=(x+2)(x-1)$, so $x$-intercepts $(-2,0)$ and $(1,0)$ M1A1
+$y$-intercept $\left(0,\ \tfrac23\right)$ A1
+
+@sa 5
+(AHL) [No calculator] Use a discriminant to find the range of $f(x)=\dfrac{x}{x^2+1}$, $x\in\mathbb{R}$.
+= $y(x^2+1)=x\Rightarrow yx^2-x+y=0$ M1
+For $y\neq0$, real $x$ exists only if $\Delta=1-4y^2\geq0$ M1
+$-\tfrac12\leq y\leq\tfrac12$, $y\neq0$ A1
+$y=0$ is attained at $x=0$ R1
+Range $-\tfrac12\leq f(x)\leq\tfrac12$ A1
+
+@sa 5
+(AHL) [No calculator] Let $g(x)=\dfrac{x^2-4}{x^2-1}$, $x\neq\pm1$.
+(a) Write down the equations of the asymptotes of the graph of $g$. [2]
+(b) Find the intercepts with the axes. [2]
+(c) Show that the graph of $g$ never meets its horizontal asymptote. [1]
+= (a) $x=1$ and $x=-1$ A1; $y=1$ A1
+(b) $(2,0)$ and $(-2,0)$ A1; $(0,4)$ A1
+(c) $g(x)=1\Rightarrow x^2-4=x^2-1\Rightarrow-4=-1$, which is impossible R1
+
+@sa 4
+[No calculator] The graph of $y=\dfrac1x$ is stretched vertically by scale factor 3 and then translated by the vector $\begin{pmatrix}2\\-1\end{pmatrix}$.
+(a) Show that the new graph has equation $y=\dfrac{5-x}{x-2}$. [2]
+(b) Write down the equations of its asymptotes and the coordinates of its intercepts with the axes. [2]
+= (a) $y=\dfrac{3}{x-2}-1$ M1 $=\dfrac{3-(x-2)}{x-2}=\dfrac{5-x}{x-2}$ A1 AG
+(b) Asymptotes $x=2$ and $y=-1$ A1
+Intercepts $(5,0)$ and $\left(0,-\tfrac52\right)$ A1
+
+@sa 6
+(AHL) [No calculator] Let $f(x)=\dfrac{x+3}{x-2}$, $x\neq2$, and $g(x)=\tfrac12x+1$.
+(a) Solve $f(x)=g(x)$, giving your answers in exact form. [3]
+(b) Hence solve $f(x)>g(x)$. [3]
+= (a) $x+3=\left(\tfrac12x+1\right)(x-2)=\tfrac12x^2-2$ M1
+$x^2-2x-10=0$ A1
+$x=1\pm\sqrt{11}$ A1
+(b) $f(x)-g(x)=\dfrac{-\tfrac12\left(x^2-2x-10\right)}{x-2}$ M1 (or use a sign diagram with the critical values $1-\sqrt{11}$, $2$, $1+\sqrt{11}$)
+Testing the sign in each interval, e.g. $x=-3$: $f=0>g=-0.5$; $x=0$: $f=-1.5<g=1$; $x=3$: $f=6>g=2.5$; $x=5$: $f=\tfrac83<g=3.5$ M1
+$x<1-\sqrt{11}$ or $2<x<1+\sqrt{11}$ A1
+
+@sa 4
+[No calculator] Let $f(x)=\dfrac{5-2x}{x+1}$, $x\geq0$.
+(a) Write $f(x)$ in the form $p+\dfrac{q}{x+1}$. [2]
+(b) Hence find the range of $f$. [2]
+= (a) $5-2x=-2(x+1)+7$ M1, so $f(x)=-2+\dfrac{7}{x+1}$ A1
+(b) For $x\geq0$, $\dfrac{7}{x+1}$ decreases from $7$ towards $0$ M1
+Range $-2<f(x)\leq5$ A1
+
+@sa 6
+(AHL) [No calculator] Let $f(x)=\dfrac{x^2+8}{x-1}$, $x\neq1$.
+(a) Show that if $y=f(x)$ then $x^2-yx+(y+8)=0$. [1]
+(b) Hence find the range of $f$. [3]
+(c) Find the coordinates of the local maximum and local minimum points of the graph. [2]
+= (a) $y(x-1)=x^2+8\Rightarrow x^2-yx+y+8=0$ A1 AG
+(b) Real $x$ requires $\Delta=y^2-4(y+8)\geq0$ M1
+$y^2-4y-32=(y-8)(y+4)\geq0$ A1
+Range $f(x)\leq-4$ or $f(x)\geq8$ A1
+(c) At $y=-4$: $x^2+4x+4=0$, $x=-2$; local maximum $(-2,-4)$ A1
+At $y=8$: $x^2-8x+16=0$, $x=4$; local minimum $(4,8)$ A1
+
+@st 9 A thin lens
+[No calculator] For a converging lens of focal length 10 cm, an object at a distance $u$ cm from the lens forms an image at a distance $v$ cm on the other side, where $v=\dfrac{10u}{u-10}$, $u>10$.
+(a) Find $v$ when $u=15$, and find $u$ when $v=15$. [2]
+(b) Write down the equations of the asymptotes of the graph of $v$ against $u$, and interpret the vertical asymptote. [3]
+(c) A screen is more than 50 cm from the lens. Find the set of values of $u$ for which the image is formed beyond 50 cm. [2]
+(d) Show that the function $u\mapsto\dfrac{10u}{u-10}$ is its own inverse, and explain how part (a) illustrates this. [2]
+= (a) $v=\dfrac{150}{5}=30$ A1; $15(u-10)=10u\Rightarrow u=30$ A1
+(b) $u=10$ and $v=10$ A1A1; as the object approaches the focal point, the image moves infinitely far away R1
+(c) $\dfrac{10u}{u-10}>50$ with $u-10>0$: $10u>50u-500$ M1, so $10<u<12.5$ A1
+(d) For $\dfrac{ax+b}{cx+d}$ with $a=10$, $d=-10$, we have $d=-a$, so the function is self-inverse (or show $f(f(u))=u$ directly) R1
+$u=15$ gives $v=30$ and $u=30$ gives $v=15$: swapping object and image distances still works A1
+
+@st 8 Fish in a restocked lake
+[No calculator] After a lake is restocked, the number of fish, $P$ hundred, $t$ years later is modelled by $P(t)=\dfrac{400t+1200}{t+4}$, $t\geq0$.
+(a) Find the initial number of fish. [1]
+(b) Show that $P(t)=400-\dfrac{400}{t+4}$. [2]
+(c) Hence describe what happens to the number of fish in the long term. [2]
+(d) Find the time at which the population reaches 35 000 fish. [2]
+(e) Explain why $P$ is increasing for $t\geq0$. [1]
+= (a) $P(0)=300$, i.e. 30 000 fish A1
+(b) $400-\dfrac{400}{t+4}=\dfrac{400(t+4)-400}{t+4}$ M1 $=\dfrac{400t+1200}{t+4}$ A1 AG
+(c) $\dfrac{400}{t+4}\to0$ as $t\to\infty$ M1, so the population approaches 40 000 fish but never reaches it A1
+(d) $\dfrac{400t+1200}{t+4}=350\Rightarrow400t+1200=350t+1400$ M1, $t=4$ years A1
+(e) As $t$ increases, $t+4$ increases, so $\dfrac{400}{t+4}$ decreases and $400-\dfrac{400}{t+4}$ increases R1
+
+@st 13 A rational function with an oblique asymptote
+(AHL) [No calculator] Let $f(x)=\dfrac{2x^2-x-3}{x-2}$, $x\neq2$.
+(a) Find the coordinates of the points where the graph meets the axes. [3]
+(b) Show that $f(x)=2x+3+\dfrac{3}{x-2}$, and hence write down the equations of the asymptotes. [3]
+(c) State, with a reason, whether the graph lies above or below the oblique asymptote for $x>2$. [1]
+(d) By forming a quadratic equation in $x$, show that the graph has no points with $7-2\sqrt6<y<7+2\sqrt6$. [4]
+(e) Hence find the $x$-coordinate of the local minimum point. [2]
+= (a) $2x^2-x-3=(2x-3)(x+1)$ M1, so $\left(\tfrac32,0\right)$ and $(-1,0)$ A1
+$f(0)=\tfrac32$, so $\left(0,\tfrac32\right)$ A1
+(b) $(x-2)(2x+3)+3=2x^2-x-6+3=2x^2-x-3$ M1A1 AG
+Asymptotes $x=2$ and $y=2x+3$ A1
+(c) For $x>2$, $\dfrac{3}{x-2}>0$, so the graph lies above the oblique asymptote R1
+(d) $y(x-2)=2x^2-x-3\Rightarrow2x^2-(1+y)x+(2y-3)=0$ M1
+Real $x$ requires $(1+y)^2-8(2y-3)\geq0$ M1
+$y^2-14y+25\geq0$ A1
+Roots $y=7\pm\sqrt{24}=7\pm2\sqrt6$, so $y\leq7-2\sqrt6$ or $y\geq7+2\sqrt6$, and no point has $y$ strictly between these values R1
+(e) At $y=7+2\sqrt6$ the quadratic has a repeated root $x=\dfrac{1+y}{4}$ M1
+$x=\dfrac{8+2\sqrt6}{4}=2+\dfrac{\sqrt6}{2}\ (\approx3.22)$ A1
+
+@st 11 A quadratic denominator
+(AHL) [No calculator] Let $g(x)=\dfrac{6}{x^2-4x+3}$.
+(a) Write down the equations of the asymptotes of the graph of $g$. [2]
+(b) Find the coordinates of the turning point of the graph between the vertical asymptotes, and state its nature. [3]
+(c) Hence find the range of $g$. [2]
+(d) Solve $g(x)\geq2$. [4]
+= (a) $x^2-4x+3=(x-1)(x-3)$, so $x=1$ and $x=3$ A1; $y=0$ A1
+(b) For $1<x<3$ the denominator $(x-2)^2-1$ is negative with least value $-1$ at $x=2$ M1
+$g(2)=-6$ A1; this is a local maximum (the denominator is most negative there, and $g\to-\infty$ at both asymptotes) A1
+(c) For $x<1$ or $x>3$, the denominator takes all positive values, so $g$ takes all positive values M1
+Range $g(x)\leq-6$ or $g(x)>0$ A1
+(d) $g(x)\geq2$ needs $g(x)>0$, so $x<1$ or $x>3$ R1
+Then $6\geq2(x^2-4x+3)\Rightarrow x^2-4x\leq0$ M1
+$0\leq x\leq4$ A1
+Combining: $0\leq x<1$ or $3<x\leq4$ A1
+
+@st 19 Investigation: the family (x² + k)/(x − 1)
+(AHL) [No calculator] For each real number $k$, let $f_k(x)=\dfrac{x^2+k}{x-1}$, $x\neq1$.
+(a) For $k=0$, find the equations of the asymptotes of $y=f_0(x)$. [3]
+(b) For $k=0$, use a discriminant to find the range of $f_0$, and the coordinates of its turning points. [4]
+(c) Show that, in general, $f_k(x)=x+1+\dfrac{1+k}{x-1}$. [2]
+(d) Describe the graph of $f_k$ when $k=-1$. [2]
+(e) Show that $y$ is in the range of $f_k$ if and only if $y^2-4y-4k\geq0$. Hence find the range of $f_k$ when $k>-1$, and show that when $k<-1$ the range is $\mathbb{R}$. [5]
+(f) Explain why, for $k\neq-1$, the graph never meets its oblique asymptote. [1]
+(g) Show that, for $k>-1$, both turning points of $f_k$ lie on the line $y=2x$. [2]
+= (a) Vertical asymptote $x=1$ A1
+$x^2=(x-1)(x+1)+1$ M1, so oblique asymptote $y=x+1$ A1
+(b) $y(x-1)=x^2\Rightarrow x^2-yx+y=0$ M1
+$\Delta=y^2-4y\geq0\Rightarrow y\leq0$ or $y\geq4$ A1
+$y=0$ gives $x^2=0$, $x=0$; $y=4$ gives $(x-2)^2=0$, $x=2$ M1
+Turning points $(0,0)$ (local maximum) and $(2,4)$ (local minimum) A1
+(c) $(x-1)(x+1)+(1+k)=x^2-1+1+k=x^2+k$ M1, so $f_k(x)=x+1+\dfrac{1+k}{x-1}$ A1 AG
+(d) $f_{-1}(x)=\dfrac{x^2-1}{x-1}=x+1$ for $x\neq1$ M1: the straight line $y=x+1$ with a hole at $(1,2)$ A1
+(e) $y(x-1)=x^2+k\Rightarrow x^2-yx+(y+k)=0$, which has a real solution if and only if $y^2-4(y+k)\geq0$ M1A1 AG (a root $x=1$ is impossible, since it would need $1+k=0$)
+For $k>-1$: roots $y=2\pm2\sqrt{1+k}$, so the range is $y\leq2-2\sqrt{1+k}$ or $y\geq2+2\sqrt{1+k}$ A1
+For $k<-1$: the discriminant of $y^2-4y-4k$ (as a quadratic in $y$) is $16+16k<0$ M1, so $y^2-4y-4k>0$ for every $y$ and the range is $\mathbb{R}$ R1
+(f) Meeting $y=x+1$ would need $\dfrac{1+k}{x-1}=0$, impossible when $1+k\neq0$ R1
+(g) At a turning point the quadratic $x^2-yx+(y+k)=0$ has a repeated root $x=\dfrac y2$ M1
+So $y=2x$ at both turning points A1
+
+@st 8 Resistors in parallel
+[No calculator] A fixed 6-ohm resistor is connected in parallel with a variable resistor of $x$ ohms. The total resistance is $R(x)=\dfrac{6x}{x+6}$ ohms, $x>0$.
+(a) Find $R(3)$. [1]
+(b) Find the value of $x$ for which $R(x)=4$. [2]
+(c) Write down the equation of the horizontal asymptote of the graph of $R$, and explain what it means in context. [2]
+(d) Find $R^{-1}(x)$ and state its domain. [3]
+= (a) $R(3)=\dfrac{18}{9}=2$ ohms A1
+(b) $6x=4x+24$ M1, $x=12$ A1
+(c) $R=6$ A1; however large the variable resistance, the total resistance stays below 6 ohms (it approaches 6) A1
+(d) $y(x+6)=6x\Rightarrow x(6-y)=6y$ M1
+$R^{-1}(x)=\dfrac{6x}{6-x}$ A1, domain $0<x<6$ A1
+
+@st 9 Rectangles under a hyperbola
+[No calculator] The curve $H$ has equation $xy=4$.
+(a) Show that the line $x+y=k$ meets $H$ where $x^2-kx+4=0$. [1]
+(b) Find the values of $k$ for which the line $x+y=k$ is a tangent to $H$, and the points of contact. [4]
+(c) A rectangle has one vertex at the origin, two sides along the positive axes, and the opposite vertex $P(x,y)$ on $H$. Show that its perimeter is $2\left(x+\dfrac4x\right)$. [1]
+(d) Use part (b) to show that the perimeter is never less than 8, and state the dimensions of the rectangle with perimeter 8. [3]
+= (a) $y=k-x\Rightarrow x(k-x)=4\Rightarrow x^2-kx+4=0$ A1 AG
+(b) Tangent: $\Delta=k^2-16=0$ M1, $k=\pm4$ A1
+$k=4$: $(x-2)^2=0$, point $(2,2)$ A1; $k=-4$: point $(-2,-2)$ A1
+(c) Perimeter $=2(x+y)=2\left(x+\dfrac4x\right)$ A1 AG
+(d) For $x>0$ the point $P$ lies on a line $x+y=k$ that meets $H$, so $k^2\geq16$, and $k>0$ gives $k\geq4$ M1R1
+Perimeter $=2k\geq8$, with equality for the square of side 2 A1
+
+@st 9 Learning to type
+[Calculator] Two students learn to type. Their speeds, in words per minute, after $t$ weeks of practice are modelled by $L(t)=\dfrac{100t}{t+5}$ for Lena and $M(t)=80-\dfrac{60}{t+1}$ for Marco, $t\geq0$.
+(a) Write down each student's speed at the start. [1]
+(b) Find each student's speed after 10 weeks. [2]
+(c) Write down the long-term speed predicted for each student, and identify the feature of the graphs that shows this. [2]
+(d) Find the time at which the two students have the same speed. [2]
+(e) Lena says she will be faster than Marco from that time onwards. Use the models to justify her claim. [2]
+= (a) $L(0)=0$ and $M(0)=20$ words per minute A1
+(b) $L(10)=66.7$ A1 and $M(10)=74.5$ words per minute A1
+(c) Lena 100, Marco 80 words per minute A1; these are the horizontal asymptotes $y=100$ and $y=80$ A1
+(d) Solving $L(t)=M(t)$ with technology M1: $t=16.3$ weeks A1
+(e) $L(t)-M(t)$ changes sign only at $t=16.3$ for $t\geq0$ (the other solution, $-0.307$, is outside the domain) R1, and for large $t$, $L\to100>80$, so $L(t)>M(t)$ for all $t>16.3$ A1

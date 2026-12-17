@@ -1,0 +1,335 @@
+title: S1.2 The nuclear atom
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions, not past-paper questions. Relative atomic masses here are calculated from mass numbers, so they can differ slightly from data booklet values.
+intro: Relative masses and charges: proton 1, +1; neutron 1, 0; electron about 0.0005 (1/1836), −1.
+intro: Nuclear symbol $^{A}_{Z}\text{X}$: A = mass number (protons + neutrons), Z = atomic number (protons). Neutrons = A − Z. Electrons in an ion = Z − charge.
+intro: Isotopes: same Z, different numbers of neutrons. Same chemical properties (same electron configuration), different physical properties that depend on mass.
+intro: $A_r = \sum (\text{isotope mass} \times \text{fractional abundance})$.
+
+@mc
+What are the numbers of protons, neutrons and electrons in $^{56}_{26}\text{Fe}^{3+}$?
+A. 26, 30, 23
+B. 26, 30, 29
+C. 30, 26, 23
+D. 26, 56, 23
+= A | Protons = Z = 26; neutrons = 56 − 26 = 30; electrons = 26 − 3 = 23.
+
+@mc
+Which species has 18 electrons and 16 neutrons?
+A. $^{32}_{16}\text{S}$
+B. $^{35}_{17}\text{Cl}^{-}$
+C. $^{40}_{18}\text{Ar}$
+D. $^{31}_{15}\text{P}^{3-}$
+= D | P: 15 protons, 31 − 15 = 16 neutrons, 15 + 3 = 18 electrons. {{Cl-}} has 18 neutrons; Ar has 22; S has 16 electrons.
+
+@mc
+Which pair of species are isotopes?
+A. {{O2}} and {{O3}}
+B. $^{40}_{19}\text{K}$ and $^{40}_{20}\text{Ca}$
+C. $^{12}_{6}\text{C}$ and $^{14}_{6}\text{C}$
+D. {{Na}} and {{Na+}}
+= C | Same atomic number (6), different mass numbers. A are allotropes; B have different Z; D differ in electrons, not neutrons.
+
+@mc
+Which property is different for atoms of chlorine-35 and chlorine-37?
+A. Number of protons
+B. Electron configuration
+C. Chemical reactivity
+D. Density of the gas they form
+= D | Isotopes differ in mass, so properties that depend on mass (density, rate of diffusion, boiling point slightly) differ. Chemical properties depend on electrons and are the same.
+
+@mc
+What is the approximate mass of an electron relative to a proton?
+A. 1
+B. 0.5
+C. 0.0005
+D. 0
+= C | About 1/1836, usually rounded to 0.0005 (5 × 10⁻⁴). It is small but not zero.
+
+@mc
+Chlorine has two isotopes: 75.0% chlorine-35 and 25.0% chlorine-37. What is the relative atomic mass of chlorine?
+A. 35.0
+B. 35.5
+C. 36.0
+D. 36.5
+= B | $35 \times 0.750 + 37 \times 0.250 = 26.25 + 9.25 = 35.5$.
+
+@mc
+Lithium contains 7.5% lithium-6 and 92.5% lithium-7. What is its relative atomic mass?
+A. 6.08
+B. 6.50
+C. 6.93
+D. 7.00
+= C | $6(0.075) + 7(0.925) = 0.45 + 6.475 = 6.93$ (3 s.f.). The value is close to 7 because lithium-7 is far more abundant.
+
+@mc
+An element has two isotopes, of mass numbers 191 and 193. Its relative atomic mass is 192.22. What is the percentage abundance of the isotope of mass 191?
+A. 22%
+B. 39%
+C. 61%
+D. 78%
+= B | $191x + 193(1-x) = 192.22 \Rightarrow 193 - 2x = 192.22 \Rightarrow x = 0.39$. Check: $A_r$ is closer to 193, so the 193 isotope is more abundant.
+
+@mc
+Which statement about the nucleus is correct?
+A. It contains most of the volume of the atom.
+B. It contains almost all of the mass of the atom.
+C. It contains protons, neutrons and electrons.
+D. Its charge is zero.
+= B | Protons and neutrons are about 1836 times heavier than electrons, so nearly all the mass is in the tiny nucleus. Most of the atom's volume is empty space occupied by electrons.
+
+@mc
+In the gold-foil experiment, most alpha particles passed straight through the foil. What did this show?
+A. Atoms are mostly empty space.
+B. The nucleus is negatively charged.
+C. Electrons are in fixed energy levels.
+D. Gold atoms are very large.
+= A | If most particles meet nothing, most of the atom must be empty space. The few large deflections showed a small, dense, positive nucleus.
+
+@mc
+How many neutrons are in one molecule of $^{2}_{1}\text{H}_2{}^{16}_{8}\text{O}$ ("heavy water")?
+A. 8
+B. 9
+C. 10
+D. 12
+= C | Each deuterium atom has 2 − 1 = 1 neutron (×2 = 2); oxygen-16 has 8. Total 10.
+
+@mc
+Which species has the same number of electrons as {{Ne}}?
+A. {{K+}}
+B. {{S^2-}}
+C. {{Mg^2+}}
+D. {{Cl-}}
+= C | {{Mg^2+}}: 12 − 2 = 10 electrons, like Ne. {{K+}}, {{S^2-}} and {{Cl-}} have 18 (like Ar).
+
+@mc
+Which particle has the largest mass-to-charge ratio?
+A. Proton
+B. Electron
+C. {{^4He^2+}} ion (alpha particle)
+D. {{^4He+}} ion
+= D | {{^4He+}}: mass 4, charge 1, ratio 4. Alpha particle: 4/2 = 2. Proton: 1/1 = 1. Electron: about 0.0005.
+
+@mc
+What does the height of each peak in the mass spectrum of an element show?
+A. The mass of the isotope
+B. The number of neutrons in the isotope
+C. The charge on the ion
+D. The relative abundance of the isotope
+= D | The m/z position gives the mass of the isotope (for 1+ ions); the peak height gives how common that isotope is.
+
+@mc
+Element X has 3 isotopes. Which statement about X must be true?
+A. Each isotope has a different number of protons.
+B. Each isotope has a different mass number.
+C. Each isotope has a different number of electrons in the neutral atom.
+D. The relative atomic mass of X is a whole number.
+= B | Different numbers of neutrons with the same number of protons means different mass numbers. $A_r$ is a weighted mean so is usually not a whole number.
+
+@mc
+A species has 20 protons, 20 neutrons and 18 electrons. What is it?
+A. {{Ca^2+}}
+B. {{Ca}}
+C. {{Ar}}
+D. {{K+}}
+= A | 20 protons is calcium; 2 fewer electrons than protons gives a 2+ charge. Mass number 40.
+
+@mc
+Copper has two isotopes, copper-63 (69.2%) and copper-65. What is the relative atomic mass of copper to 3 significant figures?
+A. 63.4
+B. 63.6
+C. 64.0
+D. 64.4
+= B | $63(0.692) + 65(0.308) = 43.596 + 20.02 = 63.62 \approx 63.6$.
+
+@mc
+Boron consists of 19.9% boron-10 and 80.1% boron-11. Which value is closest to its relative atomic mass?
+A. 10.2
+B. 10.5
+C. 10.8
+D. 11.0
+= C | $10(0.199) + 11(0.801) = 1.99 + 8.811 = 10.80$.
+
+@mc
+Which of these would be deflected most by an electric field?
+A. A neutron moving at speed v
+B. A proton moving at speed v
+C. An alpha particle moving at speed v
+D. An electron moving at speed v
+= D | Deflection depends on charge/mass. The electron's tiny mass gives it by far the largest charge-to-mass ratio (in the opposite direction to the proton). The neutron is not deflected at all.
+
+@mc
+Which statement explains why isotopes of the same element react in the same way?
+A. They have the same electron configuration.
+B. They have the same number of neutrons.
+C. They have the same mass number.
+D. They have the same density.
+= A | Chemical reactions involve electrons. Isotopes of an element have the same number of protons and therefore the same electron arrangement.
+
+@mc
+Which nuclear symbol represents an atom with 35 protons and 44 neutrons?
+A. $^{44}_{35}\text{Br}$
+B. $^{79}_{35}\text{Br}$
+C. $^{79}_{44}\text{Ru}$
+D. $^{35}_{79}\text{Br}$
+= B | Mass number = 35 + 44 = 79; atomic number = 35 (bromine).
+
+@mc
+Magnesium has isotopes $^{24}$Mg (79.0%), $^{25}$Mg (10.0%) and $^{26}$Mg (11.0%). What is its relative atomic mass?
+A. 24.0
+B. 24.3
+C. 24.5
+D. 25.0
+= B | $24(0.790) + 25(0.100) + 26(0.110) = 18.96 + 2.50 + 2.86 = 24.32$.
+
+@mc
+Which pair contains the same number of neutrons?
+A. $^{14}_{6}\text{C}$ and $^{16}_{8}\text{O}$
+B. $^{12}_{6}\text{C}$ and $^{14}_{7}\text{N}$
+C. $^{19}_{9}\text{F}$ and $^{19}_{10}\text{Ne}$
+D. $^{39}_{19}\text{K}$ and $^{40}_{19}\text{K}$
+= A | C-14: 14 − 6 = 8 neutrons; O-16: 16 − 8 = 8. The other pairs have 6 and 7 (B), 10 and 9 (C), 20 and 21 (D).
+
+@mc
+An ion $\text{X}^{2-}$ has 36 electrons and 45 neutrons. What is the mass number of X?
+A. 79
+B. 81
+C. 34
+D. 83
+= A | Protons = 36 − 2 = 34 (Se). Mass number = 34 + 45 = 79.
+
+@mc
+Which change happens to an atom when it becomes a different isotope of the same element?
+A. It gains or loses protons.
+B. It gains or loses electrons.
+C. Its atomic number changes.
+D. Its number of neutrons changes.
+= D | Isotopes differ only in neutron number.
+
+@mc
+The radioisotope iodine-131 is used to treat thyroid cancer. Why can it be used in place of the stable iodine-127 in the body?
+A. It has the same chemical properties, so the thyroid absorbs it in the same way.
+B. It has more protons, so it reacts faster.
+C. It is a gas at body temperature.
+D. It has a lower mass, so it travels further.
+= A | Same electron configuration means the body treats it like normal iodine, so it concentrates in the thyroid where its radiation destroys cancer cells.
+
+@sa 3
+Define the terms (a) atomic number, (b) mass number and (c) isotopes.
+= (a) Number of protons in the nucleus [1]. (b) Total number of protons and neutrons in the nucleus [1]. (c) Atoms of the same element (same atomic number) with different numbers of neutrons/different mass numbers [1].
+
+@sa 3
+Complete a table showing the numbers of protons, neutrons and electrons in: $^{127}_{53}\text{I}^-$, $^{238}_{92}\text{U}$, $^{24}_{12}\text{Mg}^{2+}$.
+= {{I-}}: 53 p, 74 n, 54 e [1]. U: 92 p, 146 n, 92 e [1]. {{Mg^2+}}: 12 p, 12 n, 10 e [1].
+
+@sa 2
+Rubidium consists of 72.2% rubidium-85 and 27.8% rubidium-87. Calculate its relative atomic mass to two decimal places.
+= $85(0.722) + 87(0.278)$ [1] $= 61.37 + 24.19 = 85.56$ [1].
+
+@sa 3
+Antimony has two isotopes, $^{121}$Sb and $^{123}$Sb. Its relative atomic mass is 121.76. Calculate the percentage abundance of each isotope.
+= Let fraction of Sb-121 = x: $121x + 123(1 - x) = 121.76$ [1]; $123 - 2x = 121.76$, x = 0.62 [1]. Sb-121 62%, Sb-123 38% [1].
+
+@sa 2
+Explain why the relative atomic mass of chlorine is not a whole number.
+= Chlorine exists as a mixture of isotopes (Cl-35 and Cl-37) [1]; $A_r$ is the weighted mean of their masses according to their abundances [1].
+
+@sa 2
+State and explain one physical property that differs between $^{1}\text{H}_2$ and $^{2}\text{H}_2$ gases.
+= Density (or rate of diffusion, boiling point) [1]: molecules of $^2\text{H}_2$ have twice the mass, so the same volume has a greater mass/they move more slowly at the same temperature [1].
+
+@sa 3
+Silicon has three stable isotopes: Si-28 (92.2%), Si-29 (4.7%) and Si-30 (3.1%). Calculate the relative atomic mass of silicon to two decimal places and comment on why it is so close to 28.
+= $28(0.922) + 29(0.047) + 30(0.031) = 25.816 + 1.363 + 0.930$ [1] $= 28.11$ [1]. Si-28 is by far the most abundant isotope, so it dominates the weighted mean [1].
+
+@sa 2
+Outline the conclusions Rutherford drew from the results of the gold-foil experiment.
+= Most alpha particles passed straight through, so the atom is mostly empty space [1]. A very small number were deflected through large angles, so there is a small, dense, positively charged nucleus containing most of the mass [1].
+
+@sa 2
+A sample of element Z gives a mass spectrum with two peaks: m/z = 69 (relative height 60) and m/z = 71 (relative height 40). Calculate the relative atomic mass of Z and identify it using the data booklet.
+= $(69 \times 60 + 71 \times 40)/100 = 69.8$ [1]; gallium [1].
+
+@sa 2
+An ion has a 3+ charge, 23 electrons and 30 neutrons. Deduce its full nuclear symbol.
+= Protons = 26 (Fe), mass number = 56 [1]; $^{56}_{26}\text{Fe}^{3+}$ [1].
+
+@sa 2
+Explain why neutral atoms have no overall charge even though they contain charged particles.
+= The number of protons (positive) equals the number of electrons (negative) [1]; the charges are equal in size and opposite in sign, so they cancel [1].
+
+@sa 2
+Europium has isotopes $^{151}$Eu and $^{153}$Eu and a relative atomic mass of 151.96. Deduce which isotope is more abundant without calculating, and then calculate the abundance of $^{151}$Eu.
+= 151.96 is very close to the midpoint (152), slightly below it, so Eu-151 is slightly more abundant [1]. $153 - 2x = 151.96$, x = 0.52, i.e. 52% [1].
+
+@sa 2
+State two reasons why the mass of an atom is concentrated in its nucleus.
+= Protons and neutrons each have a relative mass of about 1, about 1836 times that of an electron [1]; all protons and neutrons are in the nucleus while only the light electrons are outside it [1].
+
+@st 8 Isotopes of bromine
+Bromine exists as two isotopes, $^{79}$Br and $^{81}$Br, in almost equal amounts: 50.7% and 49.3%.
+(a) State the number of neutrons in each isotope. [1]
+(b) Calculate the relative atomic mass of bromine to two decimal places. [2]
+(c) Bromine exists as {{Br2}} molecules. Deduce the mass numbers of the three possible types of {{Br2}} molecule. [1]
+(d) Calculate the percentage of {{Br2}} molecules with a mass number of 160. [2]
+(e) Explain why both isotopes form the same compound, {{NaBr}}, with sodium. [2]
+= (a) Br-79: 44; Br-81: 46 [1].
+(b) $79(0.507) + 81(0.493)$ [1] $= 79.99$ [1].
+(c) 158, 160, 162 [1].
+(d) 160 = 79 + 81 in either order: $2 \times 0.507 \times 0.493$ [1] $= 0.500 = 50.0\%$ [1].
+(e) Both have 35 protons and 35 electrons, so the same electron configuration [1]; chemical bonding depends on electrons, so both gain one electron to form {{Br-}} [1].
+
+@st 7 Silver
+Silver has two isotopes, silver-107 and silver-109. Its relative atomic mass is 107.87.
+(a) Calculate the percentage abundance of silver-107. [2]
+(b) Write the full nuclear symbol of silver-109. [1]
+(c) State the number of electrons in an {{Ag+}} ion. [1]
+(d) A student says "the average silver atom has a mass of 107.87". Explain why no individual silver atom has this mass. [1]
+(e) Suggest one use of mass spectrometry for silver samples. [2]
+= (a) $107x + 109(1 - x) = 107.87$ [1]; x = 0.565, so 56.5% [1].
+(b) $^{109}_{47}\text{Ag}$ [1].
+(c) 46 [1].
+(d) Every atom is either Ag-107 or Ag-109; 107.87 is a weighted average of two discrete masses [1].
+(e) Determining isotopic abundance/relative atomic mass [1]; e.g. finding the origin of a silver artefact by its isotope ratio / checking purity [1].
+
+@st 6 Subatomic particles
+A beam containing protons, neutrons and electrons, all moving at the same speed, passes between two charged plates.
+(a) Describe what happens to each type of particle. [3]
+(b) Explain why the electron beam is deflected much more than the proton beam. [2]
+(c) State the relative charge and relative mass of a neutron. [1]
+= (a) Protons are deflected towards the negative plate [1]; electrons are deflected towards the positive plate [1]; neutrons pass straight through (no charge) [1].
+(b) Charges are equal in size [1], but the electron's mass is about 1/1836 of the proton's, so its charge-to-mass ratio is much larger [1].
+(c) Charge 0, mass 1 [1].
+
+@st 6 Carbon isotopes and dating
+Carbon has the isotopes carbon-12, carbon-13 and carbon-14. Carbon-14 is radioactive.
+(a) State the number of protons, neutrons and electrons in a carbon-14 atom. [1]
+(b) Explain why {{CO2}} molecules containing carbon-14 are taken up by plants in the same way as those containing carbon-12. [2]
+(c) Natural carbon is 98.9% C-12 and 1.1% C-13 (C-14 is negligible). Calculate the relative atomic mass of carbon to 3 decimal places. [2]
+(d) Suggest why the data booklet value is quoted to fewer significant figures. [1]
+= (a) 6 protons, 8 neutrons, 6 electrons [1].
+(b) Isotopes have the same electron configuration [1], so they form identical bonds/the molecules react identically in photosynthesis [1].
+(c) $12(0.989) + 13(0.011)$ [1] $= 12.011$ [1].
+(d) Isotopic composition varies slightly between natural sources, so higher precision would not be meaningful [1].
+
+@st 6 Comparing species
+Consider: $^{40}_{18}\text{Ar}$, $^{40}_{19}\text{K}^{+}$, $^{39}_{19}\text{K}$, $^{40}_{20}\text{Ca}^{2+}$.
+(a) Identify the two species that are isotopes of each other. [1]
+(b) Identify the species that have the same mass number but are different elements. [1]
+(c) Identify all the species that have the same number of electrons. [2]
+(d) Identify the species with the most neutrons. [2]
+= (a) $^{40}\text{K}^{+}$ and $^{39}\text{K}$ (same Z = 19) [1].
+(b) Ar-40, {{K+}}-40 and {{Ca^2+}}-40 [1].
+(c) Ar (18), {{K+}} (18), {{Ca^2+}} (18) [2]; K-39 atom has 19.
+(d) Ar-40 with 22 neutrons [1] (K-40: 21, K-39: 20, Ca-40: 20) [1].
+
+@st 5 Isotope abundance from a spectrum
+A mass spectrum of element Q shows peaks at m/z = 50 (4.3%), 52 (83.8%), 53 (9.5%) and 54 (2.4%).
+(a) Calculate the relative atomic mass of Q to two decimal places. [2]
+(b) Identify Q using the data booklet. [1]
+(c) State why the peaks are at whole-number m/z values. [1]
+(d) Suggest why the ion that is detected is $\text{Q}^{+}$ rather than $\text{Q}$. [1]
+= (a) $50(0.043) + 52(0.838) + 53(0.095) + 54(0.024) = 2.15 + 43.576 + 5.035 + 1.296$ [1] $= 52.06$ [1].
+(b) Chromium [1].
+(c) Each peak is a single isotope whose mass is (approximately) its mass number, and the ions carry a 1+ charge [1].
+(d) Only charged particles can be accelerated and deflected by electric/magnetic fields [1].

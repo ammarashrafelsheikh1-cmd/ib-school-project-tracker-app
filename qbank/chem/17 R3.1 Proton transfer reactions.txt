@@ -1,0 +1,452 @@
+title: R3.1 Proton transfer reactions
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Questions marked (HL) go beyond the SL syllabus. Use $K_w$ = 1.00 × 10⁻¹⁴ at 298 K.
+intro: Brønsted–Lowry acid: proton ({{H+}}) donor. Base: proton acceptor. A conjugate acid–base pair differs by one {{H+}} (e.g. {{NH4+}}/{{NH3}}). Amphiprotic species can both donate and accept protons (e.g. {{H2O}}, {{HCO3-}}).
+intro: $\text{pH} = -\log_{10}[\text{H}^+]$ and $[\text{H}^+] = 10^{-\text{pH}}$. A change of 1 pH unit is a tenfold change in [{{H+}}].
+intro: $K_w = [\text{H}^+][\text{OH}^-] = 1.00\times10^{-14}$ at 298 K. Neutral means [{{H+}}] = [{{OH-}}]; pH 7 is neutral only at 298 K.
+intro: Strong acids/bases ionize (dissociate) completely in water; weak acids/bases only partially. At the same concentration, a weak acid has a higher pH, lower conductivity and reacts more slowly with metals and carbonates.
+intro: Acid + metal → salt + hydrogen; acid + base (oxide/hydroxide) → salt + water; acid + carbonate → salt + water + carbon dioxide. Neutralization: {{H+(aq) + OH-(aq) -> H2O(l)}}, exothermic.
+
+@mc
+Which species is a Brønsted–Lowry acid in the reaction {{NH3 + H2O <=> NH4+ + OH-}}?
+A. {{NH3}} only
+B. {{H2O}} and {{NH4+}}
+C. {{NH3}} and {{OH-}}
+D. {{H2O}} only
+= B | {{H2O}} donates a proton in the forward reaction; {{NH4+}} donates a proton in the reverse reaction.
+
+@mc
+What is the conjugate base of {{HSO4-}}?
+A. {{H2SO4}}
+B. {{H3O+}}
+C. {{SO3^2-}}
+D. {{SO4^2-}}
+= D | The conjugate base has one fewer {{H+}}.
+
+@mc
+What is the conjugate acid of {{HCO3-}}?
+A. {{H2CO3}}
+B. {{CO3^2-}}
+C. {{CO2}}
+D. {{H3O+}}
+= A | Adding one {{H+}} to {{HCO3-}} gives {{H2CO3}}.
+
+@mc
+Which species is amphiprotic?
+A. {{SO4^2-}}
+B. {{NH4+}}
+C. {{Cl-}}
+D. {{HPO4^2-}}
+= D | {{HPO4^2-}} can lose an {{H+}} (forming {{PO4^3-}}) or gain one (forming {{H2PO4-}}).
+
+@mc
+What is the pH of 0.010 mol dm⁻³ hydrochloric acid?
+A. 0.010
+B. 1.0
+C. 2.0
+D. 12.0
+= C | HCl is strong, so [{{H+}}] = 0.010 = 10⁻² mol dm⁻³; pH = 2.0.
+
+@mc
+A solution has pH 3.5. What is [{{H+}}]?
+A. 3.5 × 10⁻¹ mol dm⁻³
+B. 3.2 × 10⁻⁴ mol dm⁻³
+C. 5.0 × 10⁻⁴ mol dm⁻³
+D. 3.2 × 10⁻³ mol dm⁻³
+= B | [{{H+}}] = 10⁻³·⁵ = 3.2 × 10⁻⁴ mol dm⁻³.
+
+@mc
+What is the pH of 0.0010 mol dm⁻³ sodium hydroxide at 298 K?
+A. 3.0
+B. 7.0
+C. 10.0
+D. 11.0
+= D | [{{OH-}}] = 10⁻³; [{{H+}}] = 10⁻¹⁴/10⁻³ = 10⁻¹¹; pH = 11.0.
+
+@mc
+A solution of pH 2.0 is diluted by a factor of 100 with water. What is the new pH?
+A. 0.02
+B. 2.0
+C. 4.0
+D. 200
+= C | [{{H+}}] falls from 10⁻² to 10⁻⁴ mol dm⁻³.
+
+@mc
+How does [{{H+}}] in a solution of pH 1 compare with that in a solution of pH 3?
+A. It is 3 times greater.
+B. It is 2 times greater.
+C. It is 100 times greater.
+D. It is 1000 times greater.
+= C | Each pH unit is a factor of 10; two units is a factor of 100.
+
+@mc
+Which measurement, made on acid solutions of the same concentration, distinguishes a strong acid from a weak acid?
+A. Measuring the electrical conductivity
+B. Measuring the volume of NaOH needed for neutralization
+C. Measuring the mass of the acid
+D. Testing with blue litmus
+= A | The strong acid is fully ionized and conducts better. Both acids need the same volume of NaOH (same amount of acid), and both turn litmus red.
+
+@mc
+Which is a weak acid?
+A. HCl
+B. {{HNO3}}
+C. {{CH3COOH}}
+D. {{H2SO4}}
+= C | Ethanoic acid is only partially ionized in water. The others are strong acids.
+
+@mc
+Which is a weak base?
+A. NaOH
+B. KOH
+C. {{NH3}}
+D. {{Ba(OH)2}}
+= C | Ammonia accepts protons from water only to a small extent.
+
+@mc
+What are the products of the reaction between zinc and hydrochloric acid?
+A. Zinc chloride and hydrogen
+B. Zinc chloride and water
+C. Zinc oxide and hydrogen
+D. Zinc hydroxide and chlorine
+= A | {{Zn + 2HCl -> ZnCl2 + H2}}.
+
+@mc
+What are the products when calcium carbonate reacts with nitric acid?
+A. {{Ca(NO3)2}} and {{H2O}} only
+B. {{Ca(NO3)2}}, {{H2O}} and {{CO2}}
+C. CaO and {{HNO3}}
+D. {{Ca(NO3)2}} and {{H2}}
+= B | {{CaCO3 + 2HNO3 -> Ca(NO3)2 + H2O + CO2}}.
+
+@mc
+Which is the ionic equation for neutralization of any strong acid by any strong base?
+A. {{HCl + NaOH -> NaCl + H2O}}
+B. {{H2O(l) -> H+(aq) + OH-(aq)}}
+C. {{Na+(aq) + Cl-(aq) -> NaCl(s)}}
+D. {{H+(aq) + OH-(aq) -> H2O(l)}}
+= D | The metal ions and anions of the acid are spectator ions.
+
+@mc
+What is [{{OH-}}] in a solution with pH 9.0 at 298 K?
+A. 1.0 × 10⁻⁹ mol dm⁻³
+B. 1.0 × 10⁻⁵ mol dm⁻³
+C. 9.0 mol dm⁻³
+D. 1.0 × 10⁻¹⁴ mol dm⁻³
+= B | [{{H+}}] = 10⁻⁹; [{{OH-}}] = 10⁻¹⁴/10⁻⁹ = 10⁻⁵ mol dm⁻³.
+
+@mc
+The value of $K_w$ is 5.47 × 10⁻¹⁴ at 50 °C. What is the pH of pure water at 50 °C?
+A. 6.63
+B. 7.00
+C. 7.37
+D. 13.26
+= A | [{{H+}}] = √(5.47 × 10⁻¹⁴) = 2.34 × 10⁻⁷; pH = 6.63. The water is still neutral because [{{H+}}] = [{{OH-}}].
+
+@mc
+$K_w$ increases with temperature. What does this show about the ionization of water?
+A. It is endothermic.
+B. It is exothermic.
+C. It does not involve bond breaking.
+D. Water becomes acidic at high temperature.
+= A | Increasing T favours the endothermic direction, so more ionization and a larger K.
+
+@mc
+Equal volumes of 0.10 mol dm⁻³ HCl and 0.10 mol dm⁻³ {{CH3COOH}} react with excess magnesium ribbon. Which statement is correct?
+A. HCl produces more hydrogen.
+B. {{CH3COOH}} produces more hydrogen.
+C. Both produce the same volume of hydrogen, but HCl reacts faster.
+D. Both react at the same rate.
+= C | The amounts of acid are equal, so the total hydrogen is the same. The strong acid has a higher [{{H+}}], so it reacts faster.
+
+@mc
+What is the pH of 0.050 mol dm⁻³ sulfuric acid, assuming it is fully ionized?
+A. 0.70
+B. 1.00
+C. 1.30
+D. 2.00
+= B | [{{H+}}] = 2 × 0.050 = 0.10 mol dm⁻³; pH = 1.00.
+
+@mc
+Which salt is formed when ammonia reacts with sulfuric acid?
+A. Ammonium sulfate, {{(NH4)2SO4}}
+B. Ammonium sulfide
+C. Ammonium sulfite
+D. Nitrogen sulfate
+= A | {{2NH3 + H2SO4 -> (NH4)2SO4}}. Ammonia accepts protons to form ammonium ions.
+
+@mc
+Which statement about a strong acid is correct?
+A. It is completely ionized in aqueous solution.
+B. It is always concentrated.
+C. It has a pH of 1.
+D. It cannot be neutralized by a weak base.
+= A | "Strong" describes the extent of ionization, not the concentration.
+
+@mc
+Which pH value corresponds to the highest concentration of hydroxide ions?
+A. 2
+B. 6
+C. 8
+D. 13
+= D | Higher pH means lower [{{H+}}] and higher [{{OH-}}]: at pH 13, [{{OH-}}] = 0.1 mol dm⁻³.
+
+@mc
+In a titration of 25.0 cm³ of 0.10 mol dm⁻³ HCl with 0.10 mol dm⁻³ NaOH, what is the pH at the equivalence point at 298 K?
+A. 1
+B. 4
+C. 7
+D. 10
+= C | The salt NaCl is formed from a strong acid and a strong base, so the solution is neutral.
+
+@mc
+Which feature is characteristic of the pH curve when a strong base is added to a strong acid?
+A. Starts at a low pH, rises slowly, then rises very steeply around pH 3–11 at the equivalence point
+B. Starts at pH about 13 and falls gradually
+C. Starts at pH 7 and stays constant
+D. Starts at a low pH and rises steadily in a straight line
+= A | The very steep section is where a tiny volume of base changes [{{H+}}] by many orders of magnitude.
+
+@mc
+25.0 cm³ of 0.10 mol dm⁻³ HCl is mixed with 20.0 cm³ of 0.10 mol dm⁻³ NaOH. What is the approximate pH of the mixture?
+A. 1.0
+B. 2.0
+C. 7.0
+D. 12.0
+= B | Excess {{H+}} = 0.0025 − 0.0020 = 0.0005 mol in 0.0450 dm³: [{{H+}}] = 0.011 mol dm⁻³; pH = 1.95 ≈ 2.0.
+
+@mc
+Which statement about pH 7 is correct?
+A. It is always neutral.
+B. It is neutral only at 298 K.
+C. It means there are no {{H+}} ions.
+D. It means [{{H+}}] = 7 mol dm⁻³.
+= B | $K_w$ changes with temperature, so neutral pH changes too.
+
+@mc
+What is the conjugate base of water?
+A. {{H3O+}}
+B. {{H2O2}}
+C. {{O^2-}}
+D. {{OH-}}
+= D | Water loses one proton to form hydroxide.
+
+@mc
+Which statement explains why a 0.10 mol dm⁻³ solution of ethanoic acid has a pH of about 2.9?
+A. It is fully ionized.
+B. It is a base.
+C. It contains no {{H+}} ions.
+D. Only a small fraction of its molecules donate protons to water.
+= D | If fully ionized, the pH would be 1.0. Only about 1% ionizes, giving [{{H+}}] ≈ 1.3 × 10⁻³.
+
+@mc
+Which acid–base reaction produces a gas?
+A. {{HNO3}} + {{Na2CO3}}
+B. {{H2SO4}} + MgO
+C. HCl + NaOH
+D. HCl + {{NH3}}
+= A | Acid + carbonate gives carbon dioxide. The others give salt and water (or just a salt, with ammonia).
+
+@mc
+Which reaction shows {{HCO3-}} acting as a base?
+A. {{HCO3- + OH- -> CO3^2- + H2O}}
+B. {{HCO3- -> CO3^2- + H+}}
+C. {{HCO3- + H3O+ -> H2CO3 + H2O}}
+D. {{HCO3- + H2O -> CO3^2- + H3O+}}
+= C | It accepts a proton from {{H3O+}}. In the other equations it donates a proton.
+
+@mc
+Which change happens to the pH of an acid solution when it is diluted?
+A. It decreases.
+B. It increases towards 7.
+C. It increases above 7.
+D. It does not change.
+= B | [{{H+}}] decreases, so pH rises, but an acid solution can never become alkaline by dilution.
+
+@mc
+What is the pH of a solution made by dissolving 0.40 g of NaOH in water to make 250 cm³ of solution?
+A. 1.40
+B. 11.60
+C. 12.60
+D. 13.40
+= C | n = 0.0100 mol; [{{OH-}}] = 0.0400 mol dm⁻³; [{{H+}}] = 2.5 × 10⁻¹³; pH = 12.60.
+
+@mc
+A universal indicator turns green in a solution. What can be concluded?
+A. The solution is strongly acidic.
+B. The solution contains no ions.
+C. The solution is strongly alkaline.
+D. The solution is approximately neutral.
+= D | Green on the universal indicator scale corresponds to pH about 7.
+
+@mc
+Which is a correct conjugate acid–base pair?
+A. {{H3O+}} / {{OH-}}
+B. {{NH4+}} / {{NH2-}}
+C. {{H2SO4}} / {{HSO4-}}
+D. {{HCl}} / {{H2O}}
+= C | The members of a pair differ by exactly one {{H+}}. {{H3O+}} and {{OH-}} differ by two.
+
+@mc
+(HL) Which expression is $K_a$ for ethanoic acid?
+A. $\dfrac{[\text{CH}_3\text{COO}^-][\text{H}^+]}{[\text{CH}_3\text{COOH}]}$
+B. $\dfrac{[\text{CH}_3\text{COOH}]}{[\text{CH}_3\text{COO}^-][\text{H}^+]}$
+C. $[\text{CH}_3\text{COO}^-][\text{H}^+]$
+D. $\dfrac{[\text{H}^+]^2}{[\text{CH}_3\text{COO}^-]}$
+= A | For {{CH3COOH <=> CH3COO- + H+}}, products over reactants.
+
+@mc
+(HL) Which mixture forms a buffer solution?
+A. HCl and NaCl
+B. {{CH3COOH}} and {{CH3COONa}}
+C. NaOH and NaCl
+D. {{HNO3}} and {{NaNO3}}
+= B | A weak acid with its conjugate base resists changes in pH when small amounts of acid or base are added.
+
+@mc
+Which statement about an acid rain sample of pH 4.0 compared with normal rain of pH 5.6 is correct?
+A. Acid rain has 1.6 times the [{{H+}}] of normal rain.
+B. They have the same acidity.
+C. Acid rain has a lower [{{H+}}].
+D. Acid rain has about 40 times the [{{H+}}] of normal rain.
+= D | 10⁵·⁶/10⁴·⁰ = 10¹·⁶ ≈ 40.
+
+@sa 2
+Define a Brønsted–Lowry acid and a Brønsted–Lowry base.
+= Acid: a proton ({{H+}}) donor [1]. Base: a proton acceptor [1].
+
+@sa 2
+Identify the two conjugate acid–base pairs in {{HNO3 + H2O -> H3O+ + NO3-}}.
+= {{HNO3}}/{{NO3-}} [1]; {{H3O+}}/{{H2O}} [1].
+
+@sa 2
+Write equations to show that the hydrogencarbonate ion, {{HCO3-}}, is amphiprotic.
+= As an acid: {{HCO3- + H2O <=> CO3^2- + H3O+}} [1]. As a base: {{HCO3- + H2O <=> H2CO3 + OH-}} (or with {{H3O+}}) [1].
+
+@sa 2
+Calculate the pH of 0.025 mol dm⁻³ nitric acid.
+= [{{H+}}] = 0.025 mol dm⁻³ (strong, fully ionized) [1]; pH = −log(0.025) = 1.60 [1].
+
+@sa 2
+Calculate the pH of 0.020 mol dm⁻³ barium hydroxide, {{Ba(OH)2}}, at 298 K.
+= [{{OH-}}] = 0.040 mol dm⁻³ [1]; [{{H+}}] = 1.00 × 10⁻¹⁴/0.040 = 2.5 × 10⁻¹³, pH = 12.60 [1].
+
+@sa 3
+Describe two experiments that would distinguish between 0.10 mol dm⁻³ solutions of hydrochloric acid and ethanoic acid, stating the expected results.
+= Measure the pH with a pH meter: HCl about 1.0, ethanoic acid about 2.9 [1]; measure conductivity: HCl conducts much better [1]; add magnesium ribbon (or a carbonate): HCl fizzes much faster (any two experiments with results) [1].
+
+@sa 2
+Explain why the pH of 0.10 mol dm⁻³ HCl is lower than that of 0.10 mol dm⁻³ {{CH3COOH}}.
+= HCl is a strong acid, fully ionized, so [{{H+}}] = 0.10 mol dm⁻³ [1]; {{CH3COOH}} is weak and only partly ionized, so [{{H+}}] is much smaller and the pH higher [1].
+
+@sa 2
+Write a balanced equation and an ionic equation for the reaction of potassium hydroxide with sulfuric acid.
+= {{2KOH + H2SO4 -> K2SO4 + 2H2O}} [1]. {{H+ + OH- -> H2O}} [1].
+
+@sa 2
+Explain why pure water at 60 °C is neutral even though its pH is less than 7.
+= Water ionizes more at higher temperature ($K_w$ increases), so [{{H+}}] increases and pH falls [1]; but [{{H+}}] still equals [{{OH-}}], so the water is neutral [1].
+
+@sa 2
+Calculate the concentration of {{H+}} and {{OH-}} in a solution of pH 4.70 at 298 K.
+= [{{H+}}] = 10⁻⁴·⁷⁰ = 2.0 × 10⁻⁵ mol dm⁻³ [1]; [{{OH-}}] = 10⁻¹⁴/2.0 × 10⁻⁵ = 5.0 × 10⁻¹⁰ mol dm⁻³ [1].
+
+@sa 2
+Distinguish between the terms strong and concentrated when describing an acid.
+= Strong: the acid is fully ionized in water [1]. Concentrated: there is a large amount of acid per unit volume of solution [1].
+
+@sa 2
+Write an equation for the reaction of magnesium oxide with hydrochloric acid and state the type of reaction.
+= {{MgO + 2HCl -> MgCl2 + H2O}} [1]; neutralization/acid–base reaction [1].
+
+@sa 2
+Explain why a solution of ammonia conducts electricity less well than a solution of sodium hydroxide of the same concentration.
+= Ammonia is a weak base: it reacts only partially with water, {{NH3 + H2O <=> NH4+ + OH-}} [1]; so there are far fewer ions in solution than in fully dissociated NaOH [1].
+
+@sa 2
+Sketch the pH curve for adding 0.10 mol dm⁻³ NaOH to 25.0 cm³ of 0.10 mol dm⁻³ HCl, labelling the equivalence point.
+= Starts at pH 1, rises slowly, then vertical rise from about pH 3 to 11 at 25.0 cm³ [1]; equivalence point at pH 7, 25.0 cm³ marked; levels off near pH 13 [1].
+
+@sa 2
+State why phenolphthalein or methyl orange can both be used for a strong acid–strong base titration.
+= The steep (vertical) part of the curve covers a wide pH range, about 3 to 11 [1]; the colour-change ranges of both indicators lie within it, so either changes colour with one drop at the equivalence point [1].
+
+@sa 2
+Explain why a dilute solution of a weak acid can have the same pH as a more dilute solution of a strong acid.
+= pH depends on [{{H+}}] [1]; a more concentrated weak acid (partly ionized) can release the same [{{H+}}] as a dilute strong acid (fully ionized) [1].
+
+@sa 2
+(HL) The pH of 0.10 mol dm⁻³ ethanoic acid is 2.88. Calculate $K_a$.
+= [{{H+}}] = 10⁻²·⁸⁸ = 1.32 × 10⁻³ mol dm⁻³ = [{{CH3COO-}}] [1]; $K_a$ = (1.32 × 10⁻³)²/0.10 = 1.7 × 10⁻⁵ [1].
+
+@sa 2
+(HL) Explain how a buffer of ethanoic acid and sodium ethanoate resists a change in pH when a small amount of HCl is added.
+= The added {{H+}} reacts with ethanoate ions: {{CH3COO- + H+ -> CH3COOH}} [1]; the ratio [{{CH3COOH}}]/[{{CH3COO-}}] changes only slightly, so [{{H+}}] and the pH hardly change [1].
+
+@sa 2
+Suggest why a pH meter is more suitable than universal indicator for measuring the pH of a weak acid.
+= A pH meter gives a precise numerical value (to 0.01) [1]; universal indicator only gives an approximate value from a colour comparison, which is subjective [1].
+
+@st 9 Titration curve
+25.0 cm³ of hydrochloric acid of unknown concentration is titrated with 0.100 mol dm⁻³ sodium hydroxide, using a pH probe. The equivalence point is at 22.5 cm³.
+(a) Calculate the concentration of the hydrochloric acid. [2]
+(b) Calculate the initial pH of the acid. [1]
+(c) Calculate the pH after 10.0 cm³ of NaOH has been added. [3]
+(d) State the pH at the equivalence point and explain your answer. [2]
+(e) Estimate the pH after 40.0 cm³ of NaOH has been added. [1]
+= (a) n(NaOH) = 0.00225 mol = n(HCl) [1]; c = 0.00225/0.0250 = 0.0900 mol dm⁻³ [1].
+(b) pH = −log(0.0900) = 1.05 [1].
+(c) n({{H+}}) left = 0.00225 − 0.00100 = 0.00125 mol [1]; volume = 35.0 cm³, [{{H+}}] = 0.0357 mol dm⁻³ [1]; pH = 1.45 [1].
+(d) pH 7 [1]: NaCl, the salt of a strong acid and a strong base, does not react with water/neither ion hydrolyses [1].
+(e) Excess {{OH-}} = 0.00175 mol in 65.0 cm³ = 0.0269 mol dm⁻³, pH ≈ 12.4 [1].
+
+@st 8 Acid rain
+Rain is naturally slightly acidic (pH about 5.6) because of dissolved carbon dioxide. Rain polluted with sulfur dioxide and nitrogen oxides can have a pH of 4 or lower.
+(a) Write an equation to show why natural rain is acidic. [1]
+(b) Write an equation for the formation of sulfuric acid from sulfur trioxide. [1]
+(c) Calculate how many times greater [{{H+}}] is in rain of pH 4.0 than in rain of pH 5.6. [2]
+(d) Write an equation for the reaction of acid rain ({{H2SO4}}) with limestone, {{CaCO3}}. [2]
+(e) Suggest how lakes affected by acid rain can be treated, with an equation. [2]
+= (a) {{CO2 + H2O <=> H2CO3}} (accept {{H2CO3 <=> H+ + HCO3-}}) [1].
+(b) {{SO3 + H2O -> H2SO4}} [1].
+(c) 10⁻⁴·⁰/10⁻⁵·⁶ [1] = 10¹·⁶ = 40 times [1].
+(d) {{CaCO3 + H2SO4 -> CaSO4 + H2O + CO2}} [1 formulas, 1 balanced].
+(e) Add powdered limestone/calcium hydroxide (liming) to neutralize the acid [1]; {{Ca(OH)2 + 2H+ -> Ca^2+ + 2H2O}} or {{CaCO3 + 2H+ -> Ca^2+ + H2O + CO2}} [1].
+
+@st 7 Weak and strong acids
+A student compares 0.10 mol dm⁻³ solutions of hydrochloric acid and methanoic acid, HCOOH.
+| Acid | pH | Time to dissolve 0.05 g Mg / s |
+| HCl | 1.0 | 45 |
+| HCOOH | 2.4 | 260 |
+(a) Write an equation to show the ionization of methanoic acid in water. [1]
+(b) Calculate [{{H+}}] in the methanoic acid. [1]
+(c) Calculate the percentage of methanoic acid molecules that are ionized. [2]
+(d) Explain the difference in reaction times. [2]
+(e) State whether the volume of hydrogen produced (with excess acid) would differ. [1]
+= (a) {{HCOOH + H2O <=> HCOO- + H3O+}} [1].
+(b) 10⁻²·⁴ = 4.0 × 10⁻³ mol dm⁻³ [1].
+(c) 4.0 × 10⁻³/0.10 × 100 [1] = 4.0% [1].
+(d) [{{H+}}] in HCl is about 25 times higher [1]; more frequent collisions between {{H+}} and Mg, so a faster reaction [1].
+(e) No, the same: the magnesium is limiting and the same mass is used [1].
+
+@st 7 Indigestion remedies
+Antacid tablets contain bases that neutralize excess stomach acid (HCl).
+(a) Write equations for the neutralization of HCl by (i) magnesium hydroxide and (ii) sodium hydrogencarbonate. [2]
+(b) Suggest one disadvantage of using sodium hydrogencarbonate as an antacid. [1]
+(c) A tablet containing 0.500 g of {{Mg(OH)2}} is used. Calculate the volume of 0.100 mol dm⁻³ HCl it can neutralize. [3]
+(d) Explain why {{NaOH}} is not used as an antacid. [1]
+= (a) (i) {{Mg(OH)2 + 2HCl -> MgCl2 + 2H2O}} [1]; (ii) {{NaHCO3 + HCl -> NaCl + H2O + CO2}} [1].
+(b) It produces {{CO2}} gas, causing bloating/wind [1].
+(c) n({{Mg(OH)2}}) = 0.500/58.33 = 0.00857 mol [1]; n(HCl) = 0.0171 mol [1]; V = 0.0171/0.100 = 0.171 dm³ = 171 cm³ [1].
+(d) It is a strong, corrosive alkali that would damage tissue [1].
+
+@st 6 Conjugate pairs
+Consider the reaction {{H2PO4-(aq) + NH3(aq) <=> HPO4^2-(aq) + NH4+(aq)}}.
+(a) Identify the acid and base in the forward reaction. [1]
+(b) Identify the two conjugate acid–base pairs. [2]
+(c) Write an equation to show {{H2PO4-}} acting as a base. [1]
+(d) State the term for a species, such as {{H2PO4-}}, that can act as an acid or a base, and give one other example. [2]
+= (a) Acid: {{H2PO4-}}; base: {{NH3}} [1].
+(b) {{H2PO4-}}/{{HPO4^2-}} [1]; {{NH4+}}/{{NH3}} [1].
+(c) {{H2PO4- + H3O+ -> H3PO4 + H2O}} [1].
+(d) Amphiprotic [1]; {{H2O}}/{{HCO3-}}/{{HSO4-}}/{{HPO4^2-}} [1].

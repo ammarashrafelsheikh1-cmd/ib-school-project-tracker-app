@@ -1,0 +1,218 @@
+title: B.3 Gas laws and the kinetic model of an ideal gas
+subject: IB Physics HL · Original question bank
+note: Covers pressure, amount of substance, the Avogadro constant, the ideal gas laws and equation of state, kinetic model assumptions, pressure from molecular motion, mean kinetic energy and temperature, internal energy of an ideal monatomic gas and real gases (B.3, SL and HL). Data-booklet constants used: R = 8.31 J K⁻¹ mol⁻¹, k_B = 1.38 × 10⁻²³ J K⁻¹, N_A = 6.02 × 10²³ mol⁻¹. Take T/K = θ/°C + 273.
+intro: Equation of state: $pV = nRT = Nk_BT$, with $n = \dfrac{N}{N_A}$ and $k_B = \dfrac{R}{N_A}$. Temperatures must be in kelvin.
+intro: For a fixed mass of ideal gas, $\dfrac{pV}{T}$ is constant (Boyle's law, Charles's law and the pressure law are special cases).
+intro: Pressure from molecular motion: $p = \dfrac{1}{3}\rho\overline{c^2}$, where $\sqrt{\overline{c^2}}$ is the root mean square (rms) speed.
+intro: Mean translational kinetic energy: $\bar{E}_k = \dfrac{1}{2}m\overline{c^2} = \dfrac{3}{2}k_BT$. Internal energy of an ideal monatomic gas: $U = \dfrac{3}{2}Nk_BT = \dfrac{3}{2}nRT$.
+intro: Real gases behave most like ideal gases at low pressure, high temperature and moderate density, where intermolecular forces and molecular volume are negligible.
+
+@mc
+A gas cylinder of volume 0.020 m³ contains an ideal gas at a pressure of $2.0\times10^5$ Pa and a temperature of 27 °C. What is the amount of gas in the cylinder?
+A. 0.160 mol
+B. 1.60 mol
+C. 16.0 mol
+D. 17.8 mol
+= B | $n = \dfrac{pV}{RT} = \dfrac{2.0\times10^5 \times 0.020}{8.31 \times 300} = 1.60$ mol. Using 27 instead of 300 K gives 17.8 mol; 0.160 mol and 16.0 mol are power-of-ten slips in the volume or the pressure.
+
+@mc
+The volume of a fixed mass of ideal gas is halved while its absolute temperature is tripled. What is $\dfrac{\text{final pressure}}{\text{initial pressure}}$?
+A. 0.67
+B. 1.5
+C. 3.0
+D. 6.0
+= D | $p \propto \dfrac{T}{V}$, so the ratio is $\dfrac{3}{0.5} = 6.0$. 1.5 multiplies by the volume ratio instead of dividing; 3.0 ignores the volume change; 0.67 inverts the answer for 1.5.
+
+@mc
+What is the mean translational kinetic energy of a molecule of an ideal gas at 300 K?
+A. $4.14\times10^{-21}$ J
+B. $6.21\times10^{-21}$ J
+C. $1.24\times10^{-20}$ J
+D. $3.74\times10^{3}$ J
+= B | $\bar{E}_k = \dfrac{3}{2}k_BT = 1.5 \times 1.38\times10^{-23} \times 300 = 6.21\times10^{-21}$ J. $k_BT$ alone gives $4.14\times10^{-21}$ J and $3k_BT$ gives $1.24\times10^{-20}$ J; $\frac{3}{2}RT = 3.74\times10^3$ J is the kinetic energy of one mole, not one molecule.
+
+@mc
+Helium (molar mass 4 g mol⁻¹) and oxygen (molar mass 32 g mol⁻¹) are at the same temperature. What is $\dfrac{\text{rms speed of helium atoms}}{\text{rms speed of oxygen molecules}}$?
+A. 0.125
+B. 0.354
+C. 2.83
+D. 8.00
+= C | Equal temperatures mean equal mean kinetic energies, so $c_{\text{rms}} \propto \dfrac{1}{\sqrt{m}}$ and the ratio is $\sqrt{32/4} = 2.83$. 8.00 forgets the square root; 0.354 and 0.125 invert the ratio (the lighter atoms must move faster).
+
+@mc
+Which of the following is an assumption of the kinetic model of an ideal gas?
+A. The molecules exert no forces on each other except during collisions
+B. The molecules all move with the same speed in random directions
+C. Collisions between the molecules and the walls are partly inelastic
+D. The molecules occupy most of the volume of the container they are in
+= A | The model assumes no intermolecular forces except during (instantaneous) collisions. The molecules have a distribution of speeds, collisions are perfectly elastic, and the volume of the molecules themselves is negligible compared with the volume of the container.
+
+@mc
+A container holds 2.0 mol of an ideal monatomic gas at 300 K. What is the internal energy of the gas?
+A. 2.5 kJ
+B. 5.0 kJ
+C. 7.5 kJ
+D. 12 kJ
+= C | $U = \dfrac{3}{2}nRT = 1.5 \times 2.0 \times 8.31 \times 300 = 7.5$ kJ. 5.0 kJ is $nRT$, which equals $pV$, not $U$; 12 kJ (12.5 kJ) uses $\frac{5}{2}nRT$, the value for a diatomic gas; 2.5 kJ is $\frac{1}{2}nRT$.
+
+@mc
+Under which conditions does a real gas behave most like an ideal gas?
+A. Low pressure and high temperature
+B. High pressure and low temperature
+C. High pressure and high temperature
+D. Low pressure and low temperature
+= A | At low pressure the molecules are far apart, so their own volume and the intermolecular forces are negligible, and at high temperature their kinetic energy is large compared with the intermolecular potential energy. At high pressure and low temperature the gas approaches liquefaction and deviates most.
+
+@mc
+At a pressure of $1.0\times10^5$ Pa a gas has a density of 1.2 kg m⁻³. What is the rms speed of its molecules?
+A. 167 m s⁻¹
+B. 289 m s⁻¹
+C. 354 m s⁻¹
+D. 500 m s⁻¹
+= D | $p = \dfrac{1}{3}\rho\overline{c^2}$ gives $c_{\text{rms}} = \sqrt{\dfrac{3p}{\rho}} = \sqrt{\dfrac{3 \times 1.0\times10^5}{1.2}} = 500$ m s⁻¹. Omitting the 3 gives 289 m s⁻¹; dividing by 3 instead gives 167 m s⁻¹; using a factor of 1.5 gives 354 m s⁻¹.
+
+@mc
+The molar mass of carbon dioxide is 44 g mol⁻¹. What is the mass of one molecule of carbon dioxide?
+A. $7.3\times10^{-26}$ kg
+B. $7.3\times10^{-23}$ kg
+C. $2.6\times10^{22}$ kg
+D. $2.6\times10^{25}$ kg
+= A | $m = \dfrac{0.044}{6.02\times10^{23}} = 7.3\times10^{-26}$ kg. $7.3\times10^{-23}$ is the mass in grams, not kilograms; multiplying by $N_A$ instead of dividing gives the huge values.
+
+@mc
+A flask of volume 2.0 L contains air at a pressure of $1.0\times10^5$ Pa and a temperature of 17 °C. Approximately how many molecules are in the flask?
+A. $5.0\times10^{19}$
+B. $5.0\times10^{22}$
+C. $8.5\times10^{23}$
+D. $5.0\times10^{25}$
+= B | $N = \dfrac{pV}{k_BT} = \dfrac{1.0\times10^5 \times 2.0\times10^{-3}}{1.38\times10^{-23} \times 290} = 5.0\times10^{22}$. Using 17 instead of 290 K gives $8.5\times10^{23}$; treating 2.0 L as $2.0\times10^{-6}$ m³ or as 2.0 m³ gives the other two values.
+
+@mc
+The molecules of a gas at 27 °C have an rms speed v. At what temperature is the rms speed 2v?
+A. 54 °C
+B. 327 °C
+C. 927 °C
+D. 1200 °C
+= C | $c_{\text{rms}} \propto \sqrt{T}$, so T must increase by a factor of 4: $4 \times 300 = 1200$ K $= 927$ °C. 1200 °C forgets to convert back from kelvin; 327 °C (600 K) assumes $c_{\text{rms}} \propto T$; 54 °C doubles the Celsius temperature.
+
+@mc
+A fixed mass of ideal gas is in a sealed container. Which change will double the pressure of the gas?
+A. Doubling the volume and doubling the absolute temperature
+B. Keeping the volume fixed and doubling the Celsius temperature
+C. Halving the volume and halving the absolute temperature
+D. Halving the volume and keeping the absolute temperature fixed
+= D | $p \propto T/V$, so halving the volume at constant absolute temperature doubles the pressure (Boyle's law). Doubling both V and T, or halving both, leaves $T/V$ and so the pressure unchanged. Doubling the Celsius temperature (for example from 20 °C to 40 °C) raises the kelvin temperature only from 293 K to 313 K, so the pressure rises by about 7 %, not 100 %.
+
+@sa 3
+State three assumptions of the kinetic model of an ideal gas.
+= Any three, [1] each: the gas consists of a very large number of identical molecules in random motion; the volume of the molecules is negligible compared with the volume of the gas; there are no intermolecular forces except during collisions; collisions (with each other and the walls) are perfectly elastic; the duration of a collision is negligible compared with the time between collisions; Newton's laws apply to the molecules.
+
+@sa 3
+A sealed rigid container of gas is heated. Explain, in terms of molecules, why the pressure of the gas increases.
+= The mean kinetic energy, and so the mean speed, of the molecules increases with temperature [1]; the molecules hit the walls more often [1] and each collision involves a greater change of momentum, so the mean force on the walls (force = rate of change of momentum) and hence the pressure increase [1].
+
+@sa 2
+A car tyre contains air at a pressure of $2.2\times10^5$ Pa at 7 °C. After a long drive the air in the tyre is at 42 °C. Assuming the volume of the tyre is constant and no air escapes, calculate the new pressure.
+= $\dfrac{p_2}{p_1} = \dfrac{T_2}{T_1}$ with $T_1 = 280$ K and $T_2 = 315$ K [1]; $p_2 = 2.2\times10^5 \times \dfrac{315}{280} = 2.5\times10^5$ Pa [1]. Award [0] for using Celsius temperatures.
+
+@sa 3
+Using the kinetic-theory result $pV = \dfrac{1}{3}Nm\overline{c^2}$ and the equation of state $pV = Nk_BT$, show that the mean translational kinetic energy of a molecule is $\dfrac{3}{2}k_BT$.
+= Equating the two expressions: $\dfrac{1}{3}Nm\overline{c^2} = Nk_BT$ [1]; so $m\overline{c^2} = 3k_BT$ [1]; $\bar{E}_k = \dfrac{1}{2}m\overline{c^2} = \dfrac{3}{2}k_BT$ [1].
+
+@sa 3
+Calculate the rms speed of nitrogen molecules (molar mass 28 g mol⁻¹) at 300 K.
+= Mass of a molecule $m = \dfrac{0.028}{6.02\times10^{23}} = 4.65\times10^{-26}$ kg [1]; $\dfrac{1}{2}m\overline{c^2} = \dfrac{3}{2}k_BT$ gives $c_{\text{rms}} = \sqrt{\dfrac{3k_BT}{m}} = \sqrt{\dfrac{3 \times 1.38\times10^{-23} \times 300}{4.65\times10^{-26}}}$ [1] $= 517$ m s⁻¹ [1]. Accept $\sqrt{3RT/M}$. Award [1] max for using M = 28 (in g mol⁻¹).
+
+@sa 2
+At very high pressures the measured value of $\dfrac{pV}{nRT}$ for a real gas differs from 1. Outline two reasons for this.
+= The volume of the molecules themselves is no longer negligible compared with the volume of the container [1]; the molecules are close together, so intermolecular forces are no longer negligible (and collisions are not instantaneous) [1].
+
+@sa 2
+A party balloon contains 0.50 g of helium (molar mass 4.0 g mol⁻¹). Calculate the number of helium atoms in the balloon.
+= $n = \dfrac{0.50}{4.0} = 0.125$ mol [1]; $N = 0.125 \times 6.02\times10^{23} = 7.5\times10^{22}$ [1].
+
+@sa 3
+Container X of volume 2.0 L holds an ideal gas at $3.0\times10^5$ Pa. Container Y of volume 3.0 L holds the same gas at $1.0\times10^5$ Pa and the same temperature. The containers are connected by a thin tube of negligible volume and the temperature stays the same. Determine the final pressure.
+= The total amount of gas is conserved, so $p_{\text{final}}(V_X + V_Y) = p_XV_X + p_YV_Y$ (at constant T, pV ∝ n) [1]; $p_{\text{final}} \times 5.0 = 3.0\times10^5 \times 2.0 + 1.0\times10^5 \times 3.0$ [1]; $p_{\text{final}} = 1.8\times10^5$ Pa [1]. Do not award the final mark for the simple average of the two pressures ($2.0\times10^5$ Pa).
+
+@st 9 Investigating Boyle's law
+A student traps a fixed mass of air in a syringe connected to a pressure sensor. The temperature of the air stays at 20 °C. The table shows the results.
+| volume V / cm³ | 20 | 25 | 30 | 40 | 50 | 60 |
+|---|---|---|---|---|---|---|
+| pressure p / kPa | 492 | 386 | 325 | 248 | 192 | 162 |
+(a) Explain why a graph of p against $\dfrac{1}{V}$ is plotted rather than p against V. [2]
+(b) Calculate $\dfrac{1}{V}$ for V = 20 cm³ in m⁻³. [1]
+(c) The gradient of the line of best fit of p (in Pa) against $\dfrac{1}{V}$ (in m⁻³) is 9.8 J. Determine the amount of air in the syringe. [2]
+(d) The line of best fit has a small negative intercept on the p axis. Suggest one reason for this. [2]
+(e) Suggest why the student waits a short time after each change of volume before reading the pressure. [2]
+= (a) Boyle's law predicts $p = \dfrac{nRT}{V}$, so p against $\dfrac{1}{V}$ should be a straight line through the origin [1]; a straight line makes it easy to check the relationship and its gradient gives nRT [1].
+(b) $\dfrac{1}{20\times10^{-6}} = 5.0\times10^{4}$ m⁻³ [1].
+(c) Gradient $= nRT$ [1]; $n = \dfrac{9.8}{8.31 \times 293} = 4.0\times10^{-3}$ mol [1].
+(d) The volume of air in the tube connecting the syringe to the sensor is not included in the measured V (so the true volume is larger than recorded) / a zero error in the pressure sensor [2]. Award [1] for identifying a systematic error and [1] for linking it to the measured quantity.
+(e) Compressing the gas does work on it and raises its temperature [1]; waiting lets the gas return to room temperature so that T is constant, as the law requires [1].
+
+@st 8 Estimating absolute zero
+A constant-volume gas thermometer is placed in a water bath. The pressure of the gas is measured at different temperatures θ.
+| θ / °C | 10 | 30 | 50 | 70 | 90 |
+|---|---|---|---|---|---|
+| p / kPa | 103.8 | 111.0 | 118.4 | 125.6 | 132.9 |
+(a) Use the first and last data points to calculate the gradient of the graph of p against θ. [2]
+(b) Hence determine the temperature at which the line meets p = 0. [2]
+(c) Explain the significance of the temperature in (b). [2]
+(d) The accepted value is −273 °C. Calculate the percentage difference between your value and the accepted value, and suggest one reason for it. [2]
+= (a) $\dfrac{132.9 - 103.8}{90 - 10}$ [1] $= 0.364$ kPa K⁻¹ [1].
+(b) Intercept on the p axis: $103.8 - 0.364 \times 10 = 100.2$ kPa [1]; p = 0 when $\theta = -\dfrac{100.2}{0.364} = -275$ °C [1].
+(c) It is an estimate of absolute zero [1], the temperature at which the pressure (and the kinetic energy of the molecules) of an ideal gas would be zero / the zero of the kelvin scale [1].
+(d) $\dfrac{275 - 273}{273} \times 100 = 0.7$ % [1]; a long extrapolation magnifies small errors in pressure or temperature readings / the gas is not perfectly ideal / the bulb expands slightly / part of the gas is in a tube outside the bath [1].
+
+@st 8 A scuba tank
+A scuba tank has an internal volume of 0.012 m³. It is filled with air at a pressure of $2.0\times10^7$ Pa and a temperature of 20 °C. The molar mass of air is 29 g mol⁻¹.
+(a) Calculate the amount of air in the tank. [2]
+(b) Calculate the mass of air in the tank. [1]
+(c) A diver at a depth where the pressure is $3.0\times10^5$ Pa breathes air at 15 °C. Determine the volume the air from the full tank would occupy at this depth and temperature. [2]
+(d) The diver uses 0.015 m³ of air per minute at this depth. Estimate the maximum time the tank could last. [1]
+(e) Suggest why the ideal gas equation gives only an approximate answer for (a). [2]
+= (a) $n = \dfrac{pV}{RT} = \dfrac{2.0\times10^7 \times 0.012}{8.31 \times 293}$ [1] $= 99$ mol [1].
+(b) $m = 98.6 \times 0.029 = 2.9$ kg [1].
+(c) $V = \dfrac{nRT}{p} = \dfrac{98.6 \times 8.31 \times 288}{3.0\times10^5}$ [1] $= 0.79$ m³ [1]. Allow ECF from (a).
+(d) $\dfrac{0.79}{0.015} = 52$ minutes [1]. Accept a slightly smaller answer that allows for air left in the tank at ambient pressure.
+(e) At $2.0\times10^7$ Pa (about 200 atmospheres) the molecules are close together [1], so their own volume and the intermolecular forces are not negligible and the gas is not ideal [1].
+
+@st 8 A helium weather balloon
+A weather balloon is filled at ground level with 4.0 m³ of helium at a pressure of $1.01\times10^5$ Pa and a temperature of 290 K. Helium is a monatomic gas of molar mass 4.0 g mol⁻¹. The balloon rises to a height where the pressure is $5.0\times10^4$ Pa and the temperature is 250 K. Assume the pressure inside the balloon equals the outside pressure and no helium escapes.
+(a) Calculate the amount and the mass of helium in the balloon. [2]
+(b) Determine the volume of the balloon at the new height. [2]
+(c) Calculate the change in internal energy of the helium as it rises. [3]
+(d) Suggest why weather balloons are only partly inflated at ground level. [1]
+= (a) $n = \dfrac{1.01\times10^5 \times 4.0}{8.31 \times 290} = 168$ mol [1]; mass $= 168 \times 4.0 = 670$ g (0.67 kg) [1].
+(b) $V_2 = V_1 \times \dfrac{p_1}{p_2} \times \dfrac{T_2}{T_1} = 4.0 \times \dfrac{1.01\times10^5}{5.0\times10^4} \times \dfrac{250}{290}$ [1] $= 7.0$ m³ [1].
+(c) $U = \dfrac{3}{2}nRT$ [1]; $\Delta U = \dfrac{3}{2} \times 168 \times 8.31 \times (250 - 290)$ [1] $= -8.4\times10^4$ J (a decrease of 84 kJ) [1]. Allow ECF from (a).
+(d) The volume increases greatly as the outside pressure falls with height, so space must be left for expansion before the balloon bursts [1].
+
+@st 8 Pressure from molecular collisions
+A single molecule of mass m moves with speed u perpendicular to two opposite faces of a cubical box of side L. It makes elastic collisions with the walls and does not collide with other molecules.
+(a) State the change in momentum of the molecule in one collision with a wall. [1]
+(b) Show that the time between successive collisions with the same wall is $\dfrac{2L}{u}$. [1]
+(c) Hence show that the mean force exerted by this molecule on the wall is $\dfrac{mu^2}{L}$. [1]
+(d) For N molecules moving in random directions the pressure is $p = \dfrac{1}{3}\dfrac{Nm\overline{c^2}}{V}$. Explain the origin of the factor $\dfrac{1}{3}$. [2]
+(e) State two assumptions of the kinetic model used in this derivation. [2]
+(f) Argon at a pressure of $1.0\times10^5$ Pa has a density of 1.62 kg m⁻³. Calculate the rms speed of the argon atoms. [1]
+= (a) $2mu$ (from $+mu$ to $-mu$) [1].
+(b) Between collisions with the same wall the molecule travels to the far wall and back, a distance 2L at speed u, so $t = \dfrac{2L}{u}$ [1].
+(c) $F = \dfrac{\Delta p}{\Delta t} = \dfrac{2mu}{2L/u} = \dfrac{mu^2}{L}$ [1].
+(d) For random motion $\overline{c^2} = \overline{c_x^2} + \overline{c_y^2} + \overline{c_z^2}$ [1] and, with no preferred direction, $\overline{c_x^2} = \dfrac{1}{3}\overline{c^2}$; only the x-component contributes to the force on a wall perpendicular to x [1].
+(e) Any two: collisions with the walls are elastic; there are no intermolecular forces / collisions between molecules are ignored; the duration of a collision is negligible; the molecules have negligible volume; there is a very large number of molecules [2].
+(f) $c_{\text{rms}} = \sqrt{\dfrac{3p}{\rho}} = \sqrt{\dfrac{3 \times 1.0\times10^5}{1.62}} = 430$ m s⁻¹ [1].
+
+@st 7 Hydrogen and oxygen in the atmosphere
+A container holds a mixture of hydrogen (molar mass 2.0 g mol⁻¹) and oxygen (molar mass 32 g mol⁻¹) at 300 K.
+(a) State the ratio of the mean translational kinetic energy of a hydrogen molecule to that of an oxygen molecule. [1]
+(b) Calculate the rms speed of the hydrogen molecules. [2]
+(c) Hence determine the rms speed of the oxygen molecules. [1]
+(d) The escape speed from the Earth is 11.2 km s⁻¹. Explain why the Earth's atmosphere contains almost no hydrogen even though its rms speed is far below the escape speed. [2]
+(e) Calculate the total translational kinetic energy of 1.0 mol of hydrogen at 300 K. [1]
+= (a) 1 (both depend only on temperature) [1].
+(b) $c_{\text{rms}} = \sqrt{\dfrac{3RT}{M}} = \sqrt{\dfrac{3 \times 8.31 \times 300}{2.0\times10^{-3}}}$ [1] $= 1.9\times10^{3}$ m s⁻¹ [1].
+(c) $c_{\text{rms}} \propto \dfrac{1}{\sqrt{M}}$, so $\dfrac{1934}{\sqrt{16}} = 480$ m s⁻¹ [1]. Allow ECF.
+(d) The molecules have a distribution of speeds, so a small fraction of hydrogen molecules have speeds well above the rms value, above escape speed [1]; these escape from the upper atmosphere and the distribution is continually restored by collisions, so over geological time almost all the hydrogen is lost; much heavier oxygen molecules have a negligible fraction above escape speed [1].
+(e) $\dfrac{3}{2}RT = 1.5 \times 8.31 \times 300 = 3.7\times10^{3}$ J [1].

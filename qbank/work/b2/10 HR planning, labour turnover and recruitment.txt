@@ -1,0 +1,301 @@
+title: Human resource planning, labour turnover and recruitment
+subject: IB Business Management SL · Original question bank
+note: Unit 2.1 (part 1): the role of human resource management, internal and external influences on human resource planning, labour turnover and the recruitment process. All organisations, people and places are invented. Labour turnover is based on the average number of staff employed in the period unless a question says otherwise.
+intro: Human resource management (HRM) is the management of an organisation's workforce: planning, recruiting, training, appraising, rewarding and retaining staff and, when necessary, dismissing them or making them redundant.
+intro: Human resource planning (workforce planning) forecasts the number and type of employees the organisation will need, compares this with the current workforce and plans how to close the gap (recruit, train, redeploy or reduce staff).
+intro: Internal influences on HR planning include objectives and growth plans, budgets, new technology, labour turnover, retirements and promotions. External influences include demographic change, labour mobility, migration, legislation, the state of the economy and new work patterns.
+intro: Labour turnover = (number of staff leaving during the period ÷ average number of staff employed in the period) × 100, where average staff = (staff at the start + staff at the end) ÷ 2.
+intro: Typical recruitment steps: identify the vacancy → job analysis → job description and person specification → advertise (internally and/or externally) → shortlist → interview and test → appoint → induction.
+
+@mc
+Corvane Engineering had 180 employees on 1 January and 220 on 31 December. During the year 30 employees left and 70 joined. What was Corvane's labour turnover for the year?
+A. 7.5%
+B. 13.6%
+C. 15.0%
+D. 16.7%
+= C | Average workforce = (180 + 220) ÷ 2 = 200, so labour turnover = 30 ÷ 200 × 100 = 15.0%. Dividing by the closing workforce (220) gives 13.6% and by the opening workforce (180) gives 16.7%; 7.5% comes from adding the two headcounts (400) without halving.
+
+@mc
+A supermarket chain had 420 staff at the start of the year and 480 at the end. Its labour turnover for the year was 12%. How many employees left during the year?
+A. 50
+B. 54
+C. 58
+D. 108
+= B | Average staff = (420 + 480) ÷ 2 = 450, and 12% of 450 = 54. Using only the opening figure gives 50.4 (about 50), only the closing figure gives 57.6 (about 58), and 108 comes from applying 12% to the total of 900 without averaging.
+
+@mc
+Which development is most likely to increase labour turnover at Lindqvist Foods, a food factory in a small town?
+A. A rival food processor opens nearby and offers higher pay.
+B. The firm introduces a clear promotion path for operators.
+C. Unemployment in the town rises sharply.
+D. The firm extends its induction programme for new starters.
+= A | A nearby rival paying more gives Lindqvist's workers an attractive alternative, so more are likely to leave. Rising unemployment makes workers less willing to quit because other jobs are scarce, while a promotion path and a better induction usually reduce turnover.
+
+@mc
+Which of the following is an external factor influencing the human resource plan of Saint Brennan Hospital?
+A. The hospital board decides to open a new maternity wing.
+B. The hospital cuts its staff training budget by 10%.
+C. Labour turnover among the hospital's nurses rises to 19%.
+D. The government raises the legal retirement age to 68.
+= D | Retirement-age law is set by the government, outside the organisation, yet it changes how many staff will retire and when. The new wing, the hospital's own turnover and its training budget all originate inside the hospital, so they are internal factors.
+
+@mc
+Which statement would normally appear in a person specification rather than in a job description?
+A. Fluency in Spanish is essential.
+B. Responsible for processing customer refunds.
+C. Reports to the regional sales manager.
+D. Based at the Port Arrow distribution centre.
+= A | A person specification profiles the ideal candidate: qualifications, skills, experience and personal qualities such as language fluency. Reporting lines, duties and the place of work describe the job itself, so they belong in the job description.
+
+@mc
+Which sequence of recruitment steps is the most logical?
+A. Job analysis → person specification → advertise the post → shortlist
+B. Advertise the post → job analysis → shortlist → interview and appoint
+C. Shortlist → advertise the post → job description → interview
+D. Job description → interview → advertise the post → shortlist
+= A | The job must be analysed first so that the person specification (and job description) can be written; these documents shape the advertisement and the criteria for shortlisting. The other sequences advertise before the role is defined, shortlist before anyone has applied or interview before advertising.
+
+@mc
+In the country of Velmora the birth rate fell sharply about twenty years ago. Which effect is most likely for a fast-food chain that mainly employs 16–24-year-olds?
+A. More young applicants for each vacancy, so wage rates fall
+B. Lower labour turnover, because young workers have fewer options
+C. Fewer young applicants, so recruitment becomes harder and costlier
+D. Little effect, because demographic change mainly affects pension costs
+= C | Fewer births twenty years ago means fewer people aged 16–24 now, so the supply of young workers shrinks and the chain may have to raise pay, recruit older workers or automate. A larger pool with falling wages is the opposite effect, and in a tight labour market young workers have more job options, which tends to raise turnover rather than lower it.
+
+@mc
+In which situation is external recruitment most appropriate?
+A. A bank needs a cashier supervisor, and several experienced cashiers have applied.
+B. A factory wants to show its staff that long service leads to promotion.
+C. A hotel must fill a reception vacancy within three days during the peak season.
+D. A toy maker needs a head of e-commerce, but no employee has online selling experience.
+= D | External recruitment brings in skills the organisation does not already have. In the other situations internal recruitment fits better: suitable insiders have applied, an internal move is quicker, and promoting existing staff shows that loyalty is rewarded.
+
+@mc
+Labour turnover at Quillon Couriers rose from 9% to 22% over two years, while the industry average stayed at about 10%. Which conclusion is best supported by this data?
+A. Quillon benefits because new staff bring in fresh ideas.
+B. The courier industry as a whole faces a recruitment crisis.
+C. Quillon has a firm-specific retention problem to investigate.
+D. Quillon's recruitment costs have probably fallen.
+= C | Quillon's rate is now more than double a stable industry average, which points to causes inside Quillon (pay, management, conditions). Some turnover brings fresh ideas, but not at this level; the stable industry rate rules out an industry-wide crisis; and more leavers raise recruitment and training costs rather than cutting them.
+
+@mc
+A coal miner in the town of Dranholt retrains and becomes a wind-turbine technician without leaving the town. This is an example of:
+A. geographical mobility of labour
+B. occupational mobility of labour
+C. migration for work
+D. internal recruitment
+= B | Occupational mobility is the ability of workers to move between jobs that need different skills. The worker changes occupation but not location, so it is not geographical mobility or migration, and internal recruitment would mean the mine filling one of its own posts with an existing employee.
+
+@sa 2
+Define the term *labour turnover*.
+= The rate at which employees leave an organisation over a period of time, usually a year [1], expressed as a percentage of the average number of staff employed in that period [1].
+Award [1] for a partial definition (e.g. "the number of workers who leave a business") and [2] for a full definition.
+
+@sa 3
+Arlo Outdoor Stores has two branches. North branch employed an average of 60 staff during the year and 9 of them left. South branch had 80 staff at the start of the year and 100 at the end, and 18 staff left during the year. Calculate the labour turnover for each branch and state which branch has the higher rate.
+= North: 9 ÷ 60 × 100 = 15% [1].
+South: average staff = (80 + 100) ÷ 2 = 90, so 18 ÷ 90 × 100 = 20% [1].
+South branch has the higher labour turnover [1] (ECF from the two calculations).
+Award [1] only for South if 18 ÷ 80 (22.5%) or 18 ÷ 100 (18%) is used, i.e. no averaging.
+
+@sa 4
+Morrow Distribution plans to automate its main warehouse with robotic picking systems over the next two years. Explain how this decision is likely to affect Morrow's human resource plan.
+= Award [1] for each relevant effect identified and [1] for its development, up to [2] per effect, max [4]. For example:
+- Fewer warehouse pickers will be needed [1], so the plan must decide whether to reduce numbers through natural wastage (not replacing leavers), redeployment to other roles or redundancy, and when [1].
+- New skills will be needed, such as robot maintenance technicians and system controllers [1], so the plan must include either retraining existing staff or recruiting specialists externally, with a training budget and timetable [1].
+- The transition may need temporary extra staff or overtime while old and new systems run side by side [1], which must be built into the workforce forecast [1].
+
+@sa 4
+Distinguish between a *job description* and a *person specification*.
+= Job description: a document describing the job itself [1], e.g. job title, duties and responsibilities, to whom the job holder reports, place and conditions of work [1].
+Person specification: a document describing the ideal person to fill the job [1], e.g. the qualifications, skills, experience and personal qualities required, often divided into essential and desirable criteria [1].
+Award [2] per side; a clear contrast is needed for full marks.
+
+@sa 4
+Explain two possible consequences of a high labour turnover for a chain of family restaurants.
+= Award [1] for each consequence identified and [1] for explaining it in the restaurant context, max [2] per consequence. For example:
+- Higher costs: repeated advertising, interviewing and induction training for new waiting and kitchen staff [1], which reduces profit margins in a low-margin industry [1].
+- Lower service quality: new staff are inexperienced and slower, so orders may be wrong or delayed [1], which can lead to complaints, poor online reviews and lost customers [1].
+- Lower morale and extra workload for the staff who remain, who must cover vacancies and train newcomers [1], possibly causing even more resignations [1].
+
+@sa 2
+Outline one way in which a certain amount of labour turnover can benefit an organisation.
+= Award [1] for a relevant benefit and [1] for outlining how it helps. For example: new employees bring fresh ideas, skills and experience from other organisations [1], which can lead to new ways of working or innovation [1]. Accept: staff can be reduced through natural wastage without the cost of redundancy; poor performers leave; leavers on high salaries can be replaced by staff on lower starting salaries.
+
+@sa 4
+Amberwell Home Care provides daily support to elderly people in their own homes. Explain how an ageing population could affect Amberwell's human resource planning.
+= Award up to [2] for each well-explained effect, max [4]:
+- Demand for home care will rise as the number of elderly people grows [1], so Amberwell's plan must forecast a larger number of care workers [1].
+- At the same time the working-age population shrinks and some of Amberwell's own carers will retire [1], so the supply of potential carers falls, making recruitment harder and pushing up wages [1].
+Accept other relevant points, e.g. the plan may target older workers or migrants, or use flexible hours to attract carers with family responsibilities.
+
+@sa 4
+Altamont Aerospace needs to fill a vacancy for a senior avionics engineer. Outline two methods of external recruitment Altamont could use.
+= Award [1] for each method and [1] for outlining how it would work for this vacancy, max [2] per method. For example:
+- Headhunting: a specialist firm approaches suitable engineers already working for other aerospace companies [1], useful because experienced senior engineers may not be looking at job advertisements [1].
+- A specialist recruitment agency for engineering staff [1], which screens candidates and saves Altamont time, in return for a fee [1].
+- An advertisement in aerospace trade journals or professional networking websites [1], which reaches a targeted, qualified audience [1].
+Do not accept internal methods such as promotion or redeployment.
+
+@sa 2
+Brightline Telecom wants the labour turnover in its call centre to be no higher than 15% next year. It expects to employ an average of 320 call-centre staff. Calculate the maximum number of staff who can leave during the year if the target is to be met.
+= Maximum leavers = 15% × 320 [1] = 48 staff [1].
+
+@sa 4
+Quantis is a fast-growing software start-up that plans to enter the market for artificial-intelligence tools. Explain two disadvantages for Quantis of filling its new senior posts only through internal recruitment.
+= Award [1] for each disadvantage identified and [1] for development in the Quantis context, max [2] each. For example:
+- A limited pool of candidates: existing staff may not have AI expertise [1], so Quantis may appoint people without the skills it needs for the new market [1].
+- Few new ideas: insiders share the same experience and way of thinking [1], which may limit innovation just when Quantis needs fresh approaches to compete [1].
+- Each promotion creates another vacancy [1], which a growing firm must still fill, so the recruitment problem is only moved down the hierarchy [1].
+- Resentment among unsuccessful internal applicants [1], which may lower motivation in a small team [1].
+
+@st 18 Harbour Lights Hotel
+Harbour Lights Hotel (HLH) is a 140-room hotel in the coastal city of Port Senna. Occupancy has risen for three years, but the general manager, Ines Okafor, is worried about staffing. Housekeepers are paid the legal minimum wage and many work split shifts (a morning and an evening shift on the same day). Exit interviews show that most housekeepers who leave join a new resort ten minutes away that pays 12% more. Guest reviews increasingly complain that rooms are "not ready on time".
+Data for last year:
+| Department | Average number of staff | Number of staff who left |
+|---|---|---|
+| Front office | 30 | 5 |
+| Housekeeping | 64 | 28 |
+| Kitchen and restaurant | 46 | 8 |
+Ines is considering a 10% pay rise for all housekeepers. The housekeeping wage bill is currently \$1 920 000 a year. HLH estimates that replacing one housekeeper (advertising, interviews, induction and lost output) costs \$4 500.
+(a) Define the term *human resource planning*. [2]
+(b) Calculate the labour turnover for the housekeeping department. [2]
+(c) Explain two possible reasons why labour turnover in housekeeping is much higher than in the other departments. [4]
+(d) Discuss whether HLH should give its housekeepers a 10% pay rise. [10]
+= (a) The process of forecasting the number and types of employees an organisation will need in the future [1] and planning how to meet those needs, e.g. through recruitment, training or redeployment [1].
+(b) 28 ÷ 64 × 100 [1] = 43.75%, i.e. about 43.8% [1].
+(c) Award [1] for each reason and [1] for application to HLH, max [4]:
+- Pay: housekeepers earn the minimum wage while a nearby resort pays 12% more [1]; with an easy alternative so close, staff feel under-rewarded and move [1].
+- Working conditions: split shifts and physically demanding work [1] make the job less attractive than reception or restaurant work, so staff leave when they can [1].
+Accept other relevant reasons, e.g. little recognition or no promotion path.
+(d) Award up to [10] using the level guide. Possible arguments for the pay rise:
+- It closes most of the 12% gap with the resort, so fewer housekeepers should leave; if turnover halved, about 14 fewer leavers would save around 14 × \$4 500 = \$63 000 a year.
+- Experienced, stable teams clean rooms faster, so rooms are ready on time, improving reviews and protecting revenue at a time of rising occupancy.
+- Pay is a hygiene factor (Herzberg): minimum-wage pay compared with the resort causes dissatisfaction, and a perceived unfair input–output ratio (Adams) drives resignations.
+Possible arguments against:
+- The rise costs \$192 000 a year (10% × \$1 920 000), much more than the direct saving in replacement costs.
+- The resort may raise its own pay again, leading to a costly wage contest.
+- Pay does not fix split shifts or lack of recognition; Herzberg suggests a pay rise removes dissatisfaction but will not motivate on its own.
+- Alternatives may be cheaper: ending split shifts, a smaller rise plus a team bonus for rooms ready on time, or a career path to supervisor.
+Conclusion: a justified judgement, e.g. HLH should combine a smaller pay rise with better shift patterns, because the turnover cost alone does not justify \$192 000 but the damage to reviews and revenue does justify action.
+Level guide: 1–2 isolated points, little use of the case; 3–4 some relevant points but one-sided or descriptive; 5–6 some balance and use of the case, conclusion weak or unsupported; 7–8 balanced, well-applied discussion using the data, supported conclusion; 9–10 balanced and thorough, effective use of the data throughout, substantiated judgement.
+
+@st 18 Velka Biotech
+Velka Biotech (VB) is a medium-sized medicine developer based in Aldmoor. Its research director retires in six months, and the board must choose a replacement.
+- Option 1: promote Dr Sana Yusuf, VB's deputy research director. She has worked at VB for 11 years, led two successful projects and is respected by the scientists, but she has never managed a budget above \$2 million.
+- Option 2: use a specialist recruitment agency to find an external candidate with experience of bringing new medicines to market at a larger firm. The agency charges 22% of the successful candidate's first-year salary, expected to be \$185 000. Advertising, interviews and assessment would cost a further \$9 300.
+VB plans to increase its research budget to \$9 million over the next three years and to move into gene therapy, an area in which none of its current scientists has worked. Several senior scientists have told the board they would see an external appointment as "a vote of no confidence" in VB's own people.
+(a) Define the term *external recruitment*. [2]
+(b) Calculate the total cost to VB of recruiting the research director externally. [2]
+(c) Explain two advantages to VB of promoting Dr Yusuf. [4]
+(d) Recommend which option VB should choose. [10]
+= (a) Filling a vacancy with a person from outside the organisation [1], for example through advertisements, recruitment agencies or headhunting [1].
+(b) Agency fee = 22% × \$185 000 = \$40 700 [1]; total = \$40 700 + \$9 300 = \$50 000 [1].
+(c) Award [1] for each advantage and [1] for application, max [4]. For example:
+- Lower cost and quicker appointment: VB avoids the \$50 000 recruitment cost [1], and Dr Yusuf already knows VB's projects and procedures, so there is little disruption during the handover [1].
+- Motivation: senior scientists see that internal careers are rewarded [1], avoiding the resentment they have warned the board about and reducing the risk that they leave [1].
+- Lower risk: her performance over 11 years is known [1], whereas an outsider may perform worse than the interview suggested [1].
+(d) Award up to [10] using the level guide. Arguments for Option 1 (promote Dr Yusuf):
+- Saves \$50 000 and makes a quick, low-risk appointment of a proven leader who is respected by staff.
+- Protects morale and retention among senior scientists; losing them would damage VB's research capacity.
+- Her lack of budget experience could be addressed with off-the-job management training or mentoring by the finance director.
+Arguments for Option 2 (external candidate):
+- VB's strategy changes sharply: the research budget rises to \$9 million and VB is entering gene therapy, where no insider has experience. An outsider may bring the knowledge and contacts VB lacks.
+- Experience of taking medicines to market at a larger firm could reduce costly mistakes; \$50 000 is small compared with a \$9 million budget.
+- Fresh ideas may challenge established ways of working.
+Possible compromise: appoint Dr Yusuf and recruit a gene-therapy specialist below her, or run an open competition in which she can apply.
+Conclusion: any justified recommendation, e.g. Option 2 because the new strategy needs skills VB does not have and the cost is minor relative to the budget, provided morale is managed; or Option 1 with targeted training and an external specialist hire.
+Level guide: 1–2 isolated points, little use of the case; 3–4 some relevant points but one-sided or descriptive; 5–6 some balance and use of the case, recommendation weak or unsupported; 7–8 balanced, well-applied evaluation with a supported recommendation; 9–10 thorough, balanced, effective use of the data, substantiated recommendation.
+
+@st 18 Dunmore Builders
+Dunmore Builders (DB) is a construction company in the region of Calder Vale. It has won contracts to build 400 homes over the next two years. Its human resource plan shows that it needs 120 skilled trades workers (bricklayers, electricians and plumbers) for the project. DB currently employs 86 such workers, and 9 of them are expected to retire during the two years. Few young people in Calder Vale have trained in construction, and wages for skilled trades workers have risen by 15% in two years.
+The HR director has two proposals:
+- Recruit experienced trades workers from the neighbouring country of Varnia, where unemployment is high. DB would pay for visas and temporary housing, about \$6 800 per worker.
+- Start a two-year apprenticeship scheme for 40 local school leavers, part-funded by a government grant. Apprentices would only become fully productive near the end of the project.
+(a) Outline one external factor that is making recruitment difficult for DB. [2]
+(b) Calculate the number of additional skilled trades workers DB needs to recruit. [2]
+(c) Explain two difficulties DB might face when employing workers who have migrated from Varnia. [4]
+(d) Discuss which proposal DB should choose to meet its human resource needs. [10]
+= (a) Award [1] for the factor and [1] for outlining its effect on DB. For example: a skills shortage, because few young people in Calder Vale have trained in construction [1], so there are not enough qualified applicants and DB must compete for them, pushing up wages [1]. Accept: rising wages in the labour market; retirements linked to an ageing workforce.
+(b) Workers available = 86 − 9 = 77 [1]; additional workers needed = 120 − 77 = 43 [1].
+(c) Award [1] for each difficulty and [1] for development, max [4]. For example:
+- Language and communication barriers on building sites [1], which can cause safety risks and mistakes [1].
+- Different building codes, methods or qualifications in Varnia [1], so workers may need induction or retraining before they can work unsupervised [1].
+- Extra cost and administration of visas and housing (\$6 800 each) [1]; if workers return home after the project, DB loses its investment [1].
+- Possible tension with local workers who fear migrants will hold down wages [1], affecting teamwork [1].
+(d) Award up to [10] using the level guide. Recruiting migrant workers:
+- For: fills the gap of 43 workers quickly with experienced staff, so the contracts can be met on time; about 43 × \$6 800 = \$292 400 in visa and housing costs may be cheaper than delays or paying ever-higher local wages.
+- Against: integration and safety risks; workers may leave after the project; dependence on visa rules; possible local criticism.
+Apprenticeship scheme:
+- For: builds a long-term local skills pipeline as older workers retire; grant reduces cost; loyalty and good community reputation.
+- Against: apprentices are not productive until near the end of the project, so it does not solve the immediate shortage of 43 skilled workers; training supervisors must come from the already stretched workforce.
+Conclusion: a justified judgement, e.g. recruit migrants now to meet the contracts and start a smaller apprenticeship scheme for the long term, because the two proposals solve problems on different time scales.
+Level guide: 1–2 isolated points, little use of the case; 3–4 some relevant points but one-sided or descriptive; 5–6 some balance and use of the case, conclusion weak or unsupported; 7–8 balanced, well-applied discussion with a supported conclusion; 9–10 thorough, balanced, effective use of the case, substantiated judgement.
+
+@st 19 Tallis and Webb Accountancy
+Tallis and Webb (T&W) is a firm of accountants with offices in three cities. Each year it recruits trainee accountants from universities. Last year it used three recruitment methods:
+| Method | Total cost | Applications | Graduates hired | Still employed after one year |
+|---|---|---|---|---|
+| University careers fairs | \$48 000 | 210 | 12 | 10 |
+| Online job board | \$15 000 | 640 | 10 | 6 |
+| Employee referral scheme | \$12 000 | 35 | 8 | 8 |
+Under the referral scheme, existing employees who recommend a graduate receive a \$1 500 bonus if that graduate is hired. The HR manager says the job board "generated hundreds of weak applications that took two staff a month to sort". Partners have noticed that most referred graduates come from the same two universities and that the trainee intake is becoming less diverse. Next year T&W needs to hire 30 trainees.
+(a) Define the term *recruitment*. [2]
+(b) Calculate the cost per graduate still employed after one year for each method. [3]
+(c) Explain one advantage and one disadvantage to T&W of the employee referral scheme. [4]
+(d) Recommend which recruitment method or methods T&W should use next year. [10]
+= (a) The process of identifying the need for a new employee and attracting suitable candidates to apply [1], then selecting and appointing the most suitable person for the job [1].
+(b) Careers fairs: \$48 000 ÷ 10 = \$4 800 [1]; job board: \$15 000 ÷ 6 = \$2 500 [1]; referral scheme: \$12 000 ÷ 8 = \$1 500 [1].
+(c) Advantage: cheapest per retained graduate (\$1 500) and every referred graduate stayed [1], because employees recommend people they know will fit T&W's culture, reducing the costs of labour turnover [1].
+Disadvantage: referred graduates come from a narrow pool (the same two universities) [1], which reduces diversity of ideas and backgrounds and could lead to accusations of unfair recruitment [1].
+(d) Award up to [10] using the level guide. Points to weigh:
+- Referral scheme: lowest cost per retained hire and 100% retention, but produced only 8 hires and reduces diversity; it cannot supply 30 trainees alone.
+- Careers fairs: highest cost (\$4 800 per retained graduate) but good retention (10 of 12) and access to many universities, which helps diversity; face-to-face contact lets T&W sell its employer brand.
+- Online job board: cheap per application and reaches a wide pool, but only 6 of 10 stayed, and screening 640 applications has hidden staff costs that make the true cost higher than \$2 500.
+- Data limitations: one year of results only; small numbers; quality of hires (exam results, performance) is not shown.
+Conclusion: a justified recommendation, e.g. keep the referral scheme but cap it, use careers fairs at a wider range of universities to restore diversity, and drop or tightly filter the job board; the mix must deliver 30 trainees.
+Level guide: 1–2 isolated points, little use of the data; 3–4 some relevant points but one-sided or descriptive; 5–6 some balance and use of the data, recommendation weak; 7–8 balanced, uses the calculations and context, supported recommendation; 9–10 thorough, balanced, effective use of the data and its limitations, substantiated recommendation.
+
+@st 8 Pinecrest Logistics
+Pinecrest Logistics runs a large warehouse in the town of Garrow. The table shows data on its workforce.
+| Year | Staff on 1 January | Staff on 31 December | Number of staff who left |
+|---|---|---|---|
+| 2024 | 150 | 170 | 24 |
+| 2025 | 170 | 190 | 45 |
+At the start of 2025 Pinecrest introduced 12-hour night shifts and replaced its permanent shift supervisors with supervisors supplied by an agency.
+(a) Calculate the labour turnover for 2024 and for 2025. [2]
+(b) Comment on the change in labour turnover between 2024 and 2025. [2]
+(c) Explain two ways in which Pinecrest could reduce its labour turnover. [4]
+= (a) 2024: average staff = 160, so 24 ÷ 160 × 100 = 15% [1]; 2025: average staff = 180, so 45 ÷ 180 × 100 = 25% [1].
+(b) Labour turnover rose by 10 percentage points, from 15% to 25% [1]; the rise coincides with the new 12-hour night shifts and agency supervisors, which may have reduced job satisfaction and the relationship between staff and supervisors [1].
+(c) Award [1] for each method and [1] for explaining how it reduces turnover at Pinecrest, max [4]. For example:
+- Review the shift pattern (e.g. shorter shifts or a choice of shift) [1], removing a likely cause of dissatisfaction [1].
+- Return to permanent supervisors who know the team [1], improving support and communication [1].
+- Conduct exit interviews to find the real causes [1] so that action is targeted [1].
+- Improve pay or offer retention bonuses [1] to give staff a reason to stay [1].
+
+@st 18 Nordhaven Ferries
+Nordhaven Ferries (NF) runs passenger ferries between the islands of the Selmar archipelago. Next year NF will launch two new electric ferries, and its workforce plan shows that it must find 12 additional deck officers. Deck officers must hold a maritime licence; training an existing deckhand (non-officer crew member) for the licence takes nine months of off-the-job study and costs about \$18 000 per person. Fourteen of NF's deckhands have said they would like to train.
+NF's chief executive wants to fill all 12 posts internally, saying "our deckhands know our routes, our ships and our customers". The HR manager prefers to recruit licensed officers from other ferry companies. To attract them, NF would have to pay 8% above its current average deck-officer salary of \$62 500 a year. The first electric ferry starts service in seven months.
+(a) Define the term *internal recruitment*. [2]
+(b) Calculate the extra annual salary cost of paying 12 externally recruited officers 8% above NF's current average salary. [2]
+(c) Explain two internal factors that have influenced NF's workforce plan. [4]
+(d) Evaluate the chief executive's proposal to fill all 12 deck-officer posts internally. [10]
+= (a) Filling a vacancy with a person who already works for the organisation [1], e.g. through promotion or redeployment [1].
+(b) 8% × \$62 500 = \$5 000 per officer [1]; 12 × \$5 000 = \$60 000 a year [1].
+(c) Award [1] for each internal factor and [1] for explaining its influence, max [4]. For example:
+- The decision to launch two new electric ferries [1] increases the number of officers needed [1].
+- Expected leavers or retirements among current officers [1] create vacancies that must be filled [1].
+- NF's budget for salaries and training [1] limits whether it can pay above its current scale or fund licence training [1].
+(d) Award up to [10] using the level guide. For the internal proposal:
+- Deckhands already know NF's routes, vessels and safety culture, so induction is short and the risk of a poor appointment is low.
+- Promotion opportunities motivate the crew and may reduce labour turnover.
+- Training 12 deckhands costs about 12 × \$18 000 = \$216 000 once, whereas external recruits cost an extra \$60 000 every year.
+Against the internal proposal:
+- Timing: training takes nine months but the first ferry starts in seven months, so NF would not have licensed officers in time.
+- Each promoted deckhand leaves a deckhand vacancy that must also be filled.
+- Not all 14 interested deckhands may pass the licence, and none has officer experience on electric ferries.
+- External officers bring experience and fresh ideas from other operators.
+Conclusion: a justified evaluation, e.g. the proposal is sound in the long term but cannot meet the seven-month deadline, so NF should recruit some officers externally for the launch and train deckhands to fill later vacancies.
+Level guide: 1–2 isolated points, little use of the case; 3–4 some relevant points but one-sided or descriptive; 5–6 some balance and use of the case, judgement weak; 7–8 balanced, well-applied evaluation using the data, supported judgement; 9–10 thorough, balanced, effective use of the data (including timing), substantiated judgement.

@@ -1,0 +1,196 @@
+title: D.1 Gravitational field strength and orbits
+subject: IB Physics HL · Original question bank
+note: Original practice questions on gravitational field strength, field lines and the orbital motion of satellites and planets. Questions marked (HL) use additional higher level content (the orbital speed $v = \sqrt{GM/r}$). Data booklet values: G = 6.67 × 10⁻¹¹ N m² kg⁻², g = 9.81 m s⁻². Where needed: mass of the Earth = 5.97 × 10²⁴ kg, radius of the Earth = 6.37 × 10⁶ m. Orbits are circular.
+intro: Gravitational field strength at a point is the force per unit mass on a small point mass placed there: $g = \dfrac{F}{m}$, units N kg⁻¹ (equivalent to m s⁻²).
+intro: Outside a spherical body of mass $M$: $g = \dfrac{GM}{r^2}$, where $r$ is measured from the centre.
+intro: Field lines point in the direction of the force on a mass; for a planet they are radial and point inwards, and they are closer together where the field is stronger.
+intro: Field strengths from several masses add as vectors.
+intro: In a circular orbit the gravitational force provides the centripetal force: $\dfrac{GMm}{r^2} = \dfrac{mv^2}{r} = \dfrac{4\pi^2 m r}{T^2}$.
+intro: (HL) Orbital speed: $v = \sqrt{\dfrac{GM}{r}}$.
+
+@mc
+Which is the definition of gravitational field strength at a point?
+A. The force per unit mass on a small point mass placed at the point
+B. The work done per unit mass in bringing a small mass to the point
+C. The force on any object of any size placed at the point
+D. The acceleration of a planet that is placed at the point
+= A | Gravitational field strength is force per unit mass, $g = F/m$, measured with a small test mass so that it does not disturb the field. Work per unit mass defines gravitational potential (an HL quantity), and a large object would change the field it is meant to measure.
+
+@mc
+Which unit is equivalent to the unit of gravitational field strength, N kg⁻¹?
+A. kg m s⁻¹
+B. N m² kg⁻²
+C. J kg⁻¹
+D. m s⁻²
+= D | 1 N = 1 kg m s⁻², so N kg⁻¹ = m s⁻²: field strength equals the free-fall acceleration. J kg⁻¹ is the unit of gravitational potential, and N m² kg⁻² is the unit of $G$.
+
+@mc
+The gravitational field strength at the surface of a planet of radius $R$ is 9.81 N kg⁻¹. What is the gravitational field strength at a height $2R$ above the surface?
+A. 1.09 N kg⁻¹
+B. 2.45 N kg⁻¹
+C. 3.27 N kg⁻¹
+D. 4.91 N kg⁻¹
+= A | A height of $2R$ above the surface is a distance $3R$ from the centre, so $g = \dfrac{9.81}{3^2} = 1.09$ N kg⁻¹. 2.45 N kg⁻¹ uses $2R$ as the distance from the centre; 3.27 N kg⁻¹ uses $\dfrac{1}{r}$ instead of $\dfrac{1}{r^2}$; 4.91 N kg⁻¹ combines both errors.
+
+@mc
+Which description of the gravitational field lines around an isolated spherical planet is correct?
+A. Radial, pointing outwards, equally spaced at all distances
+B. Parallel, pointing downwards, equally spaced at all distances
+C. Radial, pointing inwards, closer together nearer the planet
+D. Radial, pointing inwards, closer together farther from the planet
+= C | The force on a test mass is towards the centre, so the lines are radial and point inwards. The field is stronger nearer the planet, which is shown by the lines being closer together there. Parallel, equally spaced lines only describe a small region near the surface, where the field is approximately uniform.
+
+@mc
+The planet Kessar has a mass of $4.2 \times 10^{23}$ kg and a radius of $2.9 \times 10^{6}$ m. What is the gravitational field strength at its surface?
+A. 0.83 N kg⁻¹
+B. 3.3 N kg⁻¹
+C. 13 N kg⁻¹
+D. $9.7 \times 10^{6}$ N kg⁻¹
+= B | $g = \dfrac{GM}{R^2} = \dfrac{6.67\times10^{-11}\times4.2\times10^{23}}{(2.9\times10^{6})^2} = 3.3$ N kg⁻¹. 0.83 N kg⁻¹ uses the diameter instead of the radius, 13 N kg⁻¹ uses half the radius, and $9.7\times10^{6}$ N kg⁻¹ divides by $R$ instead of $R^2$.
+
+@mc
+Planet Q has the same average density as planet P but twice its radius. The surface gravitational field strength of P is $g$. What is the surface gravitational field strength of Q?
+A. $\dfrac{g}{4}$
+B. $\dfrac{g}{2}$
+C. $g$
+D. $2g$
+= D | $M = \rho\cdot\tfrac43\pi R^3$, so $g = \dfrac{GM}{R^2} = \tfrac43\pi G\rho R$, which is proportional to $R$ at fixed density. Doubling $R$ doubles $g$. $\dfrac{g}{4}$ treats the mass as unchanged and applies only the inverse-square law; $\dfrac{g}{2}$ wrongly assumes $g \propto \dfrac{1}{R}$, and $g$ assumes equal density means equal surface field.
+
+@mc
+Two point masses $M$ and $4M$ are a distance $d$ apart. At what distance from $M$, on the line between them, is the resultant gravitational field strength zero?
+A. $\dfrac{d}{5}$
+B. $\dfrac{d}{4}$
+C. $\dfrac{d}{3}$
+D. $\dfrac{d}{2}$
+= C | At the null point $\dfrac{GM}{x^2} = \dfrac{G(4M)}{(d-x)^2}$, so $d - x = 2x$ and $x = \dfrac{d}{3}$. $\dfrac{d}{5}$ comes from dividing the distance in the ratio of the masses (1 : 4) instead of the square roots of the masses; $\dfrac{d}{2}$ would be correct only for equal masses.
+
+@mc
+An astronaut floats freely inside a space station in a circular orbit 400 km above the Earth. Which explains why she feels weightless?
+A. There is no gravitational field at the height of the station's orbit.
+B. The gravitational pull of the Earth is balanced by the pull of the Moon.
+C. The station shields her from the Earth's gravitational field.
+D. She and the station accelerate towards the Earth at the same rate.
+= D | At 400 km the field is still about 90% of its surface value. The astronaut and the station are both in free fall with acceleration $g$, so the floor exerts no contact force on her and she feels weightless. The Moon's field there is tiny, and nothing can shield a gravitational field.
+
+@mc
+The gravitational field in a laboratory is described as uniform. What does this mean for the field lines in the laboratory?
+A. They are parallel, equally spaced and point vertically downwards.
+B. They are radial, equally spaced and point towards the floor's centre.
+C. They are parallel, closer together near the floor and point downwards.
+D. They are parallel, equally spaced and point horizontally.
+= A | A uniform field has the same magnitude and direction everywhere, shown by parallel, equally spaced lines in the direction of the force (downwards). This is a good approximation because the laboratory is tiny compared with the radius of the Earth. Lines that get closer together would show a field that is getting stronger.
+
+@mc
+Which statement about a geostationary satellite is correct?
+A. Its orbital period is 24 hours and it orbits above the poles.
+B. Its orbital period is 12 hours and it orbits above the equator.
+C. Its orbital period is 24 hours and it orbits above the equator.
+D. Its orbital period is 12 hours and it orbits above the poles.
+= C | To stay above the same point on the surface, the satellite must orbit in the plane of the equator, in the same direction as the Earth spins, with the same period of (about) 24 hours. An orbit over the poles cannot follow a fixed point on the rotating Earth.
+
+@mc
+(HL) A satellite in a circular orbit of radius $r$ has orbital speed $v$. What is the orbital speed of a satellite in a circular orbit of radius $4r$ around the same planet?
+A. $\dfrac{v}{4}$
+B. $\dfrac{v}{2}$
+C. $2v$
+D. $4v$
+= B | $v = \sqrt{\dfrac{GM}{r}}$, so $v \propto \dfrac{1}{\sqrt r}$ and a radius four times larger gives half the speed. $\dfrac{v}{4}$ assumes $v \propto \dfrac{1}{r}$; $2v$ and $4v$ assume that a larger orbit needs a larger speed, whereas outer satellites move more slowly.
+
+@mc
+What is the gravitational field strength due to the Earth at the orbit of a satellite 400 km above the Earth's surface?
+A. 0 N kg⁻¹
+B. 8.69 N kg⁻¹
+C. 9.23 N kg⁻¹
+D. 9.81 N kg⁻¹
+= B | $g = 9.81\times\left(\dfrac{6.37\times10^{6}}{6.77\times10^{6}}\right)^2 = 8.69$ N kg⁻¹. Zero confuses apparent weightlessness with zero field; 9.23 N kg⁻¹ uses an inverse (not inverse-square) relation; 9.81 N kg⁻¹ ignores the height.
+
+@sa 3
+Define gravitational field strength and use Newton's law of gravitation to show that the field strength a distance $r$ from the centre of a planet of mass $M$ is $g = \dfrac{GM}{r^2}$.
+= Award [1] for: the force per unit mass experienced by a small point mass at that point. Award [1] for: force on a mass $m$ is $F = \dfrac{GMm}{r^2}$. Award [1] for: $g = \dfrac{F}{m} = \dfrac{GM}{r^2}$ (with $r \geq R$, the planet treated as a point mass at its centre).
+
+@sa 2
+Use the values of $g$ at the Earth's surface and the radius of the Earth to estimate the mass of the Earth.
+= Award [1] for: $M = \dfrac{gR^2}{G} = \dfrac{9.81\times(6.37\times10^{6})^2}{6.67\times10^{-11}}$. Award [1] for: $M = 5.97\times10^{24}$ kg (accept $6.0\times10^{24}$ kg).
+
+@sa 3
+Describe the gravitational field lines of the Earth as seen from far away and close to its surface, and explain what the spacing of the lines shows.
+= Award [1] for: from far away the lines are radial and point towards the centre of the Earth. Award [1] for: over a small region near the surface the lines are approximately parallel and equally spaced, so the field there is approximately uniform. Award [1] for: the closer the lines, the stronger the field, so the spacing increases (the field weakens) with distance from the Earth.
+
+@sa 2
+The Earth is $1.50 \times 10^{11}$ m from the Sun, whose mass is $1.99 \times 10^{30}$ kg. Calculate the gravitational field strength of the Sun at the Earth and comment on its size compared with the Earth's own surface field.
+= Award [1] for: $g = \dfrac{6.67\times10^{-11}\times1.99\times10^{30}}{(1.50\times10^{11})^2} = 5.9\times10^{-3}$ N kg⁻¹. Award [1] for: this is about 1700 times smaller than 9.81 N kg⁻¹ (about 0.06%), so the Sun's field is negligible for objects at the Earth's surface.
+
+@sa 3
+Explain why an astronaut in a space station orbiting 400 km above the Earth feels weightless, even though the gravitational field strength there is about 8.7 N kg⁻¹.
+= Award [1] for: the only force on the astronaut (and the station) is gravity; both are in free fall. Award [1] for: they have the same acceleration (equal to the local $g$) towards the Earth. Award [1] for: so there is no normal (contact) force between the astronaut and the floor; the feeling of weight is due to the contact force, so she feels weightless.
+
+@sa 3
+Calculate the orbital period, in minutes, of a satellite in a circular orbit 2000 km above the Earth's surface.
+= Award [1] for: $r = 6.37\times10^{6} + 2.00\times10^{6} = 8.37\times10^{6}$ m. Award [1] for: $T = 2\pi\sqrt{\dfrac{r^3}{GM}} = 2\pi\sqrt{\dfrac{(8.37\times10^{6})^3}{6.67\times10^{-11}\times5.97\times10^{24}}}$. Award [1] for: $T = 7.62\times10^{3}$ s $= 127$ minutes. Award [2 max] if the height is used as the radius.
+
+@sa 2
+The Moon moves in a circular orbit of radius $3.84 \times 10^{8}$ m with a period of 27.3 days. Determine the gravitational field strength of the Earth at the Moon's orbit using only these data.
+= Award [1] for: the field strength equals the centripetal acceleration, $g = \dfrac{4\pi^2 r}{T^2}$ with $T = 2.36\times10^{6}$ s. Award [1] for: $g = 2.7\times10^{-3}$ N kg⁻¹.
+
+@sa 3
+(HL) Show that the orbital speed of a satellite in a circular orbit of radius $r$ around a planet of mass $M$ is $v = \sqrt{\dfrac{GM}{r}}$, and calculate it for a satellite at $r = 7.0 \times 10^{6}$ m from the centre of the Earth.
+= Award [1] for: $\dfrac{GMm}{r^2} = \dfrac{mv^2}{r}$. Award [1] for: cancelling $m$ and one $r$ to give $v^2 = \dfrac{GM}{r}$. Award [1] for: $v = \sqrt{\dfrac{6.67\times10^{-11}\times5.97\times10^{24}}{7.0\times10^{6}}} = 7.5\times10^{3}$ m s⁻¹.
+
+@st 8 Field strength above the planet Doralis
+A probe descending towards the planet Doralis measures the gravitational field strength $g$ at several heights $h$ above the surface.
+| $h$ / $10^{6}$ m | $g$ / N kg⁻¹ |
+|---|---|
+| 0.0 | 3.69 |
+| 1.0 | 2.21 |
+| 2.0 | 1.46 |
+| 4.0 | 0.780 |
+(a) Show that a graph of $\dfrac{1}{\sqrt g}$ against $h$ should be a straight line. [2]
+(b) The gradient of this graph is $1.53 \times 10^{-7}$ N$^{-1/2}$ kg$^{1/2}$ m⁻¹ and the intercept on the vertical axis is 0.520 N$^{-1/2}$ kg$^{1/2}$. Determine (i) the mass of Doralis and (ii) its radius. [4]
+(c) Predict the gravitational field strength at a height of $6.0 \times 10^{6}$ m. [2]
+= (a) Award [1] for: $g = \dfrac{GM}{(R+h)^2}$ so $\dfrac{1}{\sqrt g} = \dfrac{R+h}{\sqrt{GM}}$. Award [1] for: $= \dfrac{1}{\sqrt{GM}}h + \dfrac{R}{\sqrt{GM}}$, of the form $y = mx + c$ with constant gradient $\dfrac{1}{\sqrt{GM}}$.
+(b) (i) Award [1] for: $GM = \dfrac{1}{(1.53\times10^{-7})^2} = 4.27\times10^{13}$ N m² kg⁻¹. Award [1] for: $M = 6.4\times10^{23}$ kg. (ii) Award [1] for: $R = \dfrac{\text{intercept}}{\text{gradient}}$ (or $R = 0.520\sqrt{GM}$). Award [1] for: $R = 3.4\times10^{6}$ m.
+(c) Award [1] for: $g = \dfrac{GM}{(R+h)^2} = \dfrac{4.27\times10^{13}}{(9.4\times10^{6})^2}$. Award [1] for: $g = 0.48$ N kg⁻¹. ECF from (b).
+
+@st 9 Geostationary satellites
+A communications company wants to place a satellite in a geostationary orbit. Take the period of the orbit to be 24.0 hours.
+(a) State two conditions, other than its period, that the orbit must satisfy. [2]
+(b) Show that the radius of a geostationary orbit is about $4.2 \times 10^{7}$ m. [3]
+(c) Calculate the gravitational field strength of the Earth at this radius. [2]
+(d) A second company uses satellites in polar orbits at a height of a few hundred kilometres. Suggest one advantage of these satellites over geostationary ones for photographing the Earth's surface, and one disadvantage for communications. [2]
+= (a) Award [1] each for any two: the orbit is circular and in the plane of the equator; the satellite moves in the same direction as the Earth rotates (west to east); it is at the one height that gives this period.
+(b) Award [1] for: $\dfrac{GMm}{r^2} = \dfrac{4\pi^2 m r}{T^2}$ so $r^3 = \dfrac{GMT^2}{4\pi^2}$. Award [1] for: $T = 24.0\times3600 = 8.64\times10^{4}$ s substituted. Award [1] for: $r = 4.22\times10^{7}$ m (at least 3 s.f. needed for a "show that").
+(c) Award [1] for: $g = \dfrac{6.67\times10^{-11}\times5.97\times10^{24}}{(4.22\times10^{7})^2}$. Award [1] for: $g = 0.22$ N kg⁻¹. Accept $9.81\times\left(\dfrac{6.37\times10^{6}}{4.22\times10^{7}}\right)^2 = 0.22$ N kg⁻¹.
+(d) Award [1] for advantage: they are much closer to the surface, so give higher-resolution images, and as the Earth turns beneath them they pass over every part of the surface (including the poles). Award [1] for disadvantage: they move relative to the ground, so a ground antenna must track them and each satellite is in view only for short periods (many are needed for continuous coverage).
+
+@st 8 (HL) A low-orbit satellite constellation
+A company launches many small satellites into circular orbits at a height of 550 km above the Earth's surface.
+(a) Calculate the orbital speed of the satellites. [2]
+(b) Calculate the orbital period in minutes. [2]
+(c) One satellite is moved to a lower circular orbit. State and explain what happens to its orbital speed. [2]
+(d) Explain why the mass of a satellite does not affect the orbital speed needed at a given height. [2]
+= (a) Award [1] for: $r = 6.37\times10^{6} + 5.5\times10^{5} = 6.92\times10^{6}$ m and $v = \sqrt{\dfrac{GM}{r}}$. Award [1] for: $v = 7.59\times10^{3}$ m s⁻¹.
+(b) Award [1] for: $T = \dfrac{2\pi r}{v} = \dfrac{2\pi\times6.92\times10^{6}}{7.59\times10^{3}}$. Award [1] for: $T = 5.73\times10^{3}$ s $= 95.5$ min. ECF from (a).
+(c) Award [1] for: the speed increases. Award [1] for: $v = \sqrt{\dfrac{GM}{r}}$, so smaller $r$ gives larger $v$ (a stronger field requires a larger centripetal acceleration $\dfrac{v^2}{r}$).
+(d) Award [1] for: both the gravitational force and the required centripetal force are proportional to the satellite's mass. Award [1] for: so $m$ cancels from $\dfrac{GMm}{r^2} = \dfrac{mv^2}{r}$, leaving $v$ depending only on $M$ and $r$.
+
+@st 8 A lander on the exoplanet Kalindra
+A robotic lander on the surface of the exoplanet Kalindra releases a small steel ball from rest. The ball falls 2.00 m in 0.850 s. The radius of Kalindra is $4.1 \times 10^{6}$ m and it has no atmosphere.
+(a) Determine the gravitational field strength at the surface of Kalindra. [2]
+(b) Calculate the mass of Kalindra. [2]
+(c) Show that the period of a satellite in a circular orbit just above the surface is $T = 2\pi\sqrt{\dfrac{R}{g}}$, and calculate this period in minutes. [3]
+(d) State one assumption made in (a). [1]
+= (a) Award [1] for: $s = \tfrac12 g t^2$ so $g = \dfrac{2\times2.00}{0.850^2}$. Award [1] for: $g = 5.54$ N kg⁻¹ (m s⁻²).
+(b) Award [1] for: $M = \dfrac{gR^2}{G} = \dfrac{5.54\times(4.1\times10^{6})^2}{6.67\times10^{-11}}$. Award [1] for: $M = 1.4\times10^{24}$ kg. ECF from (a).
+(c) Award [1] for: the centripetal acceleration equals $g$ at $r = R$: $g = \dfrac{4\pi^2R}{T^2}$. Award [1] for: rearranging to $T = 2\pi\sqrt{\dfrac{R}{g}}$. Award [1] for: $T = 2\pi\sqrt{\dfrac{4.1\times10^{6}}{5.54}} = 5.4\times10^{3}$ s $= 90$ min. ECF from (a).
+(d) Award [1] for one of: no air resistance (stated: no atmosphere is a given, so accept "no other forces act"); $g$ is constant over the 2 m fall; the ball starts exactly from rest; the planet's rotation has negligible effect.
+
+@st 10 The twin stars Aster A and Aster B
+Two stars, Aster A and Aster B, each of mass $2.0 \times 10^{30}$ kg, are $2.0 \times 10^{11}$ m apart. Treat them as point masses and ignore their motion. Point P lies on the line through both stars, $1.0 \times 10^{11}$ m beyond Aster B (on the side away from A). Point Q lies on the perpendicular bisector of the line AB, $1.0 \times 10^{11}$ m from the midpoint M of AB.
+(a) State the gravitational field strength at M and explain your answer. [2]
+(b) Calculate the magnitude of the gravitational field strength at P and state its direction. [3]
+(c) Calculate the magnitude of the gravitational field strength at Q and state its direction. [3]
+(d) Describe the shape of the field lines far from the two stars (at distances much larger than $2.0 \times 10^{11}$ m). [2]
+= (a) Award [1] for: zero. Award [1] for: the two fields are equal in magnitude (equal masses, equal distances) and opposite in direction, so they cancel.
+(b) Award [1] for: $g_P = GM\left(\dfrac{1}{(1.0\times10^{11})^2} + \dfrac{1}{(3.0\times10^{11})^2}\right)$ with both fields in the same direction. Award [1] for: $g_P = 1.5\times10^{-2}$ N kg⁻¹. Award [1] for: directed towards the stars (towards B, along the line PBA).
+(c) Award [1] for: each star is $\sqrt2\times10^{11}$ m from Q, giving $g = \dfrac{GM}{2.0\times10^{22}} = 6.67\times10^{-3}$ N kg⁻¹ each. Award [1] for: the components parallel to AB cancel and those towards M add: $g_Q = 2\times6.67\times10^{-3}\times\cos45^\circ = 9.4\times10^{-3}$ N kg⁻¹. Award [1] for: directed from Q towards M.
+(d) Award [1] for: radial lines pointing inwards (towards the pair). Award [1] for: the pattern is like that of a single point mass of $4.0\times10^{30}$ kg at M (the lines get further apart with distance).

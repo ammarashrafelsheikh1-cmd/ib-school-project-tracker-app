@@ -1,0 +1,386 @@
+title: Visual and multimodal analysis
+subject: IB English A: Language and Literature HL · Paper 1 visual texts, film and images
+note: Paper 1 guiding questions often ask about the "interplay between image and text". Describe a visual element only as far as needed, then explain what it suggests and how it works with the words. All texts described are invented.
+intro: Analyse the image the way you analyse language: what is chosen (content), how it is shown (angle, colour, light, framing), and what it suggests (connotation).
+intro: Salience: what does the eye go to first, and why (size, colour, contrast, position, faces)?
+intro: Words anchor images: a caption can fix one meaning among many possible ones.
+intro: Film vocabulary (shot, angle, movement, editing, sound) lets you analyse stills, posters and moving-image transcripts precisely.
+
+@mc
+The same photograph of a crowd appears in two newspapers. One caption reads "Thousands celebrate as new law passes"; the other reads "Angry mob gathers outside parliament". What does this show about the function of captions?
+A. Captions rarely affect the meaning of images, since readers look at the picture before the words.
+B. Captions anchor an image, directing readers to one interpretation among many possible ones.
+C. Captions only identify the photographer and the place where the picture was taken.
+D. Photographs have a single, fixed meaning, so one of the two captions must simply be false.
+= B | Roland Barthes called this function "anchorage": the words limit the image's possible meanings. The same visual can be framed as celebration or threat, which reveals the publication's stance.
+
+@mc
+In an advertisement, a single red rose lies on a white tablecloth. Which statement correctly distinguishes denotation from connotation?
+A. Denotation: love and romance. Connotation: a red flower on a white cloth.
+B. Both denotation and connotation refer to the literal object: a red flower on a cloth.
+C. Denotation: a red flower on a white cloth. Connotation: love, passion or romance.
+D. Connotation applies only to words, so the image has a denotation but no connotation.
+= C | Denotation is what is literally shown; connotation is the cultural association it carries. Strong image analysis moves from the first to the second.
+
+@mc
+In visual analysis, "salience" refers to
+A. how realistic the colours look when compared with the real-life scene that the image shows.
+B. the amount of space an element occupies on the page, regardless of its colour, contrast or position.
+C. how strongly an element draws the viewer's attention, through size, colour, contrast or placement.
+D. the order in which the designer added the elements to the layout while composing it.
+= C | Identifying the most salient element tells you what the designer most wants you to notice, and what may be placed to be overlooked.
+
+@mc
+A poster shows a long road narrowing towards a mountain, with the product name placed where the road meets the horizon. What is the road's main visual function?
+A. It acts as a leading line (vector) that guides the viewer's eye to the product name.
+B. It fills the empty lower half of the poster so that the layout does not look unbalanced.
+C. It distracts the eye from the product name, so the brand seems modest and understated.
+D. It works as a frame within a frame that keeps the viewer outside the scene.
+= A | Lines in an image (roads, arms, gazes, rivers) direct attention along a path. Ending the vector at the brand name makes the eye arrive there naturally.
+
+@mc
+A perfume advertisement shows a small bottle in the centre of an otherwise empty white page. What is the most likely effect of the large amount of white (negative) space?
+A. It suggests that the brand is cheap, since it could not afford to fill the page.
+B. It makes the page confusing, because the viewer has no clear point on which to focus.
+C. It suggests elegance, exclusivity and confidence, and isolates the product as precious.
+D. It shows that the advertisement is unfinished, leaving space for the price to be added later.
+= C | Luxury brands use empty space to signal restraint and prestige. The product needs no explanation, and the minimalism sets it apart from cluttered mass-market advertising.
+
+@mc
+A law firm's advertisement uses a serif font such as Times New Roman; a tech start-up uses a clean sans-serif font. Which statement best explains the difference?
+A. Serif fonts tend to suggest tradition and authority; sans-serif fonts tend to suggest modernity and simplicity.
+B. Serif fonts tend to suggest informality and fun; sans-serif fonts tend to suggest age and heritage.
+C. Font choice has no connotations; the two firms simply chose whichever fonts were cheapest to license.
+D. Sans-serif fonts are mainly used in children's books, so the start-up wants to appear childlike.
+= A | Typography carries meaning. Matching font connotations to brand identity reinforces the message without words.
+
+@mc
+A bakery uses a handwritten-style script font on its packaging. What does this most likely suggest?
+A. A personal, homemade, authentic quality
+B. Industrial mass production on a large scale
+C. Legal formality and official approval
+D. Scientific precision and careful measurement
+= A | Handwriting connotes a human touch and individuality, which supports claims of craft and authenticity.
+
+@mc
+On a poster, the event name is in huge bold capitals, the date is in medium type, and the venue details are in small type. What is this arrangement called?
+A. Typographic hierarchy
+B. A billing block
+C. A pull quote
+D. A frame within a frame
+= A | Varying size, weight and position signals the order of importance and guides the reader's eye. Analysing what is emphasised reveals priorities.
+
+@mc
+Many banks use blue in their logos. What is the most likely reason?
+A. Blue is the cheapest ink to print, which helps a bank keep its advertising costs low.
+B. Blue is commonly associated with danger and urgency, which pushes customers to act quickly.
+C. Blue is widely associated with trust, calm and stability, which a bank wants to project.
+D. Blue is required by banking regulators so that customers can recognise licensed banks.
+= C | Colour connotations are culturally shaped but widely recognised. Choosing blue helps a financial institution appear dependable.
+
+@mc
+A modern charity campaign about elderly loneliness uses black-and-white photographs. Which effect is most likely intended?
+A. To suggest seriousness and documentary realism, perhaps evoking the past or a fading life
+B. To create a sense of fun and youthful energy that makes the cause feel light-hearted
+C. To make the elderly subjects look younger and more glamorous than they really are
+D. To signal that the photographs are staged fictions rather than images of real people
+= A | Monochrome strips away distraction and often signals gravity, timelessness or memory, which suits a reflective, emotional subject.
+
+@mc
+A poster for a crime drama shows a face half in deep shadow, lit from one side. How is this lighting best described, and what does it suggest?
+A. High-key lighting suggesting cheerfulness, openness and an uncomplicated hero
+B. Flat, even lighting suggesting neutrality and a calm documentary tone
+C. Natural daylight suggesting innocence and a character with nothing to hide
+D. Low-key lighting suggesting mystery, danger or a divided, secretive character
+= D | Strong shadows and contrast (low-key lighting, or chiaroscuro) create tension and moral ambiguity. A half-lit face can symbolise a hidden side.
+
+@mc
+An advertisement for a family holiday resort uses bright, even lighting with almost no shadows. What is this called, and what does it suggest?
+A. Low-key lighting; menace, secrecy and suspense
+B. Chiaroscuro; moral conflict and hidden danger
+C. High-key lighting; optimism, safety and happiness
+D. Silhouette; anonymity and a sense of mystery
+= C | High-key lighting creates an open, cheerful atmosphere that suits leisure and family products.
+
+@mc
+A news photograph is tightly cropped to show only a soldier's eyes and mouth. What is the most likely effect of the crop?
+A. It shows the full military context, so that viewers understand exactly where the soldier is.
+B. It focuses the viewer on emotion and individual humanity, while cutting out explanatory context.
+C. It makes the soldier seem distant and anonymous, just one small figure among many in the wider conflict.
+D. It gives the image the neutral, objective quality of an official record of the conflict.
+= B | Cropping is a choice about inclusion and exclusion. A tight crop creates intimacy, but critical readers note what context has been cut away.
+
+@mc
+A photograph shows a teenager seen through a half-open doorway, with dark walls around the frame. What is the likely effect of this "frame within a frame"?
+A. It suggests freedom and openness, as the open door shows the teenager is free to leave.
+B. It has little effect, since the doorway simply records where the photographer stood.
+C. It mainly shows the teenager's financial status by revealing the condition of the house.
+D. It suggests confinement or isolation, and may position the viewer as an observer looking in.
+= D | Internal frames (doors, windows, bars) can trap a subject visually and create a voyeuristic viewpoint, suggesting emotional or social enclosure.
+
+@mc
+A university brochure uses a perfectly symmetrical photograph of its historic main building. What does the symmetry most likely suggest?
+A. Chaos, rebellion and a break with the past
+B. Danger and instability
+C. Playfulness, spontaneity and informality
+D. Order, stability, tradition and prestige
+= D | Symmetry suggests balance and formality, which supports an image of an established, reliable institution.
+
+@mc
+In film, an extreme long shot of a tiny figure crossing a vast desert is often used to
+A. show fine facial detail so the audience can read the character's exact emotions.
+B. reveal a small hidden object that the character has not yet noticed in the sand.
+C. show a conversation between two characters, cutting between their faces as they speak.
+D. establish the setting and emphasise the character's smallness or isolation within it.
+= D | Extreme long shots establish place and scale. Making the human tiny can suggest vulnerability, insignificance or the power of nature.
+
+@mc
+Why do filmmakers use close-up shots of a character's face at key moments?
+A. To show the setting in full, so that the audience knows exactly where the scene happens
+B. To speed up the action by cutting quickly between different locations
+C. To show a large crowd and the character's place within it
+D. To convey emotion and inner thoughts, creating intimacy between viewer and character
+= D | The close-up isolates the face, so small expressions become significant, and the viewer feels close to the character.
+
+@mc
+In a thriller, the camera is tilted so that the horizon slopes diagonally as a character enters a strange house. What is this angle called, and what does it suggest?
+A. Eye-level shot; normality, neutrality and calm everyday routine
+B. Dutch (canted) angle; unease, disorientation or instability
+C. Bird's-eye view; omniscience and a detached overview of the house
+D. Low angle; heroism, power and confident control
+= B | A canted frame makes the world look literally off balance, which signals psychological tension or danger.
+
+@mc
+A film shows a child lost in a busy station, filmed directly from above. What effect does this bird's-eye view most likely create?
+A. The child seems powerful and in control, towering over the crowd around them.
+B. The viewer sees exactly what the child sees, sharing the child's confused perspective.
+C. The child seems small, vulnerable and overwhelmed, and the viewer gains a godlike overview.
+D. It hides the setting, so that the viewer cannot tell where in the station the child is standing.
+= C | An overhead angle shrinks the subject and shows the surrounding chaos, which emphasises helplessness.
+
+@mc
+A film shows exactly what a character sees through her own eyes as she reads a letter. What is this shot called, and what is its effect?
+A. Establishing shot; it sets out the location before the scene begins.
+B. Point-of-view shot; it aligns the viewer with the character's perspective.
+C. Two-shot; it shows the relationship between the reader and the letter's writer.
+D. Long shot; it creates distance between the viewer and the character.
+= B | A point-of-view shot makes the audience share the character's perception, which encourages identification and sometimes suspense.
+
+@mc
+In a documentary, the camera is handheld and shaky as it follows rescue workers through rubble. What does this technique most likely add?
+A. A polished, artificial feel, like a carefully staged studio scene
+B. A comic tone that lightens the seriousness of the rescue
+C. Realism, immediacy and urgency, as if the viewer were present
+D. A sense of calm, detached control over the events shown
+= C | Handheld camera work mimics human movement and suggests unplanned, authentic footage, which intensifies the sense of being there.
+
+@mc
+A film sequence shows a girl practising the violin across a year: quick clips of autumn, winter, spring and summer, ending at a concert. What is this editing technique called?
+A. Cross-cutting
+B. Montage
+C. Match cut
+D. Long take
+= B | A montage compresses time through a sequence of short shots, often set to music, to show progress or change efficiently.
+
+@mc
+A film alternates between shots of a bomb timer ticking down and a detective racing through traffic. What is this editing technique, and what is its main effect?
+A. Montage; it compresses a long stretch of time into a few short shots.
+B. Long take; it follows both events in real time without any cuts at all.
+C. Fade to black; each fade marks the passing of time between the two events.
+D. Cross-cutting (parallel editing); it builds suspense by showing simultaneous action.
+= D | Cross-cutting links two lines of action and makes the audience anticipate their collision, which heightens tension.
+
+@mc
+A film cuts from a close-up of a spinning coin to a close-up of a spinning ceiling fan in a different scene. What is this called?
+A. Jump cut
+B. Match cut
+C. Cross-cutting
+D. Montage
+= B | A match cut joins two shots through a visual similarity (shape, movement), creating continuity or a symbolic link between scenes.
+
+@mc
+In a film scene, a radio on a café counter plays a song that the characters can hear. How is this sound classified?
+A. Non-diegetic
+B. Diegetic
+C. Voice-over
+D. Soundtrack only
+= B | Diegetic sound exists within the story world, so characters can hear it. Non-diegetic sound, such as a dramatic score, is heard only by the audience.
+
+@mc
+What does "mise-en-scène" refer to in film analysis?
+A. The dialogue and voice-over: everything the audience hears the characters say
+B. The music and sound effects added to the film after shooting has finished
+C. The editing: the order, rhythm and length of the shots once they have been joined together
+D. Everything in the frame: setting, props, costume, lighting, actors' positions and movement
+= D | Mise-en-scène ("put in the scene") covers the visual composition. Analysing props, costume and staging reveals character and theme.
+
+@mc
+A film poster uses a washed-out, grey-blue colour palette with almost no warm colours. What does this most likely suggest?
+A. A cheerful family comedy with a light, playful tone
+B. A warm, cosy cooking programme set in a family kitchen
+C. A bleak, cold or melancholy tone, perhaps a drama or thriller
+D. A bright children's cartoon full of energy and adventure
+= C | Desaturated, cool colours suggest coldness, sadness or emotional emptiness, preparing viewers for a serious genre.
+
+@mc
+An anti-smoking advertisement shows a pair of lungs made entirely of cigarette ash. What technique is this?
+A. Visual metaphor
+B. Testimonial
+C. Typographic hierarchy
+D. Billing block
+= A | The image fuses two ideas into one picture: smoking turns lungs to ash. The visual metaphor makes the consequence shocking and memorable without words.
+
+@mc
+A billboard reads "The perfect family car" above an image of a car covered in crayon drawings, with a dented door and a juice box on the roof. What device does the interplay create?
+A. Visual irony that humorously suggests the car survives real family chaos
+B. A slippery-slope fallacy warning that family life will ruin any car
+C. A billing block listing the car's features and its price
+D. A neutral factual description of the car's condition and safety features
+= A | The image seems to contradict "perfect", but the humour reframes perfection as durability in real family life. The tension between text and image creates the meaning.
+
+@mc
+In a charity advertisement, a child looks directly at the viewer. In another, the child looks down at an empty bowl. Which statement best compares the effects?
+A. Both images create the same relationship with the viewer, because the child and the charity are the same in each.
+B. The direct gaze demands a response and makes viewers feel responsible; the averted gaze invites them to observe and pity.
+C. The averted gaze is the more confrontational, since looking away from the viewer accuses them directly.
+D. Gaze has little effect on viewers; only the caption and the charity's logo shape their response.
+= B | Gaze shapes the viewer's relationship to the subject. Direct eye contact feels like an appeal; an averted gaze makes the subject an object of contemplation.
+
+@mc
+A designer places a large photograph at the top of an advertisement and the text at the bottom. In some visual-analysis models, the top is linked with the "ideal" (emotional promise) and the bottom with the "real" (practical information). Under this model, what is the top image most likely doing?
+A. Presenting the emotional promise or dream associated with the product
+B. Giving the legal small print and conditions of the offer
+C. Showing the price and where the product can be bought
+D. Listing the product's ingredients, practical features and technical details
+= A | Layout can encode meaning: the dream or aspiration sits at the top, and concrete details (product, price, contact) sit below. This helps explain why layouts feel "natural".
+
+@sa 2
+Explain, with an invented example, how a caption can change the meaning of the same photograph.
+= Captions anchor meaning by telling the reader what to see [1]. Valid example, e.g. a photo of a man running from a shop captioned "Hero chases thief" vs "Suspect flees store": the identical image becomes admirable or criminal [1].
+
+@sa 2
+A poster for a horror film shows a child's swing moving in an empty playground at night, lit by a single streetlamp. Explain how the lighting and composition create mood.
+= Low-key lighting, with one pool of light and surrounding darkness, creates mystery and a sense that something is hidden [1]. The moving but empty swing suggests an invisible presence, and the familiar innocent setting is made eerie, which unsettles the viewer [1].
+
+@sa 2
+A company selling handmade soap uses a muted green colour palette, kraft-paper textures and a handwritten font on its website. Explain how these visual choices support its brand identity.
+= Muted greens and kraft paper suggest nature, sustainability and simplicity [1]. The handwritten font adds a personal, artisanal feel, so together they position the product as authentic and ethical rather than mass-produced [1].
+
+@sa 2
+Explain how colour contrast can direct a viewer's attention in an advertisement. Use an invented example.
+= A contrasting element stands out against its surroundings and becomes salient [1]. Valid example, e.g. a single red umbrella in a crowd of grey ones draws the eye and suggests the brand helps you stand out [1].
+
+@sa 2
+Distinguish between diegetic and non-diegetic sound, explaining the effect of one example of each.
+= Diegetic sound comes from the story world, e.g. a phone ringing in an empty flat creates realism and tension because the characters hear it too [1]. Non-diegetic sound comes from outside it, e.g. a swelling orchestral score during a reunion, which guides the audience's emotions [1].
+
+@sa 2
+Explain why a filmmaker might use a slow zoom in on a character's face during a confession.
+= The gradual zoom narrows the frame and intensifies focus on the character's expression, creating rising emotional pressure [1]. It also mimics the viewer leaning in, which draws the audience into the confession and creates intimacy or suspense [1].
+
+@sa 3
+Explain how visual irony can be used to persuade, using an invented example of a public information campaign.
+= Award up to [3]:
+- A valid invented example, e.g. a poster showing a smiling selfie with the caption "Last photo before the crash", where the phone is clearly held while driving [1].
+- The cheerful image contradicts the tragic text, and the clash shocks the viewer [1].
+- The irony forces viewers to re-read a familiar, harmless-seeming behaviour as deadly, which makes the message about phone use more memorable [1].
+
+@sa 3
+Explain how cross-cutting could be used to build suspense in a film about a mountain rescue.
+= Award up to [3]:
+- Alternating shots of the stranded climber and the approaching rescue team [1].
+- Showing simultaneous action makes the audience aware of the race against time (falling temperature, failing light) [1].
+- Shortening the shots as the sequence progresses increases the pace and tension until the two lines of action meet [1].
+
+@sa 2
+In two versions of an advertisement, the headline is placed first above and then below the main image. Explain how placement can affect meaning.
+= Text above the image tends to be read first and frames how the image is interpreted (anchorage) [1]. Text below the image may work as a punchline or explanation after the visual's emotional impact, so placement controls the order of response [1].
+
+@sa 2
+A student writes: "In the image there is a girl on a beach and the sky is blue." Explain why this is weak and rewrite it as analysis.
+= It only describes denotation and does not explain effect, purpose or connotation [1]. Valid rewrite, e.g. "The solitary girl, positioned against an expansive blue sky, suggests freedom and calm, aligning the travel company with a promise of escape from crowded urban life" [1].
+
+@sa 2
+Explain why a film might switch from colour to black-and-white for a single sequence.
+= The shift marks the sequence as different in time or nature, for example a memory, flashback or dream [1]. It can also drain the scene of warmth to suggest loss or trauma, and the contrast makes the audience notice and interpret the change [1].
+
+@sa 2
+Explain how body language in a photograph can convey meaning. Use an invented example from a news website.
+= Posture, gesture and facial expression communicate attitude without words [1]. Valid example, e.g. a minister photographed leaning back with arms crossed while flood victims speak suggests defensiveness or indifference, which supports a critical article [1].
+
+@sa 3
+Explain the possible effects of a tracking shot that follows a character from behind as she walks through a crowded hospital corridor.
+= Award up to [3]:
+- Following from behind makes the viewer move with the character and share her journey [1].
+- The continuous movement through the crowd creates immersion, urgency or realism [1].
+- Not seeing her face creates suspense about her emotions or destination, so the reveal at the end has more impact [1].
+
+@st 8 Charity advertisement
+Read the following description of a print advertisement.
+Description: The image fills the page. An elderly man sits at a kitchen table laid for two; the second chair is empty and pushed in. Afternoon light falls across the empty place setting. The man looks out of the window, not at the camera. In small white text in the lower left corner: "For 1 in 4 older people, the only conversation this week will be with the television." Below, in bold: "Be the other chair. Volunteer for one hour a week." The charity's logo is in the bottom right corner.
+(a) Identify the most salient element of the image and explain why it stands out. [2]
+(b) Explain how the empty chair works symbolically. [2]
+(c) Explain how the text and image work together to persuade. [4]
+= (a) The empty chair or place setting (accept the man) [1]. It is lit by the afternoon light and contrasts with the occupied side, so the eye is drawn to the absence [1].
+(b) It symbolises a lost partner, absent family or missing company [1], making loneliness visible as an empty space that should be filled [1].
+(c) Any four, [1] each:
+- The averted gaze shows the man lost in thought, so the viewer observes his isolation rather than being confronted, which invites pity.
+- The statistic (logos) generalises the single image to a widespread problem.
+- "the only conversation... with the television" is a poignant detail that makes the loneliness concrete.
+- The imperative "Be the other chair" turns the image's symbol into the reader's role, a clever link between visual and verbal.
+- "one hour a week" minimises the commitment, which makes action feel achievable.
+- The logo placed last directs the reader's response towards the charity.
+
+@st 8 Film poster
+Read the following description of a film poster.
+Description: Title: THE QUIET YEAR. A girl of about twelve stands in a frozen field, seen from a high angle, small in the frame. Her red coat is the only colour in an otherwise grey-white image. Behind her, far away, a farmhouse with one lit window. Tagline at the top in thin capitals: "Some winters never end." Billing block at the bottom.
+(a) Explain the effect of the high angle and the girl's size in the frame. [2]
+(b) Explain the significance of the red coat. [2]
+(c) Explain how the tagline and the image together suggest the film's genre and themes. [4]
+= (a) The high angle and small figure make the girl look vulnerable, isolated or overwhelmed [1], suggesting she faces a situation larger than herself [1].
+(b) As the only colour, it makes her the salient focus and symbolises life, warmth or individuality in a cold world [1]. Red may also connote danger or blood, which hints at threat [1].
+(c) Any four, [1] each:
+- "Some winters never end" uses winter as a metaphor for grief or hardship, not just the season.
+- The frozen, desaturated landscape visualises that bleakness.
+- The single lit window suggests distant hope, home or secrets.
+- Together they suggest a drama or psychological thriller about trauma, loss or survival.
+- The thin, quiet typography matches the title's emphasis on silence and restraint.
+
+@st 8 Comic page
+Read the following description of one page from a graphic memoir.
+Description: Panel 1 (wide): A family of four laughing around a dinner table, warm yellow colours. Panel 2 (small): The phone on the wall, ringing, with jagged sound lines: "RRRING". Panel 3 (small): The mother's hand lifting the receiver. Panel 4 (narrow, tall): The mother's face in close-up, colours now grey. No speech bubble. Panel 5 (wide, same angle as Panel 1): The same table, now grey, all chairs empty, plates still full.
+(a) Explain how panel size controls the pace of the page. [2]
+(b) Explain the effect of the absence of a speech bubble in Panel 4. [2]
+(c) Explain how the change in colour and the repetition of the camera angle create meaning across Panels 1 and 5. [4]
+= (a) The small panels 2-3 speed up the sequence and create a sense of sudden interruption [1]. The tall, narrow Panel 4 and the wide Panel 5 slow the pace for emotional emphasis [1].
+(b) Silence implies shock or bad news too terrible to speak [1]. The reader must infer the content, which is more powerful than stating it (closure) [1].
+(c) Any four, [1] each:
+- Warm yellow in Panel 1 connotes happiness and family warmth.
+- The grey in Panels 4-5 drains that warmth and suggests grief or numbness.
+- Repeating the same angle invites direct comparison between before and after.
+- The empty chairs and untouched plates show that life has been interrupted.
+- The gutter between Panels 4 and 5 hides what happened, so the reader feels the loss as a sudden absence.
+
+@st 8 Magazine cover
+Read the following description of a magazine cover.
+Description: Masthead: "VOLT" in electric-blue block capitals. Cover image: a young climate activist, about seventeen, stands on a flooded street, water to her knees, staring straight at the camera with arms folded. Cover lines: "The generation that won't wait"; "Inside: 30 under 30 changing the planet"; "Is your bank funding the fire? p.42". The activist's head overlaps the masthead.
+(a) Explain the effect of the activist's direct gaze and folded arms. [2]
+(b) Explain the significance of the setting of the photograph. [2]
+(c) Explain how the cover lines position the magazine's readers. [2]
+(d) Suggest why the activist's head overlaps the masthead. [2]
+= (a) The direct gaze makes a demand on the reader, creating confrontation or challenge [1]. Folded arms suggest determination, impatience or defiance, which matches "won't wait" [1].
+(b) The flooded street places her inside the consequences of climate change [1], so the image works as visual evidence and makes the threat immediate rather than distant [1].
+(c) They position readers as young, engaged and part of the movement ("the generation") [1]. The direct question "Is your bank funding the fire?" implicates readers personally and pushes them to read and act [1].
+(d) It suggests the magazine is confident readers will recognise its title [1] and visually places the activist above or in front of the brand, implying that her message matters more, which gives her prominence and urgency [1].
+
+@st 8 News photograph with caption
+Read the following description of a photograph from a news website.
+Description: A firefighter, face blackened with soot, sits on the kerb drinking from a plastic water bottle. Behind him, slightly out of focus, a burnt-out apartment building still smokes. A small girl in pyjamas, wrapped in a blanket, holds his free hand. Caption: "Firefighter Daniel Osei rests after a 14-hour shift. All 46 residents were evacuated safely."
+(a) Explain the effect of the shallow focus. [2]
+(b) Explain how the girl's presence shapes the meaning of the image. [2]
+(c) Explain how the caption anchors the image. [2]
+(d) Suggest one perspective that the photograph and caption leave out. [2]
+= (a) The firefighter in sharp focus becomes the clear subject, while the blurred building provides context without distraction [1]. This shifts emphasis from destruction to human endurance [1].
+(b) The handhold suggests trust and gratitude and shows a life saved [1], turning the scene from tragedy into a story of care and heroism [1].
+(c) It names the firefighter, which personalises him, and gives the length of his shift, which emphasises sacrifice [1]. The statistic "All 46... safely" fixes the reading as a positive outcome rather than a disaster [1].
+(d) Any valid omission with explanation, e.g. the residents who lost their homes, the cause of the fire, or questions of building safety and responsibility [1]. The heroic framing may draw attention away from accountability [1].

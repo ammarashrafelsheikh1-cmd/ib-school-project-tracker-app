@@ -1,0 +1,454 @@
+title: Paper 1 practice set 1: guided textual analysis
+subject: IB English A: Language and Literature HL · Paper 1
+note: Six original non-literary texts (all people, brands and organisations are invented). Each text has comprehension and analysis questions and one full guiding-question task. For timed practice, give yourself 1 hour 15 minutes per text, as in the HL exam (2 hours 15 minutes for two analyses).
+intro: Read the text twice: first for purpose and overall effect, then to annotate choices. Write rich ideas in one margin and features in the other.
+intro: Build your thesis from the guiding question: "Through ..., the writer ... in order to ...".
+intro: Each body paragraph is built around a rich idea, supported by 3-4 references, each pinned to an authorial choice and its effect on the reader.
+intro: Discuss implications ("Although not explicitly stated, the reader can infer...") and evaluate effectiveness.
+
+@text Text 1: Opinion column from the weekend edition of a regional newspaper
+**Closing time on Station Road** · by Ruth Adair
+For forty-one years, Halloran's Books has kept the same hours, the same bell above the door and, as far as anyone can tell, the same cat. On Saturday it will close. A notice in the window, handwritten in green ink, thanks "three generations of readers" and apologises for "the inconvenience". The inconvenience. As if the loss of the last bookshop in a town of thirty thousand were a delayed train.
+We will be told that this is progress. Books are cheaper online, delivered by tomorrow, recommended by an algorithm that knows what we bought last March. All true. But an algorithm has never pressed a novel into a nervous fourteen-year-old's hands and said, "Trust me. This one." Mr Halloran did that for me in 1998. I still have the book. I still have the receipt, folded inside it like a pressed flower.
+A bookshop is not a warehouse with a till. It is one of the few rooms left where you can stand still without being asked to buy something, where a pensioner and a schoolboy can argue about detective fiction, where nobody checks your loyalty card before they say hello. When it goes, the town does not merely lose a shop. It loses a habit of meeting.
+So, yes, the shelves will be emptied on Saturday. The cat, I am told, has been rehomed. And the rest of us will go home and order something, in two clicks, that arrives in a cardboard box and asks for a five-star review.
+Before you do, walk down Station Road. Buy one book, any book, at full price. Call it a farewell. Call it a protest. Call it the last time anyone in this town will hand you a story and mean it.
+
+@text Text 2: Print advertisement in a city lifestyle magazine
+[Image: Sunrise on a city bridge. A woman in her fifties, wearing a business suit and white trainers, rides an electric bicycle past a long line of stationary cars. Her hair is moving and she is smiling. The drivers behind their windscreens are grey and slightly blurred; she is in sharp focus and warm light.]
+Headline, top left, in bold white capitals: **OVERTAKE YOUR MONDAY.**
+Body copy: The LUMA City+ glides up hills with a whisper-quiet motor and a battery that lasts the whole week's commute. No fuel. No parking fees. No gym membership required. Just you, the road, and an extra forty minutes every morning that used to belong to traffic.
+Call to action: Test-ride one free this weekend at any LUMA showroom.
+Small print: Battery range varies with rider weight, terrain and weather conditions. Journey time savings are based on average city-centre routes.
+[Logo, bottom right: a thin crescent moon above the word LUMA.]
+
+@text Text 3: Post from a travel blog, "Solo and Slightly Lost"
+**Day 3: In which I lose my map, my pride and (briefly) my sandals** · Posted by Priya · 7 min read
+Travel guides promise that if you wander an old port city alone, you will "find yourself". Nobody mentions that you will first have to lose everything else.
+It started well. I had a paper map (vintage, authentic, deeply impractical), a plan, and the confidence of a woman who had watched four videos about the city on the plane. By ten o'clock the map had blown into the harbour. By eleven I had walked up the same staircase three times. It was a lovely staircase. I could now draw it from memory.
+At noon a woman of about eighty, in a black dress and spectacular orange slippers, watched me pass her doorway for the fourth time. She said something I did not understand, pointed at my face (red), my feet (blistered) and finally at a plastic chair. I sat. She brought bread, tomatoes, a jug of water and an expression that said, quite clearly, "Tourists."
+We had no language in common. We managed anyway. She showed me photographs of a son who lives in Canada. I showed her photographs of my cat, which she found unconvincing. When I stood up to leave, she pressed a lemon into my hand, for reasons I still do not understand, and pointed down the hill. Ten minutes later I was at my hostel.
+Here is what the guides get wrong. You do not find yourself when you are lost. You find other people, and they find you, and for an hour you are no longer a visitor but a guest.
+I still have the lemon. It is going a bit soft. I cannot bring myself to throw it away.
+[Below the post: "Read next: My ultra-light packing list". Comments (14). Top comment, from Tomas: "The lemon is the whole story. Don't throw it away!"]
+
+@text Text 4: Speech delivered by a young farmer at a national conference on water and agriculture
+Good morning. My name is Ana Ferreira. I am twenty-six years old, and I am the fourth generation of my family to farm the same two hundred hectares.
+I want to start with my grandfather's hands. They were enormous, cracked like dry riverbeds, and they could tell you whether a field was ready to plant just by holding a fistful of soil. He used to say that soil is a bank account: you can only take out what you have put in.
+For years, we have been taking out. And now the account is overdrawn.
+Last summer it did not rain for ninety-four days. Ninety-four. We watched our wells drop a metre a month. We sold half the herd at a loss. My father, who has never asked anyone for anything, queued at a council office for an emergency water permit and was told to fill in a form.
+I know what some of you think of farmers. You read that agriculture uses most of this country's fresh water, and you picture us as the problem: wasteful, stubborn, stuck in the past. I understand. I used to think some of it myself.
+But let me tell you what I see. I see neighbours sharing pumps at midnight. I see sixty-year-old men learning to read soil-moisture data on their phones. I see a generation of young farmers who want to change everything, if you will give us the tools to do it.
+So here is what I am asking. Fund the drip irrigation. Fund the training. Fund the research into crops that drink less. Not for us, for you, because every meal on every table in this room started in a field like ours.
+We are not the problem. We are the people who will fix it. Let us.
+
+@text Text 5: Infographic from a city council's waste-reduction campaign
+[Visual layout: The infographic is shaped like an open fridge, drawn in bold flat colours. The title runs across the top of the fridge door in large dark-green letters.]
+Title: **THE FRIDGE THAT EATS YOUR MONEY**
+Sub-heading: Every year, the average household in our city bins food worth £720.
+[Shelf 1 shows a bag of salad with a sad cartoon face: "Salad: 40% thrown away." Shelf 2 shows a loaf of bread: "Bread: 1 in 4 slices binned." Shelf 3 shows a milk carton: "Milk: 3 million litres poured away across the city each year." The door shelves hold a row of coins that "drip" from the fridge into a bin at the bottom of the graphic.]
+Panel on the right, headed "5 easy wins", with a small icon beside each tip: ✓ Check your fridge before you shop. ✓ "Best before" is not "use by": trust your nose. ✓ Freeze bread on the day you buy it. ✓ Plan three meals, not seven. ✓ Leftovers = tomorrow's lunch.
+Bottom banner in bright yellow: **Save money. Save food. Save the planet. Start tonight.**
+Footer in small grey text: Figures from the Kitchen Futures household survey, 2,400 homes (illustrative data). A campaign by the City Council Waste Team.
+
+@text Text 6: Comic strip from a weekend newspaper's family section
+[Panel 1: A grandmother sits very close to a laptop, nose almost touching the screen. Speech bubble: "HELLO? HELLO? CAN YOU SEE ME?" Her granddaughter's tiny face appears in a corner of the screen: "Gran, we can see your nostril."]
+[Panel 2: Grandma has turned the laptop around. We see only the kitchen wall and a calendar. Granddaughter: "Now we can see the calendar." Grandma, offscreen: "I'm being FRAMED, as you said."]
+[Panel 3: Wide panel. Grandma finally positioned correctly, wearing a sparkly party hat. Banner on her wall: "HAPPY BIRTHDAY MAYA". On the screen, Maya (about eight) and her parents laugh, also wearing hats. Small hearts float up from both sides.]
+[Panel 4: Close-up on the screen. Maya leans towards the camera and whispers: "Gran, I made a wish about you." Grandma: "Don't tell me, or it won't come true."]
+[Panel 5: The screen is black: "Call ended". Grandma sits alone in the same party hat, the room grey-blue, a single cake with one candle beside the laptop. No words.]
+[Panel 6: Small panel. Grandma's hand rests on the black screen. A caption box in neat handwriting: "Same time next week."]
+
+@mc
+In Text 1, the writer repeats "The inconvenience." as a separate sentence. What is the main effect?
+A. It isolates the shop's mild word so readers notice how inadequate it is, setting up the writer's scornful reframing.
+B. It shows that the writer agrees with the shop's polite wording and accepts the closure as a minor, temporary disruption.
+C. It introduces the figure of the town's thirty thousand residents as neutral evidence.
+D. It changes the subject to the town's transport problems, which the delayed train then illustrates.
+= A | The minor sentence works like a raised eyebrow. The next sentence's comparison with "a delayed train" mocks the understatement and shows the writer believes the loss is far greater.
+
+@mc
+In Text 1, what technique is used in "Books are cheaper online, delivered by tomorrow... All true. But an algorithm has never..."?
+A. Slippery-slope argument
+B. Concession followed by rebuttal
+C. Ad hominem attack on online shoppers
+D. Hypophora: posing and answering a question
+= B | The writer briefly grants the opposing argument ("All true") and then turns against it with "But". This makes her seem fair-minded and gives her rebuttal more force.
+
+@mc
+In Text 1, the receipt is "folded inside it like a pressed flower". What does the simile most strongly suggest?
+A. The receipt is decorative but worthless, like a dried flower that has lost its colour.
+B. The writer has forgotten about the book and left the receipt inside it by accident.
+C. The receipt is a treasured, carefully preserved memento of a formative moment.
+D. The bookshop also sold flowers, which the writer remembers buying along with the book.
+= C | Pressed flowers are kept for sentimental reasons and preserve something fragile. The simile turns an ordinary receipt into a keepsake, which shows how much the shop meant to the writer personally.
+
+@mc
+In the final paragraph of Text 1, the writer repeats "Call it..." three times. Which combination best describes this?
+A. Epistrophe (repetition at the end of each clause) and a neutral, detached closing tone
+B. Chiasmus, reversing the order of words to create a light, humorous closing tone
+C. Anaphora and a tricolon that build to an emotional climax and a final call to action
+D. Litotes and understatement that play down the closure so the column ends calmly
+= C | The repeated opening and three-part structure build momentum. Each "Call it" raises the stakes (farewell → protest → the last time), so the column ends with urgency and emotion.
+
+@sa 2
+In Text 1, explain how the anecdote about 1998 contributes to the writer's argument.
+= It gives personal evidence of what algorithms cannot do: a human recommendation that changed a "nervous fourteen-year-old" [1]. The intimate detail builds the writer's ethos and pathos, showing the shop's value as emotional and formative rather than commercial [1].
+
+@sa 2
+In Text 1, explain the effect of the metaphor "A bookshop is not a warehouse with a till."
+= The negative definition rejects a purely commercial view of bookshops [1]. "Warehouse with a till" reduces online retail, and the logic behind it, to cold storage and transactions, preparing the reader for the writer's alternative definition of the shop as a social space [1].
+
+@sa 3
+In Text 1, explain how the writer develops the idea of a bookshop as a community space in the third paragraph.
+= Award up to [3]:
+- The anaphora of "where..." clauses builds a list of human interactions (tricolon) [1].
+- The details are contrasting and inclusive ("a pensioner and a schoolboy"), suggesting the shop crosses generations [1].
+- The implied contrast with commercial spaces ("without being asked to buy something", "nobody checks your loyalty card") criticises consumer culture, and the final sentence ("It loses a habit of meeting") broadens the loss from a shop to a social practice [1].
+
+@sa 2
+In Text 1, explain the irony of "order something, in two clicks, that arrives in a cardboard box and asks for a five-star review".
+= The convenience of online shopping ("two clicks") is presented as impersonal and transactional [1]. Personifying the box as "asking" for a review contrasts mechanical, data-driven requests for approval with Mr Halloran's sincere recommendation, which exposes the emptiness of the replacement [1].
+
+@sa 2
+In Text 1, explain why the writer mentions the cat three times across the column.
+= The cat is a humorous, affectionate motif that suggests continuity and the shop's homely character ("the same cat") [1]. Its rehoming in the fourth paragraph signals the end of that continuity in a small, poignant way, which balances the column's anger with gentle sadness [1].
+
+@st 10 Guiding question for Text 1
+Guiding question: How does the writer convey her attitude towards the closure of the bookshop?
+(a) Identify the writer's purpose and intended audience. [2]
+(b) Write a thesis statement that answers the guiding question. [2]
+(c) Outline three body paragraphs: for each, give a rich idea and one supporting reference. [3]
+(d) Evaluate how effectively the final paragraph completes the column. [3]
+= (a) Purpose: to mourn the closure and to persuade readers to value and support local bookshops (accept: to criticise online consumer culture) [1]. Audience: readers of the regional newspaper, local residents who may shop online [1].
+(b) Award [2] for a clear, arguable thesis that names attitude and method, e.g. "Through personal anecdote, ironic understatement and a climactic call to action, Adair presents the bookshop's closure as a community loss disguised as progress, urging readers to resist the convenience that caused it." Award [1] for a thesis that names the attitude without method or purpose.
+(c) Award [1] per paragraph with a rich idea and valid reference, e.g.:
+- Scorn for the minimising of the loss: "The inconvenience."; the delayed-train comparison.
+- Human connection versus algorithmic convenience: "Trust me. This one."; the receipt like a pressed flower.
+- The bookshop as a vanishing social space: the "where..." tricolon; "a habit of meeting".
+(d) Award up to [3]:
+- The imperatives ("walk", "Buy") turn reflection into action [1].
+- The anaphoric "Call it" tricolon escalates from private farewell to public protest to final loss, giving an emotional climax [1].
+- Evaluation: the ending is effective because it gives readers a small, achievable act and echoes the earlier anecdote ("hand you a story"), although some readers may find buying one book a largely symbolic gesture [1].
+
+@mc
+Who is the most likely target audience of Text 2?
+A. Children learning to ride a bicycle, and the parents who buy bikes for them
+B. City professionals who commute by car and may feel frustrated by traffic
+C. Professional racing cyclists looking for a faster bike for competitions
+D. Rural residents who need a bike for long journeys across open countryside
+= B | The business suit, the city bridge, the queue of cars and references to the "commute" and "parking fees" point to urban car commuters who could be persuaded to switch.
+
+@mc
+In Text 2, what does "Monday" stand for in the headline "OVERTAKE YOUR MONDAY."?
+A. A specific Monday on which the showroom's free test-ride offer begins for new customers
+B. A competitor's product, which the LUMA claims it can outperform on city roads
+C. The dreary routine of the working week, which the bike promises to help the reader beat
+D. A day on which the showroom is closed, so readers must visit at the weekend
+= C | "Monday" works metonymically for the dreaded routine of work. "Overtake" links the literal act of passing cars to the idea of beating that routine.
+
+@mc
+In Text 2, what is the main effect of "No fuel. No parking fees. No gym membership required."?
+A. Anaphora and minor sentences list the burdens the bike removes, framing its benefits as freedom from expense
+B. It introduces counter-arguments against cycling, which the advertisement then goes on to answer
+C. It uses technical jargon about fuel and parking to impress readers who are cycling experts
+D. It creates a nostalgic tone, recalling a time before cars when nobody needed fuel or a gym
+= A | The repeated "No" builds a rhythm of liberation. The third item adds humour and a health benefit, suggesting the bike replaces several costs at once.
+
+@mc
+What is the main function of the small print in Text 2?
+A. To strengthen the headline's promise by adding precise and impressive figures for battery range and speed
+B. To introduce the woman in the image and explain why she chose to buy the LUMA City+
+C. To provide the showroom addresses and opening times for readers who want a test ride
+D. To qualify the claims about range and time savings, meeting legal expectations without drawing attention
+= D | Small print limits the promises ("varies", "based on average") but is visually minimised, so the confident tone of the main copy is preserved.
+
+@sa 3
+In Text 2, explain how the juxtaposition of the cyclist and the drivers creates meaning.
+= Award up to [3]:
+- The woman is in sharp focus and warm light, while the drivers are grey and blurred [1].
+- Colour and focus contrast freedom and energy with stagnation, presenting cars as a trap [1].
+- Viewers are invited to identify with the smiling cyclist and see their current car commute as dull; the bike promises a happier identity, not just transport [1].
+
+@sa 2
+In Text 2, explain why the advertisers might have chosen a woman in her fifties wearing a business suit and trainers.
+= She challenges the stereotype of cyclists as young or sporty, widening the appeal to established professionals [1]. The suit and trainers combine work and ease, suggesting the bike fits a busy career without sweat or sacrifice [1].
+
+@sa 2
+In Text 2, explain the effect of "an extra forty minutes every morning that used to belong to traffic".
+= The specific time makes the benefit concrete and believable (logos) [1]. Personifying traffic as an owner that "used to" take the reader's time frames the bike as giving that time back, appealing to the reader's sense of freedom [1].
+
+@sa 2
+In Text 2, explain how the phrase "glides up hills with a whisper-quiet motor" reassures potential buyers.
+= "Glides" suggests effortless, smooth movement and removes the fear of strenuous cycling uphill [1]. The compound adjective "whisper-quiet" with its soft sibilance suggests discreet, sophisticated technology, so the bike feels gentle and refined rather than mechanical [1].
+
+@st 10 Guiding question for Text 2
+Guiding question: In what ways does the advertisement use image and text to persuade its audience?
+(a) Identify two persuasive appeals used in the advertisement, with references. [2]
+(b) Write a thesis statement that addresses the interplay of image and text. [2]
+(c) Explain how the headline and the image reinforce each other. [3]
+(d) Evaluate one limitation or weakness in the advertisement's persuasion. [3]
+= (a) Any two, [1] each: logos (forty minutes saved; no fuel or parking costs); pathos (joy, freedom, sunrise); lifestyle association (professional, healthy, energetic); ethos (the confident brand voice; the free test ride lowers risk).
+(b) Award [2] for a clear thesis addressing interplay, e.g. "The advertisement fuses a sunlit image of effortless movement with the punchy promise to 'overtake your Monday', presenting the e-bike as an escape from the frustrations of urban commuting rather than simply a means of transport." Award [1] if text and image are treated separately.
+(c) Award up to [3]:
+- The headline's verb "overtake" is literally shown in the image as she passes the cars [1].
+- The sunrise and her smile give the metaphor of beating Monday an emotional dimension: a fresh start [1].
+- The headline anchors the image, so a pleasant ride becomes a victory over routine [1].
+(d) Award up to [3]:
+- A valid limitation, e.g. the idealised image ignores rain, cold or unsafe roads, which the small print partly concedes [1].
+- Explanation of how this may reduce credibility for some readers [1].
+- Balanced evaluation, e.g. the target audience may still be persuaded because the ad sells a feeling rather than technical proof, and the free test ride invites readers to check the claims for themselves [1].
+
+@mc
+In Text 3, what is the main effect of the opening paragraph?
+A. It mocks a travel cliché with a witty twist, setting up a self-aware comic voice and the post's deeper point.
+B. It gives practical advice to visitors to the city, warning them to keep their paper maps safe in the wind.
+C. It summarises the city's history as an old port, preparing readers for a historical account.
+D. It criticises travel guides angrily, establishing a bitter tone that continues to the end of the post.
+= A | The writer quotes the cliché "find yourself" and then undercuts it ("first... lose everything else"). This sets the comic tone and anticipates the final reflection.
+
+@mc
+In Text 3, the parenthesis "(vintage, authentic, deeply impractical)" is an example of
+A. a tricolon ending in anticlimax, used for self-deprecating humour.
+B. a slippery-slope argument about the dangers of relying on paper maps.
+C. a neutral, technical description of the map's age and physical condition.
+D. an ascending tricolon that builds to a climax of praise for the map.
+= A | The first two adjectives sound admiring, and "deeply impractical" deflates them. The blogger laughs at her own romantic pretensions.
+
+@mc
+In Text 3, what does the older woman's expression that said, "quite clearly, 'Tourists'" suggest?
+A. She is amused and mildly exasperated but still kind, which adds humour to an act of generosity.
+B. She is angry at the blogger for trespassing and wants her to leave her doorway at once.
+C. She has not noticed the blogger, who imagines the judgement to fill an awkward silence.
+D. She works for the local tourist office and is tired of giving visitors directions all day.
+= A | The imagined one-word judgement is comic, but it sits beside her generous actions (bread, water, a chair). The humour is affectionate, not hostile.
+
+@mc
+In Text 3, which statement best describes the function of the comments section below the post?
+A. It has no real relationship to the post, because comment sections are generated automatically by the blogging site.
+B. It corrects factual errors in the post, with Tomas pointing out that the lemon is irrelevant to the story.
+C. It shows typical blog interaction, and Tomas's comment confirms the lemon as the emotional centre of the story.
+D. It is mainly an advertisement for the blogger's packing list, which readers are being urged to buy.
+= C | Comments create a sense of community. Here a reader picks out the lemon as "the whole story", which confirms the blogger's symbolic emphasis.
+
+@sa 2
+In Text 3, explain the effect of the short sentences "It was a lovely staircase. I could now draw it from memory."
+= The deadpan understatement turns frustration into comedy: she appreciates the staircase only because she has been lost on it repeatedly [1]. The short rhythm suits comic timing and shows the blogger laughing at herself, which makes her likeable [1].
+
+@sa 3
+In Text 3, explain how the blogger presents the encounter with the older woman.
+= Award up to [3]:
+- Vivid, affectionate detail ("spectacular orange slippers") makes the woman memorable and individual [1].
+- Non-verbal communication (pointing at "my face (red), my feet (blistered)") is comic and shows kindness overcoming the language barrier [1].
+- Short sentences ("We had no language in common. We managed anyway.") present the meeting as a meaningful human connection, which prepares the reflection on being "a guest" [1].
+
+@sa 2
+In Text 3, explain the significance of the lemon.
+= The lemon is an unexplained gift that becomes a symbol of the encounter's warmth and mystery [1]. The blogger's inability to throw it away, although it is "going a bit soft", suggests she wants to hold on to a fleeting human connection, which gives the comic post a tender ending [1].
+
+@sa 2
+In Text 3, explain how the paragraph beginning "Here is what the guides get wrong" changes the tone of the post.
+= The tone shifts from comic anecdote to sincere reflection [1]. The antithesis between "visitor" and "guest", and the polysyndeton ("and they find you, and for an hour"), give the insight warmth and weight: travel is valuable for human connection rather than self-discovery [1].
+
+@st 10 Guiding question for Text 3
+Guiding question: How does the blogger use humour to engage her readers, and to what end?
+(a) Identify two sources of humour in the post, with references. [2]
+(b) Write a thesis statement that answers both parts of the guiding question. [2]
+(c) Explain how the structure of the post moves from comedy to reflection. [3]
+(d) Evaluate how the blog's digital features add to its effect. [3]
+= (a) Any two, [1] each: self-deprecation (four videos; red face, blistered feet); comic exaggeration or timing (the staircase three times); bathos or deadpan asides ("which she found unconvincing"); the comic title.
+(b) Award [2] for a thesis that covers both "how" and "to what end", e.g. "Through self-deprecating humour and comic understatement, the blogger builds an intimate, likeable persona, which earns the reader's trust for her final, sincere insight: that travel's value lies in being welcomed by others, not in finding oneself." Award [1] if only one part is addressed.
+(c) Award up to [3]:
+- The opening and early paragraphs build comic set-pieces (losing the map, the staircase) [1].
+- The meeting with the woman blends humour with kindness and acts as a hinge [1].
+- The reflective paragraph and the poignant lemon ending turn the jokes into meaning; the circular structure ("find yourself" → "find other people") gives the post unity [1].
+(d) Award up to [3]:
+- The playful title and reading time create informal accessibility [1].
+- The "Read next" link and comments build a community and a brand around the blogger's persona [1].
+- Evaluation: the comment from Tomas validates the post's emotional centre, although the link to a packing list hints at the commercial side of blogging, which sits slightly awkwardly beside the sincere ending [1].
+
+@mc
+In Text 4, the speaker's grandfather says that "soil is a bank account". How is this metaphor developed later in the speech?
+A. It is abandoned immediately, as the speech moves straight on to statistics about the drought.
+B. It is contradicted by the drought statistics, which show that the soil was never really the problem.
+C. It is reversed when the speaker argues that farmers have put far more into the land than they have taken.
+D. It is extended in "taking out" and "overdrawn", turning a family saying into a warning about environmental debt.
+= D | Extending the metaphor turns a folksy saying into an argument: the land's resources are being exhausted. "Overdrawn" makes the crisis feel like a debt that must be repaid.
+
+@mc
+In Text 4, why does the speaker repeat "Ninety-four." as a separate sentence?
+A. To correct a slip, since she first said the wrong number of days
+B. To signal a change of topic from the drought to the family's finances
+C. To make the audience pause on the statistic and feel the length of the drought
+D. To create gentle humour by exaggerating how long the summer felt to her family
+= C | Repetition and isolation give the number weight. In a speech, where listeners cannot re-read, this lets the fact sink in.
+
+@mc
+In Text 4, the paragraph beginning "I know what some of you think of farmers" mainly uses which strategy?
+A. Ad hominem: attacking the audience's character to discredit their opinions about farmers
+B. False dichotomy: presenting only two possible views of farmers, so the audience must choose
+C. Bandwagon appeal: claiming that everyone in the room already shares the speaker's view
+D. Procatalepsis: anticipating the audience's negative view and acknowledging it before challenging it
+= D | Naming the stereotype ("wasteful, stubborn, stuck in the past") and admitting she once shared it ("I used to think some of it myself") builds trust before the rebuttal that follows.
+
+@mc
+In Text 4, what is the effect of the anaphora in "I see neighbours sharing pumps at midnight. I see sixty-year-old men learning to read soil-moisture data on their phones. I see a generation of young farmers..."?
+A. It lists the speaker's complaints about the government's failure to help farmers through the long summer drought.
+B. It describes a dream the speaker had, using a vision to escape the harsh facts of the drought.
+C. It replaces the stereotype with concrete images of cooperation and adaptation, building towards a hopeful vision.
+D. It introduces precise statistics about water use to prove that farmers are not wasteful at all.
+= C | "I see" gives the speaker witness authority. The images move from older to younger farmers, suggesting change across generations and countering the earlier stereotype.
+
+@sa 2
+In Text 4, explain why the speaker begins with her grandfather's hands.
+= The concrete, personal image creates emotional connection and establishes the family's long relationship with the land (ethos through heritage) [1]. The simile "cracked like dry riverbeds" quietly introduces the theme of drought before any statistics appear [1].
+
+@sa 2
+In Text 4, explain the effect of the anecdote about the speaker's father queuing for a permit.
+= "Who has never asked anyone for anything" stresses his pride and self-reliance, so the queue shows how severe the crisis was [1]. The bureaucratic anticlimax ("told to fill in a form") criticises the authorities' inadequate response and creates sympathy and frustration [1].
+
+@sa 3
+In Text 4, explain how the call to action in the second-last paragraph is constructed.
+= Award up to [3]:
+- Anaphora with imperatives ("Fund... Fund... Fund...") creates a clear, forceful list of demands [1].
+- The demands move from technology to training to research, which shows a practical, forward-looking plan [1].
+- "Not for us, for you" reframes the request as being in the audience's interest, and the image of "every meal on every table in this room" links the listeners directly to the farm [1].
+
+@sa 2
+In Text 4, explain the effect of the final three sentences.
+= The antithesis ("not the problem... the people who will fix it") reverses the stereotype raised earlier in the speech [1]. The final two-word imperative "Let us." is short, dignified and memorable, presenting farmers as willing agents who need only permission and support [1].
+
+@st 10 Guiding question for Text 4
+Guiding question: How does the speaker attempt to change the audience's view of farmers?
+(a) Identify the audience and explain why their likely attitudes matter to the speaker. [2]
+(b) Write a thesis statement that answers the guiding question. [2]
+(c) Explain how the speaker builds ethos in the speech. [3]
+(d) Evaluate the structure of the speech as a whole. [3]
+= (a) Audience: delegates at a national conference on water and agriculture (policymakers, officials, experts) [1]. Some may see farmers as wasteful water users, so the speaker must overcome scepticism in order to win funding [1].
+(b) Award [2] for a clear thesis, e.g. "Ferreira reframes farmers from wasteful obstacles into adaptable stewards of the land by grounding her argument in family heritage, confronting stereotypes directly and ending with a dignified call for partnership." Award [1] for a partial thesis.
+(c) Award up to [3]:
+- Self-introduction with credentials ("fourth generation"; "two hundred hectares") [1].
+- First-hand testimony (the drought, the herd sold at a loss, her father's queue) [1].
+- Honesty and fairness: admitting she once shared the stereotype [1].
+(d) Award up to [3]:
+- The speech moves from personal heritage, to crisis, to stereotype, to rebuttal, to demands, to a resolution [1].
+- The circular link between the metaphor of soil as a bank account and the final promise to fix the problem gives coherence [1].
+- Evaluation: the structure is effective for a sceptical audience because emotion and evidence come before demands; however, the speech offers few specific figures for the funding requested, which a policy audience might want [1].
+
+@mc
+What is the main purpose of Text 5?
+A. To sell a new refrigerator that keeps salad, bread and milk fresh for longer
+B. To advertise a supermarket's cheaper prices for bread, milk and salad
+C. To report the findings of a household survey neutrally, without trying to change behaviour
+D. To persuade households to waste less food by showing its cost and offering simple tips
+= D | The money metaphor in the title, the statistics and the "5 easy wins" combine information and persuasion, aiming at behaviour change.
+
+@mc
+In Text 5, the title "THE FRIDGE THAT EATS YOUR MONEY" uses which technique, and why?
+A. Onomatopoeia, which imitates the humming sound of a fridge to make the title memorable
+B. Personification, which casts a familiar appliance as a culprit and makes waste feel like theft
+C. Litotes, which understates the problem so that the campaign does not alarm its readers
+D. Allusion to a famous horror novel, which signals to readers that the infographic is a work of fiction
+= B | The fridge is given an appetite. Linking waste to money appeals to self-interest, which may motivate readers more than environmental concerns alone.
+
+@mc
+In Text 5, why does the infographic present tips as "5 easy wins" with tick icons?
+A. To make behaviour change feel simple, achievable and rewarding, like ticking off a checklist
+B. To make the tips seem difficult and technical, so that only the most committed readers will try them
+C. To list the council's achievements in reducing food waste across the city in the last year
+D. To advertise a mobile game in which players earn points for saving food
+= A | "Easy wins" uses a positive, motivating metaphor. The tick icons suggest success has already been achieved, which lowers resistance.
+
+@sa 2
+In Text 5, explain how the image of coins dripping from the fridge into a bin works as a visual metaphor.
+= Coins replace food, so the image translates waste into money literally draining away [1]. The dripping motion suggests a continuous, unnoticed loss, which creates mild alarm and supports the claim that waste costs every household money [1].
+
+@sa 2
+In Text 5, explain the effect of the cartoon salad bag with a sad face.
+= Anthropomorphism gives the food feelings, so waste feels slightly guilt-inducing but in a light, friendly way [1]. The cartoon style keeps the tone accessible and non-judgemental, suitable for a broad public audience, including families [1].
+
+@sa 3
+In Text 5, explain how the bottom banner "Save money. Save food. Save the planet. Start tonight." persuades readers.
+= Award up to [3]:
+- Anaphora and a tricolon of imperatives create a memorable, slogan-like rhythm [1].
+- The order moves from personal benefit (money) to the global (planet), which widens the reader's sense of impact [1].
+- The final short imperative "Start tonight" adds urgency and makes action immediate and specific (kairos) [1].
+
+@sa 2
+In Text 5, evaluate the use of the source line at the bottom of the infographic.
+= Naming the survey and its sample size (2,400 homes) gives the statistics credibility [1]. However, the small grey type makes the source easy to overlook, and the council campaign is not a neutral party, so readers might question how representative the figures are [1].
+
+@st 10 Guiding question for Text 5
+Guiding question: How does the infographic use visual and verbal features to change readers' behaviour?
+(a) Identify the target audience, with a reason. [1]
+(b) Write a thesis statement that answers the guiding question. [2]
+(c) Explain how the infographic combines self-interest and wider responsibility. [3]
+(d) Explain how the layout guides the reader through the infographic. [2]
+(e) Evaluate the effectiveness of the tone of the infographic. [2]
+= (a) City households or residents who shop and cook, shown by "the average household in our city" and practical tips about shopping and fridges [1].
+(b) Award [2] for a clear thesis, e.g. "By turning a familiar fridge into a money-eating culprit and pairing alarming statistics with five cheerful 'easy wins', the infographic reframes food waste as a personal financial loss that readers can stop tonight." Award [1] for a partial thesis.
+(c) Award up to [3]:
+- Self-interest: "£720" and the dripping coins appeal to the reader's finances [1].
+- Wider responsibility: "Save the planet" and the city-wide milk statistic connect the household to the collective [1].
+- The combination moves readers from personal motivation to civic and environmental duty, broadening the appeal [1].
+(d) The fridge shape organises the information into shelves, which mirrors how readers actually see their food [1]. The eye moves from the title, through the shelf statistics, to the right-hand tips and finally the yellow banner, a problem-to-solution path [1].
+(e) The tone is light, friendly and non-judgemental (cartoons, "easy wins") [1]. This is effective for a broad audience who might resist guilt-tripping, although the cheerful style could make the problem seem less serious to some readers [1].
+
+@mc
+In Text 6, what is the main source of humour in Panels 1 and 2?
+A. A political argument between the grandmother and her granddaughter about technology
+B. The grandmother's comic struggle with video-calling technology, shown through visual framing jokes
+C. A slapstick fall as the grandmother leans too close to the laptop and tips it over
+D. A misunderstanding about the date of Maya's birthday, which the calendar on the kitchen wall then reveals
+= B | The jokes rely on what the camera shows (a nostril, then a calendar), which links the visual form of the comic to the content of the joke.
+
+@mc
+In Text 6, why is Panel 3 drawn as a wide panel?
+A. To speed up the story, moving the reader quickly past the party so that the sad ending arrives sooner
+B. To give space to the moment of connection, slowing the pace so readers can enjoy the shared celebration
+C. To hide the characters' faces, so that readers focus on the birthday banner instead of on the family members
+D. To show a new location, since the party has now moved from Grandma's kitchen to Maya's family home
+= B | The wider panel marks a climax of togetherness. The floating hearts on both sides visually connect the two households across the screen.
+
+@mc
+In Text 6, what is the main effect of Panel 5 having no words?
+A. It makes the comic funnier, giving the reader a silent visual punchline after the busy dialogue of the call.
+B. It signals that the strip has ended, so Panel 6 is a separate cartoon about another day.
+C. It shows that the grandmother has fallen asleep, worn out by the excitement of the party.
+D. The silence and grey-blue colours shift the tone to loneliness, so readers feel the absence after the call.
+= D | After lively dialogue, the wordless panel creates a sudden emotional drop. The party hat and single candle, now seen alone, make the celebration poignant.
+
+@sa 2
+In Text 6, explain the significance of the grandmother's line "I'm being FRAMED, as you said."
+= It is a pun: she misuses the photographic term "framed" in its criminal sense of being falsely accused [1]. The humour comes from her earnest attempt to use the younger generation's language, showing her effort to bridge the generational gap [1].
+
+@sa 2
+In Text 6, explain the effect of the exchange in Panel 4.
+= Maya's whisper creates intimacy despite the distance, and her wish suggests she loves and misses her grandmother [1]. The grandmother's reply follows a tradition ("or it won't come true"), showing her role as keeper of family customs and adding gentle humour [1].
+
+@sa 3
+In Text 6, explain how colour is used across the comic to create meaning.
+= Award up to [3]:
+- Panels 3-4 are bright and festive (hats, banner, hearts) [1].
+- Panel 5 shifts to grey-blue, which visually signals loneliness after the call ends [1].
+- The colour change makes readers feel the contrast between virtual togetherness and physical solitude, which is the comic's central idea about modern family relationships [1].
+
+@sa 2
+In Text 6, explain the effect of the final panel and caption.
+= The hand on the screen is a tender gesture that shows longing for physical contact through technology [1]. The handwritten caption "Same time next week." suggests routine, resilience and hope, and its handwriting gives a personal touch, so the comic ends bittersweet rather than sad [1].
+
+@st 10 Guiding question for Text 6
+Guiding question: How does the comic use humour and visual techniques to explore the relationship between generations?
+(a) Identify the comic's main concern beyond humour. [1]
+(b) Write a thesis statement that answers the guiding question. [2]
+(c) Explain how the sequence of panels creates a shift in tone. [3]
+(d) Analyse how the comic presents technology as both a bridge and a barrier. [2]
+(e) Evaluate the effectiveness of ending with a small panel. [2]
+= (a) The emotional distance and love between a grandmother and her family who live apart; loneliness in older age; how technology mediates family bonds (any one) [1].
+(b) Award [2] for a clear thesis, e.g. "Through gentle visual comedy that gives way to a wordless image of solitude, the comic shows that technology lets the generations share moments of joy while also exposing the physical absence that remains when the screen goes dark." Award [1] for a partial thesis.
+(c) Award up to [3]:
+- Panels 1-2: comic misframing jokes create a light tone [1].
+- Panels 3-4: a wide, warm, shared celebration and an intimate whisper bring emotional closeness [1].
+- Panels 5-6: a sudden wordless grey panel and a small final panel produce a bittersweet, reflective ending; the gutter between Panels 4 and 5 makes the call's end feel abrupt [1].
+(d) Bridge: the screen allows celebration, hearts and a whispered wish across distance [1]. Barrier: the misframing jokes and the black screen show its limits; she can touch only the screen, not the child [1].
+(e) The small size makes the final moment intimate and quiet, like a whisper [1]. It is effective because it avoids sentimentality: the handwritten "Same time next week" leaves readers with resilience rather than despair [1].

@@ -1,0 +1,295 @@
+title: R3.4 Electron-pair sharing reactions
+subject: IB Chemistry SL · Original question bank
+note: Original practice questions. Questions marked (HL) go beyond the SL syllabus. Curly arrows show the movement of an electron pair.
+intro: Heterolytic fission: a bond breaks with both electrons going to one atom, forming a cation and an anion, e.g. {{CH3Br -> CH3+ + Br-}}.
+intro: A nucleophile donates a lone pair to form a new covalent bond with an electron-deficient atom (e.g. {{OH-}}, {{H2O}}, {{NH3}}, {{CN-}}). An electrophile accepts an electron pair (e.g. {{H+}}, {{Br2}} polarized as Brδ+–Brδ−, {{NO2+}}).
+intro: Nucleophilic substitution: halogenoalkanes react with {{OH-}}(aq) to give alcohols: {{C2H5Br + OH- -> C2H5OH + Br-}}. The C–X carbon is δ+ because the halogen is more electronegative; the halide is the leaving group.
+intro: Electrophilic addition: the electron-rich C=C of an alkene attracts electrophiles. Alkenes add {{Br2}} (bromine water decolorizes), HBr, and {{H2O}} (with an acid catalyst) to give saturated products.
+intro: (HL) Lewis acid = electron-pair acceptor; Lewis base = electron-pair donor. In a coordination bond both electrons come from the Lewis base.
+
+@mc
+What is a nucleophile?
+A. A species that accepts an electron pair
+B. A species with an unpaired electron
+C. A species that donates an electron pair to form a covalent bond
+D. A positive ion that attacks a double bond
+= C | Nucleophiles have a lone pair (often a negative charge) and are attracted to δ+ atoms.
+
+@mc
+Which species is NOT a nucleophile?
+A. {{OH-}}
+B. {{NH3}}
+C. {{H2O}}
+D. {{H+}}
+= D | {{H+}} has no electrons to donate; it is an electrophile.
+
+@mc
+Which species is an electrophile?
+A. {{Cl-}}
+B. {{CN-}}
+C. {{NH3}}
+D. {{NO2+}}
+= D | {{NO2+}} is positive and accepts an electron pair. The others have lone pairs to donate.
+
+@mc
+What type of bond fission produces ions?
+A. Homolytic
+B. Radical
+C. Heterolytic
+D. Photolytic
+= C | Both electrons of the bond go to one fragment, so one becomes negative and the other positive.
+
+@mc
+What is the organic product when 1-bromobutane is warmed with aqueous sodium hydroxide?
+A. Butan-1-ol
+B. But-1-ene
+C. Butanal
+D. Butane
+= A | {{OH-}} substitutes for Br: {{CH3CH2CH2CH2Br + OH- -> CH3CH2CH2CH2OH + Br-}}.
+
+@mc
+Why is the carbon atom bonded to the halogen in a halogenoalkane attacked by nucleophiles?
+A. It has a lone pair.
+B. It carries a partial positive charge because the halogen is more electronegative.
+C. It has a negative charge.
+D. It forms a double bond.
+= B | The polar C–X bond makes the carbon electron-deficient (δ+).
+
+@mc
+What is the leaving group in the reaction {{CH3CH2I + OH- -> CH3CH2OH + I-}}?
+A. {{OH-}}
+B. {{I-}}
+C. {{CH3CH2+}}
+D. {{H2O}}
+= B | The C–I bond breaks heterolytically, and the iodide ion leaves with both electrons.
+
+@mc
+Which observation shows that a compound contains a C=C double bond?
+A. It turns limewater milky.
+B. It decolorizes orange bromine water.
+C. It turns acidified dichromate green.
+D. It gives a white precipitate with silver nitrate.
+= B | Bromine adds across the double bond, forming a colourless dibromo compound.
+
+@mc
+What is the product of the reaction of ethene with bromine?
+A. Bromoethane
+B. 1,1-dibromoethane
+C. 1,2-dibromoethane
+D. Bromoethene
+= C | One Br adds to each carbon of the double bond.
+
+@mc
+What type of reaction occurs between propene and hydrogen bromide?
+A. Electrophilic addition
+B. Nucleophilic substitution
+C. Radical substitution
+D. Elimination
+= A | HBr is polar (Hδ+–Brδ−); the δ+ H is attracted to the electron-rich double bond.
+
+@mc
+Why are alkenes attacked by electrophiles?
+A. Alkenes are positively charged.
+B. The C=C double bond is a region of high electron density.
+C. Alkenes contain lone pairs.
+D. Alkenes are saturated.
+= B | The π electrons of the double bond attract species that accept electron pairs.
+
+@mc
+Which reagents and conditions convert ethene into ethanol?
+A. Steam with a phosphoric acid catalyst at about 300 °C
+B. Aqueous sodium hydroxide at room temperature
+C. Hydrogen with a nickel catalyst
+D. Bromine water
+= A | Hydration is the electrophilic addition of water to the double bond.
+
+@mc
+How does bromine, a non-polar molecule, act as an electrophile towards an alkene?
+A. It forms {{Br+}} ions in water.
+B. It forms radicals.
+C. It donates a lone pair to the alkene.
+D. As it approaches the C=C bond, the electrons in Br–Br are repelled, inducing a dipole (Brδ+–Brδ−).
+= D | The δ+ bromine atom then accepts an electron pair from the double bond.
+
+@mc
+Which product forms when but-2-ene reacts with hydrogen bromide?
+A. 1-bromobutane
+B. Butan-2-ol
+C. 2,3-dibromobutane
+D. 2-bromobutane
+= D | H adds to one carbon of the double bond and Br to the other. But-2-ene is symmetrical, so only 2-bromobutane forms.
+
+@mc
+In a curly-arrow mechanism, where does the arrow start?
+A. On the atom that accepts electrons
+B. On a positive charge
+C. On a lone pair or a bond (the source of the electron pair)
+D. On a hydrogen atom
+= C | Curly arrows show where an electron pair moves from (lone pair or bond) and to (atom or bond).
+
+@mc
+Which halogenoalkane reacts fastest with aqueous hydroxide ions?
+A. 1-fluorobutane
+B. 1-chlorobutane
+C. 1-bromobutane
+D. 1-iodobutane
+= D | The C–I bond is the weakest, so it breaks most easily, even though it is the least polar.
+
+@mc
+What is the role of the hydroxide ion in the reaction with bromoethane?
+A. Electrophile
+B. Catalyst
+C. Nucleophile
+D. Radical
+= C | It donates a lone pair to the δ+ carbon.
+
+@mc
+Which reaction is an electrophilic addition?
+A. {{CH4 + Cl2 -> CH3Cl + HCl}}
+B. {{C2H5Br + OH- -> C2H5OH + Br-}}
+C. {{C2H4 + HCl -> C2H5Cl}}
+D. {{C2H5OH -> C2H4 + H2O}}
+= C | Two products would mean substitution; addition gives one product from the alkene.
+
+@mc
+Which is the best description of water in the reaction {{H2O + CH3CH2Br -> CH3CH2OH + H+ + Br-}}?
+A. A nucleophile
+B. An electrophile
+C. A radical
+D. A Lewis acid
+= A | Water uses an oxygen lone pair to attack the δ+ carbon. The reaction is slower than with {{OH-}}, which is negatively charged.
+
+@mc
+(HL) Which species can act as a Lewis acid?
+A. {{BF3}}
+B. {{NH3}}
+C. {{H2O}}
+D. {{Cl-}}
+= A | Boron has only six valence electrons and an empty orbital, so it can accept an electron pair.
+
+@mc
+(HL) In the complex ion {{[Cu(H2O)6]^2+}}, what type of bond forms between the water molecules and the copper ion?
+A. Ionic
+B. Metallic
+C. Hydrogen bonds
+D. Coordination (dative covalent)
+= D | Each water ligand donates a lone pair from oxygen to the {{Cu^2+}} ion (a Lewis acid).
+
+@mc
+Which statement about the reaction of {{NH3}} with {{H+}} is correct?
+A. {{NH3}} is an electrophile.
+B. {{NH3}} acts as a nucleophile/electron-pair donor.
+C. A radical is formed.
+D. Heterolytic fission of N–H occurs.
+= B | The lone pair on nitrogen forms a new bond to {{H+}}, giving {{NH4+}}.
+
+@mc
+Which is a test for a halogenoalkane after it has been warmed with aqueous sodium hydroxide and acidified with nitric acid?
+A. Add bromine water: it decolorizes.
+B. Add silver nitrate solution: a precipitate of silver halide forms.
+C. Add limewater: it turns milky.
+D. Add universal indicator: it turns purple.
+= B | The substitution releases halide ions, which form AgCl (white), AgBr (cream) or AgI (yellow).
+
+@mc
+How many structural isomers form when propene reacts with HBr?
+A. 1
+B. 2
+C. 3
+D. 4
+= B | 1-bromopropane and 2-bromopropane. (2-bromopropane is the major product; the explanation is HL.)
+
+@mc
+Why does chloroethane react more slowly with {{OH-}} than iodoethane does?
+A. The C–Cl bond is stronger than the C–I bond.
+B. Chlorine is less electronegative than iodine.
+C. Chloroethane has no δ+ carbon.
+D. Chloride is a better leaving group.
+= A | Bond strength (C–Cl 324, C–I about 228 kJ mol⁻¹) is more important than polarity here.
+
+@sa 2
+Define the terms nucleophile and electrophile.
+= Nucleophile: a species that donates an electron pair to form a covalent bond [1]. Electrophile: a species that accepts an electron pair to form a covalent bond [1].
+
+@sa 2
+Distinguish between homolytic and heterolytic fission.
+= Homolytic: each atom takes one electron of the bond, forming two radicals [1]. Heterolytic: one atom takes both electrons, forming a cation and an anion [1].
+
+@sa 2
+Write an equation for the reaction of 2-chloropropane with aqueous sodium hydroxide and name the organic product.
+= {{CH3CHClCH3 + NaOH -> CH3CH(OH)CH3 + NaCl}} (or ionic) [1]; propan-2-ol [1].
+
+@sa 2
+Explain why the carbon atom in the C–Br bond of bromoethane is attacked by hydroxide ions.
+= Br is more electronegative than C, so the C–Br bond is polar and the carbon is δ+ [1]; the {{OH-}} lone pair is attracted to the δ+ carbon [1].
+
+@sa 2
+Write the equation for the reaction of propene with bromine and name the product.
+= {{CH2=CHCH3 + Br2 -> CH2BrCHBrCH3}} [1]; 1,2-dibromopropane [1].
+
+@sa 3
+Describe a test to distinguish between hexane and hex-1-ene, giving the result for each.
+= Add bromine water and shake [1]; hex-1-ene: orange to colourless [1]; hexane: stays orange (in the dark) [1].
+
+@sa 2
+Explain why alkenes undergo addition reactions rather than substitution reactions.
+= The C=C double bond contains a region of high electron density/π bond that is weaker than the σ bond [1]; it can break to allow two new atoms to bond to the carbons, giving a saturated product [1].
+
+@sa 3
+Draw a curly-arrow mechanism for the first step of the reaction between ethene and HBr.
+= Curly arrow from the C=C double bond to the δ+ H of HBr [1]; curly arrow from the H–Br bond to Br (heterolytic fission) [1]; carbocation {{CH3CH2+}} and {{Br-}} formed [1].
+
+@sa 2
+Explain why bromine water is decolorized more quickly by cyclohexene than by cyclohexane (in the dark).
+= Cyclohexene has a C=C bond with high electron density that reacts with bromine by electrophilic addition at room temperature [1]; cyclohexane has only strong single bonds and needs UV light to react (radical substitution) [1].
+
+@sa 2
+Suggest why water is a weaker nucleophile than the hydroxide ion.
+= {{OH-}} has a negative charge, so it is more strongly attracted to the δ+ carbon [1]; water is neutral, so its lone pair is less available/it reacts more slowly [1].
+
+@sa 2
+State the conditions and write an equation for the hydration of propene.
+= Steam, phosphoric acid catalyst, about 300 °C and 60–70 atm [1]; {{CH2=CHCH3 + H2O -> CH3CH(OH)CH3}} (major product) [1].
+
+@sa 2
+(HL) Explain, using the Lewis definition, why the reaction {{NH3 + BF3 -> H3NBF3}} is an acid–base reaction even though no protons are transferred.
+= {{NH3}} donates a lone pair: it is a Lewis base [1]; {{BF3}} accepts the pair into its empty orbital: it is a Lewis acid; a coordination bond forms [1].
+
+@sa 2
+(HL) Explain why a tertiary halogenoalkane reacts with {{OH-}} by an $S_N1$ mechanism.
+= The carbocation formed by heterolytic fission is stabilized by the three alkyl groups (positive inductive effect) [1]; the bulky groups also hinder backside attack, so an $S_N2$ mechanism is unlikely [1].
+
+@st 8 Reactions of but-1-ene
+But-1-ene, {{CH2=CHCH2CH3}}, reacts with several reagents.
+(a) State the type of reaction with bromine and name the product. [2]
+(b) Write an equation for the reaction of but-1-ene with HBr, giving one possible product. [1]
+(c) Explain why HBr acts as an electrophile. [2]
+(d) State the reagents and conditions to convert but-1-ene into a butanol. [2]
+(e) Explain why but-1-ene can give two products with HBr but but-2-ene gives only one. [1]
+= (a) Electrophilic addition [1]; 1,2-dibromobutane [1].
+(b) {{CH2=CHCH2CH3 + HBr -> CH3CHBrCH2CH3}} (or 1-bromobutane) [1].
+(c) The H–Br bond is polar, with H δ+ [1]; the δ+ H is attracted to the electron-rich C=C and accepts an electron pair from it [1].
+(d) Steam [1]; phosphoric acid catalyst, high temperature and pressure [1].
+(e) But-1-ene is unsymmetrical, so H and Br can add to either carbon of the double bond; but-2-ene is symmetrical [1].
+
+@st 7 Hydrolysis of halogenoalkanes
+A student compares the rates of hydrolysis of 1-chlorobutane, 1-bromobutane and 1-iodobutane. Each is added to ethanol and aqueous silver nitrate at 50 °C, and the time for a precipitate to appear is recorded.
+(a) Write an ionic equation for the hydrolysis of 1-iodobutane by water. [1]
+(b) Write the equation for the formation of the precipitate with 1-iodobutane, and state its colour. [2]
+(c) Predict the order in which precipitates appear, and explain. [2]
+(d) State the role of the ethanol. [1]
+(e) Suggest why the reaction is faster with {{OH-}} than with water. [1]
+= (a) {{C4H9I + H2O -> C4H9OH + H+ + I-}} [1].
+(b) {{Ag+ + I- -> AgI}} [1]; yellow [1].
+(c) Iodo first, then bromo, then chloro [1]; the C–I bond is weakest/C–Cl strongest, so the C–X bond breaks most easily for iodobutane [1].
+(d) A common solvent in which both the halogenoalkane and the aqueous reagent mix [1].
+(e) {{OH-}} is negatively charged and a stronger nucleophile [1].
+
+@st 6 Making ethanol
+Ethanol can be made by the hydration of ethene or from bromoethane.
+(a) Write an equation for each method and state the type of reaction. [4]
+(b) Suggest one reason why hydration of ethene is preferred in industry. [1]
+(c) Identify the nucleophile in the second method. [1]
+= (a) {{C2H4 + H2O -> C2H5OH}} [1], electrophilic addition [1]; {{C2H5Br + OH- -> C2H5OH + Br-}} [1], nucleophilic substitution [1].
+(b) 100% atom economy/ethene is cheap and available from cracking/continuous process [1].
+(c) {{OH-}} [1].

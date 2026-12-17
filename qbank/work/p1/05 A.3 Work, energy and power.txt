@@ -1,0 +1,231 @@
+title: A.3 Work, energy and power
+subject: IB Physics HL · Original question bank
+note: Work done by a force, kinetic, gravitational and elastic potential energy, conservation of energy, power, efficiency and energy density. Take g = 9.81 m s⁻² and c = 3.00 × 10⁸ m s⁻¹.
+intro: Work done by a constant force: $W = Fs\cos\theta$, where $\theta$ is the angle between the force and the displacement; on a force–displacement graph the work is the area under the graph.
+intro: $E_k = \tfrac{1}{2}mv^2 = \dfrac{p^2}{2m}$; near the Earth's surface $\Delta E_p = mg\Delta h$; elastic potential energy $E_H = \tfrac{1}{2}k(\Delta x)^2$.
+intro: Energy is conserved: the total energy of an isolated system is constant. Work done against friction and drag transfers energy to internal energy of the surroundings.
+intro: Power is the rate of doing work: $P = \dfrac{\Delta W}{\Delta t}$, and for a force moving at constant velocity $P = Fv$.
+intro: Efficiency $= \dfrac{\text{useful output energy}}{\text{total input energy}} = \dfrac{\text{useful output power}}{\text{total input power}}$. Energy density is the energy released per unit volume of a fuel (J m⁻³); specific energy is per unit mass (J kg⁻¹).
+
+@mc
+A traveller pulls a suitcase 25.0 m along level ground with a force of 40.0 N in a strap at 35.0° above the horizontal. How much work does the strap do on the suitcase?
+A. 574 J
+B. 819 J
+C. 1000 J
+D. 1220 J
+= B | Only the component of the force along the displacement does work: $W = Fs\cos\theta = 40.0 \times 25.0 \times \cos 35.0^\circ = 819$ J. 574 J uses $\sin\theta$ (the vertical component, which does no work here), 1000 J ignores the angle, and 1220 J divides by $\cos\theta$.
+
+@mc
+In which situation does the stated force do no work on the body?
+A. The friction force on a box sliding to rest on a floor
+B. The tension in a cable lifting a lift at constant speed
+C. The gravitational force on a ball falling from a shelf
+D. The normal force on a box sliding along a level floor
+= D | Work requires a component of displacement along the force. The normal force on a box sliding along a level floor is perpendicular to its displacement, so it does no work. Friction does negative work (transferring kinetic energy to internal energy), gravity does positive work on the falling ball, and the cable tension does positive work as the lift rises, even though the speed is constant.
+
+@mc
+A spring of spring constant 250 N m⁻¹ is already stretched by 4.0 cm. How much work must be done to increase the extension to 10.0 cm?
+A. 0.20 J
+B. 0.45 J
+C. 1.05 J
+D. 1.25 J
+= C | $W = \tfrac{1}{2}k(x_2^2 - x_1^2) = \tfrac{1}{2}(250)(0.100^2 - 0.040^2) = 1.05$ J. 0.45 J uses the change in extension squared, $\tfrac{1}{2}k(0.060)^2$, which ignores the larger force needed when the spring is already stretched. 1.25 J is the total energy stored at 10.0 cm and 0.20 J is the energy already stored at 4.0 cm.
+
+@mc
+Two bodies have the same kinetic energy. One has mass m and the other has mass 4m. What is $\dfrac{\text{momentum of the body of mass } m}{\text{momentum of the body of mass } 4m}$?
+A. 0.25
+B. 0.50
+C. 2.0
+D. 4.0
+= B | $p = \sqrt{2mE_k}$, so with equal kinetic energy the momentum is proportional to $\sqrt{m}$: the ratio is $\sqrt{1/4} = 0.50$. The lighter body moves twice as fast but has a quarter of the mass. 0.25 uses $p \propto m$, and 2.0 and 4.0 invert the ratios.
+
+@mc
+A lift of mass 650 kg is raised at a constant speed of 1.50 m s⁻¹. A constant friction force of 800 N acts on it. What is the output power of the motor?
+A. 1.20 kW
+B. 9.56 kW
+C. 10.8 kW
+D. 16.1 kW
+= C | At constant speed the cable force equals the weight plus friction: $6377 + 800 = 7177$ N. $P = Fv = 7177 \times 1.50 = 10.8$ kW. 9.56 kW ignores friction and 1.20 kW includes only the friction. 16.1 kW multiplies the force by the speed twice.
+
+@mc
+An electric motor takes 120 W from the mains supply. It lifts a 4.00 kg load through a height of 2.50 m at constant speed in 1.20 s. What is the efficiency of the motor?
+A. 32%
+B. 68%
+C. 82%
+D. 147%
+= B | Useful output power $= mgh/t = 4.00 \times 9.81 \times 2.50/1.20 = 81.8$ W, so the efficiency is $81.8/120 = 68\%$. 82% confuses the output power in watts with a percentage, 32% is the fraction wasted, and 147% inverts the ratio, which is impossible for an efficiency.
+
+@mc
+A toy car of mass 0.500 kg is released from rest at the top of a curved track 1.20 m above its lowest point. It passes the lowest point at 4.20 m s⁻¹. How much energy has been transferred to internal energy by friction?
+A. 1.48 J
+B. 4.41 J
+C. 5.89 J
+D. 10.3 J
+= A | Loss of gravitational potential energy $= 0.500 \times 9.81 \times 1.20 = 5.89$ J; kinetic energy gained $= \tfrac{1}{2}(0.500)(4.20)^2 = 4.41$ J. The difference, 1.48 J, has been dissipated. 5.89 J and 4.41 J are the individual energies, and 10.3 J adds them instead of subtracting.
+
+@mc
+Petrol has a specific energy of 46.0 MJ kg⁻¹ and a density of 740 kg m⁻³. What is the energy released by burning one litre of petrol?
+A. 0.0340 MJ
+B. 0.0622 MJ
+C. 34.0 MJ
+D. 62.2 MJ
+= C | Energy density $= 46.0 \times 740 = 3.40\times10^4$ MJ m⁻³; one litre is $1.00\times10^{-3}$ m³, so the energy is 34.0 MJ. 62.2 divides the specific energy by the density instead of multiplying (and 0.0622 is that result in the wrong unit), while 0.0340 MJ treats a litre as $10^{-6}$ m³.
+
+@mc
+A car of mass 1200 kg climbs a hill inclined at 5.0° to the horizontal. The engine's useful output power is 45.0 kW and the resistive forces total 900 N. What is the maximum steady speed of the car up the hill?
+A. 3.55 m s⁻¹
+B. 23.4 m s⁻¹
+C. 43.9 m s⁻¹
+D. 50.0 m s⁻¹
+= B | At maximum steady speed the driving force equals $900 + 1200 \times 9.81 \times \sin 5.0^\circ = 900 + 1026 = 1926$ N, and $v = P/F = 45000/1926 = 23.4$ m s⁻¹. 50.0 m s⁻¹ ignores the slope, 43.9 m s⁻¹ ignores the resistive forces, and 3.55 m s⁻¹ uses the full weight instead of its component along the slope.
+
+@mc
+A ball is thrown vertically upwards. Air resistance is negligible. Which quantity decreases linearly with the height of the ball above the point of release?
+A. Its speed
+B. Its momentum
+C. The time it has been moving
+D. Its kinetic energy
+= D | Energy conservation gives $E_k = E_{k0} - mgh$, which is linear in h. Speed and momentum are proportional to $\sqrt{E_k}$, so they fall non-linearly with height (more quickly near the top). The time since release increases with height rather than decreasing, and not linearly.
+
+@mc
+The force on a body acts along its direction of motion. The force increases uniformly from 0 to 60 N while the body moves the first 0.50 m, then stays at 60 N for the next 0.30 m. How much work does the force do?
+A. 18 J
+B. 30 J
+C. 33 J
+D. 48 J
+= C | The work is the area under the force–displacement graph: triangle $\tfrac{1}{2}(0.50)(60) = 15$ J plus rectangle $0.30 \times 60 = 18$ J, a total of 33 J. 48 J treats the force as 60 N throughout, 18 J counts only the constant-force stage, and 30 J uses the mean force of the first stage over both stages.
+
+@mc
+A pendulum bob on a string of length 1.20 m is pulled aside until the string makes 25.0° with the vertical and then released. What is the speed of the bob at the lowest point?
+A. 1.49 m s⁻¹
+B. 3.15 m s⁻¹
+C. 4.62 m s⁻¹
+D. 4.85 m s⁻¹
+= A | The bob falls through $h = L(1 - \cos 25.0^\circ) = 0.112$ m, so $v = \sqrt{2gh} = 1.49$ m s⁻¹. 3.15 m s⁻¹ takes the drop as $L\sin\theta$ (the horizontal displacement), 4.62 m s⁻¹ takes it as $L\cos\theta$, and 4.85 m s⁻¹ as the full length of the string.
+
+@sa 2
+State the principle of conservation of energy. Explain why a ball dropped onto a hard floor rises to a slightly lower height after each bounce.
+= Award [1] for: energy cannot be created or destroyed; the total energy of an isolated system is constant (it is only transferred between forms/bodies).
+Award [1] for: in each bounce (and through air resistance) some kinetic energy is transferred to internal energy and sound, so less energy is available to convert back to gravitational potential energy.
+
+@sa 3
+A constant resultant force F acts on a body of mass m, initially moving at speed u, in its direction of motion, over a distance s. Show that the work done by the force equals the change in the body's kinetic energy.
+= Award [1] for: $W = Fs$ and $F = ma$, so $W = mas$.
+Award [1] for: from $v^2 = u^2 + 2as$, $as = \tfrac{1}{2}(v^2 - u^2)$.
+Award [1] for: $W = \tfrac{1}{2}mv^2 - \tfrac{1}{2}mu^2 = \Delta E_k$.
+
+@sa 2
+A sprinter of mass 72.0 kg accelerates from rest to 9.00 m s⁻¹ in 3.20 s. Calculate the average useful power developed in this time.
+= Award [1] for $E_k = \tfrac{1}{2}(72.0)(9.00)^2 = 2916$ J.
+Award [1] for $P = 2916/3.20 = 911$ W. Accept 910 W.
+
+@sa 3
+In a pumped-storage scheme, water is pumped into a reservoir 320 m above a power station. Calculate the gravitational potential energy stored per kilogram of water and compare it with the specific energy of a lithium-ion battery, 0.50 MJ kg⁻¹. Comment on what this implies for pumped storage.
+= Award [1] for $gh = 9.81 \times 320 = 3.14\times10^3$ J kg⁻¹.
+Award [1] for: the battery stores about 160 times more energy per kilogram.
+Award [1] for: pumped storage needs enormous masses/volumes of water (large reservoirs) to store useful amounts of energy.
+
+@sa 3
+A toy launcher contains a spring of spring constant 400 N m⁻¹. The spring is compressed by 6.0 cm and used to fire a ball of mass 20.0 g vertically upwards. Calculate the maximum height reached by the ball above the launch point. Ignore air resistance and the mass of the spring.
+= Award [1] for $E_H = \tfrac{1}{2}(400)(0.060)^2 = 0.720$ J.
+Award [1] for $mgh = 0.720$ J.
+Award [1] for $h = 0.720/(0.0200 \times 9.81) = 3.67$ m. Award [2] max if the compression is not converted to metres.
+
+@sa 2
+A skydiver falls vertically at a constant terminal speed. Describe the energy transfers taking place.
+= Award [1] for: the kinetic energy is constant while gravitational potential energy decreases.
+Award [1] for: all of the lost gravitational potential energy is transferred (by work against air resistance) to internal energy of the air and diver (and kinetic energy of the air).
+
+@sa 3
+A skier of mass 65.0 kg starts from rest and slides 80.0 m down a slope, descending a vertical height of 30.0 m. Her speed at the bottom is 20.0 m s⁻¹. Determine the average resistive force acting on her along the slope.
+= Award [1] for: loss of gravitational potential energy $= 65.0 \times 9.81 \times 30.0 = 1.91\times10^4$ J and gain of kinetic energy $= 1.30\times10^4$ J.
+Award [1] for: work done against resistance $= 6.13\times10^3$ J.
+Award [1] for: average force $= 6130/80.0 = 76.6$ N. Award [2] max for 204 N (vertical height used as the distance).
+
+@sa 2
+A power station receives energy from its fuel at a rate of 1500 MW and delivers 600 MW of electrical power. Calculate (a) its efficiency and (b) the energy wasted in one hour.
+= (a) $600/1500 = 0.40$ (40%) [1].
+(b) Wasted power = 900 MW; energy $= 900\times10^6 \times 3600 = 3.24\times10^{12}$ J [1].
+
+@st 10 A bungee jump
+A bungee jumper of mass 70.0 kg steps off a high platform. The bungee cord has an unstretched length of 20.0 m and obeys Hooke's law with spring constant 120 N m⁻¹. Treat the jumper as a point mass and ignore air resistance and the mass of the cord.
+(a) Calculate the jumper's speed when the cord starts to stretch. [2]
+(b) Show that at the lowest point the extension x of the cord satisfies $mg(20.0 + x) = \tfrac{1}{2}kx^2$. [2]
+(c) Hence determine the maximum extension of the cord. [2]
+(d) Calculate the extension at which the jumper's speed is greatest, and explain why the speed is greatest there. [2]
+(e) Calculate the maximum force exerted by the cord on the jumper and express it as a multiple of the jumper's weight. [2]
+= (a) $v = \sqrt{2gh} = \sqrt{2 \times 9.81 \times 20.0}$ [1] $= 19.8$ m s⁻¹ [1].
+(b) At the lowest point the speed is zero [1]; the gravitational potential energy lost over the whole fall, $mg(20.0 + x)$, has all been stored as elastic energy $\tfrac{1}{2}kx^2$ [1].
+(c) $60x^2 - 687x - 13734 = 0$ [1]; $x = 21.9$ m [1].
+(d) $x = mg/k = 70.0 \times 9.81/120 = 5.72$ m [1]; here the cord's tension equals the weight, so the resultant force (and acceleration) is zero; above this point the jumper is still accelerating and below it decelerating [1].
+(e) $F = kx = 120 \times 21.9 = 2.63\times10^3$ N [1]; about 3.8 times the weight [1]. ECF from (c).
+
+@st 10 Energy losses on a ramp
+A student releases a trolley of mass 0.800 kg from rest at different heights h on a ramp inclined at 12.0° to the horizontal. A light gate at the bottom of the ramp measures the speed v of the trolley.
+| h / m | 0.10 | 0.20 | 0.30 | 0.40 | 0.50 |
+|---|---|---|---|---|---|
+| v / m s⁻¹ | 1.31 | 1.84 | 2.25 | 2.61 | 2.92 |
+(a) Show that if there were no energy losses, $v^2 = 2gh$. [1]
+(b) Calculate $v^2$ for h = 0.10 m and h = 0.50 m and hence determine the gradient of a graph of $v^2$ against h. [3]
+(c) Use your answer to (b) to determine the fraction of the gravitational potential energy that is dissipated. [2]
+(d) Determine the average resistive force on the trolley along the ramp. [3]
+(e) The graph of $v^2$ against h is a straight line through the origin. Suggest what this indicates about the resistive force. [1]
+= (a) $mgh = \tfrac{1}{2}mv^2$, so $v^2 = 2gh$ [1].
+(b) 1.72 m² s⁻² and 8.53 m² s⁻² [1]; gradient $= (8.53 - 1.72)/0.40$ [1] $= 17.0$ m s⁻² [1]. Accept 16.8–17.2 m s⁻².
+(c) Fraction of energy kept = gradient/2g = 17.0/19.62 = 0.867 [1]; fraction dissipated = 0.13 [1]. ECF from (b).
+(d) Distance along the ramp $s = h/\sin 12.0^\circ$ [1]; $f s = mgh - \tfrac{1}{2}mv^2$, so $f = m\sin 12.0^\circ\,(g - \tfrac{1}{2}\times 17.0)$ [1] $= 0.22$ N [1]. Accept a calculation with one data point, e.g. h = 0.50 m.
+(e) The work against resistance is proportional to the distance travelled, so the resistive force is (approximately) constant / independent of speed [1].
+
+@st 8 Fuel used by a car
+A car travels at a constant 25.0 m s⁻¹ on a level motorway. The total resistive force on it is 650 N. Its engine has an efficiency of 28% and its fuel has an energy density of 34.0 MJ per litre.
+(a) Calculate the useful output power of the engine. [1]
+(b) Calculate the rate at which energy is supplied by the fuel. [1]
+(c) Determine the volume of fuel used in travelling 100 km. [3]
+(d) The resistive force is mainly air resistance and is approximately proportional to $v^2$. Determine the useful power needed at 30.0 m s⁻¹. [2]
+(e) Suggest why the fuel used per kilometre increases with speed even though the journey time decreases. [1]
+= (a) $P = Fv = 650 \times 25.0 = 1.63\times10^4$ W [1].
+(b) $16250/0.28 = 5.80\times10^4$ W [1].
+(c) Time $= 1.00\times10^5/25.0 = 4000$ s [1]; energy $= 5.80\times10^4 \times 4000 = 2.32\times10^8$ J [1]; volume $= 2.32\times10^8/3.40\times10^7 = 6.8$ litres [1]. Accept: energy = force × distance / efficiency.
+(d) Force $= 650 \times (30.0/25.0)^2 = 936$ N [1]; $P = 936 \times 30.0 = 2.81\times10^4$ W [1].
+(e) The energy used per kilometre is (resistive force × distance)/efficiency, and the resistive force increases with speed (as $v^2$) [1].
+
+@st 7 A wind turbine
+The blades of a wind turbine sweep out a circle of radius 40.0 m. Wind of density 1.20 kg m⁻³ blows at 12.0 m s⁻¹ perpendicular to the plane of the blades.
+(a) Show that the mass of air passing through the circle each second is $\rho A v$, where A is the swept area. [1]
+(b) Hence show that the kinetic energy of this air per second is $\tfrac{1}{2}\rho A v^3$. [1]
+(c) Calculate the kinetic energy of the air reaching the blades each second. [2]
+(d) The turbine's electrical output is 2.00 MW. Calculate its overall efficiency. [1]
+(e) Explain why a turbine can never convert all of the kinetic energy of the wind passing through it. [1]
+(f) Estimate the output when the wind speed falls to 6.0 m s⁻¹, assuming the same efficiency. [1]
+= (a) In one second a cylinder of air of length v and cross-section A passes, of volume Av and mass $\rho A v$ [1].
+(b) $E_k$ per second $= \tfrac{1}{2}(\rho A v)v^2 = \tfrac{1}{2}\rho A v^3$ [1].
+(c) $A = \pi(40.0)^2 = 5.03\times10^3$ m² [1]; power $= \tfrac{1}{2}(1.20)(5030)(12.0)^3 = 5.21\times10^6$ W [1].
+(d) $2.00/5.21 = 0.38$ (38%) [1].
+(e) The air must still move away from the blades with some speed (otherwise air would pile up and no more could flow through), so it keeps some kinetic energy [1].
+(f) Power $\propto v^3$, so it falls to 1/8: about 0.25 MW [1].
+
+@st 9 A pole vault
+A pole vaulter of mass 65.0 kg sprints at 9.20 m s⁻¹ before planting the pole. Her centre of mass is initially 1.00 m above the ground.
+(a) Calculate her kinetic energy before take-off. [1]
+(b) Calculate the maximum height her centre of mass could reach if all this energy became gravitational potential energy. [2]
+(c) In a vault her centre of mass rises to 5.10 m above the ground and she crosses the bar with a horizontal speed of 1.00 m s⁻¹. Determine the energy that is not accounted for by her gravitational potential and kinetic energy at the top. [3]
+(d) Outline the role of the bending pole in the energy transfers. [2]
+(e) Suggest one reason why a vaulter can sometimes raise her centre of mass more than your answer to (b) suggests. [1]
+= (a) $\tfrac{1}{2}(65.0)(9.20)^2 = 2.75\times10^3$ J [1].
+(b) $\Delta h = v^2/2g = 9.20^2/19.62 = 4.31$ m [1]; height = 1.00 + 4.31 = 5.31 m [1].
+(c) $\Delta E_p = 65.0 \times 9.81 \times 4.10 = 2.61\times10^3$ J [1]; $E_k$ at top $= \tfrac{1}{2}(65.0)(1.00)^2 = 32.5$ J [1]; unaccounted energy $= 2751 - 2614 - 33 = 104$ J (about 100 J) [1].
+(d) The bending pole stores some of her kinetic energy as elastic potential energy [1], which it returns as it straightens, lifting her (converted to gravitational potential energy) [1].
+(e) She does work with her arms and body pushing on the pole / her muscles supply extra energy during the vault [1].
+
+@st 7 An escalator
+An escalator lifts passengers through a vertical height of 8.00 m. It moves at 0.500 m s⁻¹ along its length of 16.0 m. On average 40 passengers of mean mass 70.0 kg step on each minute. The motor's input power is 7.50 kW.
+(a) Calculate the useful power needed to raise the passengers. [3]
+(b) Calculate the efficiency of the escalator. [1]
+(c) Calculate the energy in kW h supplied to the motor if it runs for 14.0 hours a day. [1]
+(d) Calculate the average number of passengers on the escalator at any instant. [1]
+(e) Suggest why the motor still needs about 2 kW when the escalator is empty. [1]
+= (a) Mass raised per second $= 40 \times 70.0/60 = 46.7$ kg s⁻¹ [1]; $P = (\Delta m/\Delta t)gh = 46.7 \times 9.81 \times 8.00$ [1] $= 3.66\times10^3$ W [1].
+(b) $3.66/7.50 = 0.49$ (49%) [1].
+(c) $7.50 \times 14.0 = 105$ kW h [1].
+(d) Time on the escalator $= 16.0/0.500 = 32.0$ s, so $40 \times 32.0/60 = 21$ passengers [1].
+(e) Work is done against friction in the moving parts (and the motor itself wastes energy as heat) even with no passengers [1].

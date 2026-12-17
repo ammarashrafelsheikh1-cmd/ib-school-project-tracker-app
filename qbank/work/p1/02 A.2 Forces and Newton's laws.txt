@@ -1,0 +1,234 @@
+title: A.2 Forces and Newton's laws
+subject: IB Physics HL · Original question bank
+note: Newton's three laws, free-body diagrams (described in words), friction, Hooke's law, viscous drag and Stokes's law, and buoyancy. Take g = 9.81 m s⁻² and c = 3.00 × 10⁸ m s⁻¹. Momentum and circular motion are in separate files.
+intro: Newton's second law: the resultant force on a body of constant mass is $F = ma$; a body moves with constant velocity (or stays at rest) only when the resultant force is zero.
+intro: Newton's third law pairs act on different bodies, are of the same type and are equal in magnitude and opposite in direction; they never appear on the same free-body diagram.
+intro: Friction: static friction adjusts to prevent sliding up to a maximum $F_f \leq \mu_s F_N$; once sliding, $F_f = \mu_d F_N$ with $\mu_d < \mu_s$ in general.
+intro: Hooke's law $F_H = -kx$ applies up to the limit of proportionality. Springs in series: $\dfrac{1}{k} = \dfrac{1}{k_1} + \dfrac{1}{k_2}$; in parallel: $k = k_1 + k_2$.
+intro: Stokes's law for a small sphere in laminar flow: $F_d = 6\pi \eta r v$. Buoyancy (Archimedes): $F_b = \rho_{\text{fluid}} V_{\text{displaced}}\, g$.
+
+@mc
+A book rests on a horizontal table. According to Newton's third law, which force is paired with the weight of the book?
+A. The upward gravitational force exerted by the book on the Earth
+B. The downward force exerted by the book on the table
+C. The upward normal force exerted by the table on the book
+D. The upward normal force exerted by the floor on the table
+= A | The weight is the gravitational pull of the Earth on the book, so its third-law partner is the gravitational pull of the book on the Earth: same type of force, acting on the other body. The table's normal force is equal and opposite to the weight only because the book is in equilibrium (first and second law), and it is a contact force acting on the same body, so it cannot be the third-law partner. The book's push on the table is the partner of the normal force.
+
+@mc
+A passenger of mass 62.0 kg stands on bathroom scales in a lift. The lift is moving downwards and slowing down at 1.40 m s⁻². What force do the scales exert on the passenger?
+A. 86.8 N
+B. 521 N
+C. 608 N
+D. 695 N
+= D | A downward-moving lift that is slowing down has an upward acceleration. Taking up as positive, $N - mg = ma$, so $N = 62.0(9.81 + 1.40) = 695$ N. 521 N uses a downward acceleration (the lift speeding up on the way down), 608 N is the weight (zero acceleration), and 86.8 N is $ma$ alone.
+
+@mc
+Two blocks of mass 5.0 kg and 3.0 kg are in contact on a frictionless horizontal surface. A horizontal force of 24 N pushes on the 5.0 kg block, so both blocks accelerate together. What is the force exerted by the 5.0 kg block on the 3.0 kg block?
+A. 9.0 N
+B. 15 N
+C. 24 N
+D. 40 N
+= A | The common acceleration is 24/8.0 = 3.0 m s⁻². The only horizontal force on the 3.0 kg block is the contact force, so it equals 3.0 × 3.0 = 9.0 N. 15 N is the resultant force on the 5.0 kg block, 24 N assumes the applied force is passed on unchanged, and 40 N scales the force by the mass ratio the wrong way.
+
+@mc
+A small box rests on a plank. One end of the plank is slowly raised and the box just starts to slide when the plank makes an angle of 31.0° with the horizontal. What is the coefficient of static friction between the box and the plank?
+A. 0.515
+B. 0.601
+C. 0.857
+D. 1.66
+= B | On the point of slipping, $mg\sin\theta = \mu_s mg\cos\theta$, so $\mu_s = \tan 31.0^\circ = 0.601$. 0.515 is $\sin\theta$ (normal force taken as $mg$), 0.857 is $\cos\theta$, and 1.66 is $1/\tan\theta$ (the components swapped).
+
+@mc
+A crate of mass 40.0 kg rests on a level floor. The coefficients of friction are $\mu_s = 0.500$ and $\mu_d = 0.350$. A worker pushes horizontally on the crate with a force of 150 N. What is the magnitude of the friction force on the crate?
+A. 0 N
+B. 137 N
+C. 150 N
+D. 196 N
+= C | The maximum static friction is $0.500 \times 40.0 \times 9.81 = 196$ N. The push of 150 N is less than this, so the crate does not move and static friction adjusts to exactly balance the push: 150 N. 196 N is only the upper limit, 137 N is the dynamic friction that would act if the crate were sliding, and zero ignores the tendency of the crate to slide.
+
+@mc
+A spring of spring constant 200 N m⁻¹ is joined end to end with a spring of spring constant 300 N m⁻¹. The combination hangs vertically and a load of weight 12.0 N is attached to its lower end. What is the total extension? The springs have negligible mass.
+A. 0.024 m
+B. 0.048 m
+C. 0.060 m
+D. 0.100 m
+= D | Each spring in series carries the full 12.0 N, so the extensions are 12.0/200 = 0.060 m and 12.0/300 = 0.040 m, giving 0.100 m in total (equivalent to $k = 120$ N m⁻¹). 0.024 m treats the springs as parallel ($k = 500$ N m⁻¹), 0.048 m uses the mean spring constant, and 0.060 m is the extension of the softer spring only.
+
+@mc
+Sphere P falls through oil and reaches a terminal speed. Sphere Q is made of the same material but has twice the radius. Stokes's law applies to both spheres. What is $\dfrac{\text{drag force on Q}}{\text{drag force on P}}$ when each sphere is at its terminal speed?
+A. 2
+B. 4
+C. 8
+D. 16
+= C | At terminal speed the drag equals weight minus buoyancy, both of which are proportional to volume, so the drag is proportional to $r^3$: a ratio of 8. (Consistently, $F = 6\pi\eta r v$ with $r$ doubled and $v \propto r^2$ quadrupled gives 8.) 4 is the ratio of the terminal speeds, 2 is the ratio of drag forces at the same speed, and 16 comes from squaring the speed ratio.
+
+@mc
+A block of wood of density 640 kg m⁻³ floats in sea water of density 1025 kg m⁻³. What fraction of the block's volume is below the surface?
+A. 0.360
+B. 0.376
+C. 0.624
+D. 0.640
+= C | Floating means buoyancy = weight: $\rho_w V_{\text{sub}} g = \rho_{\text{wood}} V g$, so the fraction submerged is 640/1025 = 0.624. 0.640 uses the density of fresh water, 0.376 is the fraction above the surface, and 0.360 is the fraction above the surface in fresh water.
+
+@mc
+A metal object hung from a newton-meter reads 5.40 N in air and 3.40 N when fully immersed in water of density 1000 kg m⁻³. What is the density of the metal?
+A. 370 kg m⁻³
+B. 1590 kg m⁻³
+C. 1700 kg m⁻³
+D. 2700 kg m⁻³
+= D | The buoyancy force is 5.40 − 3.40 = 2.00 N, equal to the weight of water displaced. Since the object and the displaced water have the same volume, $\rho = 1000 \times 5.40/2.00 = 2700$ kg m⁻³. 1590 kg m⁻³ divides by the reading in water instead of the loss of weight, 1700 kg m⁻³ uses the reading in water as the weight, and 370 kg m⁻³ inverts the ratio.
+
+@mc
+A skydiver falls at terminal speed and then opens her parachute. Which statement describes her motion immediately after the parachute opens?
+A. Her velocity is directed upwards.
+B. Her acceleration is directed upwards.
+C. The resultant force on her is zero.
+D. The drag force on her equals her weight.
+= B | Opening the parachute greatly increases the drag at the same speed, so the drag exceeds the weight: the resultant force and therefore the acceleration point upwards and she slows down. Her velocity is still downwards (she does not rise). The resultant force is zero, with drag equal to weight, only before the parachute opens and again when she reaches the new, lower terminal speed.
+
+@mc
+A child pulls a sledge of mass 25.0 kg across level snow with a rope that makes an angle of 30.0° above the horizontal. The tension in the rope is 90.0 N and the coefficient of dynamic friction is 0.200. What is the acceleration of the sledge?
+A. 0.796 m s⁻²
+B. 1.16 m s⁻²
+C. 1.52 m s⁻²
+D. 2.00 m s⁻²
+= C | The rope's vertical component (45.0 N) reduces the normal force to $245.25 - 45.0 = 200$ N, so friction = 40.1 N. Resultant = $90.0\cos 30.0^\circ - 40.1 = 37.9$ N and $a = 37.9/25.0 = 1.52$ m s⁻². 1.16 m s⁻² takes the normal force as $mg$, 0.796 m s⁻² adds the vertical component to the weight, and 2.00 m s⁻² uses the whole tension as the horizontal force.
+
+@mc
+Two masses of 2.00 kg and 3.00 kg hang on either side of a light string that passes over a frictionless pulley. The system is released from rest. What is the tension in the string while the masses move?
+A. 19.6 N
+B. 23.5 N
+C. 29.4 N
+D. 49.1 N
+= B | The acceleration is $a = \dfrac{(3.00 - 2.00)g}{5.00} = 1.96$ m s⁻². For the 2.00 kg mass, $T - 2.00g = 2.00a$, so $T = 2.00(9.81 + 1.96) = 23.5$ N. The tension must lie between the two weights: 19.6 N and 29.4 N are the weights themselves (which would mean no acceleration), and 49.1 N is the total weight.
+
+@sa 3
+State Newton's first law of motion. Use it to explain why a standing passenger tends to lurch forwards when a bus brakes suddenly.
+= Award [1] for: a body remains at rest or moves with constant velocity unless a resultant (external) force acts on it.
+Award [1] for: the braking force acts on the bus (through the wheels) and the friction at the passenger's feet slows only the feet.
+Award [1] for: no (sufficient) horizontal force acts on the upper body, so it continues at the original velocity and therefore moves forwards relative to the decelerating bus.
+
+@sa 2
+A lift of total mass 850 kg is moving upwards and slowing down with a deceleration of 1.20 m s⁻². Calculate the tension in the supporting cable.
+= Award [1] for recognising the acceleration is downward: $mg - T = ma$ (or $T - mg = -ma$).
+Award [1] for $T = 850(9.81 - 1.20) = 7.32 \times 10^3$ N.
+
+@sa 3
+A steel ball bearing of radius 1.50 mm moves at a steady 4.00 cm s⁻¹ through glycerol of viscosity 1.41 Pa s.
+(a) Calculate the viscous drag force on the ball. [2]
+(b) State one condition that must be satisfied for Stokes's law to apply. [1]
+= (a) $F_d = 6\pi\eta r v = 6\pi(1.41)(1.50\times10^{-3})(0.0400)$ [1] $= 1.59\times10^{-3}$ N [1]. Award [1] max if the radius or speed is not converted to SI units.
+(b) Any one: the flow around the sphere is laminar (low speed); the object is a smooth, rigid sphere; the fluid extends far from the sphere (no wall effects) [1].
+
+@sa 3
+A horse pulls a cart along a level road. A student argues: "By Newton's third law the cart pulls back on the horse with a force equal to the horse's pull on the cart, so the forces cancel and the cart can never start moving." Explain the error in this argument.
+= Award [1] for: the two third-law forces act on different bodies (one on the cart, one on the horse), so they cannot cancel.
+Award [1] for: the cart accelerates if the forward pull of the horse on the cart exceeds the friction/resistive forces on the cart.
+Award [1] for: the horse accelerates because the forward friction force from the ground on its hooves exceeds the backward pull of the cart on the horse.
+
+@sa 3
+A block of mass 4.00 kg slides down a rough slope inclined at 25.0° to the horizontal. The coefficient of dynamic friction is 0.300. Determine the acceleration of the block.
+= Award [1] for the component of weight down the slope: $mg\sin 25.0^\circ = 16.6$ N.
+Award [1] for the friction force: $\mu_d mg\cos 25.0^\circ = 0.300 \times 35.6 = 10.7$ N.
+Award [1] for $a = (16.6 - 10.7)/4.00 = 1.48$ m s⁻² down the slope. Accept $a = g(\sin\theta - \mu_d\cos\theta)$ = 1.48 m s⁻².
+
+@sa 3
+A party balloon filled with helium has a volume of 0.0140 m³. The rubber has a mass of 3.00 g. The density of air is 1.20 kg m⁻³ and the density of helium is 0.180 kg m⁻³. Determine the magnitude and direction of the resultant force on the balloon just after it is released from rest.
+= Award [1] for the buoyancy force: $1.20 \times 0.0140 \times 9.81 = 0.165$ N.
+Award [1] for the total weight: $(0.180 \times 0.0140 + 0.00300) \times 9.81 = 0.0542$ N.
+Award [1] for resultant = 0.111 N upwards. (Drag is zero at the instant of release because the speed is zero.)
+
+@sa 2
+A spring of spring constant k is cut into two equal halves. Explain why each half has spring constant 2k.
+= Award [1] for: with the same tension in the whole spring, each half extends by half of the total extension (each coil stretches by the same amount).
+Award [1] for: the same force therefore produces half the extension in one half, so $k = F/x$ is doubled. Accept the series-spring argument: two springs of constant $k'$ in series give $k'/2 = k$, so $k' = 2k$.
+
+@sa 3
+A gardener can either push a lawnmower with a handle angled downwards at 40° to the horizontal or pull it with the handle angled upwards at 40°. The magnitude of her force is the same in both cases. Explain why pulling makes the mower easier to move.
+= Award [1] for: when pushing, the vertical component of her force acts downwards and adds to the weight, increasing the normal force; when pulling, it acts upwards and reduces the normal force.
+Award [1] for: the friction/rolling resistance increases with the normal force (proportional to it).
+Award [1] for: so the resistive force is smaller when pulling while the horizontal component is the same, giving a larger resultant forward force.
+
+@st 10 Falling-ball viscometer
+A student measures the viscosity of an oil of density 920 kg m⁻³ by timing steel balls of density 7800 kg m⁻³ as they fall at terminal speed between two marks on a tall tube. The results are shown.
+| radius r / mm | 1.0 | 1.5 | 2.0 | 2.5 | 3.0 |
+|---|---|---|---|---|---|
+| terminal speed v / cm s⁻¹ | 1.78 | 3.94 | 7.09 | 11.0 | 15.9 |
+(a) Identify the three forces acting on a ball at terminal speed and show that $v = \dfrac{2r^2 g(\rho_s - \rho_o)}{9\eta}$, where $\rho_s$ and $\rho_o$ are the densities of steel and oil. [3]
+(b) Explain why a graph of v against $r^2$ is expected to be a straight line through the origin. [1]
+(c) Use the data to determine the gradient of a graph of v against $r^2$. [2]
+(d) Hence determine the viscosity of the oil. [2]
+(e) (i) Suggest why the upper timing mark is placed well below the surface of the oil. [1]
+(ii) The tube has an internal radius of 15 mm. Suggest why the largest balls may fall more slowly than the formula predicts. [1]
+= (a) Weight, buoyancy (upthrust) and viscous drag [1]. At terminal speed: $\tfrac{4}{3}\pi r^3\rho_s g = \tfrac{4}{3}\pi r^3 \rho_o g + 6\pi\eta r v$ [1]. Rearranging: $6\pi\eta r v = \tfrac{4}{3}\pi r^3 g(\rho_s - \rho_o)$, giving the result [1].
+(b) All other quantities are constant, so $v = (\text{constant}) \times r^2$, a proportional relationship [1].
+(c) Using $r^2$ in m²: e.g. from $(1.0\times10^{-6}, 0.0178)$ and $(9.0\times10^{-6}, 0.159)$ [1], gradient $= 1.77 \times 10^4$ m⁻¹ s⁻¹ [1]. Accept 1.72–1.82 × 10⁴ m⁻¹ s⁻¹.
+(d) Gradient $= \dfrac{2g(\rho_s - \rho_o)}{9\eta}$, so $\eta = \dfrac{2(9.81)(6880)}{9(1.77\times10^4)}$ [1] $= 0.85$ Pa s [1]. Accept 0.82–0.88 Pa s; ECF from (c).
+(e) (i) The ball must reach terminal speed before timing starts (it accelerates at first) [1].
+(ii) The tube wall is close to the larger balls, which increases the drag above the Stokes value / the fluid cannot be treated as extending to infinity [1].
+
+@st 9 Car and trailer
+A car of mass 1200 kg tows a trailer of mass 400 kg along a level road using a rigid tow bar. The engine provides a forward driving force of 2400 N on the car. The resistive forces are 300 N on the car and 100 N on the trailer.
+(a) Calculate the acceleration of the car and trailer. [2]
+(b) Calculate the force exerted by the tow bar on the trailer. [2]
+(c) The driver stops accelerating and applies the car's brakes, which exert a backward force of 4800 N on the car. The trailer has no brakes and the resistive forces are unchanged.
+(i) Calculate the deceleration of the car and trailer. [1]
+(ii) Determine the magnitude of the force in the tow bar and state whether the bar is being stretched or compressed. [2]
+(d) Use Newton's third law to describe the force that the trailer exerts on the car during braking. [2]
+= (a) Resultant on the system = 2400 − 300 − 100 = 2000 N [1]; $a = 2000/1600 = 1.25$ m s⁻² [1].
+(b) For the trailer alone: $T - 100 = 400 \times 1.25$ [1], so $T = 600$ N [1].
+(c) (i) $(4800 + 300 + 100)/1600 = 3.25$ m s⁻² [1].
+(ii) The trailer needs a backward resultant of $400 \times 3.25 = 1300$ N, of which 100 N is the resistive force, so the bar pushes back on the trailer with 1200 N [1]; the bar is compressed [1]. ECF from (c)(i).
+(d) A force of 1200 N [1] acting forwards on the car (the trailer pushes the car forwards, so the car's deceleration is less than if it were alone) [1].
+
+@st 8 Investigating a spring
+A student hangs a spring vertically and adds slotted masses, recording the total length of the spring for each load.
+| load / N | 0 | 1.0 | 2.0 | 3.0 | 4.0 | 5.0 | 6.0 |
+|---|---|---|---|---|---|---|---|
+| length / cm | 12.0 | 14.5 | 17.0 | 19.5 | 22.0 | 24.8 | 28.3 |
+(a) Determine the spring constant of the spring in N m⁻¹. [2]
+(b) Identify, with a reason, the largest load for which the spring obeys Hooke's law. [2]
+(c) Two of these springs are hung side by side and joined at the bottom to share a load of 3.0 N equally. Calculate the extension of the combination. [2]
+(d) Suggest one technique that reduces the uncertainty in reading the length of the spring. [1]
+(e) State what would show that the spring had been deformed plastically during the experiment. [1]
+= (a) Extension is 2.5 cm per newton, e.g. 10.0 cm for 4.0 N [1]; $k = 4.0/0.100 = 40$ N m⁻¹ [1].
+(b) 4.0 N [1]: the extension increases in equal steps of 2.5 cm up to 4.0 N, but by 2.8 cm and 3.5 cm for the next loads, so the extension is no longer proportional to the load [1].
+(c) In parallel $k = 80$ N m⁻¹ [1]; extension = 3.0/80 = 0.0375 m = 3.75 cm [1]. Accept 3.8 cm. Award [1] max for 7.5 cm (springs treated as being in series).
+(d) Any one: read the scale at eye level / at right angles to avoid parallax; use a pointer fixed to the bottom of the spring against a vertical ruler; measure each length during loading and unloading and average [1].
+(e) The spring does not return to its original length of 12.0 cm when the loads are removed [1].
+
+@st 9 Pushing a crate up a ramp
+A crate of mass 35.0 kg is pushed up a ramp inclined at 20.0° to the horizontal by a force parallel to the ramp. The coefficient of dynamic friction is 0.400 and the coefficient of static friction is 0.500.
+(a) Describe the forces acting on the crate while it moves up the ramp, giving the direction of each. [2]
+(b) Calculate the pushing force needed to move the crate up the ramp at constant speed. [3]
+(c) The crate is moving up the ramp at 1.50 m s⁻¹ when the pushing stops. Calculate the distance it travels before stopping. [2]
+(d) Determine whether the crate then remains at rest or slides back down. [2]
+= (a) Weight vertically downwards and normal force perpendicular to the ramp surface (away from it) [1]; push up the ramp parallel to the surface and friction down the ramp, opposing the motion [1].
+(b) Weight component along the ramp $= 35.0(9.81)\sin 20.0^\circ = 117$ N [1]; friction $= 0.400 \times 35.0(9.81)\cos 20.0^\circ = 129$ N [1]; push = 246 N [1].
+(c) Deceleration $= g(\sin 20.0^\circ + 0.400\cos 20.0^\circ) = 7.04$ m s⁻² [1]; $s = 1.50^2/(2 \times 7.04) = 0.160$ m [1].
+(d) To slide back the weight component (117 N) must exceed the maximum static friction $0.500 \times 323 = 161$ N [1]. It does not (equivalently $\tan 20.0^\circ = 0.364 < 0.500$), so the crate stays at rest [1].
+
+@st 9 A navigation buoy
+A navigation buoy is a uniform vertical cylinder of cross-sectional area 0.200 m², height 1.20 m and mass 150 kg. It floats upright in sea water of density 1025 kg m⁻³.
+(a) Calculate the depth of the buoy below the water surface. [3]
+(b) A sensor of mass 40.0 kg is fixed to the top of the buoy. Calculate the additional depth to which the buoy sinks. [2]
+(c) Determine the maximum additional mass that the buoy could carry without being completely submerged. [2]
+(d) The buoy, without the sensor, is towed up a river into fresh water of density 1000 kg m⁻³. State and explain the change in the depth to which it floats. [2]
+= (a) Floating: buoyancy = weight, $\rho A d g = mg$ [1]; $d = 150/(1025 \times 0.200)$ [1] $= 0.732$ m [1].
+(b) Extra buoyancy needed = weight of sensor: $\Delta d = 40.0/(1025 \times 0.200)$ [1] $= 0.195$ m [1].
+(c) Maximum displaced mass $= 1025 \times 0.200 \times 1.20 = 246$ kg [1]; extra mass = 246 − 150 = 96 kg [1].
+(d) It floats deeper (0.750 m) [1]: the buoyancy must still equal the same weight, and fresh water is less dense, so a larger volume must be displaced [1].
+
+@st 9 A skydive
+A skydiver of total mass 80.0 kg falls vertically. The drag force on her is given by $F = kv^2$, where v is her speed. Before her parachute opens her terminal speed is 55.0 m s⁻¹.
+(a) State what is meant by terminal speed. [1]
+(b) Calculate k. [2]
+(c) Calculate her acceleration when her speed is 30.0 m s⁻¹. [2]
+(d) After the parachute opens her terminal speed is 5.50 m s⁻¹. Determine the ratio of the new value of k to the old value. [1]
+(e) Describe and explain how her speed and acceleration change from the moment the parachute opens until she reaches the new terminal speed. [3]
+= (a) The constant (maximum) speed reached when the drag force equals the weight, so the resultant force is zero [1].
+(b) $kv_t^2 = mg$ [1]; $k = 80.0 \times 9.81/55.0^2 = 0.259$ kg m⁻¹ [1].
+(c) $a = g - \dfrac{kv^2}{m} = 9.81 - \dfrac{0.259 \times 30.0^2}{80.0}$ [1] $= 6.89$ m s⁻² downwards [1].
+(d) $k \propto 1/v_t^2$, so the ratio is $(55.0/5.50)^2 = 100$ [1].
+(e) On opening, the drag is much greater than the weight, so the resultant force and acceleration are upwards: she decelerates [1]. As her speed falls the drag decreases, so the magnitude of the deceleration decreases [1]. The deceleration tends to zero as the drag approaches the weight and her speed approaches 5.50 m s⁻¹ [1].

@@ -1,0 +1,225 @@
+title: Integration techniques
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL content: indefinite integrals of $x^n$, $\sin x$, $\cos x$, $\dfrac1x$ and $e^x$, the composites of these with $ax+b$, and integration by inspection or substitution of the form $\displaystyle\int f\left(g(x)\right)g'(x)\,dx$. Questions marked (AHL) cover further substitutions, integration by parts (including repeated parts) and partial fractions. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given. Penalise a missing $+C$ once per question at most.
+intro: $\displaystyle\int x^{n}dx=\dfrac{x^{n+1}}{n+1}+C$ ($n\neq-1$), $\displaystyle\int\dfrac1x\,dx=\ln\lvert x\rvert+C$, and $\displaystyle\int f(ax+b)\,dx=\dfrac1aF(ax+b)+C$.
+intro: Inspection: $\displaystyle\int f'\left(g(x)\right)g'(x)\,dx=f\left(g(x)\right)+C$; in particular $\displaystyle\int\dfrac{g'(x)}{g(x)}\,dx=\ln\lvert g(x)\rvert+C$.
+intro: By parts (AHL): $\displaystyle\int u\dfrac{dv}{dx}\,dx=uv-\int v\dfrac{du}{dx}\,dx$. Choose $u$ to become simpler when differentiated (polynomials, $\ln x$, inverse trigonometric functions).
+intro: $\displaystyle\int\dfrac{1}{\sqrt{a^{2}-x^{2}}}\,dx=\arcsin\dfrac{x}{a}+C$ and $\displaystyle\int\dfrac{1}{a^{2}+x^{2}}\,dx=\dfrac1a\arctan\dfrac{x}{a}+C$ (AHL).
+intro: Partial fractions (AHL): $\dfrac{px+q}{(x-a)(x-b)}=\dfrac{A}{x-a}+\dfrac{B}{x-b}$. If the numerator's degree is not less than the denominator's, divide first.
+
+@mc
+[No calculator] Find $\displaystyle\int\left(6x^{2}+\dfrac{2}{x^{3}}\right)dx$.
+A. $2x^{3}-\dfrac{1}{x^{2}}+C$
+B. $2x^{3}+\dfrac{1}{x^{2}}+C$
+C. $2x^{3}-\dfrac{1}{2x^{4}}+C$
+D. $2x^{3}+2\ln\lvert x^{3}\rvert+C$
+= A | $\displaystyle\int2x^{-3}dx=\dfrac{2x^{-2}}{-2}=-x^{-2}$, so the integral is $2x^{3}-\dfrac{1}{x^{2}}+C$. The plus sign forgets that dividing by $-2$ makes the term negative; $-\dfrac{1}{2x^{4}}$ lowers the power instead of raising it; and the logarithm treats $\dfrac{1}{x^{3}}$ as if it were $\dfrac1x$.
+
+@mc
+[No calculator] Find $\displaystyle\int\cos(3x)\,dx$.
+A. $3\sin3x+C$
+B. $-\dfrac13\sin3x+C$
+C. $\dfrac13\sin3x+C$
+D. $-3\sin3x+C$
+= C | An antiderivative of $\cos u$ is $\sin u$, and the inner function $3x$ requires dividing by $3$: $\dfrac{d}{dx}\left(\dfrac13\sin3x\right)=\cos3x$. Multiplying by $3$ instead of dividing is the chain rule for differentiation used in reverse wrongly, and the minus signs come from confusing the integral of $\cos$ with the derivative of $\cos$.
+
+@mc
+[No calculator] Find $\displaystyle\int xe^{x^{2}}dx$.
+A. $2e^{x^{2}}+C$
+B. $e^{x^{2}}+C$
+C. $\dfrac12x^{2}e^{x^{2}}+C$
+D. $\dfrac12e^{x^{2}}+C$
+= D | $x$ is half the derivative of $x^{2}$, so by inspection the integral is $\dfrac12e^{x^{2}}+C$; check: $\dfrac{d}{dx}\dfrac12e^{x^{2}}=xe^{x^{2}}$. $e^{x^{2}}$ differentiates to $2xe^{x^{2}}$ (twice too big), $2e^{x^{2}}$ multiplies by the factor instead of dividing, and $\dfrac12x^{2}e^{x^{2}}$ integrates the two factors separately, which is not valid for a product.
+
+@mc
+(AHL) [No calculator] Find $\displaystyle\int x\cos x\,dx$.
+A. $x\sin x-\cos x+C$
+B. $x\sin x+\cos x+C$
+C. $\dfrac12x^{2}\sin x+C$
+D. $\sin x+x\cos x+C$
+= B | By parts with $u=x$ and $v'=\cos x$: $x\sin x-\displaystyle\int\sin x\,dx=x\sin x+\cos x+C$. The answer with $-\cos x$ makes a sign error in $\displaystyle\int\sin x\,dx=-\cos x$, the $\dfrac12x^{2}\sin x$ answer integrates each factor separately, and $\sin x+x\cos x$ is the derivative of $x\sin x$, not an integral.
+
+@mc
+(AHL) [No calculator] Find $\displaystyle\int\dfrac{1}{(x-1)(x+2)}\,dx$.
+A. $\ln\lvert(x-1)(x+2)\rvert+C$
+B. $\dfrac13\ln\left\lvert\dfrac{x+2}{x-1}\right\rvert+C$
+C. $\ln\left\lvert\dfrac{x-1}{x+2}\right\rvert+C$
+D. $\dfrac13\ln\left\lvert\dfrac{x-1}{x+2}\right\rvert+C$
+= D | $\dfrac{1}{(x-1)(x+2)}=\dfrac{1/3}{x-1}-\dfrac{1/3}{x+2}$, so the integral is $\dfrac13\ln\lvert x-1\rvert-\dfrac13\ln\lvert x+2\rvert+C$. Inverting the fraction inside the logarithm reverses the signs of the partial fractions; omitting $\dfrac13$ skips finding the constants; and $\ln\lvert(x-1)(x+2)\rvert$ wrongly treats the reciprocal of a product as a sum of reciprocals.
+
+@mc
+(AHL) [No calculator] Find $\displaystyle\int\dfrac{1}{\sqrt{9-x^{2}}}\,dx$.
+A. $\arcsin\dfrac{x}{3}+C$
+B. $\dfrac13\arcsin\dfrac{x}{3}+C$
+C. $\arcsin3x+C$
+D. $\dfrac13\arctan\dfrac{x}{3}+C$
+= A | $\displaystyle\int\dfrac{dx}{\sqrt{a^{2}-x^{2}}}=\arcsin\dfrac{x}{a}+C$ with $a=3$: the factor $\dfrac13$ from the chain rule cancels with the $3$ from $\sqrt{9}$. The answer with an extra $\dfrac13$ copies the coefficient from the $\arctan$ formula, $\arcsin3x$ puts $a$ in the wrong place, and the $\arctan$ form belongs to $\dfrac{1}{9+x^{2}}$.
+
+@mc
+[No calculator] Find $\displaystyle\int\tan x\,dx$, for $-\dfrac{\pi}{2}<x<\dfrac{\pi}{2}$.
+A. $\ln\lvert\cos x\rvert+C$
+B. $-\ln\lvert\cos x\rvert+C$
+C. $\sec^{2}x+C$
+D. $\ln\lvert\sin x\rvert+C$
+= B | $\tan x=\dfrac{\sin x}{\cos x}=-\dfrac{(\cos x)'}{\cos x}$, so by inspection the integral is $-\ln\lvert\cos x\rvert+C$. Dropping the minus sign forgets that the derivative of $\cos x$ is $-\sin x$; $\sec^{2}x$ is the derivative of $\tan x$, not an antiderivative; and $\ln\lvert\sin x\rvert$ is the antiderivative of $\cot x$.
+
+@sa 4
+[No calculator] A curve has gradient function $f'(x)=3\sqrt{x}-\dfrac{2}{x^{2}}$, for $x>0$, and passes through the point $(1,\,7)$. Find $f(x)$.
+= $f(x)=\displaystyle\int\left(3x^{1/2}-2x^{-2}\right)dx$ M1
+$=2x^{3/2}+2x^{-1}+c$ A1A1
+$f(1)=2+2+c=7$, so $c=3$: $f(x)=2x^{3/2}+\dfrac2x+3$ A1
+
+@sa 3
+[No calculator] Find $\displaystyle\int\dfrac{(\ln x)^{2}}{x}\,dx$, for $x>0$.
+= Recognise $\dfrac1x$ as the derivative of $\ln x$ (or let $u=\ln x$, $du=\dfrac1x\,dx$) M1
+$\displaystyle\int u^{2}\,du$ A1 $=\dfrac{(\ln x)^{3}}{3}+C$ A1
+
+@sa 4
+[No calculator] Find
+(a) $\displaystyle\int x^{2}\left(x^{3}+1\right)^{4}dx$; [2]
+(b) $\displaystyle\int\sin x\cos^{3}x\,dx$. [2]
+= (a) $u=x^{3}+1$, $du=3x^{2}dx$, so $\dfrac13\displaystyle\int u^{4}du$ M1 $=\dfrac{\left(x^{3}+1\right)^{5}}{15}+C$ A1
+(b) $u=\cos x$, $du=-\sin x\,dx$, so $-\displaystyle\int u^{3}du$ M1 $=-\dfrac{\cos^{4}x}{4}+C$ A1
+
+@sa 3
+[No calculator] Find $\displaystyle\int\dfrac{4x+6}{x^{2}+3x+5}\,dx$, and explain why no modulus sign is needed in your answer.
+= $4x+6=2(2x+3)$ and $\dfrac{d}{dx}\left(x^{2}+3x+5\right)=2x+3$ M1
+$2\ln\left(x^{2}+3x+5\right)+C$ A1
+The discriminant $9-20<0$ and the leading coefficient is positive, so $x^{2}+3x+5>0$ for all $x$ R1
+
+@sa 4
+(AHL) [No calculator] Use the substitution $u=1+\sqrt{x}$ to find $\displaystyle\int\dfrac{1}{\sqrt{x}\left(1+\sqrt{x}\right)}\,dx$, for $x>0$.
+= $\dfrac{du}{dx}=\dfrac{1}{2\sqrt{x}}$, so $\dfrac{dx}{\sqrt x}=2\,du$ M1A1
+$\displaystyle\int\dfrac{2}{u}\,du=2\ln\lvert u\rvert$ A1
+$=2\ln\left(1+\sqrt{x}\right)+C$ A1
+
+@sa 5
+(AHL) [No calculator] Find $\displaystyle\int x^{2}e^{-x}\,dx$.
+= $u=x^{2}$, $v'=e^{-x}$: $-x^{2}e^{-x}+\displaystyle\int2xe^{-x}dx$ M1A1
+Second application, $u=2x$: $\displaystyle\int2xe^{-x}dx=-2xe^{-x}+\int2e^{-x}dx$ M1
+$=-2xe^{-x}-2e^{-x}$ A1
+Total: $-e^{-x}\left(x^{2}+2x+2\right)+C$ A1
+
+@sa 4
+(AHL) [No calculator] Find $\displaystyle\int x^{3}\ln x\,dx$, for $x>0$.
+= $u=\ln x$, $v'=x^{3}$ (so $v=\dfrac{x^{4}}{4}$) M1
+$\dfrac{x^{4}\ln x}{4}-\displaystyle\int\dfrac{x^{4}}{4}\times\dfrac1x\,dx$ A1
+$=\dfrac{x^{4}\ln x}{4}-\dfrac{x^{4}}{16}+C$ A1A1
+
+@sa 4
+(AHL) [No calculator] Find $\displaystyle\int\arctan x\,dx$.
+= Write as $\displaystyle\int1\times\arctan x\,dx$ with $u=\arctan x$, $v'=1$ M1
+$x\arctan x-\displaystyle\int\dfrac{x}{1+x^{2}}\,dx$ A1
+$=x\arctan x-\dfrac12\ln\left(1+x^{2}\right)+C$ A1A1
+
+@sa 6
+(AHL) [No calculator] Find $\displaystyle\int e^{2x}\sin x\,dx$.
+= Let $I=\displaystyle\int e^{2x}\sin x\,dx$. With $u=\sin x$, $v'=e^{2x}$: $I=\dfrac12e^{2x}\sin x-\dfrac12\displaystyle\int e^{2x}\cos x\,dx$ M1A1
+Again with $u=\cos x$: $\displaystyle\int e^{2x}\cos x\,dx=\dfrac12e^{2x}\cos x+\dfrac12I$ M1A1
+$I=\dfrac12e^{2x}\sin x-\dfrac14e^{2x}\cos x-\dfrac14I$ M1
+$I=\dfrac{e^{2x}}{5}\left(2\sin x-\cos x\right)+C$ A1
+Accept choosing $u=e^{2x}$ both times, applied consistently.
+
+@sa 5
+(AHL) [No calculator] Find $\displaystyle\int\dfrac{5x-1}{x^{2}-x-2}\,dx$.
+= $x^{2}-x-2=(x-2)(x+1)$ A1
+$\dfrac{5x-1}{(x-2)(x+1)}=\dfrac{A}{x-2}+\dfrac{B}{x+1}$, so $5x-1=A(x+1)+B(x-2)$ M1
+$A=3$, $B=2$ A1
+$\displaystyle\int=3\ln\lvert x-2\rvert+2\ln\lvert x+1\rvert+C$ A1A1
+
+@sa 6
+(AHL) [No calculator] Use the substitution $x=\sin\theta$ to show that $\displaystyle\int\sqrt{1-x^{2}}\,dx=\dfrac12\left(\arcsin x+x\sqrt{1-x^{2}}\right)+C$, for $-1\leq x\leq1$.
+= $dx=\cos\theta\,d\theta$ and $\sqrt{1-\sin^{2}\theta}=\cos\theta$ (as $-\dfrac{\pi}{2}\leq\theta\leq\dfrac{\pi}{2}$) M1A1
+$\displaystyle\int\cos^{2}\theta\,d\theta=\int\dfrac{1+\cos2\theta}{2}\,d\theta$ M1
+$=\dfrac{\theta}{2}+\dfrac{\sin2\theta}{4}+C=\dfrac12\left(\theta+\sin\theta\cos\theta\right)+C$ A1
+$\theta=\arcsin x$, $\sin\theta=x$, $\cos\theta=\sqrt{1-x^{2}}$ M1
+giving $\dfrac12\left(\arcsin x+x\sqrt{1-x^{2}}\right)+C$ A1 AG
+
+@st 9 An improper rational function
+(AHL) [No calculator] Let $f(x)=\dfrac{x^{2}+2x+3}{(x+1)(x+3)}$, for $x>-1$.
+(a) Show that $f(x)=1+\dfrac{1}{x+1}-\dfrac{3}{x+3}$. [4]
+(b) Hence find $\displaystyle\int f(x)\,dx$. [2]
+(c) Find the exact value of $\displaystyle\int_{0}^{1}f(x)\,dx$, giving your answer in the form $p+q\ln3+r\ln2$, where $p,q,r\in\mathbb{Z}$. [3]
+= (a) $(x+1)(x+3)=x^{2}+4x+3$, so $f(x)=1+\dfrac{-2x}{(x+1)(x+3)}$ M1A1
+$-2x=A(x+3)+B(x+1)$: $x=-1$ gives $A=1$, $x=-3$ gives $B=-3$ M1A1, so $f(x)=1+\dfrac{1}{x+1}-\dfrac{3}{x+3}$ AG
+(b) $x+\ln(x+1)-3\ln(x+3)+C$ A1A1
+(c) $\left[x+\ln(x+1)-3\ln(x+3)\right]_{0}^{1}=1+\ln2-3\ln4+3\ln3$ M1A1
+$=1+3\ln3-5\ln2$ A1
+
+@st 10 A reduction formula
+(AHL) [No calculator] Let $I_n=\displaystyle\int_{0}^{1}x^{n}e^{x}\,dx$, for $n\in\mathbb{N}$.
+(a) Find $I_0$. [1]
+(b) Show that $I_n=e-nI_{n-1}$ for $n\geq1$. [3]
+(c) Hence find $I_1$, $I_2$ and $I_3$ in exact form. [3]
+(d) Explain why $0<I_n<\dfrac{e}{n+1}$. [2]
+(e) Hence state $\lim\limits_{n\to\infty}I_n$. [1]
+= (a) $I_0=\left[e^{x}\right]_0^1=e-1$ A1
+(b) By parts with $u=x^{n}$, $v'=e^{x}$: $I_n=\left[x^{n}e^{x}\right]_{0}^{1}-\displaystyle\int_{0}^{1}nx^{n-1}e^{x}\,dx$ M1A1
+$=e-0-nI_{n-1}$ A1 AG
+(c) $I_1=e-(e-1)=1$ A1; $I_2=e-2$ A1; $I_3=e-3(e-2)=6-2e$ A1
+(d) On $0<x<1$, $0<x^{n}e^{x}<ex^{n}$ R1, so $0<I_n<\displaystyle\int_0^1ex^{n}dx=\dfrac{e}{n+1}$ A1
+(e) $\dfrac{e}{n+1}\to0$, so $I_n\to0$ A1
+
+@st 10 Two routes to the same integral
+(AHL) [No calculator] This question finds $\displaystyle\int x\sqrt{x+3}\,dx$, for $x>-3$, in two ways.
+(a) Use the substitution $u=x+3$ to show that the integral equals $\dfrac25(x+3)^{5/2}-2(x+3)^{3/2}+C$. [4]
+(b) Use integration by parts to show that the integral equals $\dfrac23x(x+3)^{3/2}-\dfrac{4}{15}(x+3)^{5/2}+C$. [3]
+(c) Show that both expressions can be written as $\dfrac{2(x-2)(x+3)^{3/2}}{5}+C$. [3]
+= (a) $x=u-3$, $dx=du$ M1; $\displaystyle\int(u-3)u^{1/2}du=\int\left(u^{3/2}-3u^{1/2}\right)du$ A1
+$=\dfrac25u^{5/2}-2u^{3/2}+C$ A1A1, which gives the result AG
+(b) $u=x$, $v'=(x+3)^{1/2}$, $v=\dfrac23(x+3)^{3/2}$ M1
+$\dfrac23x(x+3)^{3/2}-\displaystyle\int\dfrac23(x+3)^{3/2}dx$ A1 $=\dfrac23x(x+3)^{3/2}-\dfrac{4}{15}(x+3)^{5/2}+C$ A1 AG
+(c) (a): $(x+3)^{3/2}\left[\dfrac25(x+3)-2\right]=(x+3)^{3/2}\times\dfrac{2x-4}{5}$ M1A1
+(b): $(x+3)^{3/2}\left[\dfrac{2x}{3}-\dfrac{4(x+3)}{15}\right]=(x+3)^{3/2}\times\dfrac{6x-12}{15}=(x+3)^{3/2}\times\dfrac{2x-4}{5}$ A1, so both equal $\dfrac{2(x-2)(x+3)^{3/2}}{5}+C$ AG
+
+@st 8 Recovering a function from its second derivative
+[No calculator] A function $f$ has second derivative $f''(x)=12x-6$. The graph of $f$ has a stationary point at $(1,\,2)$.
+(a) Find $f'(x)$. [3]
+(b) Find $f(x)$. [2]
+(c) Find the coordinates of the other stationary point of the graph of $f$, and determine the nature of both stationary points. [3]
+= (a) $f'(x)=6x^{2}-6x+c$ M1A1; $f'(1)=0$ gives $c=0$, so $f'(x)=6x^{2}-6x$ A1
+(b) $f(x)=2x^{3}-3x^{2}+d$ M1; $f(1)=2$ gives $d=3$: $f(x)=2x^{3}-3x^{2}+3$ A1
+(c) $6x(x-1)=0$: the other stationary point is $(0,\,3)$ A1
+$f''(0)=-6<0$: $(0,3)$ is a local maximum R1; $f''(1)=6>0$: $(1,2)$ is a local minimum R1
+
+@st 11 Powers of trigonometric functions
+(AHL) [No calculator] Find each integral.
+(a) $\displaystyle\int\sin^{2}x\,dx$ [3]
+(b) $\displaystyle\int\sin^{3}x\,dx$, by first writing $\sin^{3}x=\sin x\left(1-\cos^{2}x\right)$ [4]
+(c) $\displaystyle\int\sec^{2}x\tan^{3}x\,dx$ [2]
+(d) $\displaystyle\int\tan^{2}x\,dx$ [2]
+= (a) $\sin^{2}x=\dfrac{1-\cos2x}{2}$ M1; $\dfrac{x}{2}-\dfrac{\sin2x}{4}+C$ A1A1
+(b) $\displaystyle\int\sin x\,dx-\int\sin x\cos^{2}x\,dx$ M1; $u=\cos x$ in the second integral M1
+$-\cos x+\dfrac{\cos^{3}x}{3}+C$ A1A1
+(c) By inspection ($\sec^{2}x$ is the derivative of $\tan x$) M1; $\dfrac{\tan^{4}x}{4}+C$ A1
+(d) $\tan^{2}x=\sec^{2}x-1$ M1; $\tan x-x+C$ A1
+
+@st 8 A substitution that leads to partial fractions
+(AHL) [No calculator] This question finds $\displaystyle\int\dfrac{1}{1+e^{x}}\,dx$.
+(a) Show that the substitution $u=e^{x}$ transforms the integral into $\displaystyle\int\dfrac{1}{u(1+u)}\,du$. [2]
+(b) Express $\dfrac{1}{u(1+u)}$ in partial fractions. [2]
+(c) Hence find $\displaystyle\int\dfrac{1}{1+e^{x}}\,dx$ in terms of $x$. [2]
+(d) Verify your answer by writing $\dfrac{1}{1+e^{x}}=1-\dfrac{e^{x}}{1+e^{x}}$ and integrating. [2]
+= (a) $\dfrac{du}{dx}=e^{x}=u$, so $dx=\dfrac{du}{u}$ M1; $\displaystyle\int\dfrac{1}{1+u}\times\dfrac1u\,du$ A1 AG
+(b) $\dfrac{1}{u(1+u)}=\dfrac{A}{u}+\dfrac{B}{1+u}$, $1=A(1+u)+Bu$ M1; $\dfrac1u-\dfrac{1}{1+u}$ A1
+(c) $\ln u-\ln(1+u)+C$ M1 ($u>0$) $=x-\ln\left(1+e^{x}\right)+C$ A1
+(d) $\displaystyle\int1\,dx-\int\dfrac{e^{x}}{1+e^{x}}\,dx$ M1 $=x-\ln\left(1+e^{x}\right)+C$, the same A1
+
+@st 16 Investigation: two forms of the integral of sec x
+(AHL) [No calculator] In this investigation, $-\dfrac{\pi}{2}<x<\dfrac{\pi}{2}$, so $\cos x>0$ and $\sec x+\tan x>0$.
+(a) By writing $\sec x=\dfrac{\sec x\left(\sec x+\tan x\right)}{\sec x+\tan x}$, find $\displaystyle\int\sec x\,dx$. [3]
+(b) Show that $\sec x=\dfrac{\cos x}{1-\sin^{2}x}$. [1]
+(c) Use the substitution $u=\sin x$ to show that $\displaystyle\int\sec x\,dx=\int\dfrac{1}{1-u^{2}}\,du$. [2]
+(d) Express $\dfrac{1}{1-u^{2}}$ in partial fractions. [2]
+(e) Hence show that $\displaystyle\int\sec x\,dx=\dfrac12\ln\left(\dfrac{1+\sin x}{1-\sin x}\right)+C$. [2]
+(f) Show that $\dfrac{1+\sin x}{1-\sin x}=\left(\sec x+\tan x\right)^{2}$, and hence show that your answers to (a) and (e) agree. [4]
+(g) Find the exact value of $\displaystyle\int_{0}^{\pi/3}\sec x\,dx$. [2]
+= (a) The numerator $\sec^{2}x+\sec x\tan x$ is the derivative of the denominator $\sec x+\tan x$ M1A1
+$\displaystyle\int\sec x\,dx=\ln\left(\sec x+\tan x\right)+C$ A1
+(b) $\dfrac{\cos x}{1-\sin^{2}x}=\dfrac{\cos x}{\cos^{2}x}=\dfrac{1}{\cos x}$ A1 AG
+(c) $du=\cos x\,dx$ M1, so $\displaystyle\int\dfrac{\cos x\,dx}{1-\sin^{2}x}=\int\dfrac{du}{1-u^{2}}$ A1 AG
+(d) $\dfrac{1}{(1-u)(1+u)}=\dfrac{A}{1-u}+\dfrac{B}{1+u}$ M1; $A=B=\dfrac12$ A1
+(e) $\dfrac12\left(-\ln(1-u)+\ln(1+u)\right)+C$ M1 ($-1<u<1$) $=\dfrac12\ln\left(\dfrac{1+\sin x}{1-\sin x}\right)+C$ A1 AG
+(f) $\left(\sec x+\tan x\right)^{2}=\dfrac{(1+\sin x)^{2}}{\cos^{2}x}$ M1 $=\dfrac{(1+\sin x)^{2}}{(1-\sin x)(1+\sin x)}$ M1 $=\dfrac{1+\sin x}{1-\sin x}$ A1
+So $\dfrac12\ln\left(\dfrac{1+\sin x}{1-\sin x}\right)=\dfrac12\ln\left(\sec x+\tan x\right)^{2}=\ln\left(\sec x+\tan x\right)$ R1
+(g) $\ln\left(\sec\dfrac{\pi}{3}+\tan\dfrac{\pi}{3}\right)-\ln(1+0)$ M1 $=\ln\left(2+\sqrt3\right)$ A1

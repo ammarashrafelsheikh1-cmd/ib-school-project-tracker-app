@@ -1,0 +1,258 @@
+title: Exponents and logarithms
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: SL content: laws of exponents and logarithms, change of base, solving exponential and logarithmic equations, and exponential models. Give inexact answers to 3 s.f. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given; ECF = error carried forward.
+intro: $a^{m}\times a^{n}=a^{m+n}$, $\dfrac{a^{m}}{a^{n}}=a^{m-n}$, $\left(a^{m}\right)^{n}=a^{mn}$, $a^{-n}=\dfrac1{a^{n}}$, $a^{m/n}=\sqrt[n]{a^{m}}$.
+intro: $a^{x}=b\Leftrightarrow x=\log_{a}b$ for $a>0$, $a\neq1$, $b>0$.
+intro: $\log_a(xy)=\log_ax+\log_ay$, $\log_a\dfrac xy=\log_ax-\log_ay$, $\log_a\left(x^{m}\right)=m\log_ax$.
+intro: Change of base: $\log_ab=\dfrac{\log_cb}{\log_ca}=\dfrac{\ln b}{\ln a}$; in particular $\log_ab=\dfrac1{\log_ba}$.
+intro: Always check solutions of logarithmic equations: the argument of every logarithm must be positive.
+
+@mc
+[No calculator] Simplify $\dfrac{\left(2x^{3}\right)^{4}}{4x^{-2}}$.
+A. $2x^{14}$
+B. $4x^{9}$
+C. $4x^{10}$
+D. $4x^{14}$
+= D | $\left(2x^{3}\right)^{4}=16x^{12}$ and dividing by $4x^{-2}$ gives $4x^{12-(-2)}=4x^{14}$. $4x^{10}$ subtracts $2$ instead of $-2$; $4x^{9}$ adds the indices $3+4$ instead of multiplying them; $2x^{14}$ raises only the $x$-term to the power $4$ and multiplies the coefficient by $4$, using $8$ instead of $2^{4}=16$.
+
+@mc
+Which expression is equal to $\log_{4}20$?
+A. $\ln5$
+B. $\dfrac{\ln4}{\ln20}$
+C. $\ln20-\ln4$
+D. $\dfrac{\ln20}{\ln4}$
+= D | By the change of base formula, $\log_{4}20=\dfrac{\ln20}{\ln4}$. The reciprocal $\dfrac{\ln4}{\ln20}$ is $\log_{20}4$. Both $\ln20-\ln4$ and $\ln5$ equal $\ln\dfrac{20}{4}$, which confuses a quotient of logarithms with the logarithm of a quotient.
+
+@mc
+[No calculator] Solve $\log_{2}x+\log_{2}(x-2)=3$.
+A. $x=-2$ or $x=4$
+B. $x=3$
+C. $x=4$
+D. $x=5$
+= C | $\log_2\left(x(x-2)\right)=3$ gives $x^{2}-2x=8$, so $(x-4)(x+2)=0$. The value $x=-2$ must be rejected because $\log_2(-2)$ is undefined, leaving $x=4$. $x=5$ comes from adding the arguments ($2x-2=8$); $x=3$ comes from setting $x(x-2)=3$, forgetting to write $3$ as $\log_2 8$.
+
+@mc
+For all positive real numbers $a$ and $b$, which statement is true?
+A. $\ln\left(a^{b}\right)=b\ln a$
+B. $\ln\left(\dfrac ab\right)=\dfrac{\ln a}{\ln b}$
+C. $\ln(a+b)=\ln a+\ln b$
+D. $\left(\ln a\right)^{2}=2\ln a$
+= A | The power law gives $\ln\left(a^{b}\right)=b\ln a$. The product law is $\ln(ab)=\ln a+\ln b$, not $\ln(a+b)$; the quotient law is $\ln\dfrac ab=\ln a-\ln b$; and $2\ln a=\ln\left(a^{2}\right)$, which differs from $(\ln a)^{2}$ (for example when $a=e^{3}$: $9\neq6$).
+
+@mc
+[No calculator] Find the sum of the solutions of $3^{2x}-4\times3^{x}+3=0$.
+A. $0$
+B. $1$
+C. $3$
+D. $4$
+= B | Let $y=3^{x}$: $y^{2}-4y+3=0$, so $y=1$ or $y=3$, giving $x=0$ or $x=1$, with sum $1$. The value $4$ is the sum of the values of $3^{x}$, not of $x$; $3$ is their product; $0$ keeps only one of the solutions.
+
+@mc
+[No calculator] Find the value of $\log_{8}32$.
+A. $\tfrac35$
+B. $\tfrac53$
+C. $2$
+D. $4$
+= B | $8=2^{3}$ and $32=2^{5}$, so $8^{5/3}=2^{5}=32$ and $\log_{8}32=\dfrac53$. $\dfrac35$ is $\log_{32}8$, the reciprocal. $4=\dfrac{32}{8}$ divides the numbers instead of using logarithms; $2=\log_2\dfrac{32}{8}$ applies the quotient law to the base, which is not valid.
+
+@mc
+[Calculator] A population is modelled by $N=N_0e^{0.04t}$, where $t$ is in years. Find the time taken for the population to triple.
+A. $11.9$ years
+B. $17.3$ years
+C. $27.5$ years
+D. $75.0$ years
+= C | $e^{0.04t}=3$ gives $t=\dfrac{\ln3}{0.04}=27.5$ years. $17.3$ years is the doubling time $\dfrac{\ln2}{0.04}$; $11.9$ years uses $\log_{10}3$ instead of $\ln3$; $75.0$ years is $\dfrac{3}{0.04}$, ignoring the logarithm.
+
+@sa 3
+[No calculator] Solve $2^{3x+1}=8^{x-1}\times4^{x}$.
+= $8^{x-1}\times4^{x}=2^{3x-3}\times2^{2x}=2^{5x-3}$ M1A1
+$3x+1=5x-3\Rightarrow x=2$ A1
+
+@sa 4
+[No calculator] Let $\log_a2=p$ and $\log_a3=q$. Express in terms of $p$ and $q$:
+(a) $\log_a72$; [2]
+(b) $\log_a\left(\dfrac{\sqrt a}{18}\right)$. [2]
+= (a) $72=2^{3}\times3^{2}$ M1, so $\log_a72=3p+2q$ A1
+(b) $\log_a\sqrt a-\log_a18=\dfrac12-\left(p+2q\right)$ M1
+$=\dfrac12-p-2q$ A1
+
+@sa 4
+Solve $5^{x+1}=3^{2x-1}$, giving your answer
+(a) [No calculator] in the form $\dfrac{\ln a}{\ln b}$, where $a,b\in\mathbb{Q}$; [3]
+(b) [Calculator] correct to 3 significant figures. [1]
+= (a) $(x+1)\ln5=(2x-1)\ln3$ M1
+$x\left(2\ln3-\ln5\right)=\ln3+\ln5$ A1
+$x=\dfrac{\ln15}{\ln(9/5)}$ A1
+(b) $x=4.61$ A1
+
+@sa 4
+[No calculator] Solve $\log_{3}(x+5)-\log_{3}(x-1)=2$.
+= $\log_{3}\dfrac{x+5}{x-1}=2$ M1
+$\dfrac{x+5}{x-1}=9$ M1
+$x+5=9x-9\Rightarrow x=\dfrac74$ A1
+Check: $x-1=\dfrac34>0$, so the solution is valid R1
+
+@sa 4
+[No calculator] Solve $2e^{x}-3e^{-x}=5$.
+= Multiply by $e^{x}$: $2e^{2x}-5e^{x}-3=0$ M1
+$\left(2e^{x}+1\right)\left(e^{x}-3\right)=0$ A1
+$e^{x}=-\dfrac12$ has no solution since $e^{x}>0$ R1
+$x=\ln3$ A1
+
+@sa 4
+[No calculator] Given that $\log_{b}a=3$, where $a,b>0$ and $a,b\neq1$, find
+(a) $\log_{a}b$; [1]
+(b) $\log_{a^{2}}\left(b^{3}\right)$; [2]
+(c) $\log_{ab}a$. [1]
+= (a) $\log_ab=\dfrac1{\log_ba}=\dfrac13$ A1
+(b) $\log_{a^{2}}\left(b^{3}\right)=\dfrac{3\log_ab}{\log_a\left(a^{2}\right)}=\dfrac{3\times\frac13}{2}$ M1 $=\dfrac12$ A1
+(c) $\log_{ab}a=\dfrac{\log_ba}{\log_ba+\log_bb}=\dfrac{3}{3+1}=\dfrac34$ A1
+
+@sa 5
+[Calculator] The mass of a radioactive isotope in a sample is $m=80e^{-kt}$ grams, $t$ years after it is first measured. The half-life of the isotope is $5.3$ years.
+(a) Find the exact value of $k$. [2]
+(b) Find the mass after $12$ years. [1]
+(c) Find the time taken for the mass to fall to $5$ grams. [2]
+= (a) $e^{-5.3k}=\dfrac12$ M1, so $k=\dfrac{\ln2}{5.3}$ $(=0.131)$ A1
+(b) $m=80e^{-12k}=16.7$ g A1
+(c) $80e^{-kt}=5\Rightarrow t=\dfrac{\ln16}{k}$ M1 $=21.2$ years A1
+Accept the observation that $5=80\times\left(\frac12\right)^{4}$, so $t=4\times5.3$.
+
+@sa 5
+[Calculator] The temperature of a bowl of soup is $T=20+70e^{-kt}$ °C, $t$ minutes after it is served. After $5$ minutes the temperature is $65$ °C.
+(a) Find the initial temperature. [1]
+(b) Find the value of $k$. [2]
+(c) Find the time at which the temperature reaches $30$ °C. [2]
+= (a) $T(0)=90$ °C A1
+(b) $20+70e^{-5k}=65\Rightarrow e^{-5k}=\dfrac{45}{70}$ M1, $k=\dfrac15\ln\dfrac{14}{9}=0.0884$ A1
+(c) $70e^{-kt}=10\Rightarrow t=\dfrac{\ln7}{k}$ M1 $=22.0$ minutes A1
+
+@sa 5
+[No calculator] Solve the simultaneous equations $\log_{2}x+\log_{4}y=4$ and $xy=32$.
+= $\log_4y=\dfrac{\log_2y}{\log_24}=\dfrac12\log_2y$ M1
+$\log_2x+\log_2\sqrt y=4\Rightarrow x\sqrt y=16$ A1
+Dividing: $\dfrac{xy}{x\sqrt y}=\sqrt y=\dfrac{32}{16}=2$ M1
+$y=4$ A1, $x=8$ A1
+
+@sa 3
+[No calculator] Find the exact value of $\log_{2}\sqrt8+\log_{3}\dfrac1{27}-\log_{\frac12}4$.
+= $\log_2\sqrt8=\dfrac32$ A1; $\log_3\dfrac1{27}=-3$ and $\log_{\frac12}4=-2$ A1
+Total $=\dfrac32-3+2=\dfrac12$ A1
+
+@sa 3
+[Calculator] Each sheet of a tinted film lets through $92\%$ of the light that reaches it. Find the least number of sheets that must be stacked so that less than $5\%$ of the original light gets through.
+= $0.92^{n}<0.05$ M1
+$n>\dfrac{\ln0.05}{\ln0.92}=35.9$ A1 (note that dividing by $\ln0.92<0$ reverses the inequality)
+$36$ sheets A1
+
+@sa 4
+[No calculator] Let $a>1$. Solve $\log_{a}x=2+\log_{a}(x-1)$ for $x$, giving your answer in terms of $a$, and verify that your answer satisfies $x>1$.
+= $\log_a\dfrac{x}{x-1}=2\Rightarrow\dfrac{x}{x-1}=a^{2}$ M1A1
+$x=a^{2}x-a^{2}\Rightarrow x=\dfrac{a^{2}}{a^{2}-1}$ A1
+Since $a^{2}>a^{2}-1>0$, $x>1$, so both logarithms are defined R1
+
+@st 9 A decibel scale
+[Calculator] The sound level $L$, in decibels (dB), of a sound with intensity $I$ W m⁻² is $L=10\log_{10}\left(\dfrac{I}{I_0}\right)$, where $I_0=10^{-12}$ W m⁻².
+(a) Find the sound level of a sound of intensity $3.2\times10^{-5}$ W m⁻². [2]
+(b) Find the intensity of a sound of level $90$ dB. [2]
+(c) Show that doubling the intensity of any sound increases its level by approximately $3.01$ dB. [2]
+(d) One machine produces a level of $70$ dB. Find the least number of identical machines, running together, that produce a level of at least $85$ dB. Assume that intensities add. [3]
+= (a) $L=10\log_{10}\left(3.2\times10^{7}\right)$ M1 $=75.1$ dB A1
+(b) $90=10\log_{10}\left(\dfrac{I}{10^{-12}}\right)\Rightarrow\dfrac{I}{10^{-12}}=10^{9}$ M1; $I=10^{-3}$ W m⁻² A1
+(c) New level $=10\log_{10}\left(\dfrac{2I}{I_0}\right)=10\log_{10}2+10\log_{10}\left(\dfrac{I}{I_0}\right)$ M1
+Increase $=10\log_{10}2=3.01$ dB A1 AG
+(d) One machine: $I=10^{-5}$ W m⁻² A1
+$n\times10^{-5}\geq10^{-3.5}\Rightarrow n\geq10^{1.5}=31.6$ M1; $32$ machines A1
+
+@st 8 Two towns
+[Calculator] The populations of two towns $t$ years after 1 January 2020 are modelled by $P_A=8000e^{0.025t}$ and $P_B=12\,000e^{-0.01t}$.
+(a) Find the population of each town when $t=10$. [2]
+(b) Find the value of $t$ when the two populations are equal. [3]
+(c) Find the value of $t$ when the population of town A is twice that of town B. [2]
+(d) Show that the difference between your answers to (c) and (b) is $\dfrac{\ln2}{0.035}$. [1]
+= (a) $P_A=8000e^{0.25}=10\,272$ A1; $P_B=12000e^{-0.1}=10\,858$ A1 (accept $10\,300$ and $10\,900$)
+(b) $8000e^{0.025t}=12000e^{-0.01t}\Rightarrow e^{0.035t}=1.5$ M1A1
+$t=\dfrac{\ln1.5}{0.035}=11.6$ A1
+(c) $e^{0.035t}=3$ M1, $t=\dfrac{\ln3}{0.035}=31.4$ A1
+(d) $\dfrac{\ln3-\ln1.5}{0.035}=\dfrac{\ln2}{0.035}$ A1 AG
+
+@st 11 Linearising data with logarithms
+[Calculator] A biologist believes that two variables are related by $y=ab^{x}$, where $a$ and $b$ are positive constants.
+(a) Show that $\ln y$ is a linear function of $x$, and state its gradient and intercept in terms of $a$ and $b$. [2]
+(b) The regression line of $\ln y$ on $x$ for her data is $\ln y=0.5878x+1.0986$. Find $a$ and $b$, each to 3 s.f. [3]
+(c) Use the model to estimate $y$ when $x=7$. [2]
+(d) A second pair of variables is believed to satisfy $z=cx^{n}$. Show that $\ln z$ is a linear function of $\ln x$. The points $(2,12)$ and $(8,96)$ lie exactly on the curve $z=cx^{n}$; find $n$ and the exact value of $c$. [4]
+= (a) $\ln y=\ln a+x\ln b$ M1; gradient $\ln b$, intercept $\ln a$ A1
+(b) $b=e^{0.5878}=1.80$ M1A1; $a=e^{1.0986}=3.00$ A1
+(c) $y=3.00\times1.80^{7}$ M1 $=184$ A1 (accept $183.7$)
+(d) $\ln z=\ln c+n\ln x$, linear in $\ln x$ A1
+$\dfrac{96}{12}=\left(\dfrac82\right)^{n}\Rightarrow4^{n}=8$ M1, $n=\dfrac32$ A1
+$c=\dfrac{12}{2^{3/2}}=\dfrac{12}{2\sqrt2}=3\sqrt2$ A1
+
+@st 8 Annual versus continuous compounding
+[Calculator] Two savings accounts each receive $1000$ euros. Account A pays $5\%$ per year compounded annually, so its value after $t$ years is $1000(1.05)^{t}$. Account B pays a nominal $4.9\%$ compounded continuously, so its value after $t$ years is $1000e^{0.049t}$.
+(a) Find the value of each account after $10$ years. [2]
+(b) Find the annual percentage rate, compounded once per year, that is equivalent to account B, and hence state which account grows faster. [3]
+(c) Find, for each account, the time taken for the value to double. Interest in account A is added only at the end of each year. [3]
+= (a) A: $1628.89$ euros A1; B: $1632.32$ euros A1
+(b) $e^{0.049}=1.05022$ M1, so B is equivalent to $5.02\%$ per year A1; B grows faster R1
+(c) A: $1.05^{t}=2\Rightarrow t=14.2$ M1, so the value first doubles after $15$ years A1
+B: $t=\dfrac{\ln2}{0.049}=14.1$ years A1
+
+@st 9 An exponential equation with a parameter
+[No calculator] Consider the equation $4^{x}-k\times2^{x}+9=0$, where $k\in\mathbb{R}$.
+(a) Solve the equation when $k=10$. [3]
+(b) Show that when $k=6$ the equation has exactly one solution, and find it. [2]
+(c) Find the set of values of $k$ for which the equation has two distinct real solutions. [4]
+= (a) Let $y=2^{x}$: $y^{2}-10y+9=0$ M1, $y=1$ or $y=9$ A1
+$x=0$ or $x=\log_29$ A1
+(b) $y^{2}-6y+9=(y-3)^{2}=0$, so $y=3$ and $x=\log_23$ is the only solution A1A1
+(c) Need two distinct positive roots of $y^{2}-ky+9=0$ R1
+Discriminant: $k^{2}-36>0$ M1
+The product of the roots is $9>0$, so the roots have the same sign, which is the sign of their sum $k$; we need $k>0$ R1
+Hence $k>6$ A1
+
+@st 10 Repeated doses of a medicine
+[Calculator] A patient takes a $100$ mg dose of a medicine every $6$ hours. Between doses the amount in the body decays according to $A=A_0e^{-0.2t}$, where $t$ is the time in hours since the most recent dose and $A_0$ is the amount just after that dose.
+(a) Show that the amount just before the second dose is $30.1$ mg, correct to 3 s.f. [2]
+(b) Let $q=e^{-1.2}$. Show that the amount just after the $n$th dose is $\dfrac{100\left(1-q^{n}\right)}{1-q}$ mg. [3]
+(c) Find the amount just after the 3rd dose. [1]
+(d) Find the limiting amount just after a dose, after many doses. [2]
+(e) The amount must not exceed $140$ mg. Find the number of the first dose after which this limit is exceeded. [2]
+= (a) $100e^{-0.2\times6}=100e^{-1.2}$ M1 $=30.119\ldots=30.1$ mg A1 AG
+(b) Just after dose $n$: $100+100q+100q^{2}+\ldots+100q^{n-1}$ M1A1 (each earlier dose has been multiplied by $q$ once for each 6-hour interval)
+Geometric series with ratio $q$: sum $=\dfrac{100\left(1-q^{n}\right)}{1-q}$ A1 AG
+(c) $139$ mg ($139.19$) A1
+(d) Since $0<q<1$, $q^{n}\to0$ M1; limit $=\dfrac{100}{1-q}=143$ mg A1
+(e) $\dfrac{100\left(1-q^{n}\right)}{1-q}>140\Rightarrow n>3.19$ M1; the 4th dose ($141.9$ mg) A1
+
+@st 7 Reciprocal logarithms
+[No calculator]
+(a) Show that $\log_ab=\dfrac1{\log_ba}$ for $a,b>0$, $a,b\neq1$. [2]
+(b) Hence solve $\log_{x}8+\log_{8}x=\dfrac{10}{3}$. [5]
+= (a) Let $\log_ab=y$, so $a^{y}=b$ M1
+Taking $\log_b$: $y\log_ba=1$, so $y=\dfrac1{\log_ba}$ A1 AG
+(b) Let $t=\log_8x$; the equation becomes $\dfrac1t+t=\dfrac{10}3$ M1
+$3t^{2}-10t+3=0$ A1, $(3t-1)(t-3)=0$, $t=\dfrac13$ or $t=3$ A1
+$x=8^{1/3}=2$ A1 or $x=8^{3}=512$ A1
+
+@st 16 Investigation: counting digits with logarithms
+This question uses logarithms to count the digits of large powers.
+(a) [No calculator] Write down the number of digits in $2^{10}$ and in $2^{20}$. [1]
+(b) Explain why a positive integer $N$ has exactly $k$ digits if and only if $k-1\leq\log_{10}N<k$. [2]
+(c) Hence show that the number of digits of $N$ is $\lfloor\log_{10}N\rfloor+1$, where $\lfloor y\rfloor$ is the greatest integer less than or equal to $y$. [1]
+(d) [Calculator] Given that $\log_{10}2=0.30103$ (5 d.p.), find the number of digits in $2^{100}$, and find its first digit. [4]
+(e) [Calculator] Find the least positive integer $n$ for which $3^{n}$ has more than $100$ digits. [3]
+(f) [No calculator] Let $\alpha=\log_{10}2$, which is irrational. Show that, for every positive integer $n$, the numbers $2^{n}$ and $5^{n}$ together have exactly $n+1$ digits. [5]
+= (a) $2^{10}=1024$ has $4$ digits and $2^{20}=1\,048\,576$ has $7$ digits A1
+(b) $N$ has $k$ digits exactly when $10^{k-1}\leq N<10^{k}$ R1
+$\log_{10}$ is increasing, so this is equivalent to $k-1\leq\log_{10}N<k$ R1
+(c) Since $k-1$ is an integer with $k-1\leq\log_{10}N<k$, $k-1=\lfloor\log_{10}N\rfloor$, so $k=\lfloor\log_{10}N\rfloor+1$ A1 AG
+(d) $\log_{10}2^{100}=100\times0.30103=30.103$ M1; $31$ digits A1
+$2^{100}=10^{30.103}=10^{0.103}\times10^{30}$ M1; $10^{0.103}=1.27$, so the first digit is $1$ A1
+(e) Need $\lfloor n\log_{10}3\rfloor+1>100$, i.e. $n\log_{10}3\geq100$ M1
+$n\geq\dfrac{100}{\log_{10}3}=209.6$ A1; $n=210$ A1 (check: $3^{209}$ has $100$ digits, $3^{210}$ has $101$)
+(f) $\log_{10}5^{n}=n\log_{10}\dfrac{10}{2}=n(1-\alpha)=n-n\alpha$ M1A1
+Total digits $=\lfloor n\alpha\rfloor+1+\lfloor n-n\alpha\rfloor+1$ M1
+$n\alpha$ is not an integer (as $\alpha$ is irrational), so $\lfloor n-n\alpha\rfloor=n-\lfloor n\alpha\rfloor-1$ R1
+Total $=\lfloor n\alpha\rfloor+1+n-\lfloor n\alpha\rfloor-1+1=n+1$ A1 AG

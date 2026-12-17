@@ -1,0 +1,256 @@
+title: Continuous random variables and linear transformations
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: AHL 4.14: probability density functions, probabilities as areas, mode, median, mean and variance of continuous random variables, and $\mathrm{E}(aX+b)=a\mathrm{E}(X)+b$, $\mathrm{Var}(aX+b)=a^2\mathrm{Var}(X)$. Every question in this file is additional higher level (AHL). [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given. Give exact answers where possible, otherwise 3 s.f.
+intro: A pdf satisfies $f(x)\ge0$ and $\int f(x)\,dx=1$ over its domain; $\mathrm{P}(a<X<b)=\int_a^b f(x)\,dx$, and $\mathrm{P}(X=a)=0$.
+intro: Mean $\mathrm{E}(X)=\int x f(x)\,dx$; $\mathrm{Var}(X)=\int x^2f(x)\,dx-[\mathrm{E}(X)]^2$.
+intro: Median $m$: $\int_{-\infty}^{m}f(x)\,dx=\tfrac12$. Mode: the value of $x$ at which $f(x)$ is greatest (check endpoints as well as stationary points).
+intro: For any random variable, $\mathrm{E}(aX+b)=a\mathrm{E}(X)+b$ and $\mathrm{Var}(aX+b)=a^2\mathrm{Var}(X)$.
+
+@mc
+[No calculator] (AHL) $f(x)=kx^2$ for $0\le x\le3$, and $f(x)=0$ otherwise, is a probability density function. Find $k$.
+A. $\tfrac{1}{27}$
+B. $\tfrac{1}{9}$
+C. $\tfrac{1}{3}$
+D. $3$
+= B | $\int_0^3kx^2\,dx=9k=1$, so $k=\tfrac19$. $\tfrac1{27}$ forgets to divide $x^3$ by $3$ when integrating, $\tfrac13$ uses the length of the interval, and $3$ is not possible because then $f(3)=27$ and the total area would be $81$.
+
+@mc
+[No calculator] (AHL) $X$ has pdf $f(x)=\dfrac{x}{8}$ for $0\le x\le4$. Find $\mathrm{P}(X>2)$.
+A. $\tfrac{1}{8}$
+B. $\tfrac{1}{4}$
+C. $\tfrac{1}{2}$
+D. $\tfrac{3}{4}$
+= D | $\mathrm{P}(X>2)=\int_2^4\dfrac{x}{8}\,dx=\dfrac{16-4}{16}=\dfrac34$. $\tfrac14$ is $\mathrm{P}(X<2)$, $\tfrac12$ assumes the density is constant, and $\tfrac18$ is $f(1)$, a density value rather than a probability.
+
+@mc
+[No calculator] (AHL) $X$ has pdf $f(x)=\tfrac{4}{27}x^2(3-x)$ for $0\le x\le3$. Find the mode of $X$.
+A. $1.5$
+B. $1.8$
+C. $2$
+D. $3$
+= C | $f'(x)=\tfrac{4}{27}(6x-3x^2)=0$ gives $x=2$ (with $f(2)=\tfrac{16}{27}>f(0)=f(3)=0$). $1.8$ is the mean $\mathrm{E}(X)$, $1.5$ is the midpoint of the domain, and $3$ is an endpoint where $f(3)=0$.
+
+@mc
+[No calculator] (AHL) $X$ has pdf $f(x)=2x$ for $0\le x\le1$. Find the median of $X$, correct to 3 significant figures.
+A. $0.25$
+B. $0.5$
+C. $0.667$
+D. $0.707$
+= D | $\int_0^m2x\,dx=m^2=\tfrac12$, so $m=\tfrac1{\sqrt2}=0.707$. $0.667$ is the mean, $0.5$ is the midpoint of the domain, and $0.25$ is $\left(\tfrac12\right)^2$, from squaring instead of taking the square root.
+
+@mc
+[No calculator] (AHL) $X$ has pdf $f(x)=\tfrac14$ for $1\le x\le5$. Find $\mathrm{Var}(X)$.
+A. $\tfrac{4}{3}$
+B. $2$
+C. $\tfrac{16}{3}$
+D. $\tfrac{31}{3}$
+= A | $\mathrm{E}(X)=3$ and $\mathrm{E}(X^2)=\int_1^5\tfrac{x^2}{4}\,dx=\tfrac{124}{12}=\tfrac{31}{3}$, so $\mathrm{Var}(X)=\tfrac{31}{3}-9=\tfrac43$. $\tfrac{31}{3}$ is $\mathrm{E}(X^2)$ without subtracting the square of the mean, $2$ is half the width of the interval, and $\tfrac{16}{3}$ is $\tfrac{(5-1)^2}{3}$, which omits a factor of $\tfrac14$.
+
+@mc
+[No calculator] (AHL) A continuous random variable $X$ has $\mathrm{E}(X)=1.4$ and $\mathrm{Var}(X)=0.3$. Find $\mathrm{Var}(2X+3)$.
+A. $0.6$
+B. $1.2$
+C. $3.6$
+D. $4.2$
+= B | $\mathrm{Var}(2X+3)=2^2(0.3)=1.2$; adding 3 does not affect the spread. $0.6$ multiplies by $2$ instead of $2^2$, $3.6$ adds the constant to $0.6$, and $4.2$ adds the constant to $1.2$.
+
+@mc
+[No calculator] (AHL) Which of the following is a probability density function on the stated interval (with $f(x)=0$ elsewhere)?
+A. $f(x)=x-1$ for $0\le x\le2$
+B. $f(x)=\tfrac{x}{4}$ for $0\le x\le2$
+C. $f(x)=\tfrac{3x^2}{8}$ for $0\le x\le2$
+D. $f(x)=\tfrac{1}{2}$ for $0\le x\le3$
+= C | $\int_0^2\tfrac{3x^2}{8}\,dx=1$ and the function is never negative. $x-1$ is negative for $x<1$ (its integral is $0$), $\tfrac{x}{4}$ has total area $\tfrac12$, and the constant $\tfrac12$ on an interval of length $3$ has total area $\tfrac32$.
+
+@mc
+[No calculator] (AHL) $X$ has pdf $f(x)=\tfrac{3x^2}{8}$ for $0\le x\le2$. Find $\mathrm{P}(X=1)$.
+A. $0$
+B. $\tfrac{1}{8}$
+C. $\tfrac{3}{8}$
+D. $\tfrac{1}{2}$
+= A | For a continuous random variable the probability of any single value is $\int_1^1 f(x)\,dx=0$. $\tfrac38$ is the density $f(1)$, $\tfrac18$ is $\mathrm{P}(X\le1)$, and $\tfrac12$ is the proportion of the domain below 1.
+
+@sa 4
+[No calculator] (AHL) $X$ has pdf $f(x)=k(4-x^2)$ for $0\le x\le2$.
+(a) Find $k$. [2]
+(b) Find $\mathrm{P}(X<1)$. [2]
+= (a) $k\left[4x-\tfrac{x^3}{3}\right]_0^2=\tfrac{16}{3}k=1$ [M1], $k=\tfrac3{16}$ [A1].
+(b) $\tfrac3{16}\left(4-\tfrac13\right)$ [M1] $=\tfrac{11}{16}$ [A1].
+
+@sa 5
+[No calculator] (AHL) $X$ has pdf $f(x)=\tfrac{3x^2}{8}$ for $0\le x\le2$. Find $\mathrm{E}(X)$ and $\mathrm{Var}(X)$.
+= $\mathrm{E}(X)=\int_0^2\tfrac{3x^3}{8}\,dx$ [M1] $=\tfrac32$ [A1]; $\mathrm{E}(X^2)=\int_0^2\tfrac{3x^4}{8}\,dx=\tfrac{12}{5}$ [M1A1]; $\mathrm{Var}(X)=\tfrac{12}{5}-\tfrac94=\tfrac{3}{20}$ [A1].
+
+@sa 5
+[No calculator] (AHL) $X$ has pdf $f(x)=\dfrac{k}{x^2}$ for $1\le x\le4$.
+(a) Show that $k=\tfrac43$. [2]
+(b) Find the median of $X$. [3]
+= (a) $k\left[-\tfrac1x\right]_1^4=k\left(1-\tfrac14\right)=\tfrac34k=1$ [M1A1], so $k=\tfrac43$ AG.
+(b) $\tfrac43\left(1-\tfrac1m\right)=\tfrac12$ [M1]; $1-\tfrac1m=\tfrac38$ [A1]; $m=\tfrac85$ [A1].
+
+@sa 5
+[No calculator] (AHL) $X$ has pdf $f(x)=xe^{-x}$ for $x\ge0$.
+(a) Use integration by parts to show that $\int_0^\infty xe^{-x}\,dx=1$. [3]
+(b) Find the mode of $X$. [2]
+= (a) $\int xe^{-x}\,dx=-xe^{-x}+\int e^{-x}\,dx=-xe^{-x}-e^{-x}$ [M1A1]; $\left[-(x+1)e^{-x}\right]_0^\infty=0-(-1)=1$, since $xe^{-x}\to0$ as $x\to\infty$ [A1] AG.
+(b) $f'(x)=(1-x)e^{-x}=0$ [M1]; mode $x=1$ [A1].
+
+@sa 4
+[No calculator] (AHL) $X$ has pdf $f(x)=x$ for $0\le x\le1$ and $f(x)=2-x$ for $1<x\le2$.
+(a) Write down $\mathrm{E}(X)$, giving a reason. [1]
+(b) Find $\mathrm{P}(0.5<X<1.5)$. [3]
+= (a) $1$, because the pdf is symmetric about $x=1$ [A1].
+(b) $\mathrm{P}(X<0.5)=\int_0^{0.5}x\,dx=0.125$ [M1A1]; by symmetry, $1-2(0.125)=0.75$ [A1].
+
+@sa 5
+[No calculator] (AHL) $X$ has pdf $f(x)=a+bx$ for $0\le x\le1$, and $\mathrm{E}(X)=0.6$. Find $a$ and $b$.
+= $a+\tfrac b2=1$ [M1A1]; $\int_0^1(ax+bx^2)\,dx=\tfrac a2+\tfrac b3=0.6$ [M1]; solving, $b=1.2$ [A1], $a=0.4$ [A1].
+
+@sa 3
+[Calculator] (AHL) $X$ has pdf $f(x)=\tfrac{3x^2}{8}$ for $0\le x\le2$. Find the value of $a$ for which $\mathrm{P}(X<a)=0.5$.
+= $\int_0^a\tfrac{3x^2}{8}\,dx=\tfrac{a^3}{8}=0.5$ [M1A1]; $a=4^{1/3}=1.59$ [A1].
+
+@sa 4
+[No calculator] (AHL) $X$ has pdf $f(x)=\tfrac{3x^2}{8}$ for $0\le x\le2$. Find $\mathrm{P}(X<1\mid X<1.5)$.
+= $\mathrm{P}(X<1)=\tfrac18$ [A1]; $\mathrm{P}(X<1.5)=\tfrac{1.5^3}{8}=\tfrac{27}{64}$ [A1]; $\dfrac{1/8}{27/64}$ [M1] $=\tfrac{8}{27}$ [A1].
+
+@sa 3
+[No calculator] (AHL) The daily midday temperature $X\ ^\circ\text{C}$ in a city in spring has $\mathrm{E}(X)=12$ and $\mathrm{Var}(X)=4$. The temperature in degrees Fahrenheit is $F=1.8X+32$. Find $\mathrm{E}(F)$ and the standard deviation of $F$.
+= $\mathrm{E}(F)=1.8(12)+32=53.6$ [A1]; $\mathrm{Var}(F)=1.8^2(4)=12.96$ [M1]; standard deviation $3.6\ ^\circ\text{F}$ [A1].
+
+@sa 4
+[Calculator] (AHL) A waiting time $T$ minutes has pdf $f(t)=0.5e^{-0.5t}$ for $t\ge0$.
+(a) Find $\mathrm{P}(T>3)$. [2]
+(b) Find the median waiting time. [2]
+= (a) $\int_3^\infty0.5e^{-0.5t}\,dt=e^{-1.5}$ [M1] $=0.223$ [A1].
+(b) $1-e^{-0.5m}=0.5$ [M1]; $m=2\ln2=1.39$ minutes [A1].
+
+@sa 4
+[No calculator] (AHL) $X$ has pdf $f(x)=k\sin x$ for $0\le x\le\pi$.
+(a) Find $k$. [2]
+(b) Find $\mathrm{P}\left(X<\tfrac{\pi}{3}\right)$. [2]
+= (a) $k[-\cos x]_0^\pi=2k=1$ [M1], $k=\tfrac12$ [A1].
+(b) $\tfrac12\left(1-\cos\tfrac\pi3\right)$ [M1] $=\tfrac14$ [A1].
+
+@sa 3
+[No calculator] (AHL) A random variable has $\mathrm{E}(X)=2$ and $\mathrm{E}(X^2)=5.5$. Find $\mathrm{E}(3-2X)$ and $\mathrm{Var}(3-2X)$.
+= $\mathrm{E}(3-2X)=3-4=-1$ [A1]; $\mathrm{Var}(X)=5.5-4=1.5$ [A1]; $\mathrm{Var}(3-2X)=4(1.5)=6$ [A1].
+
+@sa 4
+[No calculator] (AHL) $X$ has pdf $f(x)=\dfrac{2x}{a^2}$ for $0\le x\le a$, where $a>0$, and $\mathrm{E}(X)=4$.
+(a) Find $a$. [3]
+(b) Find $\mathrm{P}(X<3)$. [1]
+= (a) $\mathrm{E}(X)=\int_0^a\dfrac{2x^2}{a^2}\,dx=\dfrac{2a}{3}$ [M1A1]; $\dfrac{2a}{3}=4$, $a=6$ [A1].
+(b) $\dfrac{9}{36}=\dfrac14$ [A1].
+
+@sa 5
+[No calculator] (AHL) $X$ has pdf $f(x)=2(1-x)$ for $0\le x\le1$.
+(a) Find $\mathrm{E}(X)$. [2]
+(b) Show that the median is $1-\tfrac{1}{\sqrt2}$. [2]
+(c) Explain, with reference to the shape of the pdf, why the mean is greater than the median. [1]
+= (a) $\int_0^1 2(x-x^2)\,dx$ [M1] $=\tfrac13$ [A1].
+(b) $\int_0^m2(1-x)\,dx=2m-m^2=\tfrac12$ [M1]; $(1-m)^2=\tfrac12$, and $0\le m\le1$ gives $m=1-\tfrac1{\sqrt2}$ [A1] AG.
+(c) The pdf is decreasing (positively skewed), with a long tail to the right that pulls the mean above the median [R1].
+
+@st 11 (AHL) A symmetric quadratic model
+The time $X$ hours that a delivery van spends at a depot has pdf $f(x)=\dfrac{x(6-x)}{36}$ for $0\le x\le6$.
+(a) Show that $f$ is a valid probability density function. [2]
+(b) Write down $\mathrm{E}(X)$, giving a reason. [1]
+(c) Find $\mathrm{Var}(X)$. [3]
+(d) Find $\mathrm{P}(X<2)$. [2]
+(e) [Calculator] On 5 independent days, find the probability that the van spends less than 2 hours at the depot on exactly 2 days. [3]
+= (a) $f(x)\ge0$ on $[0,6]$ [R1]; $\dfrac1{36}\left[3x^2-\tfrac{x^3}{3}\right]_0^6=\dfrac{108-72}{36}=1$ [A1].
+(b) $3$, as the pdf is symmetric about $x=3$ [A1].
+(c) $\mathrm{E}(X^2)=\dfrac1{36}\int_0^6(6x^3-x^4)\,dx=\dfrac{1944-1555.2}{36}=10.8$ [M1A1]; $\mathrm{Var}(X)=10.8-9=1.8$ [A1].
+(d) $\dfrac1{36}\left[3x^2-\tfrac{x^3}{3}\right]_0^2=\dfrac{12-8/3}{36}$ [M1] $=\dfrac7{27}$ [A1].
+(e) $Y\sim\mathrm{B}\left(5,\tfrac7{27}\right)$ [M1]; $\mathrm{P}(Y=2)$ [M1] $=0.273$ [A1].
+
+@st 12 (AHL) A triangular distribution
+$X$ has pdf $f(x)=\dfrac{x}{5}$ for $0\le x\le2$ and $f(x)=\dfrac{2(5-x)}{15}$ for $2<x\le5$.
+(a) Write down the mode of $X$. [1]
+(b) Show that $\mathrm{P}(X\le2)=\tfrac25$. [2]
+(c) Find the median of $X$. [4]
+(d) Find $\mathrm{E}(X)$. [3]
+(e) Comment on the order of the mode, median and mean. [2]
+= (a) $2$ [A1].
+(b) $\int_0^2\tfrac x5\,dx=\tfrac{4}{10}=\tfrac25$ [M1A1] AG.
+(c) Since $\tfrac25<\tfrac12$, the median lies in $(2,5]$ [R1]; $\int_m^5\tfrac{2(5-x)}{15}\,dx=\dfrac{(5-m)^2}{15}=\tfrac12$ [M1A1]; $m=5-\sqrt{7.5}=2.26$ [A1].
+(d) $\int_0^2\tfrac{x^2}{5}\,dx+\int_2^5\tfrac{2x(5-x)}{15}\,dx$ [M1] $=\tfrac{8}{15}+\tfrac{9}{5}$ [A1] $=\tfrac73\approx2.33$ [A1].
+(e) Mode $<$ median $<$ mean [A1]: the distribution is positively skewed, with a longer tail to the right [R1].
+
+@st 11 (AHL) Waiting for a bus
+A model for the waiting time $T$ minutes at a bus stop is $f(t)=\lambda e^{-\lambda t}$ for $t\ge0$, where $\lambda>0$. The median waiting time is $4$ minutes.
+(a) Show that $\lambda=\dfrac{\ln2}{4}$. [3]
+(b) Use integration by parts to show that $\mathrm{E}(T)=\dfrac1\lambda$, and evaluate it. [4]
+(c) Find $\mathrm{P}(T>10)$. [2]
+(d) Find $\mathrm{P}(T>12\mid T>4)$. [2]
+= (a) $\int_0^4\lambda e^{-\lambda t}\,dt=1-e^{-4\lambda}=\tfrac12$ [M1A1]; $4\lambda=\ln2$, $\lambda=\dfrac{\ln2}{4}$ [A1] AG.
+(b) $\int_0^\infty\lambda te^{-\lambda t}\,dt=\left[-te^{-\lambda t}\right]_0^\infty+\int_0^\infty e^{-\lambda t}\,dt$ [M1A1] $=0+\dfrac1\lambda$ [A1]; $\mathrm{E}(T)=\dfrac{4}{\ln2}=5.77$ minutes [A1].
+(c) $e^{-10\lambda}=2^{-2.5}$ [M1] $=0.177$ [A1].
+(d) $\dfrac{e^{-12\lambda}}{e^{-4\lambda}}=e^{-8\lambda}$ [M1] $=\tfrac14$ [A1].
+
+@st 10 (AHL) Finding the parameters
+$X$ has pdf $f(x)=ax+bx^2$ for $0\le x\le1$, and $\mathrm{E}(X)=0.7$.
+(a) Show that $3a+2b=6$ and $4a+3b=8.4$. [3]
+(b) Find $a$ and $b$. [2]
+(c) Find $\mathrm{Var}(X)$. [3]
+(d) [Calculator] Find the median of $X$. [2]
+= (a) $\tfrac a2+\tfrac b3=1$ gives $3a+2b=6$ [M1A1]; $\tfrac a3+\tfrac b4=0.7$ gives $4a+3b=8.4$ [A1] AG.
+(b) $a=1.2$, $b=1.2$ [A1A1].
+(c) $\mathrm{E}(X^2)=\tfrac{1.2}{4}+\tfrac{1.2}{5}=0.54$ [M1A1]; $\mathrm{Var}(X)=0.54-0.49=0.05$ [A1].
+(d) $0.6m^2+0.4m^3=0.5$ [M1]; $m=0.746$ [A1].
+
+@st 12 (AHL) Paper 3 style: the mean from the tail probabilities
+Let $X$ be a continuous random variable with pdf $f(x)$ on $[0,c]$, and let $G(x)=\mathrm{P}(X>x)$.
+(a) Explain why $G'(x)=-f(x)$ and state $G(0)$ and $G(c)$. [3]
+(b) By integrating $\int_0^c x f(x)\,dx$ by parts, show that $\mathrm{E}(X)=\int_0^c G(x)\,dx$. [4]
+(c) Verify this result for $f(x)=\tfrac{3x^2}{8}$ on $[0,2]$. [3]
+(d) Interpret the result geometrically in terms of the graph of $y=G(x)$. [2]
+= (a) $G(x)=1-\int_0^xf(t)\,dt$, so by the fundamental theorem of calculus $G'(x)=-f(x)$ [R1]; $G(0)=1$ [A1], $G(c)=0$ [A1].
+(b) $\int_0^cxf(x)\,dx=\int_0^c x(-G'(x))\,dx$ [M1] $=\left[-xG(x)\right]_0^c+\int_0^cG(x)\,dx$ [M1A1] $=-cG(c)+0+\int_0^cG(x)\,dx=\int_0^cG(x)\,dx$ [A1] AG.
+(c) $G(x)=1-\tfrac{x^3}{8}$ [A1]; $\int_0^2\left(1-\tfrac{x^3}{8}\right)dx=2-\tfrac12=\tfrac32$ [A1]; this equals $\mathrm{E}(X)=\tfrac32$ found directly [R1].
+(d) $\mathrm{E}(X)$ is the area between the curve $y=\mathrm{P}(X>x)$ and the $x$-axis [R1R1].
+
+@st 9 (AHL) Cost of a repair
+The time $X$ hours taken to repair a machine has pdf $f(x)=\dfrac{x}{18}$ for $0\le x\le6$. The cost of a repair, in hundreds of euros, is $C=2X+5$.
+(a) Find $\mathrm{E}(X)$ and $\mathrm{Var}(X)$. [4]
+(b) Find $\mathrm{E}(C)$ and $\mathrm{Var}(C)$. [2]
+(c) Find the probability that the cost exceeds 15 hundred euros. [3]
+= (a) $\mathrm{E}(X)=\int_0^6\tfrac{x^2}{18}\,dx=4$ [M1A1]; $\mathrm{E}(X^2)=\int_0^6\tfrac{x^3}{18}\,dx=18$, $\mathrm{Var}(X)=18-16=2$ [M1A1].
+(b) $\mathrm{E}(C)=13$ [A1]; $\mathrm{Var}(C)=4(2)=8$ [A1].
+(c) $2X+5>15\iff X>5$ [M1]; $\int_5^6\tfrac{x}{18}\,dx=\tfrac{36-25}{36}$ [M1] $=\tfrac{11}{36}$ [A1].
+
+@st 11 (AHL) A cosine model
+$X$ has pdf $f(x)=k\cos x$ for $0\le x\le\tfrac\pi2$.
+(a) Show that $k=1$. [2]
+(b) Write down the mode of $X$. [1]
+(c) Find the median of $X$. [2]
+(d) Show that $\mathrm{E}(X)=\tfrac\pi2-1$. [3]
+(e) Given that $\mathrm{E}(X^2)=\tfrac{\pi^2}{4}-2$, show that $\mathrm{Var}(X)=\pi-3$. [3]
+= (a) $k[\sin x]_0^{\pi/2}=k=1$ [M1A1] AG.
+(b) $0$ ($f$ is decreasing on the domain) [A1].
+(c) $\sin m=\tfrac12$ [M1], $m=\tfrac\pi6$ [A1].
+(d) $\int_0^{\pi/2}x\cos x\,dx=[x\sin x]_0^{\pi/2}-\int_0^{\pi/2}\sin x\,dx$ [M1A1] $=\tfrac\pi2-1$ [A1] AG.
+(e) $\mathrm{Var}(X)=\tfrac{\pi^2}{4}-2-\left(\tfrac\pi2-1\right)^2$ [M1] $=\tfrac{\pi^2}{4}-2-\tfrac{\pi^2}{4}+\pi-1$ [A1] $=\pi-3$ [A1] AG.
+
+@st 10 (AHL) Measurement errors
+The error $X$ mm in a measurement made by an instrument has pdf $f(x)=\tfrac34(1-x^2)$ for $-1\le x\le1$.
+(a) Write down $\mathrm{E}(X)$ and explain what it means about the instrument. [2]
+(b) Find $\mathrm{Var}(X)$. [3]
+(c) Find $\mathrm{P}(|X|<0.5)$. [2]
+(d) [Calculator] Five independent measurements are made. Find the probability that at least four have an error of less than $0.5$ mm in size. [3]
+= (a) $0$, by symmetry [A1]; the instrument is unbiased: on average errors cancel out [R1].
+(b) $\mathrm{E}(X^2)=\tfrac34\int_{-1}^{1}(x^2-x^4)\,dx=\tfrac34\left(\tfrac23-\tfrac25\right)$ [M1A1] $=\tfrac15$, so $\mathrm{Var}(X)=\tfrac15$ [A1].
+(c) $\tfrac34\left[x-\tfrac{x^3}{3}\right]_{-0.5}^{0.5}$ [M1] $=\tfrac{11}{16}$ [A1].
+(d) $Y\sim\mathrm{B}\left(5,\tfrac{11}{16}\right)$ [M1]; $\mathrm{P}(Y\ge4)=1-\mathrm{P}(Y\le3)$ [M1] $=0.503$ [A1].
+
+@st 10 (AHL) A skewed lifetime model
+The lifetime $X$ (in years) of a component has pdf $f(x)=\tfrac12x^2e^{-x}$ for $x\ge0$.
+(a) Find the mode of $X$. [3]
+(b) Given that $\int_0^\infty x^ne^{-x}\,dx=n!$ for non-negative integers $n$, find $\mathrm{E}(X)$ and $\mathrm{Var}(X)$. [4]
+(c) [Calculator] Find the probability that a component fails before its modal lifetime. [2]
+(d) State whether the mean is greater or less than the mode, and why. [1]
+= (a) $f'(x)=\tfrac12(2x-x^2)e^{-x}$ [M1A1]; $f'(x)=0$ for $x>0$ gives mode $2$ years [A1].
+(b) $\mathrm{E}(X)=\tfrac12\cdot3!=3$ [M1A1]; $\mathrm{E}(X^2)=\tfrac12\cdot4!=12$, $\mathrm{Var}(X)=12-9=3$ [M1A1].
+(c) $\int_0^2\tfrac12x^2e^{-x}\,dx=1-5e^{-2}$ [M1] $=0.323$ [A1].
+(d) The mean ($3$) is greater than the mode ($2$) because the distribution has a long right tail [R1].

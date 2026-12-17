@@ -1,0 +1,201 @@
+title: B.2 Greenhouse effect and energy balance of the Earth
+subject: IB Physics HL · Original question bank
+note: Covers the solar constant, albedo, emissivity, energy balance models of the Earth, molecular absorption of infrared radiation and the enhanced greenhouse effect (B.2, SL and HL). Data-booklet constants used: σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴ and Wien constant 2.90 × 10⁻³ m K. Take the solar constant at the Earth as 1360 W m⁻² unless stated.
+intro: Solar constant S: the intensity of solar radiation at the mean Earth–Sun distance, $S = \dfrac{L_{\odot}}{4\pi d^2}$. Averaged over the whole surface of the rotating Earth, the incident intensity is $S/4$.
+intro: Albedo $\alpha = \dfrac{\text{power scattered/reflected}}{\text{total incident power}}$. Fresh snow and clouds have a high albedo; oceans and forests have a low albedo. The Earth's mean albedo is about 0.30.
+intro: Emissivity $e = \dfrac{\text{power radiated per unit area}}{\sigma T^4}$; a black body has $e = 1$.
+intro: Equilibrium: power absorbed = power emitted, e.g. $(1-\alpha)\dfrac{S}{4} = e\sigma T^4$.
+intro: Greenhouse gases (H₂O, CO₂, CH₄, N₂O) absorb infrared because its frequencies match natural frequencies of molecular vibration; they re-emit in all directions, so some returns to the surface. More greenhouse gas from human activity gives the enhanced greenhouse effect.
+
+@mc
+Mars is on average 1.52 times as far from the Sun as the Earth is. What is the solar constant at Mars?
+A. 589 W m⁻²
+B. 895 W m⁻²
+C. 2070 W m⁻²
+D. 3140 W m⁻²
+= A | Intensity follows an inverse-square law: $S = \dfrac{1360}{1.52^2} = 589$ W m⁻². Dividing by 1.52 only gives 895 W m⁻²; multiplying by 1.52 or $1.52^2$ gives values larger than at the Earth, which cannot be right for a more distant planet.
+
+@mc
+In energy balance models, the mean intensity of solar radiation received over the Earth's surface is taken as one quarter of the solar constant. What is the reason for the factor of one quarter?
+A. The Earth intercepts radiation over a disc of area $\pi R^2$ but spreads it over a sphere of area $4\pi R^2$
+B. Only one quarter of the radiation reaching the top of the atmosphere passes through to the surface
+C. The Earth reflects three quarters of the incident radiation from the Sun back into space
+D. The Earth receives sunlight for an average of only six hours out of every twenty-four
+= A | The Earth presents a cross-section $\pi R^2$ to the Sun's rays, but the rotating Earth shares this power over its whole surface $4\pi R^2$, giving $S/4$. Day and night are already part of this geometry (half the surface is lit at any instant, at varying angles), not a separate six-hour rule. The albedo is about 0.30, not 0.75, and atmospheric absorption is handled separately.
+
+@mc
+The mean intensity of solar radiation arriving at the top of a planet's atmosphere is 340 W m⁻². Of this, 102 W m⁻² is reflected or scattered back into space. What is the albedo of the planet?
+A. 0.23
+B. 0.30
+C. 0.43
+D. 0.70
+= B | $\alpha = \dfrac{102}{340} = 0.30$. 0.70 is the fraction absorbed; 0.43 divides by the absorbed 238 W m⁻² instead of the incident intensity; 0.23 divides by the sum of incident and reflected intensities.
+
+@mc
+A planet with no atmosphere receives a solar constant of 1360 W m⁻² and has an albedo of 0.30. It radiates as a black body. What is its mean equilibrium surface temperature?
+A. 206 K
+B. 255 K
+C. 278 K
+D. 360 K
+= B | $\sigma T^4 = \dfrac{(1-0.30) \times 1360}{4}$, so $T = 255$ K. Omitting the factor of 4 gives 360 K; ignoring the albedo gives 278 K; using 0.30 as the fraction absorbed gives 206 K.
+
+@mc
+The mean surface temperature of the Earth is 288 K. The mean intensity of the infrared radiation leaving the top of the atmosphere is 240 W m⁻². In a simple model the Earth and atmosphere together are treated as a single surface at 288 K. What is the effective emissivity of this surface?
+A. 0.15
+B. 0.38
+C. 0.62
+D. 1.6
+= C | $e = \dfrac{240}{\sigma(288)^4} = \dfrac{240}{390} = 0.62$. The value 1.6 inverts the ratio and is impossible for an emissivity; 0.38 is $1 - e$; 0.15 includes an unnecessary extra factor of $\frac{1}{4}$, which applies to the incoming solar intensity, not the emitted intensity.
+
+@mc
+Which statement best explains why a carbon dioxide molecule absorbs infrared radiation strongly at certain wavelengths?
+A. Infrared radiation breaks the bonds of the molecule, which then re-form and release heat
+B. The photons of infrared radiation have enough energy to ionise the carbon dioxide molecule
+C. The molecule is larger than the wavelength of infrared radiation, so it blocks the radiation
+D. The frequency of the radiation matches a natural frequency of vibration of the molecule, so resonance occurs
+= D | Bending and stretching modes of CO₂ have natural frequencies in the infrared; radiation at those frequencies drives the vibrations (resonance) and is absorbed. Infrared photons have far too little energy to ionise molecules or break bonds, and the molecule is thousands of times smaller than an infrared wavelength.
+
+@mc
+The Earth's surface has a mean temperature of 288 K. In which region is the peak wavelength of the radiation it emits?
+A. 0.50 μm
+B. 1.0 μm
+C. 10 μm
+D. 100 μm
+= C | $\lambda_{\max} = \dfrac{2.90\times10^{-3}}{288} = 1.0\times10^{-5}$ m $= 10$ μm (far infrared). 0.50 μm is the peak of sunlight from a surface at about 5800 K; 1.0 μm and 100 μm are power-of-ten slips.
+
+@mc
+Which gas in the atmosphere does not make a significant contribution to the greenhouse effect?
+A. Methane
+B. Water vapour
+C. Nitrogen
+D. Dinitrogen monoxide
+= C | Diatomic nitrogen, N₂, has no vibration that changes its electric dipole moment, so it does not absorb infrared radiation significantly, even though it makes up 78 % of the atmosphere. Methane, water vapour and dinitrogen monoxide (N₂O) are all greenhouse gases.
+
+@mc
+The albedo of a planet falls from 0.40 to 0.30 while the intensity of radiation reaching it is unchanged. The planet radiates as a black body. What is $\dfrac{\text{new equilibrium temperature}}{\text{old equilibrium temperature}}$?
+A. 0.96
+B. 1.04
+C. 1.08
+D. 1.17
+= B | The absorbed power is proportional to $1-\alpha$ and $T \propto (1-\alpha)^{1/4}$, so the ratio is $\left(\dfrac{0.70}{0.60}\right)^{1/4} = 1.04$. 1.17 is the ratio of absorbed powers; 1.08 uses a square root; 0.96 uses the albedo itself instead of the absorbed fraction and predicts cooling.
+
+@mc
+The surface of the Earth is treated as a black body at 288 K. What is the intensity of the radiation it emits?
+A. 0.039 W m⁻²
+B. 98 W m⁻²
+C. 240 W m⁻²
+D. 390 W m⁻²
+= D | $I = \sigma T^4 = 5.67\times10^{-8} \times 288^4 = 390$ W m⁻². 240 W m⁻² is the intensity that leaves the top of the atmosphere, which is smaller because of the greenhouse effect; 98 W m⁻² wrongly divides by 4; 0.039 W m⁻² uses 15 °C instead of 288 K.
+
+@mc
+Which sequence describes the enhanced greenhouse effect?
+A. More greenhouse gas from human activity raises the albedo, so more sunlight is reflected back to space
+B. More greenhouse gas from human activity absorbs more incoming sunlight, so less of it reaches the surface
+C. More greenhouse gas from human activity thins the ozone layer, so more ultraviolet reaches the surface
+D. More greenhouse gas from human activity absorbs more outgoing infrared, so more is re-radiated to the surface
+= D | The enhanced effect is the extra warming caused by increased concentrations of greenhouse gases from burning fossil fuels, farming and deforestation: more infrared from the surface is absorbed and re-emitted in all directions, some back down. Greenhouse gases are largely transparent to incoming visible light; ozone depletion is a separate issue; and a higher albedo would cool, not warm, the Earth.
+
+@mc
+The luminosity of the Sun is $3.83\times10^{26}$ W and the mean Earth–Sun distance is $1.50\times10^{11}$ m. What value of the solar constant do these data give?
+A. $1.35\times10^{3}$ W m⁻²
+B. $2.71\times10^{3}$ W m⁻²
+C. $5.42\times10^{3}$ W m⁻²
+D. $2.03\times10^{14}$ W m⁻²
+= A | $S = \dfrac{L}{4\pi d^2} = \dfrac{3.83\times10^{26}}{4\pi(1.50\times10^{11})^2} = 1.35\times10^{3}$ W m⁻². Using $\pi d^2$ gives $5.42\times10^{3}$ W m⁻² and using $2\pi d^2$ gives $2.71\times10^{3}$ W m⁻²; not squaring the distance gives $2.03\times10^{14}$ W m⁻².
+
+@sa 3
+Define albedo and state two surface features that would increase the mean albedo of a region.
+= Albedo is the ratio of the total scattered (reflected) power to the total incident power [1]. Any two of: increased snow or ice cover; increased cloud cover; replacing dark forest or ocean with light-coloured desert or grassland; light-coloured roofs [2].
+
+@sa 2
+Show that the mean intensity of solar radiation incident on the Earth's surface, averaged over the whole surface and a full day, is about 340 W m⁻².
+= Power intercepted $= S\pi R^2$; this is shared over the surface area $4\pi R^2$ [1]; mean intensity $= \dfrac{S\pi R^2}{4\pi R^2} = \dfrac{1360}{4} = 340$ W m⁻² [1].
+
+@sa 4
+Explain the greenhouse effect.
+= Short-wavelength (mainly visible) radiation from the Sun passes through the atmosphere largely unabsorbed and warms the surface [1]; the warm surface emits long-wavelength infrared radiation [1]; greenhouse gases absorb some of this infrared because its frequencies match natural vibration frequencies of their molecules [1]; the gases re-emit infrared in all directions, so part of it returns to the surface, which is therefore warmer than it would be without the atmosphere [1].
+
+@sa 3
+The solar constant at Mars is 589 W m⁻² and the albedo of Mars is 0.25. Mars has only a very thin atmosphere. Estimate the mean surface temperature of Mars.
+= Absorbed intensity $= (1 - 0.25) \times \dfrac{589}{4} = 110$ W m⁻² [1]; $\sigma T^4 = 110$ [1]; $T = 210$ K [1]. Award [2] max if the factor of 4 is omitted (297 K).
+
+@sa 2
+Nitrogen and oxygen make up 99 % of the dry atmosphere. Explain why they make almost no contribution to the greenhouse effect.
+= To absorb infrared, a molecular vibration must change the distribution of charge (the electric dipole moment) of the molecule [1]; the symmetric diatomic molecules N₂ and O₂ have no such vibration, so infrared passes through them without being absorbed [1].
+
+@sa 3
+In a simple model, the Earth's surface is at 288 K and its effective emissivity is 0.62, so that it emits 240 W m⁻² to space. Increased greenhouse gases reduce the effective emissivity to 0.60 while the absorbed intensity stays at 240 W m⁻². Determine the new equilibrium surface temperature.
+= $0.60\sigma T^4 = 240$ [1]; $T^4 = \dfrac{240}{0.60 \times 5.67\times10^{-8}}$ [1]; $T = 290$ K, a rise of about 2 K [1].
+
+@sa 3
+Outline three distinct consequences of the enhanced greenhouse effect for the Earth.
+= Any three, [1] each: thermal expansion of sea water and melting of land ice raise sea levels; more frequent extreme weather such as heatwaves, droughts or intense storms; loss of sea ice and snow, reducing the albedo (positive feedback); thawing permafrost releasing methane; changes to habitats and crop yields; ocean acidification from dissolved CO₂.
+
+@sa 3
+Explain, with reference to albedo, why the melting of Arctic sea ice is described as a positive feedback.
+= Ice has a high albedo whereas open sea water has a low albedo [1]; as ice melts, a greater fraction of incident solar radiation is absorbed by the dark ocean [1]; this warms the region further, which melts more ice, reinforcing the original change [1].
+
+@st 10 A one-layer atmosphere model
+In a simple model, the Earth's surface is a black body. Solar radiation passes through the atmosphere without absorption; the mean intensity absorbed by the surface is $(1 - \alpha)\dfrac{S}{4}$ with $S = 1360$ W m⁻² and $\alpha = 0.30$. The atmosphere is a single layer at temperature $T_a$ that absorbs all the infrared radiation from the surface and behaves as a black body, emitting $\sigma T_a^4$ upward to space and $\sigma T_a^4$ downward to the surface.
+(a) Calculate the mean intensity absorbed by the surface from the Sun. [1]
+(b) By considering the energy balance of the whole Earth–atmosphere system as seen from space, show that $T_a \approx 255$ K. [2]
+(c) By considering the energy balance of the atmosphere, show that the surface temperature $T_s$ satisfies $\sigma T_s^4 = 2\sigma T_a^4$, and hence calculate $T_s$. [3]
+(d) The actual mean surface temperature is 288 K. Suggest two ways in which the model is unrealistic. [2]
+(e) Use the model to explain why the surface temperature increases when the concentration of greenhouse gases increases. [2]
+= (a) $0.70 \times 340 = 238$ W m⁻² [1].
+(b) Only the atmosphere radiates to space, so $\sigma T_a^4 = 238$ W m⁻² [1]; $T_a = \left(\dfrac{238}{5.67\times10^{-8}}\right)^{1/4} = 255$ K [1].
+(c) The atmosphere absorbs $\sigma T_s^4$ from the surface and emits $\sigma T_a^4$ in each direction [1], so $\sigma T_s^4 = 2\sigma T_a^4$ [1]; $T_s = 2^{1/4} \times 255 = 303$ K [1].
+(d) Any two: the atmosphere does not absorb all of the surface infrared (it has emissivity less than 1 / some escapes through an "atmospheric window"); the atmosphere absorbs some incoming solar radiation; energy also leaves the surface by convection and evaporation (latent heat); the atmosphere is not at a single temperature [2].
+(e) More greenhouse gas increases the fraction of surface infrared absorbed by the atmosphere (its emissivity/absorptivity rises towards the model's value of 1) [1]; more energy is radiated back to the surface, so the surface must reach a higher temperature to restore equilibrium [1].
+
+@st 8 Carbon dioxide and temperature data
+The table shows the mean atmospheric CO₂ concentration and the global mean temperature anomaly (relative to the 1951–1980 mean) for selected years. The data are rounded, illustrative values.
+| year | 1960 | 1980 | 2000 | 2020 |
+|---|---|---|---|---|
+| CO₂ concentration / ppm | 317 | 339 | 370 | 414 |
+| temperature anomaly / K | 0.00 | 0.27 | 0.40 | 1.00 |
+(a) Calculate the mean rate of increase of CO₂ concentration, in ppm per year, between 1960 and 1990 and between 1990 and 2020, assuming the 1990 value was 354 ppm. Comment on your answers. [3]
+(b) Calculate the mean change in temperature anomaly per 100 ppm increase of CO₂ over the whole period. [2]
+(c) A student says that these data prove that the rise in CO₂ caused the rise in temperature. Discuss this claim. [3]
+= (a) 1960–1990: $\dfrac{354 - 317}{30} = 1.2$ ppm per year [1]; 1990–2020: $\dfrac{414 - 354}{30} = 2.0$ ppm per year [1]; the rate of increase is itself increasing (CO₂ is accumulating faster) [1].
+(b) $\dfrac{1.00 - 0.00}{414 - 317} = 0.0103$ K ppm⁻¹ [1], so about 1.0 K per 100 ppm [1].
+(c) The data show a positive correlation, but correlation alone does not prove causation [1]; other factors (solar output, volcanic aerosols, natural variability, other greenhouse gases) may also contribute and the record is short with few points [1]; however, there is an independent physical mechanism (absorption of infrared by CO₂, confirmed in the laboratory) that predicts warming, so the data are consistent with, and support, a causal link [1].
+
+@st 8 The atmosphere of Venus
+Venus orbits the Sun at 0.72 times the Earth–Sun distance. Its albedo is 0.76 and its mean surface temperature is 737 K. It has a very dense atmosphere that is 96 % carbon dioxide.
+(a) Show that the solar constant at Venus is about 2600 W m⁻². [1]
+(b) Calculate the mean intensity of solar radiation absorbed by Venus. [2]
+(c) Determine the equilibrium temperature Venus would have without a greenhouse effect, assuming it radiates as a black body. [2]
+(d) Determine the effective emissivity of Venus, treating it as a single surface at 737 K that emits the absorbed intensity to space. [2]
+(e) Comment on the difference between your answer to (c) and 737 K. [1]
+= (a) $S = \dfrac{1360}{0.72^2} = 2620$ W m⁻² [1].
+(b) $(1 - 0.76) \times \dfrac{2620}{4}$ [1] $= 157$ W m⁻² [1].
+(c) $\sigma T^4 = 157$ [1]; $T = 230$ K [1]. Allow ECF from (b).
+(d) $e = \dfrac{157}{\sigma(737)^4}$ [1] $= 0.0094$ [1].
+(e) Venus is about 500 K hotter than the no-atmosphere value, even though it absorbs less solar power per m² than the Earth: its thick CO₂ atmosphere produces an extreme greenhouse effect / traps almost all outgoing infrared [1].
+
+@st 7 Arctic sea ice
+In summer the mean intensity of solar radiation reaching the surface in a part of the Arctic is 200 W m⁻². The albedo of sea ice is 0.60 and the albedo of open ocean is 0.06.
+(a) Calculate the intensity absorbed by (i) sea ice and (ii) open ocean. [2]
+(b) In one summer, an extra $1.0\times10^{12}$ m² of ice melts and is replaced by open ocean. Determine the additional power absorbed. [2]
+(c) Explain why this is an example of positive feedback. [2]
+(d) Suggest one factor that might limit this feedback. [1]
+= (a) (i) $0.40 \times 200 = 80$ W m⁻² [1]; (ii) $0.94 \times 200 = 188$ W m⁻² [1].
+(b) Extra intensity $= 188 - 80 = 108$ W m⁻² [1]; extra power $= 108 \times 1.0\times10^{12} = 1.1\times10^{14}$ W [1].
+(c) The ocean absorbs more energy and warms [1], which melts more ice and lowers the albedo further, amplifying the original warming [1].
+(d) Any one: increased evaporation leads to more cloud, which raises the albedo; in winter there is little sunlight so ice can re-form; a warmer surface radiates more ($\propto T^4$) [1].
+
+@st 8 Modelling the greenhouse effect in the laboratory
+Two identical sealed clear plastic bottles, one filled with air and one with carbon dioxide, are placed 30 cm from an infrared lamp. A thermometer inside each bottle records the gas temperature.
+| time / min | 0 | 2 | 4 | 6 | 8 | 10 |
+|---|---|---|---|---|---|---|
+| temperature of air / °C | 21.0 | 23.2 | 24.9 | 26.1 | 26.8 | 27.2 |
+| temperature of CO₂ / °C | 21.0 | 24.1 | 26.5 | 28.2 | 29.4 | 30.0 |
+(a) Calculate the mean rate of temperature rise of each gas over the first 4 minutes. [2]
+(b) Suggest why both temperatures approach constant values. [2]
+(c) Identify two control variables in this experiment. [2]
+(d) Outline one way in which this experiment is not a good model of the greenhouse effect in the Earth's atmosphere. [2]
+= (a) Air: $\dfrac{24.9 - 21.0}{4} = 0.98$ K min⁻¹ [1]; CO₂: $\dfrac{26.5 - 21.0}{4} = 1.4$ K min⁻¹ [1].
+(b) As each bottle gets hotter it loses energy faster (by conduction, convection and radiation) [1]; the temperature stops rising when the rate of energy loss equals the rate of energy absorbed from the lamp [1].
+(c) Any two: distance from the lamp; lamp power; size, material and colour of the bottles; starting temperature; initial gas pressure; position of the thermometer [2].
+(d) In the bottles the lamp heats the gas directly with infrared, whereas in the atmosphere the gas absorbs infrared emitted by the warmed surface [1]; the bottles also stop convection and the CO₂ concentration (100 %) is far higher than in the atmosphere (about 0.04 %), so the effect is greatly exaggerated [1].

@@ -1,0 +1,302 @@
+title: E.1 Structure of the atom
+subject: IB Physics HL · Original question bank
+note: Original practice questions on the Geiger–Marsden–Rutherford experiment, nuclear notation, emission and absorption spectra, photons and atomic energy levels. Questions marked (HL) cover additional higher level content: the Bohr model of hydrogen, distance of closest approach, nuclear radius and nuclear density. Data booklet values: h = 6.63 × 10⁻³⁴ J s, e = 1.60 × 10⁻¹⁹ C, c = 3.00 × 10⁸ m s⁻¹, k = 8.99 × 10⁹ N m² C⁻², mₑ = 9.110 × 10⁻³¹ kg, 1 u = 1.661 × 10⁻²⁷ kg, R₀ = 1.20 × 10⁻¹⁵ m.
+intro: In the Geiger–Marsden–Rutherford experiment most alpha particles pass straight through a thin gold foil, but a very small fraction are deflected through large angles: the positive charge and almost all the mass of an atom are concentrated in a tiny nucleus.
+intro: Nuclide notation $^{A}_{Z}\text{X}$: $Z$ is the proton number, $A$ the nucleon number, and $N = A - Z$ the number of neutrons.
+intro: Photon energy $E = hf = \dfrac{hc}{\lambda}$; a transition between atomic energy levels emits or absorbs a photon of energy $\Delta E = E_{\text{upper}} - E_{\text{lower}}$.
+intro: Emission spectra show bright lines at the photon energies of allowed downward transitions; absorption spectra show dark lines at the same wavelengths in a continuous spectrum.
+intro: (HL) Bohr model of hydrogen: $mvr = \dfrac{nh}{2\pi}$ and $E = -\dfrac{13.6}{n^2}$ eV.
+intro: (HL) Nuclear radius $R = R_0 A^{1/3}$, so all nuclei have approximately the same density; distance of closest approach in a head-on collision: $E_k = \dfrac{k q_1 q_2}{d}$.
+
+@mc
+In the Geiger–Marsden–Rutherford experiment, almost all of the alpha particles passed through the gold foil with little or no deflection. What did Rutherford conclude from this observation?
+A. Most of the volume of an atom is empty space.
+B. The nucleus of an atom carries a positive charge.
+C. The electrons are spread evenly through the atom.
+D. Alpha particles are much heavier than gold nuclei.
+= A | If almost all alpha particles pass undeflected, they meet almost nothing that exerts a large force on them, so most of the atom's volume is empty. The positive charge of the nucleus is inferred from the rare large-angle deflections, not from the undeflected majority. Alpha particles are in fact much lighter than gold nuclei, which is why a head-on collision can turn one back.
+
+@mc
+In the same experiment, about 1 in 8000 alpha particles was deflected through an angle greater than $90^\circ$. Which conclusion follows from this observation?
+A. The electrons in the atom have a large total mass.
+B. The positive charge of the atom is spread through its whole volume.
+C. The gold atoms in the foil are packed closely together.
+D. The positive charge and most of the mass are concentrated in a small volume.
+= D | Turning an alpha particle back needs a very large repulsive force from a massive object, which requires the positive charge and mass to be concentrated in a tiny region. A charge spread through the whole atom (the "plum pudding" model) could deflect alpha particles by only small angles, and electrons are far too light to turn them back.
+
+@mc
+Why was the Geiger–Marsden–Rutherford experiment carried out in an evacuated chamber?
+A. Alpha particles have a range of only a few centimetres in air.
+B. Air molecules would become radioactive when hit by alpha particles.
+C. A vacuum increases the charge carried by each alpha particle.
+D. Gold foil reacts chemically with oxygen and would be destroyed.
+= A | Alpha particles are strongly ionising and lose their energy in a few centimetres of air, so collisions with air molecules would stop or scatter them before or after they reach the foil. Air is not made radioactive, the charge of an alpha particle is fixed at $+2e$, and gold does not oxidise.
+
+@mc
+How many protons, neutrons and electrons are in the ion {{^{57}_{26}Fe^{3+}}}?
+A. 26 protons, 31 neutrons, 29 electrons
+B. 26 protons, 57 neutrons, 23 electrons
+C. 31 protons, 26 neutrons, 23 electrons
+D. 26 protons, 31 neutrons, 23 electrons
+= D | The proton number is 26, the neutron number is $57 - 26 = 31$, and a $3+$ ion has lost three electrons, so it has $26 - 3 = 23$. Adding three electrons instead of removing them gives 29; taking 57 as the neutron number confuses nucleon number with neutron number.
+
+@mc
+A cool gas lies between a source of white light and a spectrometer. How does the spectrum observed compare with the emission spectrum of the same gas when it is heated?
+A. Dark lines appear in a continuous spectrum at the same wavelengths as the emission lines.
+B. Bright lines appear on a dark background at the same wavelengths as the emission lines.
+C. Dark lines appear in a continuous spectrum at wavelengths between the emission lines.
+D. A continuous spectrum appears with its intensity reduced equally at all wavelengths.
+= A | The cool gas absorbs only photons whose energies match the differences between its energy levels, which are the same differences that produce its emission lines. Those wavelengths are removed from the continuous spectrum, giving dark absorption lines at the emission-line wavelengths. Bright lines on a dark background describe an emission spectrum, and the absorption is selective, not equal at all wavelengths.
+
+@mc
+What is the energy of a photon of wavelength 486 nm?
+A. $4.09 \times 10^{-28}$ J
+B. $1.36 \times 10^{-27}$ J
+C. $1.99 \times 10^{-25}$ J
+D. $4.09 \times 10^{-19}$ J
+= D | $E = \dfrac{hc}{\lambda} = \dfrac{6.63 \times 10^{-34} \times 3.00 \times 10^{8}}{486 \times 10^{-9}} = 4.09 \times 10^{-19}$ J. Leaving the wavelength in nanometres gives $4.09 \times 10^{-28}$ J, $\dfrac{h}{\lambda}$ (the photon momentum in kg m s⁻¹) gives $1.36 \times 10^{-27}$, and $1.99 \times 10^{-25}$ is $hc$ without dividing by the wavelength.
+
+@mc
+An atom has four energy levels of energies −10.0 eV, −6.0 eV, −3.5 eV and −1.5 eV. Atoms in a gas are excited to the −1.5 eV level. What is the maximum number of different photon energies that can be emitted as they return to the ground state?
+A. 3
+B. 4
+C. 6
+D. 10
+= C | Any pair of the four levels can give a transition, so the number of different photon energies is $\dfrac{4 \times 3}{2} = 6$ (here all six differences are distinct). Three counts only the steps between neighbouring levels, four counts levels rather than transitions, and ten counts pairs of a five-level system.
+
+@mc
+Two energy levels of an atom are at −1.5 eV and −3.5 eV. What is the wavelength of the photon emitted in a transition between them?
+A. 248 nm
+B. 355 nm
+C. 622 nm
+D. 829 nm
+= C | $\Delta E = 3.5 - 1.5 = 2.0$ eV $= 3.20 \times 10^{-19}$ J, so $\lambda = \dfrac{hc}{\Delta E} = 6.22 \times 10^{-7}$ m $= 622$ nm. Adding the magnitudes (5.0 eV) gives 248 nm; using only 3.5 eV or only 1.5 eV gives 355 nm or 829 nm.
+
+@mc
+A free electron with kinetic energy 11.0 eV collides with a hydrogen atom in its ground state (−13.6 eV). The first excited state is at −3.40 eV and the second at −1.51 eV. The atom is excited by the collision. What is the kinetic energy of the electron after the collision?
+A. 0 eV
+B. 0.8 eV
+C. 7.6 eV
+D. 10.2 eV
+= B | Only the first excited state can be reached, since reaching the second needs $13.6 - 1.51 = 12.09$ eV. The atom absorbs $13.6 - 3.40 = 10.2$ eV and the electron keeps $11.0 - 10.2 = 0.8$ eV. Unlike a photon, an electron can give up part of its energy. 7.6 eV subtracts the level value 3.40 eV instead of the energy difference, and 10.2 eV is the energy absorbed, not the energy left.
+
+@mc
+A photon of energy 12.0 eV is incident on a hydrogen atom in its ground state. The levels of hydrogen are at −13.6 eV, −3.40 eV, −1.51 eV and −0.85 eV. What happens?
+A. The atom absorbs 10.2 eV and a photon of 1.8 eV continues on.
+B. The atom is ionised and the electron leaves with 1.6 eV of kinetic energy.
+C. The atom absorbs the photon and moves to a state between $n = 2$ and $n = 3$.
+D. The photon is not absorbed, because its energy does not match any transition.
+= D | A photon is absorbed whole or not at all, and only if its energy exactly equals the gap between two levels. 12.0 eV matches no gap from the ground state (10.2 eV, 12.09 eV, 12.75 eV), and ionisation needs 13.6 eV. Partial transfer of energy is possible for colliding electrons, not for photons, and there are no states between the allowed levels.
+
+@mc
+The emission spectrum of hydrogen consists of a set of sharp, separate lines. What does this show?
+A. Hydrogen atoms emit photons only when they are ionised.
+B. The energy of an electron in an atom can take only certain discrete values.
+C. Light travels as a wave whose wavelength depends on the source temperature.
+D. Hydrogen atoms emit each colour of light from a different isotope.
+= B | Each line has a single photon energy equal to the difference between two allowed energy levels; discrete lines therefore show that the atom's energy is quantised. Most lines come from transitions between bound states, not ionisation, and a temperature-dependent spectrum would be continuous, not a set of lines.
+
+@mc
+(HL) In the Bohr model, what is the angular momentum of the electron in a hydrogen atom in the state $n = 2$?
+A. $1.06 \times 10^{-34}$ J s
+B. $2.11 \times 10^{-34}$ J s
+C. $6.63 \times 10^{-34}$ J s
+D. $1.33 \times 10^{-33}$ J s
+= B | $L = \dfrac{nh}{2\pi} = \dfrac{2 \times 6.63 \times 10^{-34}}{2\pi} = 2.11 \times 10^{-34}$ J s. $1.06 \times 10^{-34}$ J s is the value for $n = 1$, $6.63 \times 10^{-34}$ J s is $h$ itself, and $1.33 \times 10^{-33}$ J s is $nh$ without the factor $2\pi$.
+
+@mc
+(HL) According to the Bohr model, what is the energy of a hydrogen atom in the state $n = 3$?
+A. −4.53 eV
+B. −1.51 eV
+C. −0.504 eV
+D. +1.51 eV
+= B | $E = -\dfrac{13.6}{n^2} = -\dfrac{13.6}{9} = -1.51$ eV. Dividing by $n$ gives −4.53 eV, dividing by $n^3$ gives −0.504 eV, and the energy of a bound state is negative, not positive.
+
+@mc
+(HL) Which is a limitation of the Bohr model of the atom?
+A. It cannot explain why the hydrogen spectrum consists of lines.
+B. It predicts a continuous range of electron orbit radii.
+C. It cannot account for the spectra of atoms with more than one electron.
+D. It gives the wrong ionisation energy for hydrogen.
+= C | The Bohr model gives the hydrogen energy levels and ionisation energy (13.6 eV) correctly and explains its line spectrum, because it quantises the orbits. It fails for multi-electron atoms, and it cannot explain the relative intensities of lines or why electrons in allowed orbits do not radiate.
+
+@mc
+(HL) What is the ratio $\dfrac{\text{radius of a } ^{208}_{82}\text{Pb nucleus}}{\text{radius of a } ^{16}_{8}\text{O nucleus}}$?
+A. 2.35
+B. 3.61
+C. 13.0
+D. 2197
+= A | $R \propto A^{1/3}$, so the ratio is $\left(\dfrac{208}{16}\right)^{1/3} = 13^{1/3} = 2.35$. 3.61 uses a square root, 13.0 assumes $R \propto A$, and 2197 cubes the ratio instead of taking its cube root.
+
+@mc
+(HL) Nucleus X has eight times the nucleon number of nucleus Y. What is $\dfrac{\text{density of nucleus X}}{\text{density of nucleus Y}}$?
+A. 0.0156
+B. 0.125
+C. 1.00
+D. 8.00
+= C | Since $R = R_0A^{1/3}$, the volume is proportional to $A$, and so is the mass; the density is therefore the same for all nuclei. 0.125 ignores the larger volume being matched by larger mass, 8.00 ignores the change in volume, and 0.0156 assumes $R \propto A$.
+
+@mc
+(HL) An alpha particle of kinetic energy 5.0 MeV approaches a gold nucleus ($Z = 79$) head-on. What is the distance of closest approach?
+A. $7.27 \times 10^{-33}$ m
+B. $2.27 \times 10^{-14}$ m
+C. $4.55 \times 10^{-14}$ m
+D. $9.09 \times 10^{-14}$ m
+= C | At closest approach all the kinetic energy is electric potential energy: $d = \dfrac{k(2e)(79e)}{E_k} = \dfrac{8.99 \times 10^{9} \times 158 \times (1.60 \times 10^{-19})^2}{5.0 \times 10^{6} \times 1.60 \times 10^{-19}} = 4.55 \times 10^{-14}$ m. Using a charge of $e$ for the alpha particle gives $2.27 \times 10^{-14}$ m, using $4e$ (its nucleon number) gives $9.09 \times 10^{-14}$ m, and leaving the energy in eV gives the absurd $7.27 \times 10^{-33}$ m.
+
+@mc
+(HL) When alpha particles of very high energy are scattered by nuclei, the numbers scattered at large angles no longer agree with Rutherford's prediction. What is the reason?
+A. The alpha particles come close enough to the nucleus for the strong nuclear force to act.
+B. The electrons in the atom shield the nuclear charge from fast alpha particles.
+C. The Coulomb force becomes attractive at very small separations.
+D. Fast alpha particles pass through the foil too quickly to be deflected.
+= A | Rutherford's formula assumes only the Coulomb repulsion acts. At high energies the alpha particles reach the edge of the nucleus, where the short-range strong force also acts, so the formula fails; the energy at which this starts gives an estimate of the nuclear radius. Electron shielding matters for slow, distant particles, not close collisions, and the Coulomb force between like charges stays repulsive.
+
+@sa 4
+Describe the two main observations of the Geiger–Marsden–Rutherford experiment and state what each one shows about the structure of the atom.
+= Markscheme: most alpha particles pass through the foil undeflected or with very small deflections [1]; so most of the atom is empty space / the nucleus is very small compared with the atom [1]; a very small fraction are deflected through large angles, some greater than $90^\circ$ [1]; so the positive charge and most of the mass are concentrated in a tiny, dense nucleus [1].
+
+@sa 2
+Outline why the gold foil used in the Geiger–Marsden–Rutherford experiment had to be very thin.
+= Markscheme: so that each alpha particle is scattered by at most one nucleus / no multiple scattering [1]; so the observed deflection can be related to a single interaction with one nucleus / alpha particles are not absorbed in the foil [1].
+
+@sa 3
+In a hydrogen atom, the $n = 3$ level is at −1.51 eV and the $n = 2$ level is at −3.40 eV. Calculate the wavelength of the photon emitted when the atom moves from $n = 3$ to $n = 2$.
+= Markscheme: $\Delta E = 3.40 - 1.51 = 1.89$ eV [1]; $= 1.89 \times 1.60 \times 10^{-19} = 3.02 \times 10^{-19}$ J [1]; $\lambda = \dfrac{hc}{\Delta E} = \dfrac{6.63 \times 10^{-34} \times 3.00 \times 10^{8}}{3.02 \times 10^{-19}} = 6.58 \times 10^{-7}$ m (658 nm) [1]. Accept 657–659 nm.
+
+@sa 3
+A photon has an energy of 3.10 eV. Calculate its frequency and its wavelength, and state the region of the electromagnetic spectrum to which it belongs.
+= Markscheme: $f = \dfrac{E}{h} = \dfrac{3.10 \times 1.60 \times 10^{-19}}{6.63 \times 10^{-34}} = 7.48 \times 10^{14}$ Hz [1]; $\lambda = \dfrac{c}{f} = 4.01 \times 10^{-7}$ m (401 nm) [1]; visible light, at the violet end (accept "edge of visible / near ultraviolet") [1].
+
+@sa 3
+White light passes through a cool sample of a gas and is then analysed with a diffraction grating. Explain why dark lines appear in the spectrum, even though the excited atoms later emit photons of the same wavelengths.
+= Markscheme: atoms absorb only photons whose energy equals the difference between two of their energy levels, so only certain wavelengths are removed [1]; the excited atoms de-excite and re-emit photons of those energies [1]; but the re-emitted photons go in all directions, so very few travel towards the observer in the original direction / the intensity at those wavelengths is much reduced [1].
+
+@sa 4
+The four lowest energy levels of hydrogen are −13.6 eV, −3.40 eV, −1.51 eV and −0.85 eV. A beam of electrons, each of kinetic energy 12.5 eV, passes through hydrogen gas in its ground state. Determine the wavelengths of the photons that may then be emitted by the gas.
+= Markscheme: the electrons can give $13.6 - 3.40 = 10.2$ eV or $13.6 - 1.51 = 12.09$ eV, but not $12.75$ eV (needed for $n = 4$), so atoms are excited to $n = 2$ or $n = 3$ [1]; transitions $3 \to 1$, $3 \to 2$ and $2 \to 1$ are possible [1]; $\lambda = \dfrac{hc}{\Delta E}$: $3 \to 1$: 12.09 eV gives 103 nm; $2 \to 1$: 10.2 eV gives 122 nm [1]; $3 \to 2$: 1.89 eV gives 658 nm [1].
+
+@sa 2
+Distinguish between an emission spectrum and an absorption spectrum of a gas.
+= Markscheme: an emission spectrum is a set of bright lines on a dark background, produced when excited atoms of a hot/low-pressure gas move to lower energy levels [1]; an absorption spectrum is a continuous spectrum crossed by dark lines at the same wavelengths, produced when a cooler gas absorbs photons from light passing through it [1].
+
+@sa 4
+(HL) Calculate the radius of a nucleus of {{^{27}_{13}Al}} and hence estimate its density. Take the mass of the nucleus as 27 u.
+= Markscheme: $R = 1.20 \times 10^{-15} \times 27^{1/3} = 3.60 \times 10^{-15}$ m [1]; $V = \dfrac{4}{3}\pi R^3 = 1.95 \times 10^{-43}$ m³ [1]; $m = 27 \times 1.661 \times 10^{-27} = 4.48 \times 10^{-26}$ kg [1]; $\rho = \dfrac{m}{V} = 2.3 \times 10^{17}$ kg m⁻³ [1].
+
+@sa 3
+(HL) A hydrogen atom is in a state of energy −0.544 eV. Use the Bohr model to show that this is the state $n = 5$, and calculate the wavelength of the photon emitted when it moves directly to the state $n = 2$.
+= Markscheme: $n^2 = \dfrac{13.6}{0.544} = 25$, so $n = 5$ [1]; $\Delta E = 3.40 - 0.544 = 2.856$ eV $= 4.57 \times 10^{-19}$ J [1]; $\lambda = \dfrac{hc}{\Delta E} = 4.35 \times 10^{-7}$ m (435 nm) [1].
+
+@sa 3
+(HL) Determine the minimum kinetic energy, in MeV, that an alpha particle must have to reach a distance of $1.0 \times 10^{-14}$ m from the centre of a silver nucleus ($Z = 47$) in a head-on approach.
+= Markscheme: kinetic energy is converted into electric potential energy: $E_k = \dfrac{k(2e)(47e)}{d}$ [1]; $= \dfrac{8.99 \times 10^{9} \times 94 \times (1.60 \times 10^{-19})^2}{1.0 \times 10^{-14}} = 2.16 \times 10^{-12}$ J [1]; $= \dfrac{2.16 \times 10^{-12}}{1.60 \times 10^{-13}} = 13.5$ MeV [1]. Award [2 max] if the alpha particle charge is taken as $e$ (6.8 MeV).
+
+@st 10 Alpha scattering by a metal foil
+A student analyses data from a modern version of the Geiger–Marsden–Rutherford experiment. Alpha particles of kinetic energy 5.0 MeV are directed at a gold foil ($Z = 79$) of thickness about $10^{-7}$ m inside an evacuated chamber, and a detector counts the particles scattered at different angles.
+| Scattering angle / ° | Count rate / min⁻¹ |
+|---|---|
+| 10 | 9200 |
+| 30 | 150 |
+| 60 | 11 |
+| 90 | 2.5 |
+| 150 | 0.9 |
+(a) State why the chamber must be evacuated. [1]
+(b) Explain why the count rate is very much higher at small angles than at large angles. [2]
+(c) Explain why alpha particles can be scattered through $150^\circ$. [2]
+(d) The gold foil is replaced by an aluminium foil ($Z = 13$) of the same thickness. Suggest how the count rate at $150^\circ$ changes, giving a reason. [2]
+(e) (HL) Calculate the distance of closest approach of a 5.0 MeV alpha particle to a gold nucleus in a head-on collision. [3]
+= (a) alpha particles would be absorbed or scattered by air molecules / their range in air is only a few cm [1].
+(b) most alpha particles pass far from any nucleus, as most of the atom is empty space, and experience only a small force [1]; only the few passing very close to a nucleus feel a force large enough for a large deflection [1].
+(c) the positive charge and mass of the atom are concentrated in a tiny nucleus much more massive than the alpha particle [1]; an alpha particle heading almost directly at it experiences a very large repulsive Coulomb force that turns it back [1].
+(d) the count rate decreases [1]; aluminium nuclei have a much smaller charge, so the repulsive force is weaker and fewer alpha particles are deflected through large angles [1]. Accept also: lighter nuclei recoil more.
+(e) $E_k = \dfrac{k(2e)(79e)}{d}$ [1]; $E_k = 5.0 \times 10^{6} \times 1.60 \times 10^{-19} = 8.0 \times 10^{-13}$ J [1]; $d = \dfrac{8.99 \times 10^{9} \times 158 \times (1.60 \times 10^{-19})^2}{8.0 \times 10^{-13}} = 4.5 \times 10^{-14}$ m [1].
+
+@st 11 Energy levels of an unknown gas
+The table shows the four lowest energy levels of the atoms of a gas, Q, used in a discharge lamp. The ionisation level is at 0 eV.
+| Level | Energy / eV |
+|---|---|
+| 4 | −1.7 |
+| 3 | −3.9 |
+| 2 | −6.5 |
+| 1 (ground state) | −12.0 |
+(a) State, in joules, the ionisation energy of an atom of Q in its ground state. [2]
+(b) State the number of different photon energies that can be emitted by atoms that have been excited to level 4. [1]
+(c) Calculate the shortest and the longest wavelengths of the photons emitted in transitions between these four levels. [4]
+(d) Visible light has wavelengths from about 400 nm to 700 nm. Determine which transitions produce visible lines. [2]
+(e) Cool gas Q at low pressure is placed in front of a white-light source. Explain why the absorption spectrum shows fewer lines than the emission spectrum of the lamp. [2]
+= (a) ionisation energy $= 12.0$ eV [1]; $= 12.0 \times 1.60 \times 10^{-19} = 1.92 \times 10^{-18}$ J [1].
+(b) 6 [1].
+(c) shortest wavelength from the largest gap, level 4 to level 1: $\Delta E = 10.3$ eV [1]; $\lambda = \dfrac{hc}{\Delta E} = \dfrac{6.63 \times 10^{-34} \times 3.00 \times 10^{8}}{10.3 \times 1.60 \times 10^{-19}} = 1.21 \times 10^{-7}$ m (121 nm) [1]; longest wavelength from the smallest gap, level 4 to level 3: $\Delta E = 2.2$ eV [1]; $\lambda = 5.65 \times 10^{-7}$ m (565 nm) [1].
+(d) visible photons need $\Delta E$ between about 1.8 eV and 3.1 eV [1]; only 4 → 3 (2.2 eV, 565 nm) and 3 → 2 (2.6 eV, 478 nm) are visible; the other gaps (4.8, 5.5, 8.1, 10.3 eV) are ultraviolet [1].
+(e) in a cool gas almost all atoms are in the ground state [1]; so only transitions starting from level 1 can be absorbed (3 lines), while emission includes transitions between upper levels as well (6 lines) [1].
+
+@st 10 (HL) The Bohr model of hydrogen
+In the Bohr model, the electron in a hydrogen atom moves in a circular orbit around the proton. The radius of the orbit with $n = 1$ is $r_1 = 5.29 \times 10^{-11}$ m and the radius of orbit $n$ is $r_n = n^2 r_1$.
+(a) State Bohr's condition for the allowed orbits. [1]
+(b) Show that the speed of the electron in orbit $n$ is $v_n = \dfrac{v_1}{n}$. [2]
+(c) Calculate the speed $v_1$ of the electron in the orbit $n = 1$. [2]
+(d) Hence show that the kinetic energy of the electron in the orbit $n = 1$ is about 13.6 eV. [2]
+(e) The total energy of the atom in the state $n = 1$ is −13.6 eV. Outline the meaning of the negative sign. [1]
+(f) Calculate the wavelength of the photon emitted in the transition from $n = 4$ to $n = 2$. [2]
+= (a) the angular momentum of the electron is quantised: $mvr = \dfrac{nh}{2\pi}$, with $n$ a positive integer [1].
+(b) $v_n = \dfrac{nh}{2\pi m r_n} = \dfrac{nh}{2\pi m n^2 r_1}$ [1]; $= \dfrac{1}{n} \times \dfrac{h}{2\pi m r_1} = \dfrac{v_1}{n}$ [1].
+(c) $v_1 = \dfrac{h}{2\pi m r_1} = \dfrac{6.63 \times 10^{-34}}{2\pi \times 9.110 \times 10^{-31} \times 5.29 \times 10^{-11}}$ [1]; $= 2.19 \times 10^{6}$ m s⁻¹ [1].
+(d) $E_k = \dfrac{1}{2}mv^2 = 0.5 \times 9.110 \times 10^{-31} \times (2.19 \times 10^{6})^2 = 2.18 \times 10^{-18}$ J [1]; $= \dfrac{2.18 \times 10^{-18}}{1.60 \times 10^{-19}} = 13.6$ eV [1]. ECF from (c).
+(e) energy must be supplied to separate the electron from the proton / the electron is bound; 13.6 eV is needed to ionise the atom [1].
+(f) $E_4 = -\dfrac{13.6}{16} = -0.85$ eV and $E_2 = -3.40$ eV, so $\Delta E = 2.55$ eV $= 4.08 \times 10^{-19}$ J [1]; $\lambda = \dfrac{hc}{\Delta E} = 4.88 \times 10^{-7}$ m (488 nm) [1].
+
+@st 10 (HL) Nuclear radius and density
+High-energy electron scattering experiments give the following radii for five nuclei.
+| Nucleus | Nucleon number $A$ | Radius $R$ / $10^{-15}$ m |
+|---|---|---|
+| carbon-12 | 12 | 2.70 |
+| oxygen-16 | 16 | 3.05 |
+| calcium-40 | 40 | 4.15 |
+| tin-120 | 120 | 5.85 |
+| lead-208 | 208 | 7.15 |
+(a) Explain why a graph of $R$ against $A^{1/3}$ can be used to test the relationship $R = R_0 A^{1/3}$. [2]
+(b) Use the data to determine a value for $R_0$. [3]
+(c) Taking $R_0 = 1.20 \times 10^{-15}$ m and the mass of a nucleon as $1.67 \times 10^{-27}$ kg, calculate the density of nuclear matter. [3]
+(d) Explain why the density of nuclear matter does not depend on the nucleon number. [2]
+= (a) if the relationship is correct, $R$ is proportional to $A^{1/3}$ [1]; so the graph is a straight line through the origin with gradient $R_0$ [1].
+(b) values of $A^{1/3}$: 2.29, 2.52, 3.42, 4.93, 5.92 [1]; $\dfrac{R}{A^{1/3}}$ is about 1.18, 1.21, 1.21, 1.19, 1.21 / gradient of the best-fit line through the points [1]; $R_0 \approx 1.20 \times 10^{-15}$ m [1]. Accept 1.18–1.22 × 10⁻¹⁵ m.
+(c) for one nucleon, $V = \dfrac{4}{3}\pi R_0^3 = \dfrac{4}{3}\pi (1.20 \times 10^{-15})^3 = 7.24 \times 10^{-45}$ m³ [1]; $\rho = \dfrac{1.67 \times 10^{-27}}{7.24 \times 10^{-45}}$ [1]; $= 2.3 \times 10^{17}$ kg m⁻³ [1]. Accept the same result from any nucleus, using $m = A \times 1.67 \times 10^{-27}$ kg.
+(d) volume $\propto R^3 \propto A$ [1]; mass $\propto A$ as well, so $\dfrac{m}{V}$ is independent of $A$ / nucleons are packed at the same separation in every nucleus [1].
+
+@st 8 Light from a sodium lamp
+A low-pressure sodium lamp emits almost all of its light at a wavelength of 589 nm. A lamp emits a power of 0.80 W in this light.
+(a) Calculate, in eV, the energy of one photon of wavelength 589 nm. [2]
+(b) Calculate the number of photons emitted per second by the lamp. [2]
+(c) Explain why the light from the lamp has a definite wavelength rather than a range of wavelengths. [2]
+(d) The light from the lamp is passed through a tube of cool sodium vapour. Describe and explain what an observer looking at the tube from the side would see. [2]
+= (a) $E = \dfrac{hc}{\lambda} = \dfrac{6.63 \times 10^{-34} \times 3.00 \times 10^{8}}{589 \times 10^{-9}} = 3.38 \times 10^{-19}$ J [1]; $= 2.11$ eV [1].
+(b) $N = \dfrac{P}{E} = \dfrac{0.80}{3.38 \times 10^{-19}}$ [1]; $= 2.4 \times 10^{18}$ s⁻¹ [1]. ECF from (a).
+(c) the photons come from one transition between two energy levels of the sodium atom [1]; the energy levels are discrete, so every photon from this transition has the same energy and therefore the same wavelength [1].
+(d) the vapour glows yellow / the tube is seen to emit 589 nm light [1]; sodium atoms absorb the 589 nm photons (their energy matches the same transition) and re-emit them in all directions, so some reach the observer at the side [1].
+
+@st 12 (HL) The limit of Rutherford scattering
+In a scattering experiment, alpha particles of increasing kinetic energy are fired at a thin foil of lead-208 ($Z = 82$). Up to a certain energy, the number scattered through $180^\circ$ agrees with Rutherford's formula, which assumes only the Coulomb force acts.
+(a) Calculate the distance of closest approach of a 20 MeV alpha particle to a lead-208 nucleus in a head-on collision. [3]
+(b) Calculate the radius of a lead-208 nucleus and the radius of an alpha particle ({{^{4}_{2}He}}). [2]
+(c) Hence state whether a 20 MeV alpha particle touches the lead nucleus in a head-on collision. [1]
+(d) Estimate the kinetic energy, in MeV, above which the results of the experiment would be expected to depart from Rutherford's formula. [3]
+(e) Explain why the departure occurs. [2]
+(f) Suggest why an experiment of this kind gives only an estimate of the nuclear radius. [1]
+= (a) $E_k = 20 \times 10^{6} \times 1.60 \times 10^{-19} = 3.2 \times 10^{-12}$ J [1]; $d = \dfrac{k(2e)(82e)}{E_k} = \dfrac{8.99 \times 10^{9} \times 164 \times (1.60 \times 10^{-19})^2}{3.2 \times 10^{-12}}$ [1]; $= 1.18 \times 10^{-14}$ m [1].
+(b) $R_{\text{Pb}} = 1.20 \times 10^{-15} \times 208^{1/3} = 7.11 \times 10^{-15}$ m [1]; $R_{\alpha} = 1.20 \times 10^{-15} \times 4^{1/3} = 1.90 \times 10^{-15}$ m [1].
+(c) sum of radii $= 9.0 \times 10^{-15}$ m, which is less than $1.18 \times 10^{-14}$ m, so the alpha particle does not touch the nucleus [1]. ECF.
+(d) departure begins when $d$ equals the sum of the radii, $9.01 \times 10^{-15}$ m [1]; $E_k = \dfrac{8.99 \times 10^{9} \times 164 \times (1.60 \times 10^{-19})^2}{9.01 \times 10^{-15}} = 4.19 \times 10^{-12}$ J [1]; $\approx 26$ MeV [1]. Accept 25–27 MeV.
+(e) at these energies the alpha particle reaches the surface of the nucleus [1]; the strong nuclear force then acts as well as the Coulomb force, so the scattering no longer follows the Coulomb-only prediction [1].
+(f) the nucleus has no sharp edge / the strong force has a finite range, so the "contact" distance is not sharply defined [1]. Accept: the recoil of the nucleus is ignored.
+
+@st 7 Electron collisions in a gas
+In an experiment, electrons are accelerated from rest through a potential difference $V$ and then pass through a low-pressure gas. The current that reaches a collector falls sharply whenever $V$ reaches 6.7 V and again at 13.4 V. At the same time, the gas emits ultraviolet light of a single wavelength.
+(a) Explain why the current falls sharply when $V = 6.7$ V. [2]
+(b) Calculate the wavelength of the ultraviolet light emitted. [2]
+(c) Explain why a second fall in current occurs at 13.4 V. [2]
+(d) State one other piece of evidence that atoms have discrete energy levels. [1]
+= (a) at 6.7 V the electrons have 6.7 eV of kinetic energy, equal to the energy needed to excite a gas atom from its ground state to its first excited state [1]; electrons lose almost all their energy in such inelastic collisions and can no longer reach the collector [1].
+(b) $\lambda = \dfrac{hc}{E} = \dfrac{6.63 \times 10^{-34} \times 3.00 \times 10^{8}}{6.7 \times 1.60 \times 10^{-19}}$ [1]; $= 1.86 \times 10^{-7}$ m (186 nm) [1].
+(c) at 13.4 V an electron has enough energy to excite two atoms in turn [1]; it loses 6.7 eV twice, so again many electrons cannot reach the collector [1].
+(d) line emission or absorption spectra of gases [1].

@@ -1,0 +1,263 @@
+title: E.2 Quantum physics (HL)
+subject: IB Physics HL · Original question bank
+note: HL only. Original practice questions on the photoelectric effect, Einstein's photoelectric equation, threshold frequency, work function and stopping potential, wave–particle duality, de Broglie wavelength, electron diffraction and Compton scattering. Data booklet values: h = 6.63 × 10⁻³⁴ J s, e = 1.60 × 10⁻¹⁹ C, c = 3.00 × 10⁸ m s⁻¹, mₑ = 9.110 × 10⁻³¹ kg, mₚ = 1.673 × 10⁻²⁷ kg, mₙ = 1.675 × 10⁻²⁷ kg. Speeds of electrons are non-relativistic throughout.
+intro: Photon energy $E = hf$; photon momentum $p = \dfrac{h}{\lambda}$.
+intro: Einstein's photoelectric equation: $E_{k,\max} = hf - \Phi$, where the work function $\Phi = hf_0$ and $f_0$ is the threshold frequency.
+intro: Stopping potential: $eV_s = E_{k,\max}$, so a graph of $V_s$ against $f$ has gradient $\dfrac{h}{e}$ and intercept $f_0$ on the frequency axis.
+intro: de Broglie wavelength of a particle: $\lambda = \dfrac{h}{p}$; for a charged particle accelerated from rest through a p.d. $V$, $p = \sqrt{2mqV}$.
+intro: Compton scattering: $\Delta\lambda = \lambda_f - \lambda_i = \dfrac{h}{m_e c}(1 - \cos\theta)$, which shows that photons carry momentum.
+
+@mc
+(HL) Light of a frequency above the threshold frequency falls on a clean metal surface. The intensity of the light is increased while the frequency is kept constant. What happens?
+A. More electrons are emitted per second, with the same maximum kinetic energy.
+B. The same number of electrons is emitted per second, with greater maximum kinetic energy.
+C. More electrons are emitted per second, with greater maximum kinetic energy.
+D. The threshold frequency of the metal decreases.
+= A | A greater intensity at the same frequency means more photons per second, each with the same energy $hf$. More electrons are released per second, but the maximum kinetic energy $hf - \Phi$ does not change. The threshold frequency is a property of the metal, not of the light.
+
+@mc
+(HL) A metal has a work function of 2.30 eV. What is its threshold frequency?
+A. $1.80 \times 10^{-15}$ Hz
+B. $5.40 \times 10^{-7}$ Hz
+C. $5.55 \times 10^{14}$ Hz
+D. $3.47 \times 10^{33}$ Hz
+= C | $f_0 = \dfrac{\Phi}{h} = \dfrac{2.30 \times 1.60 \times 10^{-19}}{6.63 \times 10^{-34}} = 5.55 \times 10^{14}$ Hz. Leaving $\Phi$ in eV gives $3.47 \times 10^{33}$, inverting the ratio gives $1.80 \times 10^{-15}$, and $5.40 \times 10^{-7}$ is the threshold wavelength in metres, not a frequency.
+
+@mc
+(HL) Ultraviolet radiation of wavelength 250 nm falls on a metal of work function 4.50 eV. What is the maximum kinetic energy of the emitted electrons?
+A. 0.47 eV
+B. 4.50 eV
+C. 4.97 eV
+D. 9.47 eV
+= A | The photon energy is $\dfrac{hc}{\lambda} = 7.96 \times 10^{-19}$ J $= 4.97$ eV, so $E_{k,\max} = 4.97 - 4.50 = 0.47$ eV. 4.97 eV forgets to subtract the work function, 9.47 eV adds it, and 4.50 eV is the energy needed to release the electron, not the energy it leaves with.
+
+@mc
+(HL) In a photoelectric experiment, the stopping potential $V_s$ is measured for several frequencies $f$ of light, and $V_s$ is plotted against $f$. What is the gradient of the graph?
+A. $h$
+B. $\dfrac{e}{h}$
+C. $\dfrac{\Phi}{e}$
+D. $\dfrac{h}{e}$
+= D | From $eV_s = hf - \Phi$, $V_s = \dfrac{h}{e}f - \dfrac{\Phi}{e}$, so the gradient is $\dfrac{h}{e}$. The gradient of $E_{k,\max}$ against $f$ would be $h$; $\dfrac{e}{h}$ is the inverse, and $\dfrac{\Phi}{e}$ is the magnitude of the intercept on the $V_s$ axis.
+
+@mc
+(HL) Which observation of the photoelectric effect can the wave model of light NOT explain?
+A. The number of electrons emitted per second is proportional to the light intensity.
+B. Electrons are emitted with a range of kinetic energies.
+C. Electrons are emitted with no measurable delay, even with very dim light.
+D. A beam of light carries energy to the metal surface.
+= C | In the wave model the energy is spread over the whole wavefront, so with dim light an electron would need a long time to collect enough energy to escape. Emission is in fact immediate, because a single photon gives all its energy to one electron. Energy transport by light and an emission rate rising with intensity fit both models.
+
+@mc
+(HL) An electron is accelerated from rest through a potential difference of 150 V. What is its de Broglie wavelength?
+A. $4.01 \times 10^{-20}$ m
+B. $1.00 \times 10^{-10}$ m
+C. $1.42 \times 10^{-10}$ m
+D. $8.29 \times 10^{-9}$ m
+= B | $p = \sqrt{2m_e eV} = \sqrt{2 \times 9.110 \times 10^{-31} \times 1.60 \times 10^{-19} \times 150} = 6.61 \times 10^{-24}$ kg m s⁻¹, so $\lambda = \dfrac{h}{p} = 1.00 \times 10^{-10}$ m. Omitting the factor 2 gives $1.42 \times 10^{-10}$ m, leaving the energy in eV gives $4.01 \times 10^{-20}$ m, and $8.29 \times 10^{-9}$ m treats the electron as a photon of energy 150 eV.
+
+@mc
+(HL) An electron and a proton have the same kinetic energy. What is $\dfrac{\text{de Broglie wavelength of the proton}}{\text{de Broglie wavelength of the electron}}$?
+A. $5.45 \times 10^{-4}$
+B. 0.0233
+C. 1.00
+D. 42.9
+= B | With equal kinetic energies $p = \sqrt{2mE_k} \propto \sqrt{m}$, so $\lambda \propto \dfrac{1}{\sqrt m}$ and the ratio is $\sqrt{\dfrac{m_e}{m_p}} = \sqrt{\dfrac{9.110 \times 10^{-31}}{1.673 \times 10^{-27}}} = 0.0233$. $5.45 \times 10^{-4}$ forgets the square root, 42.9 inverts the ratio, and 1.00 assumes equal energies mean equal wavelengths.
+
+@mc
+(HL) A beam of electrons passes through a thin graphite film and produces bright rings on a fluorescent screen. What does this demonstrate?
+A. Electrons are emitted when graphite absorbs photons.
+B. Electrons behave as waves with a wavelength comparable to the spacing of the carbon atoms.
+C. Graphite atoms emit light at specific wavelengths when struck by electrons.
+D. Electrons have a negative charge and are deflected by the carbon nuclei.
+= B | The rings are a diffraction pattern, which only waves produce; the effect is strong because the de Broglie wavelength of the electrons is similar to the atomic spacing in graphite. Deflection by the charge of nuclei would not give sharp rings, and emission of light or photoelectrons is not involved.
+
+@mc
+(HL) In an electron diffraction tube, the accelerating voltage is increased. What happens to the de Broglie wavelength of the electrons and to the diameter of the diffraction rings?
+A. The wavelength decreases and the rings become larger.
+B. The wavelength increases and the rings become larger.
+C. The wavelength increases and the rings become smaller.
+D. The wavelength decreases and the rings become smaller.
+= D | A larger accelerating voltage gives the electrons more momentum, so $\lambda = \dfrac{h}{p}$ decreases. A shorter wavelength is diffracted through smaller angles, so the rings shrink. Rings that grow would need a longer wavelength.
+
+@mc
+(HL) X-ray photons are scattered by free electrons. What is the largest possible increase in the wavelength of a scattered photon?
+A. $1.21 \times 10^{-12}$ m
+B. $2.43 \times 10^{-12}$ m
+C. $4.85 \times 10^{-12}$ m
+D. $9.70 \times 10^{-12}$ m
+= C | $\Delta\lambda = \dfrac{h}{m_e c}(1 - \cos\theta)$ is greatest at $\theta = 180^\circ$, where $1 - \cos\theta = 2$: $\Delta\lambda = \dfrac{2 \times 6.63 \times 10^{-34}}{9.110 \times 10^{-31} \times 3.00 \times 10^{8}} = 4.85 \times 10^{-12}$ m. $2.43 \times 10^{-12}$ m is the shift at $90^\circ$; the other values halve or double the maximum.
+
+
+@mc
+(HL) In Compton scattering, why does the scattered photon have a longer wavelength than the incident photon?
+A. The photon slows down after the collision.
+B. The photon transfers some energy and momentum to the electron.
+C. The electron absorbs the photon and then emits a new photon of the same energy.
+D. The photon gains energy from the moving electron.
+= B | The photon recoils off the electron like a particle in a collision, giving the electron kinetic energy and momentum. The scattered photon has less energy, so $E = \dfrac{hc}{\lambda}$ requires a longer wavelength. Photons always travel at $c$, a photon of unchanged energy would have unchanged wavelength, and a gain in energy would shorten the wavelength.
+
+@mc
+(HL) What is the momentum of a photon of wavelength 500 nm?
+A. $1.33 \times 10^{-27}$ kg m s⁻¹
+B. $1.99 \times 10^{-25}$ kg m s⁻¹
+C. $3.98 \times 10^{-19}$ kg m s⁻¹
+D. $6.00 \times 10^{14}$ kg m s⁻¹
+= A | $p = \dfrac{h}{\lambda} = \dfrac{6.63 \times 10^{-34}}{500 \times 10^{-9}} = 1.33 \times 10^{-27}$ kg m s⁻¹. $3.98 \times 10^{-19}$ is the photon energy in joules, $6.00 \times 10^{14}$ is its frequency in hertz, and $1.99 \times 10^{-25}$ is $hc$, with no division by the wavelength.
+
+@mc
+(HL) Which statement about wave–particle duality is correct?
+A. Light behaves as a wave in the photoelectric effect and as a particle in diffraction.
+B. Only particles with no mass, such as photons, can show wave properties.
+C. A particle's de Broglie wavelength increases as its momentum increases.
+D. Compton scattering shows particle behaviour of light, and electron diffraction shows wave behaviour of matter.
+= D | In Compton scattering photons collide with electrons and transfer momentum, which is particle behaviour; electron diffraction shows that matter has wave properties. The photoelectric effect shows the particle nature of light, not its wave nature, electrons have mass and still diffract, and $\lambda = \dfrac{h}{p}$ falls as momentum rises.
+
+@mc
+(HL) Graphs of the maximum kinetic energy of photoelectrons against the frequency of the incident light are drawn for two different metals, P and Q. The work function of Q is greater than that of P. How do the two straight lines compare?
+A. They have the same intercept on the frequency axis, and Q has the steeper gradient.
+B. They have the same intercept on the frequency axis, and P has the steeper gradient.
+C. They are parallel, and the line for Q cuts the frequency axis at a lower frequency.
+D. They are parallel, and the line for Q cuts the frequency axis at a higher frequency.
+= D | For every metal $E_{k,\max} = hf - \Phi$, so the gradient is always $h$ and the lines are parallel. The intercept on the frequency axis is $f_0 = \dfrac{\Phi}{h}$, so the metal with the larger work function has the higher threshold frequency. The gradient does not depend on the metal.
+
+@mc
+(HL) A photocell is illuminated with monochromatic light and the photocurrent is measured as the potential difference across it is varied. The intensity of the light is then doubled at the same frequency. How do the saturation current and the stopping potential change?
+A. The saturation current doubles and the stopping potential is unchanged.
+B. The saturation current doubles and the stopping potential doubles.
+C. The saturation current is unchanged and the stopping potential doubles.
+D. The saturation current is unchanged and the stopping potential is unchanged.
+= A | Doubling the intensity doubles the photon arrival rate, so twice as many electrons are released per second and the saturation current doubles. Each photon still has energy $hf$, so the maximum kinetic energy, and therefore the stopping potential, does not change.
+
+@sa 3
+(HL) Explain, using the photon model of light, why no photoelectrons are emitted from a metal when the frequency of the light is below a certain value, however intense the light is.
+= Markscheme: light consists of photons, each of energy $hf$ [1]; each electron absorbs the energy of a single photon / one photon interacts with one electron [1]; if $hf$ is less than the work function the electron cannot escape, and increasing the intensity only increases the number of photons, not the energy of each [1].
+
+@sa 3
+(HL) Light of wavelength 320 nm falls on a metal surface of work function 2.90 eV. Calculate the maximum speed of the emitted electrons.
+= Markscheme: photon energy $= \dfrac{hc}{\lambda} = \dfrac{6.63 \times 10^{-34} \times 3.00 \times 10^{8}}{320 \times 10^{-9}} = 6.22 \times 10^{-19}$ J (3.88 eV) [1]; $E_{k,\max} = 6.22 \times 10^{-19} - 2.90 \times 1.60 \times 10^{-19} = 1.58 \times 10^{-19}$ J (0.98 eV) [1]; $v = \sqrt{\dfrac{2E_k}{m_e}} = 5.9 \times 10^{5}$ m s⁻¹ [1].
+
+@sa 3
+(HL) Light of frequency $1.20 \times 10^{15}$ Hz releases electrons from a metal surface. The stopping potential is 2.60 V. Determine the work function of the metal in eV, and its threshold frequency.
+= Markscheme: $hf = \dfrac{6.63 \times 10^{-34} \times 1.20 \times 10^{15}}{1.60 \times 10^{-19}} = 4.97$ eV [1]; $\Phi = hf - eV_s = 4.97 - 2.60 = 2.37$ eV [1]; $f_0 = \dfrac{\Phi}{h} = \dfrac{2.37 \times 1.60 \times 10^{-19}}{6.63 \times 10^{-34}} = 5.7 \times 10^{14}$ Hz [1].
+
+@sa 2
+(HL) Light of a single frequency releases photoelectrons with a range of kinetic energies, from zero up to a maximum value. Explain why the kinetic energies are not all equal.
+= Markscheme: each photon gives the same energy $hf$ to one electron, but electrons below the surface / in lower energy states need more than the work function to escape [1]; the work function is the minimum energy needed, so only the least tightly bound electrons leave with the maximum kinetic energy $hf - \Phi$ [1].
+
+@sa 3
+(HL) A cricket ball of mass 0.158 kg is bowled at 35.0 m s⁻¹. Calculate its de Broglie wavelength and explain why the wave nature of the ball is never observed.
+= Markscheme: $\lambda = \dfrac{h}{mv} = \dfrac{6.63 \times 10^{-34}}{0.158 \times 35.0}$ [1]; $= 1.20 \times 10^{-34}$ m [1]; diffraction is only noticeable for gaps or obstacles comparable in size to the wavelength, and nothing is remotely this small (it is far smaller than a nucleus) [1].
+
+@sa 2
+(HL) Neutrons are used to study a crystal whose atomic planes are 0.180 nm apart. Calculate the speed of a neutron whose de Broglie wavelength equals this spacing.
+= Markscheme: $v = \dfrac{h}{m_n\lambda} = \dfrac{6.63 \times 10^{-34}}{1.675 \times 10^{-27} \times 0.180 \times 10^{-9}}$ [1]; $= 2.20 \times 10^{3}$ m s⁻¹ [1].
+
+@sa 4
+(HL) An X-ray photon of wavelength $7.10 \times 10^{-11}$ m is scattered through $90^\circ$ by a free electron that is initially at rest. Calculate the wavelength of the scattered photon and the kinetic energy, in eV, given to the electron.
+= Markscheme: $\Delta\lambda = \dfrac{h}{m_e c}(1 - \cos 90^\circ) = \dfrac{6.63 \times 10^{-34}}{9.110 \times 10^{-31} \times 3.00 \times 10^{8}} = 2.43 \times 10^{-12}$ m [1]; $\lambda_f = 7.34 \times 10^{-11}$ m [1]; $E_k = hc\left(\dfrac{1}{\lambda_i} - \dfrac{1}{\lambda_f}\right) = 9.3 \times 10^{-17}$ J [1]; $= 5.8 \times 10^{2}$ eV [1].
+
+@sa 2
+(HL) Outline how Compton scattering provides evidence that photons carry momentum.
+= Markscheme: the change in wavelength depends on the scattering angle exactly as predicted by treating the photon–electron interaction as a collision that conserves both energy and momentum [1]; with photon momentum $p = \dfrac{h}{\lambda}$, the recoiling electron takes momentum as well as energy, which a classical wave (scattered at unchanged wavelength) cannot explain [1].
+
+@sa 2
+(HL) Show that the de Broglie wavelength of an electron accelerated from rest through a potential difference $V$ is proportional to $\dfrac{1}{\sqrt V}$, and state the factor by which the wavelength changes when $V$ is increased from 1.0 kV to 4.0 kV.
+= Markscheme: $eV = \dfrac{p^2}{2m_e}$, so $p = \sqrt{2m_eeV}$ and $\lambda = \dfrac{h}{\sqrt{2m_eeV}} \propto \dfrac{1}{\sqrt V}$ [1]; the wavelength is halved / changes by a factor of 0.5 [1].
+
+@sa 3
+(HL) A violet laser of power 1.5 mW and wavelength 405 nm shines on a photocell. On average, one photon in 1000 releases an electron. Calculate the photocurrent.
+= Markscheme: photon energy $= \dfrac{hc}{\lambda} = 4.91 \times 10^{-19}$ J [1]; photons per second $= \dfrac{1.5 \times 10^{-3}}{4.91 \times 10^{-19}} = 3.05 \times 10^{15}$ s⁻¹ [1]; electrons per second $= 3.05 \times 10^{12}$ s⁻¹, so $I = 3.05 \times 10^{12} \times 1.60 \times 10^{-19} = 4.9 \times 10^{-7}$ A [1].
+
+@st 12 (HL) Measuring the Planck constant
+In a photoelectric experiment, light from a set of filters falls on a metal surface. For each frequency $f$ the stopping potential $V_s$ is measured.
+| $f$ / $10^{14}$ Hz | $V_s$ / V |
+|---|---|
+| 6.0 | 0.24 |
+| 7.0 | 0.68 |
+| 8.0 | 1.07 |
+| 9.0 | 1.49 |
+| 10.0 | 1.89 |
+(a) Explain how the stopping potential gives the maximum kinetic energy of the photoelectrons. [2]
+(b) Use the data to determine a value for the Planck constant. [3]
+(c) Determine the work function of the metal in eV. [2]
+(d) Determine the threshold frequency of the metal. [1]
+(e) The intensity of the light at each frequency is doubled. State and explain the effect on the measured values of $V_s$. [2]
+(f) The experiment is repeated with a metal of larger work function. Describe how its graph of $V_s$ against $f$ compares with the first. [2]
+= (a) the stopping potential is the smallest reverse p.d. that stops even the fastest electrons reaching the collector [1]; the work done against the field equals their kinetic energy, so $E_{k,\max} = eV_s$ [1].
+(b) $V_s = \dfrac{h}{e}f - \dfrac{\Phi}{e}$, so gradient $= \dfrac{h}{e}$ [1]; gradient from the data $= \dfrac{1.89 - 0.24}{(10.0 - 6.0) \times 10^{14}} = 4.1 \times 10^{-15}$ V Hz⁻¹ (accept a best-fit value) [1]; $h = 4.1 \times 10^{-15} \times 1.60 \times 10^{-19} = 6.6 \times 10^{-34}$ J s [1]. Accept 6.4–6.8 × 10⁻³⁴ J s.
+(c) intercept on the $V_s$ axis $= -\dfrac{\Phi}{e} \approx -2.2$ V, e.g. $0.24 - 4.1 \times 10^{-15} \times 6.0 \times 10^{14}$ [1]; $\Phi \approx 2.2$ eV [1]. Accept 2.1–2.3 eV. ECF from (b).
+(d) $f_0 = \dfrac{\Phi}{h} \approx 5.4 \times 10^{14}$ Hz (where the line meets the frequency axis) [1]. Accept 5.2–5.6 × 10¹⁴ Hz.
+(e) no change [1]; the energy of each photon depends only on the frequency, so the maximum kinetic energy is unchanged; only the number of electrons per second increases [1].
+(f) a parallel line / same gradient $\dfrac{h}{e}$ [1]; shifted to higher frequencies, with a larger threshold frequency [1].
+
+@st 10 (HL) Characteristics of a photocell
+Light of wavelength 430 nm falls on the cathode of a photocell. When the anode is positive, the current is constant at 3.2 μA. When the anode is made negative, the current falls, reaching zero when the p.d. is −1.40 V.
+(a) Calculate the number of electrons that reach the anode per second when the current is 3.2 μA. [2]
+(b) Calculate the maximum kinetic energy of the photoelectrons, in joules. [1]
+(c) Determine the work function of the cathode, in eV. [3]
+(d) The intensity of the light is doubled at the same wavelength. Describe the change to the current–p.d. graph. [2]
+(e) The light is replaced by light of the same intensity but wavelength 380 nm. Describe and explain the change to the p.d. at which the current becomes zero. [2]
+= (a) $n = \dfrac{I}{e} = \dfrac{3.2 \times 10^{-6}}{1.60 \times 10^{-19}}$ [1]; $= 2.0 \times 10^{13}$ s⁻¹ [1].
+(b) $E_{k,\max} = eV_s = 1.60 \times 10^{-19} \times 1.40 = 2.24 \times 10^{-19}$ J [1].
+(c) photon energy $= \dfrac{hc}{\lambda} = 4.63 \times 10^{-19}$ J $= 2.89$ eV [1]; $\Phi = hf - eV_s$ [1]; $= 2.89 - 1.40 = 1.49$ eV [1].
+(d) the saturation current doubles to 6.4 μA [1]; the current still becomes zero at −1.40 V [1].
+(e) the stopping p.d. becomes more negative / larger in magnitude [1]; each photon has more energy, so the maximum kinetic energy of the electrons increases [1]. (The new value is about −1.78 V; not required.)
+
+@st 10 (HL) Electron diffraction by graphite
+In an electron diffraction tube, electrons are accelerated from rest through a potential difference of 4.0 kV and then pass through a thin layer of graphite. Two bright rings are seen on the screen.
+(a) Explain why the appearance of rings shows that electrons have wave properties. [2]
+(b) Calculate the de Broglie wavelength of the electrons. [3]
+(c) The accelerating p.d. is increased to 6.0 kV. Determine the factor by which the diameter of each ring changes, assuming the diffraction angles are small. [2]
+(d) Suggest why protons accelerated through 4.0 kV would not give a useful pattern with the same graphite layer. [2]
+(e) State one observation that shows the particle nature of electrons in this tube. [1]
+= (a) the rings are a diffraction/interference pattern, which is a wave property [1]; bright rings occur only at certain angles, where waves scattered from regularly spaced atomic planes reinforce [1].
+(b) $p = \sqrt{2m_eeV} = \sqrt{2 \times 9.110 \times 10^{-31} \times 1.60 \times 10^{-19} \times 4.0 \times 10^{3}}$ [1]; $= 3.41 \times 10^{-23}$ kg m s⁻¹ [1]; $\lambda = \dfrac{h}{p} = 1.9 \times 10^{-11}$ m [1].
+(c) $\lambda \propto \dfrac{1}{\sqrt V}$, so $\lambda$ changes by $\sqrt{\dfrac{4.0}{6.0}}$ [1]; diffraction angle $\propto \lambda$, so the diameter changes by a factor of 0.82 [1].
+(d) protons have a much larger mass, so with the same charge and p.d. their momentum is $\sqrt{\dfrac{m_p}{m_e}} \approx 43$ times larger [1]; their wavelength is about 43 times smaller, so the diffraction angles are too small to see / much smaller than the atomic spacing [1].
+(e) electrons arrive at the screen as individual flashes / are deflected by electric or magnetic fields as charged particles [1].
+
+@st 10 (HL) Compton scattering of X-rays
+X-rays of wavelength $5.00 \times 10^{-11}$ m are directed at a block of carbon. Radiation scattered at $60^\circ$ is found to contain a wavelength slightly longer than the incident wavelength.
+(a) Calculate the increase in wavelength for photons scattered through $60^\circ$ by free electrons. [2]
+(b) Calculate, in eV, the energy given to the recoiling electron. [3]
+(c) Explain why the Compton effect is not noticeable for visible light of wavelength 500 nm. [2]
+(d) Explain why the classical wave model of electromagnetic radiation cannot account for the change of wavelength. [2]
+(e) State the scattering angle that gives the largest change in wavelength. [1]
+= (a) $\Delta\lambda = \dfrac{h}{m_e c}(1 - \cos 60^\circ) = 2.43 \times 10^{-12} \times 0.5$ [1]; $= 1.21 \times 10^{-12}$ m [1].
+(b) incident photon energy $= \dfrac{hc}{\lambda_i} = 3.98 \times 10^{-15}$ J; scattered photon energy $= \dfrac{hc}{5.12 \times 10^{-11}} = 3.88 \times 10^{-15}$ J [1]; difference $= 9.4 \times 10^{-17}$ J [1]; $= 5.9 \times 10^{2}$ eV [1]. Award [2 max] for a correct method with a rounding error that gives a wrong difference.
+(c) the maximum shift ($4.85 \times 10^{-12}$ m) is the same for all wavelengths [1]; for 500 nm this is a fractional change of about $10^{-5}$, too small to detect / the photon energy is far smaller than the energy needed to free bound electrons [1].
+(d) in the wave model, electrons forced to oscillate by the wave re-radiate at the same frequency as the incident wave [1]; so the scattered radiation would have the same wavelength, at every angle [1].
+(e) $180^\circ$ [1].
+
+@st 8 (HL) Is there a time delay?
+A student uses the wave model of light to predict how long an electron in a sodium surface (work function 2.3 eV) would take to escape when light of intensity 0.010 W m⁻² falls on it. She assumes that one electron collects all the energy falling on a circular area of radius $1.0 \times 10^{-10}$ m, about the size of an atom.
+(a) Calculate the time predicted by the wave model. [3]
+(b) State what is observed in experiments. [1]
+(c) Explain how the photon model accounts for the observation. [2]
+(d) Explain why the wave model also fails to explain the existence of a threshold frequency. [2]
+= (a) area $= \pi(1.0 \times 10^{-10})^2 = 3.1 \times 10^{-20}$ m², so power received $= 0.010 \times 3.1 \times 10^{-20} = 3.1 \times 10^{-22}$ W [1]; energy needed $= 2.3 \times 1.60 \times 10^{-19} = 3.7 \times 10^{-19}$ J [1]; $t = \dfrac{3.7 \times 10^{-19}}{3.1 \times 10^{-22}} \approx 1.2 \times 10^{3}$ s (about 20 minutes) [1].
+(b) electrons are emitted with no measurable delay (less than about $10^{-9}$ s) [1].
+(c) the energy arrives in photons of energy $hf$ [1]; one photon gives all its energy to one electron at once, so emission begins as soon as the first photons arrive [1].
+(d) in the wave model the energy delivered depends on intensity and time, not on frequency [1]; so any frequency should eventually release electrons, but below $f_0$ none are emitted however long the light shines [1].
+
+@st 8 (HL) Neutron diffraction
+Neutrons that leave a reactor moderator have kinetic energies of about 0.025 eV. They are used to study the structure of crystals.
+(a) Calculate the de Broglie wavelength of a neutron of kinetic energy 0.025 eV. [3]
+(b) The atoms in a crystal are about $2 \times 10^{-10}$ m apart. Explain why these neutrons are suitable for studying the arrangement of the atoms. [2]
+(c) Calculate the kinetic energy, in eV, of an electron that has the same de Broglie wavelength as these neutrons. [2]
+(d) Suggest one reason why neutrons can reveal structure deep inside a sample when electrons of the same wavelength cannot. [1]
+= (a) $E_k = 0.025 \times 1.60 \times 10^{-19} = 4.0 \times 10^{-21}$ J [1]; $p = \sqrt{2m_nE_k} = \sqrt{2 \times 1.675 \times 10^{-27} \times 4.0 \times 10^{-21}} = 3.66 \times 10^{-24}$ kg m s⁻¹ [1]; $\lambda = \dfrac{h}{p} = 1.8 \times 10^{-10}$ m [1].
+(b) the wavelength is comparable to the spacing of the atoms [1]; so the neutrons are diffracted strongly and the pattern reveals the spacing and arrangement of the atoms [1].
+(c) same wavelength means same momentum, so $E_k = \dfrac{p^2}{2m}$ is inversely proportional to mass [1]; $E_k = 0.025 \times \dfrac{1.675 \times 10^{-27}}{9.110 \times 10^{-31}} = 46$ eV [1].
+(d) neutrons are uncharged, so they are not stopped by electric forces from the electrons and nuclei and penetrate much further [1].
+
+@st 7 (HL) Pushing with light
+A laser emits 2.0 W of green light of wavelength 532 nm. The beam falls normally on a small plate suspended in a vacuum.
+(a) Calculate the momentum of one photon. [1]
+(b) Calculate the number of photons emitted per second. [2]
+(c) The plate absorbs all the light. Calculate the force exerted on it by the beam. [2]
+(d) The plate is replaced by a perfect mirror. State and explain the force exerted on the mirror. [2]
+= (a) $p = \dfrac{h}{\lambda} = \dfrac{6.63 \times 10^{-34}}{532 \times 10^{-9}} = 1.25 \times 10^{-27}$ kg m s⁻¹ [1].
+(b) $E = \dfrac{hc}{\lambda} = 3.74 \times 10^{-19}$ J [1]; $N = \dfrac{2.0}{3.74 \times 10^{-19}} = 5.3 \times 10^{18}$ s⁻¹ [1].
+(c) force = rate of change of momentum $= Np$ [1]; $= 5.3 \times 10^{18} \times 1.25 \times 10^{-27} = 6.7 \times 10^{-9}$ N (equal to $\dfrac{P}{c}$) [1].
+(d) $1.3 \times 10^{-8}$ N, twice as large [1]; each reflected photon reverses its momentum, so the change of momentum per photon is $2p$ [1].

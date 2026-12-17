@@ -1,0 +1,269 @@
+title: Polynomials, odd and even functions, and inequalities
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: AHL 2.12 (polynomial functions, the factor and remainder theorems, sums and products of roots), AHL 2.14 (odd and even functions) and AHL 2.15 (solving inequalities analytically and graphically). Every question in this file is additional higher level. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given.
+intro: Remainder theorem: the remainder when $p(x)$ is divided by $(x-a)$ is $p(a)$. Factor theorem: $(x-a)$ is a factor of $p(x)$ if and only if $p(a)=0$.
+intro: For $a_nx^n+a_{n-1}x^{n-1}+\dots+a_0=0$: sum of roots $=-\dfrac{a_{n-1}}{a_n}$, product of roots $=\dfrac{(-1)^na_0}{a_n}$.
+intro: At a root of odd multiplicity the graph crosses the $x$-axis; at a root of even multiplicity it touches the axis. The end behaviour follows the leading term.
+intro: $f$ is even if $f(-x)=f(x)$ (symmetric about the $y$-axis) and odd if $f(-x)=-f(x)$ (rotational symmetry of order 2 about the origin).
+intro: To solve $f(x)\geq g(x)$: find where $f(x)=g(x)$, then decide the sign of $f(x)-g(x)$ on each interval (sign diagram or graph). Do not multiply an inequality by an expression whose sign is unknown.
+
+@mc
+(AHL) [No calculator] Find the remainder when $x^3-4x^2+2x+5$ is divided by $(x-3)$.
+A. $-64$
+B. $-2$
+C. $2$
+D. $5$
+= C | By the remainder theorem the remainder is $p(3)=27-36+6+5=2$. $-64$ is $p(-3)$, from substituting the root of $x+3$; $-2$ comes from subtracting the constant term; $5$ is only the constant term, which is the remainder on division by $x$.
+
+@mc
+(AHL) The roots of $2x^3-5x^2+3x-7=0$ are $\alpha$, $\beta$ and $\gamma$. Find $\alpha+\beta+\gamma$ and $\alpha\beta\gamma$.
+A. $\alpha+\beta+\gamma=-\tfrac52$, $\alpha\beta\gamma=\tfrac72$
+B. $\alpha+\beta+\gamma=\tfrac52$, $\alpha\beta\gamma=-\tfrac72$
+C. $\alpha+\beta+\gamma=-\tfrac52$, $\alpha\beta\gamma=-\tfrac72$
+D. $\alpha+\beta+\gamma=\tfrac52$, $\alpha\beta\gamma=\tfrac72$
+= D | Sum $=-\dfrac{-5}{2}=\tfrac52$; for a cubic the product is $-\dfrac{a_0}{a_3}=-\dfrac{-7}{2}=\tfrac72$. Forgetting the minus sign in the sum gives $-\tfrac52$; using $+\dfrac{a_0}{a_3}$ (the rule for a quadratic or quartic) gives $-\tfrac72$.
+
+@mc
+(AHL) Which of the following functions is odd?
+A. $f(x)=x^3-x$
+B. $f(x)=x^3+1$
+C. $f(x)=x^4-x^2$
+D. $f(x)=(x-1)^3$
+= A | $(-x)^3-(-x)=-(x^3-x)$, so $f(-x)=-f(x)$. $x^3+1$ is neither (the constant breaks the symmetry: $f(0)=1\neq0$); $x^4-x^2$ is even; $(x-1)^3$ is a translation of an odd function, with centre of symmetry $(1,0)$, not the origin.
+
+@mc
+(AHL) [No calculator] Given that $(x+2)$ is a factor of $x^3+kx^2-x-2$, find $k$.
+A. $-2$
+B. $-1$
+C. $2$
+D. $3$
+= C | $p(-2)=-8+4k+2-2=4k-8=0$, so $k=2$. $-1$ comes from using $p(2)=0$; $3$ comes from evaluating $-x$ at $x=-2$ as $-2$ instead of $+2$; $-2$ comes from solving $4k+8=0$.
+
+@mc
+(AHL) Which statement about the graph of $y=-(x-1)^2(x+3)$ is true?
+A. Its $y$-intercept is $(0,\ 3)$.
+B. It touches the $x$-axis at $x=1$ and crosses it at $x=-3$.
+C. It crosses the $x$-axis at $x=1$ and touches it at $x=-3$.
+D. $y\to\infty$ as $x\to\infty$.
+= B | $x=1$ is a double root (touch) and $x=-3$ a single root (cross). The $y$-intercept is $-(1)(3)=-3$, not $3$. The leading term is $-x^3$, so $y\to-\infty$ as $x\to\infty$. Swapping touch and cross mixes up which root is repeated.
+
+@mc
+(AHL) Solve $\dfrac{x-1}{x+2}\geq0$.
+A. $x\leq-2$ or $x\geq1$
+B. $x<-2$ or $x\geq1$
+C. $-2<x\leq1$
+D. $x\geq1$
+= B | The critical values are $x=1$ (numerator zero, included) and $x=-2$ (denominator zero, excluded). The fraction is positive when the numerator and denominator have the same sign: $x<-2$ or $x>1$. Including $x=-2$ makes the expression undefined; $-2<x\leq1$ is where it is non-positive; $x\geq1$ comes from multiplying both sides by $x+2$ without considering its sign.
+
+@mc
+(AHL) The function $f$ is even and the function $g$ is odd, both with domain $\mathbb{R}$. Which statement about $h(x)=f(g(x))$ is true?
+A. $h$ is always even.
+B. $h$ is always odd.
+C. $h$ is even only if $g(0)=0$.
+D. $h$ is odd only if $f(0)=0$.
+= A | $h(-x)=f(g(-x))=f(-g(x))=f(g(x))=h(x)$, using first that $g$ is odd and then that $f$ is even. So $h$ is always even, with no extra condition. (For example, $f(x)=x^2$, $g(x)=x^3$ give $h(x)=x^6$.) The other statements either reverse the conclusion or add conditions that are not needed.
+
+@sa 6
+(AHL) [No calculator] Let $p(x)=2x^3+ax^2+bx-6$. The polynomial $(x-2)$ is a factor of $p(x)$, and when $p(x)$ is divided by $(x+1)$ the remainder is $-12$.
+(a) Find the values of $a$ and $b$. [4]
+(b) Show that $p(x)=0$ has exactly one real root. [2]
+= (a) $p(2)=16+4a+2b-6=0\Rightarrow2a+b=-5$ M1A1
+$p(-1)=-2+a-b-6=-12\Rightarrow a-b=-4$ A1
+$a=-3$, $b=1$ A1
+(b) $p(x)=(x-2)(2x^2+x+3)$ M1
+The quadratic has $\Delta=1-24=-23<0$, so the only real root is $x=2$ R1
+
+@sa 5
+(AHL) [No calculator] The roots of $x^3-2x^2+5x+4=0$ are $\alpha$, $\beta$ and $\gamma$.
+(a) Write down the values of $\alpha+\beta+\gamma$, $\alpha\beta+\beta\gamma+\gamma\alpha$ and $\alpha\beta\gamma$. [2]
+(b) Find $\alpha^2+\beta^2+\gamma^2$, and hence explain why the roots cannot all be real. [3]
+= (a) $\alpha+\beta+\gamma=2$, $\alpha\beta+\beta\gamma+\gamma\alpha=5$ A1; $\alpha\beta\gamma=-4$ A1
+(b) $\alpha^2+\beta^2+\gamma^2=(\alpha+\beta+\gamma)^2-2(\alpha\beta+\beta\gamma+\gamma\alpha)$ M1 $=4-10=-6$ A1
+A sum of squares of real numbers cannot be negative, so at least one root is not real R1
+
+@sa 3
+(AHL) [No calculator] Find a cubic equation with integer coefficients whose roots are $\tfrac12$, $-3$ and $2$.
+= Factors $(2x-1)$, $(x+3)$, $(x-2)$ M1
+$(2x-1)(x^2+x-6)$ A1
+$2x^3+x^2-13x+6=0$ A1 (accept any non-zero integer multiple)
+
+@sa 4
+(AHL) [No calculator] Determine whether each function is odd, even or neither. Justify your answers.
+(a) $f(x)=\dfrac{x^2}{x^4+1}$ [1]
+(b) $g(x)=\dfrac{x}{x^2+1}+x^3$ [1]
+(c) $h(x)=x^2+x$ [2]
+= (a) $f(-x)=\dfrac{x^2}{x^4+1}=f(x)$: even A1
+(b) $g(-x)=\dfrac{-x}{x^2+1}-x^3=-g(x)$: odd A1
+(c) $h(-x)=x^2-x$, which is neither $h(x)$ nor $-h(x)$ for all $x$ M1; e.g. $h(1)=2$ and $h(-1)=0$, so $h$ is neither A1
+
+@sa 4
+(AHL) [No calculator] Let $f$ be any function with domain $\mathbb{R}$, and let $E(x)=\tfrac12\left[f(x)+f(-x)\right]$ and $O(x)=\tfrac12\left[f(x)-f(-x)\right]$.
+(a) Show that $E$ is even and $O$ is odd, and that $f(x)=E(x)+O(x)$. [3]
+(b) Write down $E(x)$ and $O(x)$ for $f(x)=\mathrm{e}^x$. [1]
+= (a) $E(-x)=\tfrac12\left[f(-x)+f(x)\right]=E(x)$ A1
+$O(-x)=\tfrac12\left[f(-x)-f(x)\right]=-O(x)$ A1
+$E(x)+O(x)=\tfrac12\cdot2f(x)=f(x)$ A1
+(b) $E(x)=\dfrac{\mathrm{e}^x+\mathrm{e}^{-x}}{2}$ and $O(x)=\dfrac{\mathrm{e}^x-\mathrm{e}^{-x}}{2}$ A1
+
+@sa 4
+(AHL) [No calculator] Solve $|x-3|<2x$.
+= Case $x\geq3$: $x-3<2x\Rightarrow x>-3$, so every $x\geq3$ works M1A1
+Case $x<3$: $3-x<2x\Rightarrow x>1$, so $1<x<3$ A1
+Solution $x>1$ A1
+
+@sa 5
+(AHL) [No calculator] Solve $\dfrac{2x}{x-1}\leq x$.
+= $\dfrac{2x}{x-1}-x\leq0\Rightarrow\dfrac{2x-x^2+x}{x-1}\leq0$ M1
+$\dfrac{-x(x-3)}{x-1}\leq0$, i.e. $\dfrac{x(x-3)}{x-1}\geq0$ A1
+Critical values $0$, $1$, $3$ A1
+Sign diagram: positive for $0<x<1$ and $x>3$; $x=1$ excluded M1
+$0\leq x<1$ or $x\geq3$ A1
+
+@sa 4
+(AHL) [No calculator] The graph of a quartic polynomial $y=p(x)$ touches the $x$-axis at $x=-1$, crosses it at $x=2$ and at $x=4$, and meets the $y$-axis at $(0,16)$. Find $p(x)$ in factorised form.
+= $p(x)=a(x+1)^2(x-2)(x-4)$ M1A1 (double root at $x=-1$)
+$p(0)=a(1)(-2)(-4)=8a=16$ M1
+$p(x)=2(x+1)^2(x-2)(x-4)$ A1
+
+@sa 5
+(AHL) [No calculator] When the polynomial $p(x)$ is divided by $(x-1)$ the remainder is 5, and when it is divided by $(x+3)$ the remainder is $-3$. Find the remainder when $p(x)$ is divided by $(x-1)(x+3)$.
+= $p(x)=(x-1)(x+3)q(x)+ax+b$, since the divisor is quadratic M1
+$p(1)=a+b=5$ A1; $p(-3)=-3a+b=-3$ A1
+$4a=8$, so $a=2$, $b=3$ M1
+Remainder $2x+3$ A1
+
+@sa 5
+(AHL) [No calculator] The roots of $x^3-9x^2+23x-15=0$ form an arithmetic sequence. Write them as $a-d$, $a$ and $a+d$.
+(a) Use the sum of the roots to find $a$. [2]
+(b) Hence find all three roots. [3]
+= (a) $(a-d)+a+(a+d)=3a=9$ M1, so $a=3$ A1
+(b) $x=3$ is a root, so $(x-3)$ is a factor: $x^3-9x^2+23x-15=(x-3)(x^2-6x+5)$ M1A1
+Roots $1$, $3$, $5$ A1
+
+@sa 3
+(AHL) [Calculator] Solve $\ln(x+3)\geq x^2-1$.
+= Graphing $y=\ln(x+3)$ and $y=x^2-1$ (or $y=\ln(x+3)-x^2+1$) and finding the intersections M1
+$x=-1.25$ and $x=1.59$ A1
+$-1.25\leq x\leq1.59$ A1
+
+@sa 3
+(AHL) The function $f$ is odd, has domain $\mathbb{R}$, and $f(2)=5$. Let $g(x)=f(x)+x^2$.
+(a) Write down $f(-2)$ and $f(0)$. [2]
+(b) Find $g(2)+g(-2)$. [1]
+= (a) $f(-2)=-5$ A1; $f(0)=-f(0)$, so $f(0)=0$ A1
+(b) $g(2)+g(-2)=(5+4)+(-5+4)=8$ A1
+
+@st 10 Factorising and solving a cubic inequality
+(AHL) [No calculator] Let $p(x)=x^3-3x^2-10x+24$.
+(a) Show that $(x-2)$ is a factor of $p(x)$. [1]
+(b) Hence factorise $p(x)$ completely. [3]
+(c) Solve $p(x)\leq0$. [3]
+(d) Write down the solutions of $p(x+1)=0$. [1]
+(e) Find the number of solutions of $p(|x|)=0$. [2]
+= (a) $p(2)=8-12-20+24=0$ A1
+(b) $p(x)=(x-2)(x^2-x-12)$ M1A1 $=(x-2)(x+3)(x-4)$ A1
+(c) Critical values $-3$, $2$, $4$ M1; the leading coefficient is positive, so $p(x)\leq0$ for $x\leq-3$ M1 or $2\leq x\leq4$ A1
+(d) $x=-4,\ 1,\ 3$ A1
+(e) $p(|x|)=0$ needs $|x|=2$ or $|x|=4$ (not $-3$) M1; four solutions, $x=\pm2,\ \pm4$ A1
+
+@st 10 New equations from old roots
+(AHL) [No calculator] The roots of $2x^2-6x+1=0$ are $\alpha$ and $\beta$.
+(a) Write down $\alpha+\beta$ and $\alpha\beta$. [2]
+(b) Find $\alpha^2+\beta^2$. [2]
+(c) Find a quadratic equation with integer coefficients whose roots are $\alpha^2$ and $\beta^2$. [3]
+(d) Find a quadratic equation with integer coefficients whose roots are $\alpha+\dfrac1\beta$ and $\beta+\dfrac1\alpha$. [3]
+= (a) $\alpha+\beta=3$ A1; $\alpha\beta=\tfrac12$ A1
+(b) $(\alpha+\beta)^2-2\alpha\beta$ M1 $=9-1=8$ A1
+(c) Sum $=8$, product $=(\alpha\beta)^2=\tfrac14$ A1
+$x^2-8x+\tfrac14=0$ M1, i.e. $4x^2-32x+1=0$ A1
+(d) Sum $=(\alpha+\beta)+\dfrac{\alpha+\beta}{\alpha\beta}=3+6=9$ A1
+Product $=\alpha\beta+2+\dfrac1{\alpha\beta}=\tfrac12+2+2=\tfrac92$ A1
+$2x^2-18x+9=0$ A1
+
+@st 10 A modulus inequality
+(AHL) [No calculator] Let $f(x)=|x^2-4|$ and $g(x)=x+2$.
+(a) Describe the graph of $y=f(x)$, giving its zeros and its local maximum point. [2]
+(b) Solve $x^2-4=x+2$ and $4-x^2=x+2$. [4]
+(c) Hence solve $f(x)\leq g(x)$. [3]
+(d) Explain why no value of $x$ less than $-2$ satisfies the inequality. [1]
+= (a) The parabola $y=x^2-4$ with the part between $x=-2$ and $x=2$ reflected above the axis; zeros $\pm2$ A1, local maximum $(0,4)$ A1
+(b) $x^2-x-6=0\Rightarrow x=3$ or $x=-2$ M1A1
+$x^2+x-2=0\Rightarrow x=1$ or $x=-2$ M1A1
+(c) Checking intervals (e.g. $x=0$: $f=4>2=g$; $x=2$: $f=0<4=g$) M1
+$1\leq x\leq3$ A1, together with the single point $x=-2$, where both graphs meet the axis A1
+(d) For $x<-2$, $g(x)<0\leq f(x)$ R1
+
+@st 9 Symmetry of a cubic
+(AHL) [No calculator] Let $f(x)=x^3-3x$.
+(a) Show that $f$ is an odd function, and state the symmetry of its graph. [2]
+(b) Find the exact zeros of $f$. [2]
+(c) Let $g(x)=f(x-1)+2$. Show that $g(1+t)+g(1-t)=4$ for all $t$, and interpret this result geometrically. [3]
+(d) Explain why $y=|f(x)|$ and $y=f(|x|)$ are both even functions. [2]
+= (a) $f(-x)=-x^3+3x=-(x^3-3x)=-f(x)$ A1; rotational symmetry of order 2 about the origin A1
+(b) $x(x^2-3)=0$ M1, $x=0,\ \pm\sqrt3$ A1
+(c) $g(1+t)+g(1-t)=f(t)+2+f(-t)+2$ M1 $=f(t)-f(t)+4=4$ A1
+The points of the graph at $x=1+t$ and $x=1-t$ have mean $y$-value 2, so the graph has rotational symmetry about $(1,2)$ R1
+(d) $|f(-x)|=|-f(x)|=|f(x)|$ A1; $f(|-x|)=f(|x|)$ A1
+
+@st 17 Investigation: power sums of roots
+(AHL) [No calculator] For a cubic equation $x^3+bx^2+cx+d=0$ with roots $\alpha$, $\beta$, $\gamma$, let $S_n=\alpha^n+\beta^n+\gamma^n$, so $S_0=3$.
+(a) Solve $x^3-2x^2-x+2=0$ and calculate $S_1$, $S_2$ and $S_3$ directly for this equation. [3]
+(b) Show that in general $S_1=-b$ and $S_2=b^2-2c$. [3]
+(c) By multiplying the equation satisfied by each root by a power of that root, show that $S_{n+3}=-bS_{n+2}-cS_{n+1}-dS_n$ for $n\geq0$. [3]
+(d) Verify the formula in (c) for $S_3$ using your results from (a). [2]
+(e) For $x^3-x-1=0$, find $S_1$ and $S_2$, and use the recurrence to find $S_3$, $S_4$ and $S_5$. [3]
+(f) Use $S_2$ to show that $x^3+2x+5=0$ has exactly one real root. [3]
+= (a) $x^2(x-2)-(x-2)=(x-2)(x-1)(x+1)$, roots $2,\ 1,\ -1$ A1
+$S_1=2$, $S_2=4+1+1=6$ A1, $S_3=8+1-1=8$ A1
+(b) $S_1=\alpha+\beta+\gamma=-b$ A1
+$S_2=(\alpha+\beta+\gamma)^2-2(\alpha\beta+\beta\gamma+\gamma\alpha)$ M1 $=b^2-2c$ A1 AG
+(c) $\alpha^3+b\alpha^2+c\alpha+d=0$, so $\alpha^{n+3}+b\alpha^{n+2}+c\alpha^{n+1}+d\alpha^n=0$ M1
+The same holds for $\beta$ and $\gamma$; adding the three equations M1
+$S_{n+3}+bS_{n+2}+cS_{n+1}+dS_n=0$, which rearranges to the result A1 AG
+(d) $b=-2$, $c=-1$, $d=2$: $S_3=2S_2+S_1-2S_0$ M1 $=12+2-6=8$, matching (a) A1
+(e) $S_1=0$, $S_2=0-2(-1)=2$ A1; $S_{n+3}=S_{n+1}+S_n$ M1
+$S_3=S_1+S_0=3$, $S_4=S_2+S_1=2$, $S_5=S_3+S_2=5$ A1
+(f) $S_2=0^2-2(2)=-4<0$, so the roots are not all real M1
+A real cubic has at least one real root, and non-real roots of a real polynomial occur in conjugate pairs R1
+So there is exactly one real root (and two non-real roots) A1
+
+@st 9 An open box
+(AHL) [Calculator] An open box is made from a 30 cm by 20 cm sheet of card by cutting a square of side $x$ cm from each corner and folding up the sides.
+(a) Show that the volume of the box is $V(x)=x(30-2x)(20-2x)$ cm³, and state the domain of $V$ for this model. [3]
+(b) Show that $V(5)=1000$, and find the other value of $x$ in the domain for which $V(x)=1000$. [3]
+(c) Find the maximum volume of the box and the value of $x$ that gives it. [2]
+(d) Write down the degree and the leading coefficient of $V(x)$. [1]
+= (a) Base $(30-2x)$ by $(20-2x)$, height $x$ A1, so $V=x(30-2x)(20-2x)$ AG
+Domain $0<x<10$ A1A1 (A1 for each end point with a reason: $x>0$ and $20-2x>0$)
+(b) $V(5)=5\times20\times10=1000$ A1
+Solving $V(x)=1000$ with technology M1: $x=2.93$ (the solution $17.1$ is outside the domain) A1
+(c) $V=1060$ cm³ (1056.3) A1 when $x=3.92$ A1
+(d) Degree 3, leading coefficient 4 A1
+
+@st 10 Conditions on a cubic
+(AHL) [No calculator] The cubic $p(x)=x^3+ax^2+bx+c$ is divisible by $x^2-1$ and leaves a remainder of 12 when divided by $(x-2)$.
+(a) Find the values of $a$, $b$ and $c$. [4]
+(b) Factorise $p(x)$ completely. [1]
+(c) Solve $p(x)>0$. [2]
+(d) Solve $p(x)>x+2$. [3]
+= (a) $p(1)=1+a+b+c=0$ and $p(-1)=-1+a-b+c=0$ M1
+Subtracting: $2+2b=0$, so $b=-1$ and $a+c=0$ A1
+$p(2)=8+4a-2+c=12\Rightarrow4a+c=6$ M1
+$a=2$, $c=-2$ A1
+(b) $p(x)=(x-1)(x+1)(x+2)$ A1
+(c) Critical values $-2$, $-1$, $1$; positive leading coefficient M1
+$-2<x<-1$ or $x>1$ A1
+(d) $(x+2)(x^2-1)-(x+2)=(x+2)(x^2-2)>0$ M1A1
+$-2<x<-\sqrt2$ or $x>\sqrt2$ A1
+
+@st 7 Powers versus exponentials
+(AHL) Let $f(x)=2^x$ and $g(x)=x^2$.
+(a) [No calculator] Verify that the graphs of $f$ and $g$ meet at $x=2$ and $x=4$. [1]
+(b) [Calculator] Find the $x$-coordinate of the third point of intersection. [1]
+(c) Hence solve $2^x>x^2$. [3]
+(d) Use the end behaviour of the two functions to explain why there are no further intersections for $x>4$. [2]
+= (a) $2^2=4=2^2$ and $2^4=16=4^2$ A1
+(b) $x=-0.767$ A1
+(c) Using the graphs to decide the sign of $2^x-x^2$ on each interval M1
+$-0.767<x<2$ A1 or $x>4$ A1
+(d) For $x>4$, $2^x$ grows by a factor of 2 for each unit increase in $x$, while $x^2$ grows by the factor $\left(\tfrac{x+1}{x}\right)^2\leq\left(\tfrac54\right)^2<2$ M1, so once $2^x>x^2$ just beyond $x=4$ the gap keeps widening R1
