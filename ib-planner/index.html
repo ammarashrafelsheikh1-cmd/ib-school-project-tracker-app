@@ -35,9 +35,12 @@ h3{font-size:18px;margin-bottom:8px}
 .cover h1{font-size:clamp(36px,5.4vw,54px);font-weight:800;letter-spacing:-.035em}
 .cover p{margin:6px 0 0;color:#c3cbf2}
 .stats{display:flex;gap:10px;flex-wrap:wrap}
-.stat{background:rgb(255 255 255 / .07);border:1px solid rgb(255 255 255 / .12);border-radius:14px;padding:10px 16px 11px;min-width:96px}
+.cover .stat{background:rgb(255 255 255 / .07);border:1px solid rgb(255 255 255 / .12);border-radius:14px;padding:10px 16px 11px;min-width:96px}
 .stat b{display:block;font-size:clamp(32px,4.6vw,42px);line-height:1}
-.stat span{font-size:13px;color:#c3cbf2}
+.cover .stat span{font-size:13px;color:#c3cbf2}
+.panel .row>.stat{flex:1 1 0;background:var(--field);border:1px solid var(--rule);border-radius:12px;padding:10px 12px}
+.panel .stat .note{display:block;margin:4px 0 0;font-weight:600}
+p.note+label,p.note+.row{margin-top:14px}
 nav{max-width:1240px;margin:22px auto 0;display:flex;gap:2px;flex-wrap:wrap}
 nav a{color:#d6dbf5;text-decoration:none;padding:10px 18px;border-radius:12px 12px 0 0;font-weight:600;min-height:46px;display:flex;align-items:center}
 nav a:hover{color:#fff;background:rgb(255 255 255 / .07)}
