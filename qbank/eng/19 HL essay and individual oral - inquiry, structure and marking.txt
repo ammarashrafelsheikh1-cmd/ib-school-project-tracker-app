@@ -1,0 +1,225 @@
+title: HL essay and individual oral: inquiry, structure and marking
+subject: IB English A: Language and Literature HL · Internal assessment and HL essay
+note: Builds on the earlier file on the oral and the HL essay: choosing and sharpening a line of inquiry, framing a global issue, structuring the oral and the essay, and marking sample work against the criteria. A Doll's House and The Things They Carried are your Paper 2 works, so they cannot be used here; examples use other well-known works and invented non-literary bodies of work. Check rules and deadlines with your teacher.
+intro: A line of inquiry is a focused, open question about how a work makes meaning. Test it: can it be answered in 1200 to 1500 words, from evidence in the work, with an argument someone could dispute?
+intro: A global issue is significant, transnational and felt in everyday local contexts. It must be visible in the content and the form of both oral extracts.
+intro: Oral (40 marks): A knowledge, understanding and interpretation; B analysis and evaluation; C focus and organisation; D language. Each criterion is worth 10 marks.
+intro: HL essay (20 marks): A knowledge, understanding and interpretation; B analysis and evaluation; C focus, organisation and development; D language. Each criterion is worth 5 marks.
+intro: When marking sample work, ask which criterion a weakness affects most: plot summary limits A and B, feature spotting limits B, drifting from the question limits C, imprecise or informal expression limits D.
+
+@mc
+A student proposes this line of inquiry for an HL essay on The Handmaid's Tale: "How does Atwood present religion, gender, power, language, memory and resistance in the novel?" What is the main problem?
+A. It is too narrow, since a single novel cannot provide enough evidence for a 1500-word essay on its own.
+B. It covers so many strands that none of them can be analysed in depth within 1200 to 1500 words.
+C. It focuses on authorial choices, which the HL essay does not reward under any of its four criteria.
+D. It is not arguable, because every reader agrees about how Atwood presents each of these themes.
+= B | Six themes in about 1500 words would produce a survey, not an argument. A strong line of inquiry selects one aspect and one kind of authorial choice, e.g. how the narrator's fragmented, retrospective telling presents memory as resistance. Authorial choices are exactly what Criterion B rewards.
+
+@mc
+Which is the strongest line of inquiry for an HL essay on Marjane Satrapi's graphic memoir Persepolis?
+A. What was daily life like in Iran in the years immediately after the 1979 revolution, according to the book?
+B. Is Persepolis a better book than other graphic novels about war and childhood that were published later?
+C. How did Satrapi's own experiences of school in Europe influence the way she chose to write the whole memoir?
+D. How does Satrapi use the gap between the child's viewpoint and the adult's captions to show lost innocence?
+= D | It names a specific authorial choice of the form (the relationship between image and retrospective narration) and links it to a meaning that can be argued. The other questions are historical, biographical or a ranking of books rather than an inquiry into how the work makes meaning.
+
+@mc
+A student is writing an HL essay on the advertisements of Stride, an invented sportswear brand, from 2019 to 2024. Which line of inquiry is most suitable?
+A. How much money did Stride spend on advertising between 2019 and 2024, and did the campaigns increase the company's sales and profits?
+B. How do Stride's advertisements use images of run-down urban spaces to redefine athletic success as resilience rather than victory?
+C. Which of Stride's advertisements did the student like most, and why did it appeal more than those of other sportswear brands?
+D. Why do some people prefer Stride's products, and how do these customers compare with the customers of rival brands?
+= B | It focuses on a recurring choice across the body of work (setting and imagery) and an arguable shift in meaning, which suits analysis of a non-literary body of work. Spending, sales, personal preference and customer comparisons are matters for business or market research, not textual analysis.
+
+@mc
+A student asks: "Was Orwell's time as a police officer in Burma the reason he wrote 1984?" Why is this a weak line of inquiry for the HL essay?
+A. It is too focused on the text itself, leaving no room for the context that the HL essay assessment criteria require.
+B. It depends on unverifiable claims about the author's motives instead of analysis of how the novel makes meaning.
+C. It asks about a single moment in the novel, which cannot sustain an essay of more than a few hundred words.
+D. It assumes that the novel is non-fiction, which would require a different assessment component altogether.
+= B | The question can only be answered by speculating about Orwell's life, so the essay would drift into biography. Context can support an HL essay, but the line of inquiry should be about the work's choices and meanings, e.g. how Newspeak presents control of language as control of thought.
+
+@mc
+Which global issue is most suitable for an individual oral?
+A. Surveillance
+B. George Orwell's personal views on the Soviet Union and their influence on his later fiction
+C. How surveillance technologies reshape the boundary between public and private life
+D. The results of one country's national election held in the spring of 2016
+= C | It is significant, transnational and felt locally (phones, cameras, social media), and it is phrased as a focused idea that both extracts could present. A single word is only a topic, an author's views are not a global issue, and one election is a local event rather than an issue.
+
+@mc
+For the global issue "how women's bodies are judged and commodified", which pairing is suitable for an individual oral in Language and Literature?
+A. Carol Ann Duffy's The World's Wife and a single perfume advertisement by an invented brand, studied on its own
+B. Carol Ann Duffy's The World's Wife and a series of perfume advertisements by one invented brand, as a body of work
+C. Carol Ann Duffy's The World's Wife and Margaret Atwood's The Handmaid's Tale, with a short extract taken from each
+D. A series of perfume advertisements by one invented brand and a separate series of the same brand's social media posts
+= B | The oral needs one literary work and one non-literary body of work (several texts by the same creator or brand). One advertisement is not a body of work, two literary works or two non-literary sources break the requirement, and both texts must be studied in the course.
+
+@mc
+In a ten-minute oral presentation, which allocation of time is most sensible?
+A. About one minute introducing the global issue, about four minutes on each extract and its wider work, and about one minute concluding
+B. About five minutes of historical context for both texts, followed by about five minutes of close analysis of the literary extract alone
+C. About eight minutes on the literary extract, which carries more weight, and about two minutes on the non-literary extract
+D. About ten minutes of close analysis of both extracts, without an introduction or a conclusion, to save time for evidence
+= A | Balance between the two texts, a clear frame and a closing synthesis support Criterion C, and analysis of both texts supports Criteria A and B. Long context, an unbalanced split or no frame at all weakens focus and organisation.
+
+@mc
+During an oral, a student says: "In this extract, Offred goes to the shop with Ofglen. They see the Wall. There are bodies on it. Then they go home and Offred thinks about her daughter." Which criterion is most clearly limited by this section?
+A. Criterion D, because the sentences contain obvious grammatical errors that obscure the meaning
+B. Criterion C, because the student has spoken about the extracts in the wrong order for the oral
+C. Criterion A, because the events described do not actually take place anywhere in the novel
+D. Criterion B, because events are retold without any analysis of authorial choices and their effects
+= D | The section summarises content accurately but never discusses how Atwood presents the scene (narrative voice, detail, structure) or how this relates to the global issue. Summary like this also limits Criterion A, but the main absence is analysis. The sentences are clear, and nothing suggests that the order of the oral is wrong.
+
+@mc
+In an oral, a student analyses the literary extract well, then says: "Now for my second text, which is about something else, but it also has interesting techniques," and analyses the advertisements without mentioning the global issue again. Which criterion is most affected?
+A. Criterion B, because the student analyses techniques in the non-literary text in the second half of the oral
+B. Criterion D, because the transition sentence is written in an informal register that the oral does not allow
+C. Criterion C, because the oral loses its organising focus on the global issue and the link between the texts
+D. Criterion A, because the student shows no knowledge of the literary work in the first half of the oral
+= C | The global issue is the thread that organises the oral. Abandoning it makes the second half a separate commentary, which weakens focus and organisation. The literary analysis was strong, and analysing techniques is a strength, not the problem.
+
+@mc
+An HL essay paragraph quotes four phrases from Never Let Me Go, labelling them "euphemism", "direct address", "foreshadowing" and "motif", but never says what any of them suggests. Which criterion is most clearly limited?
+A. Criterion A, because labelling choices proves that the student has not read the novel carefully enough
+B. Criterion C, because a paragraph that uses four quotations is too long for an essay of this length
+C. Criterion B, because choices are identified without any analysis of how they shape the novel's meaning
+D. Criterion D, because the technical terms are too sophisticated for an essay of 1200 to 1500 words
+= C | Analysis and evaluation require explaining how choices create meaning, e.g. how calling deaths "completions" makes horror sound routine. Accurate labels and well-chosen quotations show some knowledge, and precise terminology is an asset under Criterion D, not a fault.
+
+@mc
+In an HL essay on Things Fall Apart, which sentence best handles an alternative interpretation?
+A. Some critics disagree with my view, but they are wrong, because the ending is obviously about colonialism.
+B. There are many interpretations of the ending, and all of them are equally valid in their own way.
+C. Although the ending can be read as simple tragedy, the Commissioner's planned book reframes it as bitter satire.
+D. Most readers will agree with my reading of the ending, so other interpretations need not be discussed.
+= C | It acknowledges a reasonable reading and then refines it with specific evidence (the Commissioner reduces Okonkwo's life to a paragraph in his book), which strengthens the argument. Dismissing, ignoring or relativising other readings avoids genuine evaluation.
+
+@mc
+Which sequence of body paragraphs is most likely to develop an HL essay's argument, as Criterion C rewards?
+A. Paragraphs that build from an established reading towards a more complex claim, each extending the one before
+B. Paragraphs that each discuss a different literary technique, arranged in alphabetical order of the technique's name
+C. Paragraphs that follow the plot from the first chapter to the last, discussing whatever happens in each section
+D. Paragraphs that each address a separate theme of the work, so that the essay covers as many ideas as possible
+= A | Development means the argument moves forward: each paragraph uses the previous claim as a step towards a more nuanced one. Plot order invites summary, technique-by-technique lists fragment the argument, and theme surveys lose focus on the line of inquiry.
+
+@mc
+A student wants to use Persepolis in the individual oral and also in the HL essay, because it is the work she knows best. What is the correct advice?
+A. She must choose one, because a work studied in the course may be used in only one of the assessment components.
+B. She may do this only if the oral is about the literary work and the essay is about its non-literary context.
+C. She may do this, provided that she uses different extracts and a different global issue in each assessment.
+D. She must choose one, because graphic memoirs count as non-literary texts and are excluded from the HL essay.
+= A | The course requires different works for different assessment components (individual oral, HL essay, Paper 2), so she must use another work for one of them. Graphic novels and memoirs can be studied as literary works.
+
+@mc
+In an HL essay on Nineteen Eighty-Four, which use of the novel's appendix on Newspeak best develops an argument?
+A. Leaving the appendix out entirely, because it is not part of the main story and so has no bearing on its meaning
+B. Using the appendix only as a glossary, to explain the meaning of invented words before analysis begins
+C. Quoting the appendix at length, because its formal style shows the student's knowledge of the whole book
+D. Arguing that its past-tense, scholarly voice implies the Party fell, which complicates the bleak ending
+= D | The appendix speaks of Newspeak as something from the past, which some readers see as a sign that the regime did not last. Using this structural choice to complicate the ending is genuine interpretation. A glossary use, long quotation or omission misses its significance.
+
+@sa 2
+A student's topic for an HL essay on Kazuo Ishiguro's Never Let Me Go is "memory". Turn it into a focused line of inquiry and explain why your version is better.
+= Award [1] for a focused, arguable question linked to an authorial choice, e.g. "How does Ishiguro use Kathy's calm, retrospective narration to show memory as a way of avoiding, rather than confronting, the truth of her situation?" Award [1] for an explanation, e.g. it names a specific choice (narration) and an arguable claim (memory as avoidance), so the essay has a clear direction and can be answered from textual evidence in 1500 words.
+
+@sa 3
+Explain why "How does Orwell show that totalitarianism is bad in 1984?" is a weak line of inquiry, and rewrite it.
+= Award [1] each for two problems: the answer is obvious and not arguable (few readers would claim the novel endorses totalitarianism); it is too broad, since "show" and "totalitarianism" do not point to any specific authorial choice; it invites a summary of the Party's methods rather than analysis.
+Award [1] for a focused rewrite, e.g. "How does Orwell use Winston's work at the Ministry of Truth to present the rewriting of records as a more lasting form of control than physical violence?"
+
+@sa 2
+A student pairs Chinua Achebe's Things Fall Apart with the online catalogue captions of an invented museum's collection of West African artefacts. Formulate a suitable global issue and explain why it fits both texts.
+= Award [1] for a focused global issue, e.g. "how the language of powerful institutions decides which cultures are presented as civilised" (accept: who controls the telling of a people's history). Award [1] for the fit: in the novel the District Commissioner plans to reduce Okonkwo's life to a paragraph in his book, while museum captions may describe artefacts in detached, classifying language that strips them of their makers' meanings; both show institutions controlling a culture's story.
+
+@sa 2
+An invented documentary photographer, Lena Okoro, has a series of black-and-white portraits of night-shift workers. Explain how a student could show a global issue through the form of these photographs, not only their content.
+= Award [1] for a formal feature, e.g. the low lighting, tight framing, the direct gaze of the subjects, the absence of colour, or the consistent series format. Award [1] for linking it to a global issue, e.g. a direct gaze and close framing demand recognition for people whose labour is usually invisible, so form itself makes the argument about unseen work.
+
+@sa 2
+A student's non-literary body of work is a series of twelve campaign posters. Explain how the student should choose the extract (of up to 40 lines) for the oral.
+= Award [1] for choosing one poster (or a representative part of the series) that shows the global issue clearly through both content and form. Award [1] for explaining that the student should then refer to other posters in the series to show how the extract is typical of, or differs from, the body of work, just as a literary extract is situated within its whole work.
+
+@sa 2
+A student writes this topic sentence in an HL essay: "In this paragraph I am going to talk about the Historical Notes in The Handmaid's Tale." Rewrite it so that it states an argument.
+= Award [1] for a claim rather than an announcement and [1] for linking it to an authorial choice and meaning, e.g. "By ending with an academic conference that jokes about Offred's account, Atwood turns the reader's attention from Gilead to the scholars who study it, suggesting that a woman's testimony can be silenced again even after the regime has fallen."
+
+@sa 2
+An oral transcript includes: "So yeah, the poem is kind of sad and the ads are kind of the same thing, like they both do the whole women thing." Explain how this affects Criterion D, and rewrite it.
+= Award [1] for the effect: informal fillers ("So yeah", "kind of", "like") and vague phrasing ("the whole women thing") make the language imprecise and inappropriate in register, which limits Criterion D. Award [1] for a precise rewrite, e.g. "Both Duffy's monologue and the advertisements present women's bodies as objects for others to judge, but where Duffy gives the woman a mocking voice, the advertisements leave her silent."
+
+@sa 2
+Explain why a strong HL essay conclusion should do more than restate the thesis.
+= A conclusion that only repeats the thesis adds nothing to the development rewarded under Criterion C [1]. A strong one synthesises what the paragraphs have shown together and considers the wider significance of the answer to the line of inquiry, e.g. what it suggests about the work's form or its relevance to readers today [1].
+
+@st 10 From topic to line of inquiry: The World's Wife
+A student wants to write an HL essay on Carol Ann Duffy's The World's Wife, a collection of dramatic monologues spoken by the wives, sisters and lovers of famous men from myth, history and stories.
+(a) The student's first idea is "women in The World's Wife". Explain why this is not yet a line of inquiry. [2]
+(b) Write a focused line of inquiry about the collection. [2]
+(c) Write a thesis that answers your line of inquiry. [2]
+(d) Outline a three-paragraph structure that develops the argument, naming the kind of evidence each paragraph would use. [4]
+= (a) It is a topic, not a question [1]; it does not name an authorial choice or an arguable claim, so the essay would risk becoming a survey of every poem [1].
+(b) Award [2] for a focused, arguable question tied to a choice, e.g. "How does Duffy use humour within the dramatic monologue form to give voice to women silenced in traditional stories?" Award [1] for a relevant but broad question.
+(c) Award [2] for a thesis that answers the question with a debatable claim, e.g. "Duffy's comic, conversational monologues turn the women from footnotes into narrators, using humour both to expose the absurdity of male myths and to make anger sound reasonable." Award [1] for a thesis that is relevant but descriptive.
+(d) Award up to [4]: [1] for each of three paragraphs with a clear, developing claim and suitable evidence, and [1] for a structure that builds rather than lists, e.g.:
+- The dramatic monologue form gives the silent figure the first-person voice (evidence: opening lines and direct address in two monologues).
+- Humour deflates the famous men (evidence: comic, everyday detail and wordplay in poems such as "Mrs Midas").
+- Humour is also a cover for loss or anger, which complicates the comic surface (evidence: shifts in tone near the end of a monologue).
+
+@st 8 Marking an HL essay paragraph
+Line of inquiry: "How does Ishiguro use Kathy's narrative voice to make the reader complicit in the students' acceptance of their fate in Never Let Me Go?"
+Paragraph: "Kathy often speaks to the reader as 'you', as if we were another carer who already knows how things work. This makes the reader feel included, and it also means that awful facts are mentioned casually, as if we should not be surprised. For example, the word 'donations' is used without explanation for a long time. The reader gets used to the word, just like the students. Ishiguro does this to show how people accept things. Also the novel is sad and the ending made me feel sad."
+(a) Identify two strengths of the paragraph. [2]
+(b) Explain one weakness under Criterion B and one under Criterion C. [2]
+(c) Explain one weakness under Criterion D. [1]
+(d) Rewrite the last two sentences so that they analyse and link back to the line of inquiry. [3]
+= (a) Any two, [1] each: an accurate and relevant observation about narrative voice (direct address to "you"); an insight into the effect on the reader (feeling included, and so implicated); a well-chosen piece of evidence ("donations") whose effect is partly explained (the reader gets used to the word, like the students).
+(b) Award [1] for a Criterion B weakness, e.g. the analysis of "donations" stops at "people accept things"; the euphemism's effect (disguising death as generosity) is not explored. Award [1] for a Criterion C weakness, e.g. the final sentence drifts from the line of inquiry into personal response, and the paragraph has no closing link to complicity.
+(c) Award [1] for one of: informal phrasing ("awful", "Also", "made me feel sad"); vague verb "show"; generalised "people" instead of a precise subject.
+(d) Award up to [3]:
+- Precise analysis of the euphemism, e.g. "donation" disguises death as an act of generosity [1].
+- Link to complicity: by adopting Kathy's vocabulary without protest, the reader repeats the students' acceptance [1].
+- Formal, precise expression, e.g. "By letting the euphemism settle into the reader's vocabulary as it has into the students', Ishiguro makes us complicit in the calm that he invites us to question." [1]
+
+@st 8 Marking part of an individual oral
+Global issue: "how institutions use uniform clothing to control individual identity". Texts: Persepolis (an extract from the opening chapter, "The Veil") and a series of advertisements by Uniformity, an invented school-uniform company.
+Transcript excerpt: "In the first panel, Marji is in a class photo, but she is cut off at the edge so we only see part of her. The girls are wearing veils and they all look the same. This shows that the veil makes them the same. In the Uniformity adverts, the children also look the same. The slogan is 'Ready for anything'. So both texts are about uniforms, which links to my global issue."
+(a) Identify one strength of the excerpt under Criterion A. [1]
+(b) Explain two ways in which the analysis could be improved under Criterion B. [4]
+(c) Rewrite the final sentence so that it links the two texts more precisely to the global issue. [3]
+= (a) Award [1] for one of: accurate reference to a key panel of the literary extract (the class photograph with Marji at the edge); identification of a relevant similarity (visual sameness) in both texts.
+(b) Award up to [4], [2] each for two improvements (a point and its explanation):
+- Analyse the framing of the panel: cutting Marji off at the edge suggests that she does not fit, or that the institution partly erases her, so the form presents resistance and exclusion, not just sameness [2].
+- Analyse the advertisements' choices (repetition of identical figures, slogan, colour, layout) and evaluate the slogan: "Ready for anything" presents conformity as empowerment, which contrasts with Satrapi's critical view [2].
+- Accept: discuss Satrapi's stark black-and-white style, which visually flattens the girls into a pattern [2].
+(c) Award up to [3]: [1] for a precise link to the global issue, [1] for comparison of the texts' perspectives, [1] for fluent expression, e.g. "Both texts present uniformity as a tool of institutional control, but whereas Satrapi frames it as something that erases the individual, pushing Marji to the edge of the frame, the advertisements celebrate it as readiness, inviting parents to see conformity as a gift."
+
+@st 8 Building an oral outline
+A student's global issue is "the pressure on young people to present a perfect version of themselves online". The literary work is a novel in which a teenage narrator keeps a secret diary alongside her public social media account; the non-literary body of work is a series of social media posts by an invented teenage influencer, Jaz Reyes.
+(a) Rewrite the global issue so that it is more precise about how the pressure is presented. [2]
+(b) Write four bullet points (of the ten allowed) for the outline, using short prompts rather than full sentences. [4]
+(c) Explain how the student should use the outline during the oral. [2]
+= (a) Award [2] for a precise reformulation that names the process or tension, e.g. "the gap between the curated self that young people perform online and the private self they hide" (accept: how social media rewards performed happiness over honest feeling). Award [1] for a reformulation that is clearer but still broad.
+(b) Award [1] per relevant, concise bullet (maximum [4]), e.g.:
+- Intro: GI, curated versus private self; both texts.
+- Novel extract: diary voice (fragments, honesty) versus captions; contrast in register.
+- Jaz's posts: filters, hashtags, repeated smiling poses; what is cropped out.
+- Synthesis: both expose the cost of performance; the novel critiques it, the posts reproduce it.
+Do not award full sentences intended to be read aloud.
+(c) Award [1] for using the outline only as a prompt to keep the structure (glancing at it, not reading from it). Award [1] for speaking from knowledge of the texts, using the clean (unannotated) copies of the two extracts to point to specific details.
+
+@st 10 Structuring an HL essay
+Line of inquiry: "How does Atwood use the structure of The Handmaid's Tale to question who has the authority to tell history?"
+A student has written four paragraph plans in this order:
+- P1: The Historical Notes: the conference treats Offred's story as an academic puzzle.
+- P2: Offred admits she is reconstructing events and sometimes gives more than one version.
+- P3: Background on the history of women's rights in the 1980s.
+- P4: The alternation of "Night" sections with daytime sections shows Offred's private time.
+(a) Identify the paragraph that is least relevant to the line of inquiry and explain why. [2]
+(b) Suggest a more effective order for the remaining paragraphs and justify it. [3]
+(c) Write an introduction (three sentences) that includes a thesis. [3]
+(d) Explain how the essay could evaluate, not only analyse, Atwood's structural choices. [2]
+= (a) P3 [1], because general historical background does not analyse the novel's structure or address authority over history; it risks using words that should go on analysis [1].
+(b) Award [1] for a logical order, e.g. P4, P2, P1, and up to [2] for justification: it begins with the novel's large-scale structure (private "Night" sections where Offred controls her story) [1], moves to her admitted reconstructions (her authority is unstable even in her own telling), and ends with the Historical Notes, where authority passes to male academics, the most complex point and the natural climax [1].
+(c) Award up to [3]: [1] for brief, relevant context about the work, [1] for naming the line of inquiry's focus (structure and authority over history), [1] for an arguable thesis, e.g. "Atwood builds the novel so that Offred's fragile, self-correcting testimony is finally framed and judged by a scholarly epilogue, suggesting that the greatest threat to a silenced woman's story may be the authorities who later claim to explain it."
+(d) Award up to [2]: judging how well a choice works and for whom, e.g. the epilogue's shift in tone is jarring, which is effective because it makes the reader resist the professor's jokes [1]; but it may also seem to undercut the emotional power of Offred's ending, a cost the essay could weigh [1].

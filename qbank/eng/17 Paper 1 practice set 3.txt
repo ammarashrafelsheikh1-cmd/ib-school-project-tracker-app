@@ -1,0 +1,355 @@
+title: Paper 1 practice set 3: guided textual analysis
+subject: IB English A: Language and Literature HL · Paper 1
+note: Four new original non-literary texts (a podcast transcript, a charity fundraising email, a museum wall panel and a newspaper obituary). All people, places and organisations are invented. Each text has comprehension and analysis questions and one full guiding-question task; the last task marks a sample paragraph against the Paper 1 criteria.
+intro: Name the text type first, then ask how its conventions are used or bent: a transcript imitates sound, an email manages clicks, a panel guides the eye, an obituary follows a formula.
+intro: Purpose and audience drive everything: who is meant to read or hear this, and what should they think, feel or do afterwards?
+intro: For multimodal texts, analyse the interplay of layout, image and words, not each element in isolation.
+intro: Paper 1 HL criteria (20 marks per analysis): A understanding and interpretation 5, B analysis and evaluation 5, C focus and organisation 5, D language 5.
+intro: Evaluate as well as analyse: how well does a choice serve the purpose, and for whom might it work less well?
+
+@text Text 13: Transcript extract from a podcast about people who work at night
+**After Hours** · Episode 41: "The Last Bus" · Transcript, 04:10 to 09:55
+[The transcript page shows the podcast's logo, a crescent moon inside a coffee cup, above a play button and three links: "Subscribe", "Share", "Support the show".]
+[SOUND: rain on a windscreen; the hiss of bus doors opening.]
+JUNE (host): It's two forty in the morning, and I'm sitting in the front seat of the N7, the last night bus out of the city centre. The heating is broken. The driver, Desmond, has offered me his spare scarf. I've accepted it. Desmond, how long have you been driving this route?
+DESMOND: Nineteen years. Nineteen years of nights. My wife says I've been married to the N7 longer than to her. She's not wrong.
+JUNE: [laughs] And who rides the last bus?
+DESMOND: Everyone the city forgets. Cleaners going home. Nurses coming off a double shift. Kitchen porters who smell of onions and bleach. Students who've had, let's say, a big evening. And sometimes people who just don't want to be in their flat, you know? They ride to the end and back. Two pounds forty for an hour of warm and light.
+JUNE: Do you talk to them?
+DESMOND: If they want. Most nights, no. You learn to read the way someone sits down. Shoulders up here, they want to be left alone. Coat open, they want a chat.
+[SOUND: the bus indicator ticking.]
+JUNE: Is there a night you remember?
+DESMOND: [pause] There was a lad, maybe seventeen, Christmas Eve. Got on at the hospital stop with a carrier bag and didn't say where he was going. Rode the whole route three times. Third time round I stopped at the depot, made two teas in the canteen, brought one back. He drank it. Didn't say a word. At six he got off at the hospital again. [pause] I hope it was good news.
+[MUSIC: a soft piano theme fades in under the voices.]
+JUNE: I've been thinking about that tea all week. We spend so much time talking about the people who run cities: the mayors, the planners, the money. But at this hour, a city is run by people like Desmond, who notice.
+[MUSIC: the theme rises, then cuts.]
+JUNE: After Hours is made possible by listeners like you. If tonight's episode kept you company, you can keep us company. Head to the "Support" link. Even the price of a bus ticket helps.
+[SOUND: doors hiss shut.]
+DESMOND: Last stop, everyone. Mind how you go.
+
+@text Text 14: Fundraising email from a volunteer mountain rescue charity
+[Email header. From: Ash Ridge Mountain Rescue. Subject line: "Sam was 40 minutes from hypothermia". Preview text: "This is what your £15 did on a Tuesday night in February."]
+Hi Elena,
+At 9.52 p.m. on 11 February, my phone buzzed on the kitchen table. A walker called Sam had slipped on the north path above Corrie Lake. Broken ankle. No signal on his own phone. His friend had run two miles downhill to find one bar of reception.
+By 10.20 I was in my boots. So were eleven other volunteers: a plumber, two teachers, a vet, a retired postwoman and a seventeen-year-old trainee who had been doing her homework when the call came. None of us is paid. All of us went.
+We found Sam at 12.35 a.m. His lips were blue. His voice was slow. The team doctor said afterwards that he had perhaps forty minutes before hypothermia set in properly. We wrapped him in a casualty bag, warmed him, splinted his leg by headtorch and carried him down 600 metres of frozen scree on a stretcher. It took four hours.
+Sam is fine now. He sent us a photo last week: his cast covered in signatures, and a card that said "You are my favourite strangers."
+Here is the part I'd rather not write. Every rescue like Sam's costs us around £900 in fuel, kit and replacement equipment. We receive no government funding. The stretcher we used that night is fourteen years old, and the casualty bag has been patched twice.
+[Button, bright orange, full width: **Keep the stretcher moving: donate £15**]
+[Beneath it, a small grey text link: "Choose a different amount"]
+£15 buys a casualty bag liner. £40 fuels the Land Rover for a night callout. £120 trains a new volunteer in first aid.
+You've walked these hills, Elena, or you wouldn't be on this list. Maybe you've never needed us. I hope you never will. But if you do, we'll come. We always come.
+Thank you for reading this far.
+Mari Lewis
+Volunteer team leader, Ash Ridge Mountain Rescue
+P.S. Sam asked me to add: "Tell them the stretcher's comfier than it looks. Just about."
+[Footer in small grey type: Registered charity. You are receiving this email because you signed up at the Corrie Lake car park. Unsubscribe | Update preferences]
+
+@text Text 15: Wall panel and object label from a local history museum exhibition
+[Layout: A tall panel printed on pale grey board. At the top, a black-and-white photograph fills the full width: about thirty women and girls stand in rows in front of a brick mill wall, in long aprons, some with shawls over their heads. Most look straight at the camera; nobody smiles. A girl in the front row, perhaps twelve years old, holds a wooden bobbin. A thin red circle has been printed around her face.]
+Headline, large serif capitals: **SHE IS NOT IN THE ACCOUNTS**
+Kettle Bridge Mill, 1907. The mill's ledgers, now held in this museum, record every bale of cotton bought, every yard of cloth sold and every broken loom repaired. They record wages paid to "hands": 312 of them that year, listed by number, not name.
+They do not record her.
+We know her name only because, in 1979, a woman called Ada Brindle, then aged eighty-four, recorded an interview for the town's oral history project. Shown this photograph, she pointed to the girl with the bobbin and said:
+"That's me. I'd started that March. You weren't meant to be in the picture if you were a half-timer, so I stood at the front where they couldn't miss me."
+Half-timers were children who spent half the day at school and half in the mill. Ada worked from six in the morning until half past twelve, then went to lessons, "too tired to hold a pencil".
+[A small speaker grille is set into the panel beside the quotation, with a brass button labelled "Press to hear Ada".]
+[At the foot of the panel, a box in deep red, headed **Your turn**:] Who in your family worked with their hands? What did they make? Whose names are missing from the records you know? Write it on a card and pin it to the wall opposite. We will add your stories to our archive.
+[Object label beside a glass case containing a wooden bobbin:] **Bobbin, beech wood, c. 1900. Kettle Bridge Mill. Donated by the Brindle family, 1981.** *Ada kept this bobbin all her life. Her granddaughter told us it sat on the kitchen windowsill, "where she could see it from the sink".*
+
+@text Text 16: Obituary from a regional newspaper
+**Dorothy "Dot" Kettering, 1938–2026** · School crossing patrol officer who stopped traffic for 41 years
+[A small photograph shows an elderly woman in a fluorescent yellow coat and white peaked cap, holding a round STOP sign on a pole above her head like a trophy. She is laughing.]
+Dot Kettering, who has died aged 87, stopped the traffic on Mill Lane, outside St Anne's Primary School, more than 150,000 times between 1971 and 2012, by her own careful count. She stopped buses, lorries, a funeral procession (with apologies) and, on one occasion in 1984, a herd of escaped cows. Nobody ever argued with her twice.
+Born in Hartwell in 1938, the youngest of six, Dorothy Ann Pike left school at fourteen to work in a bakery. She married Frank Kettering, a bus mechanic, in 1959. When their youngest started school, she answered an advertisement for a "lollipop lady" because, she said, "the hours suited and I liked the hat."
+She stayed for four decades. She learnt the names of almost every child, and later the names of their children. She kept a tin of boiled sweets in her coat pocket for scraped knees and bad mornings. She knitted woolly hats for any pupil whose ears looked cold, and confiscated, then returned, an impressive number of conkers.
+Generations remember her catchphrase. When a driver crept forward, Dot would lift her sign, plant her feet and announce, to the delight of everyone on the pavement, "I can wait all day, love. Can you?"
+In 2003 she was invited to the town hall to receive a long-service award. She asked whether the reception could be held after 3.30, "because the children don't cross themselves".
+Frank died in 2010. Two years later, after a minor fall on ice, Dot finally retired. On her last afternoon, the pupils of St Anne's lined both sides of Mill Lane and held up hand-painted signs that read THANK YOU DOT. Traffic stopped for ten minutes. Nobody complained.
+She is survived by her three children, eight grandchildren and four great-grandchildren, and by thousands of adults in Hartwell who still look both ways because she told them to.
+A funeral will be held at St Anne's Church on Friday 18 December at 11 a.m. Instead of flowers, the family asks mourners to donate a woolly hat to the school's winter coat appeal.
+
+@mc
+In Text 13, what is the main effect of June's opening description ("The heating is broken. The driver, Desmond, has offered me his spare scarf. I've accepted it.")?
+A. The detail of the scarf reveals that June is unprepared and unprofessional, which makes Desmond the more reliable narrator.
+B. The short sentences give objective facts about the bus company's poor maintenance, preparing for a complaint about public transport.
+C. The present tense and small physical details place the listener beside June on the bus, while the scarf hints at Desmond's kindness.
+D. The past-tense narration signals that the episode is a reconstruction, so the listener knows the events have been dramatised.
+= C | The present tense ("I'm sitting") creates immediacy, and the concrete sensory details make the setting vivid for a listener who cannot see it. The scarf quietly characterises Desmond before he speaks. The broken heating is atmosphere rather than a complaint, and the narration is in the present tense, not the past.
+
+@mc
+In Text 13, Desmond answers "Everyone the city forgets" and then lists "Cleaners going home. Nurses coming off a double shift. Kitchen porters who smell of onions and bleach." What does this list mainly achieve?
+A. A list in order of income, moving from the lowest-paid to the highest-paid night workers to show the city's inequality
+B. A series of minor sentences that gives faces to the "forgotten" passengers and makes their unseen night labour concrete
+C. Technical vocabulary from public transport that establishes Desmond's expertise and authority as a professional driver
+D. A set of negative stereotypes about night workers that June challenges in her closing reflection on the city
+= B | The fragments build a cumulative portrait, and sensory details such as "onions and bleach" make the workers vivid. The list supports Desmond's claim that these people are overlooked. It is not ordered by pay, uses everyday rather than technical words, and is affectionate rather than stereotyping.
+
+@mc
+In Text 13, what does Desmond's comment "Shoulders up here, they want to be left alone. Coat open, they want a chat" mainly reveal?
+A. His impatience with passengers, whom he judges quickly so that he can avoid talking to most of them
+B. His belief that the night bus is unsafe, so he must watch every passenger closely for signs of danger
+C. A practised, attentive reading of body language that supports June's later claim that he "notice[s]"
+D. A joke at the expense of the students who have had "a big evening" earlier in the same answer
+= C | The parallel structure sounds like a rule learnt over years, and it shows sensitivity to unspoken needs. This prepares for the Christmas Eve anecdote and June's final judgement. Nothing suggests impatience or fear, and the comment refers to all passengers, not the students.
+
+@mc
+In Text 13, the cue "[MUSIC: a soft piano theme fades in under the voices.]" appears just after the Christmas Eve anecdote. What is its main function?
+A. It marks the start of the sponsorship message, telling listeners that the interview has now finished.
+B. It covers a gap in the recording where the rain and traffic noise became too loud to hear the speakers.
+C. It signals a shift from anecdote to reflection and gives the moment an emotional, slightly elegiac weight.
+D. It shows that the story of the teenager was invented, as fictional scenes are usually scored with background music.
+= C | Transcripts record sound cues because music shapes the listener's response. The piano enters as June moves from Desmond's story to her own reflection on who "runs" cities, so it underlines the emotion of the unresolved story. The support appeal comes later, after the theme "cuts".
+
+@mc
+In Text 13, June's appeal says "If tonight's episode kept you company, you can keep us company." Which description is most accurate?
+A. An example of hyperbole that exaggerates how much the podcast depends on the generosity of its listeners
+B. A rhetorical question that invites the listener to judge whether the episode was good enough to deserve their payment
+C. A parallel structure that reverses the roles of listener and podcast, presenting a donation as returning a favour
+D. A shift into a formal, legal register that is required for any request for money from an audience
+= C | The repeated phrase "keep ... company" swaps subject and object, so the listener moves from receiver to giver. This turns a financial request into reciprocal friendship, in keeping with the episode's theme of company at night. It is a statement, not a question, and it is neither exaggerated nor formal.
+
+@sa 2
+In Text 13, explain the effect of the two "[pause]" markers in Desmond's Christmas Eve anecdote.
+= The first pause suggests that the memory is still painful or that he is choosing whether to share it, which signals that the story matters [1]. The second, before "I hope it was good news", creates silence around the unknown outcome, inviting listeners to share his uncertainty and care for a stranger [1].
+
+@sa 2
+In Text 13, explain how humour is used in Desmond's first answer about his nineteen years on the route.
+= The joke that he has been "married to the N7 longer than to her" uses hyperbole and personification of the bus to make him warm and likeable [1]. The dry "She's not wrong" shows self-awareness and acknowledges the cost of night work to family life, so the humour also hints at sacrifice [1].
+
+@sa 2
+In Text 13, explain why the transcript ends with Desmond's line "Last stop, everyone. Mind how you go." rather than with June's appeal.
+= Ending with Desmond returns the focus to the night worker rather than the podcast's finances, and the sound of the doors frames the episode as one complete journey [1]. "Mind how you go" is a caring everyday phrase addressed to "everyone", which includes the listeners and so extends his care to them, reinforcing the theme of quiet kindness [1].
+
+@st 10 Guiding question for Text 13
+Guiding question: How does the podcast create a sense of intimacy between the speakers and the listener?
+(a) Identify the purpose of the episode and its likely audience. [2]
+(b) Write a thesis statement that answers the guiding question. [2]
+(c) Outline three body paragraphs: for each, give a rich idea and one supporting reference. [3]
+(d) Evaluate the decision to place the request for support immediately after June's reflection. [3]
+= (a) Purpose: to celebrate and make visible the people who work at night, and to sustain the podcast through listener support (accept: to entertain and move) [1]. Audience: regular podcast listeners, possibly people who listen late at night or who work unusual hours themselves [1].
+(b) Award [2] for a clear thesis naming method and purpose, e.g. "Through present-tense scene-setting, an unhurried anecdote and carefully placed sound, the episode draws listeners into the warm, confiding space of a night bus, turning a stranger's quiet kindness into an argument about who really holds a city together." Award [1] for a thesis that names the intimacy without method or purpose.
+(c) Award [1] per paragraph with a rich idea and a valid reference, e.g.:
+- The listener is placed inside the scene: "I'm sitting in the front seat", the shared scarf, sound cues of rain and doors.
+- Desmond's voice creates trust through humour and attentiveness: "married to the N7"; "Shoulders up here".
+- Silence and music turn an anecdote into a shared emotional moment: "[pause]", the two teas, the piano theme.
+(d) Award up to [3]:
+- The placement exploits the emotional high point: listeners moved by the tea story may be more willing to give [1].
+- The wording ("kept you company", "the price of a bus ticket") echoes the episode, so the appeal feels part of the story rather than an interruption [1].
+- Evaluation: effective for loyal listeners, but some may feel that Desmond's story is being used to raise money; ending with his line partly restores the focus on him [1].
+
+@mc
+In Text 14, what is the main purpose of the subject line "Sam was 40 minutes from hypothermia"?
+A. To give the recipient a neutral summary of the email's contents, following the formal conventions of charity reports
+B. To use a named person and an alarming, precise detail to create urgency so that the recipient opens the email
+C. To warn the recipient about the dangers of walking near Corrie Lake in winter without suitable clothing
+D. To show that the charity's rescue failed, so that the reader feels guilty about not donating sooner
+= B | In an inbox the subject line competes with many others, so it must earn the click. A specific name and number create human interest and suspense. The tone is dramatic rather than neutral, the email is not a safety warning, and the rescue succeeded.
+
+@mc
+In Text 14, the volunteers are listed as "a plumber, two teachers, a vet, a retired postwoman and a seventeen-year-old trainee". What is the main effect?
+A. It shows that the charity employs a wide range of professionals, each one paid according to their specialist skill.
+B. It suggests that the team lacks proper medical training, which explains the need to fund new courses.
+C. It stresses that rescuers are ordinary members of the community, which makes their unpaid effort more admirable.
+D. It introduces the characters who will later explain the costs of the rescue in their own words.
+= C | The everyday jobs (and the trainee leaving her homework) make the volunteers relatable, and "None of us is paid. All of us went." uses antithesis to underline their commitment. The team includes a doctor, they are unpaid, and none of them speaks again in the email.
+
+@mc
+In Text 14, why does the writer give exact times ("9.52 p.m.", "By 10.20", "12.35 a.m.")?
+A. To create the precision of a rescue log, building credibility and a sense of suspense through the long night
+B. To show that the volunteers were slow to respond, which the email then admits and apologises for
+C. To help the reader check the charity's records against official emergency reports from the same evening
+D. To meet a legal requirement that charities must report the timing of every callout to their donors
+= A | The timestamps sound like a factual record, which makes the account believable (ethos and logos), and the passing hours build tension before Sam is found. The response was fast, and there is no suggestion that readers are meant to check records or that the times are legally required.
+
+@mc
+In Text 14, what is the main function of the sentence "Here is the part I'd rather not write."?
+A. It apologises for the length of the email and prepares the reader for its conclusion, the thanks and the sign-off.
+B. It reveals that Sam's recovery was less complete than the earlier paragraph suggested to the reader.
+C. It introduces criticism of the government, which the writer blames for the danger on the mountain.
+D. It marks a turn from story to request, presenting the appeal as reluctant and honest to win the reader's trust.
+= D | The sentence works as a hinge between the narrative and the "ask". By admitting discomfort with asking for money, the writer seems candid rather than pushy, which builds ethos before the costs are listed. The mention of government funding is a fact about income, not an attack.
+
+@mc
+In Text 14, what is the main persuasive effect of "£15 buys a casualty bag liner. £40 fuels the Land Rover for a night callout. £120 trains a new volunteer in first aid."?
+A. It shows that the charity spends most of its money on vehicles rather than on the care of injured walkers.
+B. It turns abstract sums into concrete objects and actions, letting donors picture what their own gift would do.
+C. It lists the full cost of Sam's rescue, so that readers can see exactly how the £900 was spent that night.
+D. It suggests that only large donations are useful, which pressures readers to give more than they planned.
+= B | Linking each amount to a tangible result makes giving feel effective and manageable, and the low first figure matches the button's suggested £15. The items do not add up to £900, the list does not emphasise vehicles, and the smallest gift is presented as worthwhile.
+
+@sa 2
+In Text 14, explain the effect of addressing the reader by name ("Hi Elena", "You've walked these hills, Elena").
+= Direct, personalised address creates the impression of a personal letter rather than a mass mailing, building intimacy [1]. The second use links the reader to the hills and to people like Sam, implying that she could need the team herself and so has a personal stake in giving [1].
+
+@sa 2
+In Text 14, explain how the layout of the donation button and the link beneath it guides the reader.
+= The bright orange, full-width button makes the suggested £15 gift the most visible and easiest action, and its wording ("Keep the stretcher moving") links the gift to the story [1]. The small grey "Choose a different amount" link offers flexibility without competing for attention, so the default is likely to be chosen [1].
+
+@sa 3
+In Text 14, explain how the writer uses Sam's own words (the card and the P.S.) to support the appeal.
+= Award up to [3]:
+- Sam's card ("my favourite strangers") offers a grateful survivor's testimony, which is more persuasive than the charity praising itself [1].
+- The phrase captures the paradox of help from people he did not know, encouraging the reader to become another such stranger [1].
+- The humorous P.S. ends on warmth rather than guilt; postscripts are often read first or remembered, so it leaves a positive, human final impression [1].
+
+@st 10 Guiding question for Text 14
+Guiding question: How does the email attempt to persuade its reader to donate?
+(a) Identify two conventions of the fundraising email and explain the function of each. [2]
+(b) Write a thesis statement that answers the guiding question. [2]
+(c) Explain how the structure of the email (story, problem, request) contributes to its persuasive effect. [3]
+(d) Evaluate whether the email's emotional appeal risks becoming manipulative. [3]
+= (a) Any two, [1] each with function: subject line and preview text (to win the click); personalised greeting (to simulate a personal letter); a single prominent call-to-action button (to make giving easy); tiered donation amounts (to make gifts concrete); sign-off from a named individual (to humanise the charity); P.S. (often read first; ends on a memorable note); footer with unsubscribe link (to meet legal and trust expectations).
+(b) Award [2] for a clear thesis with method and purpose, e.g. "By turning a single night's rescue into a suspenseful first-person narrative before revealing the charity's precarious finances, Lewis makes the reader feel both the drama of the rescue and their own power to sustain it." Award [1] for a thesis that names persuasion without method.
+(c) Award up to [3]:
+- The narrative comes first, so the reader is emotionally invested in Sam before money is mentioned [1].
+- The problem (no government funding, an old stretcher, a patched bag) is withheld until after the happy ending, so it arrives as an unexpected threat to future rescues [1].
+- The request follows at once, offering the reader a clear, small action that resolves the tension the structure has created [1].
+(d) Award up to [3]:
+- Recognition of emotional techniques: a life-threatening subject line, "His lips were blue", the implication that Elena might need rescue herself [1].
+- Counterweight: the claims are specific and checkable, the tone is honest ("I'd rather not write"), and humour lightens the pressure [1].
+- Judgement, e.g. the email is persuasive rather than manipulative because the emotion matches a real need and the reader is offered a free choice of amount, though the "40 minutes" framing deliberately heightens anxiety [1].
+
+@mc
+In Text 15, the headline reads "SHE IS NOT IN THE ACCOUNTS". Which reading is most precise?
+A. "Accounts" refers only to the mill's financial ledgers, which the panel praises for their complete and careful accuracy.
+B. "Accounts" means both ledgers and the stories told about the past, so her absence is historical as well as clerical.
+C. "She" refers to the museum's curator, who is admitting that her research has left gaps in the exhibition.
+D. "She" refers to every woman in the photograph, none of whom was ever employed or paid by the mill.
+= B | The pun widens the claim: the girl is missing from the ledgers and from history's "accounts" of the mill. The unexplained pronoun "she" also creates intrigue that the red circle answers. The panel criticises the ledgers rather than praising them, and the workers were paid "hands", just not named.
+
+@mc
+In Text 15, what is the main effect of placing "They do not record her." as a separate one-sentence paragraph?
+A. It isolates her absence after a long list of what was recorded, contrasting counted objects with an uncounted person.
+B. It suggests that the museum has lost the mill's records for 1907, which is why her name could not be found.
+C. It creates a neutral, factual tone that balances the emotional and personal language used throughout the rest of the panel.
+D. It introduces a new topic, the oral history project, which is unrelated to the ledgers described before it.
+= A | The preceding sentence lists bales, yards and looms in a careful tricolon. The short paragraph that follows lands like a verdict, exposing values that measured goods precisely but reduced people to "hands". The records survive, and the sentence links the ledgers to the oral history rather than changing the subject.
+
+@mc
+In Text 15, why is the word "hands" placed in quotation marks?
+A. To show that "hands" was a technical term for the looms, as opposed to the people who actually worked at them
+B. To indicate that the word is slang that visitors from outside the town might not otherwise understand
+C. To mark a quotation from Ada Brindle's interview, in which she described the other workers in the mill
+D. To quote the mill's own term for workers, a synecdoche the museum distances itself from as dehumanising
+= D | "Hands" reduces workers to the part of them the mill needed. The quotation marks attribute the term to the ledgers and signal critical distance, which fits the panel's argument that the records erased individuals. The word does not come from Ada, and it refers to people, not machines.
+
+@mc
+In Text 15, what does Ada's remark "so I stood at the front where they couldn't miss me" most strongly suggest?
+A. That the mill owners wanted the youngest workers at the front so that visitors would admire the children
+B. That Ada was unhappy to be photographed and tried to hide behind the adult workers in the back rows
+C. That Ada was confused about the rules and did not realise she was breaking them on the day of the photograph
+D. That even as a child Ada asserted her presence, which makes her later absence from the records more ironic
+= D | Half-timers were not meant to appear in the picture, so standing at the front was an act of defiance. The irony is that her face survives in the photograph while her name is missing from the ledgers. The quotation shows a deliberate choice, not confusion or a wish to hide.
+
+@sa 2
+In Text 15, explain the function of the red circle printed around the girl's face.
+= It directs the visitor's eye from a uniform, anonymous group to one individual, which visually performs the panel's act of recovery [1]. The red links the photograph to the red "Your turn" box, connecting Ada's rescued story to the stories the visitor is invited to add [1].
+
+@sa 2
+In Text 15, explain how the "Your turn" section changes the visitor's role.
+= The direct questions and imperatives ("Write it", "pin it") move visitors from passive viewers to contributors [1]. Asking "Whose names are missing from the records you know?" applies the panel's point about erasure to visitors' own families, and the promise to add stories to the archive suggests that history is still being written and that ordinary people belong in it [1].
+
+@sa 3
+In Text 15, explain how the object label for the bobbin develops the panel's purpose.
+= Award up to [3]:
+- The first, catalogue-style line (material, date, provenance) follows museum conventions and gives the object official status [1].
+- The italic second part shifts to a personal register: the bobbin was kept "all her life", showing that work defined her identity [1].
+- The granddaughter's detail ("where she could see it from the sink") places the object in domestic, everyday life and suggests continuing labour and memory, so a tool once counted in ledgers becomes a treasured family relic [1].
+
+@st 10 Guiding question for Text 15
+Guiding question: How does the panel recover the voice of an individual from history?
+(a) Identify the panel's purpose and its intended audience. [2]
+(b) Write a thesis statement that answers the guiding question. [2]
+(c) Analyse how the panel uses contrast between official records and personal testimony. [3]
+(d) Evaluate the use of the audio button ("Press to hear Ada") in a written exhibition panel. [3]
+= (a) Purpose: to inform visitors about child and women's labour at the mill and to challenge whose lives count in historical records (accept: to invite visitors to contribute their own family histories) [1]. Audience: museum visitors of all ages, including local families whose ancestors may have worked in the mill [1].
+(b) Award [2] for a clear thesis, e.g. "By juxtaposing the mill's impersonal ledgers with Ada Brindle's defiant spoken memory, the panel exposes how official records erase working people and then invites visitors to complete the work of remembering." Award [1] for a thesis without method or purpose.
+(c) Award up to [3]:
+- Records are presented through lists and numbers ("every bale", "312 of them", "by number, not name") [1].
+- Testimony is given in Ada's own colloquial voice ("That's me", "too tired to hold a pencil"), quoted at length [1].
+- The juxtaposition makes the reader value memory over measurement, and the photograph mediates between them, since it was taken by the mill but reinterpreted through Ada's words [1].
+(d) Award up to [3]:
+- The button lets visitors hear Ada's actual voice, adding authenticity and emotion that print cannot give [1].
+- It reinforces the theme of voice literally: the person absent from the ledgers now "speaks" in the museum [1].
+- Evaluation: highly effective for engagement and accessibility, although some visitors may not press it, so the written quotation must stand on its own; the panel wisely provides both [1].
+
+@mc
+In Text 16, the opening paragraph lists the vehicles Dot stopped: "buses, lorries, a funeral procession (with apologies) and ... a herd of escaped cows". What is the main effect?
+A. A list that moves into comic surprise, setting an affectionate, humorous tone that is unusual for an obituary
+B. A climax of increasingly serious dangers that presents crossing patrol work as one of the town's most hazardous jobs
+C. A formal record of the traffic incidents in her career, taken from the school's official health and safety reports
+D. A criticism of drivers in Hartwell, who are shown as disrespectful towards a woman doing an important job
+= A | The list starts with ordinary traffic and ends with bathos ("a herd of escaped cows"), while "(with apologies)" adds gentle comedy and shows her tact. The tone is celebratory, not alarmed or critical, and the details are anecdotal rather than official.
+
+@mc
+In Text 16, Dot asks for the award reception to be held after 3.30, "because the children don't cross themselves". Which technique is most clearly used?
+A. A pun on "cross", which joins her dry humour to her refusal to put an honour before her daily duty
+B. An oxymoron that contrasts children and adults, showing that she preferred children's company
+C. A euphemism for the danger of road accidents, used to avoid upsetting readers of the obituary
+D. A rhetorical question that challenges the town hall's decision to honour her during school hours
+= A | "Cross themselves" means both crossing the road unaided and making the sign of the cross, a joke that fits a church funeral notice later. The remark shows her priorities: the children come before a civic award. It is a statement, not a question, and it is not an oxymoron or a euphemism.
+
+@mc
+In Text 16, Dot says she took the job because "the hours suited and I liked the hat". How does this quotation contribute to the obituary?
+A. It shows that she never took the job seriously, which the obituary then contrasts with her later dedication.
+B. It undercuts any grand heroic framing with her own modest, wry voice, making her more real and likeable.
+C. It reveals that she was forced into the work by poverty, which introduces a serious social criticism.
+D. It explains her long-service award, which was given mainly for her careful care of the uniform.
+= B | Practical, self-mocking reasons let Dot speak for herself and keep the tribute grounded. Her forty-one years of service then show how much she gave to an apparently modest job. The quotation is humorous rather than dismissive, and nothing suggests poverty or that the award concerned her uniform.
+
+@mc
+In Text 16, how does the final sentence of the "survived by" paragraph adapt the conventions of an obituary?
+A. It replaces the list of relatives with a list of the schools and charities she supported during her career.
+B. It names the people who are organising the funeral, as the family has asked the newspaper to provide this detail.
+C. It ends the obituary with a formal request for privacy, which is the expected final element of the genre.
+D. It extends the conventional list of family survivors to the whole town, presenting her lessons and habits as a living legacy.
+= D | Obituaries normally list surviving family. Adding "thousands of adults in Hartwell who still look both ways because she told them to" adapts the formula to suggest that her influence lives on in everyday behaviour. The family is still listed, and the sentence is neither a request for privacy nor a list of organisers.
+
+@sa 2
+In Text 16, explain how the photograph complements the written obituary.
+= Holding the STOP sign "like a trophy" visually presents her work as an achievement worth celebrating [1]. Her laughter and bright uniform match the warm, humorous tone of the text and resist the solemnity usually expected of an obituary photograph [1].
+
+@sa 2
+In Text 16, explain the effect of the phrase "confiscated, then returned, an impressive number of conkers".
+= The interrupted structure ("confiscated, then returned") creates comic timing and reveals that her strictness was always softened by kindness [1]. The mock-official tone of "an impressive number" gently exaggerates a trivial matter, which shows the writer's affection and the small, everyday scale of her influence [1].
+
+@sa 3
+In Text 16, explain how the description of Dot's last afternoon echoes earlier parts of the obituary.
+= Award up to [3]:
+- The pupils' hand-painted signs reverse the roles: the children now hold signs for her, as she once held her STOP sign for them [1].
+- "Traffic stopped for ten minutes" echoes her life's work of stopping traffic, now done in her honour [1].
+- "Nobody complained" echoes "Nobody ever argued with her twice", creating a circular structure and suggesting that her authority has become the town's affection [1].
+
+@st 10 Guiding question for Text 16
+Guiding question: How does the writer celebrate an ordinary life?
+(a) Identify two conventions of the obituary that the writer follows. [2]
+(b) Write a thesis statement that answers the guiding question. [2]
+(c) Analyse how the writer uses Dot's own words to characterise her. [3]
+(d) Evaluate how effectively the final paragraph (the funeral notice) concludes the obituary. [3]
+= (a) Any two, [1] each: name and dates in the heading; a subheading summarising her significance; age at death; birth, family background and career in roughly chronological order; marriage; "survived by" list of relatives; funeral arrangements.
+(b) Award [2] for a clear thesis, e.g. "Through comic anecdote, Dot's own wry voice and a structure that ends with the whole town honouring her, the obituary presents a lollipop lady's routine work as a quiet form of heroism and community care." Award [1] for a thesis that names celebration without method.
+(c) Award up to [3]:
+- Her reason for taking the job ("I liked the hat") is modest and funny [1].
+- Her catchphrase ("I can wait all day, love. Can you?") shows firmness delivered with humour and the warmth of a local idiom [1].
+- The pun "the children don't cross themselves" shows wit and priorities; quoting her lets readers hear her voice and keeps the tribute personal rather than formal [1].
+(d) Award up to [3]:
+- The notice fulfils the conventional final element (time, place, date) [1].
+- The request for woolly hats instead of flowers echoes her knitting for cold pupils, so her care continues after death [1].
+- Evaluation: an effective, understated ending that turns mourning into action and keeps the focus on the children, though it is so brief that its significance depends on the reader remembering the earlier detail [1].
+
+@st 10 Marking a sample paragraph against the Paper 1 criteria
+A student writes the following body paragraph in answer to the guiding question for Text 14 ("How does the email attempt to persuade its reader to donate?").
+"The email uses lots of persuasive techniques. Firstly it uses times like 9.52 p.m. and 12.35 a.m. Then it uses a list of jobs, a plumber, two teachers, a vet. There is also a button which is orange. Orange is a bright colour which grabs your attention. Also Sam says 'You are my favourite strangers' which is pathos. This makes the reader want to donate. In conclusion the email is very persuasive."
+(a) Identify two strengths of the paragraph. [2]
+(b) Explain two weaknesses in relation to Criterion B (analysis and evaluation). [2]
+(c) Explain one weakness in relation to Criterion C (focus and organisation) and one in relation to Criterion D (language). [2]
+(d) Rewrite the paragraph's opening so that it begins with a topic sentence built around a rich idea, followed by one analysed reference. [4]
+= (a) Any two, [1] each: it refers to relevant features from the text; the references are accurate; it identifies an appeal (pathos); it attempts to link a feature to the reader (the button "grabs your attention").
+(b) Award [1] each for two of: the paragraph spots features without explaining their effects (the times and the list are named but not analysed); effects are generic ("makes the reader want to donate"); there is no evaluation of how well a choice works; the label "pathos" replaces analysis of how the card works on the reader.
+(c) Award [1] for a Criterion C weakness, e.g. there is no controlling idea, so the paragraph is a list ("Firstly... Then... Also"); "In conclusion" is misplaced inside a body paragraph. Award [1] for a Criterion D weakness, e.g. a comma splice in "a list of jobs, a plumber"; informal register ("lots of", "grabs your attention", "you"); vague verb "uses" repeated.
+(d) Award up to [4]:
+- A topic sentence with a rich idea linked to the guiding question, e.g. "Lewis first makes the reader live through the rescue minute by minute, so that the request for money arrives as the natural sequel to a story the reader already cares about." [1]
+- An embedded reference [1].
+- Analysis of a specific effect, e.g. "the clipped timestamps, '9.52 p.m.' and 'By 10.20', mimic a rescue log, lending the account the credibility of a record while the passing hours build suspense" [1].
+- Accurate, formal expression with a precise analytical verb (e.g. mimics, lends, foregrounds) [1].

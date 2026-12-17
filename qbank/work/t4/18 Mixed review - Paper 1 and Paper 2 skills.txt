@@ -1,0 +1,280 @@
+title: Mixed review: Paper 1 and Paper 2 skills
+subject: IB English A: Language and Literature HL · Paper 1 and Paper 2 skills
+note: A revision set that mixes both exam papers. Paper 1 items use short original extracts (all people and organisations are invented). Paper 2 items use A Doll's House and The Things They Carried and focus on ideas, structure and authorial choices; quotations are kept to a few words because translations and editions differ.
+intro: Paper 1 (HL): two unseen non-literary texts, one guided analysis of each, 2 hours 15 minutes; each analysis is marked out of 20 (A 5, B 5, C 5, D 5).
+intro: Paper 2: one comparative essay on two literary works studied, from a choice of four general questions, 1 hour 45 minutes; marked out of 30 (A 10, B 10, C 5, D 5).
+intro: In both papers, the same chain earns marks: a precise claim, a short reference, the authorial choice, its effect, and its link to purpose or meaning.
+intro: In Paper 2, references to the works can be close paraphrase with precise placement (act, scene, story title) as well as brief quotation.
+
+@mc
+A company statement reads: "We regret that some customers may have experienced inconvenience as a result of a temporary interruption to services." Which choices most reduce the company's apparent responsibility?
+A. Inclusive first-person plural pronouns that share the blame with customers, who are treated as partners in the problem
+B. Abstract nouns with no stated agent, plus hedged modality, which blur who caused the problem and how serious it was
+C. A series of imperatives that instruct customers how to respond to the problem, which shifts attention to their actions
+D. Hyperbolic adjectives that exaggerate the company's regret, so readers will not notice the factual details of the fault
+= B | "An interruption" is a nominalisation that hides who interrupted what, while "some", "may have" and "temporary" shrink the scale of the harm. "We" refers only to the company, there are no imperatives, and the adjectives are muted rather than hyperbolic.
+
+@mc
+A text is headed "FOR IMMEDIATE RELEASE", quotes the managing director of an invented bakery chain in the third person, ends with "ENDS" and then gives "Notes to editors" with contact details. Who is its primary audience?
+A. Journalists and editors, who may reuse its wording in news coverage that then reaches the public
+B. Shareholders, who need the figures it contains in order to vote at the company's annual general meeting
+C. Customers in the bakery's shops, who are expected to read it on posters while queueing for their bread
+D. The company's own staff, who receive it as an internal memo about new working practices in the bakery
+= A | These are the conventions of a press release. Pre-written quotations and "Notes to editors" are designed to make the story easy for journalists to publish, so the public is only the secondary, indirect audience.
+
+@mc
+A medicine leaflet says: "You should drink plenty of water. You must not drive after taking this medicine. You might feel drowsy." What is the main effect of the different modal verbs?
+A. They grade obligation and likelihood, so the reader can tell a firm safety rule from advice and a possible side effect.
+B. They show that the leaflet was written by several authors, each with a different and inconsistent writing style.
+C. They create a friendly, conversational tone that encourages the reader to ignore the more serious medical warnings.
+D. They make every instruction equally strong, so the reader treats water, driving and drowsiness as the same level of risk.
+= A | "Must not" signals a non-negotiable prohibition, "should" a recommendation and "might" a possibility. The variation is deliberate and helps the reader prioritise. It does not equalise the instructions or reveal several authors.
+
+@mc
+A head teacher's speech at a prize-giving says: "You did this. You stayed late, you rewrote, you rehearsed. And now we, as a school, get to celebrate." What does the shift from "you" to "we" achieve?
+A. It shows that the head teacher is taking personal credit for the students' work, which undermines the speech's sincerity.
+B. It distances the head teacher from the students, emphasising the formal authority that separates staff from pupils.
+C. It addresses the parents instead of the students, who are now spoken about rather than directly to in the second half.
+D. It credits the students' individual effort first, then folds that achievement into shared pride for the whole community.
+= D | The repeated "you" and the tricolon of verbs give the students ownership of the work. The move to "we, as a school" broadens the celebration without taking the credit away, because the effort has already been attributed to them.
+
+@mc
+A charity poster shows a girl of about nine looking directly out at the viewer, unsmiling, above the words "Look at me." What is the main effect of combining the direct gaze with this text?
+A. The gaze and the text together suggest that the girl is angry with the charity for using her photograph without consent.
+B. The gaze offers the girl as an object for calm contemplation, while the text adds a gentle, decorative caption.
+C. The gaze shows that the girl is a professional model, which the text confirms so the poster does not appear dishonest.
+D. The gaze makes a demand on the viewer, and the imperative anchors it, so looking away feels like refusing responsibility.
+= D | A subject who looks directly at the viewer creates a "demand" image that sets up a relationship. The imperative "Look at me" voices that demand, turning the act of viewing into a moral test. Nothing in the poster suggests modelling or a complaint against the charity.
+
+@mc
+A bank replies to a customer's public complaint on social media: "Oh no, that's not the vibe we want! Pop us a DM and we'll sort it, Chris." Why does a large institution adopt this register?
+A. To simulate a personal, friendly relationship (synthetic personalisation) and move the dispute out of public view
+B. To follow the formal conventions of financial communication, which regulators require for all replies to customers
+C. To show that the complaint is not taken seriously, so other customers will be discouraged from complaining publicly
+D. To imitate the customer's own angry tone, which shows that the bank fully agrees with the details of his complaint
+= A | Informal phrasing ("Oh no", "vibe", "Pop us a DM") and the first name make a corporation sound like a friendly individual. Asking for a direct message also moves an embarrassing complaint out of public view. The register is the opposite of formal financial language, and it is friendly rather than dismissive or angry.
+
+@mc
+A feature article opens: "The first thing you notice about Harlow Street is the smell of bread. The last thing you notice, if you stay long enough, is that nobody here can afford it." What is the main effect of this opening?
+A. It sets up a comic contrast that the rest of the article will develop into a light-hearted guide to the street's bakeries
+B. It gives a neutral sensory description that establishes the setting before the article turns to its main topic later on
+C. It uses parallel structure to set a warm sensory image against economic hardship, signalling the article's real focus
+D. It uses a rhetorical question to ask readers why bread has become so expensive in the area over recent years
+= C | "The first thing ... The last thing" frames the two sentences as a pair, so the comforting smell of bread is undercut by the revelation of poverty. The turn suggests that the article will look beneath appearances. The opening is not a question, and the twist is serious rather than comic.
+
+@mc
+A campaign leaflet states: "Nearly one in three teenagers sleeps less than seven hours a night." A rival leaflet, using the same survey, states: "More than two-thirds of teenagers sleep seven hours or more." What best explains the difference?
+A. One of the leaflets has made an arithmetic error, as the two figures cannot both describe the same survey.
+B. The two leaflets used different age ranges, so their figures cannot be compared with each other at all.
+C. Each leaflet frames the same data to suit its purpose, foregrounding either the problem or the reassurance.
+D. The second leaflet is more objective because larger proportions are always more reliable than smaller ones.
+= C | If just under a third sleep less than seven hours, just over two-thirds sleep seven or more, so the claims are consistent. The choice of which group to mention, and of "nearly" or "more than", is a framing decision. Neither figure is more objective simply because it is larger.
+
+@mc
+A climate charity's advertisement reads: "In 2050, this classroom will be underwater. The children in it today will be thirty." What is the main effect of the future tense here?
+A. It shows that the problem has already been solved, so the reader is invited to feel relief rather than concern about the future.
+B. It presents a prediction as a certainty and links it to children who exist now, making a distant threat feel personal and close.
+C. It creates a playful, science-fiction tone that encourages readers to treat the advertisement as entertainment, not argument.
+D. It hedges the claim carefully, so that the charity cannot be accused of exaggerating the evidence about rising sea levels.
+= B | "Will be" leaves no room for doubt, and the second sentence ties the abstract date to real children, so the reader imagines their adult lives. The tense is categorical rather than hedged, and the tone is serious rather than playful or relieved.
+
+@mc
+A school newsletter piece begins: "Our Year 9 bake sale raised a record sum, despite the great Flapjack Shortage of 3.15 p.m." and ends: "The money will buy a wheelchair-accessible ramp for the library, so that every student can finally get through its front door." Which best describes the shift in tone?
+A. From formal and impersonal to chatty and informal, to make the final request for donations feel more relaxed
+B. From sincere and purposeful to sarcastic, suggesting that the writer doubts the ramp will ever actually be built
+C. From angry and critical to calm and grateful, after the writer complains about the poor organisation of the sale
+D. From light-hearted and mock-heroic to sincere and purposeful, so the humour gives way to the reason for fundraising
+= D | Capitalising "the great Flapjack Shortage" treats a trivial event in a mock-epic style, while the ending is earnest: "every student" and "finally" reveal an inclusion issue. The humour engages readers before the serious purpose. There is no anger, request or sarcasm.
+
+@sa 2
+A council letter states: "Mistakes were made in the handling of your complaint." Rewrite the sentence so that the council takes clear responsibility, and explain the difference in effect.
+= Award [1] for an accountable rewrite, e.g. "We made mistakes when we handled your complaint." Award [1] for the explanation: the original agentless passive hides who made the mistakes and avoids blame, whereas the active voice with "we" names the council as the agent, which accepts responsibility and is likely to sound more sincere to the complainant.
+
+@sa 3
+A school prospectus says: "Our students don't just learn; they lead." Explain who the implied reader of this sentence is and how the sentence positions that reader.
+= Award up to [3]:
+- The implied reader is an ambitious parent (or prospective student) who wants more than academic results [1].
+- The structure "don't just ... ; they ..." dismisses ordinary learning as insufficient and raises "lead" as the higher goal, so the reader is positioned to want that extra value [1].
+- The alliteration and brevity make the claim slogan-like and memorable, and the confident present tense presents leadership as a guaranteed outcome rather than a hope [1].
+
+@sa 2
+The back cover of an invented novel prints three short review quotations in bold ("Unputdownable", "A triumph", "I wept on the train") above the blurb. Explain the persuasive function of these quotations.
+= They provide social proof and borrowed authority: approval from reviewers stands in for the publisher's own claims, which a reader would trust less [1]. Their brevity and variety (one critical judgement, one superlative, one personal emotional reaction) promise both quality and an emotional experience, and their placement above the blurb means they are read first [1].
+
+@sa 2
+An open letter from a youth climate group is headed "Dear Planet, We're Sorry." Explain how the writers use the conventions of a letter for persuasive effect.
+= The salutation addresses the planet as a person, which personifies it as a wronged friend and makes environmental damage feel like a personal betrayal [1]. Because open letters are written for public readers rather than the named addressee, the apology also implicates the reader, who is included in "We" and invited to share responsibility [1].
+
+@st 10 Analysing an app-store listing
+[An app-store page. At the top, a square icon: a single white ripple on a deep blue background. App name: **Stillwater: Sleep and Calm**. Rating: 4.8 stars (12,400 reviews). A row of five screenshots shows a dark-blue interface with a slowly expanding circle labelled "Breathe in", a moonlit lake, and a progress screen reading "7-day streak!".]
+Description: Your mind has a thousand tabs open. Stillwater helps you close them. Guided breathing in under 3 minutes. Sleep stories read by soothing voices. Gentle reminders that it's okay to rest. Trusted by over 2 million people who finally sleep through the night.
+[Banner in bright orange: **50% off annual plan: offer ends in 3 days!**]
+(a) Identify two conventions of an app-store listing and explain the function of each. [2]
+(b) Explain how the first two sentences construct a problem and present the app as its solution. [3]
+(c) Analyse how one visual element supports the app's brand identity. [2]
+(d) Evaluate the effect of the orange banner on the listing's overall message. [3]
+= (a) Any two, [1] each with function: icon (instant brand recognition); star rating and number of reviews (social proof); screenshots (preview of the experience); feature list in short phrases (quick scanning); time-limited offer (conversion).
+(b) Award up to [3]:
+- The metaphor of "a thousand tabs open" turns anxiety into a familiar digital image of overload [1].
+- Second-person address ("Your mind") makes the reader recognise the problem as their own [1].
+- The next sentence completes the metaphor ("helps you close them"), so the app appears to fit the problem exactly; its brevity enacts the calm it promises [1].
+(c) Award up to [2]: e.g. the single white ripple on deep blue suggests still water disturbed only gently [1], so colour and image connote calm, depth and simplicity, matching the name "Stillwater" [1]. Accept analysis of the expanding breathing circle or the moonlit lake.
+(d) Award up to [3]:
+- The banner's bright orange and countdown create urgency and pressure [1].
+- This clashes with the calm blue palette and the promise that "it's okay to rest", revealing the commercial motive behind the soothing language [1].
+- Evaluation: the banner may raise sales among readers already persuaded, but an alert reader may find the contradiction undermines the brand's credibility; the "streak" screenshot adds to the tension between calm and compulsive use [1].
+
+@st 8 Comparing two headlines
+Two invented news websites report the same event: a town council's vote to close a public swimming pool and replace it with a car park.
+Headline 1: "Council Votes to Close Riverside Pool as Repair Costs Soar"
+Headline 2: "Parking Before Paddling: Council Drains Town's Last Pool"
+(a) Identify one difference in register between the two headlines. [2]
+(b) Explain how each headline frames the council's decision. [4]
+(c) Suggest which headline is more likely to appear on a site with a campaigning, local-interest identity, and justify your answer. [2]
+= (a) Headline 1 uses a neutral, formal news register (plain verbs, factual cause) [1]; Headline 2 uses a playful, tabloid-style register with alliteration and wordplay [1].
+(b) Award up to [4]:
+- Headline 1 presents the closure as a reasoned response to external pressure: "as Repair Costs Soar" supplies a financial justification [1], and the council is the agent of a routine democratic act ("Votes") [1].
+- Headline 2 frames the decision as a misplaced priority: the alliterative "Parking Before Paddling" sets cars against children's leisure [1], and the verb "Drains" makes the council actively destructive, while "Last Pool" adds a sense of irreversible loss [1].
+(c) Headline 2 [1], because its evaluative wordplay and emphasis on loss suit a site that takes the community's side and wants readers to share or act on the story; Headline 1's neutrality suits a site that wants to appear impartial [1].
+
+@mc
+For the Paper 2 question "Discuss how two works present the body as a way of expressing what cannot be said", which pairing of moments is most useful?
+A. Kristine's arrival in Act 1 and the narrator's return to Vietnam with his daughter in "Field Trip"
+B. Torvald reading his letters in his study and Jimmy Cross reading Martha's letters in the title story
+C. Nora's frantic tarantella in Act 2 and the young girl's dance among the ruins of her burned village in "Style"
+D. Dr Rank's visiting cards and the lists of weights that the soldiers carry through the jungle in the title story
+= C | Both dances express terror or grief that the dancer cannot put into words: Nora is desperate to delay Torvald's discovery, and the girl dances amid the ruins of her home. Reading letters, arriving or returning, and objects or lists do not focus on the body as expression.
+
+@mc
+Which comparison of the festive settings in the two works is most precise?
+A. Both works use a national holiday to unite characters in shared celebration, which resolves their conflicts by the end.
+B. Both festivals are presented purely as historical background and have little bearing on the characters' inner lives.
+C. Ibsen's Christmas and the Fourth of July in "Speaking of Courage" both set public festivity against private crisis.
+D. In both works, the festive season is presented mainly through humour, lightening the tone of the darker scenes.
+= C | Nora's anxiety grows through the Christmas holiday, and Norman Bowker circles the lake alone while his town celebrates the nation, so in both cases a communal ritual sharpens a character's isolation. The festivals are thematically central, they do not resolve conflict, and they create irony rather than comic relief.
+
+@mc
+For the question "How do two works present characters at a moment of decision?", which pairing offers the strongest comparison of form?
+A. Nora's exit, staged live with no narrator, and the narrator's hindsight about his hesitation on the Rainy River
+B. Torvald's fantasy of rescuing Nora from danger and the soldiers' different stories about Curt Lemon's death
+C. The returned bond that Torvald burns in Act 3 and the pebble that Martha sends Jimmy Cross in the title story
+D. Dr Rank's farewell visit in Act 3 and the narrator's later return to the field where Kiowa died
+= A | Both moments place a character at a threshold (the hall door, the river near the Canadian shore), but Ibsen stages the decision directly in front of the audience while O'Brien narrates it years later with hindsight and shame. That difference in form gives a strong comparative point. The other pairings are not decisions, or they compare objects and fantasies.
+
+@mc
+Which sentence compares authorial choices, not just content, in an essay on how the works present labour?
+A. Ibsen hides Nora's copying offstage and lets her reveal it in a proud confession, while O'Brien itemises the soldiers' labour.
+B. Nora works hard copying documents at night, and the soldiers also work hard carrying heavy equipment through the jungle.
+C. Both Nora and the soldiers have to work very hard, which shows that work is an important topic in each of the two literary works.
+D. The soldiers' work in Vietnam is far more physically dangerous than Nora's work, which is mainly secret and indoors.
+= A | It names what each writer does (keeping the work offstage and revealing it through confession; cataloguing labour in the title story's lists) and so invites analysis of effect. The other sentences compare what characters do, or simply judge which work is harder.
+
+@mc
+A student wants to argue that, in The Things They Carried, memory arrives in fragments rather than as a continuous story. Which story's structure gives the most direct support?
+A. "On the Rainy River", which follows one summer as a sustained confession
+B. "Speaking of Courage", which follows one man's drive around a single lake
+C. "The Ghost Soldiers", which follows a single revenge plot to its conclusion
+D. "Spin", which moves between short, loosely connected episodes and memories
+= D | "Spin" is built from brief, disconnected memories (some funny, some cruel) and the narrator's comments on remembering, so its form enacts the claim. The other stories are mostly sustained, continuous narratives.
+
+@mc
+In "Spin", the narrator describes himself as forty-three years old and a writer, long after the war. What does this present-day vantage point mainly establish?
+A. That the narrator has fully recovered from the war, so the stories can be told with calm, detached objectivity
+B. That the stories are set in the 1980s, so the war in Vietnam is only an imagined backdrop to the events described
+C. That the war persists in the present, and that writing is the narrator's ongoing way of living with its memory
+D. That the narrator is too young to remember the war clearly, so his account of events must be treated as rumour
+= C | The gap between the war and the moment of writing frames the collection as an act of remembering. The memories keep returning, so the past is unfinished, and storytelling is shown as a way of living with it rather than a sign of recovery or distance.
+
+@mc
+What do the endings of Act 1 and Act 2 of A Doll's House have in common?
+A. Each act ends with Torvald alone on stage, reflecting on his position at the bank and his worries about money.
+B. Each act ends by exposing Nora's private dread to the audience, so tension rises while Torvald remains unaware.
+C. Each act ends with a letter being delivered, after which Krogstad leaves the house for the rest of the evening.
+D. Each act ends with Nora leaving the house through the hall door, which anticipates the final exit of Act 3.
+= B | Act 1 closes on Nora's terror after Torvald's remarks about deceitful mothers, and Act 2 on her calculation of the hours she has left before she runs to him. Both use dramatic irony to build suspense towards the play's crisis. Nora's exit through the hall door is reserved for the very end of the play.
+
+@mc
+Among the Christmas presents Nora buys in Act 1 are a sword for one son and a doll for her daughter. What does this detail most strongly suggest?
+A. That Nora is a careless spender who buys expensive gifts to impress the neighbours, as Torvald fears
+B. That the gendered roles of the Helmer household are already being passed on to the next generation
+C. That the children are much older than they appear, as they still play with toys rather than study
+D. That Nora secretly wishes her sons to become soldiers, which links the play to the theme of war
+= B | The gifts prepare the boys for action and the girl for the role of a "doll", which links to Nora's later realisation that she has been a doll-child and a doll-wife. The detail is about social roles rather than extravagance or a wish for war.
+
+@mc
+Which thesis best answers "To what extent are characters in two works responsible for their own suffering?"
+A. Nora and the soldiers suffer a lot, and both works show suffering in many different and interesting ways.
+B. Characters in both works are completely responsible for their suffering, because they make bad choices.
+C. Both works suggest that suffering is caused entirely by society, so the characters bear no responsibility.
+D. Both works grant their characters choices, yet frame them within marriages, wars and codes they did not make.
+= D | A "to what extent" question needs a qualified judgement. The strongest thesis accepts some responsibility while showing how social structures (marriage, war, honour) limit choice. The absolute positions ignore nuance, and the remaining thesis restates the topic without an argument.
+
+@sa 2
+Explain how the Fourth of July setting creates irony in "Speaking of Courage".
+= The national holiday celebrates American freedom and military pride, but Norman Bowker, a returned soldier, is isolated, unable to speak about the war and stuck circling the lake [1]. The town's holiday celebrations contrast with his private trauma, which suggests that the nation celebrates war in the abstract while ignoring the veterans who carry its cost [1].
+
+@sa 2
+Explain the effect of Ibsen juxtaposing Nora's private calculation of her remaining hours with her cheerful reply to Torvald at the end of Act 2.
+= The audience sees Nora's despair (she believes she has only a short time before disgrace or death) and then immediately watches her play the happy "skylark", so dramatic irony exposes her performance [1]. The abrupt switch shows how practised her role-play has become and builds suspense for Act 3, because the audience knows what Torvald does not [1].
+
+@sa 2
+Explain how "Style" could be used in a Paper 2 essay on how people respond to suffering they cannot put into words.
+= The girl dances among the ruins rather than speaking or weeping, so the dance becomes a wordless response to loss that the soldiers cannot interpret [1]. Azar's mockery of the dance and its rebuke by another soldier show the different ways the men respond to suffering they cannot understand, which an essay could link to silence and performance in the other work (accept a valid link to Nora's tarantella) [1].
+
+@sa 3
+Compare how O'Brien uses the structure of the list in the title story and the fragmented structure of "Spin".
+= Award up to [3]:
+- In the title story, lists of items and weights create an inventory that makes the physical and emotional burdens concrete and cumulative [1].
+- In "Spin", short episodes and memories follow one another without a clear sequence, mimicking the random way memories return [1].
+- Comparison: both resist a single linear narrative, but the title story's list imposes order and control on chaos, while "Spin" admits that memory cannot be controlled; together they show storytelling as both organising and surrendering to the past [1].
+
+@sa 3
+A student writes: "In A Doll's House, Ibsen says that all women should leave their husbands." Explain two problems with this sentence and rewrite it.
+= Award [1] each for two problems: it treats a character's choice as the author's direct message ("Ibsen says"); it overgeneralises ("all women") and ignores the play's ambiguity, such as Nora's uncertain future and Kristine's choice to marry again; it ignores the dramatic form, since the play shows rather than instructs.
+Award [1] for a qualified rewrite, e.g. "By ending with Nora's departure, Ibsen invites his audience to question whether a marriage built on inequality and performance can be called a real marriage at all."
+
+@st 10 Planning a Paper 2 essay: duty and desire
+Question: "Discuss how two works you have studied present the conflict between duty and desire."
+(a) Identify the key terms of the question and explain how you would interpret "duty" so that it applies to both works. [2]
+(b) Write a comparative thesis that answers the question. [2]
+(c) Outline three body-paragraph units. For each, give a comparative topic sentence and one reference from each work. [3]
+(d) Evaluate which work presents the conflict as more open to resolution, with reasons. [3]
+= (a) Key terms: "conflict", "duty", "desire", "present" (authorial choices) [1]. "Duty" should be read broadly as obligations imposed by others or by society (to husband, children, reputation, country, comrades), not only legal duty [1].
+(b) Award [2] for a comparative, arguable thesis that names authorial choices, e.g. "While Ibsen stages the conflict between duty and desire as a slow awakening that ends in a decisive act, O'Brien presents it as a wound that is never resolved and can only be retold, suggesting that the duties imposed by war leave no clean choice." Award [1] for a thesis that addresses both works without method or contrast.
+(c) Award [1] per valid unit, e.g.:
+- Duty imposed by others: Nora's role as wife and mother, and Torvald's insistence on it in the final scene; the narrator's sense of duty to his town in "On the Rainy River".
+- Desire suppressed by duty: Kristine's earlier marriage for money to support her family; Jimmy Cross's love for Martha set against his responsibility for his men.
+- Redefining duty: Nora's claim of a duty to herself; the narrator's sense of duty to the dead through storytelling in "The Lives of the Dead" or "Notes".
+(d) Award up to [3]:
+- A judgement, e.g. A Doll's House is more open to resolution because Nora acts and leaves [1].
+- A reason from one work, e.g. the door suggests a new beginning, although her future is uncertain [1].
+- A reason from the other, e.g. in The Things They Carried the narrator's choice to go to war is retold with shame decades later, so the conflict persists in memory; accept the opposite judgement if well argued [1].
+
+@st 8 Marking a Paper 2 paragraph against the criteria
+A student writes the following paragraph in answer to "How do two works you have studied present the burden of the past?"
+"In A Doll's House Nora has a secret from the past which is that she borrowed money. She forged her father's signature to get it. Krogstad finds out and blackmails her. This is a burden for her. In The Things They Carried there are many burdens, for example the soldiers carry lots of things and Jimmy Cross carries letters from Martha. At the end he burns them. So both books show the burden of the past."
+(a) State the four Paper 2 criteria and their maximum marks. [2]
+(b) Explain two weaknesses of the paragraph under Criterion B (analysis and evaluation). [2]
+(c) Explain one weakness of the paragraph under Criterion C (focus and organisation). [1]
+(d) Rewrite the opening two sentences so that they make a comparative point about authorial choice. [3]
+= (a) Award [2] for all four correct, [1] for two or three: A knowledge, understanding and interpretation (10); B analysis and evaluation (10); C focus and organisation (5); D language (5).
+(b) Award [1] each for two of: the paragraph narrates plot rather than analysing authorial choices; it never explains how form (drama, retrospective narration, repetition) presents the burden; the comparison is only of content ("both books show"); there is no evaluation of effect or significance.
+(c) Award [1] for one of: there is no comparative topic sentence or controlling idea; the two works are treated in separate blocks with only a final "so both"; the Things They Carried material drifts from the burden of the past to present burdens (equipment), losing focus on the question.
+(d) Award up to [3]:
+- A comparative claim about authorial choice [1].
+- Accurate references to both works [1].
+- A clear link to "the burden of the past" [1].
+e.g. "Both writers make the past a pressure that grows over time, but Ibsen does this through a hidden debt that is revealed step by step through letters and visitors, whereas O'Brien makes the reader carry the past with the narrator by retelling the same deaths in story after story."
+
+@st 8 Choosing a Paper 2 question
+In an exam, a student who has studied A Doll's House and The Things They Carried sees these four questions:
+- Q1: "Discuss how two works use setting to explore confinement."
+- Q2: "How do two works present the relationship between truth and storytelling?"
+- Q3: "In what ways do two works use humour, and to what effect?"
+- Q4: "Compare how two works present the end of a relationship."
+(a) Explain which question is least suitable for this pair of works, and why. [2]
+(b) Choose the question you consider best suited to the pair and justify your choice with reference to both works. [3]
+(c) For your chosen question, identify one significant difference between the works that would keep your essay from becoming a list of similarities. [3]
+= (a) Award [1] for a reasonable choice and [1] for justification, e.g. Q3 is least suitable because humour is limited in A Doll's House (accept Rank's ironic wit and the comedy of Nora's macaroons, but these are slight), so the essay would be unbalanced; accept Q4 with the argument that the end of a relationship is less central to The Things They Carried, if the justification is clear.
+(b) Award [1] for a choice and up to [2] for justification with reference to both works, e.g. Q2: Nora's lies and the performance that sustains her marriage, and Torvald's illusions [1]; O'Brien's metafiction, "story-truth" versus "happening-truth" and the stories that admit to being invented [1]. Accept Q1 (the single room; the field, the platoon, the hometown lake) or Q4 (the Helmers' marriage; Martha and Jimmy Cross, Linda) if well supported.
+(c) Award up to [3] for a precise difference linked to form and meaning, e.g. for Q2: in A Doll's House lies are exposed and truth becomes the basis for Nora's freedom [1]; in The Things They Carried invention is defended as a way to reach a deeper truth [1]; so Ibsen treats fiction within the play as a trap, while O'Brien treats fiction as a means of truth-telling and healing [1].

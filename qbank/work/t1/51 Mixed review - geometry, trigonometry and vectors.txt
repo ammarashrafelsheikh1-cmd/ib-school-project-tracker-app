@@ -1,0 +1,303 @@
+title: Mixed review: geometry, trigonometry and vectors
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: Exam-style questions across Topic 3: 3D geometry, triangle trigonometry, radian measure, identities and equations, circular models, and (AHL) vectors, lines and planes. Questions marked (AHL) go beyond SL. Angles in degrees to 1 decimal place, other inexact answers to 3 significant figures. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given.
+intro: Arc length $l=r\theta$ and sector area $A=\dfrac12r^{2}\theta$ with $\theta$ in radians; segment area $\dfrac12r^{2}(\theta-\sin\theta)$.
+intro: Sine rule $\dfrac{a}{\sin A}=\dfrac{b}{\sin B}$ (watch for the ambiguous case); cosine rule $a^{2}=b^{2}+c^{2}-2bc\cos A$; area $\dfrac12ab\sin C$.
+intro: Double angles: $\sin2\theta=2\sin\theta\cos\theta$, $\cos2\theta=1-2\sin^{2}\theta=2\cos^{2}\theta-1$; (AHL) $\tan2\theta=\dfrac{2\tan\theta}{1-\tan^{2}\theta}$ and the compound angle identities.
+intro: (AHL) $\mathbf{a}\cdot\mathbf{b}=\lvert\mathbf{a}\rvert\lvert\mathbf{b}\rvert\cos\theta$; $\lvert\mathbf{a}\times\mathbf{b}\rvert=\lvert\mathbf{a}\rvert\lvert\mathbf{b}\rvert\sin\theta$ is the area of a parallelogram; a plane is $\mathbf{r}\cdot\mathbf{n}=\mathbf{a}\cdot\mathbf{n}$.
+intro: (AHL) The angle $\phi$ between a line with direction $\mathbf{d}$ and a plane with normal $\mathbf{n}$ satisfies $\sin\phi=\dfrac{\lvert\mathbf{d}\cdot\mathbf{n}\rvert}{\lvert\mathbf{d}\rvert\lvert\mathbf{n}\rvert}$.
+
+@mc
+[No calculator] A sector of a circle has perimeter $20$ cm and area $24\ \text{cm}^{2}$. Its angle $\theta$ radians satisfies $\theta<2$. Find $\theta$.
+A. $\dfrac23$
+B. $\dfrac43$
+C. $\dfrac83$
+D. $3$
+= B | $2r+r\theta=20$ and $\dfrac12r^{2}\theta=24$ give $\dfrac12r(20-2r)=24$, so $r^{2}-10r+24=0$ and $r=4$ or $6$. $r=4$ gives $\theta=3$, which breaks the condition $\theta<2$; $r=6$ gives $\theta=\dfrac{8}{6}=\dfrac43$. $\dfrac23$ divides the arc length $8$ by the diameter, and $\dfrac83$ uses $r^{2}\theta$ for the area without the half.
+
+@mc
+(AHL) Find the angle between the line $\mathbf{r}=\begin{pmatrix}1\\0\\-2\end{pmatrix}+\lambda\begin{pmatrix}1\\2\\2\end{pmatrix}$ and the plane $2x-y+2z=7$.
+A. $26.4^\circ$
+B. $63.6^\circ$
+C. $116.4^\circ$
+D. $153.6^\circ$
+= A | $\mathbf{d}\cdot\mathbf{n}=2-2+4=4$ and $\lvert\mathbf{d}\rvert=\lvert\mathbf{n}\rvert=3$, so $\sin\phi=\dfrac49$ and $\phi=26.4^\circ$. $63.6^\circ$ is the angle between the line and the normal, and $116.4^\circ$ and $153.6^\circ$ are obtuse supplements, but the angle between a line and a plane lies between $0^\circ$ and $90^\circ$.
+
+@mc
+(AHL) [No calculator] Given that $\sin x=\dfrac13$ and $\dfrac{\pi}{2}<x<\pi$, find the exact value of $\tan2x$.
+A. $-\dfrac{4\sqrt2}{7}$
+B. $-\dfrac{\sqrt2}{2}$
+C. $-\dfrac{4\sqrt2}{9}$
+D. $\dfrac{4\sqrt2}{7}$
+= A | $\cos x=-\dfrac{2\sqrt2}{3}$ in the second quadrant, so $\tan x=-\dfrac{1}{2\sqrt2}=-\dfrac{\sqrt2}{4}$ and $\tan2x=\dfrac{-\frac{\sqrt2}{2}}{1-\frac18}=-\dfrac{4\sqrt2}{7}$. The positive value takes $\cos x>0$, $-\dfrac{4\sqrt2}{9}$ is $\sin2x$, and $-\dfrac{\sqrt2}{2}$ is $2\tan x$ without the denominator.
+
+@mc
+[Calculator] In triangle $ABC$, $AB=10$ cm, $BC=7$ cm and $\hat{A}=40^\circ$. Find the largest possible size of angle $\hat{B}$.
+A. $26.7^\circ$
+B. $66.7^\circ$
+C. $73.3^\circ$
+D. $113.3^\circ$
+= C | $\sin C=\dfrac{10\sin40^\circ}{7}=0.918$, so $C=66.7^\circ$ or $113.3^\circ$; both are possible since $40^\circ+113.3^\circ<180^\circ$. Then $B=73.3^\circ$ or $26.7^\circ$, and the larger is $73.3^\circ$. $26.7^\circ$ is the other case, and $66.7^\circ$ and $113.3^\circ$ are the possible sizes of $\hat{C}$, not $\hat{B}$.
+
+@mc
+(AHL) [No calculator] Find the area of the triangle with vertices $A(1,0,2)$, $B(3,1,0)$ and $C(0,2,1)$.
+A. $1$
+B. $\dfrac{5\sqrt2}{2}$
+C. $5\sqrt2$
+D. $25$
+= B | $\overrightarrow{AB}\times\overrightarrow{AC}=\begin{pmatrix}2\\1\\-2\end{pmatrix}\times\begin{pmatrix}-1\\2\\-1\end{pmatrix}=\begin{pmatrix}3\\4\\5\end{pmatrix}$, with magnitude $5\sqrt2$, so the area is $\dfrac{5\sqrt2}{2}$. $5\sqrt2$ is the area of the parallelogram, $25$ halves $\lvert\cdot\rvert^{2}=50$, and $1$ halves the scalar product $2$.
+
+@mc
+[No calculator] How many solutions does $2\cos^{2}x+3\sin x=3$ have for $0\leq x\leq2\pi$?
+A. $1$
+B. $2$
+C. $3$
+D. $4$
+= C | Using $\cos^{2}x=1-\sin^{2}x$: $2\sin^{2}x-3\sin x+1=0$, so $\sin x=\dfrac12$ or $\sin x=1$. These give $x=\dfrac{\pi}{6},\ \dfrac{5\pi}{6}$ and $x=\dfrac{\pi}{2}$: three solutions. $4$ wrongly counts two solutions for $\sin x=1$, and $2$ keeps only the $\sin x=\dfrac12$ solutions.
+
+@mc
+[Calculator] A cuboid measures $6$ cm by $4$ cm by $3$ cm, with the $6\times4$ face as its base and vertical edges of length $3$ cm. Find the angle between a space diagonal of the cuboid and a vertical edge that it meets.
+A. $22.6^\circ$
+B. $53.1^\circ$
+C. $63.4^\circ$
+D. $67.4^\circ$
+= D | The diagonal of the base is $\sqrt{36+16}=\sqrt{52}$, so $\tan\theta=\dfrac{\sqrt{52}}{3}$ and $\theta=67.4^\circ$. $63.4^\circ$ and $53.1^\circ$ use a single base edge ($6$ or $4$) instead of the base diagonal, and $22.6^\circ$ is the angle between the diagonal and the base.
+
+@sa 6
+(AHL) [No calculator] The lines $L_1$ and $L_2$ have equations $\mathbf{r}=\begin{pmatrix}1\\2\\0\end{pmatrix}+\lambda\begin{pmatrix}1\\-1\\2\end{pmatrix}$ and $\mathbf{r}=\begin{pmatrix}1\\-1\\3\end{pmatrix}+\mu\begin{pmatrix}2\\1\\1\end{pmatrix}$.
+(a) Show that the lines intersect, and find the point of intersection. [4]
+(b) Find the acute angle between the lines. [2]
+= (a) $1+\lambda=1+2\mu$, $2-\lambda=-1+\mu$, $2\lambda=3+\mu$ M1
+Solving two equations: $\lambda=2$, $\mu=1$ A1
+Check in the third equation, e.g. $2(2)=3+1$ R1
+Point $(3,\,0,\,4)$ A1
+(b) $\cos\theta=\dfrac{2-1+2}{\sqrt6\sqrt6}=\dfrac12$ M1
+$\theta=60^\circ$ $\left(\dfrac{\pi}{3}\right)$ A1
+
+@sa 6
+[Calculator] A boat leaves harbour $H$ and sails $12$ km on a bearing of $050^\circ$ to a buoy $B$. It then sails $8$ km on a bearing of $160^\circ$ to a point $P$.
+(a) Show that $\hat{HBP}=70^\circ$. [1]
+(b) Find the distance $HP$. [2]
+(c) Find the bearing of $P$ from $H$. [3]
+= (a) The bearing of $H$ from $B$ is $230^\circ$, and $230^\circ-160^\circ=70^\circ$ R1 AG
+(b) $HP^{2}=12^{2}+8^{2}-2(12)(8)\cos70^\circ$ M1
+$HP=11.9$ km A1
+(c) $\dfrac{\sin\hat{BHP}}{8}=\dfrac{\sin70^\circ}{11.93}$ M1
+$\hat{BHP}=39.1^\circ$ A1
+Bearing $050^\circ+39.1^\circ=089.1^\circ$ A1
+
+@sa 5
+[No calculator]
+(a) Show that $\dfrac{1-\cos2x}{\sin2x}=\tan x$, for $\sin2x\neq0$. [2]
+(b) Hence solve $\dfrac{1-\cos2x}{\sin2x}=\sqrt3$ for $0<x<2\pi$. [3]
+= (a) $\dfrac{2\sin^{2}x}{2\sin x\cos x}$ M1
+$=\dfrac{\sin x}{\cos x}=\tan x$ A1 AG
+(b) $\tan x=\sqrt3$ M1
+$x=\dfrac{\pi}{3}$, $x=\dfrac{4\pi}{3}$ A1A1
+(both values give $\sin2x\neq0$, so both are valid)
+
+@sa 4
+(AHL) [No calculator]
+(a) Find the exact value of $\tan15^\circ$ by writing $15^\circ=45^\circ-30^\circ$. [3]
+(b) Hence write down the exact value of $\tan75^\circ$. [1]
+= (a) $\tan(45^\circ-30^\circ)=\dfrac{1-\frac{1}{\sqrt3}}{1+\frac{1}{\sqrt3}}=\dfrac{\sqrt3-1}{\sqrt3+1}$ M1A1
+$=\dfrac{(\sqrt3-1)^{2}}{2}=2-\sqrt3$ A1
+(b) $\tan75^\circ=\dfrac{1}{\tan15^\circ}=\dfrac{1}{2-\sqrt3}=2+\sqrt3$ A1
+
+@sa 6
+(AHL) [No calculator] The points $A(2,0,0)$, $B(0,3,0)$ and $C(0,0,6)$ lie in a plane $\Pi$.
+(a) Find a vector normal to $\Pi$. [3]
+(b) Find the Cartesian equation of $\Pi$. [1]
+(c) Find the distance from the origin to $\Pi$. [2]
+= (a) $\overrightarrow{AB}\times\overrightarrow{AC}=\begin{pmatrix}-2\\3\\0\end{pmatrix}\times\begin{pmatrix}-2\\0\\6\end{pmatrix}$ M1
+$=\begin{pmatrix}18\\12\\6\end{pmatrix}$ A1, so $\begin{pmatrix}3\\2\\1\end{pmatrix}$ is normal A1
+(b) $3x+2y+z=6$ A1
+(c) The line $\mathbf{r}=t\begin{pmatrix}3\\2\\1\end{pmatrix}$ meets $\Pi$ when $14t=6$ M1
+Distance $\dfrac{6}{\sqrt{14}}$ ($=1.60$) A1
+
+@sa 5
+[No calculator] The depth of water in a harbour is modelled by $d(t)=5+3\cos\left(\dfrac{\pi t}{6}\right)$ metres, where $t$ is the time in hours after midnight, $0\leq t\leq12$.
+(a) Write down the maximum depth and the period of the model. [2]
+(b) A ship needs a depth of more than $6.5$ m. Find the total time between midnight and noon during which it can enter the harbour. [3]
+= (a) $8$ m A1; $12$ hours A1
+(b) $\cos\left(\dfrac{\pi t}{6}\right)>\dfrac12$ M1
+$0\leq t<2$ or $10<t\leq12$ A1
+$4$ hours A1
+
+@sa 5
+[Calculator] A chord $AB$ of a circle with centre $O$ and radius $10$ cm subtends an angle of $1.2$ radians at $O$.
+(a) Find the area of the minor segment cut off by $AB$. [2]
+(b) Find the perimeter of the minor segment. [3]
+= (a) $\dfrac12(10)^{2}(1.2-\sin1.2)$ M1
+$13.4\ \text{cm}^{2}$ A1
+(b) Arc $=10\times1.2=12$ cm A1
+Chord $=2\times10\sin0.6=11.29$ cm M1 (or cosine rule)
+Perimeter $23.3$ cm A1
+
+@sa 6
+(AHL) [Calculator] The line $L$ has equation $\mathbf{r}=\begin{pmatrix}1\\0\\1\end{pmatrix}+t\begin{pmatrix}2\\1\\0\end{pmatrix}$ and $P$ is the point $(5,1,2)$.
+(a) Find the coordinates of the point $F$ on $L$ that is closest to $P$. [4]
+(b) Hence find the shortest distance from $P$ to $L$. [2]
+= (a) $\overrightarrow{FP}=\begin{pmatrix}4-2t\\1-t\\1\end{pmatrix}$ M1
+$\overrightarrow{FP}\cdot\begin{pmatrix}2\\1\\0\end{pmatrix}=0$, so $9-5t=0$ M1
+$t=\dfrac95$ A1
+$F\left(\dfrac{23}{5},\,\dfrac95,\,1\right)$ A1
+(b) $\overrightarrow{FP}=\begin{pmatrix}0.4\\-0.8\\1\end{pmatrix}$ M1
+$\lvert\overrightarrow{FP}\rvert=\dfrac{3}{\sqrt5}=1.34$ A1
+
+@sa 4
+(AHL) [No calculator] Show that $\arctan\dfrac12+\arctan\dfrac13=\dfrac{\pi}{4}$.
+= Let $\alpha=\arctan\dfrac12$, $\beta=\arctan\dfrac13$; $\tan(\alpha+\beta)=\dfrac{\frac12+\frac13}{1-\frac16}$ M1A1
+$=1$ A1
+$0<\alpha+\beta<\dfrac{\pi}{2}$ since both angles are acute, so $\alpha+\beta=\dfrac{\pi}{4}$ R1 AG
+
+@sa 5
+[No calculator] Let $f(x)=3\sin\left(2x-\dfrac{\pi}{3}\right)+1$.
+(a) Write down the range of $f$ and its period. [3]
+(b) Find the smallest positive value of $x$ at which $f$ has a maximum. [2]
+= (a) $-2\leq f(x)\leq4$ A1A1; period $\pi$ A1
+(b) $2x-\dfrac{\pi}{3}=\dfrac{\pi}{2}$ M1
+$x=\dfrac{5\pi}{12}$ A1
+
+@sa 5
+[Calculator] A sector of radius $12$ cm and angle $\dfrac{2\pi}{3}$ is cut from a sheet of card. The two straight edges are joined, without overlap, to form the curved surface of a cone.
+(a) Find the base radius of the cone. [2]
+(b) Find the volume of the cone. [3]
+= (a) Arc length $=12\times\dfrac{2\pi}{3}=8\pi=2\pi r$ M1
+$r=4$ cm A1
+(b) $h=\sqrt{12^{2}-4^{2}}=\sqrt{128}$ M1A1
+$V=\dfrac13\pi(16)\sqrt{128}=190\ \text{cm}^{3}$ A1 (exact $\dfrac{128\sqrt2\pi}{3}$)
+
+@sa 4
+(AHL) A circle has centre $O$. $A$ and $B$ are the ends of a diameter, with $\overrightarrow{OA}=\mathbf{a}$ and $\overrightarrow{OB}=-\mathbf{a}$, and $P$ is any other point on the circle, with $\overrightarrow{OP}=\mathbf{p}$. Use the scalar product to prove that $\hat{APB}$ is a right angle.
+= $\overrightarrow{AP}=\mathbf{p}-\mathbf{a}$, $\overrightarrow{BP}=\mathbf{p}+\mathbf{a}$ A1
+$\overrightarrow{AP}\cdot\overrightarrow{BP}=\mathbf{p}\cdot\mathbf{p}-\mathbf{a}\cdot\mathbf{a}=\lvert\mathbf{p}\rvert^{2}-\lvert\mathbf{a}\rvert^{2}$ M1A1
+$=0$ since $\lvert\mathbf{p}\rvert=\lvert\mathbf{a}\rvert$ (both radii), and neither vector is zero, so $\hat{APB}=90^\circ$ R1
+
+@sa 4
+[No calculator] Solve $\sin2x=\cos x$ for $0\leq x\leq2\pi$.
+= $2\sin x\cos x-\cos x=0$, so $\cos x(2\sin x-1)=0$ M1A1
+Do not award M1 for dividing by $\cos x$.
+$x=\dfrac{\pi}{2},\ \dfrac{3\pi}{2}$ A1; $x=\dfrac{\pi}{6},\ \dfrac{5\pi}{6}$ A1
+
+@st 13 A square-based pyramid
+(AHL) A pyramid has square base $OABC$ and apex $V$, where $O(0,0,0)$, $A(4,0,0)$, $B(4,4,0)$, $C(0,4,0)$ and $V(2,2,6)$.
+(a) [No calculator] Find the exact length of the edge $VA$. [2]
+(b) [Calculator] Find the angle between the edge $VA$ and the base. [2]
+(c) [No calculator] Show that $\begin{pmatrix}3\\0\\1\end{pmatrix}$ is normal to the face $VAB$, and find the Cartesian equation of the plane containing $VAB$. [4]
+(d) [Calculator] Find the acute angle between the planes containing $VAB$ and $VBC$. [3]
+(e) Find the volume of the pyramid. [2]
+= (a) $\overrightarrow{VA}=\begin{pmatrix}2\\-2\\-6\end{pmatrix}$ M1; $VA=\sqrt{44}=2\sqrt{11}$ A1
+(b) The projection of $V$ onto the base is $(2,2,0)$, at distance $\sqrt8$ from $A$; $\tan\theta=\dfrac{6}{\sqrt8}$ M1
+$\theta=64.8^\circ$ A1 (or $\sin\theta=\dfrac{6}{\sqrt{44}}$)
+(c) $\overrightarrow{AB}=\begin{pmatrix}0\\4\\0\end{pmatrix}$ M1
+$\begin{pmatrix}3\\0\\1\end{pmatrix}\cdot\overrightarrow{AB}=0$ and $\begin{pmatrix}3\\0\\1\end{pmatrix}\cdot\overrightarrow{VA}=6-6=0$ A1 AG (accept $\overrightarrow{VA}\times\overrightarrow{VB}=\begin{pmatrix}24\\0\\8\end{pmatrix}$)
+$3x+z=3(4)+0$ M1; $3x+z=12$ A1
+(d) By symmetry (or cross product) a normal to $VBC$ is $\begin{pmatrix}0\\3\\1\end{pmatrix}$ A1
+$\cos\theta=\dfrac{1}{\sqrt{10}\sqrt{10}}=\dfrac{1}{10}$ M1
+$\theta=84.3^\circ$ A1
+(e) $\dfrac13\times16\times6$ M1; $32$ A1
+
+@st 9 A triangle from a quadratic
+[No calculator, except in (d)] In triangle $ABC$, $AB=x$ cm, $AC=(x+2)$ cm, $BC=7$ cm and $\hat{BAC}=60^\circ$.
+(a) Show that $x^{2}+2x-45=0$. [3]
+(b) Find the exact value of $x$. [2]
+(c) Show that the area of the triangle is $\dfrac{45\sqrt3}{4}\ \text{cm}^{2}$. [2]
+(d) [Calculator] Find the size of $\hat{ABC}$. [2]
+= (a) $49=x^{2}+(x+2)^{2}-2x(x+2)\cos60^\circ$ M1
+$49=x^{2}+x^{2}+4x+4-x^{2}-2x$ A1
+$x^{2}+2x+4=49$, so $x^{2}+2x-45=0$ A1 AG
+(b) $x=\dfrac{-2\pm\sqrt{184}}{2}=-1\pm\sqrt{46}$ M1
+$x>0$, so $x=\sqrt{46}-1$ A1
+(c) Area $=\dfrac12x(x+2)\sin60^\circ$ and $x(x+2)=45$ from (a) M1A1 AG
+(d) $\cos\hat{B}=\dfrac{x^{2}+49-(x+2)^{2}}{14x}$ M1 (or the sine rule, checking that $\hat{B}$ is acute)
+$\hat{ABC}=74.3^\circ$ A1
+
+@st 9 A Ferris wheel
+[Calculator] The height of a seat on a Ferris wheel above the ground is $h(t)=22-20\cos\left(\dfrac{\pi t}{6}\right)$ metres, where $t$ is the time in minutes after the seat passes its lowest point.
+(a) Find the minimum and maximum heights of the seat. [2]
+(b) Write down the time taken for one revolution. [1]
+(c) Find the height of the seat when $t=2$. [1]
+(d) Find the length of time in each revolution for which the seat is more than $32$ m above the ground. [3]
+(e) Find the first time at which the seat is $15$ m above the ground. [2]
+= (a) $2$ m A1; $42$ m A1
+(b) $12$ minutes A1
+(c) $22-20\cos\dfrac{\pi}{3}=12$ m A1
+(d) $\cos\left(\dfrac{\pi t}{6}\right)<-\dfrac12$ M1
+$\dfrac{2\pi}{3}<\dfrac{\pi t}{6}<\dfrac{4\pi}{3}$, so $4<t<8$ A1
+$4$ minutes A1
+(e) $\cos\left(\dfrac{\pi t}{6}\right)=0.35$ M1
+$t=2.32$ minutes A1
+
+@st 13 Skew lines
+(AHL) The lines $L_1$ and $L_2$ have equations $\mathbf{r}=\begin{pmatrix}1\\0\\2\end{pmatrix}+\lambda\begin{pmatrix}1\\1\\0\end{pmatrix}$ and $\mathbf{r}=\begin{pmatrix}0\\3\\-1\end{pmatrix}+\mu\begin{pmatrix}0\\1\\1\end{pmatrix}$.
+(a) [No calculator] Show that $L_1$ and $L_2$ are skew. [4]
+(b) [No calculator] Find a vector perpendicular to both lines. [2]
+(c) [No calculator] Find the shortest distance between the lines, in exact form. [3]
+(d) [No calculator] Find the coordinates of the points on $L_1$ and $L_2$ that are closest to each other. [4]
+= (a) Direction vectors are not scalar multiples, so the lines are not parallel R1
+$1+\lambda=0$, $\lambda=3+\mu$, $2=-1+\mu$ M1
+First and third: $\lambda=-1$, $\mu=3$ A1
+Second: $-1\neq6$, so no intersection, hence skew R1
+(b) $\begin{pmatrix}1\\1\\0\end{pmatrix}\times\begin{pmatrix}0\\1\\1\end{pmatrix}$ M1 $=\begin{pmatrix}1\\-1\\1\end{pmatrix}$ A1
+(c) Vector between the given points $\begin{pmatrix}-1\\3\\-3\end{pmatrix}$ M1
+$\dfrac{\left\lvert\begin{pmatrix}-1\\3\\-3\end{pmatrix}\cdot\begin{pmatrix}1\\-1\\1\end{pmatrix}\right\rvert}{\sqrt3}=\dfrac{7}{\sqrt3}$ M1A1 (accept $\dfrac{7\sqrt3}{3}$)
+(d) $\overrightarrow{QP}=\begin{pmatrix}1+\lambda\\\lambda-\mu-3\\3-\mu\end{pmatrix}$, perpendicular to both directions M1
+$2\lambda-\mu-2=0$ and $\lambda-2\mu=0$ A1
+$\lambda=\dfrac43$, $\mu=\dfrac23$ A1
+$P\left(\dfrac73,\,\dfrac43,\,2\right)$ on $L_1$, $Q\left(0,\,\dfrac{11}{3},\,-\dfrac13\right)$ on $L_2$ A1 (check: $\overrightarrow{QP}=\dfrac73\begin{pmatrix}1\\-1\\1\end{pmatrix}$)
+
+@st 12 Three planes
+(AHL) The planes $\Pi_1$ and $\Pi_2$ have equations $x+2y-z=3$ and $2x-y+z=4$.
+(a) [Calculator] Find the acute angle between $\Pi_1$ and $\Pi_2$. [3]
+(b) [No calculator] Show that the line of intersection of $\Pi_1$ and $\Pi_2$ can be written $\mathbf{r}=\begin{pmatrix}2\\1\\1\end{pmatrix}+t\begin{pmatrix}1\\-3\\-5\end{pmatrix}$. [4]
+(c) [No calculator] The plane $\Pi_3$ has equation $x+y+az=4$. Find the value of $a$ for which $\Pi_1$, $\Pi_2$ and $\Pi_3$ do not meet at a single point. [3]
+(d) For this value of $a$, determine whether the three planes have any common point. [2]
+= (a) $\cos\theta=\dfrac{\lvert2-2-1\rvert}{\sqrt6\sqrt6}=\dfrac16$ M1A1
+$\theta=80.4^\circ$ A1
+(b) Direction $\begin{pmatrix}1\\2\\-1\end{pmatrix}\times\begin{pmatrix}2\\-1\\1\end{pmatrix}=\begin{pmatrix}1\\-3\\-5\end{pmatrix}$ M1A1
+$(2,1,1)$: $2+2-1=3$ and $4-1+1=4$, so it lies on both planes M1A1 AG
+(c) Line meets $\Pi_3$: $(2+t)+(1-3t)+a(1-5t)=4$, so $(3+a)-(2+5a)t=4$ M1A1
+No single solution when $2+5a=0$: $a=-\dfrac25$ A1
+(d) Then the equation reads $3-\dfrac25=4$, which is false M1
+No common point: the line of intersection is parallel to $\Pi_3$ but not in it A1
+
+@st 8 A triple-angle identity
+(AHL) [No calculator]
+(a) By writing $3x=2x+x$, show that $\sin3x=3\sin x-4\sin^{3}x$. [4]
+(b) Hence solve $\sin3x=2\sin x$ for $0\leq x\leq\pi$. [4]
+= (a) $\sin3x=\sin2x\cos x+\cos2x\sin x$ M1
+$=2\sin x\cos^{2}x+\left(1-2\sin^{2}x\right)\sin x$ A1
+$=2\sin x\left(1-\sin^{2}x\right)+\sin x-2\sin^{3}x$ M1
+$=3\sin x-4\sin^{3}x$ A1 AG
+(b) $3\sin x-4\sin^{3}x=2\sin x$, so $\sin x\left(1-4\sin^{2}x\right)=0$ M1A1
+$\sin x=0$: $x=0,\ \pi$ A1; $\sin x=\pm\dfrac12$: $x=\dfrac{\pi}{6},\ \dfrac{5\pi}{6}$ A1 (in $[0,\pi]$ only positive values occur)
+
+@st 10 When a segment equals a triangle
+[Calculator] A sector $OAB$ of a circle with centre $O$ and radius $8$ cm has angle $\hat{AOB}=\theta$ radians, where $0<\theta<\pi$. The chord $AB$ divides the sector into the triangle $OAB$ and a segment.
+(a) Write down expressions in terms of $\theta$ for the area of the triangle and the area of the segment. [2]
+(b) Find the area of the segment when $\theta=1$. [2]
+(c) Show that the two areas are equal when $\theta=2\sin\theta$. [2]
+(d) Solve the equation $\theta=2\sin\theta$ for $0<\theta<\pi$. [2]
+(e) Find the perimeter of the segment for this value of $\theta$. [2]
+= (a) Triangle $32\sin\theta$ A1; segment $32(\theta-\sin\theta)$ A1
+(b) $32(1-\sin1)$ M1; $5.07\ \text{cm}^{2}$ A1
+(c) $32(\theta-\sin\theta)=32\sin\theta$ M1
+$\theta-\sin\theta=\sin\theta$, so $\theta=2\sin\theta$ A1 AG
+(d) Graphical or solver method M1; $\theta=1.90$ A1
+(e) Arc $8\theta=15.16$ and chord $16\sin\dfrac{\theta}{2}=12.99$ M1
+Perimeter $28.2$ cm A1
+
+@st 10 A parallelogram in space
+(AHL) $ABCD$ is a parallelogram with $A(1,2,0)$, $B(4,3,1)$ and $C(5,1,3)$.
+(a) [No calculator] Find the coordinates of $D$. [2]
+(b) [No calculator] Find the exact area of $ABCD$. [3]
+(c) [No calculator] Find the Cartesian equation of the plane containing $ABCD$. [2]
+(d) [Calculator] Find the acute angle between the diagonals $AC$ and $BD$. [3]
+= (a) $\overrightarrow{OD}=\overrightarrow{OA}+\overrightarrow{BC}$ M1; $D(2,0,2)$ A1
+(b) $\overrightarrow{AB}\times\overrightarrow{AD}=\begin{pmatrix}3\\1\\1\end{pmatrix}\times\begin{pmatrix}1\\-2\\2\end{pmatrix}=\begin{pmatrix}4\\-5\\-7\end{pmatrix}$ M1A1
+Area $=\sqrt{90}=3\sqrt{10}$ A1
+(c) $4x-5y-7z=4(1)-5(2)-7(0)$ M1; $4x-5y-7z=-6$ A1
+(d) $\overrightarrow{AC}=\begin{pmatrix}4\\-1\\3\end{pmatrix}$, $\overrightarrow{BD}=\begin{pmatrix}-2\\-3\\1\end{pmatrix}$ A1
+$\cos\theta=\dfrac{-8+3+3}{\sqrt{26}\sqrt{14}}=\dfrac{-2}{\sqrt{364}}$ M1
+$96.0^\circ$, so the acute angle is $84.0^\circ$ A1

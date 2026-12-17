@@ -1,0 +1,324 @@
+title: Mixed review: number, algebra and functions
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: Exam-style questions that combine Topic 1 (number and algebra) with Topic 2 (functions), at SL and additional higher level. Questions marked (AHL) go beyond SL. Give inexact answers to 3 significant figures and money to 2 decimal places. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given.
+intro: Arithmetic: $u_n=u_1+(n-1)d$, $S_n=\dfrac{n}{2}\left(2u_1+(n-1)d\right)$. Geometric: $u_n=u_1r^{n-1}$, $S_n=\dfrac{u_1\left(r^{n}-1\right)}{r-1}$, $S_\infty=\dfrac{u_1}{1-r}$ for $\lvert r\rvert<1$.
+intro: Laws of logarithms and change of base: $\log_{a}x=\dfrac{\log_{b}x}{\log_{b}a}$, so for example $\log_{9}x=\dfrac12\log_{3}x$.
+intro: Binomial theorem: $(a+b)^{n}=\displaystyle\sum_{r=0}^{n}\binom{n}{r}a^{n-r}b^{r}$; (AHL) for $\lvert x\rvert<1$, $(1+x)^{q}=1+qx+\dfrac{q(q-1)}{2!}x^{2}+\cdots$ for any rational $q$.
+intro: (AHL) For $a_nx^{n}+\cdots+a_0=0$: sum of roots $=-\dfrac{a_{n-1}}{a_n}$, product of roots $=\dfrac{(-1)^{n}a_0}{a_n}$. Non-real roots of real polynomials occur in conjugate pairs.
+intro: An inverse function undoes the original: swap $x$ and $y$ and rearrange; the domain of $f^{-1}$ is the range of $f$.
+
+@mc
+[No calculator] The terms $\ln2,\ \ln6,\ \ln18,\ \ldots$ form an arithmetic sequence. Find the sum of its first $10$ terms.
+A. $10\ln2+45\ln3$
+B. $10\ln2+55\ln3$
+C. $\ln2+45\ln3$
+D. $10\ln2+90\ln3$
+= A | The $n$th term is $\ln\left(2\cdot3^{n-1}\right)=\ln2+(n-1)\ln3$, so $d=\ln3$ and $S_{10}=10\ln2+(0+1+\cdots+9)\ln3=10\ln2+45\ln3$. $55\ln3$ adds $1$ to $10$ instead of $0$ to $9$, $90\ln3$ forgets to halve $9\times10$, and $\ln2+45\ln3$ counts the first term only once instead of ten times.
+
+@mc
+[No calculator] Let $f(x)=3^{x}$ and $g(x)=\log_{9}x$, for $x>0$. Find $(g\circ f)(x)$.
+A. $\dfrac{x}{3}$
+B. $\dfrac{x}{2}$
+C. $2x$
+D. $\sqrt{x}$
+= B | $(g\circ f)(x)=\log_{9}\left(3^{x}\right)=\dfrac{\log_{3}3^{x}}{\log_{3}9}=\dfrac{x}{2}$. $2x$ inverts the change of base, $\dfrac{x}{3}$ divides by the ratio $\dfrac93$, and $\sqrt{x}=3^{\log_{9}x}$ is the composite in the other order, $(f\circ g)(x)$.
+
+@mc
+(AHL) [No calculator] The cubic $x^{3}+ax^{2}+bx+c=0$, where $a,b,c\in\mathbb{R}$, has roots $2$ and $1+3\mathrm{i}$. Find the value of $b$.
+A. $-4$
+B. $4$
+C. $10$
+D. $14$
+= D | The third root is the conjugate $1-3\mathrm{i}$. $b$ is the sum of products of pairs: $2(1+3\mathrm{i})+2(1-3\mathrm{i})+(1+3\mathrm{i})(1-3\mathrm{i})=4+10=14$. $10$ keeps only the conjugate pair product, $-4$ uses $(1+3\mathrm{i})(1-3\mathrm{i})=1-9$, and $4$ is the sign-reversed value of $a=-4$.
+
+@mc
+(AHL) [No calculator] Find the coefficient of $x^{2}$ in the expansion of $\dfrac{(1+x)^{4}}{1-2x}$ in ascending powers of $x$.
+A. $2$
+B. $10$
+C. $14$
+D. $18$
+= D | $(1+x)^{4}=1+4x+6x^{2}+\cdots$ and $(1-2x)^{-1}=1+2x+4x^{2}+\cdots$, so the coefficient is $6+4(2)+1(4)=18$. $10$ omits the cross term $4x\cdot2x$, $14$ omits the $4x^{2}$ term, and $2$ uses $(1-2x)^{-1}=1-2x+4x^{2}$, with the wrong sign on the linear term.
+
+@mc
+Four-digit numbers are formed from the digits $1$ to $9$, with no digit repeated. How many of these numbers are even and greater than $5000$?
+A. $630$
+B. $756$
+C. $840$
+D. $1680$
+= B | If the first digit is $6$ or $8$ there are $3$ even digits left for the last place: $2\times3\times7\times6=252$. If it is $5$, $7$ or $9$ there are $4$: $3\times4\times7\times6=504$. Total $756$. $840=5\times4\times7\times6$ ignores that an even first digit uses up an even digit, $630$ assumes it always does, and $1680$ ignores the even condition.
+
+@mc
+(AHL) [No calculator] Find the set of values of $x$ for which $\lvert2x-1\rvert<x+1$.
+A. $\dfrac12<x<2$
+B. $x<2$
+C. $0<x<2$
+D. $x<0$ or $x>2$
+= C | The inequality means $-(x+1)<2x-1<x+1$. The right-hand part gives $x<2$ and the left-hand part gives $3x>0$, so $x>0$. $\dfrac12<x<2$ only considers the branch where $2x-1\geq0$, $x<2$ ignores the lower bound, and $x<0$ or $x>2$ is the solution of the reversed inequality.
+
+@mc
+[No calculator] Find the sum of all real solutions of $4^{x}-3\cdot2^{x+1}+8=0$.
+A. $1$
+B. $2$
+C. $3$
+D. $6$
+= C | With $u=2^{x}$, $u^{2}-6u+8=0$, so $u=2$ or $u=4$, giving $x=1$ or $x=2$, with sum $3$. $6$ is the sum of the values of $u$, not of $x$, and $1$ and $2$ are each only one of the two solutions.
+
+@sa 5
+[No calculator] Consider the geometric series $1+\left(\dfrac{2x-1}{3}\right)+\left(\dfrac{2x-1}{3}\right)^{2}+\cdots$.
+(a) Find the set of values of $x$ for which the series has a sum to infinity. [2]
+(b) The sum to infinity is $6$. Find the value of $x$. [3]
+= (a) $\left\lvert\dfrac{2x-1}{3}\right\rvert<1$ M1
+$-1<x<2$ A1
+(b) $\dfrac{1}{1-\frac{2x-1}{3}}=\dfrac{3}{4-2x}=6$ M1A1
+$x=\dfrac74$ A1 (which lies in $-1<x<2$, so is valid)
+
+@sa 7
+(AHL) Prove by mathematical induction that $\displaystyle\sum_{r=1}^{n}r\cdot2^{r}=(n-1)2^{n+1}+2$ for all $n\in\mathbb{Z}^{+}$.
+= $n=1$: LHS $=2$, RHS $=0+2=2$, so true for $n=1$ A1
+Assume true for $n=k$: $\displaystyle\sum_{r=1}^{k}r\cdot2^{r}=(k-1)2^{k+1}+2$ M1
+Consider $n=k+1$: $\displaystyle\sum_{r=1}^{k+1}r\cdot2^{r}=(k-1)2^{k+1}+2+(k+1)2^{k+1}$ M1
+$=2k\cdot2^{k+1}+2$ A1
+$=k\cdot2^{k+2}+2=\left((k+1)-1\right)2^{(k+1)+1}+2$ A1
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$, so true for all $n\in\mathbb{Z}^{+}$ by mathematical induction R2
+Award R1 for a conclusion that omits one of the two conditions; award the final R marks only if the earlier M marks are gained.
+
+@sa 6
+(AHL) [No calculator]
+(a) Find the three roots of $z^{3}=8\mathrm{i}$, giving your answers in the form $a+b\mathrm{i}$. [4]
+(b) The roots are represented by points in the complex plane. Find the exact area of the triangle they form. [2]
+= (a) $8\mathrm{i}=8\,\mathrm{cis}\dfrac{\pi}{2}$ M1
+$z=2\,\mathrm{cis}\left(\dfrac{\pi}{6}+\dfrac{2k\pi}{3}\right)$, $k=0,1,2$ M1
+$z=\sqrt3+\mathrm{i}$, $-\sqrt3+\mathrm{i}$, $-2\mathrm{i}$ A2 (A1 for two correct)
+(b) Equilateral triangle with side length $\left\lvert\left(\sqrt3+\mathrm{i}\right)-\left(-\sqrt3+\mathrm{i}\right)\right\rvert=2\sqrt3$ M1
+Area $=\dfrac{\sqrt3}{4}\left(2\sqrt3\right)^{2}=3\sqrt3$ A1
+Accept $\dfrac12\times\text{base }2\sqrt3\times\text{height }3$.
+
+@sa 6
+(AHL) [No calculator]
+(a) Express $\dfrac{2}{r(r+2)}$ in partial fractions. [2]
+(b) Hence find $\displaystyle\sum_{r=1}^{n}\dfrac{2}{r(r+2)}$ in terms of $n$. [3]
+(c) Write down the value of $\displaystyle\sum_{r=1}^{\infty}\dfrac{2}{r(r+2)}$. [1]
+= (a) $\dfrac{2}{r(r+2)}=\dfrac{A}{r}+\dfrac{B}{r+2}$ gives $A=1$, $B=-1$ M1A1
+(b) $\left(1-\dfrac13\right)+\left(\dfrac12-\dfrac14\right)+\left(\dfrac13-\dfrac15\right)+\cdots+\left(\dfrac1n-\dfrac{1}{n+2}\right)$ M1
+Terms cancel in pairs, leaving $1+\dfrac12-\dfrac{1}{n+1}-\dfrac{1}{n+2}$ A1
+$=\dfrac32-\dfrac{1}{n+1}-\dfrac{1}{n+2}$ A1 (accept $\dfrac{n(3n+5)}{2(n+1)(n+2)}$)
+(c) $\dfrac32$ A1
+
+@sa 7
+(AHL) [No calculator] Consider the system of equations
+$$x+y+z=2,\qquad 2x-y+3z=1,\qquad 3x+kz=3,$$
+where $k\in\mathbb{R}$.
+(a) Find the value of $k$ for which the system does not have a unique solution. [3]
+(b) For this value of $k$, show that the system has infinitely many solutions and find the general solution. [4]
+= (a) $\begin{vmatrix}1&1&1\\2&-1&3\\3&0&k\end{vmatrix}=1(-k)-1(2k-9)+1(3)=12-3k$ M1A1
+(accept elimination: adding the first two equations gives $3x+4z=3$)
+$k=4$ A1
+(b) Adding the first two equations gives $3x+4z=3$, which is the third equation, so only two independent equations R1
+Let $z=3\lambda$: $x=1-4\lambda$ M1A1
+$y=2-x-z=1+\lambda$ A1
+General solution $(x,y,z)=(1-4\lambda,\,1+\lambda,\,3\lambda)$, $\lambda\in\mathbb{R}$. Accept any equivalent parameterisation, for example $z=t$, $x=1-\dfrac{4t}{3}$, $y=1+\dfrac{t}{3}$.
+
+@sa 5
+[No calculator] Solve the equation $\log_{3}x-\log_{9}(x-2)=1$.
+= $\log_{9}(x-2)=\dfrac12\log_{3}(x-2)$ M1
+$2\log_{3}x-\log_{3}(x-2)=2$, so $\log_{3}\dfrac{x^{2}}{x-2}=2$ M1A1
+$x^{2}=9(x-2)$, $x^{2}-9x+18=0$ A1
+$x=3$ or $x=6$ (both satisfy $x>2$, so both are valid) A1
+
+@sa 5
+[No calculator] In the expansion of $(1+ax)^{n}$, where $n\in\mathbb{Z}^{+}$ and $a>0$, the coefficient of $x$ is $12$ and the coefficient of $x^{2}$ is $60$. Find $a$ and $n$.
+= $na=12$ A1
+$\dfrac{n(n-1)}{2}a^{2}=60$ A1
+Substituting $na=12$: $6(n-1)a=60$, so $na-a=10$ M1
+$a=2$ A1, $n=6$ A1
+
+@sa 5
+[Calculator] Mira takes out a car loan of EUR 18 000 at a nominal annual interest rate of $6.6\%$, compounded monthly. She repays it with equal monthly payments at the end of each month over $5$ years.
+(a) Find her monthly payment. [3]
+(b) Find the total interest she pays. [2]
+= (a) $N=60$, $I\%=6.6$, $PV=18\,000$, $FV=0$, $P/Y=C/Y=12$ M1A1
+Payment EUR $353.03$ A1
+(b) $60\times353.03-18\,000$ M1
+EUR $3181.80$ A1 (accept $3182.06$ from the unrounded payment)
+
+@sa 5
+(AHL) [No calculator] The equation $x^{2}-3x+5=0$ has roots $\alpha$ and $\beta$. Find a quadratic equation with integer coefficients whose roots are $\dfrac{\alpha}{\beta}$ and $\dfrac{\beta}{\alpha}$.
+= $\alpha+\beta=3$, $\alpha\beta=5$ A1
+$\alpha^{2}+\beta^{2}=(\alpha+\beta)^{2}-2\alpha\beta=-1$ M1
+Sum of new roots $=\dfrac{\alpha^{2}+\beta^{2}}{\alpha\beta}=-\dfrac15$ A1
+Product of new roots $=1$ A1
+$5x^{2}+x+5=0$ A1
+
+@sa 7
+(AHL) [No calculator] Let $p(x)=2x^{3}+ax^{2}+bx-6$. The polynomial has a factor $(x-2)$, and leaves a remainder of $-12$ when divided by $(x+1)$.
+(a) Find the values of $a$ and $b$. [4]
+(b) Hence find all three roots of $p(x)=0$. [3]
+= (a) $p(2)=16+4a+2b-6=0$, so $2a+b=-5$ M1A1
+$p(-1)=-2+a-b-6=-12$, so $a-b=-4$ A1
+$a=-3$, $b=1$ A1
+(b) $p(x)=(x-2)\left(2x^{2}+x+3\right)$ M1A1
+$x=2$ or $x=\dfrac{-1\pm\mathrm{i}\sqrt{23}}{4}$ A1
+
+@sa 4
+(AHL) Prove by contradiction that $\log_{2}3$ is irrational.
+= Assume $\log_{2}3=\dfrac{p}{q}$ with $p,q\in\mathbb{Z}^{+}$ (positive because $\log_{2}3>0$) M1
+Then $2^{p/q}=3$, so $2^{p}=3^{q}$ A1
+$2^{p}$ is even (as $p\geq1$) but $3^{q}$ is odd R1
+This is a contradiction, so $\log_{2}3$ is irrational R1
+
+@sa 6
+A club has $6$ women and $4$ men. A committee of $5$ is chosen.
+(a) Find the number of committees that contain at least $2$ men. [3]
+(b) Two particular men refuse to serve together. Find the number of committees with at least $2$ men that satisfy this condition. [3]
+= (a) Total $\dbinom{10}{5}=252$; subtract committees with $0$ men, $\dbinom65=6$, and with $1$ man, $4\times\dbinom64=60$ M1A1
+$252-6-60=186$ A1 (or $\dbinom42\dbinom63+\dbinom43\dbinom62+\dbinom44\dbinom61=120+60+6$)
+(b) Committees with at least $2$ men containing both of the two men: choose the other $3$ from $8$ people, $\dbinom83=56$ M1A1
+(all of these already have at least $2$ men)
+$186-56=130$ A1
+
+@sa 5
+(AHL) [No calculator] Let $f(x)=\ln\left(\dfrac{1+x}{1-x}\right)$, for $-1<x<1$.
+(a) Show that $f$ is an odd function. [2]
+(b) Find $f^{-1}(x)$. [3]
+= (a) $f(-x)=\ln\left(\dfrac{1-x}{1+x}\right)=-\ln\left(\dfrac{1+x}{1-x}\right)$ M1
+$=-f(x)$, so $f$ is odd A1 AG
+(b) $y=\ln\dfrac{1+x}{1-x}$, so $e^{y}(1-x)=1+x$ M1
+$x\left(e^{y}+1\right)=e^{y}-1$ A1
+$f^{-1}(x)=\dfrac{e^{x}-1}{e^{x}+1}$, $x\in\mathbb{R}$ A1
+
+@sa 6
+[No calculator] Let $f(x)=\dfrac{2x+3}{x-1}$, for $x\neq1$.
+(a) Find $f^{-1}(x)$, stating its domain. [3]
+(b) Solve $f(x)=f^{-1}(x)$, giving your answers in exact form. [3]
+= (a) $y(x-1)=2x+3$, so $x(y-2)=y+3$ M1A1
+$f^{-1}(x)=\dfrac{x+3}{x-2}$, $x\neq2$ A1
+(b) $(2x+3)(x-2)=(x+3)(x-1)$ M1
+$x^{2}-3x-3=0$ A1
+$x=\dfrac{3\pm\sqrt{21}}{2}$ A1
+(Accept solving $f(x)=x$, which gives the same equation here.)
+
+@st 10 Two towns
+[Calculator] The population of Ardmore $t$ years after the start of 2020 is modelled by $P=12\,000e^{0.025t}$. The population of Bellhaven is modelled by $Q=18\,000+250t$.
+(a) Find the annual percentage growth rate of Ardmore's population. [2]
+(b) Find the populations of the two towns at the start of 2030. [2]
+(c) Find the number of years it takes Ardmore's population to double. [2]
+(d) Find the value of $t$ when the two populations are first equal. [3]
+(e) Suggest one reason why the model for Ardmore may not be valid for large $t$. [1]
+= (a) $e^{0.025}-1=0.0253$ M1; $2.53\%$ A1
+(b) $P(10)=15\,400$ A1; $Q(10)=20\,500$ A1
+(c) $12\,000e^{0.025t}=24\,000$ gives $t=\dfrac{\ln2}{0.025}$ M1; $t=27.7$ years A1
+(d) $12\,000e^{0.025t}=18\,000+250t$ M1
+Graphical or solver method A1
+$t=30.2$ A1
+(e) Exponential growth is unbounded; limited housing, land or resources will slow growth R1 (accept any sensible reason)
+
+@st 11 Triple angles and a cubic
+(AHL) [No calculator]
+(a) Use de Moivre's theorem with the binomial expansion of $(\cos\theta+\mathrm{i}\sin\theta)^{3}$ to show that $\cos3\theta=4\cos^{3}\theta-3\cos\theta$. [4]
+(b) Show that if $x=\cos\theta$, the equation $8x^{3}-6x-1=0$ is equivalent to $\cos3\theta=\dfrac12$. [2]
+(c) Hence find the three roots of $8x^{3}-6x-1=0$, in the form $\cos\dfrac{k\pi}{9}$, where $0<k<9$. [3]
+(d) Hence find the exact value of $\cos\dfrac{\pi}{9}\cos\dfrac{5\pi}{9}\cos\dfrac{7\pi}{9}$. [2]
+= (a) $(\cos\theta+\mathrm{i}\sin\theta)^{3}=\cos3\theta+\mathrm{i}\sin3\theta$ M1
+Real part of the expansion: $\cos^{3}\theta-3\cos\theta\sin^{2}\theta$ M1A1
+$=\cos^{3}\theta-3\cos\theta\left(1-\cos^{2}\theta\right)=4\cos^{3}\theta-3\cos\theta$ A1 AG
+(b) $8x^{3}-6x-1=0\iff4x^{3}-3x=\dfrac12$ M1; $\iff\cos3\theta=\dfrac12$ A1 AG
+(c) $3\theta=\dfrac{\pi}{3},\ \dfrac{5\pi}{3},\ \dfrac{7\pi}{3}$ (with $0\leq\theta\leq\pi$) M1A1
+$x=\cos\dfrac{\pi}{9},\ \cos\dfrac{5\pi}{9},\ \cos\dfrac{7\pi}{9}$ A1 (three different values, so these are all the roots)
+(d) Product of roots $=-\dfrac{-1}{8}$ M1
+$=\dfrac18$ A1
+
+@st 14 A rational function with an oblique asymptote
+(AHL) Let $f(x)=\dfrac{x^{2}+3x}{x-1}$, for $x\neq1$.
+(a) Show that $f(x)=x+4+\dfrac{4}{x-1}$. [2]
+(b) Write down the equations of the asymptotes of the graph of $f$. [2]
+(c) [No calculator] Find the coordinates of the stationary points of the graph of $f$ and determine their nature. [4]
+(d) Hence write down the range of $f$. [2]
+(e) [No calculator] Solve the inequality $f(x)>2x$. [4]
+= (a) $x^{2}+3x=(x-1)(x+4)+4$ M1A1 AG (by division or expanding)
+(b) $x=1$ A1; $y=x+4$ A1
+(c) $f'(x)=1-\dfrac{4}{(x-1)^{2}}=0$ M1
+$(x-1)^{2}=4$, $x=-1$ or $x=3$ A1
+$(-1,\,1)$ is a local maximum A1; $(3,\,9)$ is a local minimum A1 (by sign of $f'$ or $f''(x)=\dfrac{8}{(x-1)^{3}}$)
+(d) $f(x)\leq1$ or $f(x)\geq9$ A1A1
+(e) $\dfrac{x^{2}+3x-2x(x-1)}{x-1}>0$, so $\dfrac{x(5-x)}{x-1}>0$ M1A1
+Critical values $0$, $1$, $5$ and sign analysis M1
+$x<0$ or $1<x<5$ A1
+Do not award the first M1 for multiplying both sides by $x-1$ without considering its sign.
+
+@st 12 A recurrence relation
+(AHL) A sequence is defined by $u_1=1$ and $u_{n+1}=2u_n+3$ for $n\in\mathbb{Z}^{+}$.
+(a) Find $u_2$, $u_3$ and $u_4$. [2]
+(b) Prove by mathematical induction that $u_n=2^{n+1}-3$ for all $n\in\mathbb{Z}^{+}$. [5]
+(c) Show that $\displaystyle\sum_{r=1}^{n}u_r=2^{n+2}-3n-4$. [3]
+(d) [Calculator] Find the least value of $n$ for which $\displaystyle\sum_{r=1}^{n}u_r>10^{6}$. [2]
+= (a) $u_2=5$, $u_3=13$, $u_4=29$ A2 (A1 for two correct)
+(b) $n=1$: $2^{2}-3=1=u_1$ A1
+Assume $u_k=2^{k+1}-3$ M1
+$u_{k+1}=2\left(2^{k+1}-3\right)+3$ M1
+$=2^{k+2}-3$ A1
+True for $n=1$, and true for $n=k$ implies true for $n=k+1$, so true for all $n\in\mathbb{Z}^{+}$ by induction R1
+(c) $\displaystyle\sum_{r=1}^{n}2^{r+1}-3n$ M1
+$=\dfrac{4\left(2^{n}-1\right)}{2-1}-3n$ A1
+$=2^{n+2}-4-3n$ A1 AG
+(d) $n=17$ gives $524\,233$ and $n=18$ gives $1\,048\,518$ M1
+$n=18$ A1
+
+@st 9 A savings plan
+[Calculator] At the start of every year, Ana deposits EUR 1500 into an account that pays $4\%$ interest per year, compounded annually. She makes no withdrawals.
+(a) Show that the value of the account at the end of year $3$ is $1500\left(1.04+1.04^{2}+1.04^{3}\right)$, and find this value. [2]
+(b) Show that the value at the end of year $n$ is $V_n=39\,000\left(1.04^{n}-1\right)$. [3]
+(c) Find the least value of $n$ for which $V_n>30\,000$. [2]
+(d) Inflation is expected to average $2.5\%$ per year. Find the value of $V_{15}$ in terms of the purchasing power of money at the start of year $1$. [2]
+= (a) The first deposit earns interest for $3$ years, the second for $2$, the third for $1$ R1
+EUR $4869.70$ A1
+(b) $V_n=1500\left(1.04+1.04^{2}+\cdots+1.04^{n}\right)$ M1
+$=1500\times\dfrac{1.04\left(1.04^{n}-1\right)}{0.04}$ A1
+$=39\,000\left(1.04^{n}-1\right)$ A1 AG
+(c) $V_{14}=28\,535.38$, $V_{15}=31\,236.80$ M1
+$n=15$ A1
+(d) $\dfrac{31\,236.80}{1.025^{15}}$ M1
+EUR $21\,567.93$ A1 (accept $21\,600$)
+
+@st 10 Fifth roots of unity
+(AHL) [No calculator] Let $\omega=e^{2\pi\mathrm{i}/5}$.
+(a) Write down the five roots of $z^{5}=1$ in terms of $\omega$, and state the value of $\omega^{5}$. [2]
+(b) Show that $1+\omega+\omega^{2}+\omega^{3}+\omega^{4}=0$. [2]
+(c) Hence show that $\cos\dfrac{2\pi}{5}+\cos\dfrac{4\pi}{5}=-\dfrac12$. [2]
+(d) By writing $c=\cos\dfrac{2\pi}{5}$, show that $4c^{2}+2c-1=0$, and hence find the exact value of $\cos\dfrac{2\pi}{5}$. [4]
+= (a) $1,\ \omega,\ \omega^{2},\ \omega^{3},\ \omega^{4}$ A1; $\omega^{5}=1$ A1
+(b) Geometric series: $\dfrac{\omega^{5}-1}{\omega-1}=0$ since $\omega\neq1$ M1A1 AG
+(accept: the sum of the roots of $z^{5}-1=0$ is minus the coefficient of $z^{4}$, which is $0$)
+(c) Real parts: $1+\cos\dfrac{2\pi}{5}+\cos\dfrac{4\pi}{5}+\cos\dfrac{6\pi}{5}+\cos\dfrac{8\pi}{5}=0$ M1
+$\cos\dfrac{8\pi}{5}=\cos\dfrac{2\pi}{5}$ and $\cos\dfrac{6\pi}{5}=\cos\dfrac{4\pi}{5}$, so $1+2\cos\dfrac{2\pi}{5}+2\cos\dfrac{4\pi}{5}=0$ A1 AG
+(d) $\cos\dfrac{4\pi}{5}=2c^{2}-1$ M1, so $c+2c^{2}-1=-\dfrac12$, giving $4c^{2}+2c-1=0$ A1 AG
+$c=\dfrac{-2\pm\sqrt{20}}{8}=\dfrac{-1\pm\sqrt5}{4}$ A1
+$c>0$ since $0<\dfrac{2\pi}{5}<\dfrac{\pi}{2}$, so $\cos\dfrac{2\pi}{5}=\dfrac{\sqrt5-1}{4}$ R1
+
+@st 10 A logarithmic function and its inverse
+[No calculator] Let $f(x)=2+\ln(x-1)$, for $x>1$.
+(a) Describe a sequence of transformations that maps the graph of $y=\ln x$ onto the graph of $y=f(x)$. [2]
+(b) Find $f^{-1}(x)$, and state its domain and range. [3]
+(c) Let $g(x)=e^{2x}$. Find $(g\circ f)(x)$, giving your answer in the form $a(x-1)^{2}$, where $a$ is exact. [2]
+(d) By considering $h(x)=f(x)-x$, show that the graphs of $f$ and $f^{-1}$ meet at exactly one point, and find it. [3]
+= (a) Translation by $1$ unit in the positive $x$-direction A1 and $2$ units in the positive $y$-direction A1 (accept translation by vector $\begin{pmatrix}1\\2\end{pmatrix}$, in either order)
+(b) $x-1=e^{y-2}$ M1
+$f^{-1}(x)=1+e^{x-2}$ A1; domain $x\in\mathbb{R}$, range $f^{-1}(x)>1$ A1
+(c) $e^{2(2+\ln(x-1))}=e^{4}e^{2\ln(x-1)}$ M1
+$=e^{4}(x-1)^{2}$ A1
+(d) $h'(x)=\dfrac{1}{x-1}-1=0$ when $x=2$, and $h'$ changes from positive to negative there M1
+$h(2)=0$ is the maximum of $h$, so $f(x)\leq x$ with equality only at $x=2$ R1
+The graphs of $f$ and $f^{-1}$ are reflections in $y=x$ and $f$ is increasing, so they meet only on $y=x$: the single point $(2,\,2)$ A1
+
+@st 8 Subsets of even size
+[No calculator]
+(a) Write down the expansion of $(1+x)^{n}$ using sigma notation. [1]
+(b) By substituting $x=1$ and $x=-1$, show that $\dbinom{n}{0}+\dbinom{n}{2}+\dbinom{n}{4}+\cdots=2^{n-1}$ for $n\geq1$. [3]
+(c) A club of $10$ members forms a team containing an even, non-zero number of members. Find the number of possible teams. [2]
+(d) Find the number of such teams that contain at least $4$ members. [2]
+= (a) $(1+x)^{n}=\displaystyle\sum_{r=0}^{n}\dbinom{n}{r}x^{r}$ A1
+(b) $x=1$: $\displaystyle\sum\dbinom{n}{r}=2^{n}$; $x=-1$: $\displaystyle\sum(-1)^{r}\dbinom{n}{r}=0$ M1A1
+Adding: $2\left(\dbinom{n}{0}+\dbinom{n}{2}+\cdots\right)=2^{n}$ A1 AG
+(c) $2^{9}-1$ M1 (subtracting the empty team)
+$511$ A1
+(d) $511-\dbinom{10}{2}$ M1
+$466$ A1

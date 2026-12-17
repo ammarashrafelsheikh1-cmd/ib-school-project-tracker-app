@@ -1,0 +1,339 @@
+title: Mixed review: statistics, probability and calculus
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: Exam-style questions that combine Topic 4 (statistics and probability) with Topic 5 (calculus). Questions marked (AHL) go beyond SL: Bayes' theorem, continuous random variables, Maclaurin series, related rates, integration by parts and differential equations (Euler's method, separable, homogeneous and integrating factor). Give inexact answers to 3 significant figures. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given.
+intro: $\mathrm{P}(A\mid B)=\dfrac{\mathrm{P}(A\cap B)}{\mathrm{P}(B)}$; (AHL) Bayes: $\mathrm{P}(B_i\mid A)=\dfrac{\mathrm{P}(B_i)\mathrm{P}(A\mid B_i)}{\sum_j\mathrm{P}(B_j)\mathrm{P}(A\mid B_j)}$.
+intro: Linear transformations: $\mathrm{E}(aX+b)=a\mathrm{E}(X)+b$ and $\mathrm{Var}(aX+b)=a^{2}\mathrm{Var}(X)$.
+intro: (AHL) For a continuous random variable with p.d.f. $f$: $\displaystyle\int f(x)\,dx=1$, $\mathrm{E}(X)=\int xf(x)\,dx$, $\mathrm{Var}(X)=\int x^{2}f(x)\,dx-\mu^{2}$; the median $m$ satisfies $\displaystyle\int_{-\infty}^{m}f(x)\,dx=\dfrac12$.
+intro: (AHL) Integration by parts: $\displaystyle\int u\,\dfrac{dv}{dx}\,dx=uv-\int v\,\dfrac{du}{dx}\,dx$. Maclaurin: $f(x)=f(0)+xf'(0)+\dfrac{x^{2}}{2!}f''(0)+\cdots$
+intro: (AHL) Euler's method: $y_{n+1}=y_n+hf\left(x_n,y_n\right)$. Homogeneous equations: $y=vx$. Linear equations: integrating factor $e^{\int P(x)\,dx}$.
+
+@mc
+[Calculator] The mass $X$ grams of an apple is normally distributed with mean $50$ and standard deviation $4$. Ten apples are chosen at random. Find the probability that at most two of them have a mass greater than $55$ g.
+A. $0.206$
+B. $0.714$
+C. $0.794$
+D. $0.920$
+= D | $p=\mathrm{P}(X>55)=0.10565$, and the number of heavy apples is $\mathrm{B}(10,\,0.10565)$, so $\mathrm{P}(Y\leq2)=0.920$. $0.206$ is $\mathrm{P}(Y=2)$ only, $0.714$ is $\mathrm{P}(Y\leq1)$ (treating "at most two" as "fewer than two"), and $0.794$ is $1-\mathrm{P}(Y=2)$.
+
+@mc
+[Calculator] $2\%$ of a population has a certain condition. A test is positive for $95\%$ of people with the condition and for $4\%$ of people without it. A randomly chosen person tests positive. Find the probability that they have the condition.
+A. $0.0190$
+B. $0.0582$
+C. $0.326$
+D. $0.950$
+= C | $\mathrm{P}(\text{positive})=0.02(0.95)+0.98(0.04)=0.0582$, so $\mathrm{P}(\text{condition}\mid\text{positive})=\dfrac{0.019}{0.0582}=0.326$. $0.0190$ is the joint probability $\mathrm{P}(\text{condition}\cap\text{positive})$, $0.0582$ is the total probability of a positive result, and $0.950$ is the reverse conditional $\mathrm{P}(\text{positive}\mid\text{condition})$.
+
+@mc
+(AHL) [No calculator] The continuous random variable $X$ has p.d.f. $f(x)=\dfrac{3}{32}x(4-x)$ for $0\leq x\leq4$, and $0$ otherwise. Find $\mathrm{P}(X<1)$.
+A. $\dfrac{5}{32}$
+B. $\dfrac14$
+C. $\dfrac{9}{32}$
+D. $\dfrac{27}{32}$
+= A | $\dfrac{3}{32}\displaystyle\int_0^1\left(4x-x^{2}\right)dx=\dfrac{3}{32}\left(2-\dfrac13\right)=\dfrac{5}{32}$. $\dfrac{9}{32}$ is the density $f(1)$, not a probability, $\dfrac14$ treats $X$ as uniform on $[0,4]$, and $\dfrac{27}{32}$ is $\mathrm{P}(X>1)$.
+
+@mc
+(AHL) [No calculator] Find the coefficient of $x^{3}$ in the Maclaurin series of $e^{x}\sin x$.
+A. $-\dfrac16$
+B. $\dfrac13$
+C. $\dfrac12$
+D. $\dfrac23$
+= B | $\left(1+x+\dfrac{x^{2}}{2}+\cdots\right)\left(x-\dfrac{x^{3}}{6}+\cdots\right)$: the $x^{3}$ terms are $\dfrac{x^{2}}{2}\cdot x$ and $1\cdot\left(-\dfrac{x^{3}}{6}\right)$, giving $\dfrac12-\dfrac16=\dfrac13$. $\dfrac12$ and $-\dfrac16$ each keep only one of the two products, and $\dfrac23$ adds $\dfrac16$ instead of subtracting it.
+
+@mc
+(AHL) The differential equation $\dfrac{dy}{dx}=y-x^{2}$, with $y=1$ when $x=0$, is solved using Euler's method with step length $0.5$. Find the resulting estimate of $y$ when $x=1$.
+A. $1.5$
+B. $1.75$
+C. $2.125$
+D. $2.25$
+= C | $y_1=1+0.5(1-0)=1.5$, then $y_2=1.5+0.5\left(1.5-0.5^{2}\right)=2.125$. $1.5$ stops after one step, $2.25$ uses $x=0$ again in the second gradient, and $1.75$ uses $x=1$ (the end of the step) instead of $x=0.5$.
+
+@mc
+[No calculator] A particle moves in a straight line with velocity $v(t)=t^{2}-4t+3$ m s⁻¹, for $0\leq t\leq4$. Find the total distance travelled.
+A. $0$ m
+B. $\dfrac43$ m
+C. $\dfrac83$ m
+D. $4$ m
+= D | $v=(t-1)(t-3)$ changes sign at $t=1$ and $t=3$. $\displaystyle\int_0^1v\,dt=\dfrac43$, $\displaystyle\int_1^3v\,dt=-\dfrac43$ and $\displaystyle\int_3^4v\,dt=\dfrac43$, so the distance is $\dfrac43+\dfrac43+\dfrac43=4$ m. $\dfrac43$ m is the displacement $\displaystyle\int_0^4v\,dt$, $\dfrac83$ m is the distance up to $t=3$ only, and $0$ m is the displacement up to $t=3$.
+
+@mc
+[No calculator] A data set has mean $20$ and standard deviation $4$. Each value $x$ is replaced by $3x-5$. Find the standard deviation of the new data set.
+A. $7$
+B. $12$
+C. $36$
+D. $144$
+= B | Adding or subtracting a constant does not change the spread, and multiplying by $3$ multiplies the standard deviation by $3$: $3\times4=12$. $7$ wrongly subtracts $5$, $144$ is the new variance, and $36$ multiplies the standard deviation by $3^{2}$.
+
+@mc
+(AHL) [Calculator] The continuous random variable $X$ has p.d.f. $f(x)=\dfrac{3}{8}x^{2}$ for $0\leq x\leq2$, and $0$ otherwise. Find the median of $X$.
+A. $1$
+B. $1.5$
+C. $1.59$
+D. $2$
+= C | $\displaystyle\int_0^{m}\dfrac38x^{2}\,dx=\dfrac{m^{3}}{8}=\dfrac12$, so $m^{3}=4$ and $m=1.59$. $1.5$ is the mean $\displaystyle\int_0^2\dfrac38x^{3}\,dx$, $2$ is the mode (where $f$ is greatest), and $1$ is the midpoint of the interval, which is the median only for a symmetric distribution.
+
+@sa 5
+[Calculator] A coach records the number of weeks of training, $x$, and the best distance thrown, $y$ metres, for six athletes.
+| $x$ | 2 | 4 | 5 | 7 | 9 | 11 |
+|---|---|---|---|---|---|---|
+| $y$ | 15 | 19 | 22 | 25 | 31 | 34 |
+(a) Find Pearson's product-moment correlation coefficient $r$. [1]
+(b) Find the equation of the regression line of $y$ on $x$. [2]
+(c) Use your line to estimate the distance for an athlete who has trained for $8$ weeks, and comment on the reliability of this estimate. [2]
+= (a) $r=0.996$ A1
+(b) $y=2.16x+10.7$ A1A1
+(c) $27.9$ m A1
+Reliable: strong linear correlation and $x=8$ lies within the data range (interpolation) R1
+
+@sa 5
+[No calculator] Events $A$ and $B$ satisfy $\mathrm{P}(A)=0.5$, $\mathrm{P}(B)=0.4$ and $\mathrm{P}(A\mid B)=0.3$.
+(a) Find $\mathrm{P}(A\cap B)$ and $\mathrm{P}(A\cup B)$. [3]
+(b) Find $\mathrm{P}(B\mid A')$. [2]
+= (a) $\mathrm{P}(A\cap B)=0.3\times0.4=0.12$ M1A1
+$\mathrm{P}(A\cup B)=0.5+0.4-0.12=0.78$ A1
+(b) $\dfrac{\mathrm{P}(B\cap A')}{\mathrm{P}(A')}=\dfrac{0.4-0.12}{0.5}$ M1
+$=0.56$ A1
+
+@sa 5
+[No calculator] A discrete random variable $X$ has $\mathrm{P}(X=x)=kx$ for $x=1,2,3,4$.
+(a) Find $k$. [1]
+(b) Find $\mathrm{E}(X)$. [2]
+(c) Find $\mathrm{Var}(X)$. [2]
+= (a) $10k=1$, $k=\dfrac{1}{10}$ A1
+(b) $\dfrac{1+4+9+16}{10}$ M1; $=3$ A1
+(c) $\mathrm{E}\left(X^{2}\right)=\dfrac{1+8+27+64}{10}=10$ M1
+$\mathrm{Var}(X)=10-9=1$ A1
+
+@sa 5
+(AHL) [Calculator] Phones are assembled at three factories: $30\%$ at Arlo, $45\%$ at Brent and $25\%$ at Corvin. The proportions of faulty phones are $2\%$, $3\%$ and $5\%$ respectively.
+(a) Find the probability that a randomly chosen phone is faulty. [2]
+(b) A phone is found to be faulty. Find the probability that it was assembled at Corvin. [3]
+= (a) $0.3(0.02)+0.45(0.03)+0.25(0.05)$ M1
+$=0.032$ A1
+(b) $\dfrac{0.25\times0.05}{0.032}$ M1A1
+$=0.391$ A1
+
+@sa 6
+[No calculator] An open box is made from a rectangular sheet of card $24$ cm by $15$ cm by cutting a square of side $x$ cm from each corner and folding up the sides.
+(a) Write down an expression for the volume $V$ of the box in terms of $x$, and state the possible values of $x$. [2]
+(b) Find the maximum volume, justifying that it is a maximum. [4]
+= (a) $V=x(24-2x)(15-2x)$ A1; $0<x<7.5$ A1
+(b) $V=4x^{3}-78x^{2}+360x$, $\dfrac{dV}{dx}=12x^{2}-156x+360=12(x-3)(x-10)$ M1A1
+$x=3$ (as $x=10$ is outside the domain); $\dfrac{d^{2}V}{dx^{2}}=24x-156<0$ at $x=3$, so a maximum R1
+$V=3\times18\times9=486\ \text{cm}^{3}$ A1
+
+@sa 6
+(AHL) [No calculator] The region $R$ is bounded by the curve $y=xe^{x}$, the $x$-axis and the line $x=1$.
+(a) Find the area of $R$. [3]
+(b) Find the exact volume generated when $R$ is rotated through $2\pi$ about the $x$-axis. [3]
+= (a) $\displaystyle\int_0^1xe^{x}\,dx=\left[xe^{x}\right]_0^1-\int_0^1e^{x}\,dx$ M1A1
+$=e-(e-1)=1$ A1
+(b) $\pi\displaystyle\int_0^1x^{2}e^{2x}\,dx$; by parts twice: $\left[\dfrac{x^{2}e^{2x}}{2}-\dfrac{xe^{2x}}{2}+\dfrac{e^{2x}}{4}\right]_0^1$ M1A1
+$=\pi\left(\dfrac{e^{2}}{4}-\dfrac14\right)=\dfrac{\pi\left(e^{2}-1\right)}{4}$ A1
+
+@sa 6
+(AHL) [No calculator] The continuous random variable $X$ has p.d.f. $f(x)=\dfrac12\sin x$ for $0\leq x\leq\pi$, and $0$ otherwise.
+(a) Write down $\mathrm{E}(X)$, giving a reason. [1]
+(b) Show that $\mathrm{E}\left(X^{2}\right)=\dfrac{\pi^{2}}{2}-2$. [4]
+(c) Hence find $\mathrm{Var}(X)$. [1]
+= (a) $\dfrac{\pi}{2}$, since $f$ is symmetric about $x=\dfrac{\pi}{2}$ A1
+(b) $\dfrac12\displaystyle\int_0^{\pi}x^{2}\sin x\,dx=\dfrac12\left(\left[-x^{2}\cos x\right]_0^{\pi}+\int_0^{\pi}2x\cos x\,dx\right)$ M1A1
+$\displaystyle\int_0^{\pi}2x\cos x\,dx=\left[2x\sin x\right]_0^{\pi}-\int_0^{\pi}2\sin x\,dx=-4$ M1
+$\dfrac12\left(\pi^{2}-4\right)=\dfrac{\pi^{2}}{2}-2$ A1 AG
+(c) $\dfrac{\pi^{2}}{2}-2-\dfrac{\pi^{2}}{4}=\dfrac{\pi^{2}}{4}-2$ A1
+
+@sa 5
+(AHL) [No calculator] Solve the differential equation $\dfrac{dy}{dx}=\dfrac{2xy}{x^{2}+1}$, for $y>0$, given that $y=3$ when $x=0$.
+= $\displaystyle\int\dfrac{dy}{y}=\int\dfrac{2x}{x^{2}+1}\,dx$ M1
+$\ln y=\ln\left(x^{2}+1\right)+c$ A1A1
+$c=\ln3$ A1
+$y=3\left(x^{2}+1\right)$ A1
+
+@sa 6
+(AHL) [No calculator] Use the substitution $y=vx$ to solve the differential equation $\dfrac{dy}{dx}=\dfrac{x^{2}+y^{2}}{xy}$, for $x>0$, $y>0$, given that $y=2$ when $x=1$. Give your answer in the form $y=f(x)$.
+= $v+x\dfrac{dv}{dx}=\dfrac{1+v^{2}}{v}=\dfrac1v+v$ M1A1
+$x\dfrac{dv}{dx}=\dfrac1v$, so $\displaystyle\int v\,dv=\int\dfrac{dx}{x}$ M1
+$\dfrac{v^{2}}{2}=\ln x+c$ A1
+$x=1$, $v=2$: $c=2$ A1
+$y=x\sqrt{2\ln x+4}$ A1
+
+@sa 5
+(AHL) [No calculator] Solve the differential equation $\dfrac{dy}{dx}-\dfrac{y}{x}=x^{2}$, for $x>0$, given that $y=1$ when $x=1$.
+= $I=e^{-\int\frac1x\,dx}=\dfrac1x$ M1A1
+$\dfrac{d}{dx}\left(\dfrac{y}{x}\right)=x$, so $\dfrac{y}{x}=\dfrac{x^{2}}{2}+c$ A1
+$c=\dfrac12$ A1
+$y=\dfrac{x^{3}+x}{2}$ A1
+
+@sa 5
+(AHL) [Calculator]
+(a) Write down the Maclaurin series of $e^{-x^{2}}$ up to the term in $x^{6}$. [2]
+(b) Hence estimate $\displaystyle\int_0^{0.5}e^{-x^{2}}\,dx$, and compare your answer with the value given by your calculator. [3]
+= (a) Replace $x$ by $-x^{2}$ in the series for $e^{x}$ M1: $1-x^{2}+\dfrac{x^{4}}{2}-\dfrac{x^{6}}{6}$ A1
+(b) $\left[x-\dfrac{x^{3}}{3}+\dfrac{x^{5}}{10}-\dfrac{x^{7}}{42}\right]_0^{0.5}$ M1
+$=0.461272$ A1
+Calculator value $0.461281$: they agree to $4$ significant figures (difference about $9\times10^{-6}$) A1
+
+@sa 5
+[Calculator] The time $X$ minutes taken to complete a puzzle is normally distributed. $20\%$ of people take less than $30$ minutes and $10\%$ take more than $45$ minutes. Find the mean and the standard deviation of $X$.
+= $\dfrac{30-\mu}{\sigma}=-0.8416$ and $\dfrac{45-\mu}{\sigma}=1.2816$ M1A1A1
+Solving simultaneously: $\sigma=7.06$ A1, $\mu=35.9$ A1
+
+@sa 5
+(AHL) [Calculator] A spherical balloon is inflated so that its volume increases at a constant rate of $50\ \text{cm}^{3}\ \text{s}^{-1}$.
+(a) Find the rate at which the radius is increasing when the radius is $10$ cm. [3]
+(b) Find the rate at which the surface area is increasing at this instant. [2]
+= (a) $\dfrac{dV}{dt}=4\pi r^{2}\dfrac{dr}{dt}$ M1
+$50=400\pi\dfrac{dr}{dt}$ A1
+$\dfrac{dr}{dt}=0.0398\ \text{cm s}^{-1}$ A1
+(b) $\dfrac{dS}{dt}=8\pi r\dfrac{dr}{dt}$ M1
+$=10\ \text{cm}^{2}\ \text{s}^{-1}$ A1
+
+@st 10 Commuting times
+[Calculator] The times, in minutes, that $12$ employees took to travel to work on one day were
+$$18,\ 22,\ 25,\ 25,\ 27,\ 29,\ 30,\ 31,\ 33,\ 36,\ 38,\ 62.$$
+(a) Find the mean and the standard deviation of the times. [2]
+(b) Find the median and the interquartile range. [3]
+(c) Show that $62$ is an outlier. [2]
+(d) The outlier is removed. Find the new mean and standard deviation. [2]
+(e) On the next day, roadworks add exactly $5$ minutes to each of the $11$ remaining journeys. State the effect on the mean and on the standard deviation. [1]
+= (a) $\overline{x}=31.3$ A1; $\sigma=10.7$ A1
+(b) Median $29.5$ A1; $Q_1=25$, $Q_3=34.5$ A1; IQR $=9.5$ A1
+(c) $Q_3+1.5\times\mathrm{IQR}=34.5+14.25=48.75$ M1
+$62>48.75$, so $62$ is an outlier A1
+(d) $\overline{x}=28.5$ A1; $\sigma=5.68$ A1
+(e) Mean increases by $5$ to $33.5$; standard deviation unchanged A1
+
+@st 11 First to throw a six
+[No calculator, except in (e)] Ana and Ben take turns to throw a fair six-sided die, starting with Ana. The first person to throw a six wins.
+(a) Write down the probability that Ana wins on her first throw. [1]
+(b) Find the probability that Ana wins on her second throw. [2]
+(c) Show that the probability that Ana wins is $\dfrac{6}{11}$. [4]
+(d) Given that Ana wins, find the probability that she won on her first throw. [2]
+(e) [Calculator] They play $5$ independent games. Find the probability that Ana wins at least $3$ of them. [2]
+= (a) $\dfrac16$ A1
+(b) $\left(\dfrac56\right)^{2}\times\dfrac16$ M1; $=\dfrac{25}{216}$ A1
+(c) $\dfrac16+\left(\dfrac56\right)^{2}\dfrac16+\left(\dfrac56\right)^{4}\dfrac16+\cdots$ M1A1
+Geometric with $r=\dfrac{25}{36}$: $\dfrac{1/6}{1-25/36}$ M1
+$=\dfrac16\times\dfrac{36}{11}=\dfrac{6}{11}$ A1 AG
+(d) $\dfrac{1/6}{6/11}$ M1; $=\dfrac{11}{36}$ A1
+(e) $W\sim\mathrm{B}\left(5,\,\dfrac{6}{11}\right)$, $\mathrm{P}(W\geq3)$ M1
+$=0.585$ A1
+
+@st 12 Bolts from two machines
+[Calculator] A factory makes bolts on two machines. Machine $M_1$ makes $60\%$ of the bolts, with lengths normally distributed with mean $50$ mm and standard deviation $0.4$ mm. Machine $M_2$ makes the rest, with mean $50.2$ mm and standard deviation $0.5$ mm. A bolt is rejected if its length is not between $49.3$ mm and $50.7$ mm.
+(a) Find the probability that a bolt made by $M_1$ is rejected. [2]
+(b) Find the probability that a bolt made by $M_2$ is rejected. [1]
+(c) Find the probability that a randomly chosen bolt is rejected. [2]
+(d) (AHL) A randomly chosen bolt is rejected. Find the probability that it was made by $M_2$. [3]
+(e) A box contains $20$ bolts made by $M_1$. Find the probability that at most one of them would be rejected. [2]
+(f) State one assumption needed in part (e). [2]
+= (a) $1-\mathrm{P}(49.3<L<50.7)$ M1; $0.0801$ A1
+(b) $0.195$ A1
+(c) $0.6(0.0801)+0.4(0.195)$ M1; $0.126$ A1
+(d) $\dfrac{0.4\times0.195}{0.126}$ M1A1; $0.618$ A1
+(e) $R\sim\mathrm{B}(20,\,0.0801)$ M1; $\mathrm{P}(R\leq1)=0.516$ A1
+(f) The lengths of the bolts are independent A1, and each has the same probability of rejection (for example, the machine settings do not drift) A1
+
+@st 14 A triangular distribution
+(AHL) [No calculator] The continuous random variable $X$ has p.d.f.
+$$f(x)=\begin{cases}\dfrac{x}{6}, & 0\leq x\leq2\\[4pt] \dfrac{6-x}{12}, & 2<x\leq6\\[4pt] 0, & \text{otherwise.}\end{cases}$$
+(a) Show that $f$ is a valid probability density function. [2]
+(b) Write down the mode of $X$. [1]
+(c) Find $\mathrm{P}(X\leq2)$. [1]
+(d) Find the exact median of $X$. [4]
+(e) Find $\mathrm{E}(X)$. [3]
+(f) Given that $\mathrm{E}\left(X^{2}\right)=\dfrac{26}{3}$, find $\mathrm{Var}(X)$. [3]
+= (a) $f(x)\geq0$ for all $x$ A1; the area is a triangle with base $6$ and height $\dfrac13$, so $\dfrac12\times6\times\dfrac13=1$ A1 (or by integration)
+(b) $2$ A1
+(c) $\dfrac12\times2\times\dfrac13=\dfrac13$ A1
+(d) $\dfrac13<\dfrac12$, so $m>2$; $\displaystyle\int_m^6\dfrac{6-x}{12}\,dx=\dfrac12$ M1
+$\dfrac{(6-m)^{2}}{24}=\dfrac12$ A1
+$(6-m)^{2}=12$, $m=6-2\sqrt3$ A1 (reject $6+2\sqrt3$ as outside $[2,6]$) R1
+(e) $\displaystyle\int_0^2\dfrac{x^{2}}{6}\,dx+\int_2^6\dfrac{6x-x^{2}}{12}\,dx$ M1
+$=\dfrac49+\dfrac{20}{9}$ A1
+$=\dfrac83$ A1
+(f) $\dfrac{26}{3}-\left(\dfrac83\right)^{2}$ M1A1
+$=\dfrac{14}{9}$ A1
+
+@st 14 The function ln x over x
+[No calculator] Let $f(x)=\dfrac{\ln x}{x}$, for $x>0$.
+(a) Show that $f'(x)=\dfrac{1-\ln x}{x^{2}}$, and find the coordinates of the maximum point. [4]
+(b) Given that $f''(x)=\dfrac{2\ln x-3}{x^{3}}$, find the $x$-coordinate of the point of inflexion, justifying that it is a point of inflexion. [3]
+(c) Find the area of the region bounded by the graph of $f$, the $x$-axis and the line $x=e$. [4]
+(d) Use your answer to (a) to show that $\pi^{e}<e^{\pi}$. [3]
+= (a) Quotient rule: $\dfrac{x\cdot\frac1x-\ln x}{x^{2}}$ M1A1 AG
+$f'(x)=0$ when $\ln x=1$, $x=e$ M1; maximum $\left(e,\,\dfrac1e\right)$ A1
+(b) $2\ln x-3=0$, $x=e^{3/2}$ A1
+$f''$ changes sign there (negative for $x<e^{3/2}$, positive for $x>e^{3/2}$) R1A1
+(c) The curve meets the $x$-axis at $x=1$ A1
+$\displaystyle\int_1^{e}\dfrac{\ln x}{x}\,dx=\left[\dfrac{(\ln x)^{2}}{2}\right]_1^{e}$ M1A1
+$=\dfrac12$ A1
+(d) The maximum value of $f$ is at $x=e$, so $f(\pi)<f(e)$: $\dfrac{\ln\pi}{\pi}<\dfrac{1}{e}$ M1
+$e\ln\pi<\pi$ A1
+$\ln\left(\pi^{e}\right)<\ln\left(e^{\pi}\right)$ and $\ln$ is increasing, so $\pi^{e}<e^{\pi}$ R1 AG
+
+@st 12 Cooling coffee
+(AHL) [Calculator] The temperature $T$ °C of a cup of coffee $t$ minutes after it is poured satisfies $\dfrac{dT}{dt}=-0.1(T-20)$, with $T=80$ when $t=0$.
+(a) Use Euler's method with step length $1$ minute to estimate $T$ when $t=3$. [3]
+(b) Solve the differential equation, and hence find the exact value of $T$ when $t=3$, to $3$ decimal places. [4]
+(c) Find the percentage error in the estimate from (a). [2]
+(d) By considering the shape of the solution curve, explain why Euler's method underestimates $T$ here. [1]
+(e) Find the time taken for the coffee to cool to $30$ °C. [2]
+= (a) $T_1=74$, $T_2=68.6$ M1A1
+$T_3=63.74$ A1
+(b) $\displaystyle\int\dfrac{dT}{T-20}=\int-0.1\,dt$, $\ln(T-20)=-0.1t+c$ M1A1
+$T=20+60e^{-0.1t}$ A1
+$T(3)=64.449$ A1
+(c) $\dfrac{63.74-64.449}{64.449}\times100$ M1; $-1.10\%$ (an underestimate of $1.10\%$) A1
+(d) $\dfrac{d^{2}T}{dt^{2}}=0.01(T-20)>0$, so the curve is concave up and each tangent step lies below the curve R1
+(e) $60e^{-0.1t}=10$ M1; $t=10\ln6=17.9$ minutes A1
+
+@st 10 A series from a differential equation
+(AHL) The function $y=f(x)$ satisfies $\dfrac{dy}{dx}=x+y^{2}$, with $y=1$ when $x=0$.
+(a) [No calculator] Show that $\dfrac{d^{2}y}{dx^{2}}=1+2y\dfrac{dy}{dx}$, and find an expression for $\dfrac{d^{3}y}{dx^{3}}$. [3]
+(b) [No calculator] Hence find the Maclaurin series of $f(x)$ up to and including the term in $x^{3}$. [3]
+(c) [Calculator] Use your series to estimate $f(0.1)$. [1]
+(d) [Calculator] Use Euler's method with step length $0.05$ to estimate $f(0.1)$. [2]
+(e) Given that $f(0.1)=1.116492$ to $6$ decimal places, state which estimate is more accurate. [1]
+= (a) Differentiating implicitly: $\dfrac{d^{2}y}{dx^{2}}=1+2y\dfrac{dy}{dx}$ A1 AG
+$\dfrac{d^{3}y}{dx^{3}}=2\left(\dfrac{dy}{dx}\right)^{2}+2y\dfrac{d^{2}y}{dx^{2}}$ M1A1
+(b) At $x=0$: $y=1$, $y'=1$, $y''=3$, $y'''=2+6=8$ A1
+$f(x)=1+x+\dfrac{3}{2}x^{2}+\dfrac{4}{3}x^{3}$ M1A1
+(c) $1.11633$ A1
+(d) $y_1=1+0.05(0+1)=1.05$; $y_2=1.05+0.05\left(0.05+1.05^{2}\right)$ M1
+$=1.10763$ A1
+(e) The Maclaurin estimate (error about $0.0002$, compared with about $0.009$ for Euler) A1
+
+@st 11 Filling a conical tank
+(AHL) [Calculator] A tank is an inverted right circular cone of height $2$ m and top radius $0.5$ m. Water flows in at a constant rate of $0.03\ \text{m}^{3}$ per minute. When the depth of water is $h$ metres, the volume is $V\ \text{m}^{3}$.
+(a) Show that $V=\dfrac{\pi h^{3}}{48}$. [2]
+(b) Find the rate at which the depth is increasing when $h=1.2$. [4]
+(c) Find the rate at which the area of the water surface is increasing when $h=1.2$. [3]
+(d) The tank is empty at $t=0$. Find the time taken to fill it. [2]
+= (a) By similar triangles $r=\dfrac{h}{4}$ M1
+$V=\dfrac13\pi\left(\dfrac{h}{4}\right)^{2}h=\dfrac{\pi h^{3}}{48}$ A1 AG
+(b) $\dfrac{dV}{dh}=\dfrac{\pi h^{2}}{16}$ A1
+$\dfrac{dh}{dt}=\dfrac{dV}{dt}\div\dfrac{dV}{dh}=\dfrac{0.03\times16}{\pi(1.2)^{2}}$ M1A1
+$=0.106$ m per minute A1
+(c) $A=\pi r^{2}=\dfrac{\pi h^{2}}{16}$, $\dfrac{dA}{dt}=\dfrac{\pi h}{8}\dfrac{dh}{dt}$ M1A1
+$=0.05\ \text{m}^{2}$ per minute A1
+(d) $V=\dfrac{8\pi}{48}=\dfrac{\pi}{6}$ M1; $\dfrac{\pi/6}{0.03}=17.5$ minutes A1
+
+@st 15 The exponential distribution
+(AHL) The lifetime $X$ hours of a light bulb is modelled by the p.d.f. $f(x)=\lambda e^{-\lambda x}$ for $x\geq0$, and $0$ otherwise, where $\lambda>0$.
+(a) [No calculator] Show that $f$ is a valid p.d.f. [3]
+(b) [No calculator] Show that the median lifetime is $\dfrac{\ln2}{\lambda}$. [3]
+(c) [No calculator] Use integration by parts to show that $\mathrm{E}(X)=\dfrac{1}{\lambda}$. [4]
+(d) [Calculator] For one type of bulb, $\lambda=0.0005$. Find the probability that a bulb lasts more than $3000$ hours. [2]
+(e) [Calculator] A bulb of this type has already lasted $1000$ hours. Find the probability that it lasts at least another $3000$ hours, and comment on your answer. [3]
+= (a) $f(x)>0$ for $x\geq0$ A1
+$\displaystyle\int_0^{\infty}\lambda e^{-\lambda x}\,dx=\lim_{b\to\infty}\left[-e^{-\lambda x}\right]_0^{b}$ M1
+$=\lim_{b\to\infty}\left(1-e^{-\lambda b}\right)=1$ A1
+(b) $\displaystyle\int_0^{m}\lambda e^{-\lambda x}\,dx=1-e^{-\lambda m}=\dfrac12$ M1A1
+$e^{-\lambda m}=\dfrac12$, so $m=\dfrac{\ln2}{\lambda}$ A1 AG
+(c) $\displaystyle\int_0^{\infty}\lambda xe^{-\lambda x}\,dx=\left[-xe^{-\lambda x}\right]_0^{\infty}+\int_0^{\infty}e^{-\lambda x}\,dx$ M1A1
+$xe^{-\lambda x}\to0$ as $x\to\infty$ R1
+$=0+\dfrac{1}{\lambda}$ A1 AG
+(d) $\mathrm{P}(X>3000)=e^{-0.0005\times3000}$ M1; $=e^{-1.5}=0.223$ A1
+(e) $\dfrac{\mathrm{P}(X>4000)}{\mathrm{P}(X>1000)}=\dfrac{e^{-2}}{e^{-0.5}}$ M1
+$=e^{-1.5}=0.223$ A1
+The same as in (d): the model assumes the bulb does not wear out (it has no memory of its age), which may be unrealistic R1
