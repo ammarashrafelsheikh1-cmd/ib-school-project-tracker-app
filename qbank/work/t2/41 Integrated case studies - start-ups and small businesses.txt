@@ -1,0 +1,219 @@
+title: Integrated case studies: start-ups and small businesses
+subject: IB Business Management SL · Original question bank
+note: Mixed practice built around invented start-ups and small businesses, combining ideas from all five units (entrepreneurship, legal forms, finance, break-even, cash flow, HR, marketing and operations), as real exam case studies do. All organizations, people and places are invented.
+intro: Small businesses and start-ups face typical problems: lack of finance, cash flow shortages, limited experience, building a customer base, competition from established firms and the owner's heavy workload.
+intro: A business plan sets out the idea, objectives, market research, marketing plan, operations, human resources and financial forecasts; banks and investors usually ask for one.
+intro: Many questions combine topics: a growth decision may affect finance (cash flow, sources of finance), people (structure, leadership, motivation), marketing and operations at the same time; good answers show these links.
+intro: When evaluating a decision for a small business, consider the owner's objectives and control, risk, cash and the evidence available.
+
+@mc
+Jun opens a phone-repair kiosk in a shopping centre, using \$8 000 of his savings and a \$5 000 loan from his aunt. He works alone, makes all the decisions and keeps all the profit. Jun's business is most likely a
+A. sole trader
+B. partnership
+C. private limited company
+D. cooperative
+= A | A sole trader is owned and controlled by one person who keeps the profits (and has unlimited liability). A loan from his aunt does not make her an owner, so it is not a partnership; there are no shareholders, so it is not a company; and it is not owned by its members as a cooperative is.
+
+@mc
+Clove and Co. sells handmade soap at markets for \$6.00 a bar. The variable cost per bar is \$2.50 and fixed costs are \$1 400 a month. How many bars must it sell each month to break even?
+A. 234
+B. 400
+C. 560
+D. 1 400
+= B | Contribution per bar = \$6.00 − \$2.50 = \$3.50; break-even = \$1 400 ÷ \$3.50 = 400 bars. 234 divides fixed costs by the price; 560 divides by the variable cost; 1 400 is the fixed cost itself.
+
+@mc
+Two months after opening, the Lantern Café is busy and its forecasts show a profit, but its bank balance is negative because it paid for equipment and stock in advance. Which source of finance is most suitable for this short-term problem?
+A. Selling shares to the public on a stock exchange
+B. A 25-year mortgage on a new building
+C. An agreed bank overdraft
+D. Retained profit from previous years
+= C | An overdraft is flexible short-term finance for temporary cash shortages. A new café cannot sell shares to the public and has no previous profits to retain, and a 25-year mortgage is long-term finance for buying property, not for covering a short-term gap.
+
+@mc
+Willow Florist, a small shop with five employees, needs one part-time assistant. Which recruitment method is likely to be the cheapest appropriate option?
+A. Hiring a specialist recruitment agency
+B. Placing an advertisement in a national newspaper
+C. Using a headhunter to approach experienced florists
+D. A notice in the shop window and on its social media page
+= D | A notice in the shop and on social media costs almost nothing and reaches local people who already know the shop, which suits a part-time local job. Agencies and headhunters charge fees and suit senior or specialist roles; a national advertisement is expensive and reaches people far from the shop.
+
+@mc
+Granary Mills, a new flour mill, produces standard white flour that buyers see as identical to that of three large rivals. Which pricing strategy is most suitable?
+A. Price skimming
+B. Competitive pricing
+C. Price discrimination
+D. Psychological pricing
+= B | When products are seen as identical, buyers compare prices, so a small firm must price close to its rivals (competitive pricing). Skimming needs a unique or innovative product; price discrimination needs separable groups of customers willing to pay different prices; psychological pricing changes perception but does not solve the problem of identical products.
+
+@mc
+At Ardent Studio, a 15-person design firm, the founder approves every purchase, client proposal and holiday request herself. This organization is best described as
+A. decentralized
+B. matrix-structured
+C. delayered
+D. centralized
+= D | Centralization means decision-making authority is kept at the top of the organization, here with the founder. Decentralization would pass decisions to other staff; a matrix structure combines functional and project teams; delayering means removing layers of hierarchy.
+
+@mc
+A software start-up cannot afford high salaries, so it gives each new employee a small number of shares in the company. This is
+A. employee share ownership
+B. profit-related pay
+C. performance-related pay
+D. a fringe payment
+= A | Employee share ownership gives staff part-ownership, so they benefit if the company's value grows. Profit-related pay is a bonus linked to profit in a year; performance-related pay rewards individual targets; fringe payments are benefits such as a company car or gym membership.
+
+@mc
+Peak Path Tours had sales of \$180 000 in a local market for guided hiking worth \$4.5 million. Its market share is
+A. $0.4\%$
+B. $4.0\%$
+C. $25.0\%$
+D. $40.0\%$
+= B | Market share = \$180 000 ÷ \$4 500 000 × 100 = 4.0%. 0.4% and 40.0% are decimal-place slips; 25.0% comes from dividing the market by the firm's sales.
+
+@mc
+The Lantern Café starts selling bags of its own roasted coffee beans to its existing customers. In the Ansoff matrix this is
+A. market penetration
+B. market development
+C. product development
+D. diversification
+= C | A new product (bags of beans) sold to the café's existing customers is product development. Market penetration sells existing products to existing customers; market development takes existing products to new markets; diversification is a new product in a new market.
+
+@mc
+In which section of a business plan would a start-up place its forecast break-even output and its cash flow forecast?
+A. The executive summary
+B. The marketing plan
+C. The financial plan
+D. The operations plan
+= C | Forecasts of costs, revenue, break-even and cash flow belong in the financial plan. The executive summary briefly summarizes the whole plan; the marketing plan covers the market, target customers and the marketing mix; the operations plan covers production, suppliers and location.
+
+@sa 2
+Ama, a nurse with 12 years' experience, plans to set up a home-care agency. Outline **two** reasons why she might want to start her own business.
+= Award [1] for each reason outlined with reference to Ama, e.g. independence: to make her own decisions about how care is provided [1]; to use her experience and identify a gap in the market for home care [1]; higher potential income than as an employee; flexibility over working hours; a desire to help people (social purpose).
+
+@sa 2
+Rolling Spice, a food truck, sells meals at \$9.00 each with a variable cost of \$3.60 per meal. It sells 1 500 meals a month and its fixed costs are \$5 200 a month. Calculate its monthly profit.
+= Contribution per meal = \$9.00 − \$3.60 = \$5.40; total contribution = \$5.40 × 1 500 = \$8 100 [1]. Profit = \$8 100 − \$5 200 = \$2 900 a month [1].
+
+@sa 4
+Skyframe, a new drone-photography business, has just started trading. Explain **two** problems it may face in its first year.
+= Award [1] for each problem and [1] for its explanation applied to Skyframe, ×2, e.g.
+- Lack of finance: drones and insurance are expensive, and banks may be reluctant to lend to a new business without a track record.
+- Cash flow: clients such as estate agents may pay on credit while equipment must be paid for immediately.
+- Building a customer base: Skyframe is unknown, and clients may prefer established photographers.
+- Legal requirements: licences and rules on where drones can fly limit the jobs it can take.
+
+@sa 4
+Rhea runs a successful pottery studio as a sole trader. Explain **one** advantage and **one** disadvantage for her of taking on a partner.
+= Advantage [1] + explanation [1], e.g. more capital to expand the studio; a partner brings skills (for example in marketing or teaching classes) and shares the workload.
+Disadvantage [1] + explanation [1], e.g. profits are shared; decisions must be agreed, which may cause conflict; she remains liable for debts the partner incurs (unlimited liability in an ordinary partnership).
+
+@sa 2
+A new bookbinding workshop has an opening cash balance of \$1 200 for March. Forecast cash inflows are \$6 300 and cash outflows are \$8 150. Calculate the closing balance and state what it suggests.
+= Closing balance = \$1 200 + \$6 300 − \$8 150 = −\$650 [1]. The workshop will need short-term finance such as an overdraft, or must delay payments or speed up receipts, in March [1].
+
+@sa 4
+Explain how microfinance could help Teodora, who wants to start a small tailoring business in a rural village of the country of Velmark.
+= Award [1] for explaining microfinance: small loans (and sometimes savings and training) for low-income people who cannot get finance from banks [1]. Award up to [3] for application, e.g. Teodora probably has no collateral or credit history, so banks would refuse her [1]; a small loan could buy a sewing machine and fabric [1]; repayments are small and frequent, and group lending or training may support her, helping her earn an income and repay [1].
+
+@sa 4
+Ludo Forge wants to raise \$40 000 through online crowdfunding to produce its first board game. Explain **two** benefits of crowdfunding for Ludo Forge.
+= Award [1] for each benefit and [1] for its explanation, ×2, e.g.
+- It tests demand: if backers pledge enough, there is evidence that people want the game, reducing risk.
+- No interest or repayments if backers are rewarded with copies of the game rather than shares.
+- Promotion: the campaign builds a community of early customers who may share it on social media.
+- Access to finance that banks might refuse to a start-up.
+
+@sa 2
+Outline why a unique selling point (USP) matters for a small bakery opening on a street that already has two bakeries.
+= Award [1] for: a USP is a feature that makes the bakery different from its rivals in a way customers value [1], and [1] for application, e.g. without one, customers have no reason to switch from the existing bakeries; specializing in gluten-free or sourdough products would give them a reason [1].
+
+@sa 2
+Outline **two** advantages of trade credit for a newly opened gift shop.
+= Award [1] for each advantage outlined, e.g. the shop can sell stock before paying for it, easing cash flow [1]; it is usually free if paid within the agreed period (no interest) [1]; it helps build a relationship with suppliers.
+
+@sa 4
+Explain **two** reasons why the owner of a successful bicycle-repair shop may choose to keep the business small.
+= Award [1] for each reason and [1] for its explanation, ×2, e.g.
+- Control: the owner can make all decisions and keep a personal relationship with customers.
+- Limited market: demand for repairs in a small town may not support a bigger business.
+- Avoiding risk: growth needs borrowing or new investors, increasing risk and loss of control.
+- Avoiding diseconomies of scale: more staff would mean more supervision and communication problems.
+- Lifestyle objectives: a manageable workload matters more than higher profit.
+
+@sa 4
+Fennel and Fig, a new vegan restaurant, has a promotion budget of only \$500 a month. Explain **two** promotional methods it could use.
+= Award [1] for each method and [1] for its explanation applied, ×2, e.g. social media marketing (photos of dishes, targeted local adverts at low cost); guerrilla marketing (eye-catching chalk art or free tastings in the town square); partnerships with local gyms or yoga studios; a loyalty card to encourage repeat visits; encouraging online reviews.
+
+@sa 2
+Sprint Fitness, a small gym, charges \$40 per member per month. It breaks even with 250 members and currently has 310 members. Calculate its margin of safety in members and in monthly revenue.
+= Margin of safety = 310 − 250 = 60 members [1]; 60 × \$40 = \$2 400 of monthly revenue [1].
+
+@st 14 Lockbox Escapes: planning a start-up
+Hana and Leo plan to open Lockbox Escapes, an escape-room business with two themed rooms, in the city of Rendle. They are preparing a business plan to obtain a bank loan of \$60 000. Each room can be booked for six sessions a day, 30 days a month. They plan to charge \$120 per group. Variable costs (cleaning, consumables and card fees) are \$20 per group, and monthly fixed costs (rent, wages, insurance, loan repayments) are \$6 500. Their survey of 80 students at a local university suggests strong demand, and they forecast 90 bookings a month in the first year. Two escape-room businesses already operate in Rendle.
+(a) State **two** elements of a business plan other than the financial forecasts. [2]
+(b) Calculate the monthly break-even number of bookings, the margin of safety and the forecast monthly profit. [3]
+(c) Explain **one** limitation of the market research Hana and Leo have carried out. [3]
+(d) Discuss whether the bank should lend Hana and Leo the \$60 000. [6]
+= (a) Award [1] for each element, e.g. description of the business idea; objectives; market research and analysis of competitors; marketing plan; operations plan; human resources plan.
+(b) Contribution = \$120 − \$20 = \$100; break-even = \$6 500 ÷ \$100 = 65 bookings [1]; margin of safety = 90 − 65 = 25 bookings [1]; profit = 90 × \$100 − \$6 500 = \$2 500 [1].
+(c) Award [1] for a limitation, [1] for explanation and [1] for application, e.g. a convenience sample of 80 university students may not represent the whole market (families, companies, tourists); saying they would visit is not the same as paying; no research on whether customers would switch from the two existing businesses.
+(d) For lending: forecast profit and a margin of safety of 25 bookings (28% of forecast sales); 90 bookings is only 25% of the 360 sessions available, so the forecast does not need full capacity; fixed costs already include loan repayments. Against: the forecast relies on weak research; two established competitors; novelty may fade, and a new business has no track record; a 28% fall in bookings would cause losses. Conclusion, e.g. lend with conditions (owners' own capital, security, a cash flow forecast). Award [1–2] one-sided, [3–4] balanced with some application, [5–6] balanced, applied discussion using the data, with a justified conclusion.
+
+@st 14 Brightpixel Digital: growing from 6 to 30 staff
+Kai founded Brightpixel Digital, a web-design agency, four years ago with five friends. Everyone shared all tasks, and Kai made decisions informally after chatting with the team. After winning several large contracts, Brightpixel now has 30 employees. Kai still approves every design and answers all client emails himself. Deadlines are being missed, new employees say they do not know who their manager is, and two of the original team have left.
+(a) Define the term *span of control*. [2]
+(b) Explain **two** problems caused by Kai's current approach as the business grows. [4]
+(c) Discuss whether Kai should introduce a more formal organizational structure with team leaders. [8]
+= (a) The number of subordinates [1] who report directly to one manager or supervisor [1].
+(b) Award [1] for each problem and [1] for its explanation applied, ×2, e.g. a span of control of about 30 is too wide, so Kai becomes a bottleneck and deadlines are missed; lack of delegation demotivates experienced staff, which may explain why two original members left; unclear lines of authority confuse new employees; communication becomes informal and inconsistent.
+(c) For: team leaders narrow Kai's span of control, speeding up decisions; clearer roles and responsibilities for new staff; promotion opportunities for experienced employees, aiding retention; Kai can focus on strategy and clients. Against: risk of losing the informal, creative culture that attracted staff; extra salary costs; slower communication through more levels; Kai may find it hard to let go. Conclusion, e.g. introduce a flat structure with two or three team leaders and genuine delegation. Award [1–2] one-sided or generic, [3–4] some application, [5–6] balanced and applied, [7–8] balanced, applied discussion with a well-justified conclusion.
+
+@st 12 Tallow and Wick: a small manufacturer's cash flow
+Tallow and Wick makes scented candles in batches. It buys wax and glass jars in bulk to receive discounts and pays suppliers in 30 days. Most of its sales are to gift shops, which are given 60 days to pay. Sales are highly seasonal: about 45% of annual sales happen in October to December, but production for this period must start in August.
+(a) Outline **one** advantage and **one** disadvantage for Tallow and Wick of buying wax and jars in bulk. [2]
+(b) Explain why Tallow and Wick is likely to face cash flow problems in August to October. [4]
+(c) Explain **two** ways it could improve its cash flow without reducing sales. [6]
+= (a) Advantage: bulk discounts lower the variable cost per candle, raising contribution [1]. Disadvantage: cash is tied up in stock long before it is sold, and storage costs rise [1].
+(b) Production for the busy season begins in August, so wax, jars and wages are paid for in September [1], while gift shops pay 60 days after delivery, so much of the cash from October–December sales arrives in December to February [1]; bulk buying ties up cash in stock [1]; the gap between outflows and inflows creates negative balances in the autumn [1].
+(c) Award up to [3] for each way: method [1], explanation [1], application [1], ×2, e.g. ask suppliers for longer credit in the autumn; offer gift shops a discount for payment within 30 days; use debt factoring on large autumn orders; arrange a seasonal overdraft; buy smaller quantities more often during the year, accepting smaller discounts.
+
+@st 12 Hearth Coffee House against a coffee chain
+Hearth Coffee House is an independent café in the town of Mardale. A national coffee chain has opened a branch across the road with lower prices, a loyalty app and fast service. Hearth's owner, Priya, believes she cannot win on price but can compete on the customer experience. Hearth's staff know regular customers by name, and the café has an old fireplace and local artwork, but the counter area is cramped and queues are slow at peak times.
+(a) Outline how *people* and *physical evidence* contribute to Hearth's customer experience. [4]
+(b) Explain **one** way Hearth could improve its *processes*. [2]
+(c) Discuss whether focusing on customer experience rather than price is the right strategy for Hearth. [6]
+= (a) People [2]: friendly staff who know regulars by name create loyalty and a personal service the chain finds hard to copy [1][1]. Physical evidence [2]: the fireplace and local artwork create a distinctive, welcoming atmosphere that signals quality and local identity [1][1].
+(b) Award [1] for a method and [1] for its explanation, e.g. a separate collection point or pre-ordering by phone to reduce queues at peak times; reorganizing the counter so that orders and payment are taken by one employee and drinks made by another.
+(c) For: the chain's economies of scale mean Hearth cannot match its prices without losses; differentiation through atmosphere and personal service builds loyalty and supports higher prices; local identity is a USP. Against: price-sensitive customers may switch; slow queues weaken the experience; the chain's loyalty app is a strong incentive; experience improvements cost money. Conclusion, e.g. differentiation is right, but processes must be fixed. Award [1–2] one-sided, [3–4] balanced with some application, [5–6] balanced, applied discussion with a justified conclusion.
+
+@st 14 Second Spoke: a social enterprise
+Second Spoke is a social enterprise in the city of Corran Bay that repairs donated bicycles and sells them at low prices. Its workshop trains young people who have left school without qualifications; 70% of trainees find jobs within a year. Revenue covers about 80% of costs, and the rest comes from a city council grant that will end in two years. A large bicycle retailer has offered to buy all Second Spoke's refurbished bikes to resell in its stores at higher prices.
+(a) Distinguish between a social enterprise and a for-profit commercial business. [2]
+(b) Explain **two** stakeholder interests that may conflict over the retailer's offer. [4]
+(c) Evaluate whether Second Spoke should accept the retailer's offer. [8]
+= (a) A social enterprise trades to achieve social or environmental aims and reinvests surpluses into its purpose [1]; a for-profit business aims mainly to make profit for its owners [1].
+(b) Award [1] for each stakeholder interest and [1] for its explanation, ×2, e.g. trainees and the council want the training programme protected; low-income local customers want affordable bikes, which they would lose if all bikes went to the retailer; managers want financial security before the grant ends; the retailer wants profit.
+(c) For: guaranteed revenue could replace the grant and secure the training programme; larger volumes mean more trainees; partnership raises Second Spoke's profile. Against: low-income customers lose access to cheap bikes, which conflicts with its social mission; dependence on one buyer; the retailer may set the price low; mission drift. A judgement, e.g. accept a partial deal (a share of the bikes) with a fair price agreed in writing. Award [1–2] generic, [3–4] one-sided with application, [5–6] balanced and applied, [7–8] balanced, applied evaluation with a well-supported judgement.
+
+@st 12 Cardamom Kitchen: choosing premises
+Selin runs Cardamom Kitchen, which makes spice blends sold online. Production has outgrown her home kitchen. Options:
+| | Rented industrial unit | Business incubator |
+|---|---|---|
+| Rent | \$1 400 per month | \$900 per month, including utilities |
+| Contract | 3 years | maximum 18 months |
+| Other features | space to double output; on a main road | shared kitchen; free mentoring and workshops; other food start-ups on site |
+(a) Calculate the annual rent of each option. [2]
+(b) Explain **two** qualitative factors Selin should consider. [4]
+(c) Recommend which option Selin should choose. [6]
+= (a) Industrial unit: \$1 400 × 12 = \$16 800 [1]; incubator: \$900 × 12 = \$10 800 [1].
+(b) Award [1] for each factor and [1] for its explanation, ×2, e.g. the incubator's mentoring and networking could improve Selin's business skills; the shared kitchen may limit production times and raise hygiene risks; the unit's three-year contract is a commitment if sales fall; room to grow in the unit; access for deliveries.
+(c) Incubator: cheaper (\$6 000 a year less and utilities included), lower risk, support and contacts, but limited to 18 months and shared space may restrict growth. Industrial unit: room to double output and a long-term base, but higher cost and a three-year commitment. A justified recommendation, e.g. incubator first, while sales are uncertain, then move when demand is proven. Award [1–2] one-sided, [3–4] balanced with some application, [5–6] balanced, applied, with a justified recommendation using the data.
+
+@st 13 Juniper Lodge: growth through a joint venture
+Juniper Lodge is a family-run hotel with 18 rooms in the mountain village of Kessa. Occupancy is high in winter (skiing) but only 40% in summer. Trailhead Adventures, a tour operator from the capital, proposes a joint venture: the two businesses would create a new company offering summer hiking packages, with Trailhead handling marketing and bookings and Juniper providing accommodation and meals. Profits would be split equally. The Juniper family is cautious about sharing control.
+(a) Define the term *joint venture*. [2]
+(b) Explain **one** advantage of this joint venture for Juniper Lodge. [3]
+(c) Discuss whether Juniper Lodge should enter the joint venture. [8]
+= (a) An agreement in which two or more businesses create a new, separate business entity [1], sharing its ownership, costs, risks and profits [1].
+(b) Award [1] for an advantage, [1] for explanation and [1] for application, e.g. Trailhead's marketing and booking expertise could fill empty summer rooms, raising occupancy above 40% and spreading fixed costs.
+(c) For: higher summer revenue; access to Trailhead's customers and skills; shared risk and investment; diversifies away from dependence on winter. Against: profits shared equally even though Juniper provides the accommodation; possible conflicts over standards and decisions; dependence on Trailhead; loss of some control, which the family dislikes. Alternatives: Juniper could market summer packages itself or form a looser strategic alliance. Conclusion with justification. Award [1–2] one-sided, [3–4] some application, [5–6] balanced and applied, [7–8] balanced, applied discussion with a well-justified conclusion.

@@ -1,0 +1,219 @@
+title: Mixed review: Unit 1 (Introduction to business management) and Unit 2 (Human resource management)
+subject: IB Business Management SL · Original question bank
+note: Mixed revision across Units 1 and 2 at SL: business sectors, entrepreneurship, business plans, legal forms, objectives and CSR, stakeholders, growth, multinational companies, workforce planning, recruitment, training and appraisal, organizational structure, leadership, motivation and communication. Organizational culture and industrial relations (HL only) are not included. All organizations, people and places are invented.
+intro: Unit 1: sectors (primary, secondary, tertiary, quaternary); entrepreneurs and intrapreneurs; legal forms and limited or unlimited liability; vision, mission, aims, strategic and tactical objectives; CSR; internal and external stakeholders and their conflicts; internal and external growth; economies and diseconomies of scale; multinational companies.
+intro: Unit 2: workforce planning, labour turnover, recruitment, training, appraisal, dismissal and redundancy, changing work patterns; hierarchy, span of control, chain of command, delegation, delayering, centralization; leadership styles; motivation theories (Taylor, Maslow, Herzberg, McClelland, Deci and Ryan, equity and expectancy) with financial and non-financial rewards; formal and informal communication and its barriers.
+intro: In every answer, link the theory to the organization in the stem; a correct but generic point rarely earns full marks.
+intro: For [10]-mark questions give arguments on both sides, weigh them using the case, and finish with a justified conclusion.
+
+@mc
+Brenna Hollow Farm grows apples, presses some of them into juice in its own small factory, and sells the juice to visitors in its farm shop. In which sectors does the business operate?
+A. Primary only
+B. Primary and secondary only
+C. Primary, secondary and tertiary
+D. Secondary and tertiary only
+= C | Growing apples is primary (extracting natural resources), pressing juice is secondary (manufacturing), and selling to visitors is tertiary (a service). Leaving out any one stage ignores part of what the farm actually does.
+
+@mc
+Which statement best describes an *intrapreneur*?
+A. An employee who develops and leads new ideas within an existing organization
+B. A person who sets up and owns a new business, bearing the financial risk
+C. A manager who keeps the organization running efficiently day to day
+D. An investor who provides capital to new businesses in exchange for shares
+= A | An intrapreneur acts entrepreneurially inside an organization as an employee, without owning the business. Setting up and owning a business describes an entrepreneur; routine management is not intrapreneurship; providing capital for shares describes a venture capitalist or business angel.
+
+@mc
+Which of the following is an example of a *diseconomy* of scale for a growing manufacturer?
+A. Suppliers give larger discounts because orders are bigger
+B. Banks offer lower interest rates because the firm is less risky
+C. Specialist managers can be employed for each function
+D. Messages pass through more layers, so decisions become slower
+= D | Diseconomies of scale raise average costs as a firm grows; slower, distorted communication through more layers is a typical cause. Bulk-buying discounts, cheaper finance and specialist managers are purchasing, financial and managerial economies of scale.
+
+@mc
+A regional manager directly supervises 8 branch managers, and each branch manager directly supervises 5 staff. How many employees are below the regional manager in the hierarchy?
+A. 13
+B. 40
+C. 48
+D. 53
+= C | 8 branch managers + (8 × 5 = 40) staff = 48 employees. 13 adds the two spans of control; 40 counts only the staff at the lowest level; 53 adds 5 to the correct total.
+
+@mc
+According to Herzberg's two-factor theory, which of the following is a *motivator* rather than a hygiene factor?
+A. A safe and comfortable workplace
+B. Recognition for achievement
+C. A competitive basic salary
+D. Secure employment contracts
+= B | Herzberg's motivators come from the job itself: achievement, recognition, responsibility, the work itself and advancement. Working conditions, salary and job security are hygiene factors: their absence causes dissatisfaction, but improving them does not create lasting motivation.
+
+@mc
+According to Deci and Ryan's self-determination theory, which three needs must be met for people to be intrinsically motivated?
+A. Autonomy, competence and relatedness
+B. Achievement, affiliation and power
+C. Physiological, safety and social needs
+D. Equity, expectancy and valence
+= A | Self-determination theory identifies autonomy, competence and relatedness. Achievement, affiliation and power are McClelland's acquired needs; physiological, safety and social needs are Maslow's lower levels; equity and expectancy are separate process theories.
+
+@mc
+Which of the following is an example of *informal* communication in an organization?
+A. A monthly newsletter sent by the HR department to all staff
+B. A written warning issued to an employee after a disciplinary meeting
+C. Minutes of a board meeting circulated to shareholders
+D. Rumours shared between colleagues at lunch about possible redundancies
+= D | Informal communication (the grapevine) is unofficial and does not follow the organization's formal channels. Newsletters, written warnings and board minutes are all formal, official channels.
+
+@mc
+Two engineering firms each provide half of the capital to create a new, separately owned company to develop electric ferry engines. This form of growth is a
+A. merger
+B. joint venture
+C. strategic alliance
+D. takeover
+= B | A joint venture creates a new business entity jointly owned by the partners. In a strategic alliance firms cooperate without creating a new company; in a merger the two firms themselves combine; in a takeover one firm buys control of another.
+
+@mc
+A team leader gives detailed instructions to new recruits but lets experienced team members decide how to complete their tasks. This is best described as
+A. situational leadership
+B. laissez-faire leadership
+C. autocratic leadership
+D. paternalistic leadership
+= A | Situational leadership adapts the style to the competence and confidence of each follower. Laissez-faire would leave everyone, including recruits, to decide; autocratic would direct everyone closely; paternalistic leaders make decisions in what they believe are employees' best interests.
+
+@mc
+A sales assistant at a furniture store receives a basic wage plus 3% of the value of every sofa she sells. The 3% payment is
+A. piece rate
+B. commission
+C. profit-related pay
+D. a fringe payment
+= B | Commission is a payment based on the value of sales an individual makes. Piece rate pays per unit produced; profit-related pay depends on the profit of the whole business; fringe payments are non-wage benefits such as a company car or health insurance.
+
+@sa 2
+Define the term *social enterprise*.
+= Award [1] for: a business that aims to achieve social or environmental objectives [1], and [1] for: it uses commercial activity (selling goods or services) and reinvests most of its surplus in its purpose rather than maximizing profit for owners [1]. Accept examples such as a cooperative if the definition is given.
+
+@sa 2
+Distinguish between *strategic objectives* and *tactical objectives*.
+= Award [1] for: strategic objectives are long-term, organization-wide goals set by senior management (e.g. become the market leader within five years) [1]. Award [1] for: tactical objectives are short- to medium-term, more specific targets set for departments to help achieve the strategic objectives (e.g. raise online sales by 10% this year) [1].
+
+@sa 4
+Lowen and Pike plan to open a bicycle repair workshop and need a bank loan. Explain **two** reasons why a business plan would help them.
+= Award [1] for each reason and [1] for its explanation applied to the workshop, ×2, e.g.
+- It shows the bank forecasts of revenue, costs and cash flow, proving the loan can be repaid, which makes the bank more likely to lend.
+- It forces the founders to research the market (competitors, demand for repairs, location), reducing the risk of failure.
+- It sets objectives and targets against which the founders can later measure progress.
+
+@sa 4
+Velo Systems, a multinational company, plans to open an assembly plant in the country of Ostrel. Explain **two** benefits of this investment for Ostrel.
+= Award [1] for each benefit and [1] for its explanation, ×2, e.g.
+- Job creation: local workers gain employment and incomes, which raises spending in the local economy (multiplier effect).
+- Transfer of skills and technology: Ostrelian workers and suppliers learn new production methods and management practices.
+- Tax revenue: the government receives corporation and income tax to spend on public services.
+- Exports from the plant may improve Ostrel's balance of payments.
+
+@sa 4
+Harrowgate Textiles plans to replace 60 machine operators with automated looms. Explain how the interests of shareholders and employees might conflict over this decision.
+= Award [1] for each stakeholder's interest and [1] for its explanation, ×2, e.g.
+- Shareholders want higher profits and dividends; automation reduces labour costs and may raise output and quality, increasing returns in the long term.
+- Employees want job security and fair pay; 60 operators may lose their jobs or need retraining, and remaining staff may fear further cuts, lowering morale.
+Award the final mark for clearly showing why these interests conflict (gain for one group is a loss for the other).
+
+@sa 2
+Tamsworth Hotels has 220 employees and needs 250 next year. It expects labour turnover of 15% during the year. Calculate how many people it must recruit.
+= Staff remaining after turnover = 220 × 0.85 = 187 [1]. Recruits needed = 250 − 187 = 63 [1].
+
+@sa 2
+Distinguish between *delegation* and *empowerment*.
+= Award [1] for: delegation is passing authority to carry out a specific task to a subordinate, while the manager keeps overall responsibility [1]. Award [1] for: empowerment gives employees the authority, resources and freedom to make their own decisions about how they work [1].
+
+@sa 4
+Explain **one** advantage and **one** disadvantage for a retail chain of delayering.
+= Advantage [1] + explanation [1], e.g. fewer layers shorten the chain of command, so communication between head office and stores is faster and decisions are made closer to customers; it also cuts salary costs of middle managers.
+Disadvantage [1] + explanation [1], e.g. remaining managers have wider spans of control and heavier workloads, which can cause stress and less supervision; fewer promotion opportunities may demotivate staff; redundancy costs and loss of experience.
+
+@sa 4
+Nordlys Design has a team of eight designers who work from home in four different countries and meet only by video call. Explain **two** barriers to effective communication the team may face.
+= Award [1] for each barrier and [1] for its explanation applied to the team, ×2, e.g.
+- Time zones: colleagues are not online at the same time, so replies are delayed and decisions slow down.
+- Language and cultural differences: messages may be misinterpreted when not everyone uses their first language.
+- Lack of face-to-face contact: body language is lost and informal relationships form less easily, reducing trust.
+- Technology problems: unreliable internet connections interrupt calls.
+
+@sa 4
+Using McClelland's acquired needs theory, explain how a manager could motivate an employee who has a high need for achievement.
+= Award [1] for identifying the need for achievement: a desire to accomplish challenging tasks and to excel [1]. Award up to [3] for application, e.g. set moderately difficult, realistic goals rather than very easy or impossible ones [1]; give regular, specific feedback on performance [1]; give personal responsibility for outcomes, for example leading a project [1]. Do not credit rewards based mainly on affiliation (team socializing) or power unless linked to achievement.
+
+@sa 2
+Distinguish between *formative* and *summative* appraisal.
+= Award [1] for: formative appraisal is an ongoing process of feedback during the period, aimed at helping the employee improve and develop [1]. Award [1] for: summative appraisal is a judgement of performance at the end of a period, often used for decisions on pay, promotion or dismissal [1].
+
+@sa 4
+Explain **two** reasons why more businesses are hiring workers through the gig economy.
+= Award [1] for each reason and [1] for its explanation, ×2, e.g.
+- Flexibility: firms can increase or reduce the number of workers quickly as demand changes, paying only for work done.
+- Lower costs: gig workers are usually not paid holiday, sick pay or pensions, and need no office space.
+- Access to skills: firms can hire specialists for short projects, from anywhere, using online platforms.
+- Technology: apps make it easy to match tasks with available workers.
+
+@st 14 Mira's Bakehouse: choosing a legal form
+Mira Tan has run Mira's Bakehouse as a sole trader in the town of Elsby for four years. Revenue has grown to \$310 000 a year, and she now wants to open a second shop and a small production kitchen, costing about \$180 000. Mira has \$40 000 of savings. Her friend Joel, an experienced pastry chef, has offered to invest \$60 000 and become a partner. Alternatively, Mira's accountant suggests forming a private limited company and selling shares to Joel and to two local investors who would together own 40% of the business. Mira values her independence and has strong views about using only organic ingredients, which are more expensive. The bank will lend up to \$80 000 but wants security over Mira's house if she remains a sole trader.
+(a) Define the term *unlimited liability*. [2]
+(b) Explain **one** problem Mira's Bakehouse may face as it opens a second shop. [2]
+(c) Recommend whether Mira should form a partnership with Joel or a private limited company. [10]
+= (a) The owner is personally responsible for all the debts of the business [1], so personal assets such as a house may be sold to pay them if the business fails [1].
+(b) Award [1] for a problem and [1] for explanation applied, e.g. cash flow: \$180 000 of spending before the new shop earns revenue; or management: Mira cannot be in two shops at once and must delegate to staff.
+(c) Partnership: Joel's \$60 000 plus Mira's \$40 000 and an \$80 000 loan covers \$180 000; Joel adds pastry skills; simpler and cheaper to set up and more private; Mira keeps more control than with outside investors. But unlimited liability remains (her house is at risk), disagreements between partners are possible, and Joel would share profits and decisions. Private limited company: limited liability protects Mira's house; easier to raise more capital in future; more status with suppliers and banks. But outside investors owning 40% may push for profit over organic ingredients, reducing Mira's independence; legal costs and published accounts. Conclusion, e.g. a private limited company with Joel as a shareholder and no outside investors could combine limited liability with control. Level guide: [1–2] generic description; [3–4] some application, one-sided; [5–6] balanced with some application; [7–8] balanced, well-applied, with a conclusion; [9–10] well-justified recommendation that weighs control, risk and finance using case evidence.
+
+@st 14 Copperleaf Cafés: growth by franchising
+Copperleaf Cafés owns 12 cafés in the country of Tallis, known for locally roasted coffee and friendly service. The owners want to reach 40 cafés within five years. Opening a café costs about \$250 000, and Copperleaf has retained profits of \$600 000. A consultant suggests franchising: franchisees would pay a \$30 000 fee plus 6% of revenue each year, and would fund their own cafés. The head of operations worries that franchisees might not keep Copperleaf's standards and that customers would notice. Larger rivals buy coffee beans at about 15% lower cost than Copperleaf.
+(a) Define the term *economies of scale*. [2]
+(b) Explain **two** economies of scale Copperleaf could gain from expanding to 40 cafés. [4]
+(c) Discuss whether Copperleaf should grow by franchising rather than by opening its own cafés. [8]
+= (a) The reduction in average (unit) costs [1] that results from increasing the scale of operations [1].
+(b) Award [1] for each economy and [1] for application, ×2, e.g. purchasing economies: buying beans in bulk could close the 15% cost gap with rivals; marketing economies: advertising costs spread over 40 cafés; financial economies: a larger firm can borrow at lower interest rates; managerial economies: specialist managers for training or property.
+(c) Franchising for: rapid growth with little capital (only about two cafés can be funded from \$600 000); fee and 6% royalty provide income; motivated owner-managers; local knowledge. Against: loss of control over quality and service, which is Copperleaf's USP; lower profit per café than owning it; risk to the brand if one franchisee fails; finding suitable franchisees. Organic growth keeps control and all profits but is slower and needs loans. Conclusion, e.g. a mix: own cafés in key cities and franchises elsewhere with strict training and inspection. Award [1–2] for one-sided or generic points, [3–4] for some application, [5–6] for balanced, applied discussion, [7–8] for balanced discussion with a justified conclusion.
+
+@st 14 Strata Mining in the region of Korvel
+Strata Mining, a multinational company, plans to open a copper mine in the rural region of Korvel. The mine would employ 900 local workers and pay royalties to the national government. Strata has promised to build a road and a clinic. Local farmers fear that water used by the mine will reduce supplies for crops, and an environmental pressure group warns about pollution of the Korvel river. Strata's shareholders expect a return of at least 12% on the investment.
+(a) Distinguish between internal and external stakeholders, using examples from Strata Mining. [4]
+(b) Evaluate the impact of the mine on the region of Korvel. [10]
+= (a) Internal stakeholders are members of the organization, such as Strata's employees, managers and shareholders [1][1]. External stakeholders are outside the organization but affected by its activities, such as local farmers, the pressure group and the government [1][1].
+(b) Positive impacts: 900 jobs and incomes in a rural area, with a multiplier effect on local shops and services; infrastructure (road, clinic); royalties and tax for government; skills and training. Negative impacts: water use may harm farmers' livelihoods; pollution risk to the river and health; profits may be sent abroad to shareholders; the mine is finite, so jobs may disappear later; possible conflict between communities and the company. Judgement depends on regulation, Strata's CSR record and whether benefits outweigh environmental costs; a strong answer may weigh short-term gains against long-term sustainability. Level guide: [1–2] limited, generic; [3–4] one-sided or descriptive; [5–6] balanced with some application; [7–8] balanced, well applied with a judgement; [9–10] as before with a well-supported judgement referring to different stakeholders and time scales.
+
+@st 12 Fennick Cleaning Products and CSR
+Fennick Cleaning Products has for many years aimed to maximize profit. Its new chief executive wants Fennick to "become the region's most responsible manufacturer". She plans to switch to plant-based ingredients, pay suppliers within 15 days, and publish an annual social and environmental report. These changes will raise costs by about 4%. Some long-standing shareholders have complained that the company is "not a charity".
+(a) Define the term *corporate social responsibility (CSR)*. [2]
+(b) Explain **two** reasons why Fennick's objectives may be changing. [4]
+(c) Discuss whether adopting CSR will benefit Fennick. [6]
+= (a) The responsibility a business takes for the effects of its actions on society and the environment [1], going beyond what the law requires [1].
+(b) Award [1] for each reason and [1] for explanation, ×2, e.g. a new chief executive with different values; changing consumer preferences for sustainable products; pressure from pressure groups or the media; new regulations on chemicals; competition from greener rivals.
+(c) Benefits: better brand image and customer loyalty; easier recruitment and motivation of staff who share the values; good relations with suppliers; lower risk of fines or boycotts. Costs: costs rise by about 4%, reducing profit or forcing price rises; shareholder conflict; risk of being accused of greenwashing if the report is not credible; benefits are long-term and hard to measure. Conclusion with justification. Award [1–2] one-sided, [3–4] balanced but limited application, [5–6] balanced, applied discussion with a justified conclusion.
+
+@st 13 Lumora Home Stores: delayering
+Lumora Home Stores has a chief executive, 3 directors, 12 regional managers (4 per director), 108 store managers (9 per regional manager) and about 1 600 store staff. Store managers complain that decisions from head office take weeks to arrive. Lumora plans to remove the regional manager level, so that each director would supervise the store managers directly.
+(a) State the number of levels of hierarchy at Lumora before the change. [1]
+(b) Calculate the span of control of each director after the change. [2]
+(c) Explain **two** effects of the change on communication at Lumora. [4]
+(d) Discuss whether removing the regional manager level is a good decision. [6]
+= (a) Five levels (chief executive, directors, regional managers, store managers, store staff) [1].
+(b) 108 store managers ÷ 3 directors [1] = 36 store managers each [1].
+(c) Award [1] for each effect and [1] for its explanation, ×2, e.g. a shorter chain of command means messages reach stores faster and are less distorted; but with 36 direct reports, directors have less time for each store manager, so communication may become less personal or one-way.
+(d) For: faster decisions; lower costs (12 regional managers' salaries); store managers may be empowered and motivated. Against: a span of 36 is very wide for directors; loss of regional knowledge and support; redundancy costs and morale of remaining staff; fewer promotion routes. Conclusion, e.g. worthwhile if store managers are experienced and decision-making is decentralized. Award [1–2] one-sided, [3–4] balanced with limited application, [5–6] balanced, applied with justified conclusion.
+
+@st 14 Garrow Ceramics: rewarding factory staff
+Garrow Ceramics makes hand-painted tiles. Painters are paid a time rate of \$14 per hour for a 38-hour week. To raise output, the production manager wants to pay a piece rate of \$1.40 per tile painted instead. A typical painter completes about 420 tiles a week. The HR manager prefers job enrichment: painters would design their own tile ranges and handle orders from some customers. Customers value Garrow for the quality of its designs, and returns because of faults have recently risen.
+(a) Calculate a typical painter's weekly pay under the time rate and under the piece rate. [2]
+(b) Explain **one** limitation of using piece rate at Garrow Ceramics. [2]
+(c) Explain how job enrichment links to Herzberg's two-factor theory. [4]
+(d) Discuss whether Garrow should introduce the piece rate or job enrichment. [6]
+= (a) Time rate: 38 × \$14 = \$532 [1]. Piece rate: 420 × \$1.40 = \$588 [1].
+(b) Award [1] for a limitation and [1] for application, e.g. painters rush to complete more tiles, so quality falls and faulty returns rise further, which damages Garrow's reputation for quality.
+(c) Job enrichment gives more challenging and responsible tasks [1], which provides Herzberg's motivators such as responsibility, achievement and recognition [1]; designing their own ranges and dealing with customers adds these motivators to painters' jobs [1], which Herzberg argues brings lasting motivation, unlike hygiene factors such as pay [1].
+(d) Piece rate: raises output and pay for fast painters (about \$56 more a week), easy to measure; but encourages quantity over quality, as Taylor's approach does, and Garrow's USP is quality. Job enrichment: improves intrinsic motivation and quality, uses creativity, supports Garrow's design reputation; but needs training, some painters may not want extra responsibility, and output may not rise. Conclusion, e.g. job enrichment fits the quality-based strategy, perhaps with a team bonus linked to low returns. Award [1–2] one-sided, [3–4] balanced with some application, [5–6] balanced, applied with justified conclusion.
+
+@st 12 Pellora Insurance: recruitment and teleworking
+Pellora Insurance needs 25 new claims advisers. HR could promote and retrain staff from its shrinking administration department or advertise externally. Pellora also plans to let advisers work from home three days a week. Team leaders worry that new advisers working from home will not learn from experienced colleagues and that important updates will be missed.
+(a) Explain **one** advantage and **one** disadvantage of recruiting the advisers internally. [4]
+(b) Explain **two** methods Pellora could use to communicate effectively with advisers who work from home. [4]
+(c) Explain **two** reasons why Pellora might offer teleworking. [4]
+= (a) Advantage [1] + explanation [1], e.g. existing staff know Pellora's systems and culture, so induction is shorter, and it avoids redundancies in the administration department. Disadvantage [1] + explanation [1], e.g. administration staff may lack claims skills and need costly training; no new ideas from outside; a vacancy may be created elsewhere.
+(b) Award [1] for each method and [1] for explanation, ×2, e.g. scheduled daily video briefings so updates reach everyone at the same time; an intranet or shared messaging channel for urgent notices; office days used for face-to-face team meetings and mentoring of new advisers.
+(c) Award [1] for each reason and [1] for explanation, ×2, e.g. lower office costs (less space needed); improved motivation and retention because staff value flexibility and save commuting time; access to a wider pool of applicants who live further away.

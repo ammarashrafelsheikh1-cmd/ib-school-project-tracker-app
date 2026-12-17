@@ -1,0 +1,247 @@
+title: Mixed review: Unit 3 (Finance and accounts), Unit 4 (Marketing) and Unit 5 (Operations management)
+subject: IB Business Management SL · Original question bank
+note: Mixed revision across Units 3–5 at SL: sources of finance, costs and revenues, final accounts, ratios, cash flow and working capital, investment appraisal, marketing planning, market research, the seven Ps, operations methods, operations and sustainability, location (including outsourcing, offshoring and reshoring) and break-even. HL-only topics (efficiency ratios, budgets, sales forecasting, international marketing, lean production, production planning, crisis management, R&D, management information systems) are not included. All organizations, people and places are invented.
+intro: Unit 3: internal sources (retained profit, sale of assets, personal funds) and external sources (share capital, loans, overdrafts, trade credit, crowdfunding, leasing, microfinance, business angels); fixed, variable, direct and indirect costs; profit is not the same as cash.
+intro: Unit 4: market and product orientation; segmentation, targeting and positioning; primary and secondary research and sampling; the seven Ps (product, price, promotion, place, people, processes, physical evidence).
+intro: Unit 5: job, batch, mass (flow) production and mass customization; economic, social and environmental sustainability in operations; location factors and reorganizing production (outsourcing, offshoring, reshoring, insourcing); break-even analysis.
+intro: In data questions, always state the formula, show the substitution and give units; in evaluation questions, weigh quantitative results against qualitative factors.
+
+@mc
+Which of the following is an *internal* source of finance?
+A. Retained profit
+B. A bank overdraft
+C. Trade credit from suppliers
+D. Money raised through crowdfunding
+= A | Retained profit comes from within the business itself. An overdraft, trade credit and crowdfunding are all provided by people or organizations outside the business, so they are external sources.
+
+@mc
+For a furniture maker, which of the following is a *direct* cost?
+A. Insurance for the factory building
+B. The salary of the marketing manager
+C. Timber used to make each table
+D. Interest paid on a bank loan
+= C | A direct cost can be traced to the production of a specific product: the timber in each table. Insurance, the marketing manager's salary and loan interest are indirect costs (overheads) shared across the whole business.
+
+@mc
+Which statement best describes a *product-oriented* business?
+A. It researches what customers want before designing its products
+B. It focuses on making products it believes are good and then seeks buyers
+C. It changes its products frequently to follow social media trends
+D. It sets prices mainly by matching those of its closest competitors
+= B | A product-oriented business concentrates on its products and production, then looks for customers. Researching customer wants first is market orientation; following trends is also market-led; matching competitors' prices describes competitive pricing, not an orientation.
+
+@mc
+A researcher divides a town's population into age groups and then randomly selects a number of people from each group in proportion to its size. This sampling method is
+A. quota sampling
+B. cluster sampling
+C. convenience sampling
+D. stratified sampling
+= D | Stratified sampling divides the population into groups (strata) and selects randomly within each in proportion to its size. Quota sampling also uses groups but lets the researcher choose who to ask (non-random); cluster sampling selects whole groups such as one neighbourhood; convenience sampling asks whoever is easy to reach.
+
+@mc
+A new music-streaming service enters a crowded market with a monthly price well below its rivals, planning to raise it once it has many subscribers. This is
+A. price skimming
+B. penetration pricing
+C. loss leader pricing
+D. psychological pricing
+= B | Penetration pricing sets a low initial price to gain market share quickly, then raises it. Skimming starts high and lowers the price; a loss leader sells one product below cost to attract buyers to others; psychological pricing uses prices such as \$9.99 to influence perception.
+
+@mc
+Which of the following is an example of *below-the-line* promotion?
+A. A television advertisement broadcast nationally
+B. A radio advertisement during the morning news
+C. Free samples handed out to shoppers in a supermarket
+D. A billboard advertisement beside a motorway
+= C | Below-the-line promotion uses methods the firm controls directly, such as free samples, sales promotions and direct marketing. Television, radio and billboard adverts use paid mass media, so they are above-the-line.
+
+@mc
+A trainer manufacturer lets customers choose the colours, laces and name printed on each pair online, then makes them on largely automated production lines. This is best described as
+A. mass customization
+B. job production
+C. batch production
+D. mass production
+= A | Mass customization combines the low unit costs of automated mass production with individual choices for each customer. Job production makes one-off items largely by hand; batch production makes groups of identical items; mass production makes large numbers of identical products.
+
+@mc
+A clothing company closes its factory in its home country and opens its own factory abroad, where labour costs are lower. This is
+A. outsourcing
+B. reshoring
+C. insourcing
+D. offshoring
+= D | Offshoring moves business activities to another country. Outsourcing contracts work to another firm (which may be at home or abroad); reshoring brings activities back to the home country; insourcing brings outsourced work back inside the firm.
+
+@mc
+In the Boston matrix, a product with a high market share in a market with low growth is a
+A. star
+B. question mark
+C. cash cow
+D. dog
+= C | A cash cow has a high market share in a low-growth market and generates cash with little investment. A star has a high share in a high-growth market; a question mark has a low share in a high-growth market; a dog has a low share in a low-growth market.
+
+@mc
+A firm's fixed costs rise while its price and variable cost per unit stay the same. What happens?
+A. Contribution per unit falls and the break-even quantity rises
+B. Contribution per unit is unchanged and the break-even quantity rises
+C. Contribution per unit is unchanged and the break-even quantity falls
+D. Contribution per unit rises and the break-even quantity is unchanged
+= B | Contribution per unit = price − variable cost per unit, which has not changed. Break-even = fixed costs ÷ contribution per unit, so higher fixed costs raise the break-even quantity. Contribution would only change if the price or the variable cost changed.
+
+@sa 2
+Define the term *working capital cycle*.
+= Award [1] for: the time between paying cash for inputs (such as materials and labour) [1] and [1] for: receiving cash from customers for the finished goods or services [1].
+
+@sa 2
+Distinguish between *profit* and *cash flow*.
+= Award [1] for: profit is the difference between sales revenue and total costs over a period, recorded when sales are made even if not yet paid for [1]. Award [1] for: cash flow is the actual movement of money into and out of the business over a period [1].
+
+@sa 4
+Sakura Labs, a two-person start-up developing a language-learning app, needs \$150 000. Explain **two** sources of finance that might be suitable.
+= Award [1] for each source and [1] for its application to Sakura Labs, ×2, e.g.
+- Business angels: wealthy individuals who invest in risky start-ups in exchange for shares and may give expert advice, suitable as banks may see an app start-up as too risky.
+- Crowdfunding: many small investors or future users contribute online, which also tests demand for the app.
+- Share capital from friends and family: no repayments while the app is developed.
+Do not credit sources such as retained profit that a start-up does not have.
+
+@sa 4
+Explain why the final accounts of a business are important to **two** different stakeholder groups.
+= Award [1] for each stakeholder and [1] for its explanation, ×2, e.g.
+- Shareholders: the statement of profit or loss shows profit and possible dividends, so they can judge whether to keep or sell their shares.
+- Banks and lenders: the statement of financial position shows assets and liabilities, so they can judge whether a loan can be repaid.
+- Employees: profits indicate job security and scope for pay rises.
+- Government: profit is the basis for corporation tax.
+
+@sa 4
+Explain **two** ways a business could improve its liquidity.
+= Award [1] for each method and [1] for its explanation, ×2, e.g.
+- Chase debtors or offer discounts for early payment, so cash comes in sooner.
+- Sell excess stock (even at a discount), turning stock into cash.
+- Negotiate longer credit terms with suppliers, so cash goes out later.
+- Sell and lease back non-current assets, raising cash immediately.
+- Replace short-term borrowing with long-term loans to reduce current liabilities.
+
+@sa 4
+Sales of Glimmer, a sparkling fruit drink launched eight years ago, have started to fall. Explain **two** extension strategies its producer could use.
+= Award [1] for each strategy and [1] for its application, ×2, e.g.
+- New flavours or a sugar-free version, which attract health-conscious consumers.
+- New packaging (smaller cans or multipacks) to suit new occasions.
+- Targeting a new market segment, for example selling to cafés or gyms.
+- A new promotional campaign that repositions Glimmer as a premium mixer.
+
+@sa 2
+Outline **two** revenue streams for a professional football club other than ticket sales.
+= Award [1] for each revenue stream outlined, e.g. sale of broadcasting rights; sponsorship (shirt or stadium naming); merchandise sales; catering at matches; transfer fees for players; hiring out the stadium for concerts or conferences.
+
+@sa 4
+Explain **two** ethical issues a company should consider when conducting primary market research.
+= Award [1] for each issue and [1] for its explanation, ×2, e.g.
+- Informed consent: participants should know the purpose of the research and agree to take part.
+- Confidentiality and data protection: personal data must be kept secure and not shared or sold.
+- Research with children or vulnerable people requires extra safeguards and parental consent.
+- Honesty: questions should not be designed to mislead participants or manipulate the results.
+
+@sa 2
+Outline how *physical evidence* could influence customers of a dental clinic.
+= Award [1] for identifying physical evidence as the tangible aspects of a service, e.g. a clean, modern waiting room, staff uniforms, the website, or appointment cards [1]. Award [1] for explaining that because dental care is intangible, customers use these cues to judge quality and trustworthiness, which affects whether they book and return [1].
+
+@sa 4
+Explain the difference between *environmental* and *social* sustainability in operations management, using an example for each.
+= Award [1] for environmental sustainability: production that does not deplete natural resources or damage ecosystems [1], e.g. using renewable energy or recycled materials [1]. Award [1] for social sustainability: operations that protect the well-being of people and communities [1], e.g. fair wages, safe working conditions in the supply chain [1].
+
+@sa 4
+Explain **two** qualitative factors a business should consider when choosing where to locate a new factory.
+= Award [1] for each factor and [1] for its explanation, ×2, e.g.
+- Availability of skilled labour: affects quality and recruitment costs.
+- Infrastructure and transport links: affects the speed and reliability of deliveries.
+- Government attitudes, regulation and political stability.
+- Quality of life for managers and staff, which affects recruitment and retention.
+- Local community attitudes to the factory (noise, traffic, pollution).
+Do not credit purely quantitative factors such as rent or wage rates unless the explanation is about a qualitative aspect.
+
+@sa 2
+A firm has fixed costs of \$12 000 and a variable cost of \$7 per unit. Calculate its total cost and average cost of producing 3 000 units.
+= Total cost = \$12 000 + \$7 × 3 000 = \$33 000 [1]. Average cost = \$33 000 ÷ 3 000 = \$11 per unit [1].
+
+@st 14 Brightwater Boatworks: financing expansion
+Brightwater Boatworks, a private limited company, builds wooden sailing boats in the coastal town of Kessel. Each boat takes about four months to build, and customers pay 30% when they order and the rest on delivery. The directors want to build a second workshop costing \$400 000. Options:
+- a 10-year bank loan of \$400 000 at 7% interest a year, secured on the existing workshop;
+- selling a 35% shareholding to Torrin Capital, a venture capital firm that would appoint one director;
+- leasing an existing building nearby for \$48 000 a year and spending \$90 000 on equipment from retained profits.
+The company's current ratio is 1.1 and the directors own all the shares.
+(a) Distinguish between share capital and loan capital. [2]
+(b) Calculate the annual interest cost of the bank loan. [1]
+(c) Explain **two** factors the directors should consider when choosing a source of finance. [4]
+(d) Recommend the most suitable option for Brightwater Boatworks. [7]
+= (a) Share capital is money raised by selling shares in exchange for part-ownership; it is not repaid and shareholders may receive dividends [1]. Loan capital is borrowed money that must be repaid with interest by an agreed date, and lenders do not gain ownership [1].
+(b) 7% × \$400 000 = \$28 000 a year [1].
+(c) Award [1] for each factor and [1] for application, ×2, e.g. cost (interest of \$28 000 a year versus giving away 35% of future profits); control (Torrin would appoint a director); the purpose and time scale (a long-term asset should use long-term finance); risk and existing liquidity (the current ratio of only 1.1 makes repayments risky because boats take four months to build).
+(d) Loan: owners keep full control; interest is predictable; but repayments plus \$28 000 interest add pressure to tight liquidity, and the workshop is at risk if Brightwater cannot pay. Venture capital: no repayments, expertise and contacts; but owners lose 35% of profits and some control, and may face pressure for rapid growth. Leasing: much lower initial outlay, flexibility, keeps control; but \$48 000 a year with no asset built up, and the building may not suit boatbuilding. Justified recommendation, e.g. leasing to limit risk given weak liquidity. Award [1–2] for generic or one-sided points, [3–4] for some application, [5–6] for balanced, applied analysis, [7] for a well-justified recommendation using case evidence.
+
+@st 14 Vela E-bikes: positioning
+Vela is planning to launch an electric bicycle in the country of Marrask. Its market research gives consumers' average ratings (1 = low, 10 = high) for existing brands:
+| Brand | Price level | Perceived quality |
+|---|---|---|
+| Arro | 9 | 9 |
+| Zenna | 8 | 6 |
+| Cobalt | 5 | 3 |
+| Velta | 2 | 2 |
+| Pikko | 3 | 4 |
+Research also shows that commuters aged 25–40 want a reliable, stylish e-bike but find the leading brand too expensive.
+(a) Define the term *market segmentation*. [2]
+(b) Using the data, identify a gap in the market and suggest a suitable target segment for Vela. [2]
+(c) Explain **two** ways Vela could create a unique selling point (USP). [4]
+(d) Discuss whether Vela should position its e-bike in the gap identified. [6]
+= (a) Dividing a market into distinct groups of consumers [1] with similar characteristics or needs, such as age, income or lifestyle [1].
+(b) A gap at a medium price (about 5–6) and high perceived quality (about 7–8): no brand offers good quality at a mid-range price [1]. Target segment: commuters aged 25–40 who want reliability and style but cannot afford Arro [1].
+(c) Award [1] for each method and [1] for its explanation, ×2, e.g. a longer warranty or free servicing that signals reliability; distinctive design for urban commuters; longer battery range; a subscription or trade-in service; sustainable materials.
+(d) For: research shows unmet demand; less direct competition; mid-price high-quality offers good value to commuters. Against: the gap may exist because high quality at a mid price is unprofitable; Arro or Zenna could lower prices or launch a cheaper model; perceptions are averages and may not reflect all segments; Vela, as a new brand, may struggle to be perceived as high quality without a reputation. Conclusion with justification. Award [1–2] one-sided, [3–4] balanced with some application, [5–6] balanced, applied, with a justified conclusion.
+
+@st 12 Larkspur Pet Foods: researching a new product
+Larkspur Pet Foods plans to launch a premium insect-protein dog food. The marketing team has a budget of \$12 000 for research. It is considering: (1) an online questionnaire sent to 5 000 customers on its mailing list; (2) three focus groups of eight dog owners in different cities; (3) buying a market report on the pet food industry for \$2 500.
+(a) Distinguish between qualitative and quantitative data. [2]
+(b) Explain **one** advantage and **one** disadvantage of using focus groups for this product. [4]
+(c) Discuss which combination of research methods Larkspur should use. [6]
+= (a) Qualitative data are about opinions, feelings and reasons, and are usually descriptive and not numerical [1]; quantitative data are numerical and can be analysed statistically [1].
+(b) Advantage [1] + explanation [1], e.g. in-depth views on why owners might accept or reject insect protein, an unfamiliar ingredient. Disadvantage [1] + explanation [1], e.g. only 24 people, so results may not represent the market; dominant participants may influence others.
+(c) The questionnaire is cheap and large but the mailing list is biased toward existing customers, and response rates may be low; the focus groups give depth on attitudes to insect protein but are small and costly; the market report is secondary data, quick and broad, but may be general and not about insect protein. A justified combination, e.g. the market report plus focus groups first to explore attitudes, then a short questionnaire to quantify demand, all within \$12 000. Award [1–2] one-sided, [3–4] balanced with some application, [5–6] balanced, applied with a justified recommendation.
+
+@st 15 Ondra Audio: launching wireless earbuds
+Ondra Audio, a small electronics company, will launch wireless earbuds with a patented noise-cancelling system that rivals do not have. Production costs are \$38 per pair. Competing earbuds sell for \$60–\$90. Ondra's marketing manager proposes price skimming at \$149, supported by reviews from technology websites. The finance director prefers penetration pricing at \$69 to build volume quickly. Ondra has limited production capacity in its first year.
+(a) Define the term *price skimming*. [2]
+(b) Explain **one** reason why social media marketing would suit Ondra's launch. [3]
+(c) Recommend whether Ondra should use price skimming or penetration pricing. [10]
+= (a) Setting a high initial price for a new or innovative product [1] to earn high profit from early adopters before lowering the price over time [1].
+(b) Award [1] for a reason, [1] for explanation and [1] for application, e.g. low cost and targeted: Ondra can reach young technology enthusiasts directly through influencers and reviews, building interest quickly even with a small budget; shared videos can demonstrate the noise-cancelling feature.
+(c) Skimming for: the patent gives a real USP and protection from copying; early adopters will pay a premium; high contribution per pair (\$111) recovers development costs fast; limited capacity means high volume cannot be supplied anyway; a high price signals quality. Skimming against: the price is far above rivals' \$60–\$90, which may limit sales; rivals may develop alternatives. Penetration for: builds market share and brand awareness quickly. Penetration against: contribution only \$31 per pair; capacity limits mean demand may exceed supply, causing shortages and disappointment; raising the price later may upset customers; cheap image conflicts with premium technology. Likely justified recommendation: skimming, given patent protection and limited capacity. Level guide: [1–2] generic; [3–4] one-sided or limited application; [5–6] balanced with some application; [7–8] balanced, well applied, with a conclusion; [9–10] as before with a well-justified recommendation that uses the data on costs, capacity and the patent.
+
+@st 12 Kinsale Footwear: changing the production method
+Kinsale Footwear makes walking boots in batches of 200 pairs per style. It currently offers six styles in a limited range of colours. Customers increasingly want boots in their own colours and with their names embossed. Kinsale is considering investing \$1.2 million in automated, computer-controlled equipment to move to mass customization. Fourteen skilled stitchers fear that their jobs will be cut. Kinsale also wants to use recycled rubber for its soles.
+(a) Outline **one** disadvantage of batch production for Kinsale. [2]
+(b) Explain **one** way the move to mass customization could make Kinsale's operations more economically sustainable and **one** way it could make them less socially sustainable. [4]
+(c) Discuss whether Kinsale should invest in mass customization. [6]
+= (a) Award [1] for a disadvantage and [1] for application, e.g. Kinsale must hold stock of each style and colour, which ties up cash, and still cannot offer personalized colours that customers now want; or downtime when the line is reset between batches.
+(b) Economic: producing to order cuts unsold stock and waste and allows higher prices for personalized boots, supporting long-term profitability [1][1]. Social: automation may make some of the 14 skilled stitchers redundant, affecting their livelihoods and the local community [1][1].
+(c) For: matches changing customer demand; premium prices; fewer unsold boots; competitive advantage. Against: \$1.2 million investment and risk if demand is lower than expected; job losses and loss of craft skills and morale; personalized orders may slow delivery. Possible conclusion: invest, retraining stitchers to operate equipment or do finishing work. Award [1–2] one-sided, [3–4] balanced with some application, [5–6] balanced, applied with justified conclusion.
+
+@st 13 Harlan Kitchenware: reshoring
+Harlan Kitchenware sells 80 000 frying pans a year in its home country of Brisca. Since 2018 its pans have been made in its own factory in a country 9 000 km away. Managers are considering reshoring production to Brisca. Estimated costs per pan:
+| \$ per pan | Overseas factory | Factory in Brisca |
+|---|---|---|
+| Production cost | 11.20 | 13.60 |
+| Shipping to Brisca | 1.90 | 0.40 |
+| Import tariff | 10% of production cost | none |
+Shipping delays have recently caused stock shortages, and Harlan's customers value "made in Brisca" products.
+(a) Define the term *reshoring*. [2]
+(b) Calculate the total cost per pan for each location and the annual cost difference. [3]
+(c) Evaluate whether Harlan should reshore production to Brisca. [8]
+= (a) Bringing production or other business activities [1] back to the home country from abroad [1].
+(b) Overseas: \$11.20 + \$1.90 + \$1.12 = \$14.22 [1]. Brisca: \$13.60 + \$0.40 = \$14.00 [1]. Annual difference = \$0.22 × 80 000 = \$17 600 cheaper in Brisca [1].
+(c) For reshoring: slightly lower total cost; shorter, more reliable supply chain avoids stock shortages; "made in Brisca" may support higher prices and marketing; lower transport emissions; easier quality control. Against: closing the overseas factory brings redundancy and closure costs, harming the community there; Brisca's higher wages may rise further; the cost advantage of \$17 600 is small and depends on the tariff and shipping costs staying the same; need to recruit and train workers in Brisca. Conclusion, e.g. reshore, as the qualitative benefits add to a small cost saving, but plan for transition costs. Award [1–2] generic, [3–4] one-sided with application, [5–6] balanced and applied, [7–8] balanced, applied evaluation using the calculation, with a justified judgement.
+
+@st 12 Talbot Electrical: growing too fast
+Talbot Electrical supplies lighting to building firms. After winning several large contracts, its sales revenue rose by 60% in a year, and it made a record profit. However, it now regularly exceeds its overdraft limit. Customers take 75 days to pay, while Talbot's suppliers demand payment within 30 days. Stock levels have doubled to make sure large orders can be met.
+(a) Explain why Talbot can be profitable but have cash flow problems. [4]
+(b) Explain **two** strategies Talbot could use to improve its cash flow. [4]
+(c) Explain **one** limitation of using a cash flow forecast to manage Talbot's finances. [4]
+= (a) Profit is recorded when sales are made, but cash arrives when customers pay [1]; customers take 75 days while suppliers must be paid within 30 days, so cash goes out about 45 days before it comes in [1]; rapid growth means more materials and stock must be paid for in advance of receipts [1]; doubled stock ties up cash, so the business runs short of cash even though it is profitable (overtrading) [1].
+(b) Award [1] for each strategy and [1] for application, ×2, e.g. debt factoring to receive most of the money owed immediately; offering discounts for payment within 30 days; negotiating longer credit with suppliers; reducing stock levels by ordering closer to when contracts need it; arranging a larger overdraft or a short-term loan.
+(c) Award [1] for a limitation, [1] for explanation, and [2] for application, e.g. forecasts depend on assumptions [1]; when customers pay late or contracts change, actual flows differ from the forecast [1]; Talbot's dependence on a few large contracts means one late payment can make the forecast badly wrong [1]; so the forecast must be updated regularly and treated as a guide [1].

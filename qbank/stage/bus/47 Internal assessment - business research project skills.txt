@@ -1,0 +1,220 @@
+title: Internal assessment: business research project skills
+subject: IB Business Management SL · Original question bank
+note: Practice questions on the skills behind the business research project (internal assessment): framing a research question through a key concept, choosing and judging supporting documents, applying toolkit tools and theories, analysing and evaluating, and writing conclusions. These are practice exercises only; the organizations here are invented, whereas a real project must investigate a real organization. Always check the current IB guide and your teacher for the exact requirements (word limit, number and age of supporting documents, criteria and marks).
+intro: A strong research question is focused on one real organization and one issue or decision, is answerable with the evidence available, and is framed through one key concept (change, creativity, ethics or sustainability).
+intro: The project is built mainly on a small number of supporting documents (three to five in the current guide), which should be recent, relevant, reliable and should together show different perspectives on the issue.
+intro: Tools and theories (SWOT, STEEPLE, Ansoff, Boston matrix, ratios, break-even, investment appraisal, descriptive statistics, motivation or leadership theory) should be chosen because they help answer the question, not to fill space.
+intro: Analysis breaks evidence down and explains links and implications; evaluation weighs the evidence, judges its reliability and reaches a supported judgement.
+intro: The conclusion must answer the research question directly, follow from the analysis, introduce no new evidence, and acknowledge limitations or unanswered questions.
+
+@mc
+Which of the following is the most suitable research question for a business research project?
+A. Is sustainability good for businesses in general?
+B. What products does Harbour Brew sell, where are they sold and how much does each cost in its outlets?
+C. To what extent has Harbour Brew's deposit scheme improved its sustainability since 2024?
+D. How have breweries around the world responded to environmental change over the past fifty years?
+= C | A good research question focuses on one organization and one issue, can be answered with available evidence, and uses a key concept (here sustainability). The general question about all businesses and the global question about all breweries are far too broad, and the question about products and outlets only asks for description.
+
+@mc
+A student investigating the financial performance of Corrin Logistics needs data on its revenue and profit over three years. Which supporting document is likely to be most reliable for this purpose?
+A. Corrin Logistics' published annual reports, which include audited final accounts
+B. An anonymous online forum thread in which several former drivers discuss the company's finances
+C. A press release from a competitor commenting on Corrin's recent difficulties
+D. A social media post by Corrin's chief executive celebrating "record growth"
+= A | Audited final accounts in an annual report are checked by independent auditors and give exact figures. Anonymous forum posts cannot be verified; a competitor has an interest in presenting Corrin badly; a celebratory social media post is promotional and gives no reliable figures.
+
+@mc
+A student uses a press release from Orvane Foods announcing its new packaging policy as a supporting document. What is the main limitation of this source?
+A. It is a secondary source, and secondary sources are not permitted as supporting documents
+B. It was written by the company to present itself favourably, so it may be one-sided
+C. It contains no information at all about the company's objectives
+D. It is too recent to be relevant to the research question
+= B | A press release is produced by the organization for publicity, so it is likely to stress benefits and leave out problems; it should be balanced with other perspectives. Secondary sources are acceptable, a policy announcement normally reveals objectives, and recent sources are usually an advantage, not a problem.
+
+@mc
+Which sentence from a student's project shows *analysis* rather than *description*?
+A. Tilbury Gyms opened four new branches in 2025.
+B. Tilbury Gyms' annual report states that its revenue was \$3.4 million in 2025, up from \$2.9 million in 2024.
+C. Tilbury Gyms is a private limited company with 120 employees.
+D. Revenue rose because low prices at the new branches in student areas attracted more members.
+= D | Analysis explains causes, links and implications: it connects location, pricing, membership numbers and revenue. The other sentences only report facts from the evidence without explaining why or what they mean.
+
+@mc
+A student's research question asks whether Saltreef Kayaks should start selling its existing kayaks in a neighbouring country. Which tool is most directly relevant?
+A. The Ansoff matrix, to identify the strategy as market development and its risks
+B. The Boston matrix, to classify each kayak model by market share and growth
+C. A break-even chart, to show the output at which revenue equals total costs in the home market
+D. Descriptive statistics, to calculate the mean price of kayaks sold last year
+= A | Selling existing products in a new market is market development in the Ansoff matrix, which directly frames the decision and its level of risk. The Boston matrix analyses the current product portfolio; a break-even chart for the home market and the mean price of last year's sales do not address the market-entry decision.
+
+@mc
+Which statement best shows a project that *integrates* the key concept of change, rather than just mentioning it?
+A. The introduction states that change is important in all businesses and gives several examples.
+B. The project uses the word "change" in each of its section headings.
+C. The analysis judges how the switch to online ordering affected staff, costs and customers.
+D. The conclusion adds a definition of change taken from a textbook, with its source.
+= C | Integration means the concept shapes the analysis and judgement throughout: the effects of a specific change are examined and evaluated. A general statement, repeated headings or a definition added at the end only mention the concept without using it to analyse the organization.
+
+@mc
+Which feature should a strong conclusion to a business research project have?
+A. It introduces a new supporting document at the end that confirms the student's own view of the issue
+B. It answers the research question directly, based on the evidence and analysis already presented
+C. It summarizes the history of the organization from its foundation
+D. It repeats the research question without giving a judgement, to stay neutral
+= B | A conclusion should give a clear answer to the research question that follows from the analysis, and should not introduce new evidence. History of the organization is description, and refusing to judge fails to answer the question.
+
+@mc
+A student researching whether Arlow Supermarkets treats its farm suppliers ethically has four supporting documents. Which addition would most improve the range of perspectives?
+A. A second press release from Arlow Supermarkets explaining its supplier policy in more detail
+B. Another article from the same newspaper that published the first article
+C. A report by a farmers' association on the prices supermarkets pay to growers
+D. A page from Arlow's website showing its product range and opening hours
+= C | A farmers' association gives the suppliers' viewpoint, balancing documents written by or about Arlow. A second Arlow press release or another article from the same newspaper adds the same perspective again, and the website page about products and opening hours is irrelevant to supplier ethics.
+
+@mc
+A student records delivery times (in days) for seven online orders: 3.0, 3.0, 3.0, 4.0, 4.5, 5.0 and 12.0. She reports the mean of 4.9 days as the "typical" delivery time. Why might this be misleading?
+A. The mean cannot be calculated correctly when some of the values in the data are repeated
+B. The mean should only be used for qualitative data
+C. Seven values are too many for an average of the delivery times to be calculated
+D. The 12-day delay pulls the mean above six of the seven times
+= D | The mean (34.5 ÷ 7 ≈ 4.9 days) is distorted by the extreme value of 12 days and is higher than six of the seven times; the median (4.0 days) would better represent a typical delivery. Repeated values do not prevent calculating a mean, averages apply to numerical (quantitative) data, and seven values are a small, not a large, sample.
+
+@mc
+Which of the following is a valid limitation that a student should acknowledge in the evaluation of a project?
+A. Only two years of data were used, so no long-term trend could be identified
+B. The project uses more than one toolkit tool to analyse the issue in depth from several angles
+C. The student found the topic interesting and enjoyed researching it
+D. The research question uses the key concept of ethics to frame the whole investigation
+= A | A limitation explains how the evidence restricts the strength of the conclusions; two years of data is too short to show a reliable trend. Using several tools and integrating a key concept are strengths, and personal interest in the topic is not a limitation of the research.
+
+@sa 2
+Outline **two** features of a good research question for a business research project.
+= Award [1] for each feature outlined, e.g. focused on a single real organization; addresses a specific issue or decision; answerable with the supporting documents available; framed through one key concept; open (e.g. "to what extent") so that it allows analysis and judgement rather than a yes/no or descriptive answer.
+
+@sa 2
+Explain why the date of publication of a supporting document matters.
+= Business conditions, financial results and strategies change quickly [1], so older documents may not reflect the current situation of the organization and could lead to conclusions that no longer apply; recent documents keep the analysis relevant to the issue being investigated [1].
+
+@sa 4
+Explain **two** ways a student can judge the reliability of a supporting document.
+= Award [1] for each method and [1] for its explanation, ×2, e.g.
+- Check the author and publisher: an established newspaper, industry body or audited report is more trustworthy than an anonymous post.
+- Consider purpose and bias: who produced it and why (e.g. a company press release aims to promote).
+- Check whether the information can be cross-checked with other independent sources.
+- Check the date and whether the data are clearly sourced and explained.
+
+@sa 2
+A supporting document shows that Kellan Outdoor had a gross profit margin of 32.0% in 2023. In 2025 its sales revenue was \$2.1 million and its cost of sales was \$1.512 million. Calculate the 2025 gross profit margin and state the change since 2023.
+= Gross profit = \$2.1m − \$1.512m = \$0.588m; GPM = \$0.588m ÷ \$2.1m × 100 = 28.0% [1]. The margin fell by 4.0 percentage points [1].
+
+@sa 4
+A student's research question is: "To what extent should Varden Textiles move its production from Ostrel to Brisca to reduce its environmental impact?" Suggest **one** suitable toolkit tool and explain how it would help answer the question.
+= Award [1] for a suitable tool, [1] for how it would be applied, and [2] for explaining how it helps answer the question, e.g. STEEPLE analysis [1] comparing environmental regulations, energy sources, transport distances, political stability and labour costs in the two countries [1]; it would identify external factors affecting both the environmental impact and the costs of moving [1], allowing the student to weigh sustainability benefits against economic risks [1]. Accept SWOT, investment appraisal or a decision-making framework if well justified.
+
+@sa 2
+A student writes: "Mossbank Café's revenue increased from \$410 000 in 2023 to \$468 000 in 2025." Suggest how this sentence could be developed into analysis.
+= Award [1] for adding a calculation or interpretation, e.g. revenue rose by about 14% [1], and [1] for explaining a cause or implication linked to the evidence, e.g. this followed the introduction of evening opening, suggesting the change attracted new customers, although rising costs must be checked before concluding it was profitable [1].
+
+@sa 2
+Distinguish between *analysis* and *evaluation* in a business research project.
+= Award [1] for: analysis breaks down the evidence to show relationships, causes and effects (for example interpreting ratios or a SWOT) [1]. Award [1] for: evaluation weighs the evidence and arguments, considers their reliability and limitations, and reaches a supported judgement [1].
+
+@sa 4
+Explain **two** limitations of using a SWOT analysis in a business research project.
+= Award [1] for each limitation and [1] for its explanation, ×2, e.g.
+- It is descriptive: listing factors does not show which matter most or how they interact, so it needs further analysis to answer the question.
+- It may be subjective: deciding what counts as a strength or threat depends on the student's judgement and the sources used.
+- It is a snapshot at one point in time and quickly becomes out of date.
+- It does not by itself recommend a course of action.
+
+@sa 2
+Outline how the key concept of *ethics* could be built into a research question about a supermarket's policy for buying from small farmers.
+= Award [1] for a relevant ethical issue, e.g. fairness of the prices paid to farmers or payment terms [1], and [1] for framing it into a focused question, e.g. "To what extent is Arlow Supermarkets' new pricing policy for small farmers ethical?" [1].
+
+@sa 4
+Explain **two** ways a student can avoid bias when selecting supporting documents.
+= Award [1] for each way and [1] for its explanation, ×2, e.g.
+- Choose documents from different stakeholders (the company, employees, customers, competitors, the media) so that more than one viewpoint is represented.
+- Include sources that challenge the student's initial view rather than only those that support it.
+- Prefer independent sources (audited accounts, industry reports) over promotional material, and note the purpose of each.
+
+@sa 2
+Fifteen online reviews of a hotel give the following star ratings (1–5): 5, 5, 4, 5, 1, 5, 4, 3, 5, 1, 5, 4, 5, 2, 5. Calculate the mean and the median rating.
+= Mean = 59 ÷ 15 = 3.93 stars (accept 3.9) [1]. Median = 8th value in order = 5 stars [1].
+
+@sa 2
+Explain why a conclusion should acknowledge questions that the project could not answer.
+= It shows that the student recognizes the limits of the evidence (e.g. missing data, few perspectives or short time periods) [1], which makes the judgement more credible and points to further research the organization or student could do [1].
+
+@st 10 Evaluating a research question and documents
+A student plans the research question: "Is Fjordline Ferries a good company?" Her supporting documents are:
+| Document | Description |
+|---|---|
+| 1 | Fjordline's 2025 annual report |
+| 2 | Fjordline's 2024 annual report |
+| 3 | A Fjordline press release about its new electric ferry |
+| 4 | A 2015 newspaper article about Fjordline's founding |
+(a) Explain **two** weaknesses of the research question. [4]
+(b) Explain **two** weaknesses of the set of supporting documents. [4]
+(c) Suggest an improved research question that uses a key concept. [2]
+= (a) Award [1] for each weakness and [1] for its explanation, ×2, e.g. "good" is vague and cannot be measured; it does not focus on a specific issue or decision; it invites a yes/no answer; it does not use a key concept.
+(b) Award [1] for each weakness and [1] for its explanation, ×2, e.g. three of the four documents come from Fjordline itself, so the perspective is one-sided; the press release is promotional; the 2015 article is out of date and about history, not the current issue; no document gives the views of customers, employees, competitors or regulators.
+(c) Award [1] for a focused question about a specific issue at Fjordline and [1] for integrating a key concept, e.g. "To what extent will Fjordline Ferries' investment in electric ferries improve its long-term sustainability?"
+
+@st 12 Using investment appraisal in a project
+A student is investigating: "To what extent should Fjordline Ferries replace a diesel ferry with an electric ferry to improve sustainability?" One supporting document states that the electric ferry costs \$2.4 million and is expected to save \$380 000 a year in fuel and maintenance over a life of 10 years. Another document, from a local environmental group, claims the electric ferry would cut the company's carbon emissions by about 18%.
+(a) Calculate the payback period. [2]
+(b) Calculate the average rate of return. [2]
+(c) Evaluate how far the student's evidence supports investing in the electric ferry. [8]
+= (a) \$2.4m ÷ \$0.38m = 6.32 years [1] ≈ 6 years 4 months [1].
+(b) Total savings = \$3.8 million; average annual return = (\$3.8m − \$2.4m) ÷ 10 = \$140 000 [1]; ARR = \$140 000 ÷ \$2.4m × 100 = 5.83% [1].
+(c) Supporting points: a positive ARR and full payback within the ferry's life; an 18% cut in emissions supports environmental sustainability and brand image; protection from rising fuel prices. Limitations: payback is long (over six years), so returns are uncertain; savings are forecasts and may depend on electricity prices; the ARR of 5.83% may be below the cost of borrowing; the emissions figure comes from a pressure group with its own aims; there is no evidence about passenger demand, charging infrastructure or the ferry's reliability. A judgement such as "the evidence partly supports investment, but further independent data are needed". Award [1–2] for generic points, [3–4] for one-sided use of the data, [5–6] for balanced evaluation using the calculations and source reliability, [7–8] for a well-supported judgement that considers the quality of the evidence.
+
+@st 10 Marking two analysis paragraphs
+A student's research question is: "To what extent has the introduction of self-service checkouts at Pell Hardware changed customer satisfaction?" Two versions of one paragraph are shown.
+**Version 1:** "Pell Hardware introduced self-service checkouts in 2024. Self-service checkouts are machines that let customers scan their own items. Many shops use them. Customer satisfaction is important for all businesses."
+**Version 2:** "After self-service checkouts were introduced in 2024, average waiting times fell from 6 to 2 minutes (Document 2), and online ratings rose from 3.6 to 4.1 stars (Document 4). However, the staff survey in Document 3 reports more complaints from older customers who need help, suggesting that the change raised satisfaction for most customers but not for all segments."
+(a) Identify which version is stronger and explain **two** reasons why. [4]
+(b) Suggest **two** ways Version 2 could be improved further. [4]
+(c) Explain how Version 2 integrates the key concept of change. [2]
+= (a) Version 2 is stronger (no separate mark for the choice). Award [1] for each reason and [1] for its development, ×2, e.g. it uses specific evidence from the supporting documents with figures, whereas Version 1 is general description; it links cause and effect (checkouts → shorter waits → higher ratings); it considers different customer groups, showing balance; it refers to documents, showing the evidence base.
+(b) Award [1] for each suggestion and [1] for its explanation, ×2, e.g. consider reliability (online ratings may not be representative); quantify the complaints from older customers; consider other causes of the rating increase (e.g. a new product range); link to a theory or tool (e.g. processes and people in the extended marketing mix).
+(c) It examines the effects of a specific change (self-service checkouts) on different stakeholders over time [1] and judges how far the change achieved higher satisfaction, rather than just mentioning the word "change" [1].
+
+@st 10 Descriptive statistics in a project
+A student investigating whether Lumen Bike Hire should extend its opening hours collects daily rentals from a supporting document for a typical week:
+| Day | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+|---|---|---|---|---|---|---|---|
+| Rentals | 34 | 28 | 31 | 30 | 45 | 96 | 88 |
+(a) Calculate the mean, median and range of daily rentals. [3]
+(b) Explain why the mean and the median give different pictures of demand. [3]
+(c) Explain **two** limitations of using this data to decide whether to extend opening hours. [4]
+= (a) Total = 352; mean = 352 ÷ 7 = 50.3 rentals [1]. In order: 28, 30, 31, 34, 45, 88, 96; median = 34 rentals [1]. Range = 96 − 28 = 68 rentals [1].
+(b) Weekend rentals (96 and 88) are much higher than weekday rentals [1]; these high values raise the mean to 50.3 [1], while the median of 34 reflects a typical weekday, so demand is strongly concentrated at weekends [1].
+(c) Award [1] for each limitation and [1] for its explanation, ×2, e.g. data cover only one week, which may be affected by weather or holidays; daily totals do not show demand at different times of day, which is what matters for opening hours; no information on costs of opening longer (staff wages); the source may not be independent.
+
+@st 10 From topic to research question
+A student works part-time at Rowan Books, an independent bookshop in the town of Hessle that recently launched a monthly book subscription box and in-store author events. She wants to investigate the bookshop for her project and drafts three research questions:
+- RQ1: "How does Rowan Books sell books?"
+- RQ2: "To what extent has the creative use of subscription boxes and author events improved Rowan Books' competitiveness against online retailers?"
+- RQ3: "Should all bookshops stop selling printed books?"
+(a) Identify the most suitable research question and explain **two** reasons for your choice. [4]
+(b) Suggest **two** supporting documents the student could use and explain why each is relevant. [4]
+(c) Explain **one** risk to objectivity of investigating a business where the student works. [2]
+= (a) RQ2 [1]; reasons ([1] each, max [3]), e.g. it focuses on a specific organization and specific decisions; it integrates the key concept of creativity; it is evaluative ("to what extent") rather than descriptive (RQ1); it is narrow enough, unlike RQ3, which is about all bookshops.
+(b) Award [1] for each document and [1] for its relevance, ×2, e.g. a local newspaper article about the author events (an external view of their impact); a market report on independent bookshops versus online retailers (context and competition); Rowan's published sales figures or a manager interview transcript published by a trade magazine; customer reviews on a review website.
+(c) Award [1] for a risk and [1] for explanation, e.g. the student may be biased towards a positive judgement because of loyalty to her employer, or may have access to information others cannot check, so she must rely on documented evidence and present balanced viewpoints.
+
+@st 10 Writing the evaluation and conclusion
+A student's research question is: "To what extent has Oren Coffee's switch to fully compostable cups been beneficial for the business?" His findings from four supporting documents are:
+- Cup costs rose by 18% (Document 1, company annual report).
+- Sales volume rose by 6% in the following year (Document 1).
+- A customer survey by a local university found that 64% of respondents preferred cafés with compostable cups (Document 2).
+- A waste-management company reports that only 40% of the town's compostable cups actually reach composting facilities (Document 3).
+- A trade magazine notes that two rival cafés made the same switch in the same year (Document 4).
+(a) Evaluate the reliability of **two** of the documents. [4]
+(b) Outline a conclusion that answers the research question, using the findings. [4]
+(c) State **two** limitations the student should acknowledge. [2]
+= (a) Award [1] for each judgement and [1] for its justification, ×2, e.g. Document 1 is audited and reliable for costs and sales but written by the company itself; Document 2 is independent, but the survey sample may be students or not representative of Oren's customers; Document 3 is from a firm with expertise but possibly an interest in selling waste services; Document 4 is useful context but may be brief or second-hand.
+(b) Award up to [4] for a conclusion that: answers the question directly with a judgement [1]; weighs the 18% cost rise against the 6% volume increase and customer preference [1]; considers that the environmental benefit is limited because only 40% of cups are composted [1]; notes that rivals made the same switch, so any competitive advantage may be short-lived [1]. E.g. "the switch has been partly beneficial: it supports Oren's image and helped sales grow, but higher costs and limited composting reduce its value".
+(c) Award [1] for each limitation, e.g. only one year of data after the switch; the sales rise may have other causes; the survey may not represent Oren's customers; no data on profit; only four documents.
