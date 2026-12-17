@@ -1,0 +1,207 @@
+title: HL Paper 3-style investigations
+subject: IB Mathematics: Analysis and Approaches HL · Original question bank
+note: Extended problem-solving questions in the style of HL Paper 3. Each question leads through guided steps to a general result, then applies or extends it. All questions are additional higher level (AHL). Calculator use is indicated by part. Markschemes: M = method mark, A = accuracy mark, R = reasoning mark, AG = answer given.
+intro: Read the whole question first: later parts usually use the results of earlier parts, and "hence" means you must use the previous result.
+intro: "Show that" parts give the answer; your working must lead to it without assuming it. You may use a given result in later parts even if you could not prove it.
+intro: Test a general formula on a small case before relying on it, and check that conditions (such as $\lvert x\rvert<1$ or $n\geq2$) are met.
+intro: Useful tools: telescoping sums, mathematical induction, integration by parts, partial fractions, geometric series and compound angle identities.
+
+@st 18 Sums of powers by telescoping
+(AHL) [No calculator, except in (f)]
+(a) Show that $\displaystyle\sum_{r=1}^{n}\left((r+1)^{3}-r^{3}\right)=(n+1)^{3}-1$. [2]
+(b) By expanding $(r+1)^{3}-r^{3}$, use (a) to show that $\displaystyle\sum_{r=1}^{n}r^{2}=\dfrac{n(n+1)(2n+1)}{6}$. You may use $\displaystyle\sum_{r=1}^{n}r=\dfrac{n(n+1)}{2}$. [4]
+(c) By considering $(r+1)^{4}-r^{4}$ in the same way, show that $\displaystyle\sum_{r=1}^{n}r^{3}=\dfrac{n^{2}(n+1)^{2}}{4}$. [4]
+(d) Deduce that $\displaystyle\sum_{r=1}^{n}r^{3}=\left(\sum_{r=1}^{n}r\right)^{2}$ for all $n\in\mathbb{Z}^{+}$. [2]
+(e) Explain why, for any $k\in\mathbb{Z}^{+}$, considering $(r+1)^{k+1}-r^{k+1}$ shows that $\displaystyle\sum_{r=1}^{n}r^{k}$ is a polynomial in $n$ of degree $k+1$ with leading coefficient $\dfrac{1}{k+1}$. [3]
+(f) [Calculator] Find $\displaystyle\sum_{r=11}^{20}r^{3}$. [3]
+= (a) The sum is $\left(2^{3}-1^{3}\right)+\left(3^{3}-2^{3}\right)+\cdots+\left((n+1)^{3}-n^{3}\right)$ M1
+All intermediate terms cancel, leaving $(n+1)^{3}-1$ A1 AG
+(b) $(r+1)^{3}-r^{3}=3r^{2}+3r+1$ A1
+$(n+1)^{3}-1=3\displaystyle\sum r^{2}+\dfrac{3n(n+1)}{2}+n$ M1
+$3\displaystyle\sum r^{2}=(n+1)^{3}-(n+1)-\dfrac{3n(n+1)}{2}=(n+1)\left(n^{2}+2n-\dfrac{3n}{2}\right)$ M1
+$=\dfrac{n(n+1)(2n+1)}{2}$, so $\displaystyle\sum r^{2}=\dfrac{n(n+1)(2n+1)}{6}$ A1 AG
+(c) $(r+1)^{4}-r^{4}=4r^{3}+6r^{2}+4r+1$ A1
+$(n+1)^{4}-1=4\displaystyle\sum r^{3}+n(n+1)(2n+1)+2n(n+1)+n$ M1
+$4\displaystyle\sum r^{3}=(n+1)^{4}-(n+1)-n(n+1)(2n+1)-2n(n+1)=(n+1)\left((n+1)^{3}-1-2n^{2}-3n\right)$ M1
+$=(n+1)\left(n^{3}+n^{2}\right)=n^{2}(n+1)^{2}$ A1 AG
+(d) $\left(\dfrac{n(n+1)}{2}\right)^{2}=\dfrac{n^{2}(n+1)^{2}}{4}$ M1A1 AG
+(e) $(r+1)^{k+1}-r^{k+1}=(k+1)r^{k}+(\text{terms in }r^{k-1},\ldots,r^{0})$ by the binomial theorem M1
+Summing: $(n+1)^{k+1}-1=(k+1)\displaystyle\sum r^{k}+(\text{sums of lower powers})$ R1
+The lower power sums have degree at most $k$ (inductively), and $(n+1)^{k+1}-1$ has leading term $n^{k+1}$, so $\displaystyle\sum r^{k}=\dfrac{n^{k+1}}{k+1}+\cdots$ R1
+(f) $\displaystyle\sum_{1}^{20}r^{3}-\sum_{1}^{10}r^{3}=210^{2}-55^{2}$ M1A1
+$=44\,100-3025=41\,075$ A1
+
+@st 19 Products from roots of unity
+(AHL) [No calculator] Let $n\geq2$ be an integer and $\omega=e^{2\pi\mathrm{i}/n}$.
+(a) Write down the $n$ roots of $z^{n}=1$ in terms of $\omega$. [2]
+(b) Explain why $z^{n}-1=(z-1)\displaystyle\prod_{k=1}^{n-1}\left(z-\omega^{k}\right)$, and hence show that $\displaystyle\prod_{k=1}^{n-1}\left(z-\omega^{k}\right)=1+z+z^{2}+\cdots+z^{n-1}$ for $z\neq1$. [3]
+(c) Deduce that $\displaystyle\prod_{k=1}^{n-1}\left(1-\omega^{k}\right)=n$. [2]
+(d) Show that $\left\lvert1-e^{\mathrm{i}\theta}\right\rvert=2\sin\dfrac{\theta}{2}$ for $0<\theta<2\pi$. [4]
+(e) Hence show that $\displaystyle\prod_{k=1}^{n-1}\sin\dfrac{k\pi}{n}=\dfrac{n}{2^{n-1}}$. [3]
+(f) Verify this result directly for $n=3$. [2]
+(g) Use the result with $n=5$ to show that $\sin\dfrac{\pi}{5}\sin\dfrac{2\pi}{5}=\dfrac{\sqrt5}{4}$. [3]
+= (a) $1,\ \omega,\ \omega^{2},\ \ldots,\ \omega^{n-1}$ A1A1 (A1 for $e^{2k\pi\mathrm{i}/n}$ without listing)
+(b) $z^{n}-1$ is a monic polynomial of degree $n$ whose $n$ distinct roots are $1,\omega,\ldots,\omega^{n-1}$, so it is the product of the linear factors R1
+$z^{n}-1=(z-1)\left(1+z+\cdots+z^{n-1}\right)$ (geometric series or expansion) M1
+Dividing by $z-1$ gives the result A1 AG (both sides are polynomials, so the identity also holds at $z=1$)
+(c) Substitute $z=1$ into the polynomial identity M1: $\displaystyle\prod\left(1-\omega^{k}\right)=1+1+\cdots+1=n$ A1 AG
+(d) $1-e^{\mathrm{i}\theta}=(1-\cos\theta)-\mathrm{i}\sin\theta$ M1
+$\left\lvert1-e^{\mathrm{i}\theta}\right\rvert^{2}=(1-\cos\theta)^{2}+\sin^{2}\theta=2-2\cos\theta$ A1
+$=4\sin^{2}\dfrac{\theta}{2}$ A1
+$0<\dfrac{\theta}{2}<\pi$, so $\sin\dfrac{\theta}{2}>0$ and $\left\lvert1-e^{\mathrm{i}\theta}\right\rvert=2\sin\dfrac{\theta}{2}$ R1 AG
+(e) Taking moduli in (c): $\displaystyle\prod_{k=1}^{n-1}\left\lvert1-e^{2k\pi\mathrm{i}/n}\right\rvert=n$ M1
+$\displaystyle\prod_{k=1}^{n-1}2\sin\dfrac{k\pi}{n}=n$ A1
+$2^{n-1}\displaystyle\prod\sin\dfrac{k\pi}{n}=n$, giving the result A1 AG
+(f) $\sin\dfrac{\pi}{3}\sin\dfrac{2\pi}{3}=\dfrac{\sqrt3}{2}\times\dfrac{\sqrt3}{2}=\dfrac34$ A1, and $\dfrac{3}{2^{2}}=\dfrac34$ A1
+(g) $\sin\dfrac{\pi}{5}\sin\dfrac{2\pi}{5}\sin\dfrac{3\pi}{5}\sin\dfrac{4\pi}{5}=\dfrac{5}{16}$ A1
+$\sin\dfrac{3\pi}{5}=\sin\dfrac{2\pi}{5}$ and $\sin\dfrac{4\pi}{5}=\sin\dfrac{\pi}{5}$, so $\left(\sin\dfrac{\pi}{5}\sin\dfrac{2\pi}{5}\right)^{2}=\dfrac{5}{16}$ M1
+Both sines are positive, so the product is $\dfrac{\sqrt5}{4}$ R1 AG
+
+@st 20 Powers of sine and Wallis's limit
+(AHL) [No calculator] Let $I_n=\displaystyle\int_0^{\pi/2}\sin^{n}x\,dx$ for $n\in\mathbb{N}$.
+(a) Find $I_0$ and $I_1$. [2]
+(b) By writing $\sin^{n}x=\sin^{n-1}x\sin x$ and integrating by parts, show that $nI_n=(n-1)I_{n-2}$ for $n\geq2$. [6]
+(c) Hence find the exact values of $I_4$ and $I_5$. [3]
+(d) Explain why $I_{n+1}\leq I_n$ for all $n\in\mathbb{N}$. [2]
+(e) Show that $nI_nI_{n-1}=\dfrac{\pi}{2}$ for all $n\geq1$. [4]
+(f) Use (d) and (e) to show that $\dfrac{\pi}{2(n+1)}\leq I_n^{2}\leq\dfrac{\pi}{2n}$, and deduce the value of $\displaystyle\lim_{n\to\infty}\sqrt{n}\,I_n$. [3]
+= (a) $I_0=\dfrac{\pi}{2}$ A1; $I_1=\left[-\cos x\right]_0^{\pi/2}=1$ A1
+(b) $u=\sin^{n-1}x$, $\dfrac{dv}{dx}=\sin x$: $I_n=\left[-\sin^{n-1}x\cos x\right]_0^{\pi/2}+(n-1)\displaystyle\int_0^{\pi/2}\sin^{n-2}x\cos^{2}x\,dx$ M1A1A1
+The bracket is $0$ at both limits A1
+$\cos^{2}x=1-\sin^{2}x$: $I_n=(n-1)\left(I_{n-2}-I_n\right)$ M1
+$nI_n=(n-1)I_{n-2}$ A1 AG
+(c) $I_2=\dfrac12I_0=\dfrac{\pi}{4}$, $I_4=\dfrac34I_2=\dfrac{3\pi}{16}$ M1A1
+$I_3=\dfrac23$, $I_5=\dfrac45\times\dfrac23=\dfrac{8}{15}$ A1
+(d) For $0\leq x\leq\dfrac{\pi}{2}$, $0\leq\sin x\leq1$, so $\sin^{n+1}x\leq\sin^{n}x$ R1
+Integrating over the interval preserves the inequality R1
+(e) Let $J_n=nI_nI_{n-1}$. For $n\geq2$, $J_n=(n-1)I_{n-2}I_{n-1}=J_{n-1}$ by (b) M1A1
+So $J_n$ is constant, and $J_1=1\times I_1I_0=\dfrac{\pi}{2}$ A1
+Hence $nI_nI_{n-1}=\dfrac{\pi}{2}$ for all $n\geq1$ R1 AG (accept a proof by induction)
+(f) $I_n^{2}\geq I_nI_{n+1}=\dfrac{\pi}{2(n+1)}$ and $I_n^{2}\leq I_nI_{n-1}=\dfrac{\pi}{2n}$ M1A1
+$\dfrac{n\pi}{2(n+1)}\leq nI_n^{2}\leq\dfrac{\pi}{2}$; both bounds tend to $\dfrac{\pi}{2}$, so $\displaystyle\lim_{n\to\infty}\sqrt{n}\,I_n=\sqrt{\dfrac{\pi}{2}}$ A1
+
+@st 20 Waiting times and collecting every face
+(AHL) In this question, a trial is repeated independently until a stated event happens.
+(a) [No calculator] Starting from $\displaystyle\sum_{k=1}^{\infty}x^{k-1}=\dfrac{1}{1-x}$ for $\lvert x\rvert<1$, show that $\displaystyle\sum_{k=1}^{\infty}kx^{k-1}=\dfrac{1}{(1-x)^{2}}$. [3]
+(b) [No calculator] Each trial succeeds with probability $p$, where $0<p<1$. $X$ is the number of trials up to and including the first success. Write down $\mathrm{P}(X=k)$ and show that $\mathrm{E}(X)=\dfrac1p$. [3]
+(c) A fair six-sided die is thrown repeatedly. Write down the expected number of throws needed to obtain a six. [1]
+(d) [No calculator] The die is thrown until every face has appeared at least once. By considering the number of throws needed to obtain a new face once $j$ different faces have appeared, show that the expected total number of throws is $6\left(1+\dfrac12+\dfrac13+\dfrac14+\dfrac15+\dfrac16\right)$, and evaluate this. [5]
+(e) Write down a formula for the expected number of throws needed to see every face of a fair $n$-sided die. [2]
+(f) [No calculator] By comparing $\displaystyle\sum_{k=1}^{n}\dfrac1k$ with $\displaystyle\int\dfrac1x\,dx$ using rectangles of width $1$, show that $\ln(n+1)<\displaystyle\sum_{k=1}^{n}\dfrac1k<1+\ln n$ for $n\geq2$. [4]
+(g) [Calculator] Hence give bounds for the expected number of throws for a $100$-sided die. [2]
+= (a) Differentiating term by term (valid within the interval of convergence) M1
+$\dfrac{d}{dx}\left(\dfrac{1}{1-x}\right)=\dfrac{1}{(1-x)^{2}}$ A1
+$\displaystyle\sum_{k=1}^{\infty}(k-1)x^{k-2}=\sum_{k=1}^{\infty}kx^{k-1}$ after re-indexing (the $k=1$ term is $0$) A1 AG
+(b) $\mathrm{P}(X=k)=(1-p)^{k-1}p$ A1
+$\mathrm{E}(X)=p\displaystyle\sum_{k=1}^{\infty}k(1-p)^{k-1}=\dfrac{p}{\left(1-(1-p)\right)^{2}}$ M1
+$=\dfrac{p}{p^{2}}=\dfrac1p$ A1 AG
+(c) $6$ A1
+(d) With $j$ faces seen, each throw gives a new face with probability $\dfrac{6-j}{6}$ M1
+Expected number of throws for this stage is $\dfrac{6}{6-j}$, using (b) A1
+Expectation of a sum is the sum of expectations: $\displaystyle\sum_{j=0}^{5}\dfrac{6}{6-j}=\dfrac66+\dfrac65+\cdots+\dfrac61$ M1A1 AG
+$=6\times\dfrac{49}{20}=14.7$ A1
+(e) $n\displaystyle\sum_{k=1}^{n}\dfrac1k$ A2
+(f) The rectangle of height $\dfrac1k$ on $[k,k+1]$ lies above $y=\dfrac1x$, so $\displaystyle\sum_{k=1}^{n}\dfrac1k>\int_1^{n+1}\dfrac{dx}{x}=\ln(n+1)$ M1A1
+The rectangle of height $\dfrac1k$ on $[k-1,k]$ lies below the curve for $k\geq2$, so $\displaystyle\sum_{k=2}^{n}\dfrac1k<\int_1^{n}\dfrac{dx}{x}=\ln n$ M1
+Adding the first term $1$ gives $\displaystyle\sum_{k=1}^{n}\dfrac1k<1+\ln n$ A1 AG
+(g) $100\ln101<E<100(1+\ln100)$ M1
+$461.5<E<560.5$ A1 (the exact value is $518.7$)
+
+@st 18 The logistic model
+(AHL) A population $P$ at time $t$ years satisfies $\dfrac{dP}{dt}=rP\left(1-\dfrac{P}{K}\right)$, where $r$ and $K$ are positive constants, and $P=P_0$ when $t=0$, with $0<P_0<K$.
+(a) [No calculator] Show that $\dfrac{K}{P(K-P)}=\dfrac1P+\dfrac{1}{K-P}$. [2]
+(b) [No calculator] Solve the differential equation to show that $P=\dfrac{K}{1+Ae^{-rt}}$, where $A=\dfrac{K-P_0}{P_0}$. [6]
+(c) Write down the limit of $P$ as $t\to\infty$, and interpret it. [1]
+(d) [No calculator] Show that $\dfrac{d^{2}P}{dt^{2}}=r^{2}P\left(1-\dfrac{P}{K}\right)\left(1-\dfrac{2P}{K}\right)$. [3]
+(e) [No calculator] Hence show that the population grows fastest when $P=\dfrac{K}{2}$, and that this happens when $t=\dfrac{\ln A}{r}$ (assume $P_0<\dfrac{K}{2}$). [3]
+(f) [Calculator] A lake is stocked with $500$ fish. The model is used with $K=5000$ and $r=0.4$. Find when the population grows fastest, and find the population after $10$ years. [3]
+= (a) $\dfrac1P+\dfrac{1}{K-P}=\dfrac{K-P+P}{P(K-P)}$ M1A1 AG
+(b) $\dfrac{dP}{dt}=\dfrac{rP(K-P)}{K}$, so $\displaystyle\int\dfrac{K}{P(K-P)}\,dP=\int r\,dt$ M1
+$\ln P-\ln(K-P)=rt+c$ A1A1 (no modulus needed as $0<P<K$)
+$\dfrac{P}{K-P}=Be^{rt}$, with $B=\dfrac{P_0}{K-P_0}=\dfrac1A$ M1A1
+$P=\dfrac{K}{1+Ae^{-rt}}$ A1 AG (after rearranging $P=(K-P)Be^{rt}$)
+(c) $K$: the population approaches the carrying capacity A1
+(d) $\dfrac{d^{2}P}{dt^{2}}=r\left(1-\dfrac{2P}{K}\right)\dfrac{dP}{dt}$ M1A1
+$=r^{2}P\left(1-\dfrac{P}{K}\right)\left(1-\dfrac{2P}{K}\right)$ A1 AG
+(e) $\dfrac{dP}{dt}$ is greatest when $\dfrac{d^{2}P}{dt^{2}}=0$ and changes sign from positive to negative; for $0<P<K$ this is at $P=\dfrac{K}{2}$ R1 (or: $rP\left(1-\dfrac{P}{K}\right)$ is a quadratic in $P$ with vertex at $\dfrac{K}{2}$)
+$\dfrac{K}{1+Ae^{-rt}}=\dfrac{K}{2}$, so $Ae^{-rt}=1$ M1
+$t=\dfrac{\ln A}{r}$ A1 AG
+(f) $A=9$; $t=\dfrac{\ln9}{0.4}=5.49$ years A1
+$P(10)=\dfrac{5000}{1+9e^{-4}}$ M1; $=4290$ fish A1
+
+@st 21 The inequality of the means
+(AHL) [No calculator]
+(a) Show that for all real $a,b>0$, $\dfrac{a+b}{2}\geq\sqrt{ab}$, with equality if and only if $a=b$. [3]
+(b) Use (a) to show that, of all rectangles with perimeter $p$, the square has the greatest area. [3]
+(c) Show that $x+\dfrac1x\geq2$ for all $x>0$. [2]
+(d) By applying (a) to $\dfrac{a+b}{2}$ and $\dfrac{c+d}{2}$, show that for $a,b,c,d>0$, $\dfrac{a+b+c+d}{4}\geq(abcd)^{1/4}$. [4]
+(e) By choosing $d=\dfrac{a+b+c}{3}$ in (d), show that $\dfrac{a+b+c}{3}\geq(abc)^{1/3}$ for $a,b,c>0$. [5]
+(f) An open box has a square base of side $x$ cm, height $h$ cm and volume $32\ \text{cm}^{3}$. Show that its external surface area is $S=x^{2}+\dfrac{128}{x}$, and, by writing $\dfrac{128}{x}=\dfrac{64}{x}+\dfrac{64}{x}$, use (e) to find the minimum value of $S$ without using calculus. [4]
+= (a) $\left(\sqrt a-\sqrt b\right)^{2}\geq0$ M1
+$a-2\sqrt{ab}+b\geq0$, so $\dfrac{a+b}{2}\geq\sqrt{ab}$ A1 AG
+Equality iff $\sqrt a=\sqrt b$, i.e. $a=b$ R1
+(b) Sides $a$ and $b$ with $a+b=\dfrac{p}{2}$ M1
+Area $ab\leq\left(\dfrac{a+b}{2}\right)^{2}=\dfrac{p^{2}}{16}$ A1
+Equality (the maximum) only when $a=b$: a square R1
+(c) Apply (a) with $a=x$, $b=\dfrac1x$ M1: $\dfrac{x+\frac1x}{2}\geq1$ A1 AG
+(d) $\dfrac{a+b+c+d}{4}=\dfrac12\left(\dfrac{a+b}{2}+\dfrac{c+d}{2}\right)\geq\sqrt{\dfrac{a+b}{2}\cdot\dfrac{c+d}{2}}$ M1A1
+$\geq\sqrt{\sqrt{ab}\sqrt{cd}}$ M1
+$=\sqrt[4]{abcd}$ A1 AG
+(e) Let $m=\dfrac{a+b+c}{3}$, so $a+b+c=3m$ M1
+(d) gives $\dfrac{3m+m}{4}\geq\sqrt[4]{abcm}$ A1
+$m\geq\sqrt[4]{abcm}$, so $m^{4}\geq abcm$ M1
+$m>0$, so $m^{3}\geq abc$ A1
+$\dfrac{a+b+c}{3}\geq\sqrt[3]{abc}$ A1 AG
+(f) $h=\dfrac{32}{x^{2}}$, $S=x^{2}+4xh=x^{2}+\dfrac{128}{x}$ A1 AG
+$S=x^{2}+\dfrac{64}{x}+\dfrac{64}{x}\geq3\sqrt[3]{x^{2}\cdot\dfrac{64}{x}\cdot\dfrac{64}{x}}=3\sqrt[3]{4096}$ M1
+$=48$ A1
+Equality when $x^{2}=\dfrac{64}{x}$, $x=4$ (and $h=2$), so the minimum is $48\ \text{cm}^{2}$ R1
+
+@st 19 Distance from a point to a plane
+(AHL) [No calculator] The plane $\Pi$ has equation $ax+by+cz=d$, with normal $\mathbf{n}=\begin{pmatrix}a\\b\\c\end{pmatrix}\neq\mathbf{0}$, and $P$ is the point $\left(x_0,y_0,z_0\right)$.
+(a) Write down a vector equation of the line through $P$ perpendicular to $\Pi$. [2]
+(b) Show that this line meets $\Pi$ where $t=\dfrac{d-\left(ax_0+by_0+cz_0\right)}{a^{2}+b^{2}+c^{2}}$. [4]
+(c) Hence show that the distance from $P$ to $\Pi$ is $\dfrac{\left\lvert ax_0+by_0+cz_0-d\right\rvert}{\sqrt{a^{2}+b^{2}+c^{2}}}$. [3]
+(d) Find the distance from $P(3,-1,2)$ to the plane $2x-y+2z=1$. [2]
+(e) Find the coordinates of the reflection of $P(3,-1,2)$ in the plane $2x-y+2z=1$. [3]
+(f) Find the distance between the parallel planes $2x-y+2z=1$ and $2x-y+2z=10$. [2]
+(g) Find the equations of the two planes parallel to $2x-y+2z=1$ that are at a distance $2$ from $P(3,-1,2)$. [3]
+= (a) $\mathbf{r}=\begin{pmatrix}x_0\\y_0\\z_0\end{pmatrix}+t\begin{pmatrix}a\\b\\c\end{pmatrix}$ A1A1
+(b) Substitute into the plane: $a\left(x_0+ta\right)+b\left(y_0+tb\right)+c\left(z_0+tc\right)=d$ M1A1
+$t\left(a^{2}+b^{2}+c^{2}\right)=d-\left(ax_0+by_0+cz_0\right)$ A1
+Divide, since $a^{2}+b^{2}+c^{2}>0$ A1 AG
+(c) Distance $=\lvert t\rvert\lvert\mathbf{n}\rvert$ M1
+$=\dfrac{\left\lvert d-\left(ax_0+by_0+cz_0\right)\right\rvert}{a^{2}+b^{2}+c^{2}}\sqrt{a^{2}+b^{2}+c^{2}}$ A1
+$=\dfrac{\left\lvert ax_0+by_0+cz_0-d\right\rvert}{\sqrt{a^{2}+b^{2}+c^{2}}}$ A1 AG
+(d) $\dfrac{\lvert6+1+4-1\rvert}{\sqrt{9}}$ M1; $=\dfrac{10}{3}$ A1
+(e) $t=\dfrac{1-11}{9}=-\dfrac{10}{9}$ A1
+The reflection is at parameter $2t$: $P+2t\mathbf{n}$ M1
+$\left(-\dfrac{13}{9},\,\dfrac{11}{9},\,-\dfrac{22}{9}\right)$ A1
+(f) Any point on the first plane, e.g. $(0,-1,0)$, and the formula: $\dfrac{\lvert0+1+0-10\rvert}{3}$ M1; $=3$ A1 (accept $\dfrac{\lvert10-1\rvert}{3}$)
+(g) Planes $2x-y+2z=k$ with $\dfrac{\lvert11-k\rvert}{3}=2$ M1
+$k=5$ or $k=17$ A1
+$2x-y+2z=5$ and $2x-y+2z=17$ A1
+
+@st 18 Calculating pi with arctangents
+(AHL)
+(a) [No calculator] Write down the first four terms of the geometric series for $\dfrac{1}{1+t^{2}}$, and state the values of $t$ for which it converges. [2]
+(b) [No calculator] By integrating from $0$ to $x$, show that $\arctan x=x-\dfrac{x^{3}}{3}+\dfrac{x^{5}}{5}-\dfrac{x^{7}}{7}+\cdots$. [3]
+(c) [Calculator] Assume the series in (b) is also valid for $x=1$. Use its first five terms to estimate $\pi$, and comment on the accuracy. [3]
+(d) [No calculator] Show that $\arctan\dfrac12+\arctan\dfrac13=\dfrac{\pi}{4}$. [3]
+(e) [Calculator] Using the first three terms of the series for each of $\arctan\dfrac12$ and $\arctan\dfrac13$, estimate $\pi$ and find the absolute error. [4]
+(f) [No calculator] Show that $\arctan\dfrac12=\arctan\dfrac13+\arctan\dfrac17$, and hence write $\dfrac{\pi}{4}$ in terms of $\arctan\dfrac13$ and $\arctan\dfrac17$. [3]
+= (a) $1-t^{2}+t^{4}-t^{6}+\cdots$ A1, for $\lvert t\rvert<1$ A1
+(b) $\displaystyle\int_0^{x}\dfrac{dt}{1+t^{2}}=\arctan x$ M1
+Integrating term by term: $\left[t-\dfrac{t^{3}}{3}+\dfrac{t^{5}}{5}-\cdots\right]_0^{x}$ M1
+$=x-\dfrac{x^{3}}{3}+\dfrac{x^{5}}{5}-\cdots$ A1 AG
+(c) $\pi\approx4\left(1-\dfrac13+\dfrac15-\dfrac17+\dfrac19\right)$ M1
+$=3.34$ A1
+Not accurate (error about $0.2$): the terms decrease very slowly because $x=1$ R1
+(d) $\tan\left(\arctan\dfrac12+\arctan\dfrac13\right)=\dfrac{\frac12+\frac13}{1-\frac16}=1$ M1A1
+Both angles lie between $0$ and $\dfrac{\pi}{4}$, so their sum lies in $\left(0,\dfrac{\pi}{2}\right)$ and equals $\dfrac{\pi}{4}$ R1 AG
+(e) $\arctan\dfrac12\approx\dfrac12-\dfrac{1}{24}+\dfrac{1}{160}=0.464583$ A1
+$\arctan\dfrac13\approx\dfrac13-\dfrac{1}{81}+\dfrac{1}{1215}=0.321811$ A1
+$\pi\approx4(0.786394)=3.14558$ A1
+Absolute error $0.00399$ A1
+(f) $\tan\left(\arctan\dfrac13+\arctan\dfrac17\right)=\dfrac{\frac13+\frac17}{1-\frac{1}{21}}=\dfrac{10/21}{20/21}=\dfrac12$ M1A1 (both angles acute, so the sum is $\arctan\dfrac12$)
+$\dfrac{\pi}{4}=2\arctan\dfrac13+\arctan\dfrac17$ A1

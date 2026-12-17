@@ -103,3 +103,4 @@ a4 COMPLETE (211 q, files 30-36) at 05:04 UTC. All 18 original sections now DONE
 - Thu 08:12 UTC: weekly hit 99%. t2 stopped (172 q: files 41,42,43,44,45,47; 40 and 46 not written). Uploaded bus 41,44,45,47. Business now 990. Saved and pushed. Rest continues after the 11:00 UTC reset (final STOP trigger): t2 may skip 40/46 if b4 covered them, then t4 English, then t1 Math.
 - Thu 11:02 UTC (new week): final STOP found nothing unsaved (all saved at 08:12). Business at 990 counts as done; t2 not resumed. Spawned t4 English (agent ae77e1b3494980210) and t1 Math (agent a6111e323de793ca9) in parallel. When each finishes: stage (English into /home/user/qbank/eng), build, upload NEW PDFs, push to repo, report totals.
 - Thu 11:15 UTC: t4 DONE (95 q, eng 17-19), staged into eng/, uploaded. English now 1015. t1 Math still running.
+- Thu 11:16 UTC: t1 DONE (95 q, math 50-53), staged and uploaded. ALL TOP-UPS COMPLETE. Every subject is at about 1000 or more.
