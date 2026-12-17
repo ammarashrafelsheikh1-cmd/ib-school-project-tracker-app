@@ -93,3 +93,10 @@ a2 COMPLETE (220 q, files 10-15) at 04:24 UTC. Note: file 14 social-media post k
 a4 COMPLETE (211 q, files 30-36) at 05:04 UTC. All 18 original sections now DONE. Next: top-ups t3, t2, t4, t1.
 05:16 UTC: weekly 92% (target 92.1). Spawned t3 (Arabic top-up), agent ac3f2cc0b832b78e3.
 05:30 UTC: weekly 94% (target 92.5): t3 stopped (about 2 points in 13 min). Resume t3 with SendMessage at the next check when on target (about 06:35).
+07:0x UTC: saved to GitHub repo ammarashrafelsheikh1-cmd/ib-school-project-tracker-app (public; Drive IDs replaced with DRIVE_ID_REMOVED by tools/driveids.py --apply). Final STOP syncs and pushes again; afterwards work in /home/user/ib-school-project-tracker-app.
+
+- Thu 06:45 UTC: t3 (Arabic top-up) DONE, files 40-45, 165 q, lint clean (--rtl). Not staged or uploaded yet (goes up at 08:02 mid-run upload or the final STOP). Weekly 96% vs target 94.2, so no new writer started; t2 waits for the pace check to come back under target.
+- Thu 06:43 UTC: planner restyled (new look), live artifact updated with state kept, repo commit 19ffa46 pushed.
+- Thu 06:50 UTC: bank check for the user. Totals incl. unstaged work: math 953, phys 1032, bus 818, ara 1025, chem 1035, eng 920. No lint errors, no file under 15 q. Unfinished: bus (t2, ~182 short), eng (t4, ~80), math (t1, ~47). 12 Arabic + 3 physics files not yet in Drive (go up at 08:02). Weekly 96%, five-hour 87% (resets 08:00 UTC), so writers start after 08:00: t2, then t4, then t1, one at a time.
+- Thu 06:51 UTC: USER: "write until 99 percent then save everything to continue then". t2 (Business) spawned now, agent a72be0c0d7ec1c1a9. Rule: stop all writers at weekly >= 99% (or five-hour >= 98%), then save everything (stage, PDFs, Drive upload, backup, repo push). After the weekly reset at 11:00 UTC, continue the unfinished top-ups (t2 rest, t4, t1).
+- Thu 08:04 UTC: uploaded 19 PDFs. NEW: ara 15,36,40,41,42,43,44,45 | phys 17,46 | bus 42,43. UPDATED copies "(updated 17 Dec)": ara 14,31,33,35 | phys 13,15,16. All staged. t2 resumed at 08:02 after the five-hour reset (weekly 98%).

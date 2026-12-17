@@ -1,0 +1,231 @@
+title: Paper 1 practice: pre-released case study (Kestrel Kitchens)
+subject: IB Business Management SL · Original question bank
+note: Paper 1-style practice built on one invented pre-released statement (Kestrel Kitchens, Pelloria) followed by questions from all five units. Some structured questions add new information, as the real exam case study does. Read the whole case first. All organizations, people, places and data are invented. Currency is the Pellorian dollar (\$).
+intro: In Paper 1, every answer must be applied to the case: use the names, figures and problems of the organization, not generic textbook points.
+intro: Read the pre-released statement several times before the exam, build a glossary of the business terms it touches, and practise the calculations it allows (market share, break-even, ratios, labour turnover, payback, ARR).
+intro: For [10]-mark questions, analyse both sides with case evidence, weigh the arguments (short term and long term, stakeholders, risk, data reliability), and end with a justified recommendation or judgement.
+intro: New information given inside a question is there to be used: your answer should refer to it.
+
+@text Pre-released statement: Kestrel Kitchens
+**Section 1: Background.** Kestrel Kitchens (KK) was founded in 2017 by Amara Osei-Lind and Tomas Vey in Saltmere, a port city in the country of Pelloria. They began as a partnership selling plant-based ready meals from a weekend market stall. Demand grew quickly, and in 2021 they converted the business into a private limited company so that they could raise finance from friends, family and a local investor, Ilse Dorran. Today Amara and Tomas each own 35% of the shares and Ilse owns 30%. KK's mission statement is "Good food that is good for the planet". Its objectives for 2026 are to increase sales revenue by 15% and to halve the weight of packaging waste per meal.
+**Section 2: People.** KK employs 48 staff on average. Amara is managing director and prefers to consult staff before decisions are made. Tomas, the operations director, sets strict targets for the factory floor and rarely asks for opinions. The organizational structure is flat, with three departments: production, sales and marketing, and finance and administration. Production workers are paid an hourly wage. In 2025, 12 employees left KK, most of them from production. In January 2026 KK introduced flexitime for office staff but not for production staff, who work fixed shifts. Several production workers have said this is unfair. Messages from managers are sent by email every Friday, but many production workers do not check email at work and hear about changes late, often from colleagues.
+**Section 3: Operations.** KK uses batch production: each batch is 400 meals of one recipe, after which the line is cleaned and reset. Most ingredients come from farms within 60 km of Saltmere. In 2025 KK produced and sold 800 000 meals and its rented factory unit operated at about 70% of capacity. The lease ends in 2027. A larger site is available on the Brackwell industrial park, 40 km from Saltmere, where rent per square metre is about one third lower, but public transport from Saltmere is poor.
+**Section 4: Marketing and finance.** The market for chilled plant-based meals in Pelloria was worth \$64 million in 2025. The market leader, GreenPlate, has a 22% share. KK sells each meal at \$6.00, and variable costs are \$3.50 per meal. Fixed costs in 2025 were \$1.8 million. KK sells to independent grocers, two regional supermarket chains and directly to 3 200 households through a weekly subscription box. Promotion relies on social media posts, a partnership with a local food influencer and free tasting sessions in shops. Extract from KK's statement of profit or loss for 2025: sales revenue \$4 800 000; cost of sales \$2 800 000; expenses \$1 800 000.
+**Section 5: The decision.** The directors must choose between two options for 2027.
+- **Option 1:** stay in Saltmere, renew the lease, switch every meal to home-compostable trays (adding \$0.30 to the variable cost of each meal) and expand the subscription box service to the rest of Pelloria.
+- **Option 2:** move to Brackwell and accept a contract to make 500 000 own-label meals a year for Marrowby's, a national supermarket chain, at \$4.20 per meal. A new production line would cost \$900 000. Forecast net cash flows from the contract are \$250 000 in year 1, \$300 000 in year 2, \$320 000 in year 3 and \$360 000 in year 4.
+Ilse favours Option 2 because of the growth it offers. Amara fears that Option 2 would weaken the Kestrel brand and make KK too dependent on one customer. Tomas has not yet given his view.
+
+@mc
+Which of the following is a feature of KK's current legal form?
+A. Its profits are taxed as the personal income of the two founders only
+B. Its owners have unlimited liability for the debts of the business
+C. It must publish a prospectus before it can issue any new shares
+D. Its shares cannot be offered for sale to the general public on a stock exchange
+= D | KK is a private limited company: shares are sold privately (here to friends, family and Ilse Dorran), not to the general public. Unlimited liability applied to the earlier partnership, a prospectus is required for a public share issue, and a company's profit is subject to corporation tax rather than being taxed only as the founders' income.
+
+@mc
+Using the data in the case, KK's market share in 2025 was closest to
+A. $0.75\%$
+B. $6.98\%$
+C. $7.5\%$
+D. $22.0\%$
+= C | Market share = KK's sales revenue ÷ market size × 100 = \$4.8 million ÷ \$64 million × 100 = 7.5%. Dividing by \$68.8 million (adding KK's sales to a market total that already includes them) gives 6.98%; 0.75% is a decimal-place slip; 22% is GreenPlate's share, not KK's.
+
+@mc
+Using the case, KK's labour turnover in 2025 was
+A. $20.0\%$
+B. $25.0\%$
+C. $33.3\%$
+D. $48.0\%$
+= B | Labour turnover = number of staff leaving ÷ average number of staff × 100 = 12 ÷ 48 × 100 = 25.0%. Dividing by 60 (adding the leavers to the workforce) gives 20.0%; dividing by 36 (the staff who stayed) gives 33.3%.
+
+@mc
+Which statement best describes the production method used by KK?
+A. Each meal is made individually to a customer's personal specification
+B. Meals flow continuously along the line with no pause between recipes
+C. Several workers are grouped in teams that each make a complete meal from start to finish
+D. Groups of identical meals pass through each stage together before the line is reset
+= D | Batch production: KK makes 400 identical meals of one recipe, then cleans and resets the line for the next recipe. Making each meal to order is job production; a continuous flow with no changeover is mass or flow production; self-contained teams describe cell production.
+
+@mc
+Which leadership style is most clearly shown by Tomas Vey in the case?
+A. Democratic
+B. Paternalistic
+C. Autocratic
+D. Laissez-faire
+= C | Tomas sets strict targets and rarely asks for opinions, which is autocratic leadership. Amara, who consults staff, is closer to democratic; there is no evidence of Tomas acting as a caring "father figure" (paternalistic) or leaving staff to decide for themselves (laissez-faire).
+
+@mc
+Using the 2025 data in the case, KK's break-even quantity was
+A. $300\ 000$ meals
+B. $514\ 286$ meals
+C. $720\ 000$ meals
+D. $800\ 000$ meals
+= C | Contribution per meal = \$6.00 − \$3.50 = \$2.50; break-even = \$1 800 000 ÷ \$2.50 = 720 000 meals. Dividing by the price gives 300 000; dividing by the variable cost gives 514 286; 800 000 is the actual output, not the break-even point.
+
+@mc
+Which stakeholder group is most likely to oppose the move to Brackwell in Option 2?
+A. Production employees who live in Saltmere
+B. The owners of the Brackwell industrial park
+C. Marrowby's supermarket chain
+D. Ilse Dorran as a shareholder
+= A | Brackwell is 40 km away with poor public transport, so Saltmere-based production workers face longer, costlier journeys or job loss. The landlord at Brackwell and Marrowby's both gain from Option 2, and Ilse supports it because of the growth it offers.
+
+@mc
+Pelloria's central bank raises interest rates, increasing the cost of KK's bank loan. In a STEEPLE analysis this is best classified as
+A. an economic factor
+B. a legal factor
+C. a social factor
+D. an ethical factor
+= A | Interest rates affect the cost of borrowing and consumer spending, so they are an economic factor. A social factor concerns lifestyles and demographics; a legal factor is a change in law; an ethical factor concerns moral expectations of business behaviour.
+
+@mc
+KK considers selling its existing meals through supermarkets in the neighbouring country of Vastria. In the Ansoff matrix this strategy is
+A. market development
+B. market penetration
+C. product development
+D. diversification
+= A | The products are existing meals but the market (Vastria) is new, which is market development. Market penetration is existing products in existing markets; product development is new products for existing markets; diversification is new products in new markets.
+
+@mc
+The payback period for the Option 2 production line is closest to
+A. 2 years 11 months
+B. 3 years 1 month
+C. 3 years 3 months
+D. 3 years 6 months
+= B | Cumulative net cash flows: \$250 000, \$550 000, \$870 000 after year 3, leaving \$30 000 to recover. Part-year = \$30 000 ÷ \$360 000 × 12 = 1 month, so payback is 3 years 1 month. 2 years 11 months comes from dividing the cost by the average annual cash flow (\$307 500), which ignores the timing of the flows.
+
+@mc
+Which change would most directly reduce the communication problem described in Section 2?
+A. Sending the Friday email to production workers earlier in the week
+B. Holding a short face-to-face briefing on the factory floor at the start of each shift
+C. Asking production workers to read the weekly email during their breaks
+D. Writing the weekly email in more formal language so that it is taken seriously
+= B | The barrier is the channel: production workers do not check email at work, so messages arrive late and second-hand. A face-to-face briefing uses a channel they actually receive and allows questions. Changing the timing, the reading time or the tone of the email still relies on a channel they do not use.
+
+@sa 2
+Define the term *private limited company*.
+= Award [1] for a business owned by shareholders whose liability is limited to the amount they invested [1] and [1] for: its shares are sold privately (for example to family, friends or invited investors) and cannot be traded on a stock exchange [1].
+
+@sa 2
+Outline **one** advantage for Amara and Tomas of converting their partnership into a private limited company in 2021.
+= Award [1] for an advantage and [1] for application to KK, e.g.
+- Limited liability [1]: if KK fails, Amara and Tomas lose only the money invested, not personal assets such as their homes, which matters as KK grows and takes on a lease and loans [1].
+- Easier to raise finance [1]: KK could sell shares to Ilse Dorran and to friends and family without giving up control, as the founders still hold 70% [1].
+Accept continuity or status with supermarket buyers if applied.
+
+@sa 2
+Distinguish between KK's mission statement and its objectives for 2026.
+= Award [1] for: the mission statement ("Good food that is good for the planet") is a broad, long-term statement of KK's purpose and values that is not measurable [1]. Award [1] for: the objectives are specific, measurable targets with a time frame, e.g. increasing sales revenue by 15% and halving packaging waste per meal in 2026 [1].
+
+@sa 2
+Calculate KK's profit margin for 2025 (show your working).
+= Profit before interest and tax = \$4 800 000 − \$2 800 000 − \$1 800 000 = \$200 000 [1]. Profit margin = \$200 000 ÷ \$4 800 000 × 100 = 4.17% (accept 4.2%) [1].
+
+@sa 2
+Calculate the average rate of return (ARR) for the Option 2 production line (show your working).
+= Total net cash flows = \$250 000 + \$300 000 + \$320 000 + \$360 000 = \$1 230 000; average annual profit = (\$1 230 000 − \$900 000) ÷ 4 = \$82 500 [1]. ARR = \$82 500 ÷ \$900 000 × 100 = 9.17% (accept 9.2%) [1].
+
+@sa 4
+Under Option 1, the variable cost per meal rises by \$0.30 and the price stays at \$6.00. Assuming fixed costs and sales of 800 000 meals do not change, calculate KK's new break-even quantity and margin of safety, and comment briefly on the result.
+= New contribution per meal = \$6.00 − \$3.80 = \$2.20 [1]. Break-even = \$1 800 000 ÷ \$2.20 = 818 182 meals (rounded up) [1]. Margin of safety = 800 000 − 818 182 = −18 182 meals [1] (ECF). Comment: KK would make a loss unless it raises its price, cuts fixed costs or increases sales (for example through the expanded subscription service) [1].
+
+@sa 4
+Explain **two** possible reasons for KK's high labour turnover in 2025.
+= Award [1] for each reason and [1] for its explanation applied to KK, ×2, e.g.
+- Perceived unfairness: only office staff received flexitime, so production workers feel less valued than colleagues (equity), lowering commitment and encouraging them to leave.
+- Autocratic management in production: Tomas sets strict targets and rarely consults, so workers have little say, which may demotivate them and push them to other employers.
+- Poor communication: production workers hear about changes late and second-hand, which creates uncertainty and resentment.
+- Hourly pay with fixed shifts may compare badly with other local employers offering more flexibility or security.
+
+@sa 4
+Explain **one** advantage and **one** disadvantage for KK of using batch production.
+= Advantage [1] + explanation [1], e.g. flexibility: KK can make a range of recipes on the same line by switching batches, so it can offer variety to grocers and subscription customers [1][1]. Disadvantage [1] + explanation [1], e.g. downtime: the line must be cleaned and reset between batches of 400 meals, which wastes time and raises unit costs compared with continuous flow; stock of each recipe must also be held between batches [1][1].
+
+@sa 4
+Using a motivation theory you have studied, explain why the introduction of flexitime for office staff only may have demotivated production workers.
+= Award [1] for naming a relevant theory and [1] for its key idea, and [2] for application to KK, e.g.
+- Equity theory (Adams): workers compare their inputs and rewards with others [1]; production workers see office staff receiving flexibility for similar effort [1], judge this unfair [1] and may reduce effort or leave, which fits the high turnover [1].
+- Herzberg: working conditions and company policy are hygiene factors [1]; a policy seen as unfair creates dissatisfaction [1]; flexitime removed a source of dissatisfaction for office staff only, so the fixed-shift workers feel more dissatisfied [1], which may explain resentment and resignations [1].
+Accept Maslow (esteem: feeling less valued) if applied.
+
+@sa 4
+Explain **two** factors, other than rent, that KK should consider before moving to the Brackwell site.
+= Award [1] for each factor and [1] for its explanation applied to KK, ×2, e.g.
+- Availability of labour: poor public transport from Saltmere may mean experienced workers leave, adding recruitment and training costs to an already high labour turnover.
+- Distance from suppliers and customers: most ingredients come from farms within 60 km of Saltmere, and chilled meals must reach grocers quickly, so transport costs and freshness matter.
+- Space for growth: the larger site allows the new production line and future expansion.
+- Brand and ethics: moving away from the founding city may affect the local image of a business built on a market stall in Saltmere.
+
+@sa 4
+Explain **two** ways in which KK's subscription box service could help it achieve its 2026 objectives.
+= Award [1] for each way and [1] for its link to an objective, ×2, e.g.
+- Selling directly to 3 200 households avoids intermediaries' margins, so more of the price becomes revenue for KK, supporting the 15% revenue growth objective.
+- Regular weekly orders give predictable demand, helping planning of batches and reducing food waste.
+- KK controls the packaging in its own boxes, so it can introduce reusable or compostable packaging faster, supporting the objective to halve packaging waste per meal.
+- Direct contact with customers gives feedback (primary research) to improve products and retain customers.
+
+@st 10 KK's profitability
+Refer to Section 4 of the case. GreenPlate published the following figures for 2025: gross profit margin 38.0% and profit margin 9.5%.
+(a) Define the term *gross profit*. [2]
+(b) Calculate KK's gross profit margin for 2025. [2]
+(c) Explain **two** reasons why KK's profit margin is much lower than GreenPlate's even though KK's gross profit margin is higher. [6]
+= (a) Sales revenue minus cost of sales [1]; the profit made from trading before expenses (overheads) are deducted [1].
+(b) Gross profit = \$4 800 000 − \$2 800 000 = \$2 000 000 [1]; GPM = \$2 000 000 ÷ \$4 800 000 × 100 = 41.7% [1].
+(c) Award [1] for each reason, [1] for explanation and [1] for application, ×2, e.g.
+- KK's expenses are high relative to revenue (\$1.8 million, 37.5% of revenue), probably because it is small and cannot spread costs such as rent, marketing and administration over a large output; GreenPlate, as market leader, benefits from economies of scale.
+- Direct selling and the subscription box raise distribution and administration expenses, which do not affect the gross margin but reduce the profit margin.
+- High labour turnover raises recruitment and training costs (expenses).
+- KK operates at only 70% of capacity, so fixed overheads per meal are high.
+
+@st 12 Option 2 and stakeholder conflict
+Refer to Section 5 of the case. New information: Marrowby's wants the right to cancel the contract with three months' notice. It would also require meals to be sold under the Marrowby's name, with no mention of Kestrel Kitchens on the packaging.
+(a) Outline **two** reasons why Ilse Dorran and Amara Osei-Lind disagree about Option 2. [4]
+(b) Explain how the three-month cancellation clause affects the reliability of the payback period and ARR calculated for Option 2. [4]
+(c) Outline **two** ways KK's directors could reduce the conflict between shareholders over this decision. [4]
+= (a) Award [1] for each reason and [1] for its development, ×2, e.g. Ilse, as an investor, is focused on growth and a return on her 30% share, and the contract adds 500 000 meals a year; Amara, as founder and director, values the Kestrel brand and its mission, and own-label meals with no Kestrel name do not build the brand. Amara also fears dependence on a single buyer, whereas Ilse sees a large guaranteed customer.
+(b) The forecasts assume four years of cash flows [1]; with a three-month cancellation clause the contract could end early [1], so later cash flows (including the \$360 000 in year 4 needed to reach payback) may never arrive [1]; the payback of 3 years 1 month and the ARR of 9.17% are therefore optimistic and the risk is higher than the figures suggest [1].
+(c) Award [1] for each method and [1] for its development, ×2, e.g. negotiate with Marrowby's for a minimum contract length or a cancellation fee, which reduces Amara's dependency concern; agree a cap on the share of output sold to Marrowby's; hold a formal directors' meeting using data (break-even, payback, SWOT) so the decision is evidence-based; consider a compromise such as a smaller own-label contract while expanding the subscription service.
+
+@st 12 Communication and motivation in production
+Refer to Section 2 of the case. New information: a survey of production staff in March 2026 found that 61% "rarely" or "never" receive important information on time, and 54% would consider leaving within a year. Amara suggests replacing the Friday email with daily ten-minute team meetings led by supervisors, plus a noticeboard and a group messaging app.
+(a) Define the term *labour turnover*. [2]
+(b) Explain **two** costs to KK of its high labour turnover. [4]
+(c) Explain **two** advantages and **one** limitation of Amara's proposal for improving communication. [6]
+= (a) The proportion of a firm's workforce that leaves over a period [1], usually a year, expressed as a percentage of the average number of employees [1].
+(b) Award [1] for each cost and [1] for its development applied to KK, ×2: recruitment costs (advertising, interviews) to replace 12 leavers a year; training costs and lost output while new production workers learn hygiene and recipe procedures; possible quality problems or delays in batches; damage to morale of remaining staff.
+(c) Advantages ([2] each: point and development), e.g. face-to-face daily meetings reach workers who do not check email, so information arrives on time; two-way communication allows questions and feedback, which can make staff feel valued and reduce intentions to leave; a noticeboard provides a permanent record. Limitation ([2]), e.g. daily meetings take ten minutes of production time per shift, reducing output; supervisors may communicate inconsistently; a messaging app may intrude on workers' personal time.
+
+@st 14 Recommendation: Option 1 or Option 2
+Refer to the whole case.
+(a) Prepare a SWOT analysis for KK based on the case. [4]
+(b) Recommend whether KK should choose Option 1 or Option 2. [10]
+= (a) Award [1] for each relevant, case-based entry in the correct quadrant (max [1] per quadrant), e.g. Strengths: strong ethical brand and mission; direct customer base of 3 200 subscribers; local supply chain. Weaknesses: thin margin of safety (80 000 meals); high labour turnover (25%); low profit margin (4.17%). Opportunities: national subscription expansion; Marrowby's contract; growing interest in plant-based food. Threats: GreenPlate with 22% share; rising packaging costs; dependence on a single large buyer; lease ending in 2027.
+(b) Expected points.
+Option 1 for: consistent with the mission and packaging objective; strengthens the brand and loyalty; keeps the experienced Saltmere workforce; subscription selling has higher margins than own-label. Option 1 against: compostable trays raise variable cost to \$3.80, pushing break-even to 818 182 meals, above current sales; expansion of the subscription service needs promotion and logistics investment; growth may be slow.
+Option 2 for: 500 000 extra meals a year; payback 3 years 1 month and ARR 9.17%; uses a larger site with lower rent per square metre; economies of scale may lower unit costs for Kestrel-brand meals too. Option 2 against: three-month cancellation risk and dependence on one buyer; no brand building; price of \$4.20 gives a low contribution; the move may raise labour turnover further; conflict with Amara and the mission.
+A justified recommendation may go either way, e.g. Option 1 if KK can raise its price slightly (the brand supports a premium), or Option 2 only with a secured minimum contract length. Strong answers note that both options depend on forecasts and that Tomas's view as operations director matters.
+Level guide: [1–2] generic points; [3–4] some application, one-sided; [5–6] balanced analysis with some use of case data; [7–8] balanced, well-applied analysis using calculations, with a conclusion; [9–10] as before, with a well-justified recommendation that weighs risk and stakeholder interests and answers the question directly.
+
+@st 12 Market research for national expansion
+Refer to Section 4 of the case. New information: before choosing Option 1, Amara wants to estimate demand for the subscription box outside Saltmere. She proposes an online survey sent to existing subscribers and a focus group in Pelloria's capital, Ardencourt. A market research agency offers a national survey of 1 500 adults using quota sampling for \$18 000.
+(a) Distinguish between primary and secondary market research. [2]
+(b) Explain **one** limitation of surveying KK's existing subscribers to estimate national demand. [2]
+(c) Explain **one** advantage of quota sampling for the agency's survey. [2]
+(d) Discuss whether KK should pay for the agency's national survey. [6]
+= (a) Primary research collects new, first-hand data for a specific purpose (e.g. KK's own survey) [1]; secondary research uses data that already exists, collected by others for another purpose (e.g. market reports on the size of Pelloria's plant-based market) [1].
+(b) Existing subscribers already like KK and live mainly around Saltmere [1], so the sample is biased and is likely to overstate demand in other regions [1].
+(c) The sample is built to match the population on key characteristics such as age, region or diet [1], so results reflect national demand more closely than a convenience sample, while being quicker and cheaper than random sampling [1].
+(d) For: a representative national sample reduces the risk of an expensive expansion based on biased data; \$18 000 is small relative to revenue of \$4.8 million; data on regions, price sensitivity and delivery preferences supports planning. Against: KK's profit before interest and tax was only \$200 000, so \$18 000 is 9% of profit; quota sampling is non-random and interviewer selection can still introduce bias; KK's own focus group and subscriber data may be good enough for a trial launch in one region; secondary data may give market size for free. Conclusion: e.g. pay for the survey because the expansion is a large decision, or run a cheaper regional trial first. Award [1–2] for one-sided or generic points, [3–4] for balanced application, [5–6] for balanced, well-applied discussion with a justified conclusion.
+
+@st 10 Circular business models and sustainability
+Refer to the case. New information: a Saltmere start-up offers KK a reusable steel container scheme. Subscription customers would pay a \$5 deposit per container, return empty containers in the next weekly box, and KK would wash and reuse each container about 50 times. KK estimates the scheme would cost \$0.18 per meal served, compared with \$0.30 for compostable trays.
+(a) Identify the type of circular business model described by the reusable container scheme. [1]
+(b) Outline **one** other circular business model that KK could use. [2]
+(c) Explain **one** advantage and **one** disadvantage for KK of the reusable container scheme compared with compostable trays. [4]
+(d) Explain how the scheme could support KK's mission statement. [3]
+= (a) Product life extension / reuse (accept a product service system in which KK keeps ownership of the containers) [1].
+(b) Award [1] for naming a model and [1] for application, e.g. resource recovery: food waste from production turned into compost or animal feed for KK's partner farms; circular supply: using only recycled or renewable inputs in packaging; sharing platform: sharing delivery vans with other local food producers.
+(c) Advantage [1] + explanation [1], e.g. lower cost (\$0.18 against \$0.30 per meal), so the margin of safety falls by less; less waste than single-use trays. Disadvantage [1] + explanation [1], e.g. it only works for subscription customers, not meals sold through grocers and supermarkets; extra washing and logistics; customers may not return containers.
+(d) The mission is "Good food that is good for the planet" [1]; reusing each container about 50 times greatly reduces packaging waste [1] and supports the objective of halving packaging waste per meal, which reinforces KK's ethical brand and gives credibility to the mission [1].

@@ -101,7 +101,7 @@ A. 2.0 A
 B. 2.5 A
 C. 3.3 A
 D. 10 A
-= A | The ammeter adds 1.0 Ω in series, so $I = \dfrac{10}{5.0} = 2.0$ A, 20 % less than the 2.5 A that would flow without it. 3.3 A uses the ammeter in parallel with... a 3.0 Ω total, which is not the arrangement; 10 A uses the ammeter resistance alone.
+= A | The ammeter adds 1.0 Ω in series, so $I = \dfrac{10}{5.0} = 2.0$ A, 20 % less than the 2.5 A that would flow without it. 10 A uses the ammeter resistance alone, and 3.3 A uses a total of 3.0 Ω, as if the 1.0 Ω were subtracted rather than added.
 
 @sa 2
 Explain why an ammeter should have a very low resistance.

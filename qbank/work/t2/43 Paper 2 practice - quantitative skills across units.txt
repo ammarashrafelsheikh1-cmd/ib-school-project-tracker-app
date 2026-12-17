@@ -1,0 +1,256 @@
+title: Paper 2 practice: quantitative skills across the units
+subject: IB Business Management SL · Original question bank
+note: Paper 2-style, data-rich practice across the course: market share and growth, labour turnover, final accounts, straight-line depreciation, profitability and liquidity ratios, cash flow forecasts, investment appraisal (payback and ARR) and break-even. All organizations and data are invented. Percentages to 1 decimal place and ratios to 2 decimal places unless stated; show all working, as method marks are available.
+intro: Market share = (firm's sales ÷ total market sales) × 100. Market growth = ((this year − last year) ÷ last year) × 100. Labour turnover = (number of staff leaving ÷ average number of staff) × 100.
+intro: GPM = gross profit ÷ sales revenue × 100; profit margin = profit before interest and tax ÷ sales revenue × 100; ROCE = profit before interest and tax ÷ capital employed × 100 (capital employed = non-current liabilities + total equity).
+intro: Current ratio = current assets ÷ current liabilities; acid-test ratio = (current assets − stock) ÷ current liabilities.
+intro: Straight-line depreciation = (cost − residual value) ÷ useful life. Net book value = cost − accumulated depreciation.
+intro: Payback: months in the final part-year = amount still to be recovered ÷ that year's net cash flow × 12. ARR = ((total net returns − capital cost) ÷ years of use) ÷ capital cost × 100.
+intro: Break-even quantity = fixed costs ÷ contribution per unit; margin of safety = actual sales − break-even quantity; target profit output = (fixed costs + target profit) ÷ contribution per unit.
+
+@mc
+Farrow Lane Builders has profit before interest and tax of \$84 000, interest of \$12 000, non-current liabilities of \$150 000 and total equity of \$450 000. Its return on capital employed is
+A. $12.0\%$
+B. $14.0\%$
+C. $18.7\%$
+D. $56.0\%$
+= B | ROCE = \$84 000 ÷ (\$150 000 + \$450 000) × 100 = 14.0%. Using profit after interest (\$72 000) gives 12.0%; using equity alone as capital employed gives 18.7%; dividing by non-current liabilities only gives 56.0%.
+
+@mc
+Brindle Garden Centre has current assets of \$96 000, of which \$36 000 is stock, and current liabilities of \$48 000. Its acid-test ratio is
+A. $0.75$
+B. $0.80$
+C. $1.25$
+D. $2.00$
+= C | Acid-test = (\$96 000 − \$36 000) ÷ \$48 000 = 1.25. 2.00 is the current ratio (stock not removed); 0.75 is stock ÷ current liabilities; 0.80 inverts the acid-test fraction.
+
+@mc
+Quillon Pet Foods has sales of \$1.2 million, which gives it a 15% share of its market. The total size of the market is
+A. \$0.18 million
+B. \$1.38 million
+C. \$6.8 million
+D. \$8.0 million
+= D | Market size = firm's sales ÷ market share = \$1.2 million ÷ 0.15 = \$8.0 million. Multiplying by 0.15 gives \$0.18 million, adding 15% to the firm's sales gives \$1.38 million, and \$6.8 million subtracts the firm's own sales from the market.
+
+@mc
+A delivery van costs \$48 000, has a residual value of \$6 000 and a useful life of 6 years. Using the straight-line method, its net book value at the end of year 4 is
+A. \$16 000
+B. \$20 000
+C. \$22 000
+D. \$28 000
+= B | Annual depreciation = (\$48 000 − \$6 000) ÷ 6 = \$7 000; accumulated depreciation after 4 years = \$28 000; NBV = \$48 000 − \$28 000 = \$20 000. Ignoring the residual value (\$8 000 a year) gives \$16 000; \$28 000 is the accumulated depreciation, not the NBV; \$22 000 wrongly deducts the residual value from the accumulated depreciation.
+
+@mc
+Sorrel Candles sells candles at \$25 each with a variable cost of \$13 each. Fixed costs are \$90 000 a year. How many candles must it sell to make a profit of \$30 000?
+A. 4 800
+B. 7 500
+C. 9 231
+D. 10 000
+= D | Target profit output = (\$90 000 + \$30 000) ÷ (\$25 − \$13) = \$120 000 ÷ \$12 = 10 000 candles. 7 500 is the break-even quantity; 4 800 divides by the price instead of the contribution; 9 231 divides by the variable cost.
+
+@mc
+Tamsin's Tours has an opening cash balance of \$4 000 for August. Forecast cash inflows for August are \$22 000 and cash outflows are \$27 500. The forecast closing balance for August is
+A. −\$9 500
+B. −\$5 500
+C. −\$1 500
+D. \$1 500
+= C | Net cash flow = \$22 000 − \$27 500 = −\$5 500; closing balance = \$4 000 + (−\$5 500) = −\$1 500. −\$5 500 is the net cash flow only; −\$9 500 subtracts the opening balance instead of adding it; \$1 500 has the sign of the net cash flow wrong.
+
+@mc
+A machine costs \$200 000 and is expected to generate total net cash flows of \$290 000 over its 5-year life. Its average rate of return is
+A. $9.0\%$
+B. $18.0\%$
+C. $29.0\%$
+D. $45.0\%$
+= A | Average annual profit = (\$290 000 − \$200 000) ÷ 5 = \$18 000; ARR = \$18 000 ÷ \$200 000 × 100 = 9.0%. 29.0% forgets to subtract the cost; 45.0% forgets to divide by the number of years; 18.0% treats the annual profit in thousands as the percentage.
+
+@mc
+Elmhurst Logistics had labour turnover of 15% last year with an average workforce of 240. How many employees left?
+A. 16
+B. 24
+C. 36
+D. 204
+= C | Leavers = 15% × 240 = 36. 16 comes from 240 ÷ 15; 24 uses 10%; 204 is the number who stayed.
+
+@mc
+Hollis Opticians has sales revenue of \$500 000, a gross profit margin of 40% and expenses of \$140 000. Its profit margin is
+A. $12.0\%$
+B. $28.0\%$
+C. $40.0\%$
+D. $60.0\%$
+= A | Gross profit = 40% × \$500 000 = \$200 000; profit before interest and tax = \$200 000 − \$140 000 = \$60 000; profit margin = \$60 000 ÷ \$500 000 × 100 = 12.0%. 28.0% is expenses as a percentage of revenue; 40.0% is the gross profit margin; 60.0% is cost of sales as a percentage of revenue.
+
+@mc
+Kerran Bikes sells 5 000 units at \$40 each. Its break-even quantity is 3 800 units. Its margin of safety in revenue terms is
+A. \$30 000
+B. \$48 000
+C. \$152 000
+D. \$200 000
+= B | Margin of safety = 5 000 − 3 800 = 1 200 units; in revenue terms 1 200 × \$40 = \$48 000. \$152 000 is break-even revenue; \$200 000 is total revenue; \$30 000 values the margin at \$25 per unit rather than at the selling price.
+
+@sa 2
+Juniper Hall makes wooden toys. The variable cost per toy is \$8, fixed costs are \$60 000 a year and it expects to sell 5 000 toys. Calculate the price it must charge to make a profit of \$15 000.
+= Required contribution = \$60 000 + \$15 000 = \$75 000, so contribution per toy = \$75 000 ÷ 5 000 = \$15 [1]. Price = \$8 + \$15 = \$23 [1].
+
+@sa 4
+The following data are for Mallory Tiles Ltd for the year ended 31 March 2026: sales revenue \$680 000; cost of sales \$391 000; expenses \$185 000; interest \$14 000; tax is 20% of profit before tax; dividends \$30 000. Construct the statement of profit or loss, showing gross profit, profit before interest and tax, profit before tax, profit for the period and retained profit.
+= Gross profit = \$680 000 − \$391 000 = \$289 000 [1]. Profit before interest and tax = \$289 000 − \$185 000 = \$104 000; profit before tax = \$104 000 − \$14 000 = \$90 000 [1]. Tax = \$18 000; profit for the period = \$72 000 [1]. Retained profit = \$72 000 − \$30 000 = \$42 000 [1]. ECF throughout.
+
+@sa 4
+Ravel Cosmetics had sales of \$3.6 million in 2024 in a market worth \$24 million. In 2025 its sales were \$4.0 million in a market worth \$32 million. Calculate Ravel's market share in each year and comment on its performance.
+= 2024: \$3.6m ÷ \$24m × 100 = 15.0% [1]. 2025: \$4.0m ÷ \$32m × 100 = 12.5% [1]. Comment: Ravel's sales grew by 11.1% [1] but the market grew by 33.3%, so Ravel lost market share to competitors even though its sales rose [1].
+
+@sa 2
+In 2025 the kitchen of Orla's Restaurant had an average of 30 staff, of whom 9 left. Front-of-house had an average of 40 staff, of whom 6 left. Calculate the labour turnover for each department.
+= Kitchen: 9 ÷ 30 × 100 = 30.0% [1]. Front-of-house: 6 ÷ 40 × 100 = 15.0% [1].
+
+@sa 4
+Peverell Florists buys a refrigerated van for \$36 000. It expects to use it for 4 years and sell it for \$4 000.
+(a) Calculate the annual depreciation charge using the straight-line method and the net book value at the end of year 2.
+(b) Explain **one** reason why the van's net book value may differ from its market value.
+= (a) Annual depreciation = (\$36 000 − \$4 000) ÷ 4 = \$8 000 [1]; NBV at end of year 2 = \$36 000 − \$16 000 = \$20 000 [1].
+(b) Award [1] for a reason and [1] for explanation, e.g. depreciation is an accounting estimate that spreads cost evenly [1], whereas the market value depends on supply and demand for used vans, their condition and mileage, which may fall faster in early years [1].
+
+@sa 2
+Bryony Events has an opening cash balance of \$2 500 in January and an agreed overdraft limit of \$4 000. Forecast net cash flows are: January −\$4 000, February −\$4 500, March \$6 500. Calculate the closing balance for each month and identify any month in which the overdraft limit would be exceeded.
+= Closing balances: January −\$1 500; February −\$6 000; March \$500 [1]. The limit would be exceeded in February (by \$2 000) [1].
+
+@sa 2
+A bakery buys a new oven for \$80 000. Forecast net cash flows are \$20 000 in year 1, \$25 000 in year 2, \$30 000 in year 3 and \$30 000 in year 4. Calculate the payback period.
+= Cumulative: \$20 000, \$45 000, \$75 000 after year 3; \$5 000 still to recover [1]. \$5 000 ÷ \$30 000 × 12 = 2 months, so payback = 3 years 2 months [1].
+
+@sa 4
+Calloway Furniture has current assets of \$145 000 (stock \$85 000, debtors \$40 000, cash \$20 000) and current liabilities of \$100 000. Calculate its current ratio and acid-test ratio, and comment on its liquidity.
+= Current ratio = \$145 000 ÷ \$100 000 = 1.45 [1]. Acid-test = \$60 000 ÷ \$100 000 = 0.60 [1]. Comment: the current ratio looks acceptable [1], but 59% of current assets is stock, which a furniture retailer may sell slowly, so the low acid-test ratio means it could struggle to pay short-term debts without selling stock [1].
+
+@sa 4
+Lindell Language School charges \$320 per student per term. Variable costs are \$95 per student and fixed costs are \$54 000 per term. It enrols 300 students. Calculate the break-even number of students and the margin of safety in students and in revenue.
+= Contribution = \$320 − \$95 = \$225 [1]. Break-even = \$54 000 ÷ \$225 = 240 students [1]. Margin of safety = 300 − 240 = 60 students [1], or 60 × \$320 = \$19 200 [1].
+
+@sa 4
+Harlow Engineering made a profit of \$45 000 last year, yet its cash balance fell by \$95 000. During the year its debtors rose by \$60 000 and it bought a machine for \$80 000 paid in cash. Explain **two** reasons why the business made a profit but its cash balance fell.
+= Award [1] for each reason and [1] for its explanation with the data, ×2:
+- Sales on credit: revenue (and therefore profit) is recorded when goods are sold, but \$60 000 more is owed by debtors, so this cash has not yet been received.
+- Capital expenditure: the \$80 000 machine is a cash outflow now, but only its annual depreciation is an expense in the statement of profit or loss, so profit falls much less than cash.
+
+@sa 2
+Ostler Printing has capital employed of \$640 000 and profit before interest and tax of \$80 000. Its directors set a target ROCE of 15%. Calculate the increase in profit before interest and tax needed to reach the target.
+= Required PBIT = 15% × \$640 000 = \$96 000 [1]. Increase needed = \$96 000 − \$80 000 = \$16 000 [1].
+
+@sa 4
+Tellis Coffee had sales revenue of \$250 000 and a gross profit margin of 36%. Its bean supplier raises prices so that cost of sales rises by 10%, while revenue stays the same.
+(a) Calculate the new gross profit margin.
+(b) Explain **one** way Tellis could restore its gross profit margin.
+= (a) Original cost of sales = 64% × \$250 000 = \$160 000; new cost of sales = \$176 000 [1]. New gross profit = \$74 000, so GPM = 29.6% [1].
+(b) Award [1] for a method and [1] for explanation, e.g. raise prices slightly: coffee customers may be loyal and price-inelastic, so revenue rises more than volume falls; or switch to a cheaper supplier or negotiate bulk discounts, which lowers cost of sales, although quality may suffer.
+
+@st 14 Corvane Outdoor Ltd: two years of ratios
+Corvane Outdoor Ltd makes camping equipment. In 2025 it borrowed \$300 000 to open a factory outlet shop and started offering 90-day credit to retailers.
+| \$ | 2024 | 2025 |
+|---|---|---|
+| Sales revenue | 1 500 000 | 1 800 000 |
+| Cost of sales | 900 000 | 1 170 000 |
+| Expenses | 420 000 | 486 000 |
+| Non-current liabilities | 300 000 | 600 000 |
+| Total equity | 900 000 | 1 000 000 |
+| Current assets (including stock) | 260 000 | 310 000 |
+| of which stock | 110 000 | 190 000 |
+| Current liabilities | 160 000 | 230 000 |
+(a) Calculate the gross profit margin and profit margin for both years. [4]
+(b) Calculate the return on capital employed for both years. [2]
+(c) Calculate the current ratio and acid-test ratio for 2025. [2]
+(d) Analyse the changes in Corvane's financial performance between 2024 and 2025. [6]
+= (a) 2024: gross profit \$600 000, GPM 40.0% [1]; PBIT \$180 000, PM 12.0% [1]. 2025: gross profit \$630 000, GPM 35.0% [1]; PBIT \$144 000, PM 8.0% [1].
+(b) 2024: \$180 000 ÷ \$1 200 000 × 100 = 15.0% [1]. 2025: \$144 000 ÷ \$1 600 000 × 100 = 9.0% [1].
+(c) Current ratio = \$310 000 ÷ \$230 000 = 1.35 [1]; acid-test = \$120 000 ÷ \$230 000 = 0.52 [1].
+(d) Expected points: revenue rose 20%, but cost of sales rose 30%, so GPM fell (possibly discounts to retailers or higher material costs); expenses rose and PBIT fell by \$36 000, so PM fell from 12.0% to 8.0%; capital employed rose by \$400 000 (the loan) but profit fell, so ROCE fell from 15.0% to 9.0%, showing the outlet shop has not yet generated returns; liquidity weakened: the current ratio fell from 1.63 to 1.35 and the acid-test from 0.94 to 0.52, as stock rose sharply and 90-day credit ties up cash. Analysis may note that one year of an investment is not enough to judge it, and that industry comparisons are needed. Award [1–2] for limited, list-like points, [3–4] for some analysis using the ratios, [5–6] for clear, linked analysis of profitability and liquidity using the data.
+
+@st 12 Halden Ice Cream: cash flow forecast
+Halden Ice Cream sells from a beach kiosk. Its cash flow forecast for April to July is shown below (\$). Ingredients cost 40% of sales in the same month. A new freezer will be bought in May.
+| | April | May | June | July |
+|---|---|---|---|---|
+| Opening balance | 6 000 | ? | ? | ? |
+| Sales (cash) | 8 000 | 14 000 | 22 000 | 26 000 |
+| Ingredients | 3 200 | 5 600 | 8 800 | 10 400 |
+| Wages | 6 000 | 6 000 | 6 000 | 6 000 |
+| Rent | 2 500 | 2 500 | 2 500 | 2 500 |
+| Loan repayment | 1 000 | 1 000 | 1 000 | 1 000 |
+| Freezer | 0 | 9 000 | 0 | 0 |
+(a) Calculate the net cash flow and the closing balance for each month. [4]
+(b) Explain **two** ways Halden could deal with the forecast cash flow problem. [4]
+(c) Explain **two** reasons why this forecast may be inaccurate. [4]
+= (a) Total outflows: April \$12 700, May \$24 100, June \$18 300, July \$19 900. Net cash flows: April −\$4 700, May −\$10 100, June \$3 700, July \$6 100 [2] (award [1] if two or three correct). Closing balances: April \$1 300, May −\$8 800, June −\$5 100, July \$1 000 [2] (award [1] if two or three correct; ECF).
+(b) Award [1] for each method and [1] for application, ×2, e.g. buy the freezer on hire purchase or lease it instead of paying \$9 000 in May; arrange an overdraft of at least \$9 000 for May and June, which is cleared by July; ask the supplier for 30 days' credit on ingredients; delay the freezer to July, when the balance is positive.
+(c) Award [1] for each reason and [1] for explanation, ×2, e.g. ice-cream sales depend on the weather, which is unpredictable; new competitors on the beach; ingredient prices may change; the forecast assumes all sales are cash and arrive in the same month.
+
+@st 15 Marlin Bay Hotel: investment appraisal
+Marlin Bay Hotel is considering two projects. It can afford only one.
+| Year | Project X: solar panels, net cash flow (\$) | Project Y: spa extension, net cash flow (\$) |
+|---|---|---|
+| 0 | −120 000 | −200 000 |
+| 1 | 30 000 | 40 000 |
+| 2 | 30 000 | 60 000 |
+| 3 | 30 000 | 70 000 |
+| 4 | 30 000 | 72 000 |
+| 5 | 30 000 | 58 000 |
+The cash flows for Project X depend on electricity prices. Project Y depends on attracting non-resident spa customers from the nearby town of Pellow.
+(a) Calculate the payback period for each project. [3]
+(b) Calculate the average rate of return for Project Y (the ARR for Project X is 5.0%). [2]
+(c) Recommend which project Marlin Bay Hotel should choose. [10]
+= (a) X: \$120 000 ÷ \$30 000 = 4 years [1]. Y: cumulative \$40 000, \$100 000, \$170 000 after year 3; \$30 000 remaining ÷ \$72 000 × 12 = 5 months [1]; payback = 3 years 5 months [1].
+(b) Total returns = \$300 000; average profit = (\$300 000 − \$200 000) ÷ 5 = \$20 000 [1]; ARR = \$20 000 ÷ \$200 000 × 100 = 10.0% [1].
+(c) Project Y: faster payback and double the ARR; differentiates the hotel and may raise room bookings and prices; but costs \$80 000 more, cash flows depend on uncertain demand from Pellow, and later cash flows are less reliable. Project X: lower cost and lower risk of demand failure; sustainability benefits (lower emissions, eco-image valued by guests, possible government incentives); protection from rising electricity prices could make flows larger than forecast; but slow payback and an ARR of only 5.0%, possibly below the cost of borrowing. A justified recommendation, e.g. Y on financial grounds if finance is available and demand research supports it, or X if the hotel's strategy and brand emphasise sustainability or it wants lower risk. Level guide: [1–2] generic or one-sided; [3–4] some use of the calculations; [5–6] balanced with application; [7–8] balanced, using quantitative and qualitative factors; [9–10] as before with a well-justified recommendation that considers risk and the reliability of forecasts.
+
+@st 14 Torvik Bakes: a price cut and break-even
+Torvik Bakes sells packs of artisan crackers to delicatessens at \$5.00 per pack. Variable cost is \$2.00 per pack, fixed costs are \$36 000 a year and current sales are 16 000 packs a year. The sales manager proposes cutting the price to \$4.50, forecasting that sales will rise by 20%. Fixed costs and variable cost per pack would not change.
+(a) Define the term *contribution per unit*. [2]
+(b) Calculate the current break-even quantity, margin of safety and profit. [3]
+(c) Calculate the break-even quantity, margin of safety and profit after the proposed price cut. [3]
+(d) Discuss whether Torvik Bakes should cut its price. [6]
+= (a) Selling price per unit minus variable cost per unit [1]; the amount each unit contributes towards fixed costs and then profit [1].
+(b) Contribution \$3.00; break-even = \$36 000 ÷ \$3.00 = 12 000 packs [1]; margin of safety = 4 000 packs [1]; profit = 16 000 × \$3.00 − \$36 000 = \$12 000 [1].
+(c) New sales = 19 200 packs; contribution \$2.50; break-even = 14 400 packs [1]; margin of safety = 4 800 packs [1]; profit = 19 200 × \$2.50 − \$36 000 = \$12 000 [1]. ECF.
+(d) For: margin of safety rises slightly; higher volume may win shelf space and market share and build the brand; more packs may bring bulk-buying discounts that lower variable cost. Against: profit is unchanged, so the business works harder for the same return; break-even rises by 2 400 packs, so if sales rise by less than 20% profit falls; the 20% is only a forecast; a lower price may damage the premium artisan image; competitors may respond. Conclusion: e.g. do not cut the price unless the forecast is reliable or there are further benefits. Award [1–2] for one-sided points, [3–4] for balanced points using the data, [5–6] for balanced discussion using the calculations, with a justified conclusion.
+
+@st 11 Pellmont Care Homes: labour turnover
+Pellmont Care Homes runs three care homes. Managers estimate that every employee who leaves costs \$3 200 in recruitment, induction and agency cover.
+| Year | Average number of staff | Number of staff leaving |
+|---|---|---|
+| 2023 | 180 | 54 |
+| 2024 | 175 | 49 |
+| 2025 | 190 | 38 |
+In 2024 Pellmont introduced paid training qualifications and a mentoring scheme. It is now considering a 4% pay rise, which would add \$168 000 a year to its wage bill. HR predicts this would cut labour turnover to 12% of an average workforce of 190.
+(a) Calculate the labour turnover for 2025. [2]
+(b) Calculate the cost of labour turnover in 2025 and the saving compared with 2023. [3]
+(c) Discuss whether Pellmont should introduce the 4% pay rise. [6]
+= (a) 38 ÷ 190 × 100 [1] = 20.0% [1].
+(b) 2025: 38 × \$3 200 = \$121 600 [1]; 2023: 54 × \$3 200 = \$172 800 [1]; saving = \$51 200 [1].
+(c) For: 12% of 190 is about 23 leavers, saving about 15 × \$3 200 = \$48 000 a year; continuity of care improves quality for residents and the homes' reputation; fairer pay supports motivation (Herzberg: pay as a hygiene factor) and recruitment in a competitive labour market. Against: the measurable saving (about \$48 000) is far below the \$168 000 cost; turnover has already fallen from 30.0% to 20.0% after training and mentoring, suggesting non-financial methods work; the 12% prediction is uncertain; the \$3 200 estimate may not capture all costs (for example quality and morale), so the true saving may be higher. Conclusion: e.g. not justified on the numbers alone unless quality benefits are large, or a smaller targeted rise for hard-to-fill roles. Award [1–2] for one-sided points, [3–4] for balanced points using some data, [5–6] for balanced discussion with calculations and a justified conclusion.
+
+@st 12 Scootly: market share and growth
+Scootly rents electric scooters in the city of Velmora. Annual revenue of firms in the market (\$ million):
+| Firm | 2024 | 2025 |
+|---|---|---|
+| ZipRide | 2.4 | 2.7 |
+| Kurb | 1.8 | 2.6 |
+| Scootly | 1.2 | 1.3 |
+| Others | 0.6 | 0.9 |
+(a) Calculate the growth of the total market between 2024 and 2025. [2]
+(b) Calculate Scootly's market share in 2024 and 2025. [2]
+(c) Explain why Scootly's revenue increased while its market share fell. [2]
+(d) Kurb increased its revenue by 44% after introducing app-based subscription passes. Discuss **two** strategies Scootly could use to regain market share. [6]
+= (a) Market: \$6.0 million in 2024 and \$7.5 million in 2025 [1]; growth = \$1.5m ÷ \$6.0m × 100 = 25.0% [1].
+(b) 2024: \$1.2m ÷ \$6.0m = 20.0% [1]; 2025: \$1.3m ÷ \$7.5m = 17.3% [1].
+(c) Scootly's revenue grew by 8.3%, but the market grew by 25.0% [1], so competitors (especially Kurb) captured most of the extra demand and Scootly's share of the larger total fell [1].
+(d) Award up to [3] per strategy: strategy [1], analysis of benefits [1], limitations [1]. E.g. copy and improve on subscription passes (market penetration): proven by Kurb's success and builds loyalty, but competitors can respond and Scootly gains little differentiation; promotional pricing for students or commuters: quick gains but lower margins and possible price war; partnerships with employers or the city transport authority; improving reliability and scooter availability (process and physical evidence). A conclusion may weigh cost and risk. Award [5–6] only for two developed, applied strategies with some evaluation.
+
+@st 12 Aurel Print Ltd: depreciation and the final accounts
+Aurel Print Ltd buys a digital printing machine for \$85 000 on 1 January 2026. The accountant estimates a useful life of 5 years and a residual value of \$5 000. Aurel uses the straight-line method.
+(a) Calculate the annual depreciation charge. [2]
+(b) Calculate the net book value of the machine at the end of 2028. [2]
+(c) Explain how depreciation of the machine affects Aurel's statement of profit or loss and its statement of financial position. [4]
+(d) The managing director suggests using a useful life of 8 years and a residual value of zero instead. Calculate the new annual depreciation charge and explain **one** effect of this change on Aurel's reported profit. [4]
+= (a) (\$85 000 − \$5 000) ÷ 5 [1] = \$16 000 per year [1].
+(b) Accumulated depreciation after 3 years = \$48 000 [1]; NBV = \$85 000 − \$48 000 = \$37 000 [1].
+(c) Statement of profit or loss: the \$16 000 is recorded as an expense each year [1], reducing profit before interest and tax (and tax payable) [1]. Statement of financial position: the machine is a non-current asset shown at net book value [1], which falls by \$16 000 each year as accumulated depreciation rises, reducing total assets [1].
+(d) \$85 000 ÷ 8 = \$10 625 per year [1]; the depreciation expense falls by \$5 375 a year [1], so reported profit rises by the same amount (before tax) [1]; however, this may overstate profit and asset values if the machine becomes obsolete sooner, and does not change cash flow [1].
