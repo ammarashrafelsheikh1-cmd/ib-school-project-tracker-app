@@ -286,7 +286,8 @@ try{S=JSON.parse(document.getElementById('state').textContent)}catch(e){S=null}
 try{const l=JSON.parse(localStorage.getItem('ibp-state')||'null');if(l&&(!S||l.savedAt>S.savedAt))S=l}catch(e){}
 if(!S)S=seed();
 if(!Array.isArray(S.marks))S.marks=[];
-if(!S.plan)S.plan={start:TODAY,pairs:[{ids:['math','phys'],min:180,off:0},{ids:['chem','bm'],min:90,off:0}],done:{}};
+if(!S.plan)S.plan={start:TODAY,pairs:[{ids:['phys','math'],min:180,off:0},{ids:['chem','bm'],min:90,off:0}],done:{}};
+if(!S.plan.v2){S.plan.pairs[0].ids=['phys','math'];S.plan.pairs[0].off=0;S.plan.start='2026-12-18';S.plan.v2=1}
 const SUB=(id)=>S.subjects.find(s=>s.id===id);
 const subName=(id)=>id==='core'?'Core':id==='all'?'All subjects':id==='other'?'Other':(SUB(id)?SUB(id).name:'');
 const subCol=(id)=>SUB(id)?.color||'var(--cob)';
