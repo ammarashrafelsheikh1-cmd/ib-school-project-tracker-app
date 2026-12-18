@@ -67,6 +67,23 @@ main{max-width:1240px;margin:0 auto;padding:26px max(4vw,16px) 72px}
 .cell[data-s="2"],.cell[data-s="3"]{border-color:var(--c);background:var(--c);color:#fff}
 .cell[data-s="3"]::after{content:"";position:absolute;top:3px;right:3px;width:6px;height:6px;border-radius:50%;background:#fff}
 .cell.due{outline:2.5px solid var(--cor);outline-offset:2px}
+.plan{margin-bottom:22px}
+.planhd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;margin-bottom:12px}.planhd h2{margin:0}.planhd .note{margin:0}
+.sess{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.ses{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border-radius:14px;border:1px solid color-mix(in srgb,var(--c) 30%,var(--rule));border-left:6px solid var(--c);background:color-mix(in srgb,var(--c) 8%,var(--paper))}
+.sesw b{display:block;font:700 21px/1.1 "Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.02em}
+.sesw .num{display:block;font-size:30px;line-height:1.1;color:var(--c)}
+.ses.on{background:var(--c);border-color:var(--c);color:#fff}.ses.on .num{color:#fff}
+.ses.on button[data-plan]{background:#fff;color:#141726;border-color:#fff}
+.ses .lk{border:0;background:none;padding:0;min-height:32px;font:500 13px Inter,sans-serif;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
+.ses .lk:hover{background:none;color:var(--ink)}.ses.on .lk{color:rgb(255 255 255 / .85)}
+.next{display:flex;gap:8px;overflow-x:auto;margin-top:14px;padding-bottom:2px;scrollbar-width:thin}
+.nd{flex:1 0 132px;border:1px solid var(--rule);border-radius:12px;padding:8px 10px;background:var(--field);font-size:13px}
+.nd span{display:block;font-size:12px;font-weight:600;color:var(--mute);margin-bottom:4px}
+.nd i{display:flex;align-items:center;gap:6px;font-style:normal;font-weight:600;line-height:1.6}
+.nd i::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}
+.nd small{font-weight:500;color:var(--mute);white-space:nowrap}
+.sesw{text-align:left;min-width:0}.ses .lk{text-align:left}.ses button[data-plan]{flex:none;white-space:nowrap}
 .cell:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:16px;padding-top:14px;border-top:1px solid var(--rule)}
 .legend span{display:flex;align-items:center;gap:6px}
@@ -269,6 +286,7 @@ try{S=JSON.parse(document.getElementById('state').textContent)}catch(e){S=null}
 try{const l=JSON.parse(localStorage.getItem('ibp-state')||'null');if(l&&(!S||l.savedAt>S.savedAt))S=l}catch(e){}
 if(!S)S=seed();
 if(!Array.isArray(S.marks))S.marks=[];
+if(!S.plan)S.plan={start:TODAY,pairs:[{ids:['math','phys'],min:180,off:0},{ids:['chem','bm'],min:90,off:0}],done:{}};
 const SUB=(id)=>S.subjects.find(s=>s.id===id);
 const subName=(id)=>id==='core'?'Core':id==='all'?'All subjects':id==='other'?'Other':(SUB(id)?SUB(id).name:'');
 const subCol=(id)=>SUB(id)?.color||'var(--cob)';
@@ -329,11 +347,29 @@ function dueLi(x){
  const when=late?(-dd)+'d late':dd===0?'today':dd===1?'tomorrow':'in '+dd+'d';
  return `<li class="${late?'late':''}"><div class="dt num">${fmt(x.d)}<small>${when}</small></div><div><div class="it">${esc(x.t)}${x.ex?'<span class="ex">example</span>':''}</div><span class="tag"><i style="background:${subCol(x.sub)}"></i>${esc(subName(x.sub))}</span></div><div>${x.kind==='task'?`<button class="sm" data-done="${x.id}">Done</button>`:''}</div></li>`;
 }
+const SHORT={math:'Math',phys:'Physics',chem:'Chemistry',bm:'Business',eng:'English',ara:'Arabic'};
+const sh=(id)=>SHORT[id]||subName(id);
+const hm=(m)=>m>=60?Math.floor(m/60)+' h'+(m%60?' '+(m%60):''):m+' min';
+const DAYN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function planFor(day){const n=diff(day,S.plan.start);return S.plan.pairs.map((p,i)=>{const k=(((n+(p.off||0))%p.ids.length)+p.ids.length)%p.ids.length;return{i,id:p.ids[k],other:p.ids[(k+1)%p.ids.length],min:p.min}})}
+function planAll(day){return S.plan.pairs.every((p,i)=>S.plan.done[day+':'+i])}
+function planHTML(){
+ if(!S.plan||!S.plan.pairs.length)return '';
+ const items=planFor(TODAY),dn=S.plan.done;
+ const todayMin=items.reduce((a,x)=>a+(dn[TODAY+':'+x.i]||0),0),planMin=items.reduce((a,x)=>a+x.min,0);
+ const from=addD(TODAY,-6);let week=0;for(const k in dn){if(k.slice(0,10)>=from&&k.slice(0,10)<=TODAY)week+=dn[k]}
+ let streak=0,day=planAll(TODAY)?TODAY:addD(TODAY,-1);while(streak<400&&planAll(day)){streak++;day=addD(day,-1)}
+ return `<section class="panel plan"><div class="planhd"><h2>Today's study</h2><p class="note">${todayMin?hm(todayMin)+' of '+hm(planMin)+' done today':hm(planMin)+' planned today'} · ${hm(week)} this week${streak?' · '+streak+'-day streak':''}</p></div>
+ <div class="sess">${items.map(x=>{const on=!!dn[TODAY+':'+x.i];return `<div class="ses${on?' on':''}" style="--c:${subCol(x.id)}"><div class="sesw"><b>${esc(sh(x.id))}</b><span class="num">${hm(x.min)}</span><button class="lk" data-planflip="${x.i}" title="Swaps the ${esc(sh(x.id))}/${esc(sh(x.other))} order from today on">Do ${esc(sh(x.other))} today instead</button></div><button class="${on?'':'pri'}" data-plan="${x.i}" aria-pressed="${on}">${on?'Done':'Mark done'}</button></div>`}).join('')}</div>
+ <div class="next" aria-label="Coming days">${[1,2,3,4,5,6].map(n=>{const d=addD(TODAY,n);return `<div class="nd"><span>${n===1?'Tomorrow':DAYN[D(d).getDay()]+' '+D(d).getDate()}</span>${planFor(d).map(x=>`<i style="--c:${subCol(x.id)}">${esc(sh(x.id))} <small>${hm(x.min)}</small></i>`).join('')}</div>`}).join('')}</div>
+ </section>`;
+}
 function today(){
  const due=allDue(),soon=due.filter(x=>diff(x.d,TODAY)<=21),later=due.length-soon.length,rev=topicsDue(),q=quiet();
  const ck=S.lastCheck?diff(TODAY,S.lastCheck):null;
  const done=S.subjects.reduce((a,s)=>a+s.topics.filter(t=>t.s>=2).length,0),all=S.subjects.reduce((a,s)=>a+s.topics.length,0);
  return `${ck===null||ck>=7?`<div class="alert"><div><b>Weekly check-in ${ck===null?'not done yet':'was '+ck+' days ago'}.</b> Write down what you did in each subject this week. It goes into your project log.</div><button class="pri" id="ckbtn">Start check-in</button></div>`:`<div class="alert calm"><div>Checked in ${ck===0?'today':ck+' days ago'}. Next check-in due ${fmt(addD(S.lastCheck,7))}.</div><button id="ckbtn">Check in again</button></div>`}
+ ${planHTML()}
  <div class="cols today">
   <div>
    <section class="panel"><h2>Syllabus map</h2><p class="note" style="margin:-6px 0 14px">${done} of ${all} topics done. Click a square to move it along; open a subject for details.</p>
@@ -691,6 +727,8 @@ document.addEventListener('click',e=>{
  else if(d.mkp)mkAsk(d.mkp,'');
  else if(d.mkuse)mkUse(d.mkuse);
  else if(d.mkedit)mkEdit(d.mkedit);
+ else if(d.plan!==undefined){const k=TODAY+':'+d.plan,dn=S.plan.done;if(dn[k])delete dn[k];else dn[k]=S.plan.pairs[+d.plan].min;const old=addD(TODAY,-90);for(const x in dn)if(x.slice(0,10)<old)delete dn[x];save();render()}
+ else if(d.planflip!==undefined){const p=S.plan.pairs[+d.planflip];p.off=p.off?0:1;save();render()}
  else if(b.id==='ckbtn')openCheck();
 });
 document.addEventListener('change',e=>{
