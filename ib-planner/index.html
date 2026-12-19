@@ -83,7 +83,16 @@ main{max-width:1240px;margin:0 auto;padding:26px max(4vw,16px) 72px}
 .nd i{display:flex;align-items:center;gap:6px;font-style:normal;font-weight:600;line-height:1.6}
 .nd i::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}
 .nd small{font-weight:500;color:var(--mute);white-space:nowrap}
-.sesw{text-align:left;min-width:0}.ses .lk{text-align:left}.ses button[data-plan]{flex:none;white-space:nowrap}
+.sesw{text-align:left;min-width:0}
+.morn{margin-bottom:12px;flex-wrap:wrap}
+.sesw .mt,.bks .mt{display:block;font-size:13px;color:var(--mute);margin-top:4px}
+.ses.on .mt{color:rgb(255 255 255 / .85)}
+.sesw select{display:inline-block;width:auto;min-height:32px;padding:2px 6px;font-size:13px;border-radius:8px;background:var(--paper)}
+.ses.on .sesw select{color:var(--ink)}
+.bks{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.bks .mt{flex-basis:100%;margin:0}
+.bks button{font-family:Inter,"Noto Naskh Arabic","Geeza Pro",Tahoma,sans-serif;font-size:16px}
+.ses.on .bks button{background:rgb(255 255 255 / .15);border-color:rgb(255 255 255 / .4);color:#fff}
+.ses.on .bks button.sel{background:#fff;color:#141726;border-color:#fff}.ses .lk{text-align:left}.ses button[data-plan]{flex:none;white-space:nowrap}
 .cell:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:16px;padding-top:14px;border-top:1px solid var(--rule)}
 .legend span{display:flex;align-items:center;gap:6px}
@@ -288,6 +297,7 @@ if(!S)S=seed();
 if(!Array.isArray(S.marks))S.marks=[];
 if(!S.plan)S.plan={start:TODAY,pairs:[{ids:['phys','math'],min:180,off:0},{ids:['chem','bm'],min:90,off:0}],done:{}};
 if(!S.plan.v2){S.plan.pairs[0].ids=['phys','math'];S.plan.pairs[0].off=0;S.plan.start='2026-12-18';S.plan.v2=1}
+if(!S.plan.morn)S.plan.morn={books:['دعاء الكروان','بيت الدمية'],city:'Cairo',ang:19.5,mb:{}};
 const SUB=(id)=>S.subjects.find(s=>s.id===id);
 const subName=(id)=>id==='core'?'Core':id==='all'?'All subjects':id==='other'?'Other':(SUB(id)?SUB(id).name:'');
 const subCol=(id)=>SUB(id)?.color||'var(--cob)';
@@ -354,15 +364,34 @@ const hm=(m)=>m>=60?Math.floor(m/60)+' h'+(m%60?' '+(m%60):''):m+' min';
 const DAYN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 function planFor(day){const n=diff(day,S.plan.start);return S.plan.pairs.map((p,i)=>{const k=(((n+(p.off||0))%p.ids.length)+p.ids.length)%p.ids.length;return{i,id:p.ids[k],other:p.ids[(k+1)%p.ids.length],min:p.min}})}
 function planAll(day){return S.plan.pairs.every((p,i)=>S.plan.done[day+':'+i])}
+const CITIES={Cairo:[30.0444,31.2357],Giza:[30.0131,31.2089],Alexandria:[31.2001,29.9187],'Port Said':[31.2653,32.3019],Suez:[29.9668,32.5498],Ismailia:[30.5965,32.2715],Mansoura:[31.0409,31.3785],Tanta:[30.7865,31.0004],Zagazig:[30.5877,31.502],Damanhur:[31.0341,30.4682],Faiyum:[29.3084,30.8428],'Beni Suef':[29.0661,31.0994],Minya:[28.0871,30.7618],Asyut:[27.1783,31.1859],Sohag:[26.5591,31.6957],Qena:[26.1551,32.716],Luxor:[25.6872,32.6396],Aswan:[24.0889,32.8998],Hurghada:[27.2579,33.8116],'Sharm El Sheikh':[27.9158,34.33],'Marsa Matruh':[31.3543,27.2373]};
+const MORNC='#b86e00';
+function sunT(day,lat,lon,ang){const[y,m,dd]=day.split('-').map(Number),r=Math.PI/180;
+ const n=(Date.UTC(y,m-1,dd,12)-Date.UTC(2000,0,1,12))/864e5-lon/360;
+ const g=(357.529+0.98560028*n)*r,q=280.459+0.98564736*n,L=(q+1.915*Math.sin(g)+0.02*Math.sin(2*g))*r,e=(23.439-0.00000036*n)*r;
+ const ra=Math.atan2(Math.cos(e)*Math.sin(L),Math.cos(L))/r/15,dec=Math.asin(Math.sin(e)*Math.sin(L));
+ let eqt=q/15-ra;eqt=((eqt%24)+36)%24-12;
+ const noon=12-lon/15-eqt,h=(a)=>Math.acos((-Math.sin(a*r)-Math.sin(lat*r)*Math.sin(dec))/(Math.cos(lat*r)*Math.cos(dec)))/r/15;
+ const at=(x)=>new Date(Date.UTC(y,m-1,dd)+Math.round(x*60)*6e4);
+ return{fajr:at(noon-h(ang)),rise:at(noon-h(0.833))}}
+const hhmm=(t)=>t.getHours()+':'+String(t.getMinutes()).padStart(2,'0');
+function mornT(day){const m=S.plan.morn;if(!m)return null;const c=CITIES[m.city]||CITIES.Cairo,t=sunT(day,c[0],c[1],m.ang||19.5);if(isNaN(t.fajr)||isNaN(t.rise))return null;return{...t,min:Math.round((t.rise-t.fajr)/6e4)}}
+function mornHTML(t){
+ if(!t)return '';const m=S.plan.morn,on=!!S.plan.done[TODAY+':m'],pick=m.mb[TODAY];
+ const tally=m.books.map((b,i)=>[b,Object.values(m.mb).filter(v=>v===i).length]);
+ return `<div class="ses morn${on?' on':''}" style="--c:${MORNC}"><div class="sesw"><b>Morning reading</b><span class="num">${hhmm(t.fajr)} – ${hhmm(t.rise)}</span><span class="mt">Fajr to sunrise · ${hm(t.min)} · <label class="vh" for="mcity">City</label><select id="mcity" data-city>${Object.keys(CITIES).map(c=>`<option${c===m.city?' selected':''}>${c}</option>`).join('')}</select></span>${tally.some(x=>x[1])?`<span class="mt">${tally.filter(x=>x[1]).map(([b,n])=>`<bdi lang="ar">${esc(b)}</bdi>: ${n} ${n===1?'morning':'mornings'}`).join(' · ')}</span>`:''}</div>
+ <div class="bks"><span class="mt">${on?'Read today:':'What are you reading?'}</span>${m.books.map((b,i)=>`<button class="${on&&pick===i?'sel':on?'':'pri'}" data-morn="${i}" aria-pressed="${on&&pick===i}" lang="ar" dir="rtl">${esc(b)}</button>`).join('')}</div></div>`;
+}
+function mornLine(d){const t=mornT(d);return t?`<i style="--c:${MORNC}">Reading <small>${hhmm(t.fajr)}–${hhmm(t.rise)}</small></i>`:''}
 function planHTML(){
  if(!S.plan||!S.plan.pairs.length)return '';
- const items=planFor(TODAY),dn=S.plan.done;
- const todayMin=items.reduce((a,x)=>a+(dn[TODAY+':'+x.i]||0),0),planMin=items.reduce((a,x)=>a+x.min,0);
+ const items=planFor(TODAY),dn=S.plan.done,mt=mornT(TODAY);
+ const todayMin=items.reduce((a,x)=>a+(dn[TODAY+':'+x.i]||0),0)+(dn[TODAY+':m']||0),planMin=items.reduce((a,x)=>a+x.min,0)+(mt?mt.min:0);
  const from=addD(TODAY,-6);let week=0;for(const k in dn){if(k.slice(0,10)>=from&&k.slice(0,10)<=TODAY)week+=dn[k]}
  let streak=0,day=planAll(TODAY)?TODAY:addD(TODAY,-1);while(streak<400&&planAll(day)){streak++;day=addD(day,-1)}
  return `<section class="panel plan"><div class="planhd"><h2>Today's study</h2><p class="note">${todayMin?hm(todayMin)+' of '+hm(planMin)+' done today':hm(planMin)+' planned today'} · ${hm(week)} this week${streak?' · '+streak+'-day streak':''}</p></div>
- <div class="sess">${items.map(x=>{const on=!!dn[TODAY+':'+x.i];return `<div class="ses${on?' on':''}" style="--c:${subCol(x.id)}"><div class="sesw"><b>${esc(sh(x.id))}</b><span class="num">${hm(x.min)}</span><button class="lk" data-planflip="${x.i}" title="Swaps the ${esc(sh(x.id))}/${esc(sh(x.other))} order from today on">Do ${esc(sh(x.other))} today instead</button></div><button class="${on?'':'pri'}" data-plan="${x.i}" aria-pressed="${on}">${on?'Done':'Mark done'}</button></div>`}).join('')}</div>
- <div class="next" aria-label="Coming days">${[1,2,3,4,5,6].map(n=>{const d=addD(TODAY,n);return `<div class="nd"><span>${n===1?'Tomorrow':DAYN[D(d).getDay()]+' '+D(d).getDate()}</span>${planFor(d).map(x=>`<i style="--c:${subCol(x.id)}">${esc(sh(x.id))} <small>${hm(x.min)}</small></i>`).join('')}</div>`}).join('')}</div>
+ ${mornHTML(mt)}<div class="sess">${items.map(x=>{const on=!!dn[TODAY+':'+x.i];return `<div class="ses${on?' on':''}" style="--c:${subCol(x.id)}"><div class="sesw"><b>${esc(sh(x.id))}</b><span class="num">${hm(x.min)}</span><button class="lk" data-planflip="${x.i}" title="Swaps the ${esc(sh(x.id))}/${esc(sh(x.other))} order from today on">Do ${esc(sh(x.other))} today instead</button></div><button class="${on?'':'pri'}" data-plan="${x.i}" aria-pressed="${on}">${on?'Done':'Mark done'}</button></div>`}).join('')}</div>
+ <div class="next" aria-label="Coming days">${[1,2,3,4,5,6].map(n=>{const d=addD(TODAY,n);return `<div class="nd"><span>${n===1?'Tomorrow':DAYN[D(d).getDay()]+' '+D(d).getDate()}</span>${mornLine(d)}${planFor(d).map(x=>`<i style="--c:${subCol(x.id)}">${esc(sh(x.id))} <small>${hm(x.min)}</small></i>`).join('')}</div>`}).join('')}</div>
  </section>`;
 }
 function today(){
@@ -729,6 +758,7 @@ document.addEventListener('click',e=>{
  else if(d.mkuse)mkUse(d.mkuse);
  else if(d.mkedit)mkEdit(d.mkedit);
  else if(d.plan!==undefined){const k=TODAY+':'+d.plan,dn=S.plan.done;if(dn[k])delete dn[k];else dn[k]=S.plan.pairs[+d.plan].min;const old=addD(TODAY,-90);for(const x in dn)if(x.slice(0,10)<old)delete dn[x];save();render()}
+ else if(d.morn!==undefined){const k=TODAY+':m',m=S.plan.morn,i=+d.morn;if(S.plan.done[k]&&m.mb[TODAY]===i){delete S.plan.done[k];delete m.mb[TODAY]}else{const t=mornT(TODAY);S.plan.done[k]=t?t.min:60;m.mb[TODAY]=i}const old=addD(TODAY,-400);for(const x in m.mb)if(x<old)delete m.mb[x];save();render()}
  else if(d.planflip!==undefined){const p=S.plan.pairs[+d.planflip];p.off=p.off?0:1;save();render()}
  else if(b.id==='ckbtn')openCheck();
 });
@@ -745,6 +775,7 @@ document.addEventListener('change',e=>{
  else if(d.cs){const[k,i]=d.cs.split(':');k.split('.').reduce((o,x)=>o[x],S)[+i].done=el.checked}
  else if(d.csd){const[k,i]=d.csd.split(':');k.split('.').reduce((o,x)=>o[x],S)[+i].due=el.value}
  else if(d.int!==undefined)S.cas.inter[+d.int]=el.checked;
+ else if(d.city!==undefined)S.plan.morn.city=el.value;
  else return;
  save();render();
 });
