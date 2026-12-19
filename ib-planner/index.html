@@ -84,6 +84,29 @@ main{max-width:1240px;margin:0 auto;padding:26px max(4vw,16px) 72px}
 .nd i::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}
 .nd small{font-weight:500;color:var(--mute);white-space:nowrap}
 .sesw{text-align:left;min-width:0}
+.tbar{display:block;height:6px;border-radius:3px;background:color-mix(in srgb,var(--c) 18%,var(--paper));margin:8px 0 2px;overflow:hidden;max-width:260px}
+.tbar i{display:block;height:100%;background:var(--c);border-radius:3px}
+.ses.on .tbar{background:rgb(255 255 255 / .3)}.ses.on .tbar i{background:#fff}
+.sbt{display:flex;flex-direction:column;gap:8px;flex:none}.sbt button{justify-content:center;white-space:nowrap}
+button.trun{background:var(--cor);border-color:var(--cor);color:#fff}button.trun:hover{background:var(--cor);filter:brightness(.95)}
+button.trun .num{font-size:17px;margin-left:2px}
+.ses.on button.sel{background:#fff;color:#141726;border-color:#fff}
+.bk{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.bk bdi{font-size:18px;font-weight:700;min-width:6.5em}.bk .mt{margin:0;min-width:5em}
+.bks{flex-direction:column;align-items:stretch}
+.freeday{padding:14px 16px;border-radius:14px;background:var(--field);border:1px dashed var(--rule);margin:0;font-weight:500}
+.nd.free i::before{background:var(--mute)}.nd.free i{color:var(--mute)}
+.bars{display:flex;gap:6px;margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.bc{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0}
+.bc small{font-size:12px;min-height:1.2em;color:var(--mute)}
+.bw{height:110px;width:100%;display:flex;align-items:flex-end;justify-content:center}
+.bs{width:100%;max-width:30px;display:flex;flex-direction:column-reverse;border-radius:6px 6px 2px 2px;overflow:hidden}
+.bs i{display:block;min-height:2px}
+.bc span{font-size:12px;font-weight:600;color:var(--mute)}
+.tl{list-style:none;margin:0;padding:0}.tl li{display:grid;grid-template-columns:10px minmax(0,1fr) auto auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--rule)}.tl li:first-child{border-top:0}
+.tl li>i{width:10px;height:10px;border-radius:50%}.tn{font-weight:600}.tv{font-size:14px;text-align:right;line-height:1.3}.tv small{display:block;color:var(--mute);font-size:12px}
+.tl button{min-width:76px;justify-content:center}
+.bks .bk{display:flex;flex-wrap:nowrap;align-items:center;gap:12px;padding:4px 0}.bks .bk bdi{flex:1;min-width:0;text-align:left}.bks .bk .mt{flex-basis:auto;white-space:nowrap}
+.tl button.pri{background:var(--paper);color:var(--ink);border-color:var(--rule);box-shadow:none}.tl button.pri:hover{background:var(--field)}
 .morn{margin-bottom:12px;flex-wrap:wrap}
 .sesw .mt,.bks .mt{display:block;font-size:13px;color:var(--mute);margin-top:4px}
 .ses.on .mt{color:rgb(255 255 255 / .85)}
@@ -298,6 +321,8 @@ if(!Array.isArray(S.marks))S.marks=[];
 if(!S.plan)S.plan={start:TODAY,pairs:[{ids:['phys','math'],min:180,off:0},{ids:['chem','bm'],min:90,off:0}],done:{}};
 if(!S.plan.v2){S.plan.pairs[0].ids=['phys','math'];S.plan.pairs[0].off=0;S.plan.start='2026-12-18';S.plan.v2=1}
 if(!S.plan.morn)S.plan.morn={books:['دعاء الكروان','بيت الدمية'],city:'Cairo',ang:19.5,mb:{}};
+if(!S.plan.free)S.plan.free=[4];
+if(!S.time)S.time={run:null,days:{}};
 const SUB=(id)=>S.subjects.find(s=>s.id===id);
 const subName=(id)=>id==='core'?'Core':id==='all'?'All subjects':id==='other'?'Other':(SUB(id)?SUB(id).name:'');
 const subCol=(id)=>SUB(id)?.color||'var(--cob)';
@@ -362,8 +387,24 @@ const SHORT={math:'Math',phys:'Physics',chem:'Chemistry',bm:'Business',eng:'Engl
 const sh=(id)=>SHORT[id]||subName(id);
 const hm=(m)=>m>=60?Math.floor(m/60)+' h'+(m%60?' '+(m%60):''):m+' min';
 const DAYN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
-function planFor(day){const n=diff(day,S.plan.start);return S.plan.pairs.map((p,i)=>{const k=(((n+(p.off||0))%p.ids.length)+p.ids.length)%p.ids.length;return{i,id:p.ids[k],other:p.ids[(k+1)%p.ids.length],min:p.min}})}
-function planAll(day){return S.plan.pairs.every((p,i)=>S.plan.done[day+':'+i])}
+function isFree(day){return (S.plan.free||[]).includes(D(day).getDay())}
+function studyN(day){let a=S.plan.start,b=day,sg=1;if(b<a){a=day;b=S.plan.start;sg=-1}let n=0;for(let d=a,c=0;d<b&&c<1000;d=addD(d,1),c++)if(!isFree(d))n++;return sg*n}
+function planFor(day){if(isFree(day))return [];const n=studyN(day);return S.plan.pairs.map((p,i)=>{const k=(((n+(p.off||0))%p.ids.length)+p.ids.length)%p.ids.length;return{i,id:p.ids[k],other:p.ids[(k+1)%p.ids.length],min:p.min}})}
+function planAll(day){return isFree(day)||S.plan.pairs.every((p,i)=>S.plan.done[day+':'+i])}
+const MAXRUN=8*36e5;
+const secs=(d,k)=>((S.time.days[d]||{})[k]||0);
+const runSecs=()=>{const r=S.time.run;return r?Math.max(0,Math.min(Date.now()-r.t0,MAXRUN))/1e3:0};
+const liveS=(d,k)=>secs(d,k)+(S.time.run&&S.time.run.k===k&&S.time.run.d===d?runSecs():0);
+const clock=(x)=>{x=Math.floor(x);return Math.floor(x/3600)+':'+String(Math.floor(x%3600/60)).padStart(2,'0')+':'+String(x%60).padStart(2,'0')};
+const hmS=(x)=>hm(Math.round(x/60));
+const subOf=(k)=>k==='r0'?'ara':k==='r1'?'eng':k;
+function dayTotal(d,sub){const o=S.time.days[d]||{};let t=0;for(const k in o)if(!sub||subOf(k)===sub)t+=o[k];const r=S.time.run;if(r&&r.d===d&&(!sub||subOf(r.k)===sub))t+=runSecs();return t}
+function stopRun(){const r=S.time.run;if(!r)return;const x=runSecs(),day=S.time.days[r.d]||(S.time.days[r.d]={});day[r.k]=(day[r.k]||0)+x;S.time.run=null;
+ if(r.k[0]==='r'&&S.plan.morn){S.plan.morn.mb[r.d]=+r.k.slice(1);S.plan.done[r.d+':m']=Math.max(1,Math.round((secs(r.d,'r0')+secs(r.d,'r1'))/60))}
+ else for(const p of planFor(r.d))if(p.id===r.k&&secs(r.d,r.k)>=p.min*60)S.plan.done[r.d+':'+p.i]=p.min;
+ const old=addD(TODAY,-400);for(const k in S.time.days)if(k<old)delete S.time.days[k]}
+function startRun(k){stopRun();S.time.run={k,d:TODAY,t0:Date.now()}}
+function tbtn(k,cls){const r=S.time.run;return r&&r.k===k?`<button class="trun ${cls||''}" data-tstop aria-label="Stop the stopwatch">Stop <span class="num" data-tick="${k}">${clock(liveS(r.d,k))}</span></button>`:`<button class="pri ${cls||''}" data-tstart="${k}">Start</button>`}
 const CITIES={Cairo:[30.0444,31.2357],Giza:[30.0131,31.2089],Alexandria:[31.2001,29.9187],'Port Said':[31.2653,32.3019],Suez:[29.9668,32.5498],Ismailia:[30.5965,32.2715],Mansoura:[31.0409,31.3785],Tanta:[30.7865,31.0004],Zagazig:[30.5877,31.502],Damanhur:[31.0341,30.4682],Faiyum:[29.3084,30.8428],'Beni Suef':[29.0661,31.0994],Minya:[28.0871,30.7618],Asyut:[27.1783,31.1859],Sohag:[26.5591,31.6957],Qena:[26.1551,32.716],Luxor:[25.6872,32.6396],Aswan:[24.0889,32.8998],Hurghada:[27.2579,33.8116],'Sharm El Sheikh':[27.9158,34.33],'Marsa Matruh':[31.3543,27.2373]};
 const MORNC='#b86e00';
 function sunT(day,lat,lon,ang){const[y,m,dd]=day.split('-').map(Number),r=Math.PI/180;
@@ -377,23 +418,32 @@ function sunT(day,lat,lon,ang){const[y,m,dd]=day.split('-').map(Number),r=Math.P
 const hhmm=(t)=>t.getHours()+':'+String(t.getMinutes()).padStart(2,'0');
 function mornT(day){const m=S.plan.morn;if(!m)return null;const c=CITIES[m.city]||CITIES.Cairo,t=sunT(day,c[0],c[1],m.ang||19.5);if(isNaN(t.fajr)||isNaN(t.rise))return null;return{...t,min:Math.round((t.rise-t.fajr)/6e4)}}
 function mornHTML(t){
- if(!t)return '';const m=S.plan.morn,on=!!S.plan.done[TODAY+':m'],pick=m.mb[TODAY];
+ if(!t)return '';const m=S.plan.morn,on=!!S.plan.done[TODAY+':m'];
  const tally=m.books.map((b,i)=>[b,Object.values(m.mb).filter(v=>v===i).length]);
  return `<div class="ses morn${on?' on':''}" style="--c:${MORNC}"><div class="sesw"><b>Morning reading</b><span class="num">${hhmm(t.fajr)} – ${hhmm(t.rise)}</span><span class="mt">Fajr to sunrise · ${hm(t.min)} · <label class="vh" for="mcity">City</label><select id="mcity" data-city>${Object.keys(CITIES).map(c=>`<option${c===m.city?' selected':''}>${c}</option>`).join('')}</select></span>${tally.some(x=>x[1])?`<span class="mt">${tally.filter(x=>x[1]).map(([b,n])=>`<bdi lang="ar">${esc(b)}</bdi>: ${n} ${n===1?'morning':'mornings'}`).join(' · ')}</span>`:''}</div>
- <div class="bks"><span class="mt">${on?'Read today:':'What are you reading?'}</span>${m.books.map((b,i)=>`<button class="${on&&pick===i?'sel':on?'':'pri'}" data-morn="${i}" aria-pressed="${on&&pick===i}" lang="ar" dir="rtl">${esc(b)}</button>`).join('')}</div></div>`;
+ <div class="bks"><span class="mt">Start the stopwatch for the book you are reading</span>${m.books.map((b,i)=>`<div class="bk"><bdi lang="ar">${esc(b)}</bdi><span class="mt"><span data-tick="r${i}" data-fmt="hm">${hmS(liveS(TODAY,'r'+i))}</span> today</span>${tbtn('r'+i)}</div>`).join('')}</div></div>`;
 }
 function mornLine(d){const t=mornT(d);return t?`<i style="--c:${MORNC}">Reading <small>${hhmm(t.fajr)}–${hhmm(t.rise)}</small></i>`:''}
 function planHTML(){
  if(!S.plan||!S.plan.pairs.length)return '';
- const items=planFor(TODAY),dn=S.plan.done,mt=mornT(TODAY);
- const todayMin=items.reduce((a,x)=>a+(dn[TODAY+':'+x.i]||0),0)+(dn[TODAY+':m']||0),planMin=items.reduce((a,x)=>a+x.min,0)+(mt?mt.min:0);
- const from=addD(TODAY,-6);let week=0;for(const k in dn){if(k.slice(0,10)>=from&&k.slice(0,10)<=TODAY)week+=dn[k]}
- let streak=0,day=planAll(TODAY)?TODAY:addD(TODAY,-1);while(streak<400&&planAll(day)){streak++;day=addD(day,-1)}
- return `<section class="panel plan"><div class="planhd"><h2>Today's study</h2><p class="note">${todayMin?hm(todayMin)+' of '+hm(planMin)+' done today':hm(planMin)+' planned today'} · ${hm(week)} this week${streak?' · '+streak+'-day streak':''}</p></div>
- ${mornHTML(mt)}<div class="sess">${items.map(x=>{const on=!!dn[TODAY+':'+x.i];return `<div class="ses${on?' on':''}" style="--c:${subCol(x.id)}"><div class="sesw"><b>${esc(sh(x.id))}</b><span class="num">${hm(x.min)}</span><button class="lk" data-planflip="${x.i}" title="Swaps the ${esc(sh(x.id))}/${esc(sh(x.other))} order from today on">Do ${esc(sh(x.other))} today instead</button></div><button class="${on?'':'pri'}" data-plan="${x.i}" aria-pressed="${on}">${on?'Done':'Mark done'}</button></div>`}).join('')}</div>
- <div class="next" aria-label="Coming days">${[1,2,3,4,5,6].map(n=>{const d=addD(TODAY,n);return `<div class="nd"><span>${n===1?'Tomorrow':DAYN[D(d).getDay()]+' '+D(d).getDate()}</span>${mornLine(d)}${planFor(d).map(x=>`<i style="--c:${subCol(x.id)}">${esc(sh(x.id))} <small>${hm(x.min)}</small></i>`).join('')}</div>`}).join('')}</div>
+ const free=isFree(TODAY),items=planFor(TODAY),dn=S.plan.done,mt=free?null:mornT(TODAY);
+ const planMin=items.reduce((a,x)=>a+x.min,0)+(mt?mt.min:0);
+ let week=0;for(let i=0;i<7;i++)week+=dayTotal(addD(TODAY,-i));
+ let streak=0,day=planAll(TODAY)?TODAY:addD(TODAY,-1),c=0;while(c<400&&planAll(day)){if(!isFree(day))streak++;day=addD(day,-1);c++}
+ const note=free?`Free day · ${hmS(week)} timed in the last 7 days`:`${hmS(dayTotal(TODAY))} timed of ${hm(planMin)} planned today · ${hmS(week)} in the last 7 days${streak?' · '+streak+'-day streak':''}`;
+ const body=free?`<p class="freeday">Today is your free day. Nothing is planned; the plan picks up again tomorrow.</p>`:`${mornHTML(mt)}<div class="sess">${items.map(x=>{const on=!!dn[TODAY+':'+x.i],sec=liveS(TODAY,x.id);return `<div class="ses${on?' on':''}" style="--c:${subCol(x.id)}"><div class="sesw"><b>${esc(sh(x.id))}</b><span class="num">${hm(x.min)}</span><span class="mt">Timed <span data-tick="${x.id}" data-fmt="hm">${hmS(sec)}</span>${on?' · done':''}</span><span class="tbar"><i data-bar="${x.id}" data-of="${x.min}" style="width:${Math.min(100,sec/(x.min*60)*100)}%"></i></span><button class="lk" data-planflip="${x.i}" title="Swaps the ${esc(sh(x.id))}/${esc(sh(x.other))} order from today on">Do ${esc(sh(x.other))} today instead</button></div><div class="sbt">${tbtn(x.id)}<button class="sm${on?' sel':''}" data-plan="${x.i}" aria-pressed="${on}">${on?'Done':'Mark done'}</button></div></div>`}).join('')}</div>`;
+ return `<section class="panel plan"><div class="planhd"><h2>Today's study</h2><p class="note">${note}</p></div>
+ ${body}
+ <div class="next" aria-label="Coming days">${[1,2,3,4,5,6].map(n=>{const d=addD(TODAY,n),lab=n===1?'Tomorrow':DAYN[D(d).getDay()]+' '+D(d).getDate();return isFree(d)?`<div class="nd free"><span>${lab}</span><i>Free day</i></div>`:`<div class="nd"><span>${lab}</span>${mornLine(d)}${planFor(d).map(x=>`<i style="--c:${subCol(x.id)}">${esc(sh(x.id))} <small>${hm(x.min)}</small></i>`).join('')}</div>`}).join('')}</div>
  </section>`;
 }
+function timeHTML(){
+ const days=[0,1,2,3,4,5,6].map(i=>addD(TODAY,i-6)),tot=days.map(d=>dayTotal(d)),mx=Math.max(3600,...tot);
+ return `<section class="panel"><h2>Study time</h2><p class="note" style="margin:-6px 0 12px">From your stopwatches. Start one here for any subject, or from Today's study.</p>
+ <div class="bars" role="img" aria-label="Time studied on each of the last 7 days: ${days.map((d,i)=>DAYN[D(d).getDay()]+' '+hmS(tot[i])).join(', ')}">${days.map((d,i)=>`<div class="bc" title="${DAYN[D(d).getDay()]} ${D(d).getDate()}: ${hmS(tot[i])}"><small class="num">${tot[i]>=60?(tot[i]/3600).toFixed(1)+'h':''}</small><div class="bw"><div class="bs" style="height:${tot[i]/mx*100}%">${S.subjects.map(x=>{const v=dayTotal(d,x.id);return v?`<i style="background:${x.color};flex:${v}"></i>`:''}).join('')}</div></div><span>${i===6?'Today':DAYN[D(d).getDay()]}</span></div>`).join('')}</div>
+ <ul class="tl">${S.subjects.map(x=>{const w=days.reduce((a,d)=>a+dayTotal(d,x.id),0);return `<li><i style="background:${x.color}"></i><span class="tn">${esc(sh(x.id))}</span><span class="tv"><span data-tick="${x.id}" data-agg data-fmt="hm">${hmS(dayTotal(TODAY,x.id))}</span> today<small>${hmS(w)} in 7 days</small></span>${tbtn(x.id,'sm')}</li>`}).join('')}</ul></section>`;
+}
+setInterval(()=>{if(!S.time||!S.time.run)return;const r=S.time.run;document.querySelectorAll('[data-tick]').forEach(el=>{const k=el.dataset.tick,v=el.dataset.agg!==undefined?dayTotal(TODAY,k):el.closest('.trun')?liveS(r.d,k):liveS(TODAY,k);el.textContent=el.dataset.fmt==='hm'?hmS(v):clock(v)});document.querySelectorAll('[data-bar]').forEach(el=>{el.style.width=Math.min(100,liveS(TODAY,el.dataset.bar)/(+el.dataset.of*60)*100)+'%'})},1000);
 function today(){
  const due=allDue(),soon=due.filter(x=>diff(x.d,TODAY)<=21),later=due.length-soon.length,rev=topicsDue(),q=quiet();
  const ck=S.lastCheck?diff(TODAY,S.lastCheck):null;
@@ -409,6 +459,7 @@ function today(){
    <section class="panel"><h2>Reviews due (${rev.length})</h2>${rev.length?`<ul class="due-list">${rev.slice(0,10).map(({s,t,n})=>`<li><div class="dt num">${esc(t.c)}</div><div><div class="it">${esc(t.t)}</div><span class="tag"><i style="background:${s.color}"></i>${esc(s.name)} · ${t.last?'last reviewed '+fmt(t.last):'never reviewed since done'}</span></div><div><button class="sm" data-rev="${s.id}:${s.topics.indexOf(t)}">Reviewed</button></div></li>`).join('')}</ul>${rev.length>10?`<p class="note">And ${rev.length-10} more in the subject pages.</p>`:''}`:'<p class="empty">Nothing to review today. Finished topics come back after 3, 7, 14, 30 and 60 days.</p>'}</section>
   </div>
   <div>
+   ${timeHTML()}
    <section class="panel"><h2>Due in the next 3 weeks</h2>${soon.length?`<ul class="due-list">${soon.map(dueLi).join('')}</ul>`:'<p class="empty">Nothing due. Add deadlines below or give your IA steps dates.</p>'}${later?`<p class="note">${later} more after that.</p>`:''}
     <form id="addtask" style="margin-top:14px;border-top:1px solid var(--rule);padding-top:14px"><h3>Add a deadline</h3><div class="row"><div style="flex-basis:100%"><label for="nt">What</label><input id="nt" required placeholder="Chemistry IA draft"></div><div><label for="ns">Subject</label><select id="ns">${S.subjects.map(s=>`<option value="${s.id}">${esc(s.name)}</option>`).join('')}<option value="core">Core</option><option value="other">Other</option></select></div><div><label for="nd">Due</label><input id="nd" type="date" required value="${addD(TODAY,7)}"></div><button class="pri">Add</button></div></form>
     ${S.tasks.some(t=>t.ex)?'<p class="note">Items marked example are placeholders: tick them off or delete them on the Project log tab.</p>':''}
@@ -759,6 +810,8 @@ document.addEventListener('click',e=>{
  else if(d.mkedit)mkEdit(d.mkedit);
  else if(d.plan!==undefined){const k=TODAY+':'+d.plan,dn=S.plan.done;if(dn[k])delete dn[k];else dn[k]=S.plan.pairs[+d.plan].min;const old=addD(TODAY,-90);for(const x in dn)if(x.slice(0,10)<old)delete dn[x];save();render()}
  else if(d.morn!==undefined){const k=TODAY+':m',m=S.plan.morn,i=+d.morn;if(S.plan.done[k]&&m.mb[TODAY]===i){delete S.plan.done[k];delete m.mb[TODAY]}else{const t=mornT(TODAY);S.plan.done[k]=t?t.min:60;m.mb[TODAY]=i}const old=addD(TODAY,-400);for(const x in m.mb)if(x<old)delete m.mb[x];save();render()}
+ else if(d.tstart){startRun(d.tstart);save();render()}
+ else if(d.tstop!==undefined){stopRun();save();render()}
  else if(d.planflip!==undefined){const p=S.plan.pairs[+d.planflip];p.off=p.off?0:1;save();render()}
  else if(b.id==='ckbtn')openCheck();
 });
