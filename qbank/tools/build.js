@@ -14,7 +14,10 @@ const fs = require('fs'), path = require('path');
 const katex = require('katex'); require('katex/contrib/mhchem');
 
 const [, , srcDir, outDir, ...flags] = process.argv;
-const RTL = flags.includes('--rtl'), NOPDF = flags.includes('--no-pdf');
+const RTL = flags.includes('--rtl'), NOPDF = flags.includes('--no-pdf'), EXAM = flags.includes('--exam');
+// --exam: answer space after every written part (ruled lines scaled by marks) and an answer box for multiple choice.
+const nLines = m => Math.min(30, Math.max(3, Math.round(m * 2.5 + 1)));
+const ans = m => EXAM ? `<div class="lines">${'<i></i>'.repeat(nLines(m))}</div>` : '';
 fs.mkdirSync(outDir, { recursive: true });
 
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -114,15 +117,16 @@ function html(meta, blocks, texts = []) {
       const id = PFX[t] + AR(i + 1);
       if (t === 'mc') {
         const short = b.opts.every(o => o[1].length < 34 && !/\$\$/.test(o[1]));
-        q += `<div class="q"><div class="qn">${id}</div><div class="qb">${para(b.stem)}<div class="opts ${short ? 'g4' : ''}">${b.opts.map(o => `<div><b>${LET(o[0])}</b> ${inline(o[1])}</div>`).join('')}</div></div></div>`;
+        q += `<div class="q"><div class="qn">${id}</div><div class="qb">${para(b.stem)}<div class="opts ${short ? 'g4' : ''}">${b.opts.map(o => `<div><b>${LET(o[0])}</b> ${inline(o[1])}</div>`).join('')}</div>${EXAM ? `<div class="abox">${RTL ? 'الإجابة' : 'Answer'} <span></span></div>` : ''}</div></div>`;
         a += `<div class="a"><div class="qn">${id}</div><div class="qb"><p><b>${LET(b.key)}</b>${b.expl.join(' ').trim() ? ' — ' + inline(b.expl.join(' ').trim()) : ''}</p></div></div>`;
       } else {
+        let partLines = false;
         const body = withTables(b.body, l => {
           const p = l.match(/^\s*(\((?:[a-h]|i{1,3}|iv|v)\)(?:\s*\((?:i{1,3}|iv|v)\))?)\s*(.*?)\s*(\[(\d+)\])?\s*$/);
-          if (p) return `<div class="part"><span class="pl">${p[1]}</span><span class="pt">${inline(p[2])}</span>${p[3] ? `<span class="mk">[${AR(p[4])}]</span>` : ''}</div>`;
+          if (p) { if (p[4]) partLines = true; return `<div class="part"><span class="pl">${p[1]}</span><span class="pt">${inline(p[2])}</span>${p[3] ? `<span class="mk">[${AR(p[4])}]</span>` : ''}</div>${p[4] ? ans(+p[4]) : ''}`; }
           return l.startsWith('- ') ? '<ul><li>' + inline(l.slice(2)) + '</li></ul>' : '<p>' + inline(l) + '</p>';
         });
-        q += `<div class="q"><div class="qn">${id}</div><div class="qb">${b.title ? `<p class="tt">${inline(b.title)}</p>` : ''}${body}<div class="tot">[${AR(b.marks)}]</div></div></div>`;
+        q += `<div class="q"><div class="qn">${id}</div><div class="qb">${b.title ? `<p class="tt">${inline(b.title)}</p>` : ''}${body}<div class="tot">[${AR(b.marks)}]</div>${partLines ? '' : ans(b.marks)}</div></div>`;
         const ab = withTables(b.ans, l => {
           const p = b.type === 'st' && l.match(/^\s*(\((?:[a-h]|i{1,3}|iv|v)\)(?:\s*\((?:i{1,3}|iv|v)\))?)\s*(.*)$/);
           if (p) return `<div class="part"><span class="pl">${p[1]}</span><span class="pt">${inline(p[2])}</span></div>`;
@@ -163,6 +167,10 @@ h3{font:700 12pt ${RTL ? 'Naskh,' : ''}Inter,sans-serif;color:#1c2f8f;margin:14p
 .part{display:grid;grid-template-columns:30px 1fr auto;gap:4px;margin:2px 0}.pl{font-weight:600}.mk{font:600 9pt Inter,sans-serif;color:#555;white-space:nowrap}
 .tot{text-align:${RTL ? 'left' : 'right'};font:700 9pt Inter,sans-serif;color:#555}
 .answers{break-before:page}
+.lines{margin:2px 0 8px}.lines i{display:block;height:7.5mm;border-bottom:.6pt solid #b9bfd0}
+.abox{display:flex;align-items:center;justify-content:flex-end;gap:6px;font:600 9pt Inter,${RTL ? 'Naskh,' : ''}sans-serif;color:#555;margin-top:4px}.abox span{display:inline-block;width:11mm;height:8mm;border:.8pt solid #556}
+${EXAM ? '.q:has(.lines){break-inside:auto}' : ''}
+.cand{display:grid;grid-template-columns:repeat(4,auto);gap:4px 10px;align-items:end;font:600 9.5pt Inter,${RTL ? 'Naskh,' : ''}sans-serif;color:#333;margin:6px 0 12px}.cand span{display:block;border-bottom:.8pt solid #556;height:7mm;min-width:30mm}
 table.key{border-collapse:collapse;margin:4px 0 10px;width:100%}table.key tr{display:flex;flex-wrap:wrap}table.key td{width:12.5%;border:.5px solid #ccd;padding:2px 5px;font:9.5pt Inter,sans-serif}
 .katex{font-size:1.05em}table.dt{border-collapse:collapse;margin:4px 0 6px;font-size:9.5pt}table.dt th,table.dt td{border:.5px solid #99a;padding:2px 8px;text-align:center}table.dt th{background:#eef1fa;font-weight:600}
 code{font-size:9pt;color:#b00}
@@ -171,6 +179,7 @@ code{font-size:9pt;color:#b00}
 .src p.vl{margin:0;padding-${RTL ? 'right' : 'left'}:18px}.src p.vis{font-style:italic;color:#3a3f55;background:#eef1fa;border-radius:3px;padding:4px 8px}
 </style></head><body>
 <h1>${inline(meta.title || '')}</h1><p class="sub">${inline(meta.subject || '')} · ${counts}</p>
+${EXAM ? (RTL ? `<div class="cand">الاسم<span></span>التاريخ<span></span>الوقت المستغرق<span></span>الدرجة<span style="min-width:22mm"></span></div>` : `<div class="cand">Name<span></span>Date<span></span>Time taken<span></span>Score<span style="min-width:22mm"></span></div>`) : ''}
 ${meta.note ? `<p class="note">${inline(meta.note)}</p>` : ''}
 ${meta.intro.length ? `<div class="ki"><p class="h">${T.keyideas}</p><ul>${meta.intro.map(x => '<li>' + inline(x) + '</li>').join('')}</ul></div>` : ''}
 ${q}<div class="answers"><h2>${T.ans}</h2>${a}</div></body></html>`;
