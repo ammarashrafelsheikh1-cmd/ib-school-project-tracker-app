@@ -83,7 +83,7 @@ main{max-width:1240px;margin:0 auto;padding:26px max(4vw,16px) 72px}
 .nd i{display:flex;align-items:center;gap:6px;font-style:normal;font-weight:600;line-height:1.6}
 .nd i::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);flex:none}
 .nd small{font-weight:500;color:var(--mute);white-space:nowrap}
-.sesw{text-align:left;min-width:0}
+.sesw{text-align:left;min-width:0}.bks .bkfin small{color:var(--mute)}.bks .bkadd input{flex:1;min-width:0}.bks .lk{font-size:13px}.bks{text-align:left}.bks .bk.cur{flex-wrap:wrap;row-gap:8px}.bks .bki{flex:1 1 13em;min-width:0}.bks .bki bdi{display:block}.bks .bki .mt{margin-top:2px}.bks .bkb{display:flex;gap:8px;flex:none}.ses .bks>.mt{text-align:left}
 .tbar{display:block;height:6px;border-radius:3px;background:color-mix(in srgb,var(--c) 18%,var(--paper));margin:8px 0 2px;overflow:hidden;max-width:260px}
 .tbar i{display:block;height:100%;background:var(--c);border-radius:3px}
 .ses.on .tbar{background:rgb(255 255 255 / .3)}.ses.on .tbar i{background:#fff}
@@ -322,6 +322,7 @@ if(!S.plan)S.plan={start:TODAY,pairs:[{ids:['phys','math'],min:180,off:0},{ids:[
 if(!S.plan.v2){S.plan.pairs[0].ids=['phys','math'];S.plan.pairs[0].off=0;S.plan.start='2026-12-18';S.plan.v2=1}
 if(!S.plan.morn)S.plan.morn={books:['دعاء الكروان','بيت الدمية'],city:'Cairo',ang:19.5,mb:{}};
 if(!S.plan.free)S.plan.free=[4];
+if(!S.plan.morn.q)S.plan.morn.q={order:S.plan.morn.books.map((b,i)=>i),fin:{}};
 if(!S.time)S.time={run:null,days:{}};
 const SUB=(id)=>S.subjects.find(s=>s.id===id);
 const subName=(id)=>id==='core'?'Core':id==='all'?'All subjects':id==='other'?'Other':(SUB(id)?SUB(id).name:'');
@@ -397,10 +398,16 @@ const runSecs=()=>{const r=S.time.run;return r?Math.max(0,Math.min(Date.now()-r.
 const liveS=(d,k)=>secs(d,k)+(S.time.run&&S.time.run.k===k&&S.time.run.d===d?runSecs():0);
 const clock=(x)=>{x=Math.floor(x);return Math.floor(x/3600)+':'+String(Math.floor(x%3600/60)).padStart(2,'0')+':'+String(x%60).padStart(2,'0')};
 const hmS=(x)=>hm(Math.round(x/60));
-const subOf=(k)=>k==='r0'?'ara':k==='r1'?'eng':k;
+const isAr=(s)=>/[\u0600-\u06FF]/.test(s||'');
+const subOf=(k)=>k==='r0'?'ara':k==='r1'?'eng':k[0]==='r'&&/^r\d+$/.test(k)?(isAr(S.plan.morn.books[+k.slice(1)])?'ara':'eng'):k;
+const bkT=(i)=>{const b=S.plan.morn.books[i]||'';return `<bdi${isAr(b)?' lang="ar"':''}>${esc(b)}</bdi>`};
+const curBook=()=>{const q=S.plan.morn.q;return q.order.find(i=>!q.fin[i])??-1};
+const nextBook=()=>{const q=S.plan.morn.q,c=curBook();return q.order.find(i=>!q.fin[i]&&i!==c)??-1};
+function bookSecs(i){let t=0;for(const d in S.time.days)t+=S.time.days[d]['r'+i]||0;const r=S.time.run;if(r&&r.k==='r'+i)t+=runSecs();return t}
+function rSecs(d){const o=S.time.days[d]||{};let t=0;for(const k in o)if(/^r\d+$/.test(k))t+=o[k];return t}
 function dayTotal(d,sub){const o=S.time.days[d]||{};let t=0;for(const k in o)if(!sub||subOf(k)===sub)t+=o[k];const r=S.time.run;if(r&&r.d===d&&(!sub||subOf(r.k)===sub))t+=runSecs();return t}
 function stopRun(){const r=S.time.run;if(!r)return;const x=runSecs(),day=S.time.days[r.d]||(S.time.days[r.d]={});day[r.k]=(day[r.k]||0)+x;S.time.run=null;
- if(r.k[0]==='r'&&S.plan.morn){S.plan.morn.mb[r.d]=+r.k.slice(1);S.plan.done[r.d+':m']=Math.max(1,Math.round((secs(r.d,'r0')+secs(r.d,'r1'))/60))}
+ if(r.k[0]==='r'&&S.plan.morn){S.plan.morn.mb[r.d]=+r.k.slice(1);S.plan.done[r.d+':m']=Math.max(1,Math.round(rSecs(r.d)/60))}
  else for(const p of planFor(r.d))if(p.id===r.k&&secs(r.d,r.k)>=p.min*60)S.plan.done[r.d+':'+p.i]=p.min;
  const old=addD(TODAY,-400);for(const k in S.time.days)if(k<old)delete S.time.days[k]}
 function startRun(k){stopRun();S.time.run={k,d:TODAY,t0:Date.now()}}
@@ -421,7 +428,13 @@ function mornHTML(t){
  if(!t)return '';const m=S.plan.morn,on=!!S.plan.done[TODAY+':m'];
  const tally=m.books.map((b,i)=>[b,Object.values(m.mb).filter(v=>v===i).length]);
  return `<div class="ses morn${on?' on':''}" style="--c:${MORNC}"><div class="sesw"><b>Morning reading</b><span class="num">${hhmm(t.fajr)} – ${hhmm(t.rise)}</span><span class="mt">Fajr to sunrise · ${hm(t.min)} · <label class="vh" for="mcity">City</label><select id="mcity" data-city>${Object.keys(CITIES).map(c=>`<option${c===m.city?' selected':''}>${c}</option>`).join('')}</select></span>${tally.some(x=>x[1])?`<span class="mt">${tally.filter(x=>x[1]).map(([b,n])=>`<bdi lang="ar">${esc(b)}</bdi>: ${n} ${n===1?'morning':'mornings'}`).join(' · ')}</span>`:''}</div>
- <div class="bks"><span class="mt">Start the stopwatch for the book you are reading</span>${m.books.map((b,i)=>`<div class="bk"><bdi lang="ar">${esc(b)}</bdi><span class="mt"><span data-tick="r${i}" data-fmt="hm">${hmS(liveS(TODAY,'r'+i))}</span> today</span>${tbtn('r'+i)}</div>`).join('')}</div></div>`;
+ ${bookHTML()}</div>`;
+}
+function bookHTML(){
+ const m=S.plan.morn,q=m.q,c=curBook(),n=nextBook(),fin=q.order.filter(i=>q.fin[i]);
+ const done=fin.length?`<span class="mt bkfin">Finished: ${fin.map(i=>`${bkT(i)} <small>${fmt(q.fin[i])}</small> <button class="lk" data-bkundo="${i}">Not finished</button>`).join(' · ')}</span>`:'';
+ if(c<0)return `<div class="bks"><span class="mt">${fin.length>1?'All your books are finished.':'Your book is finished.'} Add the next one to keep the morning slot going.</span><div class="bk bkadd"><label class="vh" for="bkadd">Next book</label><input id="bkadd" placeholder="Next book" dir="auto"><button class="pri" data-bkadd>Add</button></div>${done}</div>`;
+ return `<div class="bks"><span class="mt">Reading now, one book at a time</span><div class="bk cur"><div class="bki">${bkT(c)}<span class="mt"><span data-tick="r${c}" data-fmt="hm">${hmS(liveS(TODAY,'r'+c))}</span> today · <span data-tick="r${c}" data-tot="${c}" data-fmt="hm">${hmS(bookSecs(c))}</span> in all</span></div><div class="bkb">${tbtn('r'+c)}<button class="sm" data-bkfin="${c}" title="Marks this book finished and moves to the next one">Finished</button></div></div>${n>=0?`<span class="mt">Up next: ${bkT(n)} <button class="lk" data-bkswap="${n}">Read this one first</button></span>`:''}${done}</div>`;
 }
 function mornLine(d){const t=mornT(d);return t?`<i style="--c:${MORNC}">Reading <small>${hhmm(t.fajr)}–${hhmm(t.rise)}</small></i>`:''}
 function planHTML(){
@@ -443,7 +456,7 @@ function timeHTML(){
  <div class="bars" role="img" aria-label="Time studied on each of the last 7 days: ${days.map((d,i)=>DAYN[D(d).getDay()]+' '+hmS(tot[i])).join(', ')}">${days.map((d,i)=>`<div class="bc" title="${DAYN[D(d).getDay()]} ${D(d).getDate()}: ${hmS(tot[i])}"><small class="num">${tot[i]>=60?(tot[i]/3600).toFixed(1)+'h':''}</small><div class="bw"><div class="bs" style="height:${tot[i]/mx*100}%">${S.subjects.map(x=>{const v=dayTotal(d,x.id);return v?`<i style="background:${x.color};flex:${v}"></i>`:''}).join('')}</div></div><span>${i===6?'Today':DAYN[D(d).getDay()]}</span></div>`).join('')}</div>
  <ul class="tl">${S.subjects.map(x=>{const w=days.reduce((a,d)=>a+dayTotal(d,x.id),0);return `<li><i style="background:${x.color}"></i><span class="tn">${esc(sh(x.id))}</span><span class="tv"><span data-tick="${x.id}" data-agg data-fmt="hm">${hmS(dayTotal(TODAY,x.id))}</span> today<small>${hmS(w)} in 7 days</small></span>${tbtn(x.id,'sm')}</li>`}).join('')}</ul></section>`;
 }
-setInterval(()=>{if(!S.time||!S.time.run)return;const r=S.time.run;document.querySelectorAll('[data-tick]').forEach(el=>{const k=el.dataset.tick,v=el.dataset.agg!==undefined?dayTotal(TODAY,k):el.closest('.trun')?liveS(r.d,k):liveS(TODAY,k);el.textContent=el.dataset.fmt==='hm'?hmS(v):clock(v)});document.querySelectorAll('[data-bar]').forEach(el=>{el.style.width=Math.min(100,liveS(TODAY,el.dataset.bar)/(+el.dataset.of*60)*100)+'%'})},1000);
+setInterval(()=>{if(!S.time||!S.time.run)return;const r=S.time.run;document.querySelectorAll('[data-tick]').forEach(el=>{const k=el.dataset.tick,v=el.dataset.tot!==undefined?bookSecs(+el.dataset.tot):el.dataset.agg!==undefined?dayTotal(TODAY,k):el.closest('.trun')?liveS(r.d,k):liveS(TODAY,k);el.textContent=el.dataset.fmt==='hm'?hmS(v):clock(v)});document.querySelectorAll('[data-bar]').forEach(el=>{el.style.width=Math.min(100,liveS(TODAY,el.dataset.bar)/(+el.dataset.of*60)*100)+'%'})},1000);
 function today(){
  const due=allDue(),soon=due.filter(x=>diff(x.d,TODAY)<=21),later=due.length-soon.length,rev=topicsDue(),q=quiet();
  const ck=S.lastCheck?diff(TODAY,S.lastCheck):null;
@@ -812,6 +825,10 @@ document.addEventListener('click',e=>{
  else if(d.morn!==undefined){const k=TODAY+':m',m=S.plan.morn,i=+d.morn;if(S.plan.done[k]&&m.mb[TODAY]===i){delete S.plan.done[k];delete m.mb[TODAY]}else{const t=mornT(TODAY);S.plan.done[k]=t?t.min:60;m.mb[TODAY]=i}const old=addD(TODAY,-400);for(const x in m.mb)if(x<old)delete m.mb[x];save();render()}
  else if(d.tstart){startRun(d.tstart);save();render()}
  else if(d.tstop!==undefined){stopRun();save();render()}
+ else if(d.bkfin!==undefined){const r=S.time.run;if(r&&r.k[0]==='r')stopRun();S.plan.morn.q.fin[+d.bkfin]=TODAY;save();render()}
+ else if(d.bkundo!==undefined){const q=S.plan.morn.q,i=+d.bkundo;delete q.fin[i];q.order=[i,...q.order.filter(x=>x!==i)];save();render()}
+ else if(d.bkswap!==undefined){const r=S.time.run;if(r&&r.k[0]==='r')stopRun();const q=S.plan.morn.q,i=+d.bkswap;q.order=[i,...q.order.filter(x=>x!==i)];save();render()}
+ else if(d.bkadd!==undefined){const el=document.getElementById('bkadd'),v=(el&&el.value||'').trim();if(!v){el&&el.focus();return}const m=S.plan.morn;m.books.push(v);m.q.order.push(m.books.length-1);save();render()}
  else if(d.planflip!==undefined){const p=S.plan.pairs[+d.planflip];p.off=p.off?0:1;save();render()}
  else if(b.id==='ckbtn')openCheck();
 });
