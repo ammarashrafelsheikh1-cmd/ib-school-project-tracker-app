@@ -457,6 +457,7 @@
 
     /* ---------- selecting with mouse, touch or browser caret ---------- */
 
+    var byMouse = false;
     function check() {
       clearTimeout(timer);
       if (destroyed || mouseDown || inPop || (pop && pop.mode === "edit")) return;
@@ -470,6 +471,15 @@
       if (key === dismissed) return;
       dismissed = "";
       if (pop && pop.s === sel.s && pop.e === sel.e) return;
+      // Highlighter pen on: a mouse selection is marked at once. Touch and keyboard selections are still being adjusted, so they get the toolbar.
+      var pen = byMouse && opts.pen && opts.pen();
+      byMouse = false;
+      if (pen) {
+        if (pop) close();
+        document.getSelection().removeAllRanges();
+        add(sel.s, sel.e, pen);
+        return;
+      }
       openSelect(sel);
     }
 
@@ -491,6 +501,7 @@
       mouseDown = false;
       // Let the click on a popover button run first.
       setTimeout(function () { inPop = false; }, 0);
+      byMouse = was && !touch;
       if (was) { clearTimeout(timer); timer = setTimeout(check, 30); }
     }
     function onClick(ev) {

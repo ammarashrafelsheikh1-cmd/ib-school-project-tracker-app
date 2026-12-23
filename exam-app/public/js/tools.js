@@ -363,12 +363,12 @@
   function help(extra) {
     var mod = /Mac|iP(hone|ad|od)/.test(navigator.platform || "") ? "Cmd" : "Ctrl";
     var tools = [
-      ["Highlights", "Select words in the text to colour them, underline them or add a note. Choose a highlight to change or remove it."],
+      ["Highlights", "Select words to colour them, underline them or add a note. Or turn the highlighter on and drag over words to mark them straight away. Choose a highlight to change or remove it."],
       ["Line reader", "Shows a few lines at a time and dims the rest. Move it and resize it with the buttons underneath."],
       ["Planning notes", "A place to plan. Notes are saved with your exam but are not part of your answer."],
       ["Text size and look", "Make the text larger or smaller, and choose a light, cream or dark screen."],
       ["Divider", "Drag it to give more space to the text or to your writing. Its buttons show only one side."],
-      ["Copy and paste", "You can paste text you copied inside this exam. Text from anywhere else is blocked and recorded for your teacher."],
+      ["Copy and paste", "You can paste text you copied inside this exam. Text from anywhere else is blocked" + (document.body.dataset.mode === "practice" ? "." : " and recorded for your teacher.")],
       ["Special characters", "Accents, punctuation and letters that may be missing from your keyboard."],
       ["Word count", "Updates as you write. Choose Hide if you find it distracting."]
     ];

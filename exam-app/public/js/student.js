@@ -124,6 +124,7 @@
 
   /* ---------- page frame for everything except the exam itself ---------- */
 
+  var LEGAL_PRACTICE = "This is practice, not a real exam. Exam Room is not affiliated with or endorsed by the International Baccalaureate.";
   function page(cls) {
     var main = el("main", { class: "st-page " + (cls || "") });
     for (var i = 1; i < arguments.length; i++) if (arguments[i]) main.appendChild(arguments[i]);
@@ -132,7 +133,7 @@
         practice ? el("span", { class: "st-tag", text: "Practice" }) : null),
       main,
       el("footer", { class: "st-legal", text: practice
-        ? "This is practice, not a real exam. Exam Room is not affiliated with or endorsed by the International Baccalaureate."
+        ? LEGAL_PRACTICE
         : "Exam Room is for school mocks and class tests. It is not affiliated with or endorsed by the International Baccalaureate." }));
   }
   function heading(text) { return el("h1", { tabindex: "-1", dir: "auto", text: text }); }
@@ -199,45 +200,79 @@
 
   /* ---------- practice: choose a paper ---------- */
 
+  // A small drawing of the exam screen for the practice front page.
+  function preview() {
+    function bars(l) { return l.map(function (w) { return el("i", { style: { width: w + "%" } }); }); }
+    return el("div", { class: "st-shot", "aria-hidden": "true" },
+      el("div", { class: "st-shot-top" }, el("b", { text: "Paper 1" }), el("strong", { text: "1:14:05" }), el("span", {}, el("i"), el("i"), el("i"))),
+      el("div", { class: "st-shot-mid" },
+        el("div", { class: "st-shot-text" }, el("b", { text: "Closing time on Station Road" }),
+          el("p", {}, "On Saturday it will close. A notice in the window, ", el("mark", { text: "handwritten in green ink" }), ", thanks three generations of readers."),
+          el("p", {}, "A bookshop is ", el("mark", { class: "b", text: "not a warehouse with a till" }), "."), bars([96, 88, 60])),
+        el("div", { class: "st-shot-write" }, el("b", { text: "Question 1" }),
+          el("p", { class: "ask", text: "How does the writer convey her attitude towards the closure?" }),
+          el("p", { class: "ans" }, "The green ink makes the notice personal, as if the shop itself were saying goodbye", el("u"))))
+      );
+  }
+  function langName(code) {
+    if (code === "en") return "English A";
+    if (code === "ar") return "Arabic A";
+    try { return new Intl.DisplayNames(["en"], { type: "language" }).of(code); } catch (e) { return "Other papers"; }
+  }
+  function openPaper(x, b, extra) {
+    b.disabled = true;
+    T.join({ examId: x.id, extraPercent: Number(extra) || 0, name: "" }).then(function (v) {
+      Exam.editor.forgetClips();
+      begin(v);
+    }).catch(function (err) {
+      if (window.console) console.error(err);
+      b.disabled = false;
+      U.toast("This paper could not be opened. Try again.", { kind: "error" });
+    });
+  }
   function showPapers() {
     var holder = el("div", { class: "st-papers" }, el("p", { class: "st-muted", text: "Loading papers" }));
-    var extra = el("select", { id: "extra", value: String(prefs.extra || 0), onchange: function () { prefs.extra = Number(extra.value); savePrefs(); } },
-      [["0", "None"], ["10", "10%"], ["25", "25%"], ["50", "50%"], ["100", "100%"]].map(function (o) { return el("option", { value: o[0], text: o[1] }); }));
-    show("papers", page("",
-      heading("Practice papers"),
-      el("p", { class: "st-lead", text: "Work through a paper on the same screen you will use in a school exam. Everything stays on this device and nothing is sent to a teacher." }),
-      el("div", { class: "field st-extra" }, el("label", { for: "extra", text: "Extra time" }), extra,
-        el("span", { class: "hint", text: "If you have an access arrangement, choose it here and the timer changes to match." })),
-      holder,
-      bundled ? null : el("p", { class: "st-aside" }, "Have an exam code? ", el("a", { href: "/", text: "Join an exam" }), ".")), "h1");
+    var tour = el("div", { class: "st-hero-go" });
+    var extra = el("select", { id: "extra", onchange: function () { prefs.extra = Number(extra.value); savePrefs(); } },
+      [["0", "No extra time"], ["10", "10% extra time"], ["25", "25% extra time"], ["50", "50% extra time"], ["100", "100% extra time"]].map(function (o) { return el("option", { value: o[0], text: o[1] }); }));
+    extra.value = String(prefs.extra || 0);
+    var main = el("main", { class: "st-home" },
+      el("section", { class: "st-hero" }, el("div", { class: "st-hero-in" },
+        el("div", {}, el("h1", { tabindex: "-1", text: "Practise your language papers on screen" }),
+          el("p", { text: "The same screen you will use in a school exam: read, highlight and write against the clock." }), tour),
+        preview())),
+      el("section", { class: "st-home-in" },
+        el("div", { class: "st-home-head" }, el("h2", { text: "Full papers" }), el("div", { class: "field" }, el("label", { class: "sr-only", for: "extra", text: "Extra time" }), extra)),
+        holder,
+        el("p", { class: "st-aside" }, "Your answers save on this device as you write, and nothing is sent to a teacher.",
+          bundled ? null : [" Have an exam code? ", el("a", { href: "/", text: "Join an exam" }), "."])));
+    show("papers", el("div", { class: "st-frame" },
+      el("header", { class: "st-brand" }, el("span", { class: "st-brand-name", text: "Exam Room" }), el("span", { class: "st-tag", text: "Practice" })), main,
+      el("footer", { class: "st-legal", text: LEGAL_PRACTICE })));
 
     T.list().then(function (list) {
-      // The short tour comes first: it is where a new student should start.
-      list = list.filter(function (x) { return x.id === "quick-tour"; }).concat(list.filter(function (x) { return x.id !== "quick-tour"; }));
       holder.textContent = "";
       if (!list.length) { holder.appendChild(el("p", { class: "st-muted", text: "There are no practice papers yet." })); return; }
-      holder.appendChild(el("ul", { class: "st-paper-list" }, list.map(function (x) {
-        var facts = [plural(x.minutes, "minute")];
-        if (x.readingMinutes) facts.push(plural(x.readingMinutes, "minute") + " reading time");
-        if (x.choose) facts.push("answer " + x.choose + " of " + x.partCount);
-        return el("li", { class: "st-paper" },
-          el("div", { class: "st-paper-text" },
-            el("h2", {}, el("bdi", { lang: x.lang, text: x.title })),
-            x.subject ? el("p", {}, el("bdi", { lang: x.lang, text: x.subject })) : null,
-            el("p", { class: "st-muted", text: facts.join(", ") })),
-          btn("Start", "primary", function (e) {
-            var b = e.currentTarget;
-            b.disabled = true;
-            T.join({ examId: x.id, extraPercent: Number(extra.value) || 0, name: "" }).then(function (v) {
-              Exam.editor.forgetClips();
-              begin(v);
-            }).catch(function (err) {
-              if (window.console) console.error(err);
-              b.disabled = false;
-              U.toast("This paper could not be opened. Try again.", { kind: "error" });
-            });
-          }, { "aria-label": "Start " + x.title }));
-      })));
+      var groups = {};
+      list.forEach(function (x) {
+        if (x.id === "quick-tour") {
+          tour.append(btn("Start the quick tour", "primary", function (e) { openPaper(x, e.currentTarget, extra.value); }, { "aria-label": "Start " + x.title }),
+            el("span", { text: plural(x.minutes, "minute") + ", short text, four questions" }));
+          return;
+        }
+        (groups[x.lang] = groups[x.lang] || []).push(x);
+      });
+      Object.keys(groups).sort(function (a, b) { return (b === "en") - (a === "en") || a.localeCompare(b); }).forEach(function (g) {
+        holder.appendChild(el("section", { class: "st-group" }, el("h3", { text: langName(g) }),
+          el("ul", { class: "st-paper-list" }, groups[g].map(function (x) {
+            var h = Math.floor(x.minutes / 60), m = x.minutes % 60;
+            var facts = [(h ? h + " h" : "") + (h && m ? " " : "") + (m ? m + " min" : "")];
+            if (x.choose) facts.push("answer " + x.choose + " of " + x.partCount); else if (x.partCount > 1) facts.push(x.partCount === 2 ? "answer both texts" : "answer all " + x.partCount);
+            return el("li", {}, el("button", { type: "button", class: "st-paper", "aria-label": "Start " + x.title, onclick: function (e) { openPaper(x, e.currentTarget, extra.value); } },
+              el("span", { class: "st-paper-text" }, el("bdi", { class: "st-paper-name", lang: x.lang, text: x.title }), el("span", { class: "st-muted", text: facts.join(", ") })),
+              el("span", { class: "st-paper-go", "aria-hidden": "true", text: "Start" })));
+          }))));
+      });
     }).catch(function () {
       holder.replaceChildren(el("p", { class: "st-problem", role: "alert", text: "The papers could not be loaded." }), btn("Try again", "", showPapers));
     });
@@ -266,7 +301,7 @@
   function drawLobbyChecks() {
     var ul = U.$("#st-checks");
     if (!ul) return;
-    var wide = window.innerWidth >= 760, online = net.connection !== "offline", store = storageWorks(), key = [wide, online, store].join();
+    var wide = window.innerWidth >= 680, online = net.connection !== "offline", store = storageWorks(), key = [wide, online, store].join();
     if (ul.firstChild && key === checksKey) return;
     checksKey = key;
     ul.replaceChildren(
@@ -301,11 +336,11 @@
     var at = 0;
     var reviewing = false;
     var srcPanes = {}, qPanes = {}, annotations = [];
-    var narrow = window.matchMedia("(max-width: 759.98px)");
+    var narrow = window.matchMedia("(max-width: 679.98px)");
     var tab = "text";
     var timerHidden = !!prefs.timerHidden;
     var lastPhase = "", warned = false, lastTime = "";
-    var openMenu = null;
+    var openMenu = null, skipped = false;
 
     var known = qs.map(function (x) { return x.part.id; }).indexOf(work.current);
     if (known > 0) at = known;
@@ -328,14 +363,15 @@
     var toolsBtn = el("button", { type: "button", class: "st-tool st-tools-toggle", "aria-expanded": "false", "aria-controls": "st-tools",
       onclick: function () { menu(toolsBox, toolsBtn); } }, icon("tools"), el("span", { text: "Tools" }));
     function tool(name, label, fn, attrs) {
-      var b = el("button", Object.assign({ type: "button", class: "st-tool", onclick: function () {
-        if (openMenu && openMenu.box === toolsBox && b !== displayBtn) closeMenu(true);
+      var b = el("button", Object.assign({ type: "button", class: "st-tool", title: label, onclick: function () {
+        if (openMenu && openMenu.box === toolsBox && b !== displayBtn && b !== penBtn) closeMenu(true);
         fn();
       } }, attrs || {}), icon(name), el("span", { text: label }));
       toolsBox.appendChild(b);
       return b;
     }
-    tool("highlight", "Highlight", highlightHelp);
+    var pen = "";
+    var penBtn = tool("highlight", "Highlight", function () { if (pen) setPen(""); else { drawPens(); menu(penBox, penBtn); } }, { "aria-pressed": "false", "aria-expanded": "false" });
     var readerBtn = tool("reader", "Line reader", function () { if (narrow.matches) setTab("text"); reader.toggle(); }, { "aria-pressed": "false" });
     var notesBtn = tool("notes", "Notes", function () { planner.toggle(); }, { "aria-pressed": "false" });
     var displayBtn = tool("display", "Display", function () { menu(displayBox, displayBtn); }, { "aria-expanded": "false" });
@@ -354,16 +390,18 @@
     var displayBox = el("div", { class: "st-pop st-display", hidden: true, role: "group", "aria-label": "Display" },
       el("h2", { text: "Text size" }), size.el, el("h2", { text: "Colours" }), look.el);
 
+    var penBox = el("div", { class: "st-pop st-display st-pens", hidden: true, role: "group", "aria-label": "Highlighter" });
+
     var top = el("header", { class: "st-top" },
       el("div", { class: "st-top-l" },
         el("h1", { class: "st-title", title: ex.title, dir: ex.dir }, el("bdi", { lang: ex.lang, text: ex.title })),
         el("div", { class: "st-sub" }, practice ? el("span", { class: "st-tag", text: "Practice" }) : null, dirBtn)),
       timer,
-      el("div", { class: "st-top-r" }, toolsBtn, toolsBox, displayBox));
+      el("div", { class: "st-top-r" }, toolsBtn, toolsBox, displayBox, penBox));
 
     /* notices under the bar */
     var banner = el("div", { class: "st-banner", hidden: true }, el("p", { text: "You can read, highlight and add notes to the text. Typing opens when reading time ends." }),
-      practice ? btn("Start writing now", "", function () { T.finishReading(); tick(); }) : null);
+      practice ? btn("Start writing now", "", function () { skipped = true; T.finishReading(); tick(); setTab("write"); var ed = qPanes[qs[at].q.id].editor; if (ed) ed.focus(); }) : null);
     var fsNotice = el("div", { class: "st-banner st-warn", hidden: true },
       el("p", { text: "You are not in full screen. Your teacher can see this." }), btn("Return to full screen", "", enterFull));
 
@@ -371,7 +409,7 @@
     function makeTab(name, label) {
       return el("button", { type: "button", class: "st-tab", role: "tab", id: "st-tab-" + name, "aria-controls": name === "text" ? "st-src" : "st-write", text: label, onclick: function () { setTab(name); } });
     }
-    var tabText = makeTab("text", "Text"), tabWrite = makeTab("write", "Write");
+    var tabText = makeTab("text", "Text"), tabWrite = makeTab("write", "Answer");
     var tabs = el("div", { class: "st-tabs", role: "tablist", "aria-label": "Show", onkeydown: function (e) {
       if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
       setTab(tab === "text" ? "write" : "text");
@@ -449,23 +487,30 @@
       else body.appendChild(el("p", { text: ex.choose ? "Answer " + ex.choose + " of the " + ex.parts.length + " choices." : "Answer all the questions." }));
       U.dialog({ title: "Directions", body: body, actions: [{ label: "Close", value: null, primary: true }] });
     }
-    function highlightHelp() {
+    /* the highlighter pen: with a colour on, dragging over words marks them at once */
+    var PENS = [["yellow", "Yellow"], ["blue", "Blue"], ["pink", "Pink"], ["underline", "Underline"]];
+    function setPen(p) {
+      pen = p;
+      penBtn.setAttribute("aria-pressed", String(!!p));
+      penBtn.lastChild.textContent = penBtn.title = p ? "Stop" : "Highlight";
+      if (p) root.dataset.pen = p; else delete root.dataset.pen;
+      say(p ? "Highlighter on." : "Highlighter off.");
+    }
+    function drawPens() {
       var x = qs[at], n = (work.highlights[x.part.id + ":source"] || []).length + (work.highlights[x.q.id + ":prompt"] || []).length;
-      var actions = [{ label: "Close", value: null, primary: true }];
-      if (n && !reviewing) actions.unshift({ label: "Clear highlights here", value: "clear" });
-      U.dialog({
-        title: "Highlighting and notes",
-        body: "Select any words in the text or the question. A small bar opens where you can pick a colour, underline or add a note.\n" +
-          "Select a highlight again to change its colour, edit its note or remove it.",
-        actions: actions
-      }).then(function (v) {
-        if (v !== "clear") return;
-        U.dialog({ title: "Clear the highlights here?", body: "This removes " + plural(n, "highlight") + ", with any notes, from this text and question.",
-          actions: [{ label: "Keep them", value: false }, { label: "Clear", value: true, danger: true }] }).then(function (ok) {
-          if (!ok || finishing) return;
-          if (srcPanes[x.part.id]) srcPanes[x.part.id].notes.clear();
-          qPanes[x.q.id].notes.clear();
-        });
+      penBox.replaceChildren(el("h2", { text: "Highlighter" }),
+        el("div", { class: "st-pen-row" }, PENS.map(function (p) {
+          return el("button", { type: "button", class: "st-pen " + p[0], onclick: function () { closeMenu(); if (narrow.matches && hasSource(x.part)) setTab("text"); setPen(p[0]); } }, el("span", { "aria-hidden": "true", text: "Aa" }), p[1]);
+        })),
+        el("p", { class: "st-muted", text: "Pick one, then drag over words. You can also select words at any time to highlight them or add a note." }));
+      if (n && !reviewing) penBox.appendChild(btn("Clear highlights here", "st-wide", function () { closeMenu(); clearHighlights(x, n); }));
+    }
+    function clearHighlights(x, n) {
+      U.dialog({ title: "Clear the highlights here?", body: "This removes " + plural(n, "highlight") + ", with any notes, from this text and question.",
+        actions: [{ label: "Keep them", value: false }, { label: "Clear", value: true, danger: true }] }).then(function (ok) {
+        if (!ok || finishing) return;
+        if (srcPanes[x.part.id]) srcPanes[x.part.id].notes.clear();
+        qPanes[x.q.id].notes.clear();
       });
     }
 
@@ -474,7 +519,8 @@
       var a = Exam.annotate.attach(node, {
         get: function () { return work.highlights[key] || []; },
         set: function (l) { if (l.length) work.highlights[key] = l; else delete work.highlights[key]; edited(); },
-        enabled: function () { return !finishing && !clock().paused; }
+        enabled: function () { return !finishing && !clock().paused; },
+        pen: function () { return pen; }
       });
       annotations.push(a);
       return a;
@@ -512,13 +558,16 @@
       var pane = { top: 0, editor: null, drawChoose: function () {} };
       var choose = null;
       if (ex.choose) {
-        var chooseText = el("p", {}), chooseBtn = btn("", "", function () { toggleChoice(p); });
-        choose = el("div", { class: "st-choose", dir: "ltr" }, chooseBtn, chooseText);
+        var chooseText = el("p", { class: "st-choose", dir: "ltr" }), chooseBtn = btn("", "st-choose-btn", function () { toggleChoice(p); });
+        choose = chooseText;
+        pane.chooseBtn = chooseBtn;
         pane.drawChoose = function () {
           var on = isChosen(p.id), full = work.chosen.length >= ex.choose;
-          chooseBtn.textContent = on ? "Chosen" : "Choose this question";
+          chooseBtn.replaceChildren(on ? "Chosen" : "Choose", el("span", { text: on ? "" : " this question" }));
           chooseBtn.setAttribute("aria-pressed", String(on));
-          chooseText.textContent = on ? "This one will be marked." : full ? "Not chosen. Writing here is kept but not marked." : "Answer " + ex.choose + " of " + ex.parts.length + ".";
+          chooseBtn.title = on ? "This question will be marked" : "Answer " + ex.choose + " of " + ex.parts.length;
+          chooseText.textContent = "Not chosen. Writing here is kept but not marked.";
+          chooseText.hidden = on || !full;
         };
         pane.drawChoose();
       }
@@ -535,7 +584,7 @@
       }
       pane.el = el("div", { class: "st-q" + (q.type === "mc" || q.type === "short" ? "" : " st-q-essay"), dir: dir, hidden: true },
         el("div", { class: "st-q-head", dir: "ltr" },
-          el("h2", { tabindex: "-1", text: x.label }), q.marks ? el("span", { class: "st-marks", text: plural(q.marks, "mark") }) : null, flag),
+          el("h2", { tabindex: "-1", text: x.label }), q.marks ? el("span", { class: "st-marks", text: plural(q.marks, "mark") }) : null, el("span", { class: "st-q-acts" }, pane.chooseBtn, flag)),
         el("div", { class: "st-q-ask" }, ex.parts.length > 1 && !hasSource(p) && p.title && p.title !== x.label ? el("p", { class: "st-part-title", lang: lang, text: p.title }) : null, prompt, choose),
         el("div", { class: "st-answer" }, answer));
       write.appendChild(pane.el);
@@ -610,7 +659,7 @@
       if (!ex.choose || isChosen(p.id) || work.chosen.length >= ex.choose) return;
       work.chosen.push(p.id);
       chooseChanged();
-      U.toast("You started writing, so this question is now chosen.");
+      say("You started writing, so this question is now chosen.");
     }
     function toggleChoice(p) {
       if (finishing) return;
@@ -755,7 +804,7 @@
             el("span", { class: "st-row-n", text: x.label }),
             el("span", { class: "st-row-p", dir: dirOf(ex, x.part), lang: langOf(ex, x.part), text: shortPrompt(x.q, 150) }),
             el("span", { class: "st-row-s" },
-              el("span", { class: done ? "" : "st-none", text: !done ? "No answer" : x.q.type === "mc" ? "Answered" : plural(U.countWords(work.answers[x.q.id]), "word") }),
+              el("span", { class: done || !isChosen(x.part.id) ? "" : "st-none", text: !done ? "No answer" : x.q.type === "mc" ? "Answered" : plural(U.countWords(work.answers[x.q.id]), "word") }),
               ex.choose ? el("span", { class: isChosen(x.part.id) ? "st-tag" : "st-muted", text: isChosen(x.part.id) ? "Chosen" : "Not chosen" }) : null,
               work.flags[x.q.id] ? el("span", { class: "st-flagged" }, icon("flag"), "Flagged") : null)));
         })),
@@ -833,7 +882,7 @@
         banner.hidden = writing;
         timeLabel.textContent = writing ? "Time left" : "Reading time";
         applyLock();
-        if (from === "reading" && writing) U.toast("Reading time has ended. You can write now.");
+        if (from === "reading" && writing && !skipped) U.toast("Reading time has ended. You can write now.");
       }
       if (last && !warned) { warned = true; U.toast("Five minutes left."); }
       else if (writing && !last) warned = false; // the teacher can add time
@@ -850,6 +899,7 @@
 
     function onKey(e) {
       if (finishing || e.defaultPrevented || U.$(".dialog-backdrop")) return;
+      if (e.key === "Escape" && pen && !openMenu) setPen("");
       if (e.key === "Escape" && openMenu) { e.preventDefault(); closeMenu(true); return; }
       if (!e.altKey || e.ctrlKey || e.metaKey || clock().paused) return;
       if (e.key === "PageDown") { e.preventDefault(); if (!reviewing) next.click(); }
@@ -981,7 +1031,8 @@
   }
   function copyButtons(box) {
     box.appendChild(btn("Copy answers", "", function () { copyText(answersText()); }));
-    box.appendChild(btn("Download answers", "", function () { download(answersText()); }));
+    // An embedded page (a preview frame) cannot save files, so only the copy button is offered there.
+    if (window.self === window.top) box.appendChild(btn("Download answers", "", function () { download(answersText()); }));
   }
 
   function showDone(status) {

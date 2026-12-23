@@ -91,6 +91,7 @@ version is kept beside it.
 If the server computer restarts, start the server again. Students' pages reconnect, and the clock counts the time that
 passed, so pause the session and add minutes if the class lost time.
 
+On a shared device, work the server never confirmed stays in that browser for up to 14 days so it can still be sent.
 Work saved only on a device is lost if that device is reset or its browser data is cleared before it reconnects.
 
 ## What it cannot do
