@@ -1,0 +1,61 @@
+{
+  "id": "quick-tour",
+  "title": "Quick tour of the exam screen",
+  "subject": "Learning the tools",
+  "lang": "en",
+  "dir": "ltr",
+  "readingMinutes": 1,
+  "minutes": 10,
+  "choose": null,
+  "instructions": "This short paper is for learning how the screen works. It is not a test of your English.\nIn the first minute you can read and highlight, but you cannot type. After that, answer all four questions.\nTry the tools as you go: highlight a phrase, add a note to it, move the line reader, flag a question and come back to it from the question list at the bottom.",
+  "practice": true,
+  "parts": [
+    {
+      "id": "p1",
+      "title": "The bench",
+      "source": "## The bench by gate four\n*A short piece from a school magazine*\nThere is a bench by gate four that nobody chose. It was meant for the new library, but the lorry came on a Friday, the caretaker had gone home, and the driver left it where he stood.\nThat was nine years ago. Since then it has been a bus stop, a dining table, a stage for one very short play and the place where people wait when they do not want to look as if they are waiting.\n> Someone has scratched a line into the wood:\n> *sit down, you have time.*\nLast week a notice said that the bench would be moved at last. By lunch there were forty people sitting on it, in front of it and, in one case, underneath it.\nThe notice has gone. The bench has not.",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "mc",
+          "prompt": "Why was the bench left by gate four?",
+          "marks": 1,
+          "options": [
+            "The students asked for it to be there",
+            "It arrived when nobody was there to receive it",
+            "The library had no room for it",
+            "It was needed for a play"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "q2",
+          "type": "mc",
+          "prompt": "What does the last line, \"The notice has gone. The bench has not.\", suggest?",
+          "marks": 1,
+          "options": [
+            "The bench was moved overnight",
+            "The notice was put up by mistake",
+            "The students got their way",
+            "Nobody read the notice"
+          ],
+          "answer": 2
+        },
+        {
+          "id": "q3",
+          "type": "short",
+          "prompt": "Find a phrase that treats the bench as more than a piece of furniture. Quote it and explain its effect in a sentence or two.",
+          "marks": 3,
+          "wordGuide": "About 40 words"
+        },
+        {
+          "id": "q4",
+          "type": "essay",
+          "prompt": "How does the writer make an ordinary object matter to the reader?\nWrite one or two paragraphs. Try copying a phrase from the text into your answer.",
+          "marks": 10,
+          "wordGuide": "100 to 150 words"
+        }
+      ]
+    }
+  ]
+}

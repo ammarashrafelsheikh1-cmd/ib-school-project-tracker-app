@@ -1,0 +1,13 @@
+{
+  "name": "exam-room",
+  "version": "1.0.0",
+  "private": true,
+  "description": "On-screen exam app for school language papers",
+  "main": "server.js",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test \"test/*.test.js\"",
+    "build:practice": "node tools/build-practice.js"
+  }
+}

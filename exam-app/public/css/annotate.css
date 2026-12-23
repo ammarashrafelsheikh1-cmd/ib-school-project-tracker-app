@@ -1,0 +1,193 @@
+/* Rendered passages and prompts (markup.js), highlights and the highlight popover (annotate.js). */
+
+/* ---------- reading text ---------- */
+
+.an-text {
+  font-family: var(--font-read, Charter, "Iowan Old Style", Georgia, serif);
+  font-size: calc(1.125rem * var(--read-scale, 1));
+  line-height: 1.6;
+  color: var(--ink);
+  max-width: 42em;
+  text-align: start;
+  overflow-wrap: break-word;
+}
+.an-text:dir(rtl), .an-text[dir="rtl"] {
+  font-size: calc(1.3125rem * var(--read-scale, 1));
+  line-height: 2;
+}
+.an-text:lang(ar), .an-text:lang(fa), .an-text:lang(ur), .an-text [dir="rtl"] {
+  font-family: var(--font-arabic, "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", "Segoe UI", serif);
+}
+.an-text > * { margin: 0 0 .85em; }
+/* An English quotation inside an Arabic text: Latin type at its own size. */
+.an-text:lang(ar) > [dir="ltr"] { font-family: var(--font-read, Georgia, serif); font-size: .875em; line-height: 1.65; }
+.an-text > :last-child { margin-bottom: 0; }
+.an-text strong { font-weight: 700; }
+.an-text em { font-style: italic; }
+/* Arabic type has no italic, so emphasis changes face: a plain sans against the Naskh. */
+.an-text em.an-em-ar { font-style: normal; font-family: "Noto Sans Arabic", "Noto Kufi Arabic", "Segoe UI", Tahoma, sans-serif; font-size: .92em; }
+
+.an-text > .an-heading {
+  font-family: inherit;
+  font-size: 1.2em;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 1.4em 0 .5em;
+  text-wrap: balance;
+}
+.an-text:dir(rtl) > .an-heading, .an-text[dir="rtl"] > .an-heading { line-height: 1.7; }
+.an-text > .an-heading:first-child { margin-top: 0; }
+
+.an-list { padding-inline-start: 1.4em; list-style: disc; }
+.an-list > li + li { margin-top: .3em; }
+
+/* Verse keeps its lines; a line too long for the pane hangs, so it cannot be mistaken for a new one. */
+.an-verse { padding-inline-start: .75em; }
+.an-line { display: block; white-space: pre-wrap; padding-inline-start: 1.75em; text-indent: -1.75em; }
+
+/* A picture described in words. */
+.an-visual {
+  padding: .85em 1.1em;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius, 6px);
+  font-family: var(--font-ui, system-ui, sans-serif);
+  font-size: .9em;
+  line-height: 1.55;
+}
+.an-text:dir(rtl) > .an-visual, .an-text[dir="rtl"] > .an-visual { font-family: inherit; font-size: .95em; line-height: 1.85; }
+
+.an-figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: #fff;
+}
+
+/* ---------- highlights: nothing here may change the size of a line ---------- */
+
+.an-root { -webkit-touch-callout: none; }
+.an-root:focus-visible { outline-offset: 4px; }
+
+.an-mark { color: inherit; background: none; cursor: pointer; border-radius: 0; }
+.an-mark.an-yellow, .an-swatch.an-yellow { background: var(--hl-yellow, #ffe88a); color: var(--hl-ink, #16181d); }
+.an-mark.an-blue, .an-swatch.an-blue { background: var(--hl-blue, #b5dcff); color: var(--hl-ink, #16181d); }
+.an-mark.an-pink, .an-swatch.an-pink { background: var(--hl-pink, #ffc4dc); color: var(--hl-ink, #16181d); }
+.an-mark.an-underline, .an-swatch.an-underline {
+  text-decoration: underline 2px var(--brand);
+  text-decoration-skip-ink: none;
+  text-underline-offset: .22em;
+}
+.an-text:dir(rtl) .an-mark.an-underline, .an-text[dir="rtl"] .an-mark.an-underline { text-underline-offset: .42em; }
+.an-mark:focus-visible { outline: 3px solid var(--focus, #1a5fd0); outline-offset: 1px; }
+
+/* Note marker: an empty, zero-width anchor after the last letter, with the flag drawn above the line. */
+.an-pin { position: relative; cursor: pointer; user-select: none; -webkit-user-select: none; }
+.an-pin::before {
+  content: "";
+  position: absolute;
+  inset-inline-end: -6px;
+  bottom: calc(100% - .3em);
+  width: 13px;
+  height: 11px;
+  background: var(--brand);
+  border: 1px solid var(--bg);
+  border-radius: 3px 3px 3px 0;
+}
+.an-pin:dir(rtl)::before { border-radius: 3px 3px 0 3px; }
+/* A finger-sized target around the marker. */
+.an-pin::after { content: ""; position: absolute; inset-inline-end: -12px; bottom: calc(100% - .7em); width: 26px; height: 26px; }
+
+/* ---------- popover ---------- */
+
+.an-pop {
+  position: fixed;
+  z-index: 900;
+  left: 0;
+  top: 0;
+  background: var(--raised, #fff);
+  color: var(--ink);
+  border: 1px solid var(--line-strong, #878d96);
+  border-radius: var(--radius, 6px);
+  box-shadow: var(--shadow, 0 6px 24px rgba(22, 24, 29, .18));
+  font: 15px/1.4 var(--font-ui, system-ui, sans-serif);
+  touch-action: manipulation;
+}
+.an-pop-select { display: flex; flex-wrap: wrap; padding: 3px; }
+.an-pop-edit { width: 304px; padding: 6px 10px 10px; }
+.an-away { visibility: hidden; }
+.an-row { display: flex; flex-wrap: wrap; align-items: center; }
+.an-pop-edit .an-row { margin-inline: -4px; }
+.an-foot { justify-content: space-between; margin-top: 6px; }
+
+.an-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 4px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.an-btn:hover { background: var(--panel); }
+.an-btn:focus-visible { outline: 3px solid var(--focus, #1a5fd0); outline-offset: -3px; }
+.an-word { padding: 0 10px; font-weight: 550; }
+.an-done { color: var(--brand); }
+.an-danger { color: var(--flag); }
+.an-ask { flex: 1 1 100%; padding: 4px; }
+
+.an-swatch {
+  display: block;
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  font: 600 17px/27px var(--font-read, Georgia, serif);
+  text-align: center;
+}
+.an-btn[aria-pressed="true"] .an-swatch { box-shadow: 0 0 0 2px var(--raised, #fff), 0 0 0 4px var(--ink); }
+
+.an-field { display: block; margin-top: 4px; }
+.an-field > span { display: block; margin-bottom: 4px; font-weight: 550; }
+.an-note {
+  display: block;
+  width: 100%;
+  min-height: 84px;
+  max-height: 40vh;
+  resize: vertical;
+  padding: 8px 10px;
+  border: 1px solid var(--line-strong, #878d96);
+  border-radius: 4px;
+  background: var(--bg, #fff);
+  color: var(--ink);
+  /* 16px stops iOS zooming the page on focus. */
+  font: 16px/1.5 var(--font-ui, system-ui, sans-serif);
+}
+
+.an-hint {
+  position: fixed;
+  z-index: 890;
+  max-width: calc(100vw - 16px);
+  padding: 8px 12px;
+  border-radius: var(--radius, 6px);
+  background: var(--ink);
+  color: var(--bg);
+  font: 14px/1.4 var(--font-ui, system-ui, sans-serif);
+  pointer-events: none;
+}
+
+@media (forced-colors: active) {
+  .an-mark, .an-swatch, .an-pin::before { forced-color-adjust: none; }
+  .an-mark.an-underline, .an-swatch.an-underline { color: CanvasText; text-decoration-color: CanvasText; }
+  .an-mark:not(.an-underline), .an-swatch:not(.an-underline) { color: #16181d; }
+}
+@media print {
+  .an-pop, .an-hint { display: none; }
+  .an-mark { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

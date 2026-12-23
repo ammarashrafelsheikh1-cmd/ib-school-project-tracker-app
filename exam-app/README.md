@@ -1,0 +1,128 @@
+# Exam Room
+
+An on-screen exam app for language papers that a school runs on its own computer. Students join with a code, read a
+text beside a writing pane, highlight and make notes, and write against a timer. The teacher starts the exam, watches
+progress, and marks the answers afterwards.
+
+It is meant for mocks and class tests. It is not an official exam system: real IB exams run on the IB's own
+arrangements. It is not made by, approved by or connected with the IB or the College Board. The starter papers are
+original practice material with invented texts.
+
+## Start it
+
+You need one computer that stays on during the exam, and [Node.js](https://nodejs.org) version 22 or later on it.
+There is nothing else to install.
+
+1. Open a terminal in the `exam-app` folder.
+2. Run `node server.js`. The first time, it prints a teacher password. Write it down, because it is shown only once.
+3. Open the `/teacher` address it prints and sign in.
+
+Students open the other address it prints, for example `http://192.168.1.5:8080`, on the same school network. If their
+devices cannot reach it, the usual causes are the computer's firewall blocking port 8080 or a guest wifi that keeps
+devices apart.
+
+To choose your own password, set `TEACHER_PASSWORD` before starting. If the password is lost, stop the server and run
+`node server.js --reset-password`. `PORT`, `HOST` and `DATA_DIR` can be set in the same way as `TEACHER_PASSWORD`.
+
+## Run a session
+
+1. In Sessions, make a session and pick a paper. Changing the paper later does not change a session already made.
+2. Show the code on the projector. Students open the address and type the code, their name and their candidate number.
+3. Wait until everyone is in the list. Set extra time (10, 25, 50 or 100%) for students who have it.
+4. Press Start exam. Reading time comes first: students can highlight and make notes but cannot type answers.
+5. While they write, the list shows who is online, word counts and when each answer was last saved. You can pause, add
+   minutes, or end the session for everyone.
+6. When time is up the papers lock by themselves. Students can also submit early.
+7. Open a student to read the answers, give marks and comments, and see earlier versions. You can print one student or
+   the whole class, or download a CSV file for a spreadsheet.
+
+If a student has to change device, press "Let back in" beside their name. They join again with the same candidate number
+and carry on from the last saved work. The old device is signed out.
+
+The activity log records things such as leaving the window or trying to paste text from elsewhere. Treat it as a reason
+to ask, not as proof: a notification or a dead battery looks much the same.
+
+Try a full run with two devices before the first real mock. The practice page at `/practice` lets students learn the
+tools on their own, without a code. Nothing they write there reaches the teacher.
+
+## Write papers
+
+In Papers, make a new paper or duplicate a starter paper and change the copy. Starter papers cannot be edited. A paper
+has one or more parts, each with an optional source text and its questions, which can be essay, short answer or multiple
+choice. Set whether students answer every part or choose a number of them.
+
+Texts use a few marks:
+
+```
+## A heading
+**bold** and *italic*
+- a bullet point
+> a line of verse
+[A description of a picture, on a line of its own]
+```
+
+Each line is a paragraph. Images can be uploaded in the editor. For Arabic, choose the language and right-to-left
+direction, and the text moves to the right side of the screen. Make sure you have the right to use any text you copy in.
+
+Leave "practice" off for a paper you plan to use as a test. Practice papers are public to anyone who can open the site,
+and that includes the answers to multiple-choice questions.
+
+The starter papers were written as ordinary JSON files in `exams`, one file per paper.
+
+## Where the data is
+
+Everything is in the `data` folder: your papers, uploaded images, sessions, and every student's answers and marks.
+There is no database and nothing is sent to an outside service.
+
+- To back it up, stop the server and copy the `data` folder. Do this after each exam.
+- To move to another computer, copy the whole `exam-app` folder, including `data`.
+- To delete one session or one student's work, delete it in the teacher pages. To delete everything, stop the server and
+  delete the `data` folder. Remember any backups and CSV files you made.
+
+## If the wifi drops
+
+Students keep writing. Their work is saved on the device after each edit and sent when the connection returns, and the
+timer carries on. The screen says that it is working offline. A submission made offline waits and is sent later, so the
+student must keep the page open until it says the work was received.
+
+Work that arrives more than a minute after the deadline is still saved, and marked late for you to judge. The earlier
+version is kept beside it.
+
+If the server computer restarts, start the server again. Students' pages reconnect, and the clock counts the time that
+passed, so pause the session and add minutes if the class lost time.
+
+Work saved only on a device is lost if that device is reset or its browser data is cleared before it reconnects.
+
+## What it cannot do
+
+A web page cannot lock a computer. This app can ask for full screen, block pasting from outside and record when a
+student leaves the window, but it cannot stop them using another program, another device or a phone. You still need
+someone in the room.
+
+For a locked-down exam, open the student address in Safe Exam Browser or as a Chromebook kiosk app. Your IT staff would
+set that up. It has not been tested with this app, so try it well before the exam.
+
+It also does not check spelling, detect AI writing or copied work, or mark essays.
+
+## Privacy and use outside the school network
+
+Answers, names and marks are personal data. Decide how long to keep them and who has the teacher password, and follow
+your school's rules.
+
+The app uses plain HTTP, which means other people on the same network could in principle read the traffic. Use a trusted
+school network. Do not put it on the public internet as it is: if students must reach it from outside, have IT staff put
+it behind a web server that provides HTTPS, and choose a strong teacher password.
+
+## Single-file practice page
+
+`node tools/build-practice.js` writes `dist/practice.html`, one file with all the practice papers inside. It opens with a
+double click and needs no server, so it can be handed out for use at home. It includes the multiple-choice answers.
+
+## Run the tests
+
+```
+node --test "test/*.test.js"
+```
+
+`api.test.js` checks the server. `e2e.test.js` drives a real browser and needs
+[Playwright](https://playwright.dev). It is skipped if Playwright is not installed.

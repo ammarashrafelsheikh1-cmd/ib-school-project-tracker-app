@@ -1,10 +1,14 @@
 # ib-school-project-tracker-app
 
-An IB Diploma planner and an original question bank for six subjects.
+An IB Diploma planner, an original question bank for six subjects, and an on-screen exam app for language papers.
 
 ## ib-planner
 
 `ib-planner/index.html` is a single-page planner (published as a Claude artifact) that tracks subjects, components, deadlines and study, and includes a "Mark my work" tab where Claude marks mocks and answers. `ib-planner/.claude/skills/run-ib-planner/` is a Claude Code skill for launching and testing it.
+
+## exam-app
+
+`exam-app/` is a small web server a school runs for on-screen language mocks: students join with a code, read, annotate and write against a timer, and the teacher watches and marks. Start it with `node exam-app/server.js` (Node 22 or later, nothing to install). See `exam-app/README.md`.
 
 ## qbank
 

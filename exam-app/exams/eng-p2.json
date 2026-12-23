@@ -1,0 +1,66 @@
+{
+  "id": "eng-p2",
+  "title": "Paper 2 practice, comparative essay",
+  "subject": "English A: Language and Literature",
+  "lang": "en",
+  "dir": "ltr",
+  "readingMinutes": 5,
+  "minutes": 105,
+  "choose": 1,
+  "instructions": "Answer **one** question. Your essay is worth 30 marks.\nBase your answer on two literary works you have studied, and compare them throughout.\nName the two works in your introduction. Notes and copies of the works are not allowed.\nUse the reading time to test each question against your works before you choose.",
+  "practice": true,
+  "parts": [
+    {
+      "id": "p1",
+      "title": "Question 1",
+      "source": "",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "essay",
+          "prompt": "Authors often present characters who are confined, physically or socially. Compare how two works you have studied present such confinement, and to what effect.",
+          "marks": 30
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Question 2",
+      "source": "",
+      "questions": [
+        {
+          "id": "q2",
+          "type": "essay",
+          "prompt": "Discuss how two works you have studied make the reader question preconceived ideas.",
+          "marks": 30
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "title": "Question 3",
+      "source": "",
+      "questions": [
+        {
+          "id": "q3",
+          "type": "essay",
+          "prompt": "Discuss how two works you have studied use objects to reveal characters' inner lives.",
+          "marks": 30
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "title": "Question 4",
+      "source": "",
+      "questions": [
+        {
+          "id": "q4",
+          "type": "essay",
+          "prompt": "Compare how the endings of two works you have studied shape the reader's or audience's judgement of what came before.",
+          "marks": 30
+        }
+      ]
+    }
+  ]
+}

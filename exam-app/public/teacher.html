@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Exam Room for teachers</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/annotate.css">
+<link rel="stylesheet" href="/css/teacher.css">
+<link rel="stylesheet" href="/css/monitor.css">
+</head>
+<body class="te-body">
+<div id="te-login" class="te-login" hidden></div>
+<div id="te-app" hidden>
+  <a class="te-skip" href="#te-main">Skip to content</a>
+  <header class="te-top">
+    <div class="te-brand">Exam Room <span>Teacher</span></div>
+    <nav class="te-tabs" aria-label="Main">
+      <a href="#exams" data-tab="exams">Papers</a>
+      <a href="#sessions" data-tab="sessions">Sessions</a>
+    </nav>
+    <div class="te-top-end">
+      <span id="te-join" class="te-join"></span>
+      <button type="button" id="te-logout" class="btn quiet">Sign out</button>
+    </div>
+  </header>
+  <main id="te-main" class="te-main" tabindex="-1"></main>
+</div>
+<noscript><p>Exam Room needs JavaScript. Turn it on in your browser settings and reload this page.</p></noscript>
+<script src="/js/util.js"></script>
+<script src="/js/markup.js"></script>
+<script src="/js/teacher.js"></script>
+<script src="/js/teacher-exams.js"></script>
+<script src="/js/teacher-sessions.js"></script>
+</body>
+</html>
