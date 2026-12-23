@@ -29,7 +29,7 @@
 .ed-key-pair { min-width: 54px; }
 
 .ed-text { display: block; flex: 1 1 auto; width: 100%; min-height: 0; margin: 0; padding: 1rem 1.25rem; border: 0; border-radius: 0; background: var(--bg); color: var(--ink); caret-color: var(--ink);
-  font: calc(1.125rem * var(--read-scale, 1))/1.65 var(--font-read); resize: none; overflow-y: auto; overscroll-behavior: contain; }
+  font: max(16px, calc(1.125rem * var(--read-scale, 1)))/1.65 var(--font-read); resize: none; overflow-y: auto; overscroll-behavior: contain; }
 .ed-text:lang(ar) { font-family: var(--font-arabic); font-size: calc(1.3125rem * var(--read-scale, 1)); line-height: 1.9; }
 .ed-short .ed-text { flex: none; min-height: 8rem; resize: vertical; }
 .ed-text:focus-visible { outline: 0; box-shadow: inset 0 2px 0 var(--brand); }
@@ -62,11 +62,13 @@
 
 /* ---------- divider between text and writing ---------- */
 
+:root { --tl-w: 28px; }
+@media (pointer: coarse) { :root { --tl-w: 44px; } } /* wide enough for a finger */
 :where(.tl-split) { display: flex; }
 .tl-split > :not(.tl-handle) { min-width: 0; }
-.tl-handle { display: flex; flex: none; flex-direction: column; width: 28px; background: var(--panel); border-inline: 1px solid var(--line); }
+.tl-handle { display: flex; flex: none; flex-direction: column; width: var(--tl-w); background: var(--panel); border-inline: 1px solid var(--line); }
 .tl-views { display: flex; flex: none; flex-direction: column; border-block-end: 1px solid var(--line); }
-.tl-view { display: grid; place-items: center; width: 26px; height: 44px; padding: 0; border: 0; background: transparent; }
+.tl-view { display: grid; place-items: center; width: 100%; height: 44px; padding: 0; border: 0; background: transparent; }
 .tl-view-pic { display: flex; width: 18px; height: 14px; border: 1.5px solid var(--muted); border-radius: 2px; overflow: hidden; }
 .tl-view-pic i { flex: 1; }
 .tl-view-both .tl-view-pic i:first-child { border-inline-end: 1.5px solid var(--muted); }
@@ -81,7 +83,7 @@
 .tl-grip:hover { background: var(--brand-soft); }
 .tl-grip:hover::after { border-color: var(--brand); }
 @media (min-width: 680px) {
-  .tl-split > .tl-start { flex: 0 0 calc((100% - 28px) * var(--tl-ratio, .5)); }
+  .tl-split > .tl-start { flex: 0 0 calc((100% - var(--tl-w)) * var(--tl-ratio, .5)); }
   .tl-split > .tl-end { flex: 1 1 0; }
   .tl-split[data-tl-view="start"] > .tl-start { flex: 1 1 0; }
   .tl-away { display: none !important; }

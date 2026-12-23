@@ -191,3 +191,12 @@
   .an-pop, .an-hint { display: none; }
   .an-mark { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 }
+
+/* The highlighter pen under a finger: sideways marks, up and down scrolls. */
+[data-pen] .an-root { touch-action: pan-y pinch-zoom; -webkit-touch-callout: none; }
+.an-drag { position: fixed; inset: 0; z-index: 880; pointer-events: none; mix-blend-mode: multiply; }
+.an-drag i { position: absolute; background: var(--hl-yellow); }
+.an-drag.blue i { background: var(--hl-blue); }
+.an-drag.pink i { background: var(--hl-pink); }
+.an-drag.underline i { background: transparent; border-block-end: 2px solid var(--ink); }
+[data-look="dark"] .an-drag { mix-blend-mode: screen; }

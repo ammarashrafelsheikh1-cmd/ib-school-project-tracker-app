@@ -7,7 +7,7 @@
     opts = opts || {};
     var onEvent = opts.onEvent || function () {};
     var enabled = opts.enabled || function () { return true; };
-    var on = false, awayAt = null, awayEnabled = false, checkTimer = null, wasFull = false, lastBlocked = {};
+    var on = false, awayAt = null, awayWall = 0, byTouch = false, awayEnabled = false, checkTimer = null, wasFull = false, lastBlocked = {};
 
     function isOn() { return on && enabled() !== false; }
     function emit(type, detail) { onEvent({ t: Date.now(), type: type, detail: detail == null ? "" : detail }); }
@@ -24,18 +24,19 @@
     // changes, so wait and ask the document whether it is really out of focus.
     function maybeAway() {
       if (awayAt !== null || checkTimer !== null) return;
-      var since = performance.now();
+      var since = performance.now(), sinceWall = Date.now();
       checkTimer = setTimeout(function () {
         checkTimer = null;
         if (!on || awayAt !== null || (document.visibilityState === "visible" && document.hasFocus())) return;
         awayAt = since;
+        awayWall = sinceWall;
         awayEnabled = isOn();
         if (awayEnabled) emit("left_window", document.visibilityState === "hidden" ? "Page hidden" : "Another window in front");
       }, document.visibilityState === "hidden" ? 0 : 400);
     }
     function maybeBack() {
       if (awayAt === null || document.visibilityState !== "visible" || !document.hasFocus()) return;
-      var seconds = Math.max(1, Math.round((performance.now() - awayAt) / 1000));
+      var seconds = Math.max(1, Math.round(Math.max(performance.now() - awayAt, Date.now() - awayWall) / 1000));
       awayAt = null;
       if (awayEnabled) emit("returned", seconds + (seconds === 1 ? " second away" : " seconds away"));
     }
@@ -65,7 +66,9 @@
         emitOnce("devtools_key", (e.metaKey ? "Cmd+" : e.ctrlKey ? "Ctrl+" : "") + (e.altKey ? "Alt+" : "") + (e.shiftKey ? "Shift+" : "") + (key.length === 1 ? e.code.replace("Key", "") : e.key));
       }
     }
-    function onContext(e) { if (isOn()) e.preventDefault(); }
+    function onPointer(e) { byTouch = e.pointerType !== "mouse"; }
+    // On Android a long press is how text gets selected, and it sends this event too: leave it alone.
+    function onContext(e) { if (isOn() && !byTouch) e.preventDefault(); }
     function onBeforePrint() { if (isOn()) emitOnce("print_blocked", "Print menu"); }
     function onBeforeUnload(e) { if (isOn()) { e.preventDefault(); e.returnValue = ""; } }
     function onOffline() { if (isOn()) emit("offline"); }
@@ -75,7 +78,7 @@
     var bindings = [
       [window, "blur", maybeAway], [window, "focus", maybeBack], [document, "visibilitychange", onVisibility],
       [document, "fullscreenchange", onFullscreen], [document, "webkitfullscreenchange", onFullscreen],
-      [document, "keydown", onKey, true], [document, "contextmenu", onContext], [window, "beforeprint", onBeforePrint],
+      [document, "keydown", onKey, true], [document, "contextmenu", onContext], [document, "pointerdown", onPointer, true], [window, "beforeprint", onBeforePrint],
       [window, "beforeunload", onBeforeUnload], [window, "offline", onOffline], [window, "online", onOnline],
       [document, "exam:event", onRelay]
     ];

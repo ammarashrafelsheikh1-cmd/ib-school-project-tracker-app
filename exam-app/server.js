@@ -57,6 +57,8 @@ function createApp({
     router.route('GET', `/${file}`, (ctx) => sendFile(ctx, [file]));
     if (url !== '/') router.route('GET', `${url}/`, (ctx) => ctx.send(null, { status: 308, headers: { Location: url } }));
   }
+  // The home-screen icon and its description, for tablets.
+  for (const file of ['icon.png', 'app.webmanifest']) router.route('GET', `/${file}`, (ctx) => sendFile(ctx, [file]));
   for (const dir of ['js', 'css']) {
     router.route('GET', `/${dir}/*`, (ctx) => sendFile(ctx, [dir, ...ctx.params.rest]));
   }

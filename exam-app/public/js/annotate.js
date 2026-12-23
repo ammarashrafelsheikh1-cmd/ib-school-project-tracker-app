@@ -488,15 +488,17 @@
       timer = setTimeout(check, touch ? 350 : 150);
     }
     function onPointerDown(ev) {
-      touch = ev.pointerType === "touch";
+      touch = ev.pointerType !== "mouse"; // a finger or a stylus
       if (pop && pop.el.contains(ev.target)) return;
       inPop = false;
       hideHint();
       mouseDown = !touch && ev.button === 0;
       if (pop && (pop.mode === "edit" || !touch)) close();
       if (root.contains(ev.target)) dismissed = "";
+      if (touch) dragStart(ev);
     }
-    function onPointerUp() {
+    function onPointerUp(ev) {
+      if (drag && ev.pointerId === drag.id) dragEnd(ev.type === "pointerup");
       var was = mouseDown || inPop;
       mouseDown = false;
       // Let the click on a popover button run first.
@@ -504,6 +506,51 @@
       byMouse = was && !touch;
       if (was) { clearTimeout(timer); timer = setTimeout(check, 30); }
     }
+    /* With the highlighter pen on, a finger or stylus moving across the words marks them, a whole word at a time.
+       Moving up or down still scrolls: the page's touch-action hands that to the browser, which cancels the drag. */
+    var drag = null;
+    function offsetAt(x, y) {
+      var n, o, p;
+      if (document.caretPositionFromPoint) { p = document.caretPositionFromPoint(x, y); n = p && p.offsetNode; o = p && p.offset; }
+      else if (document.caretRangeFromPoint) { p = document.caretRangeFromPoint(x, y); n = p && p.startContainer; o = p && p.startOffset; }
+      return n && n.nodeType === 3 && root.contains(n) ? offsetOf(n, o) : null;
+    }
+    function dragStart(ev) {
+      dragEnd(false);
+      if (!ev.isPrimary || !root.contains(ev.target) || !enabled() || !opts.pen || !opts.pen()) return;
+      var at = offsetAt(ev.clientX, ev.clientY);
+      if (at === null) return;
+      drag = { id: ev.pointerId, x: ev.clientX, y: ev.clientY, from: at, words: words(), range: null,
+        layer: document.body.appendChild(h("div", { "class": "an-drag " + opts.pen(), "aria-hidden": "true" })) };
+    }
+    function onPointerMove(ev) {
+      if (!drag || ev.pointerId !== drag.id) return;
+      if (!drag.range && Math.abs(ev.clientX - drag.x) < 8 && Math.abs(ev.clientY - drag.y) < 8) return;
+      var at = offsetAt(ev.clientX, ev.clientY);
+      if (at === null) return;
+      var lo = Math.min(at, drag.from), hi = Math.max(at, drag.from);
+      var hit = drag.words.filter(function (w) { return w.e >= lo && w.s <= hi; });
+      if (!hit.length) return;
+      drag.range = { s: hit[0].s, e: hit[hit.length - 1].e };
+      drag.layer.textContent = "";
+      Array.prototype.forEach.call(rangeFor(drag.range.s, drag.range.e).getClientRects(), function (r) {
+        var box = h("i", {});
+        box.style.cssText = "left:" + r.left + "px;top:" + r.top + "px;width:" + r.width + "px;height:" + r.height + "px";
+        drag.layer.appendChild(box);
+      });
+    }
+    function dragEnd(keep) {
+      if (!drag) return;
+      var d = drag, style = opts.pen && opts.pen();
+      drag = null;
+      d.layer.remove();
+      if (!keep || !d.range || !style || !enabled()) return;
+      var sel = document.getSelection();
+      if (sel) sel.removeAllRanges();
+      if (pop) close();
+      add(d.range.s, d.range.e, style);
+    }
+
     function onClick(ev) {
       var hit = ev.target.closest && ev.target.closest(".an-mark, .an-pin");
       if (!hit || !root.contains(hit) || readSelection()) return;
@@ -674,6 +721,7 @@
     var on = [
       [document, "selectionchange", onSelectionChange, false],
       [document, "pointerdown", onPointerDown, true],
+      [document, "pointermove", onPointerMove, true],
       [document, "pointerup", onPointerUp, true],
       [document, "pointercancel", onPointerUp, true],
       [document, "keydown", onKeyDown, true],
@@ -705,6 +753,7 @@
       },
       destroy: function () {
         if (destroyed) return;
+        dragEnd(false);
         close();
         hideHint();
         clearTimeout(timer);

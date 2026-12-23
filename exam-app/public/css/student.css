@@ -112,6 +112,7 @@
 .st-tool:disabled { color: var(--muted); opacity: .5; background: transparent; }
 .st-tool:focus-visible { outline-offset: -3px; }
 .st-tools-toggle { display: none; }
+[data-pen] .st-tools-toggle { background: var(--brand-soft); color: var(--brand); }
 
 .st-pop { position: absolute; z-index: 70; padding: 1rem; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--raised); box-shadow: var(--shadow); }
 .st-pop h2 { margin-block-end: .5rem; font-size: .9375rem; }
@@ -176,7 +177,7 @@
 .st-opt.on { border-color: var(--brand); box-shadow: inset 0 0 0 1px var(--brand); background: var(--brand-soft); }
 .st-opt.on .st-letter { border-color: var(--brand); background: var(--brand); color: var(--brand-ink); }
 .st-opt.out .st-opt-text { color: var(--muted); text-decoration: line-through; }
-.st-opt:has(input:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
+.st-opt input:focus-visible + .st-letter { outline: 3px solid var(--focus); outline-offset: 2px; }
 .st-mc.locked label { cursor: default; }
 .st-cross { display: inline-flex; flex: none; align-items: center; justify-content: center; gap: .375rem; min-width: 7rem; padding: 0 .75rem; border: 0; border-inline-start: 1px solid var(--line); background: transparent; color: var(--muted); font-size: .875rem; }
 .st-cross:hover { color: var(--ink); background: var(--panel); }
@@ -312,6 +313,13 @@ button.st-row:hover { background: var(--panel); }
   .st-me, .st-tabs { display: none; }
   .st-top { min-height: 48px; }
 }
+/* While the on-screen keyboard is up (set by student.js) the answer gets the room that is left. */
+.typing .st-bottom, .typing .st-tabs, .typing .st-sub, .typing .st-time-label { display: none; }
+.typing .st-top { min-height: 44px; padding-block: 0; }
+.typing .st-tool { min-height: 44px; }
+.typing .st-tool span { display: none; }
+.typing .st-q-essay .st-answer { flex-basis: 100%; }
+.typing .st-time { font-size: 1.125rem; }
 @media (forced-colors: active) { .st-opt.on, .st-cell.done { outline: 2px solid Highlight; } }
 
 @media (prefers-reduced-motion: no-preference) {

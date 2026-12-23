@@ -110,7 +110,12 @@
   /* ---------- full screen ---------- */
 
   function fsElement() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
-  function fsPossible() { return !!(document.fullscreenEnabled || document.webkitFullscreenEnabled); }
+  // iPadOS calls itself a Mac. Safari there warns students about "typing in full screen" and drops out of it, so full screen
+  // is not offered on iPads and iPhones; Guided Access or the home-screen icon do that job.
+  var IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var INSTALLED = navigator.standalone === true || !!(window.matchMedia && matchMedia("(display-mode: standalone), (display-mode: fullscreen)").matches);
+  var COARSE = !!(window.matchMedia && matchMedia("(pointer: coarse)").matches);
+  function fsPossible() { return !IOS && !INSTALLED && !!(document.fullscreenEnabled || document.webkitFullscreenEnabled); }
   function enterFull() {
     guard.requestFullscreen().then(function (ok) {
       if (!ok) U.toast("Full screen is not available here. You can carry on without it.");
@@ -289,7 +294,9 @@
   }
   function fullStep() {
     var box = el("div", { id: "st-lobby-full", class: "st-full-step" });
-    if (!fsPossible()) box.appendChild(el("p", { class: "st-muted", text: "This device has no full-screen option. Keep this page open during the exam." }));
+    if (!fsPossible()) box.appendChild(el("p", { class: "st-muted", text: INSTALLED ? "The exam fills the screen. Stay in it until you have submitted."
+      : IOS ? "Keep this page open and do not switch apps. Your teacher may turn on Guided Access, which holds the iPad on this page."
+      : "This device has no full-screen option. Keep this page open during the exam." }));
     else if (fsElement()) box.appendChild(el("p", { text: "You are in full screen. Stay there until you have submitted." }));
     else {
       box.appendChild(btn("Enter full screen", "primary", enterFull));
@@ -371,7 +378,7 @@
       return b;
     }
     var pen = "";
-    var penBtn = tool("highlight", "Highlight", function () { if (pen) setPen(""); else { drawPens(); menu(penBox, penBtn); } }, { "aria-pressed": "false", "aria-expanded": "false" });
+    var penBtn = tool("highlight", "Highlight", function () { if (pen) { closeMenu(); setPen(""); } else { drawPens(); menu(penBox, penBtn); } }, { "aria-pressed": "false", "aria-expanded": "false" });
     var readerBtn = tool("reader", "Line reader", function () { if (narrow.matches) setTab("text"); reader.toggle(); }, { "aria-pressed": "false" });
     var notesBtn = tool("notes", "Notes", function () { planner.toggle(); }, { "aria-pressed": "false" });
     var displayBtn = tool("display", "Display", function () { menu(displayBox, displayBtn); }, { "aria-expanded": "false" });
@@ -401,7 +408,7 @@
 
     /* notices under the bar */
     var banner = el("div", { class: "st-banner", hidden: true }, el("p", { text: "You can read, highlight and add notes to the text. Typing opens when reading time ends." }),
-      practice ? btn("Start writing now", "", function () { skipped = true; T.finishReading(); tick(); setTab("write"); var ed = qPanes[qs[at].q.id].editor; if (ed) ed.focus(); }) : null);
+      practice ? btn("Start writing now", "", function () { skipped = true; T.finishReading(); tick(); setTab("write"); var ed = qPanes[qs[at].q.id].editor; if (ed && !COARSE) ed.focus(); }) : null);
     var fsNotice = el("div", { class: "st-banner st-warn", hidden: true },
       el("p", { text: "You are not in full screen. Your teacher can see this." }), btn("Return to full screen", "", enterFull));
 
@@ -502,7 +509,7 @@
         el("div", { class: "st-pen-row" }, PENS.map(function (p) {
           return el("button", { type: "button", class: "st-pen " + p[0], onclick: function () { closeMenu(); if (narrow.matches && hasSource(x.part)) setTab("text"); setPen(p[0]); } }, el("span", { "aria-hidden": "true", text: "Aa" }), p[1]);
         })),
-        el("p", { class: "st-muted", text: "Pick one, then drag over words. You can also select words at any time to highlight them or add a note." }));
+        el("p", { class: "st-muted", text: "Pick one, then drag across words. You can also select words at any time to highlight them or add a note." }));
       if (n && !reviewing) penBox.appendChild(btn("Clear highlights here", "st-wide", function () { closeMenu(); clearHighlights(x, n); }));
     }
     function clearHighlights(x, n) {
@@ -922,6 +929,36 @@
       }
     }
 
+    /* An on-screen keyboard covers the page instead of shrinking it on an iPad. Keep the exam inside the part that shows. */
+    var vv = window.visualViewport, typing = false;
+    function fit() {
+      if (!vv || vv.scale > 1.05) return; // the student has pinched to zoom
+      var f = document.activeElement, field = f && /^(TEXTAREA|INPUT)$/.test(f.tagName) && root.contains(f);
+      var covered = document.documentElement.clientHeight - vv.height, was = typing;
+      root.style.top = Math.max(0, Math.round(vv.offsetTop)) + "px";
+      root.style.height = Math.round(vv.height) + "px";
+      typing = !!field && COARSE && (covered > 120 || vv.height < tallest() - 120);
+      root.classList.toggle("typing", typing);
+      if (typing && !was) requestAnimationFrame(showField);
+    }
+    // Android and Firefox shrink the whole page for the keyboard, so compare with the tallest height seen at this width.
+    var heights = {};
+    function tallest() {
+      var w = Math.round(vv.width);
+      return (heights[w] = Math.max(heights[w] || 0, vv.height));
+    }
+    function showField() {
+      var f = document.activeElement, pane = f && f.closest && f.closest(".st-q");
+      if (!pane) return;
+      var box = (f.closest(".st-answer") || f).getBoundingClientRect();
+      pane.scrollTop += box.top - pane.getBoundingClientRect().top;
+    }
+    function fitSoon() { setTimeout(fit, 60); setTimeout(fit, 350); }
+    if (vv) { vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit); tallest(); }
+    window.addEventListener("resize", fitSoon); // turning the tablet
+    document.addEventListener("focusin", fitSoon);
+    document.addEventListener("focusout", fitSoon);
+
     document.addEventListener("pointerdown", onDown, true);
     document.addEventListener("keydown", onKey);
     if (narrow.addEventListener) narrow.addEventListener("change", onNarrow);
@@ -932,6 +969,10 @@
         applyLock(); // leaving a field commits a half-finished word
         toolsOff();
         document.removeEventListener("pointerdown", onDown, true);
+        window.removeEventListener("resize", fitSoon);
+        document.removeEventListener("focusin", fitSoon);
+        document.removeEventListener("focusout", fitSoon);
+        if (vv) { vv.removeEventListener("resize", fit); vv.removeEventListener("scroll", fit); }
         document.removeEventListener("keydown", onKey);
         if (narrow.removeEventListener) narrow.removeEventListener("change", onNarrow);
         annotations.forEach(function (n) { n.destroy(); });
@@ -1181,6 +1222,10 @@
 
   function boot() {
     app = document.getElementById("app");
+    if (!app.replaceChildren || !window.PointerEvent || !(window.CSS && CSS.supports && CSS.supports("inset", "0"))) {
+      app.textContent = "This browser is too old for Exam Room. Update the device (iPadOS 15 or later) or use another one.";
+      return;
+    }
     practice = document.body.dataset.mode === "practice";
     prefs = U.store.get("exam-room:prefs", {}) || {};
     if (prefs.look && prefs.look !== "light") document.documentElement.dataset.look = prefs.look;

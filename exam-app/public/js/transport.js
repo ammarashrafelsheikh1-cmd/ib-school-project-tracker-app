@@ -148,6 +148,7 @@
     var running = false, moved = null, frozen = false, onDisk = false;
     var connection = "online", state = null, submittedAt = null, savedAt = null, serverPhase = null;
     var inFlight = false, backoff = 0, timer = null, lastDone = 0, firstUnsent = 0, ticker = null, slowTicks = 0;
+    var baseWall = 0;
     var waiters = [], reported = {}, storageBad = false, lastKey = "", withoutEvents = false, fetchingView = false;
 
     /* clock */
@@ -160,9 +161,16 @@
       }
       base = spentMs ? advance(c, spentMs) : c;
       baseAt = performance.now();
+      baseWall = Date.now();
+    }
+    // performance.now() stands still while a tablet or laptop sleeps. The date does not, so a clear gap between them
+    // means the device slept and that time counts. A device clock set back is ignored.
+    function sinceBase() {
+      var ran = performance.now() - baseAt, wall = Date.now() - baseWall;
+      return wall - ran > 5000 ? wall : ran;
     }
     function clock() {
-      return base ? advance(base, performance.now() - baseAt) : null;
+      return base ? advance(base, sinceBase()) : null;
     }
     function takeServerClock(c, roundTrip) {
       if (!c || !c.phase) return;

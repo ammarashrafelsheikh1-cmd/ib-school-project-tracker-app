@@ -94,6 +94,27 @@ passed, so pause the session and add minutes if the class lost time.
 On a shared device, work the server never confirmed stays in that browser for up to 14 days so it can still be sent.
 Work saved only on a device is lost if that device is reset or its browser data is cleared before it reconnects.
 
+## Devices
+
+It runs in the browser on iPads, Android tablets, Chromebooks, Windows and Mac computers, and phones. Nothing is
+installed. Use a browser from 2022 or later; on an iPad that means iPadOS 15 or later. A phone works but is too small for
+a long essay.
+
+On an iPad or Android tablet, open the student address, then choose Add to Home Screen from the share or browser menu.
+Opened from that icon, the exam fills the screen without the browser's bars. The app does not offer its own full-screen
+button on iPads, because Safari interrupts students who type in full screen.
+
+To hold an iPad on the exam, turn on Guided Access in Settings, Accessibility, then triple-click the top button (or home
+button) once the student has joined. If the school manages its iPads, IT staff can use Single App Mode for the whole
+class. Turning off predictive text, auto-correction, dictation and Apple Intelligence writing tools is also done in the
+iPad settings or by IT staff: a web page can ask for the first two to be off but cannot force it.
+
+A keyboard makes a long paper much easier on a tablet. Students who will write in Arabic need the Arabic keyboard added
+in the device settings before the exam.
+
+The app has been tested in the engines behind Chrome, Edge, Safari and Firefox on a computer, and with simulated touch
+tablets. It has not been tested on a physical iPad or Android tablet, so try one of each kind you will use.
+
 ## What it cannot do
 
 A web page cannot lock a computer. This app can ask for full screen, block pasting from outside and record when a
