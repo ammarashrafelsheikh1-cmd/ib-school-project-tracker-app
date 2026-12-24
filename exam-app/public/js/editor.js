@@ -140,6 +140,9 @@
     focusField(ta);
     var before = ta.value, ok = false;
     inserting = true;
+    // Safari joins this to the typing before it, and one Undo would then take both away. Moving the caret ends the run of typing.
+    var from = ta.selectionStart, to = ta.selectionEnd;
+    if (before) { ta.setSelectionRange(from ? 0 : before.length, from ? 0 : before.length); ta.setSelectionRange(from, to); }
     try { ok = document.execCommand("insertText", false, text); } catch (e) { ok = false; }
     inserting = false;
     if (!ok && ta.value === before) {
