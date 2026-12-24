@@ -888,7 +888,11 @@ function register(router, { store, auth, exams, now = Date.now, limits = {} }) {
     await Promise.allSettled(all.map(flush));
   }
 
-  return { ready, close };
+  /** Is an exam under way? A session nobody ended stops counting after a day. */
+  const live = (t) => [...sessions.values()].some(({ data: d }) => d.startedAt && d.state !== 'ended'
+    && t - d.startedAt < 24 * 60 * 60000 && (d.pausedAt || clock(d, { extraPercent: 100 }, t).phase !== 'ended'));
+
+  return { ready, close, live };
 }
 
 module.exports = { register, countWords, cleanWork, studentExam, csvCell };

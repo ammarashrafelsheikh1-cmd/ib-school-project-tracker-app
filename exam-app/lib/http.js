@@ -10,7 +10,9 @@
 const fs = require('fs');
 const path = require('path');
 
-const CSP = "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; frame-ancestors 'self'";
+// Everything comes from this server: no inline code or styles, no framing, and no form can send a page's content away.
+const CSP = ["default-src 'none'", "script-src 'self'", "style-src 'self'", "img-src 'self' data: blob:", "media-src 'self' blob:",
+  "connect-src 'self'", "font-src 'self'", "manifest-src 'self'", "base-uri 'none'", "form-action 'none'", "frame-ancestors 'none'"].join('; ');
 const JSON_LIMIT = 2 * 1024 * 1024;
 
 const MIME = {
@@ -43,7 +45,10 @@ class HttpError extends Error {
 function setSecurityHeaders(res) {
   res.setHeader('Content-Security-Policy', CSP);
   res.setHeader('X-Content-Type-Options', 'nosniff');
-  res.setHeader('Referrer-Policy', 'no-referrer');
+  res.setHeader('X-Frame-Options', 'DENY');
+  // Not "no-referrer": some browsers then hide the origin of our own requests too.
+  res.setHeader('Referrer-Policy', 'same-origin');
+  res.setHeader('Cross-Origin-Resource-Policy', 'same-origin');
 }
 
 function parseCookies(header) {
@@ -151,7 +156,8 @@ function createContext(req, res) {
   return ctx;
 }
 
-function createRouter() {
+/* check(ctx, segments) runs before every route and may throw or answer (lib/access.js). */
+function createRouter({ check = () => {} } = {}) {
   const routes = [];
 
   function route(method, pattern, handler) {
@@ -183,6 +189,8 @@ function createRouter() {
     try { segments = pathname.slice(1).split('/').map(decodeURIComponent); } catch {
       throw new HttpError(400, 'bad_url', 'That address is not valid.');
     }
+    check(ctx, segments);
+    if (ctx.sent) return;
     ctx.query = Object.fromEntries(new URLSearchParams(search));
     const method = req.method === 'HEAD' ? 'GET' : req.method;
     const allowed = new Set();

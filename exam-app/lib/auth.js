@@ -10,6 +10,7 @@ const crypto = require('crypto');
 const { HttpError } = require('./http');
 
 const COOKIE = 'exam_room_teacher';
+const DEVICE = 'exam_room_device';
 const HEADER = 'exam-room';
 const MINUTE = 60 * 1000;
 const IDLE_LIMIT = 12 * 60 * MINUTE;
@@ -124,6 +125,18 @@ function register(router, { store, config = {} }) {
     }
   }
 
+  // A browser that has signed in before has its own count of wrong passwords, so a class that shares an address with the
+  // teacher cannot use up the teacher's attempts by guessing. A new password makes the marks of old devices worthless.
+  const signDevice = (id) => crypto.createHmac('sha256', record.hash).update(`device:${id}`).digest('base64url');
+  function guesser(ctx) {
+    const [id, mark] = String(ctx.cookies[DEVICE] || '').split('.');
+    if (id && mark && mark.length === 43) {
+      const [a, b] = [Buffer.from(mark), Buffer.from(signDevice(id))];
+      if (a.length === b.length && crypto.timingSafeEqual(a, b)) return `device ${id}`;
+    }
+    return ctx.ip;
+  }
+
   function recentFailures(ip, t) {
     const list = (failures.get(ip) || []).filter((x) => t - x < LOGIN_WINDOW);
     if (list.length) failures.set(ip, list); else failures.delete(ip);
@@ -136,7 +149,8 @@ function register(router, { store, config = {} }) {
     if (typeof password !== 'string' || !password) throw new HttpError(400, 'password_missing', 'Enter the teacher password.');
 
     const t = now();
-    const recent = recentFailures(ctx.ip, t);
+    const who = guesser(ctx);
+    const recent = recentFailures(who, t);
     if (recent.length >= LOGIN_FAILURES) {
       const wait = Math.max(1, Math.ceil((recent[0] + LOGIN_WINDOW - t) / 1000));
       ctx.res.setHeader('Retry-After', String(wait));
@@ -144,12 +158,12 @@ function register(router, { store, config = {} }) {
       throw new HttpError(429, 'too_many_attempts', `Too many wrong passwords. Try again in ${minutes} minute${minutes === 1 ? '' : 's'}.`);
     }
     // Counted before the slow check, so sending many guesses at once does not get around the limit.
-    failures.set(ctx.ip, [...recent, t]);
+    failures.set(who, [...recent, t]);
     if (!sameKey(await derive(password, record.salt), record.hash)) {
       if (failures.size > 5000) for (const ip of [...failures.keys()]) recentFailures(ip, t);
       throw new HttpError(401, 'bad_password', 'That password is not right.');
     }
-    failures.delete(ctx.ip);
+    failures.delete(who);
 
     for (const [hash, s] of sessions) if (!alive(s, t)) sessions.delete(hash);
     sessions.delete(tokenHash(ctx));
@@ -159,12 +173,25 @@ function register(router, { store, config = {} }) {
     await save().catch(() => {}); // a full disk must not keep the teacher out: only a restart would sign them out
     // No Max-Age: closing the browser on a shared computer signs the teacher out.
     ctx.setCookie(COOKIE, token, { httpOnly: true, sameSite: 'Strict' });
+    if (who === ctx.ip) {
+      const id = crypto.randomBytes(12).toString('base64url');
+      ctx.setCookie(DEVICE, `${id}.${signDevice(id)}`, { httpOnly: true, sameSite: 'Strict', path: '/api/teacher/login', maxAge: 180 * 24 * 3600 });
+    }
     return { ok: true };
   });
 
   router.route('POST', '/api/teacher/logout', async (ctx) => {
     requireHeader(ctx);
     if (sessions.delete(tokenHash(ctx))) await save();
+    ctx.setCookie(COOKIE, '', { httpOnly: true, sameSite: 'Strict', maxAge: 0 });
+    return { ok: true };
+  });
+
+  /* Signs out every browser, for a lost device or a password somebody saw being typed. */
+  router.route('POST', '/api/teacher/logout-all', async (ctx) => {
+    requireTeacher(ctx);
+    sessions.clear();
+    await save();
     ctx.setCookie(COOKIE, '', { httpOnly: true, sameSite: 'Strict', maxAge: 0 });
     return { ok: true };
   });

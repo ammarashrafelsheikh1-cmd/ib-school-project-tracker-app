@@ -508,7 +508,7 @@ describe('files', () => {
       const res = await call(app.base, 'GET', p);
       assert.equal(res.status, 200, p);
       assert.equal(res.headers.get('x-content-type-options'), 'nosniff', p);
-      assert.match(res.headers.get('content-security-policy') || '', /default-src 'self'/, p);
+      assert.match(res.headers.get('content-security-policy') || '', /default-src 'none'; script-src 'self'/, p);
     }
   });
 

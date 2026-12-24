@@ -64,7 +64,7 @@
   function request(method, path, token, body, keepalive, patience) {
     var ctl = window.AbortController ? new AbortController() : null;
     var timer;
-    var headers = { Accept: "application/json" };
+    var headers = { Accept: "application/json", "X-Requested-With": "exam-room" };
     if (token) headers["X-Sit-Token"] = token;
     if (body != null) headers["Content-Type"] = "application/json";
     var opts = { method: method, headers: headers, body: body == null ? undefined : body, cache: "no-store", credentials: "same-origin" };

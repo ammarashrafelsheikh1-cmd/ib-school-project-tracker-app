@@ -261,3 +261,73 @@ describe('requests that try to trick the server', () => {
     }
   });
 });
+
+describe('the clock on the server computer', () => {
+  test('changing it during an exam does not change the time left', async () => {
+    const real = Date.now;
+    let hours = 0;
+    Date.now = () => real() + hours * 60 * MIN;
+    try {
+      const app = await start();
+      const r = await room(app);
+      const s = new Student(app.base);
+      await s.join(r.code, 'Lena Osei', '7');
+      await act(app, r.id, 'start');
+      const before = (await s.view()).json.clock.remainingMs;
+      for (hours of [1, -1, 24 * 365]) {
+        const c = (await s.view()).json.clock;
+        assert.equal(c.phase, 'reading', `${hours} hours`);
+        assert.ok(Math.abs(c.remainingMs - before) < 5000, `${hours} hours: ${c.remainingMs}`);
+      }
+    } finally { Date.now = real; }
+  });
+});
+
+describe('two servers', () => {
+  test('a second server on the same data folder refuses to start', async () => {
+    const one = run();
+    assert.equal(await one.up, true, one.out);
+    const two = run({ dataDir: one.dataDir });
+    assert.equal(await two.up, false, 'the second server started');
+    assert.equal(await two.exited, 1);
+    assert.match(two.out, /already (being )?used/);
+    assert.equal((await call(one.base, 'GET', '/api/practice')).status, 200);
+    await one.stop('SIGKILL');
+    const three = run({ dataDir: one.dataDir });
+    assert.equal(await three.up, true, `after a crash: ${three.out}`);
+    await three.stop();
+  });
+});
+
+
+test('exam time follows the running time, counts sleep, and survives a restart after a date change', () => {
+  const { createTime } = require('../lib/time');
+  const files = {};
+  const store = { readJson: (k, d) => files[k] || d, writeJson: async (k, v) => { files[k] = v; }, remove: async (k) => { delete files[k]; } };
+  const pc = { date: 1e12, up: 100, ran: 0 };
+  const pass = (ms, awake = ms) => { pc.date += ms; pc.up += ms / 1000; pc.ran += awake; };
+  const make = () => createTime({ store, wall: () => pc.date, uptime: () => pc.up, mono: () => pc.ran });
+  let live = true;
+  let time = make();
+  time.start(() => live);
+  const t0 = time.now();
+  pass(5 * MIN, 1000); // asleep nearly all of it
+  assert.equal(time.now() - t0, 5 * MIN);
+  pc.date += 60 * MIN; // somebody sets the clock an hour ahead
+  time.check();
+  assert.equal(time.now() - t0, 5 * MIN);
+  time.close();
+  pass(2 * MIN); // the server is restarted
+  time = make();
+  time.start(() => live);
+  assert.equal(time.now() - t0, 7 * MIN);
+  time.close();
+  pc.date -= 500 * MIN; // an empty clock battery
+  time = make();
+  time.start(() => live);
+  assert.ok(time.now() - t0 >= 5 * MIN && time.now() - t0 <= 7 * MIN);
+  live = false;
+  time.check();
+  assert.equal(time.now(), pc.date, 'the date counts again once no exam is running');
+  time.close();
+});
