@@ -112,7 +112,7 @@ Some values of a function $f$ are shown in the table.
 Let $g(x)=2f(x+1)-3$.
 (a) Find $g(0)$ and $g(2)$. [2]
 (b) Find $g(-3)$. [1]
-(c) Find the value of $x$ for which $g(x)=-1$. [1]
+(c) Use the table to find a value of $x$ for which $g(x)=-1$. [1]
 = (a) $g(0)=2f(1)-3=-5$ A1; $g(2)=2f(3)-3=5$ A1
 (b) $g(-3)=2f(-2)-3=7$ A1
 (c) $f(x+1)=1\Rightarrow x+1=0$, so $x=-1$ A1

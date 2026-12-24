@@ -146,10 +146,10 @@ $F\left(\dfrac{23}{5},\,\dfrac95,\,1\right)$ A1
 $\lvert\overrightarrow{FP}\rvert=\dfrac{3}{\sqrt5}=1.34$ A1
 
 @sa 4
-(AHL) [No calculator] Show that $\arctan\dfrac12+\arctan\dfrac13=\dfrac{\pi}{4}$.
-= Let $\alpha=\arctan\dfrac12$, $\beta=\arctan\dfrac13$; $\tan(\alpha+\beta)=\dfrac{\frac12+\frac13}{1-\frac16}$ M1A1
-$=1$ A1
-$0<\alpha+\beta<\dfrac{\pi}{2}$ since both angles are acute, so $\alpha+\beta=\dfrac{\pi}{4}$ R1 AG
+(AHL) [No calculator] Show that $\arctan2+\arctan3=\dfrac{3\pi}{4}$.
+= Let $\alpha=\arctan2$, $\beta=\arctan3$; $\tan(\alpha+\beta)=\dfrac{2+3}{1-2\times3}$ M1A1
+$=-1$ A1
+$\dfrac{\pi}{4}<\alpha,\beta<\dfrac{\pi}{2}$, so $\dfrac{\pi}{2}<\alpha+\beta<\pi$, and the only angle in this interval with tangent $-1$ is $\dfrac{3\pi}{4}$ R1 AG
 
 @sa 5
 [No calculator] Let $f(x)=3\sin\left(2x-\dfrac{\pi}{3}\right)+1$.

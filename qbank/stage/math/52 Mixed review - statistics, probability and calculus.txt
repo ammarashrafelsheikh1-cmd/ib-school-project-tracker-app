@@ -32,12 +32,12 @@ D. $\dfrac{27}{32}$
 = A | $\dfrac{3}{32}\displaystyle\int_0^1\left(4x-x^{2}\right)dx=\dfrac{3}{32}\left(2-\dfrac13\right)=\dfrac{5}{32}$. $\dfrac{9}{32}$ is the density $f(1)$, not a probability, $\dfrac14$ treats $X$ as uniform on $[0,4]$, and $\dfrac{27}{32}$ is $\mathrm{P}(X>1)$.
 
 @mc
-(AHL) [No calculator] Find the coefficient of $x^{3}$ in the Maclaurin series of $e^{x}\sin x$.
+(AHL) [No calculator] Find the coefficient of $x^{3}$ in the Maclaurin series of $e^{-x}\cos 2x$.
 A. $-\dfrac16$
-B. $\dfrac13$
-C. $\dfrac12$
-D. $\dfrac23$
-= B | $\left(1+x+\dfrac{x^{2}}{2}+\cdots\right)\left(x-\dfrac{x^{3}}{6}+\cdots\right)$: the $x^{3}$ terms are $\dfrac{x^{2}}{2}\cdot x$ and $1\cdot\left(-\dfrac{x^{3}}{6}\right)$, giving $\dfrac12-\dfrac16=\dfrac13$. $\dfrac12$ and $-\dfrac16$ each keep only one of the two products, and $\dfrac23$ adds $\dfrac16$ instead of subtracting it.
+B. $\dfrac{11}{6}$
+C. $2$
+D. $\dfrac{13}{6}$
+= B | $\left(1-x+\dfrac{x^{2}}{2}-\dfrac{x^{3}}{6}+\cdots\right)\left(1-2x^{2}+\cdots\right)$: the $x^{3}$ terms are $(-x)\left(-2x^{2}\right)$ and $-\dfrac{x^{3}}{6}\cdot1$, giving $2-\dfrac16=\dfrac{11}{6}$. $2$ and $-\dfrac16$ each keep only one of the two products, and $\dfrac{13}{6}$ adds $\dfrac16$ instead of subtracting it.
 
 @mc
 (AHL) The differential equation $\dfrac{dy}{dx}=y-x^{2}$, with $y=1$ when $x=0$, is solved using Euler's method with step length $0.5$. Find the resulting estimate of $y$ when $x=1$.
@@ -64,12 +64,12 @@ D. $144$
 = B | Adding or subtracting a constant does not change the spread, and multiplying by $3$ multiplies the standard deviation by $3$: $3\times4=12$. $7$ wrongly subtracts $5$, $144$ is the new variance, and $36$ multiplies the standard deviation by $3^{2}$.
 
 @mc
-(AHL) [Calculator] The continuous random variable $X$ has p.d.f. $f(x)=\dfrac{3}{8}x^{2}$ for $0\leq x\leq2$, and $0$ otherwise. Find the median of $X$.
+(AHL) [Calculator] The continuous random variable $X$ has p.d.f. $f(x)=\dfrac{1}{x\ln16}$ for $1\leq x\leq16$, and $0$ otherwise. Find the median of $X$.
 A. $1$
-B. $1.5$
-C. $1.59$
-D. $2$
-= C | $\displaystyle\int_0^{m}\dfrac38x^{2}\,dx=\dfrac{m^{3}}{8}=\dfrac12$, so $m^{3}=4$ and $m=1.59$. $1.5$ is the mean $\displaystyle\int_0^2\dfrac38x^{3}\,dx$, $2$ is the mode (where $f$ is greatest), and $1$ is the midpoint of the interval, which is the median only for a symmetric distribution.
+B. $4$
+C. $5.41$
+D. $8.5$
+= B | $\displaystyle\int_1^{m}\dfrac{1}{x\ln16}\,dx=\dfrac{\ln m}{\ln16}=\dfrac12$, so $\ln m=\dfrac12\ln16=\ln4$ and $m=4$. $5.41$ is the mean $\displaystyle\int_1^{16}\dfrac{1}{\ln16}\,dx=\dfrac{15}{\ln16}$, $1$ is the mode (where $f$ is greatest), and $8.5$ is the midpoint of the interval, which is the median only for a symmetric distribution.
 
 @sa 5
 [Calculator] A coach records the number of weeks of training, $x$, and the best distance thrown, $y$ metres, for six athletes.
@@ -94,14 +94,14 @@ $\mathrm{P}(A\cup B)=0.5+0.4-0.12=0.78$ A1
 $=0.56$ A1
 
 @sa 5
-[No calculator] A discrete random variable $X$ has $\mathrm{P}(X=x)=kx$ for $x=1,2,3,4$.
+[No calculator] A discrete random variable $X$ has $\mathrm{P}(X=x)=\dfrac{k}{x}$ for $x=1,2,3,6$.
 (a) Find $k$. [1]
 (b) Find $\mathrm{E}(X)$. [2]
-(c) Find $\mathrm{Var}(X)$. [2]
-= (a) $10k=1$, $k=\dfrac{1}{10}$ A1
-(b) $\dfrac{1+4+9+16}{10}$ M1; $=3$ A1
-(c) $\mathrm{E}\left(X^{2}\right)=\dfrac{1+8+27+64}{10}=10$ M1
-$\mathrm{Var}(X)=10-9=1$ A1
+(c) (AHL) Find $\mathrm{Var}(X)$. [2]
+= (a) $k\left(1+\dfrac12+\dfrac13+\dfrac16\right)=2k=1$, $k=\dfrac12$ A1
+(b) Each product $x\,\mathrm{P}(X=x)$ equals $k$, so $\mathrm{E}(X)=4k$ M1; $=2$ A1
+(c) $\mathrm{E}\left(X^{2}\right)=\displaystyle\sum kx=\dfrac{1+2+3+6}{2}=6$ M1
+$\mathrm{Var}(X)=6-2^{2}=2$ A1
 
 @sa 5
 (AHL) [Calculator] Phones are assembled at three factories: $30\%$ at Arlo, $45\%$ at Brent and $25\%$ at Corvin. The proportions of faulty phones are $2\%$, $3\%$ and $5\%$ respectively.
@@ -122,13 +122,13 @@ $x=3$ (as $x=10$ is outside the domain); $\dfrac{d^{2}V}{dx^{2}}=24x-156<0$ at $
 $V=3\times18\times9=486\ \text{cm}^{3}$ A1
 
 @sa 6
-(AHL) [No calculator] The region $R$ is bounded by the curve $y=xe^{x}$, the $x$-axis and the line $x=1$.
-(a) Find the area of $R$. [3]
+(AHL) [No calculator] The region $R$ is bounded by the curve $y=\ln x$, the $x$-axis and the line $x=e$.
+(a) Use integration by parts to find the area of $R$. [3]
 (b) Find the exact volume generated when $R$ is rotated through $2\pi$ about the $x$-axis. [3]
-= (a) $\displaystyle\int_0^1xe^{x}\,dx=\left[xe^{x}\right]_0^1-\int_0^1e^{x}\,dx$ M1A1
+= (a) $\displaystyle\int_1^{e}\ln x\,dx=\left[x\ln x\right]_1^{e}-\int_1^{e}1\,dx$ M1A1
 $=e-(e-1)=1$ A1
-(b) $\pi\displaystyle\int_0^1x^{2}e^{2x}\,dx$; by parts twice: $\left[\dfrac{x^{2}e^{2x}}{2}-\dfrac{xe^{2x}}{2}+\dfrac{e^{2x}}{4}\right]_0^1$ M1A1
-$=\pi\left(\dfrac{e^{2}}{4}-\dfrac14\right)=\dfrac{\pi\left(e^{2}-1\right)}{4}$ A1
+(b) $\pi\displaystyle\int_1^{e}(\ln x)^{2}\,dx=\pi\left(\left[x(\ln x)^{2}\right]_1^{e}-2\int_1^{e}\ln x\,dx\right)$ M1A1
+$=\pi(e-2)$ A1 (using (a))
 
 @sa 6
 (AHL) [No calculator] The continuous random variable $X$ has p.d.f. $f(x)=\dfrac12\sin x$ for $0\leq x\leq\pi$, and $0$ otherwise.
@@ -149,12 +149,12 @@ $c=\ln3$ A1
 $y=3\left(x^{2}+1\right)$ A1
 
 @sa 6
-(AHL) [No calculator] Use the substitution $y=vx$ to solve the differential equation $\dfrac{dy}{dx}=\dfrac{x^{2}+y^{2}}{xy}$, for $x>0$, $y>0$, given that $y=2$ when $x=1$. Give your answer in the form $y=f(x)$.
-= $v+x\dfrac{dv}{dx}=\dfrac{1+v^{2}}{v}=\dfrac1v+v$ M1A1
-$x\dfrac{dv}{dx}=\dfrac1v$, so $\displaystyle\int v\,dv=\int\dfrac{dx}{x}$ M1
-$\dfrac{v^{2}}{2}=\ln x+c$ A1
-$x=1$, $v=2$: $c=2$ A1
-$y=x\sqrt{2\ln x+4}$ A1
+(AHL) [No calculator] Use the substitution $y=vx$ to solve the differential equation $\dfrac{dy}{dx}=\dfrac{y}{x}+e^{-y/x}$, for $x\geq1$, given that $y=0$ when $x=1$. Give your answer in the form $y=f(x)$.
+= $v+x\dfrac{dv}{dx}=v+e^{-v}$ M1A1
+$x\dfrac{dv}{dx}=e^{-v}$, so $\displaystyle\int e^{v}\,dv=\int\dfrac{dx}{x}$ M1
+$e^{v}=\ln x+c$ A1
+$x=1$, $v=0$: $c=1$ A1
+$v=\ln(1+\ln x)$, so $y=x\ln(1+\ln x)$ A1
 
 @sa 5
 (AHL) [No calculator] Solve the differential equation $\dfrac{dy}{dx}-\dfrac{y}{x}=x^{2}$, for $x>0$, given that $y=1$ when $x=1$.
@@ -165,12 +165,12 @@ $y=\dfrac{x^{3}+x}{2}$ A1
 
 @sa 5
 (AHL) [Calculator]
-(a) Write down the Maclaurin series of $e^{-x^{2}}$ up to the term in $x^{6}$. [2]
-(b) Hence estimate $\displaystyle\int_0^{0.5}e^{-x^{2}}\,dx$, and compare your answer with the value given by your calculator. [3]
-= (a) Replace $x$ by $-x^{2}$ in the series for $e^{x}$ M1: $1-x^{2}+\dfrac{x^{4}}{2}-\dfrac{x^{6}}{6}$ A1
-(b) $\left[x-\dfrac{x^{3}}{3}+\dfrac{x^{5}}{10}-\dfrac{x^{7}}{42}\right]_0^{0.5}$ M1
-$=0.461272$ A1
-Calculator value $0.461281$: they agree to $4$ significant figures (difference about $9\times10^{-6}$) A1
+(a) Find the Maclaurin series of $\sqrt{1+x^{3}}$ up to the term in $x^{6}$. [2]
+(b) Hence estimate $\displaystyle\int_0^{0.4}\sqrt{1+x^{3}}\,dx$ to $6$ decimal places, and compare your answer with the value given by your calculator. [3]
+= (a) Replace $x$ by $x^{3}$ in the series for $(1+x)^{1/2}$ M1: $1+\dfrac{x^{3}}{2}-\dfrac{x^{6}}{8}$ A1
+(b) $\left[x+\dfrac{x^{4}}{8}-\dfrac{x^{7}}{56}\right]_0^{0.4}$ M1
+$=0.403171$ A1
+Calculator value $0.403171$: the two agree to $6$ decimal places (difference about $6\times10^{-7}$) A1
 
 @sa 5
 [Calculator] The time $X$ minutes taken to complete a puzzle is normally distributed. $20\%$ of people take less than $30$ minutes and $10\%$ take more than $45$ minutes. Find the mean and the standard deviation of $X$.
@@ -202,21 +202,21 @@ $62>48.75$, so $62$ is an outlier A1
 (d) $\overline{x}=28.5$ A1; $\sigma=5.68$ A1
 (e) Mean increases by $5$ to $33.5$; standard deviation unchanged A1
 
-@st 11 First to throw a six
-[No calculator, except in (e)] Ana and Ben take turns to throw a fair six-sided die, starting with Ana. The first person to throw a six wins.
-(a) Write down the probability that Ana wins on her first throw. [1]
-(b) Find the probability that Ana wins on her second throw. [2]
-(c) Show that the probability that Ana wins is $\dfrac{6}{11}$. [4]
-(d) Given that Ana wins, find the probability that she won on her first throw. [2]
-(e) [Calculator] They play $5$ independent games. Find the probability that Ana wins at least $3$ of them. [2]
-= (a) $\dfrac16$ A1
-(b) $\left(\dfrac56\right)^{2}\times\dfrac16$ M1; $=\dfrac{25}{216}$ A1
-(c) $\dfrac16+\left(\dfrac56\right)^{2}\dfrac16+\left(\dfrac56\right)^{4}\dfrac16+\cdots$ M1A1
-Geometric with $r=\dfrac{25}{36}$: $\dfrac{1/6}{1-25/36}$ M1
-$=\dfrac16\times\dfrac{36}{11}=\dfrac{6}{11}$ A1 AG
-(d) $\dfrac{1/6}{6/11}$ M1; $=\dfrac{11}{36}$ A1
-(e) $W\sim\mathrm{B}\left(5,\,\dfrac{6}{11}\right)$, $\mathrm{P}(W\geq3)$ M1
-$=0.585$ A1
+@st 11 Winning from deuce
+[No calculator, except in (e)] In a game, two players are level and the first to be two points ahead wins. Lena wins each point with probability $0.6$, independently of the other points.
+(a) Write down the probability that Lena wins the next two points. [1]
+(b) Find the probability that the players are level again after two points. [2]
+(c) Show that the probability that Lena wins the game is $\dfrac{9}{13}$. [4]
+(d) Given that Lena wins the game, find the probability that it lasted only two points. [2]
+(e) [Calculator] On $5$ separate occasions Lena reaches this position. Find the probability that she wins at least $3$ of the $5$ games. [2]
+= (a) $0.6^{2}=0.36$ A1
+(b) $2\times0.6\times0.4$ M1; $=0.48$ A1
+(c) Lena wins after $2,4,6,\ldots$ points with probabilities $0.36,\ 0.48\times0.36,\ 0.48^{2}\times0.36,\ldots$ M1A1
+Geometric with $r=0.48$: $\dfrac{0.36}{1-0.48}$ M1
+$=\dfrac{36}{52}=\dfrac{9}{13}$ A1 AG
+(d) $\dfrac{0.36}{9/13}$ M1; $=0.52$ A1
+(e) $W\sim\mathrm{B}\left(5,\,\dfrac{9}{13}\right)$, $\mathrm{P}(W\geq3)$ M1
+$=0.827$ A1
 
 @st 12 Bolts from two machines
 [Calculator] A factory makes bolts on two machines. Machine $M_1$ makes $60\%$ of the bolts, with lengths normally distributed with mean $50$ mm and standard deviation $0.4$ mm. Machine $M_2$ makes the rest, with mean $50.2$ mm and standard deviation $0.5$ mm. A bolt is rejected if its length is not between $49.3$ mm and $50.7$ mm.
@@ -225,7 +225,7 @@ $=0.585$ A1
 (c) Find the probability that a randomly chosen bolt is rejected. [2]
 (d) (AHL) A randomly chosen bolt is rejected. Find the probability that it was made by $M_2$. [3]
 (e) A box contains $20$ bolts made by $M_1$. Find the probability that at most one of them would be rejected. [2]
-(f) State one assumption needed in part (e). [2]
+(f) State two assumptions needed in part (e). [2]
 = (a) $1-\mathrm{P}(49.3<L<50.7)$ M1; $0.0801$ A1
 (b) $0.195$ A1
 (c) $0.6(0.0801)+0.4(0.195)$ M1; $0.126$ A1

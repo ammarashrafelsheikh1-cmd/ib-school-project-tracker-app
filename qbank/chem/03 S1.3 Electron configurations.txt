@@ -1,7 +1,7 @@
 title: S1.3 Electron configurations
 subject: IB Chemistry SL · Original question bank
 note: Original practice questions. Questions marked (HL) go beyond the SL syllabus. Use h = 6.63 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹, $N_A$ = 6.02 × 10²³ mol⁻¹.
-intro: An emission line is produced when an electron falls from a higher to a lower energy level and emits a photon: $\Delta E = hf = hc/\lambda$.
+intro: An emission line is produced when an electron falls from a higher to a lower energy level and emits a photon. (HL) $\Delta E = hf = hc/\lambda$.
 intro: Hydrogen: transitions to n = 1 give the UV series, to n = 2 the visible series. Lines converge (get closer together) at higher energy because the levels get closer together.
 intro: Main level n holds $2n^2$ electrons. Sublevels: s (1 orbital), p (3), d (5), f (7). Each orbital holds 2 electrons of opposite spin (Pauli).
 intro: Aufbau order: 1s 2s 2p 3s 3p 4s 3d 4p. Hund's rule: electrons occupy orbitals of a sublevel singly, with parallel spins, before pairing.
@@ -157,7 +157,7 @@ A. ↑↓ ↑↓ ( )
 B. ↑↓ ↑ ↑
 C. ↑↓ ↑↓ ↑↓
 D. ↑↓ ↑ ↓
-= B | Oxygen has four 2p electrons. Hund's rule: one pair and two singly occupied orbitals with parallel spins. In D the single electrons have opposite spins, which is not the ground state. Six arrows would mean six electrons.
+= B | Oxygen has four 2p electrons. Hund's rule: one pair and two singly occupied orbitals with parallel spins. Two single electrons with opposite spins do not follow Hund's rule, which is not the ground state. Six arrows would mean six electrons.
 
 @mc
 What is the shape of an s orbital and of a p orbital?
@@ -192,7 +192,7 @@ D. 10
 = C | Possible transitions: 4→3, 4→2, 4→1, 3→2, 3→1, 2→1. Six lines.
 
 @mc
-What does the convergence limit in the hydrogen UV series correspond to?
+(HL) What does the convergence limit in the hydrogen UV series correspond to?
 A. An electron moving from n = 1 to n = 2
 B. An electron moving from n = ∞ to n = 1
 C. An electron moving from n = 2 to n = 1
@@ -224,7 +224,7 @@ D. The configuration is impossible.
 = B | 12 electrons is magnesium. In the ground state it would be 3s²; one electron has been promoted to 3p, so it is excited.
 
 @mc
-Sodium street lamps emit yellow light of wavelength 589 nm. What is the energy of one photon of this light?
+(HL) Sodium street lamps emit yellow light of wavelength 589 nm. What is the energy of one photon of this light?
 A. 1.17 × 10⁻³⁰ J
 B. 3.38 × 10⁻¹⁹ J
 C. 3.38 × 10⁻¹⁰ J
@@ -260,7 +260,7 @@ Explain why the lines in the visible region of the hydrogen spectrum converge at
 = The energy levels get closer together as n increases [1]; so the energy differences between successive transitions to n = 2 become smaller, and the lines get closer together at higher frequency/energy [1].
 
 @sa 2
-The red line in the hydrogen spectrum has a wavelength of 656 nm. Calculate the energy, in J, of one photon of this light.
+(HL) The red line in the hydrogen spectrum has a wavelength of 656 nm. Calculate the energy, in J, of one photon of this light.
 = $E = hc/\lambda = \dfrac{(6.63\times10^{-34})(3.00\times10^{8})}{656\times10^{-9}}$ [1] $= 3.03\times10^{-19}$ J [1].
 
 @sa 2
@@ -288,15 +288,15 @@ Explain why two electrons in the same orbital must have opposite spins.
 = $E = hc/\lambda = 2.18\times10^{-18}$ J per atom [1]. $\times N_A$ and ÷ 1000: 1310 kJ mol⁻¹ (1313 accepted) [1].
 
 @sa 2
-An element has the configuration [Kr] 5s² 4d¹⁰ 5p². Identify the element and state its period and group.
-= 36 + 2 + 10 + 2 = 50: tin (Sn) [1]. Period 5, group 14 [1].
+An element has the configuration [Ar] 3d¹⁰ 4s² 4p². Identify the element and state its period and group.
+= 18 + 10 + 2 + 2 = 32: germanium (Ge) [1]. Period 4, group 14 [1].
 
 @st 8 The hydrogen spectrum
 The diagram of the visible emission spectrum of hydrogen shows four lines at 410, 434, 486 and 656 nm.
 (a) State the colour of the 656 nm line. [1]
 (b) Identify the lower energy level involved in all four transitions. [1]
 (c) Deduce the upper energy level for the 656 nm line, giving a reason. [2]
-(d) Calculate the frequency of the 486 nm line. [2]
+(d) (HL) Calculate the frequency of the 486 nm line. [2]
 (e) Predict, with a reason, where the next line after 410 nm would appear. [2]
 = (a) Red [1].
 (b) n = 2 [1].
@@ -310,12 +310,12 @@ Chromium and copper are both first-row transition elements whose configurations 
 (b) State the number of unpaired electrons in a chromium atom. [1]
 (c) Write the configurations of {{Cu+}} and {{Cu^2+}}. [2]
 (d) (HL) Suggest, with reference to their configurations, why {{Cu+}} compounds are usually colourless while {{Cu^2+}} compounds are coloured. [2]
-(e) State which sublevel of a chromium atom is half-filled. [1]
+(e) State the two sublevels of a chromium atom that are exactly half-filled. [1]
 = (a) [Ar] 3d¹⁰ 4s¹ [1].
 (b) 6 [1].
 (c) {{Cu+}}: [Ar] 3d¹⁰ [1]; {{Cu^2+}}: [Ar] 3d⁹ [1].
 (d) {{Cu+}} has a full 3d sublevel, so no d–d electron transitions are possible [1]; {{Cu^2+}} has a partially filled 3d sublevel, so electrons can move between split d orbitals by absorbing visible light [1].
-(e) 3d (and also 4s) [1].
+(e) 3d (3d⁵) and 4s (4s¹) [1].
 
 @st 7 Building up configurations
 Element Q is in period 4. Its atom has five 3d electrons and two 4s electrons.
@@ -333,7 +333,7 @@ Element Q is in period 4. Its atom has five 3d electrons and two 4s electrons.
 @st 6 Excited atoms
 A sample of lithium vapour is heated in a flame and emits a red line at 671 nm.
 (a) Describe what happens to electrons in lithium atoms as the vapour is heated and then emits light. [2]
-(b) Calculate the energy, in kJ mol⁻¹, corresponding to this line. [2]
+(b) (HL) Calculate the energy, in kJ mol⁻¹, corresponding to this line. [2]
 (c) Explain why the flame colour of lithium is different from that of sodium. [2]
 = (a) Electrons absorb energy and are promoted to higher energy levels (excited state) [1]; they fall back to lower levels, emitting photons whose energy equals the energy gap [1].
 (b) $E = hc/\lambda = 2.96\times10^{-19}$ J per photon [1]; × $N_A$ ÷ 1000 = 178 kJ mol⁻¹ [1].

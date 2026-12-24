@@ -160,11 +160,11 @@ $a=-3$, $b=1$ A1
 $x=2$ or $x=\dfrac{-1\pm\mathrm{i}\sqrt{23}}{4}$ A1
 
 @sa 4
-(AHL) Prove by contradiction that $\log_{2}3$ is irrational.
-= Assume $\log_{2}3=\dfrac{p}{q}$ with $p,q\in\mathbb{Z}^{+}$ (positive because $\log_{2}3>0$) M1
-Then $2^{p/q}=3$, so $2^{p}=3^{q}$ A1
-$2^{p}$ is even (as $p\geq1$) but $3^{q}$ is odd R1
-This is a contradiction, so $\log_{2}3$ is irrational R1
+(AHL) Given that $\sqrt6$ is irrational, prove by contradiction that $\sqrt2+\sqrt3$ is irrational.
+= Assume $\sqrt2+\sqrt3=r$ with $r\in\mathbb{Q}$ M1
+Squaring, $5+2\sqrt6=r^2$ A1
+So $\sqrt6=\dfrac{r^2-5}{2}$, which is rational because $r$ is rational R1
+This contradicts that $\sqrt6$ is irrational, so $\sqrt2+\sqrt3$ is irrational R1
 
 @sa 6
 A club has $6$ women and $4$ men. A committee of $5$ is chosen.

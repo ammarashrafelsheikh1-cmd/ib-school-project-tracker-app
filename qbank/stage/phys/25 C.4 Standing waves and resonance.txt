@@ -107,9 +107,9 @@ D. It increases, because the wavelength becomes shorter while the speed is uncha
 In which situation is resonance undesirable?
 A. A radio receiver circuit is adjusted so that it responds to one station's frequency.
 B. A washing machine on its spin cycle makes the floor of the room shake strongly at one speed.
-C. Microwaves in an oven make water molecules in food absorb energy efficiently.
+C. A quartz crystal in a watch is driven at its natural frequency to keep accurate time.
 D. A child on a swing is pushed once per swing to build up a large amplitude.
-= B | The floor shakes strongly when the drum's rotation frequency matches a natural frequency of the floor; this large forced oscillation is unwanted and can cause damage. In the radio, microwave oven and swing, resonance is used deliberately to transfer energy efficiently.
+= B | The floor shakes strongly when the drum's rotation frequency matches a natural frequency of the floor; this large forced oscillation is unwanted and can cause damage. In the radio, the quartz watch and the swing, resonance is used deliberately.
 
 @sa 3
 Describe how a standing wave is formed on a string that is fixed at both ends and driven at one of its natural frequencies.

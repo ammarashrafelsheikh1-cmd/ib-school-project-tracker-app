@@ -173,12 +173,12 @@ A student shines a laser through a double slit of separation $d$ = (0.50 ± 0.01
 Two loudspeakers 1.2 m apart are connected to the same signal generator and emit sound in phase. A student walks along a line parallel to the line joining the speakers and 4.0 m from it. He hears loud and quiet regions; adjacent loud regions are 0.70 m apart. Assume $s = \lambda D/d$ applies.
 (a) Explain why loud and quiet regions are heard. [2]
 (b) Calculate the wavelength and frequency of the sound. [3]
-(c) At one loud point the student is 4.30 m from one speaker and 4.51 m from the other. Show that this is consistent with your answer to (b). [1]
+(c) At one loud point the student is 4.00 m from one speaker and 4.21 m from the other. Show that this is consistent with your answer to (b). [1]
 (d) The connections to one loudspeaker are reversed, so the speakers are in antiphase. Describe and explain the change heard at the point midway between the speakers' positions along the student's line. [2]
 (e) Suggest why the quiet regions are not completely silent in a real hall. [1]
 = (a) Waves from the two speakers superpose; at points where they arrive in phase (path difference $n\lambda$) they interfere constructively, giving loud regions [1]; where they arrive in antiphase (path difference $(n + \tfrac12)\lambda$) they interfere destructively, giving quiet regions [1].
 (b) $\lambda = \dfrac{sd}{D} = \dfrac{0.70 \times 1.2}{4.0}$ [1] $= 0.21$ m [1]. $f = 340/0.21 = 1.6 \times 10^3$ Hz [1].
-(c) Path difference $= 4.51 - 4.30 = 0.21$ m $= 1\lambda$, consistent with constructive interference [1].
+(c) Path difference $= 4.21 - 4.00 = 0.21$ m $= 1\lambda$, consistent with constructive interference [1].
 (d) The midpoint changes from loud to quiet [1]: the path difference is zero, so the waves now arrive with the phase difference of the sources, $\pi$ rad, and interfere destructively [1].
 (e) Any one: sound reflected from walls also reaches the point; the amplitudes from the two speakers are not equal at that point because the distances differ; background noise [1].
 

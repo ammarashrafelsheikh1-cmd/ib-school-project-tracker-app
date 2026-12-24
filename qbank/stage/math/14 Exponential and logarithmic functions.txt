@@ -65,11 +65,11 @@ D. $12$
 = C | $\log_b8=\tfrac32$ means $b^{3/2}=8$, so $b=8^{2/3}=4$. $2\sqrt2=8^{1/2}$ uses the wrong power; $2$ solves $b^3=8$, dropping the denominator of $\tfrac32$; $12=8\times\tfrac32$ multiplies instead of using powers.
 
 @sa 4
-[No calculator] Solve $\log_2x+\log_2(x-2)=3$.
-= $\log_2\left(x(x-2)\right)=3$ M1
-$x^2-2x=8\Rightarrow x^2-2x-8=0$ A1
-$(x-4)(x+2)=0$ A1
-$x=4$ (reject $x=-2$, since $\log_2(-2)$ is undefined) R1
+[No calculator] Solve $2\log_3x-\log_3(x+6)=1$.
+= $\log_3\left(\dfrac{x^2}{x+6}\right)=1$ M1
+$x^2=3(x+6)\Rightarrow x^2-3x-18=0$ A1
+$(x-6)(x+3)=0$ A1
+$x=6$ (reject $x=-3$, since $\log_3(-3)$ is undefined) R1
 
 @sa 4
 [No calculator] Solve $\mathrm{e}^{2x}-5\mathrm{e}^x+6=0$, giving your answers in exact form.
@@ -109,15 +109,16 @@ Domain $x>0$ A1
 $x=16$ A1
 
 @sa 6
-[Calculator] A cup of coffee is left in a room. Its temperature, in °C, $t$ minutes later is modelled by $T(t)=20+70\mathrm{e}^{-kt}$. After 5 minutes the temperature is 60 °C.
-(a) Write down the initial temperature and the room temperature. [1]
+[Calculator] A frozen meal is taken out of a freezer and left in a room. Its temperature, in °C, $t$ minutes later is modelled by $T(t)=22-40\mathrm{e}^{-kt}$. After 30 minutes the temperature is $-2$ °C.
+(a) Write down the temperature of the freezer and the temperature of the room. [1]
 (b) Find the value of $k$. [2]
-(c) Find the time at which the temperature reaches 30 °C. [3]
-= (a) Initial $90$ °C and room $20$ °C A1
-(b) $60=20+70\mathrm{e}^{-5k}\Rightarrow\mathrm{e}^{-5k}=\tfrac47$ M1
-$k=\tfrac15\ln\tfrac74=0.112$ A1
-(c) $20+70\mathrm{e}^{-kt}=30\Rightarrow\mathrm{e}^{-kt}=\tfrac17$ M1
-$t=\dfrac{\ln7}{k}$ M1 $=17.4$ minutes A1
+(c) Find how many more minutes it takes for the temperature to rise from $-2$ °C to $10$ °C. [3]
+= (a) Freezer $T(0)=-18$ °C and room $22$ °C A1
+(b) $-2=22-40\mathrm{e}^{-30k}\Rightarrow\mathrm{e}^{-30k}=\tfrac35$ M1
+$k=\tfrac1{30}\ln\tfrac53=0.0170$ A1
+(c) $22-40\mathrm{e}^{-kt}=10\Rightarrow\mathrm{e}^{-kt}=\tfrac3{10}$ M1
+$t=\dfrac{\ln(10/3)}{k}=70.7$ minutes A1
+$70.7-30=40.7$ minutes more A1
 
 @sa 4
 [No calculator] The graph of $y=a\cdot b^x$, where $a>0$ and $b>0$, passes through the points $(1,6)$ and $(3,54)$.
@@ -176,18 +177,20 @@ $k=-\dfrac{\ln0.8}{10}=\dfrac{\ln1.25}{10}$ A1 ($=0.0223$)
 $t>237.4$ A1
 After 238 days A1
 
-@st 10 Two towns
-[Calculator] The population of town A is modelled by $P_A(t)=12\,000(1.03)^t$ and that of town B by $P_B(t)=18\,000(0.98)^t$, where $t$ is the number of years after 1 January 2020.
-(a) State the annual percentage change in each population. [2]
-(b) Find the population of each town on 1 January 2030. [2]
-(c) Find the value of $t$ when the populations are equal. [2]
-(d) Write $P_A(t)$ in the form $12\,000\mathrm{e}^{kt}$, giving $k$ to 3 significant figures. [2]
-(e) Find the year in which the population of town A first exceeds twice the population of town B, according to the models. [2]
-= (a) Town A increases by 3% per year A1; town B decreases by 2% per year A1
-(b) $P_A(10)=16\,100$ (16 127) A1; $P_B(10)=14\,700$ (14 707) A1
-(c) Solving $12\,000(1.03)^t=18\,000(0.98)^t$ M1, $t=8.15$ A1
-(d) $k=\ln1.03$ M1 $=0.0296$ A1
-(e) $12\,000(1.03)^t=36\,000(0.98)^t\Rightarrow\left(\dfrac{1.03}{0.98}\right)^t=3$ M1, $t=22.1$, so during 2042 A1
+@st 10 Charging a battery
+[Calculator] A phone battery is connected to a charger. Its charge, as a percentage of a full charge, $t$ minutes later is modelled by $P(t)=100-85\mathrm{e}^{-0.028t}$, $t\geq0$.
+(a) Write down the charge when the phone is connected, and the equation of the horizontal asymptote of the graph of $P$. Interpret the asymptote in context. [3]
+(b) Find the charge after 30 minutes. [1]
+(c) Find the time taken for the charge to reach 80%. [2]
+(d) Show that the uncharged part, $100-P(t)$, always takes the same time to halve, and find this time. [3]
+(e) An advertisement says that the battery is "completely full after 3 hours". Use the model to comment on this claim. [1]
+= (a) $P(0)=15$, so 15% A1; asymptote $P=100$ A1; the charge approaches 100% but, in the model, never reaches it A1
+(b) $P(30)=100-85\mathrm{e}^{-0.84}=63.3\%$ A1
+(c) $85\mathrm{e}^{-0.028t}=20$ M1, so $t=\dfrac{\ln(85/20)}{0.028}=51.7$ minutes A1
+(d) $100-P(t)=85\mathrm{e}^{-0.028t}$ M1
+After a further $h$ minutes this is multiplied by $\mathrm{e}^{-0.028h}$, which does not depend on $t$; it equals $\tfrac12$ when $0.028h=\ln2$ R1
+$h=\dfrac{\ln2}{0.028}=24.8$ minutes A1
+(e) $P(180)=99.4\%$ (99.449…), so the battery is very nearly full after 3 hours, but not completely full according to the model A1
 
 @st 10 A logarithmic function and its inverse
 [No calculator] except part (e). Let $f(x)=\ln(x+2)-1$, $x>-2$.
@@ -204,19 +207,18 @@ $f^{-1}(x)=\mathrm{e}^{x+1}-2$ A1; domain $x\in\mathbb{R}$, range $f^{-1}(x)>-2$
 (e) $f(-1)=\ln1-1=-1$ and $f^{-1}(-1)=\mathrm{e}^0-2=-1$ A1
 Graphing $y=f(x)-f^{-1}(x)$ (or $y=f(x)-x$) shows a single zero, at $x=-1$, where the graphs touch R1
 
-@st 8 Measuring loudness
-[Calculator] The loudness of a sound, in decibels (dB), is $L=10\log_{10}\left(\dfrac{I}{I_0}\right)$, where $I$ is its intensity in W m⁻² and $I_0=10^{-12}$ W m⁻².
-(a) Find the loudness of a sound of intensity $10^{-5}$ W m⁻². [1]
-(b) Make $I$ the subject of the formula. [2]
-(c) Show that doubling the intensity of a sound increases its loudness by about 3 dB. [3]
-(d) One workshop machine produces 80 dB. Find the loudness when two identical machines run together, assuming their intensities add. [1]
-(e) Find the factor by which the intensity increases when the loudness increases by 20 dB. [1]
-= (a) $L=10\log_{10}(10^7)=70$ dB A1
-(b) $\log_{10}\left(\dfrac I{I_0}\right)=\dfrac L{10}$ M1, $I=I_0\times10^{L/10}$ A1
-(c) New loudness $10\log_{10}\left(\dfrac{2I}{I_0}\right)$ M1 $=10\log_{10}2+10\log_{10}\left(\dfrac I{I_0}\right)$ M1
-Increase $=10\log_{10}2=3.01$ dB A1
-(d) $80+3.01=83.0$ dB A1
-(e) $10^{20/10}=100$ A1
+@st 8 Measuring acidity
+[Calculator] The pH of a solution is given by $\mathrm{pH}=-\log_{10}C$, where $C$ is the concentration of hydrogen ions in moles per litre.
+(a) Find the pH of a solution with $C=2.5\times10^{-4}$. [1]
+(b) Make $C$ the subject of the formula, and find $C$ for a solution with pH 8.2. [3]
+(c) Describe the single transformation that maps the graph of $y=\log_{10}x$ onto the graph of pH against $C$, and write down the equation of the vertical asymptote of the new graph. [2]
+(d) Equal volumes of a solution of pH 3 and a solution of pH 5 are mixed, so that the new concentration is the mean of the two concentrations. Find the pH of the mixture, and comment on whether it is the mean of the two pH values. [2]
+= (a) $-\log_{10}\left(2.5\times10^{-4}\right)=3.60$ A1
+(b) $\log_{10}C=-\mathrm{pH}$ M1, so $C=10^{-\mathrm{pH}}$ A1
+$C=10^{-8.2}=6.31\times10^{-9}$ moles per litre A1
+(c) A reflection in the horizontal axis A1; $C=0$ (the vertical axis) A1
+(d) $C=\dfrac{10^{-3}+10^{-5}}{2}=5.05\times10^{-4}$, so $\mathrm{pH}=3.30$ A1
+This is not the mean, 4: the pH scale is logarithmic, so the mean of the concentrations does not give the mean of the pH values A1
 
 @st 16 Investigation: fitting a cooling model from three readings
 [No calculator] A model $T=A+B\mathrm{e}^{-kt}$, with $k>0$, is to be fitted to three readings taken at equal time intervals $h$: $T_0$ at $t=0$, $T_1$ at $t=h$ and $T_2$ at $t=2h$.

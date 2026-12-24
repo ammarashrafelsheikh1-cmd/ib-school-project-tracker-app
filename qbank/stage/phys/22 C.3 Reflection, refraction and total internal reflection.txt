@@ -21,7 +21,7 @@ A. 25°
 B. 50°
 C. 65°
 D. 130°
-= C | Angles of incidence and reflection are measured from the normal, so the angle of incidence is $90° - 25° = 65°$ and the angle of reflection is also 65°. Using the angle to the surface gives 25°, and 50° and 130° are the angles between the incident and reflected rays for the two wrong readings of the angle.
+= C | Angles of incidence and reflection are measured from the normal, so the angle of incidence is $90° - 25° = 65°$ and the angle of reflection is also 65°. Using the angle to the surface gives 25°, 130° is the angle between the incident and reflected rays, and 50° is that angle if 25° is wrongly taken as the angle of incidence.
 
 @mc
 Light in air strikes the flat surface of a glass block of refractive index 1.52 at an angle of incidence of 40°. What is the angle of refraction?
@@ -53,7 +53,7 @@ A. The wave travels towards a medium of higher refractive index and the angle of
 B. The wave travels towards a medium of lower refractive index and the angle of incidence is smaller than the critical angle.
 C. The wave travels towards a medium of higher refractive index and the angle of incidence is smaller than the critical angle.
 D. The wave travels towards a medium of lower refractive index and the angle of incidence is larger than the critical angle.
-= D | Total internal reflection requires the wave to be travelling into a slower medium (lower refractive index) at more than the critical angle. Going into a medium of higher refractive index the ray bends towards the normal, so a refracted ray always exists, and below the critical angle part of the wave is refracted out.
+= D | Total internal reflection requires the wave to be travelling towards a faster medium (lower refractive index) at more than the critical angle. Going into a medium of higher refractive index the ray bends towards the normal, so a refracted ray always exists, and below the critical angle part of the wave is refracted out.
 
 @mc
 Light of wavelength 600 nm in air enters glass of refractive index 1.50. What is the wavelength of the light in the glass?

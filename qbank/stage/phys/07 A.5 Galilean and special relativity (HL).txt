@@ -141,7 +141,7 @@ Award [1] for: speed = 0.940c. Award [0] for 1.40c.
 = Award [1] for: $v/c = 1.00\times10^{-6}$, so $\gamma - 1 \approx \tfrac{1}{2}(v/c)^2 = 5\times10^{-13}$.
 Award [1] for: a clock on board would lose only about $5\times10^{-13} \times 3600 \approx 2$ ns per hour, far too small to notice in everyday life (but measurable with atomic clocks).
 
-@st 8 A journey to a star
+@st 8 (HL) A journey to a star
 A spacecraft leaves the Earth and travels at a constant 0.800c to a star that is 8.00 ly from the Earth in the Earth's frame. Ignore the periods of acceleration.
 (a) Calculate the time taken for the journey in the Earth's frame. [1]
 (b) Determine the time taken according to a clock on the spacecraft, and explain why this is a proper time. [2]
@@ -154,7 +154,7 @@ A spacecraft leaves the Earth and travels at a constant 0.800c to a star that is
 (d) $4.80$ ly ÷ $0.800c$ = 6.00 years, in agreement with (b) [1].
 (e) The signal takes 8.00 years to travel 8.00 ly [1], so it arrives 10.0 + 8.00 = 18.0 years after departure [1].
 
-@st 11 Two events in two frames
+@st 11 (HL) Two events in two frames
 In frame S event A occurs at x = 0, t = 0 and event B occurs at x = 1800 m, t = 4.00 μs. Frame S′ moves at 0.600c relative to S in the positive x-direction.
 (a) Show that no signal could travel from event A to event B. [2]
 (b) Calculate the spacetime interval $(c\Delta t)^2 - (\Delta x)^2$ between the events. [1]
@@ -169,7 +169,7 @@ In frame S event A occurs at x = 0, t = 0 and event B occurs at x = 1800 m, t = 
 (e) $\Delta t' = 0$ when $\Delta t = v\Delta x/c^2$ [1], so $v = c^2\Delta t/\Delta x = c \times 1200/1800 = 0.667c$ [1].
 (f) The events are separated by a space-like interval (B lies outside the light cone of A) [1]; neither can cause the other because no signal can travel faster than c, so the order of causally unconnected events may differ between frames without contradiction [1].
 
-@st 9 A beam of unstable particles
+@st 9 (HL) A beam of unstable particles
 A beam of unstable particles moves at 0.990c along an evacuated tube in a laboratory. The half-life of the particles in their rest frame is 1.20 × 10⁻⁸ s.
 (a) Calculate the half-life of the particles measured in the laboratory. [1]
 (b) Calculate the distance the beam travels in the laboratory during one half-life. [2]
@@ -182,7 +182,7 @@ A beam of unstable particles moves at 0.990c along an evacuated tube in a labora
 (d) 50.5 m is two laboratory half-lives [1], so the rate is $1.0\times10^6/4 = 2.5\times10^5$ s⁻¹ [1].
 (e) Without time dilation the beam travels only 3.56 m per half-life, so 50.5 m is 14.2 half-lives and the rate would be $1.0\times10^6 \times 2^{-14.2} \approx 54$ s⁻¹ [1]; the much larger observed rate is evidence for time dilation [1].
 
-@st 8 Galilean relativity and its limits
+@st 8 (HL) Galilean relativity and its limits
 A train moves along a straight track at 40.0 m s⁻¹ relative to the ground. A passenger throws a ball forwards at 15.0 m s⁻¹ relative to the train.
 (a) State the Galilean transformation equations for position and time between the ground frame S and the train frame S′. [2]
 (b) (i) Calculate the velocity of the ball in the ground frame. [1]
@@ -195,7 +195,7 @@ A train moves along a straight track at 40.0 m s⁻¹ relative to the ground. A 
 (c) (i) $c + 40.0$ m s⁻¹ [1]; (ii) c, $3.00\times10^8$ m s⁻¹ [1].
 (d) If all observers measure the same speed for light, the distance travelled by a light pulse differs between frames while its speed does not [1], so the time between the same two events must also differ between frames: time intervals depend on the observer [1].
 
-@st 9 Adding velocities
+@st 9 (HL) Adding velocities
 A space station observes spacecraft A moving away from it at 0.750c in the positive x-direction. Spacecraft A launches a probe forwards at 0.600c relative to A.
 (a) Calculate the speed of the probe relative to the station predicted by Galilean relativity, and comment on the result. [1]
 (b) Calculate the speed of the probe relative to the station using relativistic velocity addition. [2]
@@ -208,7 +208,7 @@ A space station observes spacecraft A moving away from it at 0.750c in the posit
 (d) c [1].
 (e) $u = \dfrac{c + v}{1 + cv/c^2} = \dfrac{c + v}{(c + v)/c}$ [1] $= c$ [1].
 
-@st 8 A light clock
+@st 8 (HL) A light clock
 A light clock consists of two parallel mirrors 1.20 m apart in a spacecraft. A light pulse bounces between them; one tick is a round trip. The spacecraft moves at 0.600c relative to the Earth, perpendicular to the line joining the mirrors.
 (a) Calculate the time for one tick measured by the crew. [1]
 (b) Describe the path of the light pulse as seen by an observer on the Earth, and use it to show that the time for one tick measured on the Earth is $\Delta t = \gamma\Delta t_0$. [4]

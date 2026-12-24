@@ -93,7 +93,7 @@ A. 18 J
 B. 30 J
 C. 33 J
 D. 48 J
-= C | The work is the area under the force–displacement graph: triangle $\tfrac{1}{2}(0.50)(60) = 15$ J plus rectangle $0.30 \times 60 = 18$ J, a total of 33 J. 48 J treats the force as 60 N throughout, 18 J counts only the constant-force stage, and 30 J uses the mean force of the first stage over both stages.
+= C | The work is the area under the force–displacement graph: triangle $\tfrac{1}{2}(0.50)(60) = 15$ J plus rectangle $0.30 \times 60 = 18$ J, a total of 33 J. 48 J treats the force as 60 N throughout, 18 J counts only the constant-force stage, and 30 J takes the force as 60 N over the first stage and leaves out the second.
 
 @mc
 A pendulum bob on a string of length 1.20 m is pulled aside until the string makes 25.0° with the vertical and then released. What is the speed of the bob at the lowest point?

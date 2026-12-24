@@ -2,12 +2,12 @@ title: Paper 1 practice: pre-released case study (Kestrel Kitchens)
 subject: IB Business Management SL · Original question bank
 note: Paper 1-style practice built on one invented pre-released statement (Kestrel Kitchens, Pelloria) followed by questions from all five units. Some structured questions add new information, as the real exam case study does. Read the whole case first. All organizations, people, places and data are invented. Currency is the Pellorian dollar (\$).
 intro: In Paper 1, every answer must be applied to the case: use the names, figures and problems of the organization, not generic textbook points.
-intro: Read the pre-released statement several times before the exam, build a glossary of the business terms it touches, and practise the calculations it allows (market share, break-even, ratios, labour turnover, payback, ARR).
+intro: Read the pre-released statement several times before the exam, build a glossary of the business terms it touches, and practise the calculations it allows (market share, break-even, ratios, payback, ARR; at HL also labour turnover).
 intro: For [10]-mark questions, analyse both sides with case evidence, weigh the arguments (short term and long term, stakeholders, risk, data reliability), and end with a justified recommendation or judgement.
 intro: New information given inside a question is there to be used: your answer should refer to it.
 
 @text Pre-released statement: Kestrel Kitchens
-**Section 1: Background.** Kestrel Kitchens (KK) was founded in 2017 by Amara Osei-Lind and Tomas Vey in Saltmere, a port city in the country of Pelloria. They began as a partnership selling plant-based ready meals from a weekend market stall. Demand grew quickly, and in 2021 they converted the business into a private limited company so that they could raise finance from friends, family and a local investor, Ilse Dorran. Today Amara and Tomas each own 35% of the shares and Ilse owns 30%. KK's mission statement is "Good food that is good for the planet". Its objectives for 2026 are to increase sales revenue by 15% and to halve the weight of packaging waste per meal.
+**Section 1: Background.** Kestrel Kitchens (KK) was founded in 2017 by Amara Osei-Lind and Tomas Vey in Saltmere, a port city in the country of Pelloria. They began as a partnership selling plant-based ready meals from a weekend market stall. Demand grew quickly, and in 2021 they converted the business into a privately held company so that they could raise finance from friends, family and a local investor, Ilse Dorran. Today Amara and Tomas each own 35% of the shares and Ilse owns 30%. KK's mission statement is "Good food that is good for the planet". Its objectives for 2026 are to increase sales revenue by 15% and to halve the weight of packaging waste per meal.
 **Section 2: People.** KK employs 48 staff on average. Amara is managing director and prefers to consult staff before decisions are made. Tomas, the operations director, sets strict targets for the factory floor and rarely asks for opinions. The organizational structure is flat, with three departments: production, sales and marketing, and finance and administration. Production workers are paid an hourly wage. In 2025, 12 employees left KK, most of them from production. In January 2026 KK introduced flexitime for office staff but not for production staff, who work fixed shifts. Several production workers have said this is unfair. Messages from managers are sent by email every Friday, but many production workers do not check email at work and hear about changes late, often from colleagues.
 **Section 3: Operations.** KK uses batch production: each batch is 400 meals of one recipe, after which the line is cleaned and reset. Most ingredients come from farms within 60 km of Saltmere. In 2025 KK produced and sold 800 000 meals and its rented factory unit operated at about 70% of capacity. The lease ends in 2027. A larger site is available on the Brackwell industrial park, 40 km from Saltmere, where rent per square metre is about one third lower, but public transport from Saltmere is poor.
 **Section 4: Marketing and finance.** The market for chilled plant-based meals in Pelloria was worth \$64 million in 2025. The market leader, GreenPlate, has a 22% share. KK sells each meal at \$6.00, and variable costs are \$3.50 per meal. Fixed costs in 2025 were \$1.8 million. KK sells to independent grocers, two regional supermarket chains and directly to 3 200 households through a weekly subscription box. Promotion relies on social media posts, a partnership with a local food influencer and free tasting sessions in shops. Extract from KK's statement of profit or loss for 2025: sales revenue \$4 800 000; cost of sales \$2 800 000; expenses \$1 800 000.
@@ -22,7 +22,7 @@ A. Its profits are taxed as the personal income of the two founders only
 B. Its owners have unlimited liability for the debts of the business
 C. It must publish a prospectus before it can issue any new shares
 D. Its shares cannot be offered for sale to the general public on a stock exchange
-= D | KK is a private limited company: shares are sold privately (here to friends, family and Ilse Dorran), not to the general public. Unlimited liability applied to the earlier partnership, a prospectus is required for a public share issue, and a company's profit is subject to corporation tax rather than being taxed only as the founders' income.
+= D | KK is a privately held company: shares are sold privately (here to friends, family and Ilse Dorran), not to the general public. Unlimited liability applied to the earlier partnership, a prospectus is required for a public share issue, and a company's profit is subject to corporation tax rather than being taxed only as the founders' income.
 
 @mc
 Using the data in the case, KK's market share in 2025 was closest to
@@ -33,7 +33,7 @@ D. $22.0\%$
 = C | Market share = KK's sales revenue ÷ market size × 100 = \$4.8 million ÷ \$64 million × 100 = 7.5%. Dividing by \$68.8 million (adding KK's sales to a market total that already includes them) gives 6.98%; 0.75% is a decimal-place slip; 22% is GreenPlate's share, not KK's.
 
 @mc
-Using the case, KK's labour turnover in 2025 was
+(HL) Using the case, KK's labour turnover in 2025 was
 A. $20.0\%$
 B. $25.0\%$
 C. $33.3\%$
@@ -105,11 +105,11 @@ D. Writing the weekly email in more formal language so that it is taken seriousl
 = B | The barrier is the channel: production workers do not check email at work, so messages arrive late and second-hand. A face-to-face briefing uses a channel they actually receive and allows questions. Changing the timing, the reading time or the tone of the email still relies on a channel they do not use.
 
 @sa 2
-Define the term *private limited company*.
-= Award [1] for a business owned by shareholders whose liability is limited to the amount they invested [1] and [1] for: its shares are sold privately (for example to family, friends or invited investors) and cannot be traded on a stock exchange [1].
+Define the term *privately held company*.
+= Award [1] for a business owned by shareholders whose liability is limited to the amount they invested and [1] for: its shares are sold privately (for example to family, friends or invited investors) and cannot be traded on a stock exchange.
 
 @sa 2
-Outline **one** advantage for Amara and Tomas of converting their partnership into a private limited company in 2021.
+Outline **one** advantage for Amara and Tomas of converting their partnership into a privately held company in 2021.
 = Award [1] for an advantage and [1] for application to KK, e.g.
 - Limited liability [1]: if KK fails, Amara and Tomas lose only the money invested, not personal assets such as their homes, which matters as KK grows and takes on a lease and loans [1].
 - Easier to raise finance [1]: KK could sell shares to Ilse Dorran and to friends and family without giving up control, as the founders still hold 70% [1].
@@ -117,7 +117,7 @@ Accept continuity or status with supermarket buyers if applied.
 
 @sa 2
 Distinguish between KK's mission statement and its objectives for 2026.
-= Award [1] for: the mission statement ("Good food that is good for the planet") is a broad, long-term statement of KK's purpose and values that is not measurable [1]. Award [1] for: the objectives are specific, measurable targets with a time frame, e.g. increasing sales revenue by 15% and halving packaging waste per meal in 2026 [1].
+= Award [1] for: the mission statement ("Good food that is good for the planet") is a broad, long-term statement of KK's purpose and values that is not measurable. Award [1] for: the objectives are specific, measurable targets with a time frame, e.g. increasing sales revenue by 15% and halving packaging waste per meal in 2026.
 
 @sa 2
 Calculate KK's profit margin for 2025 (show your working).
@@ -132,7 +132,7 @@ Under Option 1, the variable cost per meal rises by \$0.30 and the price stays a
 = New contribution per meal = \$6.00 − \$3.80 = \$2.20 [1]. Break-even = \$1 800 000 ÷ \$2.20 = 818 182 meals (rounded up) [1]. Margin of safety = 800 000 − 818 182 = −18 182 meals [1] (ECF). Comment: KK would make a loss unless it raises its price, cuts fixed costs or increases sales (for example through the expanded subscription service) [1].
 
 @sa 4
-Explain **two** possible reasons for KK's high labour turnover in 2025.
+Explain **two** possible reasons why so many production workers left KK in 2025.
 = Award [1] for each reason and [1] for its explanation applied to KK, ×2, e.g.
 - Perceived unfairness: only office staff received flexitime, so production workers feel less valued than colleagues (equity), lowering commitment and encouraging them to leave.
 - Autocratic management in production: Tomas sets strict targets and rarely consults, so workers have little say, which may demotivate them and push them to other employers.
@@ -146,9 +146,9 @@ Explain **one** advantage and **one** disadvantage for KK of using batch product
 @sa 4
 Using a motivation theory you have studied, explain why the introduction of flexitime for office staff only may have demotivated production workers.
 = Award [1] for naming a relevant theory and [1] for its key idea, and [2] for application to KK, e.g.
-- Equity theory (Adams): workers compare their inputs and rewards with others [1]; production workers see office staff receiving flexibility for similar effort [1], judge this unfair [1] and may reduce effort or leave, which fits the high turnover [1].
 - Herzberg: working conditions and company policy are hygiene factors [1]; a policy seen as unfair creates dissatisfaction [1]; flexitime removed a source of dissatisfaction for office staff only, so the fixed-shift workers feel more dissatisfied [1], which may explain resentment and resignations [1].
-Accept Maslow (esteem: feeling less valued) if applied.
+- Maslow: esteem needs include feeling respected and valued at work [1]; if they are not met, a worker is not motivated by higher needs [1]; production workers see that only office staff are trusted to choose their hours, so they feel less valued [1] and may put in less effort or leave [1].
+- Equity theory (Adams; HL only): workers compare their inputs and rewards with others [1]; production workers see office staff receiving flexibility for similar effort [1], judge this unfair [1] and may reduce effort or leave, which fits the number of leavers [1].
 
 @sa 4
 Explain **two** factors, other than rent, that KK should consider before moving to the Brackwell site.
@@ -190,11 +190,11 @@ Refer to Section 5 of the case. New information: Marrowby's wants the right to c
 
 @st 12 Communication and motivation in production
 Refer to Section 2 of the case. New information: a survey of production staff in March 2026 found that 61% "rarely" or "never" receive important information on time, and 54% would consider leaving within a year. Amara suggests replacing the Friday email with daily ten-minute team meetings led by supervisors, plus a noticeboard and a group messaging app.
-(a) Define the term *labour turnover*. [2]
-(b) Explain **two** costs to KK of its high labour turnover. [4]
+(a) Define the term *barrier to communication*. [2]
+(b) Explain **two** ways in which poor communication could raise KK's costs. [4]
 (c) Explain **two** advantages and **one** limitation of Amara's proposal for improving communication. [6]
-= (a) The proportion of a firm's workforce that leaves over a period [1], usually a year, expressed as a percentage of the average number of employees [1].
-(b) Award [1] for each cost and [1] for its development applied to KK, ×2: recruitment costs (advertising, interviews) to replace 12 leavers a year; training costs and lost output while new production workers learn hygiene and recipe procedures; possible quality problems or delays in batches; damage to morale of remaining staff.
+= (a) Something that prevents a message from being received or understood as the sender intended [1], e.g. the wrong channel, noise, jargon or too many levels in the hierarchy [1].
+(b) Award [1] for each way and [1] for its development applied to KK, ×2, e.g. workers who hear about a change late may make a batch to the old recipe, so up to 400 meals are wasted; staff who feel ignored may leave (12 did in 2025, and 54% would consider it), so KK pays to recruit and train replacements; a line stands idle while supervisors explain a change that should have been known before the shift; rumours passed on by colleagues are wrong and mistakes have to be corrected.
 (c) Advantages ([2] each: point and development), e.g. face-to-face daily meetings reach workers who do not check email, so information arrives on time; two-way communication allows questions and feedback, which can make staff feel valued and reduce intentions to leave; a noticeboard provides a permanent record. Limitation ([2]), e.g. daily meetings take ten minutes of production time per shift, reducing output; supervisors may communicate inconsistently; a messaging app may intrude on workers' personal time.
 
 @st 14 Recommendation: Option 1 or Option 2

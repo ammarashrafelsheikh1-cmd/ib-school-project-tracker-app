@@ -21,7 +21,7 @@ A. It has a uniform composition throughout.
 B. It contains components in a fixed ratio by mass.
 C. Its components are in more than one phase or are visibly distinguishable.
 D. It cannot be separated by physical methods.
-= C | A heterogeneous mixture (e.g. sand in water) has non-uniform composition, often more than one phase. A describes a homogeneous mixture; B describes a compound.
+= C | A heterogeneous mixture (e.g. sand in water) has non-uniform composition, often more than one phase. Uniform composition throughout describes a homogeneous mixture; a fixed ratio by mass describes a compound.
 
 @mc
 Which technique is most suitable for obtaining pure water from seawater?
@@ -53,7 +53,7 @@ A. It stays the same.
 B. It doubles.
 C. It increases by a factor of 4.
 D. It increases by a factor of $\sqrt{2}$.
-= B | Average kinetic energy is directly proportional to absolute temperature. Doubling T in kelvin doubles the average kinetic energy. (Average *speed* increases by $\sqrt{2}$, which is option D's trap.)
+= B | Average kinetic energy is directly proportional to absolute temperature. Doubling T in kelvin doubles the average kinetic energy. (Average *speed* increases by $\sqrt{2}$, which is the source of the $\sqrt{2}$ distractor.)
 
 @mc
 Which change of state is sublimation?
@@ -85,7 +85,7 @@ A. Identical molecules each made of two different atoms
 B. Separate single atoms of one kind and separate diatomic molecules of another kind
 C. Identical diatomic molecules of one kind only
 D. Identical single atoms of one kind only
-= B | Two different elements (one monatomic, one diatomic) not bonded to each other = mixture of elements. A is a compound; C and D are single elements.
+= B | Two different elements (one monatomic, one diatomic) not bonded to each other = mixture of elements. Identical molecules made of two different atoms are a compound; identical diatomic molecules or identical single atoms are a single element.
 
 @mc
 Which pair of substances could be separated by filtration?
@@ -196,8 +196,8 @@ Explain, in terms of particles, why a gas fills its container and can be compres
 = Gas particles move rapidly and randomly in all directions with negligible attractions, so they spread to fill the container [1]. There are large spaces between particles, so they can be pushed closer together [1].
 
 @sa 2
-Explain why a hot-air balloon is used as an example that kinetic energy depends on absolute temperature, not Celsius temperature. (Hint: compare 10 °C and 20 °C.)
-= Going from 10 °C to 20 °C does not double the kinetic energy [1]; in kelvin this is 283 K to 293 K, an increase of only about 3.5%, because average kinetic energy is proportional to absolute temperature [1].
+A student says that heating a gas from 10 °C to 20 °C doubles the average kinetic energy of its particles. Explain why this is wrong.
+= Average kinetic energy is proportional to absolute temperature (in kelvin), not Celsius temperature [1]; 10 °C to 20 °C is 283 K to 293 K, an increase of only about 3.5% [1].
 
 @sa 3
 Sketch and label a heating curve for water from −20 °C to 120 °C, showing where melting and boiling occur. State which plateau is longer and why.

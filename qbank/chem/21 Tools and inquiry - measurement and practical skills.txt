@@ -1,6 +1,6 @@
 title: Tools and inquiry: measurement, data and practical skills
 subject: IB Chemistry SL · Original question bank
-note: Original practice questions on the Tools and Inquiry parts of the course (experimental techniques, uncertainties, graphs and investigation design). Useful for Paper 1B and the internal assessment.
+note: Original practice questions on the Tools and Inquiry parts of the course (experimental techniques, uncertainties, graphs and investigation design). Useful for Paper 1B and the internal assessment. Questions marked (HL) go beyond the SL syllabus.
 intro: Uncertainty of a reading: analogue scale ± half the smallest division; digital scale ± the last digit. A difference of two readings (e.g. ΔT, a titre) has the sum of both uncertainties.
 intro: Adding/subtracting: add absolute uncertainties. Multiplying/dividing: add percentage uncertainties. Raising to a power n: multiply the percentage uncertainty by n.
 intro: Random errors cause scatter (affect precision) and are reduced by repeats. Systematic errors shift all results in one direction (affect accuracy) and are not reduced by repeats.
@@ -232,7 +232,7 @@ D. Swirling the flask
 = A | Dilution makes every titre too large. Variation in judging the end point is random.
 
 @mc
-A student plots a graph of ln(rate) against 1/T to find the activation energy. Which data processing tool is most appropriate?
+(HL) A student plots a graph of ln(rate) against 1/T to find the activation energy. Which data processing tool is most appropriate?
 A. A bar chart
 B. A spreadsheet with a linear trend line and its equation
 C. A pie chart

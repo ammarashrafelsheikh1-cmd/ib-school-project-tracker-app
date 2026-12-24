@@ -148,7 +148,7 @@ A student traps a fixed mass of air in a syringe connected to a pressure sensor.
 = (a) Boyle's law predicts $p = \dfrac{nRT}{V}$, so p against $\dfrac{1}{V}$ should be a straight line through the origin [1]; a straight line makes it easy to check the relationship and its gradient gives nRT [1].
 (b) $\dfrac{1}{20\times10^{-6}} = 5.0\times10^{4}$ m⁻³ [1].
 (c) Gradient $= nRT$ [1]; $n = \dfrac{9.8}{8.31 \times 293} = 4.0\times10^{-3}$ mol [1].
-(d) The volume of air in the tube connecting the syringe to the sensor is not included in the measured V (so the true volume is larger than recorded) / a zero error in the pressure sensor [2]. Award [1] for identifying a systematic error and [1] for linking it to the measured quantity.
+(d) The pressure sensor has a zero error (a systematic error) and reads too low by a constant amount [1], which moves every point down by the same amount, so the line meets the p axis below the origin [1]. Accept: the recorded volumes are all slightly larger than the true volumes. Do not accept air left out in the connecting tube (true volume larger than recorded): that gives a positive intercept.
 (e) Compressing the gas does work on it and raises its temperature [1]; waiting lets the gas return to room temperature so that T is constant, as the law requires [1].
 
 @st 8 Estimating absolute zero

@@ -245,7 +245,7 @@ $\Delta=64-84=-20<0$, so there are no real solutions and the graph never meets $
 The graph is a quarter of the circle $x^2+y^2=9$ in the first quadrant, which is symmetric about $y=x$ A1
 
 @st 9 Ice-cream sales on a hot day
-[Calculator] On a summer day the temperature, in °C, at time $h$ hours after midnight is modelled by $T(h)=30-0.5(h-14)^2$, for $8\leq h\leq20$. The number of ice creams sold per hour at a beach kiosk is modelled by $S(T)=12T-150$.
+[Calculator] On a summer day the temperature, in °C, at time $h$ hours after midnight is modelled by $T(h)=30-0.5(h-14)^2$, for $9\leq h\leq19$. The number of ice creams sold per hour at a beach kiosk is modelled by $S(T)=12T-150$.
 (a) Find the temperature at 10:00 and the number of ice creams sold per hour at that time. [2]
 (b) Find an expression for $(S\circ T)(h)$ and explain what it represents. [2]
 (c) Find the maximum number of ice creams sold per hour and the time at which this occurs. [2]

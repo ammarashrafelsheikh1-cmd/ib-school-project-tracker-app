@@ -143,7 +143,7 @@ Award [1] for: events simultaneous in one frame (marking the two ends) are not s
 Award [1] for the interval: $(c\Delta t_0)^2 = 1500^2 - 1200^2 = 900^2$ m².
 Award [1] for $\Delta t_0 = 900/(3.00\times10^8) = 3.00$ μs. Accept $\Delta t_0 = \Delta t/\gamma = 5.00\ \mu\text{s}/1.67$.
 
-@st 10 Counting muons on a mountain
+@st 10 (HL) Counting muons on a mountain
 A detector on a mountain, 1900 m above sea level, counts 568 muons per hour arriving vertically with speed 0.994c. An identical detector at sea level counts 412 such muons per hour. The proper mean lifetime of a muon is 2.20 μs.
 (a) Calculate the time taken, in the Earth frame, for a muon to travel from the mountain detector to sea level. [1]
 (b) Determine the count rate expected at sea level if there were no time dilation. [2]
@@ -158,7 +158,7 @@ A detector on a mountain, 1900 m above sea level, counts 568 muons per hour arri
 (e) The dilation factor depends on speed, so all detected muons must have (nearly) the same $\gamma$ and travel time for the comparison to be valid [1].
 (f) In the muon frame the 1900 m of atmosphere is contracted by $\gamma$ (to about 210 m), so the journey takes only about 0.7 μs of proper time [1].
 
-@st 10 Reading a spacetime diagram
+@st 10 (HL) Reading a spacetime diagram
 On a spacetime diagram of frame S, the axes of frame S′ are drawn for v = 0.500c ($\gamma = 1.15$). Event P is at x = 400 m, ct = 800 m and event Q is at x = 1000 m, ct = 500 m in frame S. Event O is at the origin.
 (a) Calculate the angle between the ct′ axis and the ct axis, and state the gradient of the ct′ axis on the diagram. [2]
 (b) Use the Lorentz transformations to determine the coordinates x′ and ct′ of event P, and hence state where P lies on the diagram. [3]
@@ -169,7 +169,7 @@ On a spacetime diagram of frame S, the axes of frame S′ are drawn for v = 0.50
 (c) $x' = 1.15(1000 - 250) = 866$ m [1]; $ct' = 1.15(500 - 500) = 0$ [1]; Q lies on the x′ axis [1].
 (d) O and Q are simultaneous in S′ (both have t′ = 0) [1] but not in S, where Q occurs 500/c = 1.67 μs after O: simultaneity is relative [1].
 
-@st 9 A train in a tunnel
+@st 9 (HL) A train in a tunnel
 A train has a proper length of 200 m and a tunnel has a proper length of 160 m. The train moves through the tunnel at 0.600c.
 (a) Calculate the length of the train in the frame of the tunnel. [1]
 (b) Calculate the length of the tunnel in the frame of the train. [1]
@@ -182,7 +182,7 @@ A train has a proper length of 200 m and a tunnel has a proper length of 160 m. 
 (d) In the train frame the train (200 m) is longer than the tunnel (128 m); the tunnel must move a further 200 − 128 = 72 m between F and R [1]; $72/(0.600 \times 3.00\times10^8) = 0.400$ μs [1].
 (e) The two frames disagree on whether F and R are simultaneous (relativity of simultaneity) [1]; so "the train fits exactly" in one frame and "the train sticks out at both ends" in the other are consistent descriptions of the same events [1].
 
-@st 9 Flashes in a spacecraft
+@st 9 (HL) Flashes in a spacecraft
 A lamp is at the midpoint of a spacecraft of proper length 120 m. The spacecraft moves at 0.800c relative to a space station. The lamp emits a flash and detectors at the front and rear of the spacecraft record its arrival.
 (a) State and explain the order in which the flash reaches the detectors in the spacecraft frame. [2]
 (b) Calculate the length of the spacecraft in the station frame. [1]
@@ -195,7 +195,7 @@ A lamp is at the midpoint of a spacecraft of proper length 120 m. The spacecraft
 (d) $6.00\times10^{-7} - 6.67\times10^{-8} = 5.33\times10^{-7}$ s, with the rear detection first [1].
 (e) In the spacecraft frame $\Delta t' = 0$ and $\Delta x' = 120$ m [1]; $\Delta t = \gamma\dfrac{v\Delta x'}{c^2} = 1.67 \times 0.800 \times 120/(3.00\times10^8) = 5.33\times10^{-7}$ s [1].
 
-@st 9 Cause and effect
+@st 9 (HL) Cause and effect
 In the rest frame of a galaxy, a star explodes at event A (x = 0, t = 0). Event B is a flare on a star 5.00 ly away (in the positive x-direction) 3.00 years later. Event C is a flare on another star 3.00 ly away, also in the positive x-direction, 5.00 years after A. Use units of light-years and years, in which c = 1 ly y⁻¹.
 (a) Calculate the spacetime interval between A and B, and between A and C. [2]
 (b) Deduce which of the flares could have been caused by the explosion. [2]
@@ -208,7 +208,7 @@ In the rest frame of a galaxy, a star explodes at event A (x = 0, t = 0). Event 
 (d) Proper time $= \sqrt{16.0} = 4.00$ years [1], measured in a frame moving at 3.00/5.00 = 0.600c, in which A and C occur at the same place [1].
 (e) B happens before A ($\Delta t' = \gamma(3.00 - 0.800 \times 5.00) < 0$), which is allowed because A and B cannot be causally connected [1].
 
-@st 8 A signal from a departing spacecraft
+@st 8 (HL) A signal from a departing spacecraft
 A spacecraft passes the Earth at 0.600c, moving directly away, and both clocks are set to zero at that instant. When the spacecraft clock reads 4.00 h, the crew send a radio signal back to the Earth.
 (a) Calculate the time on the Earth clock at which the signal is sent, in the Earth frame. [1]
 (b) Calculate the distance of the spacecraft from the Earth when the signal is sent, in the Earth frame, in light-hours. [1]

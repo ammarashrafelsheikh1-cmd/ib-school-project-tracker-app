@@ -38,7 +38,7 @@ A. $y=2x+3$
 B. $y=2x+1$
 C. $y=2x-1$
 D. $y=2x+5$
-= B | Dividing: $2x^2+3x-1=(x+1)(2x+1)-2$, so $y=2x+1-\dfrac{2}{x+1}$ and the fraction tends to $0$ as $|x|\to\infty$. $y=2x+3$ ignores the denominator and keeps the first two terms of the numerator; $y=2x+5$ adds instead of subtracting $2x$ at the first step of the division; $y=2x-1$ uses $x-1$ as the divisor.
+= B | Dividing: $2x^2+3x-1=(x+1)(2x+1)-2$, so $y=2x+1-\dfrac{2}{x+1}$ and the fraction tends to $0$ as $|x|\to\infty$. $y=2x+3$ ignores the denominator and keeps the first two terms of the numerator; $y=2x+5$ adds instead of subtracting $2x$ at the first step of the division; $y=2x-1$ joins the constant term of the numerator to the $2x$.
 
 @mc
 (AHL) Find all the vertical asymptotes of the graph of $y=\dfrac{x-3}{x^2-x-6}$.

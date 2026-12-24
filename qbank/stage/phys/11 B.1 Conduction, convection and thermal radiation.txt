@@ -116,8 +116,8 @@ Define a black body and state why a black body is also the best possible emitter
 = A black body absorbs all the electromagnetic radiation that falls on it (reflects and transmits none) [1]. A body in equilibrium must emit as much as it absorbs, so a perfect absorber at a given temperature is also a perfect emitter (emissivity 1) [1].
 
 @sa 3
-A red giant star has a surface temperature of 4500 K and a radius of $8.0\times10^{8}$ m. Calculate its luminosity.
-= $A = 4\pi R^2 = 4\pi(8.0\times10^8)^2 = 8.04\times10^{18}$ m² [1]; $L = \sigma A T^4 = 5.67\times10^{-8} \times 8.04\times10^{18} \times 4500^4$ [1] $= 1.9\times10^{26}$ W [1].
+A red giant star has a surface temperature of 4500 K and a radius of $8.0\times10^{9}$ m. Calculate its luminosity.
+= $A = 4\pi R^2 = 4\pi(8.0\times10^9)^2 = 8.04\times10^{20}$ m² [1]; $L = \sigma A T^4 = 5.67\times10^{-8} \times 8.04\times10^{20} \times 4500^4$ [1] $= 1.9\times10^{28}$ W [1].
 
 @sa 4
 Stars X and Y have the same radius and the same apparent brightness when viewed from the Earth. The peak wavelength of the spectrum of X is 350 nm and that of Y is 700 nm. Determine $\dfrac{\text{distance of X from Earth}}{\text{distance of Y from Earth}}$.
@@ -158,7 +158,7 @@ A star has an apparent brightness at the Earth of $4.2\times10^{-10}$ W m⁻². 
 (b) $L = 4\pi d^2 b = 4\pi(3.1\times10^{17})^2 \times 4.2\times10^{-10}$ [1] $= 5.1\times10^{26}$ W (about 1.3 times the Sun) [1].
 (c) $L = 4\pi R^2\sigma T^4$ [1]; $R = \sqrt{\dfrac{5.07\times10^{26}}{4\pi \times 5.67\times10^{-8} \times (7630)^4}}$ [1] $= 4.6\times10^{8}$ m [1]. Allow ECF from (a) and (b).
 (d) The peak lies at the violet/blue end of the visible spectrum (or just beyond it), so the star emits relatively more blue than red light [1].
-(e) The star radiates equally in all directions / no radiation is absorbed or scattered between the star and the Earth / the star is a black body [1].
+(e) The star radiates equally in all directions / no radiation is absorbed or scattered between the star and the Earth [1]. Do not accept "the star is a black body": that is needed for the radius in (c), not for the luminosity in (b).
 
 @st 8 A mug of tea cooling
 A mug contains 0.30 kg of tea (specific heat capacity 4180 J kg⁻¹ K⁻¹) at 80 °C in a room at 20 °C. The outer surface of the mug, of area 0.030 m², has an emissivity of 0.90 and is at the same temperature as the tea.

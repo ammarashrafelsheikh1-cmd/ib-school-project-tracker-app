@@ -506,7 +506,7 @@ Consider {{CH2F2}} and {{CF4}}.
 @st 6 Bond length and strength
 Bond lengths/pm and bond enthalpies/kJ mol⁻¹: C–C 154, 346; C=C 134, 614; C≡C 120, 839.
 (a) Explain why the C≡C bond is shorter than the C=C bond. [2]
-(b) Explain why the C=C bond enthalpy is less than twice the C–C bond enthalpy. [2]
+(b) (HL) Explain why the C=C bond enthalpy is less than twice the C–C bond enthalpy. [2]
 (c) Predict how the C–O bond length in methanol compares with the C=O bond length in methanal, giving a reason. [2]
 = (a) A triple bond has three shared pairs/more electron density between the nuclei [1]; the greater attraction pulls the nuclei closer together [1].
 (b) The second bond in C=C (the π bond) is weaker than the first [1]; its electrons are further from the line between the nuclei/overlap is less effective [1].

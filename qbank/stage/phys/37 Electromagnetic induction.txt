@@ -135,7 +135,7 @@ D. It is not affected, because the ring and the solenoid are not electrically co
 (HL) The flux linkage of a coil varies with time as $N\Phi = \Phi_0\cos(\omega t)$. Describe how the induced emf varies with time and state the relationship between the two graphs.
 = Award [1] for: the emf is minus the gradient of the flux linkage graph, so it varies sinusoidally (as a sine) with the same frequency. Award [1] for: the emf is zero when the flux linkage is maximum or minimum and is maximum when the flux linkage is zero: the two graphs are a quarter of a cycle ($\dfrac{\pi}{2}$) out of phase.
 
-@st 8 A rod sliding on rails
+@st 8 (HL) A rod sliding on rails
 A metal rod of length 0.25 m slides at a constant speed of 3.0 m s⁻¹ along two horizontal parallel rails, which are connected at one end by a 1.5 Ω resistor. A uniform vertical magnetic field of 0.40 T acts over the rails. The resistance of the rod and rails is negligible.
 (a) Calculate the emf induced in the rod. [1]
 (b) Calculate the current in the resistor. [1]
@@ -148,7 +148,7 @@ A metal rod of length 0.25 m slides at a constant speed of 3.0 m s⁻¹ along tw
 (d) Award [1] for: $F = BIL = 0.40\times0.20\times0.25$. Award [1] for: $F = 0.020$ N in the direction of motion. ECF from (b).
 (e) Award [1] for: mechanical power $= Fv = 0.020\times3.0 = 0.060$ W. Award [1] for: electrical power $= \varepsilon I = 0.30\times0.20 = 0.060$ W (or $I^2R$); they are equal, as expected from conservation of energy.
 
-@st 7 Reading a flux linkage graph
+@st 7 (HL) Reading a flux linkage graph
 The flux linkage of a coil connected to a data logger changes as follows. From $t = 0$ to $t = 0.20$ s it increases uniformly from 0 to 0.060 Wb. From $t = 0.20$ s to $t = 0.50$ s it stays at 0.060 Wb. From $t = 0.50$ s to $t = 0.60$ s it decreases uniformly to zero.
 (a) Calculate the magnitude of the induced emf in each of the three time intervals. [3]
 (b) Describe the graph of induced emf against time from $t = 0$ to $t = 0.60$ s. [2]
@@ -157,7 +157,7 @@ The flux linkage of a coil connected to a data logger changes as follows. From $
 (b) Award [1] for: a constant value (rectangular block) of 0.30 V for the first 0.20 s, then zero until 0.50 s. Award [1] for: a constant block of 0.60 V of the opposite sign from 0.50 s to 0.60 s (twice as tall, half as wide; equal areas).
 (c) Award [1] for: the induced emf always opposes the change in flux linkage. Award [1] for: in the first interval the flux linkage increases and in the last it decreases, so the opposing emfs (and currents) are in opposite directions.
 
-@st 8 A magnet falling through a coil
+@st 8 (HL) A magnet falling through a coil
 A bar magnet is dropped from rest so that it falls vertically through a short coil connected to a data logger. The graph of emf against time shows two pulses: a first pulse of one sign as the magnet enters the coil and a second pulse of opposite sign as it leaves. The second pulse has a larger peak value and is narrower than the first.
 (a) Explain why an emf is induced in the coil. [2]
 (b) Explain why the two pulses have opposite signs. [2]
@@ -168,7 +168,7 @@ A bar magnet is dropped from rest so that it falls vertically through a short co
 (c) Award [1] for: the magnet accelerates, so it is moving faster when it leaves the coil. Award [1] for: the flux linkage changes at a greater rate, giving a larger emf, over a shorter time.
 (d) Award [1] for: the area under an emf–time graph equals the change in flux linkage, $\sum\varepsilon\Delta t = \Delta(N\Phi)$. Award [1] for: the flux linkage rises from (near) zero to the same maximum and then falls back to zero, so the two changes have equal magnitude.
 
-@st 9 A simple alternating current generator
+@st 9 (HL) A simple alternating current generator
 A rectangular coil rotates at a constant rate about an axis perpendicular to a uniform magnetic field. Its ends are connected to an external circuit through slip rings.
 (a) Explain how an alternating emf is produced. [3]
 (b) Describe the phase relationship between the flux linkage of the coil and the induced emf, and state the orientation of the coil when the emf is maximum. [2]
@@ -179,7 +179,7 @@ A rectangular coil rotates at a constant rate about an axis perpendicular to a u
 (c) Award [1] for: the period halves (frequency doubles). Award [1] for: the peak emf doubles.
 (d) Award [1] each for any two: more turns on the coil; a larger coil area; a stronger magnetic field (stronger magnets); an iron core in the coil.
 
-@st 9 A square coil entering a magnetic field
+@st 9 (HL) A square coil entering a magnetic field
 A square coil of 20 turns and side 0.10 m is pulled at a constant speed of 0.50 m s⁻¹ through a region of uniform magnetic field of 0.60 T. The field is perpendicular to the plane of the coil and occupies a region 0.30 m wide with sharp edges. The coil has a resistance of 2.0 Ω.
 (a) Calculate the emf induced in the coil while it is entering the field. [2]
 (b) Calculate the time taken for the coil to enter the field completely. [1]

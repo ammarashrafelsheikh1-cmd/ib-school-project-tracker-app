@@ -6,7 +6,7 @@ intro: Functional groups: alkene C=C; alkyne C≡C; halogenoalkane C–X; hydrox
 intro: Naming: find the longest chain containing the functional group (meth, eth, prop, but, pent, hex), number from the end that gives the functional group (then side chains) the lowest numbers.
 intro: Structural isomers have the same molecular formula but different structures (chain, position or functional group).
 intro: Index of hydrogen deficiency: IHD = (2C + 2 + N − H − X)/2. Each ring or double bond counts 1; a triple bond counts 2; a benzene ring counts 4.
-intro: Mass spectrometry gives molar mass (molecular ion, M⁺) and fragments. IR identifies bonds/functional groups. ¹H NMR: number of peaks = number of H environments; peak area ratio = ratio of H atoms; chemical shift indicates the environment.
+intro: (HL) Mass spectrometry gives molar mass (molecular ion, M⁺) and fragments. IR identifies bonds/functional groups. ¹H NMR: number of peaks = number of H environments; peak area ratio = ratio of H atoms; chemical shift indicates the environment.
 
 @mc
 What is the name of {{CH3CH2CH(CH3)CH3}}?
@@ -129,7 +129,7 @@ D. {{C2H6O}}
 = D | Ethanol, {{CH3CH2OH}}, and methoxymethane, {{CH3OCH3}}.
 
 @mc
-In the IR spectrum of a compound, there is a strong, sharp absorption at 1715 cm⁻¹ and no broad absorption above 2500 cm⁻¹. Which compound could it be?
+(HL) In the IR spectrum of a compound, there is a strong, sharp absorption at 1715 cm⁻¹ and no broad absorption above 2500 cm⁻¹. Which compound could it be?
 A. Ethanol
 B. Propanone
 C. Ethanoic acid
@@ -137,7 +137,7 @@ D. Hexane
 = B | 1715 cm⁻¹ indicates C=O. A carboxylic acid would also show a very broad O–H band at 2500–3000 cm⁻¹; ethanol and hexane have no C=O.
 
 @mc
-Which feature of an IR spectrum identifies a carboxylic acid?
+(HL) Which feature of an IR spectrum identifies a carboxylic acid?
 A. A sharp peak at 1650 cm⁻¹
 B. A very broad absorption at 2500–3000 cm⁻¹ together with a peak near 1710 cm⁻¹
 C. A peak at 2200 cm⁻¹
@@ -145,7 +145,7 @@ D. A sharp peak at 3400 cm⁻¹ only
 = B | Hydrogen-bonded O–H of the –COOH group and the C=O stretch together identify the acid.
 
 @mc
-How many peaks are in the ¹H NMR spectrum of propanone, {{CH3COCH3}}?
+(HL) How many peaks are in the ¹H NMR spectrum of propanone, {{CH3COCH3}}?
 A. 1
 B. 2
 C. 3
@@ -153,7 +153,7 @@ D. 6
 = A | Both {{CH3}} groups are equivalent, so all six H atoms are in one environment.
 
 @mc
-What is the ratio of peak areas in the ¹H NMR spectrum of ethanol, {{CH3CH2OH}}?
+(HL) What is the ratio of peak areas in the ¹H NMR spectrum of ethanol, {{CH3CH2OH}}?
 A. 1 : 1 : 1
 B. 3 : 2 : 1
 C. 3 : 3
@@ -161,7 +161,7 @@ D. 2 : 2 : 2
 = B | Three environments: {{CH3}} (3 H), {{CH2}} (2 H) and OH (1 H).
 
 @mc
-How many ¹H NMR environments are there in propan-2-ol, {{(CH3)2CHOH}}?
+(HL) How many ¹H NMR environments are there in propan-2-ol, {{(CH3)2CHOH}}?
 A. 2
 B. 3
 C. 4
@@ -169,7 +169,7 @@ D. 8
 = B | The two {{CH3}} groups (6 H), the CH (1 H) and the OH (1 H). Ratio 6 : 1 : 1.
 
 @mc
-The mass spectrum of a compound has its molecular ion at m/z = 58 and a large peak at m/z = 43. Its IR spectrum shows a strong absorption at 1715 cm⁻¹. Which compound fits these data?
+(HL) The mass spectrum of a compound has its molecular ion at m/z = 58 and a large peak at m/z = 43. Its IR spectrum shows a strong absorption at 1715 cm⁻¹. Which compound fits these data?
 A. Propanone, {{CH3COCH3}}
 B. Ethanol, {{C2H5OH}}
 C. Butane, {{C4H10}}
@@ -177,7 +177,7 @@ D. Propanoic acid, {{C2H5COOH}}
 = A | M = 58 fits propanone and butane, but only propanone has C=O (1715 cm⁻¹). Loss of {{CH3}} (15) gives {{CH3CO+}} at 43. Propanoic acid has M = 74.
 
 @mc
-Which fragment ion is responsible for a peak at m/z = 29?
+(HL) Which fragment ion is responsible for a peak at m/z = 29?
 A. {{CH3+}}
 B. {{C3H7+}}
 C. {{C2H5+}}
@@ -257,7 +257,7 @@ D. 4
 = B | Oxygen does not change the count: (10 + 2 − 8)/2 = 2.
 
 @mc
-Which absorption would be found in the IR spectrum of butan-1-ol but NOT in that of butanone?
+(HL) Which absorption would be found in the IR spectrum of butan-1-ol but NOT in that of butanone?
 A. 2950 cm⁻¹
 B. 3350 cm⁻¹ (broad)
 C. 1715 cm⁻¹
@@ -265,7 +265,7 @@ D. 1650 cm⁻¹
 = B | The broad band is the alcohol O–H stretch. Both compounds have C–H absorptions near 2950; only butanone has C=O at 1715; neither has C=C (1650).
 
 @mc
-Which compound would give a single peak in its ¹H NMR spectrum?
+(HL) Which compound would give a single peak in its ¹H NMR spectrum?
 A. Methoxymethane
 B. Ethanal
 C. Propane
@@ -273,7 +273,7 @@ D. Ethanol
 = A | {{CH3OCH3}}: two equivalent {{CH3}} groups. Ethanal and propane have two environments, ethanol three.
 
 @mc
-What does the molecular ion peak in a mass spectrum show?
+(HL) What does the molecular ion peak in a mass spectrum show?
 A. The most abundant fragment
 B. The number of hydrogen environments
 C. The relative molecular mass of the compound
@@ -313,7 +313,7 @@ D. Aliphatic and unsaturated
 = A | Benzene has a ring of six carbons with delocalized electrons. It does not behave like an alkene (it does not readily undergo addition).
 
 @mc
-In the mass spectrum of ethanol (M = 46), a peak appears at m/z = 31. Which fragment causes it?
+(HL) In the mass spectrum of ethanol (M = 46), a peak appears at m/z = 31. Which fragment causes it?
 A. {{CH3+}}
 B. {{CH2OH+}}
 C. {{C2H5+}}
@@ -321,7 +321,7 @@ D. {{OH+}}
 = B | {{CH2OH+}}: 12 + 2 + 16 + 1 = 31, formed when the C–C bond breaks and {{CH3}} is lost (46 − 15 = 31).
 
 @mc
-How many ¹H NMR peaks would be seen for 1,1-dichloroethane, {{CH3CHCl2}}?
+(HL) How many ¹H NMR peaks would be seen for 1,1-dichloroethane, {{CH3CHCl2}}?
 A. 1
 B. 2
 C. 3
@@ -373,19 +373,19 @@ Calculate the IHD of {{C7H6O2}} and suggest what structural features it could co
 = (14 + 2 − 6)/2 = 5 [1]. A benzene ring (4) plus one C=O, e.g. benzoic acid, {{C6H5COOH}} [1].
 
 @sa 2
-A compound X has the formula {{C3H8O}}. Its IR spectrum shows a broad band at 3350 cm⁻¹. Its ¹H NMR spectrum has three peaks in the ratio 6 : 1 : 1. Identify X.
+(HL) A compound X has the formula {{C3H8O}}. Its IR spectrum shows a broad band at 3350 cm⁻¹. Its ¹H NMR spectrum has three peaks in the ratio 6 : 1 : 1. Identify X.
 = Broad 3350 cm⁻¹ shows O–H, so it is an alcohol [1]. Ratio 6 : 1 : 1 fits propan-2-ol, {{(CH3)2CHOH}} [1].
 
 @sa 2
-State the number of peaks and the ratio of peak areas in the ¹H NMR spectrum of (a) butanone, {{CH3COCH2CH3}}, and (b) 2-methylpropane.
+(HL) State the number of peaks and the ratio of peak areas in the ¹H NMR spectrum of (a) butanone, {{CH3COCH2CH3}}, and (b) 2-methylpropane.
 = (a) 3 peaks, 3 : 2 : 3 [1]. (b) 2 peaks, 9 : 1 [1].
 
 @sa 2
-Explain how IR spectroscopy could distinguish between propanal and propan-1-ol.
+(HL) Explain how IR spectroscopy could distinguish between propanal and propan-1-ol.
 = Propanal has a strong C=O absorption at about 1720–1740 cm⁻¹ and no O–H [1]; propan-1-ol has a broad O–H absorption at 3200–3600 cm⁻¹ and no C=O [1].
 
 @sa 2
-The mass spectrum of a compound shows peaks at m/z = 74, 57, 45 and 29. The compound is either propanoic acid or methyl ethanoate. Identify it, giving a reason.
+(HL) The mass spectrum of a compound shows peaks at m/z = 74, 57, 45 and 29. The compound is either propanoic acid or methyl ethanoate. Identify it, giving a reason.
 = Propanoic acid [1]: 45 is {{COOH+}} and 29 is {{C2H5+}} (74 − 45), fragments of {{C2H5COOH}}; 57 is loss of OH (74 − 17) [1].
 
 @sa 2
@@ -393,11 +393,11 @@ Draw the structures of two isomers of {{C3H6O}} that contain a C=O group and nam
 = Propanal, {{CH3CH2CHO}} [1]; propanone, {{CH3COCH3}} [1].
 
 @sa 2
-Explain why the ¹H NMR spectrum of methyl propanoate, {{CH3CH2COOCH3}}, has three peaks with an area ratio of 3 : 2 : 3.
+(HL) Explain why the ¹H NMR spectrum of methyl propanoate, {{CH3CH2COOCH3}}, has three peaks with an area ratio of 3 : 2 : 3.
 = Three different H environments: {{CH3}} of the ethyl group, {{CH2}}, and {{O-CH3}} [1]; the area ratio equals the ratio of H atoms in each environment: 3, 2 and 3 [1].
 
 @sa 2
-Suggest a chemical shift (ppm) for the H atoms of the {{O-CH3}} group and for the H atom of the –CHO group.
+(HL) Suggest a chemical shift (ppm) for the H atoms of the {{O-CH3}} group and for the H atom of the –CHO group.
 = {{O-CH3}}: about 3.3–3.7 ppm [1]. –CHO: 9.4–10.0 ppm [1].
 
 @sa 2
@@ -417,7 +417,7 @@ Explain why 2,2-dimethylpropane has a lower boiling point than pentane.
 = The branched molecule is more compact/spherical, so the surface area of contact between molecules is smaller [1]; London forces are weaker, so less energy is needed to separate the molecules [1].
 
 @sa 2
-Deduce the structure of a compound {{C2H4O2}} whose IR spectrum shows a broad absorption from 2500 to 3000 cm⁻¹ and whose ¹H NMR spectrum has two peaks with ratio 3 : 1.
+(HL) Deduce the structure of a compound {{C2H4O2}} whose IR spectrum shows a broad absorption from 2500 to 3000 cm⁻¹ and whose ¹H NMR spectrum has two peaks with ratio 3 : 1.
 = Ethanoic acid, {{CH3COOH}} [1]: the broad band is the acid O–H; the {{CH3}} (3 H) and COOH (1 H) give ratio 3 : 1 [1].
 
 @sa 2
@@ -425,7 +425,7 @@ Name the functional groups in the molecule {{HOCH2CH2COOCH3}}.
 = Hydroxyl (alcohol) [1]; ester [1].
 
 @sa 2
-State one advantage of using ¹H NMR over IR to determine the structure of an isomer.
+(HL) State one advantage of using ¹H NMR over IR to determine the structure of an isomer.
 = NMR shows the number of different H environments and their ratio [1], so it can distinguish positional/chain isomers that have the same functional groups (and so very similar IR spectra) [1].
 
 @sa 2
@@ -433,7 +433,7 @@ State one advantage of using ¹H NMR over IR to determine the structure of an is
 = {{CH3CO}}: singlet (no H on adjacent C) [1]; {{OCH2}}: quartet and {{CH3}} of ethyl: triplet (n + 1 rule) [1].
 
 @st 9 Identifying an unknown
-Compound Q contains C, H and O only. Its mass spectrum has a molecular ion at m/z = 88. Its IR spectrum shows a strong absorption at 1740 cm⁻¹ and a strong absorption at 1240 cm⁻¹, but no broad band above 2500 cm⁻¹. Its ¹H NMR spectrum has three peaks with areas in the ratio 3 : 2 : 3.
+(HL) Compound Q contains C, H and O only. Its mass spectrum has a molecular ion at m/z = 88. Its IR spectrum shows a strong absorption at 1740 cm⁻¹ and a strong absorption at 1240 cm⁻¹, but no broad band above 2500 cm⁻¹. Its ¹H NMR spectrum has three peaks with areas in the ratio 3 : 2 : 3.
 (a) Identify the bonds responsible for the absorptions at 1740 cm⁻¹ and 1240 cm⁻¹. [2]
 (b) Explain why Q cannot be a carboxylic acid. [1]
 (c) The molecular formula is {{C4H8O2}}. Calculate the IHD. [1]
@@ -451,7 +451,7 @@ Compound Q contains C, H and O only. Its mass spectrum has a molecular ion at m/
 The formula {{C4H10O}} represents several alcohols and ethers.
 (a) Draw and name the four alcohols with this formula. [4]
 (b) Classify each alcohol as primary, secondary or tertiary. [2]
-(c) Identify the alcohol whose ¹H NMR spectrum has only two peaks. [1]
+(c) (HL) Identify the alcohol whose ¹H NMR spectrum has only two peaks. [1]
 (d) State the type of isomerism shown by butan-1-ol and ethoxyethane. [1]
 = (a) Butan-1-ol, {{CH3CH2CH2CH2OH}} [1]; butan-2-ol, {{CH3CH(OH)CH2CH3}} [1]; 2-methylpropan-1-ol, {{(CH3)2CHCH2OH}} [1]; 2-methylpropan-2-ol, {{(CH3)3COH}} [1].
 (b) Primary: butan-1-ol and 2-methylpropan-1-ol [1]; secondary: butan-2-ol; tertiary: 2-methylpropan-2-ol [1].
@@ -459,7 +459,7 @@ The formula {{C4H10O}} represents several alcohols and ethers.
 (d) Functional group isomerism [1].
 
 @st 8 Spectra of C3H6O isomers
-Propanal and propanone are isomers with formula {{C3H6O}}.
+(HL) Propanal and propanone are isomers with formula {{C3H6O}}.
 (a) State one IR absorption range that both compounds show. [1]
 (b) Explain why IR spectroscopy alone does not easily distinguish them. [1]
 (c) Deduce the number of ¹H NMR peaks and their area ratio for each compound. [2]
@@ -491,17 +491,17 @@ Propanal and propanone are isomers with formula {{C3H6O}}.
 A compound has the formula {{C5H8}}.
 (a) Calculate its IHD. [1]
 (b) Draw two structures with this formula that contain different numbers of rings. [2]
-(c) The IR spectrum has an absorption at 2120 cm⁻¹. Identify the bond. [1]
-(d) Suggest a structure consistent with (c) and name it. [2]
+(c) (HL) The IR spectrum has an absorption at 2120 cm⁻¹. Identify the bond. [1]
+(d) (HL) Suggest a structure consistent with (c) and name it. [2]
 (e) Predict whether the compound decolorizes bromine water, giving a reason. [1]
 = (a) (10 + 2 − 8)/2 = 2 [1].
 (b) Any two valid: e.g. pent-1-yne (no ring), penta-1,3-diene (no ring), cyclopentene (one ring) [2].
 (c) C≡C [1].
-(d) Pent-1-yne, {{CH#CCH2CH2CH3}} (or pent-2-yne) [1 structure, 1 name].
+(d) Pent-1-yne, {{CH#CCH2CH2CH3}} (or pent-2-yne): structure [1]; name [1].
 (e) Yes, it is unsaturated (C≡C), so bromine adds across the multiple bond [1].
 
 @st 6 Mass spectrum of butanone
-The mass spectrum of butanone, {{CH3COCH2CH3}}, shows peaks at m/z = 72, 57, 43 and 29.
+(HL) The mass spectrum of butanone, {{CH3COCH2CH3}}, shows peaks at m/z = 72, 57, 43 and 29.
 (a) Identify the species responsible for the peak at m/z = 72. [1]
 (b) Identify the fragments at m/z = 57 and 43 and the groups lost to form them. [2]
 (c) Explain why the peak at 72 is small compared with that at 43. [1]
@@ -514,7 +514,7 @@ The mass spectrum of butanone, {{CH3COCH2CH3}}, shows peaks at m/z = 72, 57, 43 
 @st 6 Naming halogenoalkanes
 (a) Name: (i) {{CH3CHBrCH2CH3}} (ii) {{(CH3)3CBr}} (iii) {{CH2ClCH2Cl}}. [3]
 (b) Classify (i) and (ii) as primary, secondary or tertiary. [1]
-(c) Deduce the number of ¹H NMR peaks for (iii) and explain. [2]
+(c) (HL) Deduce the number of ¹H NMR peaks for (iii) and explain. [2]
 = (a) (i) 2-bromobutane [1]; (ii) 2-bromo-2-methylpropane [1]; (iii) 1,2-dichloroethane [1].
 (b) (i) secondary; (ii) tertiary [1].
 (c) One peak [1]; the molecule is symmetrical, so all four H atoms are in the same environment [1].

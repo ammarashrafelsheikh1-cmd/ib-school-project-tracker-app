@@ -89,7 +89,7 @@ D. The chain creates 6 000 jobs in its restaurants.
 
 @sa 2
 Define the term *multinational company (MNC)*.
-= Award [1] for a business with its headquarters in one country [1] and [1] for operations (production or service provision) in at least one other country [1]. Do not accept "a business that sells/exports to other countries".
+= Award [1] for a business with its headquarters in one country and [1] for operations (production or service provision) in at least one other country. Do not accept "a business that sells/exports to other countries".
 
 @sa 2
 Distinguish between a *home country* and a *host country* of an MNC.
@@ -150,7 +150,7 @@ Explain **two** ethical issues an MNC may face when operating in a low-income ho
 
 @sa 2
 Outline what is meant by *technology transfer* from an MNC to a host country.
-= Award [1] for the idea that knowledge, skills and production methods or equipment used by the MNC become available in the host country [1] and [1] for how, e.g. through training local workers and managers, or local suppliers learning to meet the MNC's standards [1].
+= Award [1] for the idea that knowledge, skills and production methods or equipment used by the MNC become available in the host country and [1] for how, e.g. through training local workers and managers, or local suppliers learning to meet the MNC's standards.
 
 @st 18 Varn Electronics in Kelora
 Varn Electronics, an MNC with headquarters in the high-income country of Ostrand, plans to build a \$180 million factory to assemble laptops in Kelora, a lower-income country. The factory would employ 1 800 Kelorans. Varn would pay an average wage of \$8 400 a year, compared with the Keloran manufacturing average of \$7 200.

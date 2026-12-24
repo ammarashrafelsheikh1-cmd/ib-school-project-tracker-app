@@ -66,11 +66,11 @@ D. 10
 
 @mc
 Two energy levels of an atom are at −1.5 eV and −3.5 eV. What is the wavelength of the photon emitted in a transition between them?
-A. 248 nm
+A. 249 nm
 B. 355 nm
 C. 622 nm
 D. 829 nm
-= C | $\Delta E = 3.5 - 1.5 = 2.0$ eV $= 3.20 \times 10^{-19}$ J, so $\lambda = \dfrac{hc}{\Delta E} = 6.22 \times 10^{-7}$ m $= 622$ nm. Adding the magnitudes (5.0 eV) gives 248 nm; using only 3.5 eV or only 1.5 eV gives 355 nm or 829 nm.
+= C | $\Delta E = 3.5 - 1.5 = 2.0$ eV $= 3.20 \times 10^{-19}$ J, so $\lambda = \dfrac{hc}{\Delta E} = 6.22 \times 10^{-7}$ m $= 622$ nm. Adding the magnitudes (5.0 eV) gives 249 nm; using only 3.5 eV or only 1.5 eV gives 355 nm or 829 nm.
 
 @mc
 A free electron with kinetic energy 11.0 eV collides with a hydrogen atom in its ground state (−13.6 eV). The first excited state is at −3.40 eV and the second at −1.51 eV. The atom is excited by the collision. What is the kinetic energy of the electron after the collision?

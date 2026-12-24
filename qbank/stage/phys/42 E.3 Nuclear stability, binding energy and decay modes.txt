@@ -1,6 +1,6 @@
 title: E.3 Nuclear stability, binding energy and decay modes
 subject: IB Physics HL · Original question bank
-note: Original practice questions on isotopes, nuclear stability, the strong nuclear force, mass defect and binding energy, the binding energy per nucleon curve, and alpha, beta-minus, beta-plus and gamma decay with their properties. Data booklet values: mₚ = 1.007276 u, mₙ = 1.008665 u, mₑ = 0.000549 u, 1 u = 931.5 MeV c⁻², e = 1.60 × 10⁻¹⁹ C, k = 8.99 × 10⁹ N m² C⁻². Masses given in questions are nuclear masses unless stated.
+note: Original practice questions on isotopes, nuclear stability, the strong nuclear force, mass defect and binding energy, the binding energy per nucleon curve, and alpha, beta-minus, beta-plus and gamma decay with their properties. Questions marked (HL) use the neutron-proton ratio, the evidence for the strong force or the continuous beta spectrum. Data booklet values: mₚ = 1.007276 u, mₙ = 1.008665 u, mₑ = 0.000549 u, 1 u = 931.5 MeV c⁻², e = 1.60 × 10⁻¹⁹ C, k = 8.99 × 10⁹ N m² C⁻². Masses given in questions are nuclear masses unless stated.
 intro: Isotopes of an element have the same proton number $Z$ but different neutron numbers $N$.
 intro: Mass defect $\Delta m = Zm_p + Nm_n - m_{\text{nucleus}}$; binding energy $E_b = \Delta m c^2$, the energy needed to separate a nucleus completely into its nucleons. With masses in u, $E_b = \Delta m \times 931.5$ MeV.
 intro: The binding energy per nucleon is greatest (about 8.8 MeV) near iron-56 and nickel-62; energy is released when light nuclei fuse or heavy nuclei split, moving towards the peak.
@@ -56,7 +56,7 @@ D. alpha, gamma, beta
 = A | Alpha particles have the largest charge and lowest speed, so they ionise most strongly and lose their energy fastest; beta particles ionise less, and uncharged gamma photons least. The order of penetrating power is the reverse, which is the trap in the reversed list.
 
 @mc
-Why did physicists propose the existence of the neutrino to explain beta-minus decay?
+(HL) Why did physicists propose the existence of the neutrino to explain beta-minus decay?
 A. The emitted electrons have a much greater mass than expected.
 B. Beta-minus decay would otherwise create electric charge.
 C. The daughter nucleus would otherwise have the wrong nucleon number.
@@ -80,7 +80,7 @@ D. {{^{235}_{92}U}}
 = C | The binding energy per nucleon curve peaks at about 8.8 MeV near iron-56. Uranium-235 has the largest total binding energy but only about 7.6 MeV per nucleon, and helium-4 (7.1 MeV) and carbon-12 (7.7 MeV) lie below the peak, although helium-4 is unusually high for a light nucleus.
 
 @mc
-Stable heavy nuclei contain more neutrons than protons. What is the reason?
+(HL) Stable heavy nuclei contain more neutrons than protons. What is the reason?
 A. Neutrons are heavier than protons, so they increase the binding energy per unit mass.
 B. The strong force acts only between neutrons, not between protons.
 C. Extra neutrons add strong-force attraction without adding electrostatic repulsion.
@@ -88,7 +88,7 @@ D. Neutrons cancel the positive charge of the protons.
 = C | Protons repel each other electrostatically over the whole nucleus, while the attractive strong force acts only between neighbouring nucleons, protons and neutrons alike. Extra neutrons increase the attraction without increasing the repulsion. Neutrons are uncharged, so they cannot cancel charge, and the strong force acts between all pairs of nucleons.
 
 @mc
-A nucleus lies above the line of stability on a graph of neutron number $N$ against proton number $Z$; that is, it has too many neutrons to be stable. By which process is it most likely to decay?
+(HL) A nucleus lies above the line of stability on a graph of neutron number $N$ against proton number $Z$; that is, it has too many neutrons to be stable. By which process is it most likely to decay?
 A. alpha decay
 B. beta-plus decay
 C. gamma decay
@@ -143,7 +143,7 @@ Identify the particle or nuclide X in each of these nuclear equations.
 = Markscheme: (i) {{^{214}_{82}Pb}} (lead-214) [1]; (ii) an electron / beta-minus particle, {{^{0}_{-1}e}} [1]; (iii) a positron / beta-plus particle, {{^{0}_{+1}e}} [1].
 
 @sa 3
-Beta-minus particles emitted by a particular nuclide have kinetic energies ranging from almost zero up to 1.71 MeV. Explain this observation and what it implies.
+(HL) Beta-minus particles emitted by a particular nuclide have kinetic energies ranging from almost zero up to 1.71 MeV. Explain this observation and what it implies.
 = Markscheme: the energy released in each decay is the same, fixed by the difference in mass/energy between parent and products [1]; the energy is shared between the electron and an antineutrino (the recoil of the nucleus is negligible) in varying proportions [1]; 1.71 MeV is the total energy released / the electron has the maximum energy when the antineutrino receives almost none [1].
 
 @sa 3
@@ -167,7 +167,7 @@ Fluorine-18 ({{^{18}_{9}F}}), used in medical imaging, decays by beta-plus emiss
 = Markscheme: {{^{18}_{9}F -> ^{18}_{8}O + ^{0}_{+1}e + \nu_e}}; daughter {{^{18}_{8}O}} with correct $Z$ and $A$ [1]; positron and electron neutrino [1].
 
 @sa 2
-Explain why very heavy nuclei, such as those with $Z > 83$, are all unstable.
+(HL) Explain why very heavy nuclei, such as those with $Z > 83$, are all unstable.
 = Markscheme: the electrostatic repulsion acts between every pair of protons, so it grows roughly as $Z^2$, while the short-range strong force acts only between neighbouring nucleons [1]; in very large nuclei the repulsion cannot be balanced even with extra neutrons, so the nuclei decay (often by alpha emission) [1].
 
 @st 12 Binding energy per nucleon
@@ -237,7 +237,7 @@ Sodium-22 decays by beta-plus emission to an excited state of neon-22, which the
 (c) $1.82 - 1.27 = 0.55$ MeV (shared with the neutrino, so this is the maximum) [1].
 (d) the electron–positron pair has almost zero total momentum, so the photons must move in opposite directions to conserve momentum [1]; a single photon would carry momentum [1]; each photon has at least the rest energy of one electron, 0.511 MeV ($0.000549 \times 931.5$) [1].
 
-@st 8 Stability of the isotopes of an element
+@st 8 (HL) Stability of the isotopes of an element
 The table lists some isotopes of an element with $Z = 11$ and their modes of decay.
 | Nucleon number $A$ | Neutron number $N$ | Mode of decay |
 |---|---|---|
@@ -253,7 +253,7 @@ The table lists some isotopes of an element with $Z = 11$ and their modes of dec
 (b) {{^{24}_{11}X -> ^{24}_{12}Y + ^{0}_{-1}e + \bar{\nu}_e}}; daughter with $Z = 12$, $A = 24$ [1]; electron and antineutrino [1].
 (c) $\dfrac{12}{11} = 1.09$ compared with $\dfrac{126}{82} = 1.54$ [1]; in heavy nuclei the electrostatic repulsion between the many protons is much larger [1]; extra neutrons are needed to provide additional strong-force attraction without adding repulsion [1].
 
-@st 8 Forces inside the nucleus
+@st 8 (HL) Forces inside the nucleus
 Two protons in a nucleus are $2.0 \times 10^{-15}$ m apart.
 (a) Calculate the electrostatic force between them. [2]
 (b) Calculate the electric potential energy of the pair, in MeV. [2]

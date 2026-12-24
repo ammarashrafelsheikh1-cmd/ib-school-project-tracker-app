@@ -77,15 +77,15 @@ A. 0.96
 B. 1.04
 C. 1.08
 D. 1.17
-= B | The absorbed power is proportional to $1-\alpha$ and $T \propto (1-\alpha)^{1/4}$, so the ratio is $\left(\dfrac{0.70}{0.60}\right)^{1/4} = 1.04$. 1.17 is the ratio of absorbed powers; 1.08 uses a square root; 0.96 uses the albedo itself instead of the absorbed fraction and predicts cooling.
+= B | The absorbed power is proportional to $1-\alpha$ and $T \propto (1-\alpha)^{1/4}$, so the ratio is $\left(\dfrac{0.70}{0.60}\right)^{1/4} = 1.04$. 1.17 is the ratio of absorbed powers; 1.08 uses a square root; 0.96 inverts the ratio and predicts cooling.
 
 @mc
 The surface of the Earth is treated as a black body at 288 K. What is the intensity of the radiation it emits?
-A. 0.039 W m⁻²
+A. 0.0029 W m⁻²
 B. 98 W m⁻²
 C. 240 W m⁻²
 D. 390 W m⁻²
-= D | $I = \sigma T^4 = 5.67\times10^{-8} \times 288^4 = 390$ W m⁻². 240 W m⁻² is the intensity that leaves the top of the atmosphere, which is smaller because of the greenhouse effect; 98 W m⁻² wrongly divides by 4; 0.039 W m⁻² uses 15 °C instead of 288 K.
+= D | $I = \sigma T^4 = 5.67\times10^{-8} \times 288^4 = 390$ W m⁻². 240 W m⁻² is the intensity that leaves the top of the atmosphere, which is smaller because of the greenhouse effect; 98 W m⁻² wrongly divides by 4; 0.0029 W m⁻² uses 15 °C instead of 288 K.
 
 @mc
 Which sequence describes the enhanced greenhouse effect?
@@ -129,7 +129,7 @@ In a simple model, the Earth's surface is at 288 K and its effective emissivity 
 
 @sa 3
 Outline three distinct consequences of the enhanced greenhouse effect for the Earth.
-= Any three, [1] each: thermal expansion of sea water and melting of land ice raise sea levels; more frequent extreme weather such as heatwaves, droughts or intense storms; loss of sea ice and snow, reducing the albedo (positive feedback); thawing permafrost releasing methane; changes to habitats and crop yields; ocean acidification from dissolved CO₂.
+= Any three, [1] each: thermal expansion of sea water and melting of land ice raise sea levels; more frequent extreme weather such as heatwaves, droughts or intense storms; loss of sea ice and snow, reducing the albedo (positive feedback); thawing permafrost releasing methane; changes to habitats and crop yields. Do not accept ocean acidification: it is caused by dissolved CO₂, not by the warming.
 
 @sa 3
 Explain, with reference to albedo, why the melting of Arctic sea ice is described as a positive feedback.

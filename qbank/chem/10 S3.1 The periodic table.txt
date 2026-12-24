@@ -208,7 +208,7 @@ D. {{Mg^2+}}
 = D | All four ions are isoelectronic (10 electrons). {{Mg^2+}} has the highest nuclear charge (12), so it pulls the electrons in most strongly.
 
 @mc
-Why is the first ionization energy of aluminium lower than that of magnesium?
+(HL) Why is the first ionization energy of aluminium lower than that of magnesium?
 A. Aluminium has a smaller nuclear charge.
 B. The electron removed from aluminium is in a 3p orbital, which is higher in energy than 3s.
 C. Aluminium has a paired electron in its 3p orbital.
@@ -216,7 +216,7 @@ D. Magnesium is in the p-block.
 = B | 3p electrons are higher in energy and partly shielded by the 3s electrons, so less energy is needed to remove one.
 
 @mc
-Why is the first ionization energy of sulfur lower than that of phosphorus?
+(HL) Why is the first ionization energy of sulfur lower than that of phosphorus?
 A. Sulfur has a smaller nuclear charge.
 B. Sulfur's outer electrons are in a higher energy level.
 C. In sulfur, one 3p orbital holds a pair of electrons, and their repulsion makes one easier to remove.
@@ -320,18 +320,18 @@ State two pieces of evidence that silicon is a metalloid.
 = It is a semiconductor/conducts electricity weakly (more at higher temperature) [1]; it has a shiny, metallic appearance but is brittle/forms an acidic oxide/forms covalent bonds like non-metals [1].
 
 @sa 2
-Explain why the first ionization energy of oxygen is lower than that of nitrogen.
+(HL) Explain why the first ionization energy of oxygen is lower than that of nitrogen.
 = N is 2p³, with three unpaired electrons in separate orbitals; O is 2p⁴, with one pair in the same orbital [1]; repulsion between the paired electrons makes one easier to remove [1].
 
 @st 8 Trends across period 3
 The table shows data for the period 3 elements.
 | Element | Na | Mg | Al | Si | P | S | Cl |
-| Atomic radius / pm | 186 | 160 | 143 | 117 | 110 | 104 | 99 |
+| Atomic radius / pm | 160 | 140 | 124 | 114 | 109 | 104 | 100 |
 | First IE / kJ mol⁻¹ | 496 | 738 | 578 | 787 | 1012 | 1000 | 1251 |
 (a) Describe and explain the trend in atomic radius. [2]
 (b) Explain the general increase in first ionization energy. [2]
-(c) Explain the decrease in first IE from Mg to Al. [2]
-(d) Explain the decrease in first IE from P to S. [2]
+(c) (HL) Explain the decrease in first IE from Mg to Al. [2]
+(d) (HL) Explain the decrease in first IE from P to S. [2]
 = (a) Radius decreases across the period [1]: nuclear charge increases while electrons enter the same level with similar shielding, so the electrons are pulled closer [1].
 (b) Effective nuclear charge increases and radius decreases [1], so the outer electron is attracted more strongly and more energy is needed to remove it [1].
 (c) Al loses a 3p electron; Mg loses a 3s electron [1]; the 3p electron is higher in energy/further from the nucleus and is partly shielded by the 3s electrons [1].
@@ -377,7 +377,7 @@ Lithium, sodium and potassium are stored under oil.
 (d) Explain why the reactivity increases down the group. [2]
 = (a) They react rapidly with oxygen and water (vapour) in the air [1].
 (b) Potassium reacts more vigorously/faster [1]; potassium's hydrogen ignites with a lilac flame, sodium melts into a ball but usually does not ignite [1].
-(c) {{2Na(s) + 2H2O(l) -> 2NaOH(aq) + H2(g)}} [1 for equation, 1 for state symbols].
+(c) {{2Na(s) + 2H2O(l) -> 2NaOH(aq) + H2(g)}}: balanced equation [1]; state symbols [1].
 (d) The outer electron is further from the nucleus and more shielded [1], so the first ionization energy is lower and the electron is lost more easily [1].
 
 @st 6 Ocean acidification

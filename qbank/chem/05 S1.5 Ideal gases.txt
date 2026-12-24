@@ -270,7 +270,7 @@ Mass of lighter before = 25.416 g. Mass after = 25.296 g. Volume of gas collecte
 = (a) 0.120 g [1].
 (b) $n = pV/RT = (101\,000)(50.0\times10^{-6})/(8.31 \times 293)$ [1] = 2.07 × 10⁻³ mol [1].
 (c) 0.120/0.00207 = 57.9 g mol⁻¹ [1].
-(d) M({{C4H10}}) = 58.14 [1]; |57.9 − 58.14|/58.14 × 100 = 0.4% [1].
+(d) M({{C4H10}}) = 58.14 [1]; |57.9 − 58.14|/58.14 × 100 = 0.4% (0.5% from unrounded values) [1].
 (e) Water on the lighter would add mass, so the mass of gas released would be too small [1].
 (f) Part of the 50.0 cm³ is water vapour, so the amount of butane is overestimated and the calculated molar mass is too low [1].
 

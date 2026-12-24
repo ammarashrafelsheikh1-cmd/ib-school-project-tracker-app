@@ -136,7 +136,7 @@ D. $4V$
 (HL) A satellite is in a circular orbit of radius $7.0 \times 10^{6}$ m around the Earth. Show that the escape speed at this radius is $\sqrt2$ times the orbital speed, and calculate the minimum increase in speed that would allow the satellite to escape.
 = Award [1] for: $v_{esc} = \sqrt{\dfrac{2GM}{r}} = \sqrt2\sqrt{\dfrac{GM}{r}} = \sqrt2\,v_{orbital}$. Award [1] for: $v_{orbital} = 7.54\times10^{3}$ m s⁻¹ and $v_{esc} = 1.07\times10^{4}$ m s⁻¹. Award [1] for: increase $= 3.1\times10^{3}$ m s⁻¹.
 
-@st 8 The potential around the planet Meridia
+@st 8 (HL) The potential around the planet Meridia
 The table gives the gravitational potential $V_g$ at distances $r$ from the centre of the planet Meridia, which has a radius of $4.0 \times 10^{6}$ m.
 | $r$ / $10^{6}$ m | $V_g$ / $10^{6}$ J kg⁻¹ |
 |---|---|
@@ -153,7 +153,7 @@ The table gives the gravitational potential $V_g$ at distances $r$ from the cent
 (c) Award [1] for: $W = m\Delta V_g = 200\times(13.3 - 4.45)\times10^{6}$. Award [1] for: $W = 1.8\times10^{9}$ J.
 (d) Award [1] for: $v = \sqrt{-2V_g} = \sqrt{2\times1.33\times10^{7}}$ (or $\sqrt{2GM/R}$). Award [1] for: $v = 5.2\times10^{3}$ m s⁻¹.
 
-@st 9 Raising a satellite to geostationary orbit
+@st 9 (HL) Raising a satellite to geostationary orbit
 An 850 kg satellite is first placed in a circular parking orbit of radius $7.0 \times 10^{6}$ m. It is later moved to a geostationary orbit of radius $4.22 \times 10^{7}$ m.
 (a) Calculate the total energy of the satellite in each orbit. [3]
 (b) Hence determine the minimum energy that must be supplied to move the satellite between the orbits. [1]
@@ -164,7 +164,7 @@ An 850 kg satellite is first placed in a circular parking orbit of radius $7.0 \
 (c) Award [1] for: $v_1 = 7.54\times10^{3}$ m s⁻¹. Award [1] for: $v_2 = 3.07\times10^{3}$ m s⁻¹. Award [1] for: the energy supplied (and the loss of kinetic energy) goes into gravitational potential energy as $r$ increases; $\Delta E_p = 2\times\Delta E_T$, so $E_p$ rises by more than the energy supplied.
 (d) Award [1] for: $\Delta E_p = GMm\left(\dfrac{1}{r_1} - \dfrac{1}{r_2}\right) = 4.03\times10^{10}$ J. Award [1] for: the energy supplied is half of the increase in potential energy; the other half comes from the decrease in kinetic energy.
 
-@st 8 The potential between the Earth and the Moon
+@st 8 (HL) The potential between the Earth and the Moon
 A spacecraft travels along the line joining the centres of the Earth and the Moon, which are $3.84 \times 10^{8}$ m apart. Mass of the Moon $= 7.35 \times 10^{22}$ kg; radius of the Moon $= 1.74 \times 10^{6}$ m. The resultant gravitational field is zero at $3.46 \times 10^{8}$ m from the centre of the Earth.
 (a) Explain why the combined gravitational potential along the line has its maximum value at the point where the field is zero. [2]
 (b) Calculate the combined gravitational potential at this point. [3]
@@ -173,7 +173,7 @@ A spacecraft travels along the line joining the centres of the Earth and the Moo
 (b) Award [1] for: $V = -\dfrac{GM_E}{3.46\times10^{8}} - \dfrac{GM_M}{0.38\times10^{8}}$. Award [1] for: values $-1.15\times10^{6}$ and $-1.28\times10^{5}$ J kg⁻¹ (potentials add as scalars). Award [1] for: $V = -1.28\times10^{6}$ J kg⁻¹ (accept $-1.3\times10^{6}$).
 (c) Award [1] for: the object must just reach the maximum of potential; beyond it the Earth pulls it in. Award [1] for: $\tfrac12 v^2 = \Delta V = -1.28\times10^{6} - (-3.86\times10^{6}) = 2.58\times10^{6}$ J kg⁻¹. Award [1] for: $v = 2.3\times10^{3}$ m s⁻¹. ECF from (b).
 
-@st 8 Orbital decay of the research station Halcyon
+@st 8 (HL) Orbital decay of the research station Halcyon
 The research station Halcyon has a mass of $4.2 \times 10^{5}$ kg and orbits the Earth in a near-circular orbit 420 km above the surface. Atmospheric drag lowers the orbit by 2.0 km over one month.
 (a) Calculate the total energy of Halcyon in its original orbit. [2]
 (b) Calculate the change in total energy over the month. [2]
@@ -184,7 +184,7 @@ The research station Halcyon has a mass of $4.2 \times 10^{5}$ kg and orbits the
 (c) Award [1] for: $E_k$ increases by $3.6\times10^{9}$ J. Award [1] for: $E_k = -E_T$ for a circular orbit, so as $E_T$ becomes more negative, $E_k$ becomes larger (the station speeds up in the lower orbit).
 (d) Award [1] for: otherwise the orbit keeps decaying into denser atmosphere, the drag grows and the station would re-enter and burn up. Award [1] for: the engines push forwards (in the direction of motion) to increase the total energy and raise the orbit.
 
-@st 8 Jumping on the asteroid Ilvara
+@st 8 (HL) Jumping on the asteroid Ilvara
 The asteroid Ilvara is approximately spherical, with a mass of $3.0 \times 10^{17}$ kg and a radius of $4.0 \times 10^{4}$ m. It has no atmosphere; ignore its rotation.
 (a) Calculate the escape speed from the surface of Ilvara. [2]
 (b) An astronaut can jump with a take-off speed of 3.0 m s⁻¹. Determine whether the astronaut can escape from Ilvara by jumping. [1]

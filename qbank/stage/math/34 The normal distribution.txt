@@ -1,10 +1,10 @@
 title: The normal distribution
 subject: IB Mathematics: Analysis and Approaches HL · Original question bank
-note: SL 4.9 and 4.12 and AHL 4.12: properties of the normal distribution, standardisation, probabilities and inverse normal calculations, and (AHL) finding an unknown mean or standard deviation. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given. $X\sim\mathrm{N}(\mu,\sigma^2)$ gives the variance, not the standard deviation. Give probabilities to 3 s.f.
+note: SL 4.9 and 4.12: properties of the normal distribution, standardisation, probabilities and inverse normal calculations, including finding an unknown mean or standard deviation. Questions marked (AHL) go beyond SL. [No calculator] and [Calculator] show whether a GDC is expected. Markschemes: M = method, A = accuracy, R = reasoning, AG = answer given. $X\sim\mathrm{N}(\mu,\sigma^2)$ gives the variance, not the standard deviation. Give probabilities to 3 s.f.
 intro: The normal curve is symmetric about $\mu$; about 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
 intro: Standardising: if $X\sim\mathrm{N}(\mu,\sigma^2)$ then $Z=\dfrac{X-\mu}{\sigma}\sim\mathrm{N}(0,1)$.
 intro: Inverse normal: to find $k$ with $\mathrm{P}(X<k)=p$, use $k=\mu+z\sigma$, where $\mathrm{P}(Z<z)=p$.
-intro: (AHL) An unknown $\mu$ or $\sigma$ is found by standardising a known probability: $\dfrac{x-\mu}{\sigma}=z$; two conditions give two simultaneous equations.
+intro: An unknown $\mu$ or $\sigma$ is found by standardising a known probability: $\dfrac{x-\mu}{\sigma}=z$; two conditions give two simultaneous equations.
 
 @mc
 [No calculator] $X\sim\mathrm{N}(50,\ 4^2)$. Which value is closest to $\mathrm{P}(46<X<54)$?
@@ -47,7 +47,7 @@ D. $0.88$
 = A | By symmetry $\mathrm{P}(X>\mu+a)=0.12$ as well, so $\mathrm{P}(|X-\mu|>a)=0.12+0.12=0.24$. $0.76$ is $\mathrm{P}(|X-\mu|<a)$, $0.88$ is $\mathrm{P}(X>\mu-a)$, and $0.38$ is $0.5-0.12$, the probability for one side only.
 
 @mc
-[Calculator] (AHL) $X\sim\mathrm{N}(40,\ \sigma^2)$ and $\mathrm{P}(X<46)=0.8$. Find $\sigma$.
+[Calculator] $X\sim\mathrm{N}(40,\ \sigma^2)$ and $\mathrm{P}(X<46)=0.8$. Find $\sigma$.
 A. $5.05$
 B. $6.00$
 C. $7.13$
@@ -63,7 +63,7 @@ D. It is lower and more spread out
 = D | A larger $\sigma$ spreads the values further from the same mean, and since the total area must stay equal to 1 the peak must be lower. The centre does not move because the means are equal, and every probability density curve has total area 1.
 
 @mc
-[Calculator] (AHL) $X\sim\mathrm{N}(\mu,\ 4^2)$ and $\mathrm{P}(X>20)=0.15$. Find $\mu$.
+[Calculator] $X\sim\mathrm{N}(\mu,\ 4^2)$ and $\mathrm{P}(X>20)=0.15$. Find $\mu$.
 A. $3.42$
 B. $15.9$
 C. $19.4$
@@ -84,7 +84,7 @@ D. $24.1$
 = $\mathrm{P}(T>t)=0.05$, so $\mathrm{P}(T<t)=0.95$ [M1]; $t=62+1.6449(7.5)$ [M1] $=74.3$ s [A1].
 
 @sa 6
-[Calculator] (AHL) The masses of a large batch of melons are normally distributed. 10% have mass less than $30$ hg and 20% have mass greater than $60$ hg. Find the mean and standard deviation of the masses.
+[Calculator] The masses of a large batch of melons are normally distributed. 10% have mass less than $30$ hg and 20% have mass greater than $60$ hg. Find the mean and standard deviation of the masses.
 = $\dfrac{30-\mu}{\sigma}=-1.2816$ [M1A1]; $\dfrac{60-\mu}{\sigma}=0.8416$ [A1]; subtracting, $\dfrac{30}{\sigma}=2.1232$ [M1]; $\sigma=14.1$ hg [A1]; $\mu=30+1.2816(14.13)=48.1$ hg [A1].
 
 @sa 4
@@ -119,12 +119,12 @@ Maya scored $78$ in a history test where scores had mean $64$ and standard devia
 = History: $z=\dfrac{78-64}{9}=1.56$ [A1]; physics: $z=\dfrac{71-58}{6}=2.17$ [A1]; physics, because her standardised score is higher [R1].
 
 @sa 4
-[Calculator] (AHL) A machine fills packets of rice with a mean mass of $500$ g. The masses are normally distributed and 2% of packets contain less than $490$ g. Find the standard deviation of the masses.
+[Calculator] A machine fills packets of rice with a mean mass of $500$ g. The masses are normally distributed and 2% of packets contain less than $490$ g. Find the standard deviation of the masses.
 = $\mathrm{P}(X<490)=0.02$ [M1]; $\dfrac{490-500}{\sigma}=-2.0537$ [M1A1]; $\sigma=4.87$ g [A1].
 
 @sa 4
-[Calculator] (AHL) A bottling machine has standard deviation $4$ ml, which cannot be changed, but its mean can be set. The label says $500$ ml. Find the least mean setting for which no more than 1% of bottles contain less than $500$ ml.
-= $\mathrm{P}(X<500)\le0.01$ [M1]; $\dfrac{500-\mu}{4}\le-2.3263$ [M1A1]; $\mu\ge509.3$ ml, so the least setting is $509.3$ ml (rounding down to 509 would not meet the requirement) [A1].
+[Calculator] A bottling machine has standard deviation $4$ ml, which cannot be changed, but its mean can be set. The label says $500$ ml. Find the least mean setting for which no more than 1% of bottles contain less than $500$ ml.
+= $\mathrm{P}(X<500)\le0.01$ [M1]; $\dfrac{500-\mu}{4}\le-2.3263$ [M1A1]; $\mu\ge509.305\ldots$, so the least setting is $509$ ml (3 s.f.) [A1]. Accept $509.3$ or $509.4$; in practice the setting is rounded up, to $509.4$ ml, so that the requirement is met.
 
 @sa 3
 The waiting times at a post office have mean $3$ minutes and standard deviation $4$ minutes. Explain why a normal distribution is not a suitable model for these times.
@@ -149,7 +149,7 @@ The waiting times at a post office have mean $3$ minutes and standard deviation 
 = $\mathrm{P}(X>80)=0.13326$ [M1A1]; $0.13326^3=0.00237$ [A1].
 
 @sa 4
-[Calculator] (AHL) $X\sim\mathrm{N}(\mu,\ \sigma^2)$ and $\mathrm{P}(X<\mu+2)=0.9$.
+[Calculator] $X\sim\mathrm{N}(\mu,\ \sigma^2)$ and $\mathrm{P}(X<\mu+2)=0.9$.
 (a) Find $\sigma$. [2]
 (b) Find $\mathrm{P}(X>\mu-1)$. [2]
 = (a) $\dfrac{2}{\sigma}=1.2816$ [M1], $\sigma=1.56$ [A1].
@@ -168,7 +168,7 @@ The masses of apples from an orchard are normally distributed with mean $150$ g 
 (d) $\dfrac{0.10565}{1-0.10565}$ [M1] $=0.118$ [A1].
 (e) $\mathrm{P}(X>m)=0.03$ [M1]; $m=150+1.8808(12)$ [M1] $=173$ g ($172.6$) [A1].
 
-@st 10 (AHL) Setting grade boundaries
+@st 10 Setting grade boundaries
 In a large examination, 15% of candidates scored more than $80$ marks and 10% scored less than $40$ marks. The scores are modelled by $\mathrm{N}(\mu,\ \sigma^2)$.
 (a) Write down two equations for $\mu$ and $\sigma$. [2]
 (b) Find $\mu$ and $\sigma$. [3]
@@ -183,7 +183,7 @@ In a large examination, 15% of candidates scored more than $80$ marks and 10% sc
 A machine fills cans labelled $330$ ml. The volumes are normally distributed with mean $\mu$ ml and standard deviation $3$ ml.
 (a) For $\mu=335$, find the probability that a can contains less than $330$ ml. [2]
 (b) Cans are sold in packs of 6. Find the probability that a pack contains at least one underfilled can. [3]
-(c) (AHL) The company wants only 0.5% of cans to be underfilled. Find the value of $\mu$ needed. [3]
+(c) The company wants only 0.5% of cans to be underfilled. Find the value of $\mu$ needed. [3]
 (d) Explain one advantage and one disadvantage to the company of using this new value of $\mu$. [2]
 (e) State one assumption needed in part (b). [1]
 = (a) $\mathrm{P}(X<330)=\mathrm{P}(Z<-1.667)$ [M1] $=0.0478$ [A1].

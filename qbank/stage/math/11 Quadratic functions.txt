@@ -269,7 +269,7 @@ $P(4,3)$ A1
 (d) Triangle area $=24$, so the rectangle covers $\tfrac12$ A1
 
 @st 9 A ball thrown up a slope
-[No calculator] A ball is thrown from a point $O$ at the bottom of a straight hillside. With $O$ as the origin, the path of the ball is $y=-0.05x^2+1.2x+2$, and the hillside is the line $y=0.3x$, where $x$ and $y$ are in metres.
+[No calculator] A ball is thrown from a height of 2 m vertically above a point $O$ at the bottom of a straight hillside. With $O$ as the origin, the path of the ball is $y=-0.05x^2+1.2x+2$, and the hillside is the line $y=0.3x$, where $x$ and $y$ are in metres.
 (a) Find the coordinates of the point where the ball lands on the hillside. [3]
 (b) Find the greatest height of the ball above the horizontal through $O$. [2]
 (c) Find the greatest vertical distance between the ball and the hillside during the flight, and the value of $x$ at which it occurs. [4]

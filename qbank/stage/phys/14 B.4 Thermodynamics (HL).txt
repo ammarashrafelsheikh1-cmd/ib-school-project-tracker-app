@@ -135,7 +135,7 @@ D. 623 J
 (HL) A refrigerator transfers energy from its cold interior to the warmer kitchen. Explain why this does not violate the second law of thermodynamics.
 = The Clausius form of the second law states that energy cannot flow from a colder to a hotter body without work being done (spontaneously) [1]; the refrigerator's compressor does work on the refrigerant, supplied by electrical energy [1]; the energy delivered to the kitchen exceeds the energy removed from the interior, so the entropy gained by the kitchen is at least as large as the entropy lost by the interior and the total entropy does not decrease [1].
 
-@st 10 A rectangular cycle
+@st 10 (HL) A rectangular cycle
 0.040 mol of an ideal monatomic gas is taken round the cycle A → B → C → D → A. The coordinates (V / 10⁻³ m³, p / 10⁵ Pa) are A (1.0, 1.0), B (1.0, 3.0), C (3.0, 3.0) and D (3.0, 1.0). A → B and C → D are isovolumetric; B → C and D → A are isobaric. The temperature at A is 300 K.
 (a) Determine the temperatures at B, C and D. [2]
 (b) Calculate the net work done by the gas in one cycle. [2]
@@ -148,7 +148,7 @@ D. 623 J
 (d) $\eta = \dfrac{400}{1800} = 0.22$ [1]. Allow ECF.
 (e) $\eta_{\text{Carnot}} = 1 - \dfrac{300}{2700} = 0.89$ [1]; energy is transferred at many different temperatures (not only at the hottest) and heat flows across finite temperature differences, so the cycle is irreversible / not a Carnot cycle [1].
 
-@st 9 Compression in a diesel engine
+@st 9 (HL) Compression in a diesel engine
 In an idealised diesel engine, air is compressed adiabatically from a volume of $5.0\times10^{-4}$ m³ to one sixteenth of that volume. The initial pressure is $1.0\times10^5$ Pa and the initial temperature is 300 K. Treat the air as an ideal monatomic gas.
 (a) Determine the temperature after compression. [2]
 (b) Determine the pressure after compression. [2]
@@ -161,7 +161,7 @@ In an idealised diesel engine, air is compressed adiabatically from a volume of 
 (d) The compression happens very quickly [1], so there is no time for significant energy transfer by heating through the cylinder walls ($Q \approx 0$) [1].
 (e) $n = \dfrac{pV}{RT} = 0.0201$ mol [1]; work done on gas $= \Delta U = \dfrac{3}{2}nR\Delta T = 1.5 \times 0.0201 \times 8.31 \times 1605 = 4.0\times10^{2}$ J [1]. Allow ECF from (a).
 
-@st 8 A Carnot engine
+@st 8 (HL) A Carnot engine
 A Carnot engine operates between a hot reservoir at 600 K and a cold reservoir at 300 K. In each cycle it takes in 2400 J from the hot reservoir.
 (a) Describe the four stages of the Carnot cycle, stating for each whether the gas is heated, cooled or neither. [4]
 (b) Calculate the work done by the engine in one cycle. [2]
@@ -170,7 +170,7 @@ A Carnot engine operates between a hot reservoir at 600 K and a cold reservoir a
 (b) $\eta = 1 - \dfrac{300}{600} = 0.50$ [1]; $W = 0.50 \times 2400 = 1200$ J [1].
 (c) Energy rejected $= 2400 - 1200 = 1200$ J [1]; $\Delta S = -\dfrac{2400}{600} + \dfrac{1200}{300} = -4.0 + 4.0 = 0$ [1].
 
-@st 7 Counting microstates
+@st 7 (HL) Counting microstates
 Four identical gas molecules move randomly in a box divided into a left half and a right half by an imaginary line. A microstate specifies which half each individual molecule is in.
 (a) State the number of microstates in which all four molecules are in the left half, and the number in which two are in each half. [2]
 (b) Calculate the difference in entropy between the arrangement "two in each half" and "all four in the left half". [2]
@@ -181,7 +181,7 @@ Four identical gas molecules move randomly in a box divided into a left half and
 (c) $\Omega$ increases by a factor $2^{N_A}$ [1]; $\Delta S = N_Ak_B\ln 2 = R\ln 2 = 8.31 \times 0.693 = 5.8$ J K⁻¹ [1].
 (d) For a large number of molecules the spread-out state has overwhelmingly more microstates, so the return to the original state is so improbable that it is never observed [1].
 
-@st 8 A coal-fired power station
+@st 8 (HL) A coal-fired power station
 A power station produces 600 MW of electrical power with an overall efficiency of 0.36. Steam enters the turbines at 830 K. The waste energy is removed by river water at 300 K, whose temperature rises by 8.0 K as it passes through the condensers. The specific heat capacity of water is 4180 J kg⁻¹ K⁻¹.
 (a) Calculate the rate at which energy is supplied by the fuel and the rate at which energy is rejected. [2]
 (b) Assuming all the rejected energy goes into the river water, determine the mass of water that must flow through the condensers each second. [2]
@@ -194,7 +194,7 @@ A power station produces 600 MW of electrical power with an overall efficiency o
 (d) $\dfrac{\Delta S}{\Delta t} = \dfrac{1.07\times10^9}{300}$ [1] $= 3.6\times10^{6}$ W K⁻¹ (J K⁻¹ s⁻¹) [1]. Accept using a mean water temperature of 304 K.
 (e) Use it for district heating of nearby buildings, greenhouses or industrial processes (combined heat and power) [1].
 
-@st 8 Isothermal and adiabatic expansions
+@st 8 (HL) Isothermal and adiabatic expansions
 An ideal monatomic gas at 400 K has a pressure of $4.0\times10^5$ Pa and a volume of $1.0\times10^{-3}$ m³. It expands to a volume of $4.0\times10^{-3}$ m³, either isothermally or adiabatically.
 (a) Calculate the final pressure for the isothermal expansion. [1]
 (b) Calculate the final pressure for the adiabatic expansion. [2]

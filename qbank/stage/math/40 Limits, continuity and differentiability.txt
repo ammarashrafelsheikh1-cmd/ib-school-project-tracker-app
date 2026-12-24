@@ -111,7 +111,7 @@ $\to\dfrac12$ A1
 = (a) $g(0.1)=0.7177$, $g(0.01)=0.6956$, $g(0.001)=0.6934$ A2 (award one mark for any two correct)
 (b) The values approach approximately $0.693$ A1 (accept $0.6934$ or $0.69$)
 (c) $\dfrac{2^{3+h}-2^{3}}{h}=\dfrac{2^{3}\left(2^{h}-1\right)}{h}=8g(h)$ M1A1
-Gradient at $(3,8)\approx8\times0.693=5.55$ A1 (the exact value is $8\ln2$)
+Gradient at $(3,8)\approx8\times0.6934=5.55$ A1 (accept $5.54$ from $8\times0.693$; the exact value is $8\ln2$)
 
 @sa 6
 (AHL) [No calculator] Find $\lim\limits_{x\to0^{+}}x^{\sin x}$.

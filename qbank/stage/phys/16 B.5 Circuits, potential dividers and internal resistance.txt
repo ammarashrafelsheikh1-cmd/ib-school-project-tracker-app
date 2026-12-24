@@ -77,7 +77,7 @@ A. 0.33 Ω
 B. 1.5 Ω
 C. 3.0 Ω
 D. 4.5 Ω
-= B | From $V = \varepsilon - Ir$, the gradient is $-r$, so $r = 1.5$ Ω (and ε = 4.5 V). 4.5 is the emf, not a resistance; 3.0 Ω is the intercept divided by the gradient (the current-axis intercept is 3.0 A); 0.33 Ω inverts the gradient.
+= B | From $V = \varepsilon - Ir$, the gradient is $-r$, so $r = 1.5$ Ω (and ε = 4.5 V). 4.5 is the emf, not a resistance; 3.0 Ω is the intercept divided by the gradient (the current-axis intercept is 3.0 A); 0.33 Ω divides the gradient by the intercept.
 
 @mc
 A lamp must switch on automatically when it gets dark. An LDR and a fixed resistor are connected in series across a battery, and the lamp's switching circuit turns the lamp on when its input pd rises above a set value. Across which component should the input be connected, and why?

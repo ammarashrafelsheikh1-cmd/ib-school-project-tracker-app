@@ -84,7 +84,7 @@ Define the term statement of profit or loss.
 = A financial statement that records a firm's revenue and costs over a period of time, usually a year [1], showing whether it made a profit or a loss and how that profit was used (tax, dividends, retained profit) [1].
 
 @sa 4
-Novaline Ltd is a private limited company. Explain why two different stakeholder groups would be interested in its final accounts.
+Novaline Ltd is a privately held company. Explain why two different stakeholder groups would be interested in its final accounts.
 = Award [2] for each stakeholder explained, up to [4]:
 - Shareholders: to see whether the firm is profitable and whether dividends are likely, and to judge the value of their investment [2].
 - Banks or other lenders: to judge whether Novaline can meet interest payments and repay loans before lending more [2].
@@ -225,7 +225,7 @@ Brisa Apparel Ltd designs and sells sportswear. Its managers are puzzled that pr
 - Expenses rose by \$39 000 and interest by \$9 000, possibly due to growth spending and new borrowing, cutting profit before tax by more than half [2].
 
 @st 10 Tomasz Plumbing Ltd: a service business
-Tomasz runs a plumbing business as a private limited company. For the year just ended: revenue from jobs \$96 500; materials used on jobs \$28 400 (treated as cost of sales); van running costs \$7 800; insurance \$2 300; phone \$1 100; depreciation of the van \$4 000; interest on the van loan \$900. Tax is 20% of profit before tax. No dividends were paid.
+Tomasz runs a plumbing business as a privately held company. For the year just ended: revenue from jobs \$96 500; materials used on jobs \$28 400 (treated as cost of sales); van running costs \$7 800; insurance \$2 300; phone \$1 100; depreciation of the van \$4 000; interest on the van loan \$900. Tax is 20% of profit before tax. No dividends were paid.
 (a) Outline why the materials used on jobs are treated as cost of sales while insurance is treated as an expense. [2]
 (b) Construct Tomasz Plumbing Ltd's statement of profit or loss for the year. [4]
 (c) Explain two ways in which Tomasz could increase his profit for period. [4]

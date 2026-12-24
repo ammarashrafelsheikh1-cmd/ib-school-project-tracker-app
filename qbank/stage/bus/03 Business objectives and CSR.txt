@@ -98,11 +98,11 @@ D. Strategic objectives, vision, mission, tactical objectives, operational objec
 
 @sa 2
 Define the term *mission statement*.
-= Award [1] for a statement of the fundamental purpose of an organization [1] and [1] for further detail, e.g. it says what the business does, for whom and how, and the values it follows, guiding decisions in the present.
+= Award [1] for a statement of the fundamental purpose of an organization and [1] for further detail, e.g. it says what the business does, for whom and how, and the values it follows, guiding decisions in the present.
 
 @sa 2
 Define the term *vision statement*.
-= Award [1] for a statement of what the organization aspires to be or achieve [1] and [1] for the idea that it is long term and inspirational, giving a sense of direction rather than a measurable target [1].
+= Award [1] for a statement of what the organization aspires to be or achieve and [1] for the idea that it is long term and inspirational, giving a sense of direction rather than a measurable target.
 
 @sa 2
 Outline the difference between a *strategic objective* and a *tactical objective*.
@@ -115,7 +115,7 @@ Award [1] for each of two criteria explained using the objective, e.g. measurabl
 
 @sa 2
 Define the term *corporate social responsibility (CSR)*.
-= Award [1] for the idea that a business considers the effects of its activities on society and the environment (all stakeholders, not just shareholders) [1] and [1] for acting beyond its legal obligations, e.g. voluntary actions to reduce pollution or support local communities [1].
+= Award [1] for the idea that a business considers the effects of its activities on society and the environment (all stakeholders, not just shareholders) and [1] for acting beyond its legal obligations, e.g. voluntary actions to reduce pollution or support local communities.
 
 @sa 4
 Explain **two** benefits for a business of setting ethical objectives.

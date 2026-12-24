@@ -378,7 +378,7 @@ A student has three unlabelled alcohols with formula {{C4H10O}}: butan-1-ol, but
 (b) Explain why one alcohol gives no colour change. [1]
 (c) Name the organic product formed from butan-2-ol. [1]
 (d) Butan-1-ol is heated under reflux with excess dichromate. Write the equation, using [O] for the oxidizing agent. [2]
-(e) Suggest how the student could distinguish the products of butan-1-ol and butan-2-ol using IR spectroscopy. [2]
+(e) (HL) Suggest how the student could distinguish the products of butan-1-ol and butan-2-ol using IR spectroscopy. [2]
 = (a) Butan-1-ol and butan-2-ol: orange to green [1]; 2-methylpropan-2-ol: stays orange [1].
 (b) It is tertiary; there is no H on the carbon bonded to OH [1].
 (c) Butanone [1].

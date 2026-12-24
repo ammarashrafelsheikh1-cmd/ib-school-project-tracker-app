@@ -135,7 +135,7 @@ D. 9.0 m
 (HL) An electron moves from a point where the electric potential is $-40$ V to a point where it is $+60$ V. Determine the change in the electron's electric potential energy and the change in its kinetic energy if only the electric force acts.
 = Award [1] for: $\Delta E_p = q\Delta V = (-1.60\times10^{-19})\times(+100) = -1.6\times10^{-17}$ J (a decrease). Award [1] for: the kinetic energy increases by $1.6\times10^{-17}$ J (energy is conserved).
 
-@st 8 Potential around a charged sphere
+@st 8 (HL) Potential around a charged sphere
 A small metal sphere of radius 0.10 m carries a charge $Q$. The electric potential is measured at distances $r$ from its centre.
 | $r$ / m | $V$ / V |
 |---|---|
@@ -154,7 +154,7 @@ A small metal sphere of radius 0.10 m carries a charge $Q$. The electric potenti
 (c) Award [1] for: $W = q\Delta V = 2.0\times10^{-9}\times(89.9 - 45.0)$. Award [1] for: $W = 9.0\times10^{-8}$ J.
 (d) Award [1] for: concentric spheres centred on the sphere (spreading further apart for equal steps of potential).
 
-@st 9 An electron between parallel plates
+@st 9 (HL) An electron between parallel plates
 Two parallel plates in a vacuum are 5.0 cm apart. One is earthed and the other is at $+1500$ V.
 (a) Calculate the electric field strength between the plates. [1]
 (b) Equipotential surfaces are drawn at 300 V intervals. Describe their shape and spacing. [2]
@@ -167,7 +167,7 @@ Two parallel plates in a vacuum are 5.0 cm apart. One is earthed and the other i
 (d) Award [1] for: zero (it moves along an equipotential).
 (e) Award [1] for: the speed is unchanged. Award [1] for: the work done depends only on the potential difference, $W = e\Delta V$; the field is halved but the distance is doubled.
 
-@st 7 Assembling three charges
+@st 7 (HL) Assembling three charges
 Three small charged spheres are placed at the corners of an equilateral triangle of side 0.10 m. Their charges are $+2.0\ \mu$C, $+2.0\ \mu$C and $-3.0\ \mu$C.
 (a) Define the electric potential energy of a system of charges. [1]
 (b) Calculate the electric potential energy of the system. [3]
@@ -178,7 +178,7 @@ Three small charged spheres are placed at the corners of an equilateral triangle
 (c) Award [1] for: negative means the system is bound overall. Award [1] for: the work done by the attractive forces as the system is assembled exceeds the work needed against the repulsion between the two positive charges; energy is released when the system forms.
 (d) Award [1] for: $+0.72$ J. ECF from (b).
 
-@st 8 Field and potential on a line between two charges
+@st 8 (HL) Field and potential on a line between two charges
 A charge of $+4.0$ nC is fixed at $x = 0$ and a charge of $+1.0$ nC is fixed at $x = 0.30$ m.
 (a) Show that the resultant electric field is zero at $x = 0.20$ m. [2]
 (b) Calculate the electric potential at $x = 0.20$ m. [2]
@@ -189,7 +189,7 @@ A charge of $+4.0$ nC is fixed at $x = 0$ and a charge of $+1.0$ nC is fixed at 
 (c) Award [1] for: the field is related to the gradient of the potential ($E = -\dfrac{\Delta V}{\Delta x}$), not its value. Award [1] for: potentials of positive charges are both positive and add as scalars, whereas the field vectors are opposite and cancel; at $x = 0.20$ m the potential has a minimum along the line.
 (d) Award [1] for: the charge accelerates towards $x = 0.20$ m (lower potential), reaching its maximum speed there. Award [1] for: it continues and slows down until it stops at $x = 0.133$ m, where its potential energy is again equal to the starting value, then returns: it oscillates between $x = 0.133$ m and $x = 0.25$ m.
 
-@st 7 Comparing electric and gravitational fields
+@st 7 (HL) Comparing electric and gravitational fields
 A metal sphere of radius 0.20 m carries a charge of $+50$ nC, spread uniformly over its surface.
 (a) State two similarities and two differences between the electric field of this sphere and the gravitational field of a planet. [4]
 (b) Calculate the electric potential at the surface of the sphere. [1]

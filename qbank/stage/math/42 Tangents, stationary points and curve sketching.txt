@@ -209,18 +209,18 @@ $f(2k)=8k^{3}-12k^{3}+4=4-4k^{3}=0$ M1; $k=1$ A1
 $f(1)=2$ and $f'(1)=-3$ A1A1; tangent $y=-3x+5$ A1
 (d) The local maximum $f(0)=4$ is positive, so three roots need the local minimum below the axis: $4-4k^{3}<0$ M1; $k>1$ A1
 
-@st 11 Designing a roller coaster section
-[Calculator] An engineer models a section of a roller coaster track by $h(x)=0.002x^{3}-0.21x^{2}+6x+5$ for $0\leq x\leq70$, where $h$ is the height of the track in metres at a horizontal distance $x$ metres from the start of the section.
+@st 11 Checking a mountain bike trail
+[Calculator] A trail builder models a section of a mountain bike trail by $h(x)=0.002x^{3}-0.21x^{2}+6x+5$ for $0\leq x\leq70$, where $h$ is the height of the trail in metres at a horizontal distance $x$ metres from the start of the section.
 (a) Find $h'(x)$. [1]
 (b) Find the coordinates of the top of the hill (the local maximum) and the bottom of the dip (the local minimum) on this section. [4]
-(c) Show that the graph of $h$ has a point of inflection at $x=35$, and find the gradient of the track there. [3]
-(d) Safety rules require that the track never descends at an angle steeper than $55^\circ$ to the horizontal. Determine whether this section meets the rule. Justify your answer. [3]
+(c) Show that the graph of $h$ has a point of inflection at $x=35$, and find the gradient of the trail there. [3]
+(d) Safety rules require that the trail never descends at an angle steeper than $55^\circ$ to the horizontal. Determine whether this section meets the rule. Justify your answer. [3]
 = (a) $h'(x)=0.006x^{2}-0.42x+6$ A1
 (b) $h'(x)=0$ M1; $x=20$ or $x=50$ A1
 Top of the hill $(20,\,57)$ A1; bottom of the dip $(50,\,30)$ A1
 (c) $h''(x)=0.012x-0.42=0$ at $x=35$, and $h''$ changes sign there (linear) R1
 $h'(35)=7.35-14.7+6=-1.35$ M1A1
-(d) The track descends only for $20<x<50$; the steepest descent is where $h'$ is most negative, at the inflection point $x=35$ R1
+(d) The trail descends only for $20<x<50$; the steepest descent is where $h'$ is most negative, at the inflection point $x=35$ R1
 Angle $=\arctan1.35=53.5^\circ$ M1
 $53.5^\circ<55^\circ$, so the section meets the rule A1
 

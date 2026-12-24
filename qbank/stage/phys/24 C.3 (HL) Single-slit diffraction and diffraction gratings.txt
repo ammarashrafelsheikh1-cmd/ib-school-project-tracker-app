@@ -131,7 +131,7 @@ D. 0.65 mm
 (HL) Explain why bright maxima from a diffraction grating are formed at angles where $n\lambda = d\sin\theta$.
 = The path difference between waves from adjacent slits travelling at angle $\theta$ is $d\sin\theta$ [1]. When this equals a whole number of wavelengths, waves from all slits arrive in phase and interfere constructively [1].
 
-@st 10 Hydrogen spectrum with a grating
+@st 10 (HL) Hydrogen spectrum with a grating
 A student views light from a hydrogen discharge tube through a diffraction grating with 500 lines per millimetre, mounted on a spectrometer. For the red line she measures the angle of the second-order image on the left as 41.0° and on the right as 40.8° from the straight-through position.
 (a) Calculate the line spacing of the grating. [1]
 (b) Suggest why she measures the angle on both sides. [1]
@@ -146,7 +146,7 @@ A student views light from a hydrogen discharge tube through a diffraction grati
 (e) $n \leq d/\lambda = 2.0 \times 10^{-6}/6.55 \times 10^{-7} = 3.05$ [1], so the third order is the highest (at about 80°) [1].
 (f) Blue: $\sin\theta = 2 \times 486 \times 10^{-9}/2.0 \times 10^{-6} = 0.486$, $\theta = 29.1°$ [1]. The blue line is closer to the straight-through position than the red line (shorter wavelength, smaller deviation) [1].
 
-@st 9 Double-slit fringes under a single-slit envelope
+@st 9 (HL) Double-slit fringes under a single-slit envelope
 Light of wavelength 600 nm falls on two slits, each of width 0.10 mm, with centres 0.30 mm apart. The pattern is observed on a screen 2.0 m away.
 (a) Calculate the spacing of the double-slit fringes. [2]
 (b) Calculate the distance from the centre of the pattern to the first minimum of the single-slit envelope. [2]
@@ -157,7 +157,7 @@ Light of wavelength 600 nm falls on two slits, each of width 0.10 mm, with centr
 (c) Fringes at 0, ±4, ±8, ±12 mm [1]; the fringes at ±12 mm coincide with the envelope minima and are missing [1]; so 5 bright fringes are visible [1].
 (d) The central fringe is brightest [1]; the fringes become dimmer towards the edges of the envelope, following the single-slit intensity curve [1].
 
-@st 8 Measuring the track spacing of a CD
+@st 8 (HL) Measuring the track spacing of a CD
 A red laser pointer of wavelength 650 nm is aimed normally at a compact disc, which acts as a reflection grating. A central reflected spot and first-order spots are seen on a wall parallel to the disc, 0.500 m from it. Each first-order spot is 0.223 m from the central spot.
 (a) Calculate the angle of the first-order beams to the normal. [1]
 (b) Determine the track spacing of the disc. [2]
@@ -170,7 +170,7 @@ A red laser pointer of wavelength 650 nm is aimed normally at a compact disc, wh
 (d) $\sin\theta = 2\lambda/d = 0.81$ [1], which is less than 1, so a second order exists (at about 54°) [1]. ECF from (b).
 (e) The spots move closer to the central spot [1], because green light has a shorter wavelength, so $\sin\theta = \lambda/d$ is smaller [1].
 
-@st 8 Measuring the diameter of a hair
+@st 8 (HL) Measuring the diameter of a hair
 A thin hair produces the same diffraction pattern as a single slit of the same width. A student places a hair in a red laser beam of wavelength 650 nm and observes the pattern on a screen 2.00 m away. The distance between the two first minima on either side of the centre is 29 mm, measured to ±1 mm. The distance to the screen is measured to ±0.01 m.
 (a) Determine the diameter of the hair. [3]
 (b) Determine the percentage uncertainty in the diameter. [2]

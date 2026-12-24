@@ -216,7 +216,7 @@ A spacecraft of total mass 1500 kg is in deep space, far from any planet.
 (ii) $a = 1920/1500 = 1.28$ m s⁻² [1].
 (iii) The thrust is constant but the mass of the spacecraft decreases as fuel is used, so $a = F/m$ increases [1].
 (b) (i) $1500 \times 250 = 300 \times 240 + 1200v$ [1]; $v = 253$ m s⁻¹ (252.5 m s⁻¹) forwards [1].
-(ii) $E_k$ after $= \tfrac{1}{2}(300)(240)^2 + \tfrac{1}{2}(1200)(252.5)^2 = 4.689775\times10^7$ J and $E_k$ before $= \tfrac{1}{2}(1500)(250)^2 = 4.6875\times10^7$ J [1]; energy released = difference $= 1.88\times10^4$ J [1]. (The values must be kept unrounded because the difference is small. Accept the equivalent calculation in the centre-of-mass frame: $\tfrac{1}{2}(300)(10.0)^2 + \tfrac{1}{2}(1200)(2.50)^2 = 1.88\times10^4$ J.)
+(ii) $E_k$ after $= \tfrac{1}{2}(300)(240)^2 + \tfrac{1}{2}(1200)(252.5)^2 = 4.689375\times10^7$ J and $E_k$ before $= \tfrac{1}{2}(1500)(250)^2 = 4.6875\times10^7$ J [1]; energy released = difference $= 1.88\times10^4$ J [1]. (The values must be kept unrounded because the difference is small. Accept the equivalent calculation in the centre-of-mass frame: $\tfrac{1}{2}(300)(10.0)^2 + \tfrac{1}{2}(1200)(2.50)^2 = 1.88\times10^4$ J.)
 (iii) It is unchanged at 250 m s⁻¹ [1], because the spring forces are internal, so there is no external force and the total momentum is constant [1].
 
 @st 9 A bounce on a force plate

@@ -16,7 +16,7 @@ D. 3 years 0 months
 = C | After two years \$55 000 is recovered, leaving \$35 000; year 3 brings \$40 000, so the part-year is \$35 000 ÷ \$40 000 × 12 = 10.5 months. 2 years 8 months divides the cost by the average annual cash flow, 2 years 3 months divides the cost by year 3's cash flow only, and 3 years rounds up to a whole year.
 
 @mc
-A machine costs \$200 000 and is expected to generate total net returns of \$290 000 over 5 years. What is its average rate of return?
+A machine costs \$200 000 and is expected to generate total net cash inflows of \$290 000 over 5 years (before deducting the cost of the machine). What is its average rate of return?
 A. 9.0%
 B. 18.0%
 C. 29.0%
@@ -40,7 +40,7 @@ D. It does not take into account the cost of the investment
 = A | ARR averages profit over the whole life, so a project with large early returns and one with large late returns can have the same ARR, even though early returns are less risky. Ignoring cash flows after payback is a limitation of payback; ARR does include the cost and can be compared with interest rates.
 
 @mc
-A project costs \$150 000 and will last 4 years. Its average rate of return is 12%. What are its total net returns over the 4 years?
+A project costs \$150 000 and will last 4 years. Its average rate of return is 12%. What are its total net cash inflows over the 4 years, before deducting the cost of the project?
 A. \$18 000
 B. \$72 000
 C. \$168 000
@@ -278,7 +278,7 @@ Merrow Engineering Ltd only approves investments with an ARR of at least 15% and
 | Year | 1 | 2 | 3 | 4 | 5 |
 |---|---|---|---|---|---|
 | Net cash flow (\$) | 24 000 | 24 000 | 24 000 | 20 000 | 13 000 |
-(a) Calculate the minimum total net returns the cutter must generate over 5 years to meet the 15% ARR target. [2]
+(a) Calculate the minimum total net cash inflows the cutter must generate over 5 years to meet the 15% ARR target. [2]
 (b) Calculate the cutter's payback period and ARR. [4]
 (c) Explain whether Merrow should approve the laser cutter. [4]
 = (a) Required average annual profit = 15% × \$60 000 = \$9 000 [1]; minimum total returns = \$60 000 + (5 × \$9 000) = \$105 000 [1].

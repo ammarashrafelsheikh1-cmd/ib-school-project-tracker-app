@@ -4,7 +4,7 @@ note: Original practice questions. Questions marked (HL) go beyond the SL syllab
 intro: A metallic bond is the electrostatic attraction between a lattice of cations and a "sea" of delocalized electrons.
 intro: Strength of metallic bonding increases with more delocalized electrons per atom (higher cation charge) and smaller cation radius.
 intro: Delocalized electrons explain electrical and thermal conductivity. Malleability and ductility: layers of cations can slide without breaking the metallic bond, because the electrons move with them.
-intro: Transition elements have delocalized d electrons, so they tend to have high melting points and densities.
+intro: (HL) Transition elements have delocalized d electrons, so they tend to have high melting points and densities.
 
 @mc
 What is metallic bonding?
@@ -72,14 +72,14 @@ D. They have low densities.
 
 @mc
 Which element has the strongest metallic bonding?
-A. Calcium
+A. Lithium
 B. Potassium
 C. Sodium
 D. Magnesium
-= D | {{Mg^2+}} is smaller than {{Ca^2+}} and contributes two delocalized electrons, more than Na and K.
+= D | Mg contributes two delocalized electrons per atom and forms small 2+ ions; Li, Na and K contribute only one and form 1+ ions.
 
 @mc
-Why do transition metals such as iron and tungsten have very high melting points?
+(HL) Why do transition metals such as iron and tungsten have very high melting points?
 A. They form ionic bonds.
 B. Both 4s and 3d (or 5d/6s) electrons can be delocalized, giving many delocalized electrons per atom.
 C. They have large atomic radii.

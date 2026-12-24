@@ -1,6 +1,6 @@
 title: Paper 2 practice: quantitative skills across the units
 subject: IB Business Management SL · Original question bank
-note: Paper 2-style, data-rich practice across the course: market share and growth, labour turnover, final accounts, straight-line depreciation, profitability and liquidity ratios, cash flow forecasts, investment appraisal (payback and ARR) and break-even. All organizations and data are invented. Percentages to 1 decimal place and ratios to 2 decimal places unless stated; show all working, as method marks are available.
+note: Paper 2-style, data-rich practice across the course: market share and growth, labour turnover, final accounts, straight-line depreciation, profitability and liquidity ratios, cash flow forecasts, investment appraisal (payback and ARR) and break-even. Questions marked (HL) use labour turnover or depreciation, which are HL only. All organizations and data are invented. Percentages to 1 decimal place and ratios to 2 decimal places unless stated; show all working, as method marks are available.
 intro: Market share = (firm's sales ÷ total market sales) × 100. Market growth = ((this year − last year) ÷ last year) × 100. Labour turnover = (number of staff leaving ÷ average number of staff) × 100.
 intro: GPM = gross profit ÷ sales revenue × 100; profit margin = profit before interest and tax ÷ sales revenue × 100; ROCE = profit before interest and tax ÷ capital employed × 100 (capital employed = non-current liabilities + total equity).
 intro: Current ratio = current assets ÷ current liabilities; acid-test ratio = (current assets − stock) ÷ current liabilities.
@@ -33,7 +33,7 @@ D. \$8.0 million
 = D | Market size = firm's sales ÷ market share = \$1.2 million ÷ 0.15 = \$8.0 million. Multiplying by 0.15 gives \$0.18 million, adding 15% to the firm's sales gives \$1.38 million, and \$6.8 million subtracts the firm's own sales from the market.
 
 @mc
-A delivery van costs \$48 000, has a residual value of \$6 000 and a useful life of 6 years. Using the straight-line method, its net book value at the end of year 4 is
+(HL) A delivery van costs \$48 000, has a residual value of \$6 000 and a useful life of 6 years. Using the straight-line method, its net book value at the end of year 4 is
 A. \$16 000
 B. \$20 000
 C. \$22 000
@@ -57,15 +57,15 @@ D. \$1 500
 = C | Net cash flow = \$22 000 − \$27 500 = −\$5 500; closing balance = \$4 000 + (−\$5 500) = −\$1 500. −\$5 500 is the net cash flow only; −\$9 500 subtracts the opening balance instead of adding it; \$1 500 has the sign of the net cash flow wrong.
 
 @mc
-A machine costs \$200 000 and is expected to generate total net cash flows of \$290 000 over its 5-year life. Its average rate of return is
-A. $9.0\%$
-B. $18.0\%$
-C. $29.0\%$
-D. $45.0\%$
-= A | Average annual profit = (\$290 000 − \$200 000) ÷ 5 = \$18 000; ARR = \$18 000 ÷ \$200 000 × 100 = 9.0%. 29.0% forgets to subtract the cost; 45.0% forgets to divide by the number of years; 18.0% treats the annual profit in thousands as the percentage.
+A bottling line costs \$150 000 and is expected to generate total net cash inflows of \$240 000 over its 6-year life. Its average rate of return is
+A. $10.0\%$
+B. $15.0\%$
+C. $26.7\%$
+D. $60.0\%$
+= A | Average annual profit = (\$240 000 − \$150 000) ÷ 6 = \$15 000; ARR = \$15 000 ÷ \$150 000 × 100 = 10.0%. 26.7% forgets to subtract the cost; 60.0% forgets to divide by the number of years; 15.0% treats the annual profit in thousands as the percentage.
 
 @mc
-Elmhurst Logistics had labour turnover of 15% last year with an average workforce of 240. How many employees left?
+(HL) Elmhurst Logistics had labour turnover of 15% last year with an average workforce of 240. How many employees left?
 A. 16
 B. 24
 C. 36
@@ -101,11 +101,11 @@ Ravel Cosmetics had sales of \$3.6 million in 2024 in a market worth \$24 millio
 = 2024: \$3.6m ÷ \$24m × 100 = 15.0% [1]. 2025: \$4.0m ÷ \$32m × 100 = 12.5% [1]. Comment: Ravel's sales grew by 11.1% [1] but the market grew by 33.3%, so Ravel lost market share to competitors even though its sales rose [1].
 
 @sa 2
-In 2025 the kitchen of Orla's Restaurant had an average of 30 staff, of whom 9 left. Front-of-house had an average of 40 staff, of whom 6 left. Calculate the labour turnover for each department.
+(HL) In 2025 the kitchen of Orla's Restaurant had an average of 30 staff, of whom 9 left. Front-of-house had an average of 40 staff, of whom 6 left. Calculate the labour turnover for each department.
 = Kitchen: 9 ÷ 30 × 100 = 30.0% [1]. Front-of-house: 6 ÷ 40 × 100 = 15.0% [1].
 
 @sa 4
-Peverell Florists buys a refrigerated van for \$36 000. It expects to use it for 4 years and sell it for \$4 000.
+(HL) Peverell Florists buys a refrigerated van for \$36 000. It expects to use it for 4 years and sell it for \$4 000.
 (a) Calculate the annual depreciation charge using the straight-line method and the net book value at the end of year 2.
 (b) Explain **one** reason why the van's net book value may differ from its market value.
 = (a) Annual depreciation = (\$36 000 − \$4 000) ÷ 4 = \$8 000 [1]; NBV at end of year 2 = \$36 000 − \$16 000 = \$20 000 [1].
@@ -142,7 +142,7 @@ Tellis Coffee had sales revenue of \$250 000 and a gross profit margin of 36%. I
 (a) Calculate the new gross profit margin.
 (b) Explain **one** way Tellis could restore its gross profit margin.
 = (a) Original cost of sales = 64% × \$250 000 = \$160 000; new cost of sales = \$176 000 [1]. New gross profit = \$74 000, so GPM = 29.6% [1].
-(b) Award [1] for a method and [1] for explanation, e.g. raise prices slightly: coffee customers may be loyal and price-inelastic, so revenue rises more than volume falls; or switch to a cheaper supplier or negotiate bulk discounts, which lowers cost of sales, although quality may suffer.
+(b) Award [1] for a method and [1] for explanation, e.g. raise prices slightly: regular customers may be loyal, so few of them leave and revenue rises; or switch to a cheaper supplier or negotiate bulk discounts, which lowers cost of sales, although quality may suffer.
 
 @st 14 Corvane Outdoor Ltd: two years of ratios
 Corvane Outdoor Ltd makes camping equipment. In 2025 it borrowed \$300 000 to open a factory outlet shop and started offering 90-day credit to retailers.
@@ -213,7 +213,7 @@ Torvik Bakes sells packs of artisan crackers to delicatessens at \$5.00 per pack
 (d) For: margin of safety rises slightly; higher volume may win shelf space and market share and build the brand; more packs may bring bulk-buying discounts that lower variable cost. Against: profit is unchanged, so the business works harder for the same return; break-even rises by 2 400 packs, so if sales rise by less than 20% profit falls; the 20% is only a forecast; a lower price may damage the premium artisan image; competitors may respond. Conclusion: e.g. do not cut the price unless the forecast is reliable or there are further benefits. Award [1–2] for one-sided points, [3–4] for balanced points using the data, [5–6] for balanced discussion using the calculations, with a justified conclusion.
 
 @st 11 Pellmont Care Homes: labour turnover
-Pellmont Care Homes runs three care homes. Managers estimate that every employee who leaves costs \$3 200 in recruitment, induction and agency cover.
+(HL) Pellmont Care Homes runs three care homes. Managers estimate that every employee who leaves costs \$3 200 in recruitment, induction and agency cover.
 | Year | Average number of staff | Number of staff leaving |
 |---|---|---|
 | 2023 | 180 | 54 |
@@ -245,7 +245,7 @@ Scootly rents electric scooters in the city of Velmora. Annual revenue of firms 
 (d) Award up to [3] per strategy: strategy [1], analysis of benefits [1], limitations [1]. E.g. copy and improve on subscription passes (market penetration): proven by Kurb's success and builds loyalty, but competitors can respond and Scootly gains little differentiation; promotional pricing for students or commuters: quick gains but lower margins and possible price war; partnerships with employers or the city transport authority; improving reliability and scooter availability (process and physical evidence). A conclusion may weigh cost and risk. Award [5–6] only for two developed, applied strategies with some evaluation.
 
 @st 12 Aurel Print Ltd: depreciation and the final accounts
-Aurel Print Ltd buys a digital printing machine for \$85 000 on 1 January 2026. The accountant estimates a useful life of 5 years and a residual value of \$5 000. Aurel uses the straight-line method.
+(HL) Aurel Print Ltd buys a digital printing machine for \$85 000 on 1 January 2026. The accountant estimates a useful life of 5 years and a residual value of \$5 000. Aurel uses the straight-line method.
 (a) Calculate the annual depreciation charge. [2]
 (b) Calculate the net book value of the machine at the end of 2028. [2]
 (c) Explain how depreciation of the machine affects Aurel's statement of profit or loss and its statement of financial position. [4]

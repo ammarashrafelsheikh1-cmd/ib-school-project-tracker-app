@@ -245,7 +245,7 @@ A. 25 cm³ of 1.0 mol dm⁻³ HCl + 25 cm³ of 1.0 mol dm⁻³ NaOH
 B. 50 cm³ of 1.0 mol dm⁻³ HCl + 50 cm³ of 1.0 mol dm⁻³ NaOH
 C. 25 cm³ of 2.0 mol dm⁻³ HCl + 25 cm³ of 2.0 mol dm⁻³ NaOH
 D. 50 cm³ of 0.5 mol dm⁻³ HCl + 50 cm³ of 0.5 mol dm⁻³ NaOH
-= C | ΔT = n × 57 000/(m × 4.18). Mixtures A and B have the same n per gram of solution; C doubles the amount of water formed per gram, so it doubles ΔT.
+= C | ΔT = n × 57 000/(m × 4.18). The two 1.0 mol dm⁻³ mixtures have the same n per gram of solution, so the same ΔT; the 2.0 mol dm⁻³ mixture forms twice as much water per gram, so ΔT doubles; the 0.5 mol dm⁻³ mixture gives half.
 
 @mc
 Which statement about Hess's law is correct?
@@ -304,7 +304,7 @@ D. It is positive because the water gains energy.
 = A | Condensation is exothermic: hydrogen bonds and other intermolecular attractions form, releasing energy.
 
 @mc
-For which equation is ΔH equal to the standard enthalpy of combustion of ethanol?
+(HL) For which equation is ΔH equal to the standard enthalpy of combustion of ethanol?
 A. {{C2H5OH(l) + 3O2(g) -> 2CO2(g) + 3H2O(l)}}
 B. {{2C2H5OH(l) + 6O2(g) -> 4CO2(g) + 6H2O(l)}}
 C. {{C2H5OH(g) + 3O2(g) -> 2CO2(g) + 3H2O(g)}}
@@ -428,7 +428,7 @@ Explain why reactions involving the formation of gaseous {{H2O}} are less exothe
 = Condensing water vapour to liquid releases energy (intermolecular forces/hydrogen bonds form) [1]; this extra energy is not released if the water remains as a gas [1].
 
 @sa 1
-State why the enthalpy of formation of an element in its standard state is zero.
+(HL) State why the enthalpy of formation of an element in its standard state is zero.
 = No change occurs when an element in its standard state is "formed" from itself [1].
 
 @st 10 Enthalpy of combustion of hexane

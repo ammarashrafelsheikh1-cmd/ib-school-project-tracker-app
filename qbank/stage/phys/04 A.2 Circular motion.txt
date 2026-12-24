@@ -77,7 +77,7 @@ A. 1
 B. 2
 C. 4
 D. 8
-= D | $F = \dfrac{4\pi^2 m r}{T^2}$: doubling r doubles the force and halving T multiplies it by 4, giving a factor of 8. A factor of 4 accounts only for the period, 2 only for the radius, and 1 wrongly assumes the two changes cancel (they would if the speed were kept constant, but here the speed increases fourfold).
+= D | $F = \dfrac{4\pi^2 m r}{T^2}$: doubling r doubles the force and halving T multiplies it by 4, giving a factor of 8. A factor of 4 accounts only for the period, 2 only for the radius, and 1 wrongly assumes the two changes cancel, when in fact both of them increase the force (the speed increases fourfold).
 
 @mc
 A stone is whirled in a horizontal circle on a string. The string breaks when the stone is due north of the centre and moving east. Which describes the horizontal motion of the stone immediately afterwards, seen from above?
@@ -121,9 +121,9 @@ Award [1] for: contact is lost when N = 0, so $mg = mv^2/r$ and $v = \sqrt{gr}$.
 Award [1] for $v = \sqrt{9.81 \times 25.0} = 15.7$ m s⁻¹.
 
 @sa 3
-A stone of mass 0.250 kg is whirled in a vertical circle of radius 0.600 m on a string. At the lowest point its speed is 5.00 m s⁻¹. Calculate the tension in the string at the lowest point, and state why the tension is greater here than anywhere else on the circle.
+A stone of mass 0.250 kg is whirled in a vertical circle of radius 0.600 m on a string. At the lowest point its speed is 6.00 m s⁻¹. Calculate the tension in the string at the lowest point, and state why the tension is greater here than anywhere else on the circle.
 = Award [1] for: $T - mg = mv^2/r$.
-Award [1] for $T = 0.250 \times 9.81 + 0.250 \times 5.00^2/0.600 = 2.45 + 10.4 = 12.9$ N.
+Award [1] for $T = 0.250 \times 9.81 + 0.250 \times 6.00^2/0.600 = 2.45 + 15.0 = 17.5$ N.
 Award [1] for: at the lowest point the speed is greatest and the tension must both balance the weight and provide the centripetal force (the weight acts directly away from the centre).
 
 @sa 2

@@ -149,7 +149,7 @@ Award [1] for: with no friction at the ground, nothing balances this horizontal 
 Award [1] for new $I = 180 + 30.0 \times 1.50^2 = 247.5$ kg m².
 Award [1] for $\omega = 216/247.5 = 0.873$ rad s⁻¹.
 
-@st 8 A flywheel energy store for a bus
+@st 8 (HL) A flywheel energy store for a bus
 A city bus stores energy in a flywheel, a uniform solid cylinder of mass 400 kg and radius 0.400 m ($I = \tfrac{1}{2}mr^2$).
 (a) Calculate the moment of inertia of the flywheel. [1]
 (b) Calculate the kinetic energy stored when the flywheel rotates at 2000 revolutions per minute. [2]
@@ -162,7 +162,7 @@ A city bus stores energy in a flywheel, a uniform solid cylinder of mass 400 kg 
 (d) New energy $= 7.02\times10^5 + 8.10\times10^5 = 1.51\times10^6$ J, so $\omega = \sqrt{2 \times 1.51\times10^6/32.0} = 307$ rad s⁻¹ [1]; $307 \times 60/2\pi = 2.94\times10^3$ revolutions per minute [1].
 (e) To remove air resistance (drag on the rim), which would exert a frictional torque and dissipate the stored energy [1].
 
-@st 9 A ladder against a wall
+@st 9 (HL) A ladder against a wall
 A uniform ladder of length 6.00 m and mass 20.0 kg leans against a smooth vertical wall, making an angle of 65.0° with the horizontal ground. A painter of mass 75.0 kg stands on the ladder 4.00 m from its foot, measured along the ladder.
 (a) State the conditions for the ladder to be in equilibrium. [1]
 (b) Calculate the vertical force exerted by the ground on the ladder. [1]
@@ -175,7 +175,7 @@ A uniform ladder of length 6.00 m and mass 20.0 kg leans against a smooth vertic
 (d) Friction = $F_w$ = 274 N [1]; $\mu_s \geq 274/932 = 0.29$ [1]. ECF from (c).
 (e) Maximum friction $= 0.300 \times 932 = 280$ N $= F_w$; $280 \times 6.00\sin 65.0^\circ = 196.2 \times 3.00\cos 65.0^\circ + 735.75\,x\cos 65.0^\circ$ [1]; $x = 4.09$ m along the ladder [1].
 
-@st 9 Measuring a moment of inertia
+@st 9 (HL) Measuring a moment of inertia
 A wheel is mounted on a horizontal axle of radius 15.0 mm. A string is wound around the axle and a mass of 0.200 kg hangs from it. The mass is released from rest and falls 1.20 m in a mean time of 5.00 s, measured with a stopwatch to ± 0.05 s.
 (a) Calculate the acceleration of the falling mass. [2]
 (b) Calculate the tension in the string. [1]
@@ -188,7 +188,7 @@ A wheel is mounted on a horizontal axle of radius 15.0 mm. A string is wound aro
 (d) %Δt = 1%, so %Δa = 2% [1]; since $I = mr^2(g/a - 1)$ and $g/a \gg 1$, I is almost proportional to $1/a$, so about 2% [1].
 (e) Too large, because the frictional torque also opposes the motion, making the acceleration smaller, and the whole effect is attributed to the moment of inertia [1].
 
-@st 9 Conserving angular momentum
+@st 9 (HL) Conserving angular momentum
 (a) A turntable of moment of inertia 0.0250 kg m² spins freely at 3.00 rad s⁻¹. A lump of clay of mass 0.0500 kg is dropped vertically onto it and sticks at 0.200 m from the axis.
 (i) Calculate the new angular velocity. [2]
 (ii) Calculate the loss of rotational kinetic energy. [2]
@@ -202,7 +202,7 @@ A wheel is mounted on a horizontal axle of radius 15.0 mm. A string is wound aro
 (b) (i) $4.00 \times 1.50 = 2.50\omega$ [1]; $\omega = 2.40$ rad s⁻¹ [1].
 (ii) $\Delta E_k = \tfrac{1}{2}(2.50)(2.40)^2 - \tfrac{1}{2}(4.00)(1.50)^2 = 7.20 - 4.50 = 2.70$ J [1]; the dumbbells move in a circle and must be pulled inwards with a force that has a component along their (spiral) path, so the student does work against their tendency to move outwards [1].
 
-@st 8 A rolling race
+@st 8 (HL) A rolling race
 Four objects of equal mass and radius are released from rest at the top of a slope of length 2.00 m inclined at 10.0° to the horizontal: a thin hoop ($I = mr^2$), a solid disc ($I = \tfrac{1}{2}mr^2$), a solid sphere ($I = \tfrac{2}{5}mr^2$) and a small block that slides without friction. The round objects roll without slipping.
 (a) Writing $I = kmr^2$, use energy conservation to show that the acceleration of a rolling object is $a = \dfrac{g\sin\theta}{1 + k}$. [3]
 (b) Calculate the time taken by the disc to reach the bottom. [2]
@@ -213,7 +213,7 @@ Four objects of equal mass and radius are released from rest at the top of a slo
 (c) Block, sphere, disc, hoop [1]: the smaller k, the smaller the share of energy that becomes rotational, so the larger the acceleration [1].
 (d) Any one: rolling resistance/friction losses or air resistance; the disc slips slightly; the timing includes reaction time; the slope angle/length is not exactly as stated [1].
 
-@st 9 A tower crane
+@st 9 (HL) A tower crane
 The horizontal jib of a tower crane is pivoted on the vertical tower. A load of mass 2500 kg hangs 30.0 m from the tower on one side. The jib has mass 4000 kg and its centre of mass is 8.00 m from the tower on the load side. A counterweight is fixed 12.0 m from the tower on the opposite side.
 (a) State the two conditions for the jib to be in equilibrium. [2]
 (b) Determine the mass of the counterweight needed for there to be no resultant torque on the jib about the tower. [2]

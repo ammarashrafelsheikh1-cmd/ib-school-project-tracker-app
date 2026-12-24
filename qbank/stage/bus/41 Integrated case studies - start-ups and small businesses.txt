@@ -10,7 +10,7 @@ intro: When evaluating a decision for a small business, consider the owner's obj
 Jun opens a phone-repair kiosk in a shopping centre, using \$8 000 of his savings and a \$5 000 loan from his aunt. He works alone, makes all the decisions and keeps all the profit. Jun's business is most likely a
 A. sole trader
 B. partnership
-C. private limited company
+C. privately held company
 D. cooperative
 = A | A sole trader is owned and controlled by one person who keeps the profits (and has unlimited liability). A loan from his aunt does not make her an owner, so it is not a partnership; there are no shareholders, so it is not a company; and it is not owned by its members as a cooperative is.
 
@@ -31,7 +31,7 @@ D. Retained profit from previous years
 = C | An overdraft is flexible short-term finance for temporary cash shortages. A new café cannot sell shares to the public and has no previous profits to retain, and a 25-year mortgage is long-term finance for buying property, not for covering a short-term gap.
 
 @mc
-Willow Florist, a small shop with five employees, needs one part-time assistant. Which recruitment method is likely to be the cheapest appropriate option?
+(HL) Willow Florist, a small shop with five employees, needs one part-time assistant. Which recruitment method is likely to be the cheapest appropriate option?
 A. Hiring a specialist recruitment agency
 B. Placing an advertisement in a national newspaper
 C. Using a headhunter to approach experienced florists
@@ -39,12 +39,12 @@ D. A notice in the shop window and on its social media page
 = D | A notice in the shop and on social media costs almost nothing and reaches local people who already know the shop, which suits a part-time local job. Agencies and headhunters charge fees and suit senior or specialist roles; a national advertisement is expensive and reaches people far from the shop.
 
 @mc
-Granary Mills, a new flour mill, produces standard white flour that buyers see as identical to that of three large rivals. Which pricing strategy is most suitable?
-A. Price skimming
-B. Competitive pricing
-C. Price discrimination
-D. Psychological pricing
-= B | When products are seen as identical, buyers compare prices, so a small firm must price close to its rivals (competitive pricing). Skimming needs a unique or innovative product; price discrimination needs separable groups of customers willing to pay different prices; psychological pricing changes perception but does not solve the problem of identical products.
+Granary Mills, a new flour mill, launches its flour at a price well below the average of the three established mills. It plans to raise the price once enough bakeries have become regular customers. Which pricing method is this?
+A. Premium pricing
+B. Penetration pricing
+C. Loss leader pricing
+D. Cost-plus pricing
+= B | Penetration pricing sets a low launch price to win customers and market share quickly, and the price is raised later. Premium pricing keeps the price high to signal quality; a loss leader is sold below cost so that customers also buy other, profitable products, and nothing here suggests either; cost-plus pricing adds a percentage to unit cost and takes no account of rivals' prices.
 
 @mc
 At Ardent Studio, a 15-person design firm, the founder approves every purchase, client proposal and holiday request herself. This organization is best described as
@@ -113,7 +113,7 @@ A new bookbinding workshop has an opening cash balance of \$1 200 for March. For
 
 @sa 4
 Explain how microfinance could help Teodora, who wants to start a small tailoring business in a rural village of the country of Velmark.
-= Award [1] for explaining microfinance: small loans (and sometimes savings and training) for low-income people who cannot get finance from banks [1]. Award up to [3] for application, e.g. Teodora probably has no collateral or credit history, so banks would refuse her [1]; a small loan could buy a sewing machine and fabric [1]; repayments are small and frequent, and group lending or training may support her, helping her earn an income and repay [1].
+= Award [1] for explaining microfinance: small loans (and sometimes savings and training) for low-income people who cannot get finance from banks. Award up to [3] for application, e.g. Teodora probably has no collateral or credit history, so banks would refuse her [1]; a small loan could buy a sewing machine and fabric [1]; repayments are small and frequent, and group lending or training may support her, helping her earn an income and repay [1].
 
 @sa 4
 Ludo Forge wants to raise \$40 000 through online crowdfunding to produce its first board game. Explain **two** benefits of crowdfunding for Ludo Forge.
@@ -125,7 +125,7 @@ Ludo Forge wants to raise \$40 000 through online crowdfunding to produce its fi
 
 @sa 2
 Outline why a unique selling point (USP) matters for a small bakery opening on a street that already has two bakeries.
-= Award [1] for: a USP is a feature that makes the bakery different from its rivals in a way customers value [1], and [1] for application, e.g. without one, customers have no reason to switch from the existing bakeries; specializing in gluten-free or sourdough products would give them a reason [1].
+= Award [1] for: a USP is a feature that makes the bakery different from its rivals in a way customers value, and [1] for application, e.g. without one, customers have no reason to switch from the existing bakeries; specializing in gluten-free or sourdough products would give them a reason [1].
 
 @sa 2
 Outline **two** advantages of trade credit for a newly opened gift shop.

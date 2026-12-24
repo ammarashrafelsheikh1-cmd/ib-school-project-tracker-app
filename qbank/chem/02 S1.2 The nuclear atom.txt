@@ -1,6 +1,6 @@
 title: S1.2 The nuclear atom
 subject: IB Chemistry SL · Original question bank
-note: Original practice questions, not past-paper questions. Relative atomic masses here are calculated from mass numbers, so they can differ slightly from data booklet values.
+note: Original practice questions, not past-paper questions. Questions marked (HL) go beyond the SL syllabus. Relative atomic masses here are calculated from mass numbers, so they can differ slightly from data booklet values.
 intro: Relative masses and charges: proton 1, +1; neutron 1, 0; electron about 0.0005 (1/1836), −1.
 intro: Nuclear symbol $^{A}_{Z}\text{X}$: A = mass number (protons + neutrons), Z = atomic number (protons). Neutrons = A − Z. Electrons in an ion = Z − charge.
 intro: Isotopes: same Z, different numbers of neutrons. Same chemical properties (same electron configuration), different physical properties that depend on mass.
@@ -28,7 +28,7 @@ A. {{O2}} and {{O3}}
 B. $^{40}_{19}\text{K}$ and $^{40}_{20}\text{Ca}$
 C. $^{12}_{6}\text{C}$ and $^{14}_{6}\text{C}$
 D. {{Na}} and {{Na+}}
-= C | Same atomic number (6), different mass numbers. A are allotropes; B have different Z; D differ in electrons, not neutrons.
+= C | Same atomic number (6), different mass numbers. {{O2}} and {{O3}} are allotropes; K-40 and Ca-40 have different Z; Na and {{Na+}} differ in electrons, not neutrons.
 
 @mc
 Which property is different for atoms of chlorine-35 and chlorine-37?
@@ -111,7 +111,7 @@ D. {{^4He+}} ion
 = D | {{^4He+}}: mass 4, charge 1, ratio 4. Alpha particle: 4/2 = 2. Proton: 1/1 = 1. Electron: about 0.0005.
 
 @mc
-What does the height of each peak in the mass spectrum of an element show?
+(HL) What does the height of each peak in the mass spectrum of an element show?
 A. The mass of the isotope
 B. The number of neutrons in the isotope
 C. The charge on the ion
@@ -188,7 +188,7 @@ A. $^{14}_{6}\text{C}$ and $^{16}_{8}\text{O}$
 B. $^{12}_{6}\text{C}$ and $^{14}_{7}\text{N}$
 C. $^{19}_{9}\text{F}$ and $^{19}_{10}\text{Ne}$
 D. $^{39}_{19}\text{K}$ and $^{40}_{19}\text{K}$
-= A | C-14: 14 − 6 = 8 neutrons; O-16: 16 − 8 = 8. The other pairs have 6 and 7 (B), 10 and 9 (C), 20 and 21 (D).
+= A | C-14: 14 − 6 = 8 neutrons; O-16: 16 − 8 = 8. C-12 and N-14 have 6 and 7; F-19 and Ne-19 have 10 and 9; K-39 and K-40 have 20 and 21.
 
 @mc
 An ion $\text{X}^{2-}$ has 36 electrons and 45 neutrons. What is the mass number of X?
@@ -247,7 +247,7 @@ Outline the conclusions Rutherford drew from the results of the gold-foil experi
 = Most alpha particles passed straight through, so the atom is mostly empty space [1]. A very small number were deflected through large angles, so there is a small, dense, positively charged nucleus containing most of the mass [1].
 
 @sa 2
-A sample of element Z gives a mass spectrum with two peaks: m/z = 69 (relative height 60) and m/z = 71 (relative height 40). Calculate the relative atomic mass of Z and identify it using the data booklet.
+(HL) A sample of element Z gives a mass spectrum with two peaks: m/z = 69 (relative height 60) and m/z = 71 (relative height 40). Calculate the relative atomic mass of Z and identify it using the data booklet.
 = $(69 \times 60 + 71 \times 40)/100 = 69.8$ [1]; gallium [1].
 
 @sa 2
@@ -285,7 +285,7 @@ Silver has two isotopes, silver-107 and silver-109. Its relative atomic mass is 
 (b) Write the full nuclear symbol of silver-109. [1]
 (c) State the number of electrons in an {{Ag+}} ion. [1]
 (d) A student says "the average silver atom has a mass of 107.87". Explain why no individual silver atom has this mass. [1]
-(e) Suggest one use of mass spectrometry for silver samples. [2]
+(e) (HL) Suggest one use of mass spectrometry for silver samples. [2]
 = (a) $107x + 109(1 - x) = 107.87$ [1]; x = 0.565, so 56.5% [1].
 (b) $^{109}_{47}\text{Ag}$ [1].
 (c) 46 [1].
@@ -324,7 +324,7 @@ Consider: $^{40}_{18}\text{Ar}$, $^{40}_{19}\text{K}^{+}$, $^{39}_{19}\text{K}$,
 (d) Ar-40 with 22 neutrons [1] (K-40: 21, K-39: 20, Ca-40: 20) [1].
 
 @st 5 Isotope abundance from a spectrum
-A mass spectrum of element Q shows peaks at m/z = 50 (4.3%), 52 (83.8%), 53 (9.5%) and 54 (2.4%).
+(HL) A mass spectrum of element Q shows peaks at m/z = 50 (4.3%), 52 (83.8%), 53 (9.5%) and 54 (2.4%).
 (a) Calculate the relative atomic mass of Q to two decimal places. [2]
 (b) Identify Q using the data booklet. [1]
 (c) State why the peaks are at whole-number m/z values. [1]

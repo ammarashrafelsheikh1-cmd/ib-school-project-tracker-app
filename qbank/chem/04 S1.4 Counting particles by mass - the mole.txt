@@ -406,7 +406,7 @@ Mass of empty crucible = 20.123 g. Mass of crucible + hydrated salt = 22.983 g. 
 (e) x would be too high [1]: the mass lost would be too large, so the calculated mass of water is too large (and the residue too small) [1].
 
 @st 8 Combustion analysis
-An ester containing only C, H and O is analysed. Complete combustion of 1.76 g of the ester produces 3.52 g of {{CO2}} and 1.44 g of {{H2O}}. Its mass spectrum shows a molecular ion at m/z = 88.
+An ester containing only C, H and O is analysed. Complete combustion of 1.76 g of the ester produces 3.52 g of {{CO2}} and 1.44 g of {{H2O}}. Its molar mass is 88 g mol⁻¹.
 (a) Calculate the mass of carbon and the mass of hydrogen in the sample. [2]
 (b) Calculate the mass of oxygen in the sample. [1]
 (c) Determine the empirical formula of the ester. [2]

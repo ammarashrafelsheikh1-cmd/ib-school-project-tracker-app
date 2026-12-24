@@ -194,7 +194,7 @@ A student hangs a spring vertically and adds slotted masses, recording the total
 (e) State what would show that the spring had been deformed plastically during the experiment. [1]
 = (a) Extension is 2.5 cm per newton, e.g. 10.0 cm for 4.0 N [1]; $k = 4.0/0.100 = 40$ N m⁻¹ [1].
 (b) 4.0 N [1]: the extension increases in equal steps of 2.5 cm up to 4.0 N, but by 2.8 cm and 3.5 cm for the next loads, so the extension is no longer proportional to the load [1].
-(c) In parallel $k = 80$ N m⁻¹ [1]; extension = 3.0/80 = 0.0375 m = 3.75 cm [1]. Accept 3.8 cm. Award [1] max for 7.5 cm (springs treated as being in series).
+(c) In parallel $k = 80$ N m⁻¹ [1]; extension = 3.0/80 = 0.0375 m = 3.75 cm [1]. Accept 3.8 cm. Award [1] max for 7.5 cm (the extension of one spring carrying the whole load) or 15 cm (springs treated as being in series).
 (d) Any one: read the scale at eye level / at right angles to avoid parallax; use a pointer fixed to the bottom of the spring against a vertical ruler; measure each length during loading and unloading and average [1].
 (e) The spring does not return to its original length of 12.0 cm when the loads are removed [1].
 

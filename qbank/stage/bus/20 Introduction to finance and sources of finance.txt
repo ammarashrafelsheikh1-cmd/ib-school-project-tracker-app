@@ -3,7 +3,7 @@ subject: IB Business Management SL · Original question bank
 note: Original practice questions for 3.1 Introduction to finance and 3.2 Sources of finance. All businesses, people and figures are invented. Where interest is calculated it is simple interest on the amount borrowed. Structured questions follow the Paper 2 style; the markscheme for each 10-mark part lists the expected points and gives a brief level guide.
 intro: Capital expenditure is spending on non-current assets that will be used for more than one year (premises, machinery, vehicles, equipment). Revenue expenditure is spending on day-to-day running costs that are used up within the year (wages, rent, stock, utilities, repairs and maintenance).
 intro: Internal sources of finance: personal funds (for sole traders), retained profit and sale of assets.
-intro: External sources of finance: share capital, loan capital, overdrafts, trade credit, grants, subsidies, debt factoring, leasing, crowdfunding, microfinance providers and business angels.
+intro: External sources of finance: share capital, loan capital, overdrafts, trade credit, leasing, crowdfunding, microfinance providers and business angels.
 intro: Short-term finance (normally repaid within 12 months) suits working capital needs; long-term finance suits capital expenditure. Matching the source to the purpose avoids liquidity problems.
 intro: When choosing finance, consider the purpose and time period, the amount needed, the cost (interest, fees, dividends), the legal form of the business, existing debt, control and ownership, risk and the state of the economy.
 
@@ -24,7 +24,7 @@ D. \$92 000
 = B | The truck and the fitted equipment are non-current assets: \$38 000 + \$12 500 = \$50 500. \$41 500 is the revenue expenditure (fuel, ingredients and wages), \$54 700 wrongly adds the fuel because it is used by the truck, and \$92 000 is all of the spending.
 
 @mc
-Which of the following is an internal source of finance for Corvale Ltd, a private limited company?
+Which of the following is an internal source of finance for Corvale Ltd, a privately held company?
 A. Issuing new shares to the founders' relatives
 B. Agreeing an overdraft facility with its bank
 C. Receiving a start-up grant from the city council
@@ -32,12 +32,12 @@ D. Selling a delivery van it no longer needs
 = D | Sale of assets raises money from resources the business already owns, so it is internal. Share capital is an external source even when the buyers are relatives of the founders, and overdrafts and grants come from outside organisations.
 
 @mc
-Ostra Wholesale sells \$80 000 of customer invoices to a factoring company. The factor pays 80% of the invoice value immediately and pays the rest, minus a fee of 4% of the invoice value, when Ostra's customers settle their bills. How much does Ostra receive from the factor in total?
-A. \$61 440
-B. \$64 000
-C. \$76 800
-D. \$79 360
-= C | Fee = 4% × \$80 000 = \$3 200, so Ostra receives \$80 000 − \$3 200 = \$76 800 in total (\$64 000 now and \$12 800 later). \$64 000 is only the advance, \$79 360 charges the fee on the 20% balance only, and \$61 440 takes 4% off the advance instead of off the invoice value.
+Ostra Wholesale owes a supplier \$80 000, due in 60 days. The supplier offers a 3% discount if Ostra pays today. To pay today, Ostra would use its overdraft for 60 days at 15% per year simple interest (use a 360-day year). What is the total cost to Ostra of settling the bill in this way?
+A. \$75 660
+B. \$77 600
+C. \$79 540
+D. \$82 000
+= C | Payment today = \$80 000 × 0.97 = \$77 600; overdraft interest = \$77 600 × 15% × 60 ÷ 360 = \$1 940; total = \$79 540, which is \$460 less than waiting and using the full trade credit. \$77 600 leaves out the interest, \$75 660 subtracts the interest instead of adding it, and \$82 000 ignores the discount.
 
 @mc
 Ristretto, a new café, leases its espresso machine for \$310 a month instead of buying it for \$9 000. What is the main financial advantage of leasing for Ristretto?
@@ -52,8 +52,8 @@ Amani makes baskets as a sole trader in a rural village. She needs \$300 to buy 
 A. Investment from a business angel
 B. A loan from a microfinance provider
 C. Issuing shares to people in the village
-D. Debt factoring of her invoices
-= B | Microfinance providers lend small sums to low-income entrepreneurs who cannot borrow from commercial banks. Business angels invest larger sums in high-growth firms in return for equity, a sole trader cannot issue shares, and factoring requires a large volume of unpaid customer invoices.
+D. An overdraft from a commercial bank
+= B | Microfinance providers lend small sums to low-income entrepreneurs who cannot borrow from commercial banks. Business angels invest larger sums in high-growth firms in return for equity, a sole trader cannot issue shares, and a commercial bank is unlikely to give an overdraft to someone with no collateral or credit history.
 
 @mc
 Which statement best describes a business angel?
@@ -104,9 +104,9 @@ Define the term trade credit.
 = An agreement under which a supplier allows a business to receive goods or services now and pay for them later [1], typically within 30–90 days, so it acts as a short-term source of finance [1].
 
 @sa 4
-Bluefin Toys is a wholesaler. Its retail customers pay 90 days after delivery, but Bluefin must pay its own suppliers within 30 days. Explain one advantage and one disadvantage for Bluefin of using debt factoring.
-= Advantage [2]: the factor pays most of the invoice value (e.g. 80–90%) immediately [1], so Bluefin has cash to pay its suppliers within 30 days and to buy stock before busy periods, closing the gap between paying out and receiving cash [1].
-Disadvantage [2]: the factor charges a fee [1], so Bluefin receives less than the full invoice value, which reduces its profit on each sale [1]. Accept: retailers may dislike being chased for payment by a third party, which could damage relationships.
+Bluefin Toys is a wholesaler. Its retail customers pay 90 days after delivery, but Bluefin must pay its own suppliers within 30 days. Explain one advantage and one disadvantage for Bluefin of negotiating 90 days' trade credit from its suppliers.
+= Advantage [2]: Bluefin would not have to pay its suppliers until about the time its customers pay [1], so it closes the cash gap between paying for stock and being paid for it, without paying overdraft interest [1].
+Disadvantage [2]: suppliers may charge higher prices or withdraw early-payment discounts in return for waiting longer [1], which raises Bluefin's cost of stock and reduces its profit on each sale [1]. Accept: suppliers may give priority to customers that pay sooner, or Bluefin may damage a good relationship if it then pays late.
 
 @sa 4
 Juno Events needs a van for the next three years. It has two options.
@@ -134,9 +134,9 @@ Define the term microfinance provider.
 = An organisation that provides small loans and other financial services [1] to people on low incomes, or without access to commercial banks, so that they can start or expand small businesses [1].
 
 @sa 4
-Greenmead Recycling is opening a plant in a region with high unemployment. The regional government has offered Greenmead a grant. Explain one advantage and one disadvantage for Greenmead of using the grant as a source of finance.
-= Advantage [2]: a grant does not have to be repaid and carries no interest [1], so it lowers the cost of building the plant without diluting the owners' control [1].
-Disadvantage [2]: grants come with conditions, e.g. creating a set number of jobs or staying in the region for several years [1]; if Greenmead fails to meet them it may have to repay the money. Accept: the application process can be slow and competitive, delaying the project [1].
+Greenmead Recycling Ltd is opening a new sorting plant. It has enough retained profit to pay for the plant, but its finance director suggests using a ten-year loan instead. Explain one advantage and one disadvantage for Greenmead of using loan capital rather than retained profit.
+= Advantage [2]: the retained profit stays in the business [1], so Greenmead keeps a cash reserve for unexpected costs or a slow start at the plant, while the cost of the plant is spread over the ten years in which it earns revenue [1].
+Disadvantage [2]: interest must be paid and the loan repaid whatever the plant earns [1], which reduces profit and puts pressure on cash flow, whereas retained profit has no interest or repayments [1]. Accept: the bank may require collateral, so assets are at risk if Greenmead cannot repay.
 
 @sa 3
 Petal & Stem, a florist, borrows \$18 000 for four years at 7.5% per year simple interest on the amount borrowed. The loan is repaid in equal monthly instalments. Calculate:
@@ -224,31 +224,32 @@ Kinetic Climb Ltd runs an indoor climbing centre. It wants to build a bouldering
 Disadvantage: although the target was met, after fees Kinetic Climb receives only \$43 194, which is \$1 806 less than the cost of the wall [1]; also, many rewards are climbing passes, which reduce future revenue or cost money to provide [1]. Accept: the risk of receiving nothing if the target had been missed.
 
 @st 20 Orchard Lane Cider: an autumn cash squeeze
-Orchard Lane Cider Ltd makes cider and sells it to supermarkets, which pay 60 days after delivery. Every autumn the company must pay farmers in cash for apples and hire seasonal workers, so its bank balance falls sharply. At the start of October it has \$120 000 of unpaid invoices from supermarkets, all due in 60 days, and it needs about \$100 000 of cash immediately. Two short-term options are available.
-- Option 1, debt factoring: a factor will pay 85% of the \$120 000 of invoices now and pay the remaining 15%, minus a fee of 3% of the invoice value, when the supermarkets pay.
-- Option 2, overdraft: the bank will raise Orchard Lane's overdraft limit to \$110 000 at an interest rate of 14% per year, charged on the amount overdrawn. The bank can reduce the limit at short notice.
+Orchard Lane Cider Ltd makes cider and sells it to supermarkets, which pay 60 days after delivery. Every autumn the company buys apples from local farmers and hires seasonal workers, so its bank balance falls sharply. At the start of October it has \$35 000 of cash and \$120 000 of unpaid invoices from supermarkets, all due in 60 days. This month it must buy apples with a cash price of \$90 000 and pay seasonal wages of \$30 000. Two short-term options are available.
+- Option 1, trade credit: the farmers will wait 60 days for payment, but will charge 4% more than the cash price. Several of them are small businesses, and they will stop offering credit to any buyer that pays late.
+- Option 2, overdraft: Orchard Lane pays the farmers and the workers in cash this month. The bank will allow an overdraft of up to \$110 000 at an interest rate of 14% per year, charged on the amount overdrawn. The bank can reduce the limit at short notice.
 (a) Define the term overdraft. [2]
 (b) Calculate:
-(i) the cash Orchard Lane would receive immediately from the factor; [1]
-(ii) the total fee paid to the factor; [1]
-(iii) the interest cost of borrowing the same amount as the factor's advance on overdraft for 60 days (use a 365-day year). [2]
+(i) the extra cost of buying the apples on trade credit instead of for cash; [1]
+(ii) the amount by which Orchard Lane would be overdrawn under Option 2 after paying the farmers and the workers; [1]
+(iii) the interest cost of being overdrawn by this amount for 60 days (use a 365-day year). [2]
 (c) Explain two reasons why Orchard Lane can be short of cash in autumn even though it is profitable over the year. [4]
-(d) Evaluate whether Orchard Lane should use debt factoring or the overdraft to deal with its autumn cash shortage. [10]
+(d) Evaluate whether Orchard Lane should use trade credit or the overdraft to deal with its autumn cash shortage. [10]
 = (a) An arrangement with a bank that allows a business to withdraw more money than it has in its account, up to an agreed limit [1]; interest is charged on the amount overdrawn and the bank can demand repayment at short notice [1].
-(b) (i) 85% × \$120 000 = \$102 000 [1].
-(ii) 3% × \$120 000 = \$3 600 [1].
-(iii) \$102 000 × 14% × 60 ÷ 365 [1] = \$2 347 (accept \$2 347.40) [1]. ECF from (i).
+(b) (i) 4% × \$90 000 = \$3 600 [1].
+(ii) \$90 000 + \$30 000 − \$35 000 = \$85 000 [1].
+(iii) \$85 000 × 14% × 60 ÷ 365 [1] = \$1 956 (accept \$1 956.16) [1]. ECF from (ii).
 (c) Award [2] for each reason explained, up to [4]:
-- Timing mismatch: supermarkets pay 60 days after delivery, but apples and seasonal wages must be paid in cash immediately [2].
+- Timing mismatch: supermarkets pay 60 days after delivery, but seasonal wages, and normally the apples, must be paid for in cash immediately [2].
 - Seasonality: costs are concentrated in autumn, when apples are harvested and stock is built up, while cash from sales arrives over the rest of the year [2].
 - Profit counts credit sales as revenue when the sale is made, even though the cash has not yet been received [2].
 (d) Expected points:
-- The overdraft is cheaper: about \$2 347 of interest compared with a \$3 600 factoring fee, and interest is charged only on the amount actually overdrawn, so the true cost could be lower still.
-- The \$110 000 limit covers the \$100 000 need, but the bank can reduce or withdraw it at short notice, which is risky in the busiest period; 14% is a high rate and could rise.
-- Factoring gives \$102 000 immediately with certainty and passes the job of collecting payment to the factor; supermarkets are reliable payers, so this is a low-risk use of factoring.
-- Factoring reduces the total cash received (\$116 400 instead of \$120 000), which cuts profit; some supermarkets may dislike dealing with a factor.
-- The problem recurs every autumn, so a longer-term solution (e.g. negotiating shorter credit terms with supermarkets, credit from farmers, or a seasonal facility agreed in advance) may be better than either option.
-Conclusion: e.g. the overdraft, because it is cheaper and flexible and the need is temporary, provided the bank confirms the limit for the whole autumn; or factoring, if certainty of cash matters more than the extra cost of about \$1 253.
+- The overdraft is cheaper: about \$1 956 of interest compared with \$3 600 extra for the apples, and interest is charged only on the amount actually overdrawn.
+- The \$110 000 limit covers the \$85 000 needed, leaving \$25 000 spare, but the bank can reduce or withdraw it at short notice, which is risky in the busiest period; 14% is a high rate and could rise.
+- Trade credit needs no agreement with the bank, and its cost is fixed in advance; the farmers' bill falls due in 60 days, when the supermarkets should pay \$120 000, enough to cover the \$93 600 owed.
+- However, with trade credit only \$5 000 of cash remains after paying the wages, so any other bill this month could be a problem, and if a supermarket pays late Orchard Lane may lose the farmers' credit and goodwill in future years.
+- Asking small farmers to wait 60 days passes the cash problem on to them, which may harm a relationship the business depends on every year.
+- The problem recurs every autumn, so a longer-term solution (e.g. shorter credit terms for supermarkets, or keeping more retained profit as cash) may be better than either option. The two options could also be combined.
+Conclusion: e.g. the overdraft, because it is cheaper and flexible and the need is temporary, provided the bank confirms the limit for the whole autumn; or trade credit, if certainty matters more than the extra cost of about \$1 644.
 Level guide: 9–10 = balanced evaluation of both options using the calculations and the context, with a clear, justified judgement; 7–8 = balanced, some use of data, judgement supported; 5–6 = both options analysed but limited use of data or weak judgement; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
 
 @st 10 Azul Pottery Collective: borrowing from a microfinance provider
@@ -287,22 +288,20 @@ Helix Robotics Ltd designs small robots that pick items in warehouses. Its three
 Conclusion: e.g. accept, because a loss-making start-up cannot safely service \$300 000 of debt and Kofi's expertise reduces commercial risk, but negotiate terms (e.g. voting arrangements or board structure) that protect the founders' control.
 Level guide: 9–10 = balanced discussion using the share and cost calculations and the context, with a reasoned conclusion; 7–8 = balanced, some use of data, conclusion supported; 5–6 = both sides analysed but limited use of data or a weak conclusion; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
 
-@st 10 Sahel Pumps: grant plus borrowing
-Sahel Pumps Ltd makes solar-powered irrigation pumps for small farms. It plans to build a new workshop costing \$85 000. A regional development agency will give a grant covering 40% of the cost, on condition that Sahel creates at least ten new jobs in the region within two years; otherwise the grant must be repaid. Sahel will use \$18 000 of retained profit and borrow the rest of the money.
-(a) Define the term grant. [2]
+@st 10 Sahel Pumps: a family share issue
+Sahel Pumps Ltd makes solar-powered irrigation pumps for small farms. All of its 60 000 shares are owned equally by the four members of the Traoré family. The company plans to build a new workshop costing \$85 000. It will issue 17 000 new shares at \$2 each to members of the family, use \$18 000 of retained profit and borrow the rest of the money. One of the four, Aminata, has said that she cannot afford to buy any of the new shares.
+(a) Define the term retained profit. [2]
 (b) Calculate:
-(i) the value of the grant; [1]
+(i) the amount raised by the share issue; [1]
 (ii) the amount Sahel must borrow; [2]
 (iii) the percentage of the workshop's cost that will be financed by borrowing. [1]
-(c) Explain two risks for Sahel of relying on the grant. [4]
-= (a) A sum of money given to a business, usually by a government or public agency, for a specific purpose [1], which does not normally have to be repaid [1].
-(b) (i) 40% × \$85 000 = \$34 000 [1].
-(ii) \$85 000 − \$34 000 − \$18 000 [1] = \$33 000 [1].
+(c) Explain one advantage and one disadvantage for the Traoré family of financing part of the workshop by issuing shares. [4]
+= (a) The part of a company's profit that is left after tax and dividends have been paid [1] and is kept in the business, e.g. to finance investment [1].
+(b) (i) 17 000 × \$2 = \$34 000 [1].
+(ii) \$85 000 − \$34 000 − \$18 000 [1] = \$33 000 [1]. ECF from (i).
 (iii) \$33 000 ÷ \$85 000 × 100 = 38.8% [1]. ECF from (ii).
-(c) Award [2] for each risk explained, up to [4]:
-- If Sahel does not create ten jobs within two years it must repay \$34 000, which could cause a cash-flow crisis [2].
-- Hiring ten workers to keep the grant may raise costs before sales are high enough to justify them [2].
-- The grant may be delayed, or the agency's budget cut, leaving a funding gap after work on the workshop has started [2].
+(c) Advantage: the \$34 000 is permanent capital with no interest or repayments [1], so Sahel borrows only \$33 000 instead of \$67 000 and has less pressure on its cash while the workshop is being built; control also stays within the family [1].
+Disadvantage: Aminata's share of ownership falls, from 25% to about 19.5% (15 000 ÷ 77 000) [1], so she loses voting power and a share of future dividends, which may cause conflict in the family [1]. Accept: the family must put in more of its own savings, which are at risk if the workshop fails.
 
 @st 20 Vantage Freight: lorries for a low-emission zone
 Vantage Freight Ltd is a road haulage company. A city it serves will ban diesel lorries from its centre in four months, so Vantage needs four electric lorries costing \$400 000 in total. It has three options.

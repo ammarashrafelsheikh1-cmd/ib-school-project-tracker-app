@@ -139,7 +139,7 @@ A model rocket is launched vertically from rest. Its motor gives it a constant u
 Height gained while the motor is on: $\tfrac{1}{2}(18.0)(1.50)^2 = 20.3$ m [1].
 After the motor stops the rocket decelerates at $g$: extra height $= 27.0^2/(2 \times 9.81) = 37.2$ m [1].
 Maximum height = 20.3 + 37.2 = 57.4 m [1].
-Award [3] max if the rocket is assumed to stop rising when the motor stops, or if $g$ is used during the powered stage.
+Award [2] max if the rocket is assumed to stop rising when the motor stops (answer 20.3 m). Award [3] max if $g$ is subtracted from the acceleration during the powered stage.
 
 @sa 3
 A police motorcycle is parked at the roadside when a van passes it at a constant 16.0 m s⁻¹. At that instant the motorcycle starts from rest with a uniform acceleration of 2.40 m s⁻². Calculate the time the motorcycle takes to draw level with the van and its speed at that moment.

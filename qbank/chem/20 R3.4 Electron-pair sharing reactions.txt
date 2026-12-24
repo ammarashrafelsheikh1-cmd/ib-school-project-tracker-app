@@ -104,7 +104,7 @@ D. Bromine water
 = A | Hydration is the electrophilic addition of water to the double bond.
 
 @mc
-How does bromine, a non-polar molecule, act as an electrophile towards an alkene?
+(HL) How does bromine, a non-polar molecule, act as an electrophile towards an alkene?
 A. It forms {{Br+}} ions in water.
 B. It forms radicals.
 C. It donates a lone pair to the alkene.
@@ -128,7 +128,7 @@ D. On a hydrogen atom
 = C | Curly arrows show where an electron pair moves from (lone pair or bond) and to (atom or bond).
 
 @mc
-Which halogenoalkane reacts fastest with aqueous hydroxide ions?
+(HL) Which halogenoalkane reacts fastest with aqueous hydroxide ions?
 A. 1-fluorobutane
 B. 1-chlorobutane
 C. 1-bromobutane
@@ -200,7 +200,7 @@ D. 4
 = B | 1-bromopropane and 2-bromopropane. (2-bromopropane is the major product; the explanation is HL.)
 
 @mc
-Why does chloroethane react more slowly with {{OH-}} than iodoethane does?
+(HL) Why does chloroethane react more slowly with {{OH-}} than iodoethane does?
 A. The C–Cl bond is stronger than the C–I bond.
 B. Chlorine is less electronegative than iodine.
 C. Chloroethane has no δ+ carbon.
@@ -236,7 +236,7 @@ Explain why alkenes undergo addition reactions rather than substitution reaction
 = The C=C double bond contains a region of high electron density/π bond that is weaker than the σ bond [1]; it can break to allow two new atoms to bond to the carbons, giving a saturated product [1].
 
 @sa 3
-Draw a curly-arrow mechanism for the first step of the reaction between ethene and HBr.
+(HL) Draw a curly-arrow mechanism for the first step of the reaction between ethene and HBr.
 = Curly arrow from the C=C double bond to the δ+ H of HBr [1]; curly arrow from the H–Br bond to Br (heterolytic fission) [1]; carbocation {{CH3CH2+}} and {{Br-}} formed [1].
 
 @sa 2
@@ -276,7 +276,7 @@ But-1-ene, {{CH2=CHCH2CH3}}, reacts with several reagents.
 A student compares the rates of hydrolysis of 1-chlorobutane, 1-bromobutane and 1-iodobutane. Each is added to ethanol and aqueous silver nitrate at 50 °C, and the time for a precipitate to appear is recorded.
 (a) Write an ionic equation for the hydrolysis of 1-iodobutane by water. [1]
 (b) Write the equation for the formation of the precipitate with 1-iodobutane, and state its colour. [2]
-(c) Predict the order in which precipitates appear, and explain. [2]
+(c) (HL) Predict the order in which precipitates appear, and explain. [2]
 (d) State the role of the ethanol. [1]
 (e) Suggest why the reaction is faster with {{OH-}} than with water. [1]
 = (a) {{C4H9I + H2O -> C4H9OH + H+ + I-}} [1].

@@ -368,7 +368,7 @@ Sketch the pH curve for adding 0.10 mol dm⁻³ NaOH to 25.0 cm³ of 0.10 mol dm
 = Starts at pH 1, rises slowly, then vertical rise from about pH 3 to 11 at 25.0 cm³ [1]; equivalence point at pH 7, 25.0 cm³ marked; levels off near pH 13 [1].
 
 @sa 2
-State why phenolphthalein or methyl orange can both be used for a strong acid–strong base titration.
+(HL) State why phenolphthalein or methyl orange can both be used for a strong acid–strong base titration.
 = The steep (vertical) part of the curve covers a wide pH range, about 3 to 11 [1]; the colour-change ranges of both indicators lie within it, so either changes colour with one drop at the equivalence point [1].
 
 @sa 2
@@ -410,7 +410,7 @@ Rain is naturally slightly acidic (pH about 5.6) because of dissolved carbon dio
 = (a) {{CO2 + H2O <=> H2CO3}} (accept {{H2CO3 <=> H+ + HCO3-}}) [1].
 (b) {{SO3 + H2O -> H2SO4}} [1].
 (c) 10⁻⁴·⁰/10⁻⁵·⁶ [1] = 10¹·⁶ = 40 times [1].
-(d) {{CaCO3 + H2SO4 -> CaSO4 + H2O + CO2}} [1 formulas, 1 balanced].
+(d) {{CaCO3 + H2SO4 -> CaSO4 + H2O + CO2}}: correct products [1]; balanced [1].
 (e) Add powdered limestone/calcium hydroxide (liming) to neutralize the acid [1]; {{Ca(OH)2 + 2H+ -> Ca^2+ + 2H2O}} or {{CaCO3 + 2H+ -> Ca^2+ + H2O + CO2}} [1].
 
 @st 7 Weak and strong acids

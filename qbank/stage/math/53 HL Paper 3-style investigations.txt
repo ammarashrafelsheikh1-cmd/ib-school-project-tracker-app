@@ -187,9 +187,9 @@ $2x-y+2z=5$ and $2x-y+2z=17$ A1
 (a) [No calculator] Write down the first four terms of the geometric series for $\dfrac{1}{1+t^{2}}$, and state the values of $t$ for which it converges. [2]
 (b) [No calculator] By integrating from $0$ to $x$, show that $\arctan x=x-\dfrac{x^{3}}{3}+\dfrac{x^{5}}{5}-\dfrac{x^{7}}{7}+\cdots$. [3]
 (c) [Calculator] Assume the series in (b) is also valid for $x=1$. Use its first five terms to estimate $\pi$, and comment on the accuracy. [3]
-(d) [No calculator] Show that $\arctan\dfrac12+\arctan\dfrac13=\dfrac{\pi}{4}$. [3]
-(e) [Calculator] Using the first three terms of the series for each of $\arctan\dfrac12$ and $\arctan\dfrac13$, estimate $\pi$ and find the absolute error. [4]
-(f) [No calculator] Show that $\arctan\dfrac12=\arctan\dfrac13+\arctan\dfrac17$, and hence write $\dfrac{\pi}{4}$ in terms of $\arctan\dfrac13$ and $\arctan\dfrac17$. [3]
+(d) [No calculator] Let $\theta=\arctan\dfrac15$. Show that $\tan2\theta=\dfrac{5}{12}$ and find $\tan4\theta$. [3]
+(e) [No calculator] Hence show that $4\arctan\dfrac15-\arctan\dfrac{1}{239}=\dfrac{\pi}{4}$. [3]
+(f) [Calculator] Using the first three terms of the series for $\arctan\dfrac15$ and only the first term for $\arctan\dfrac{1}{239}$, estimate $\pi$ and find the absolute error. [4]
 = (a) $1-t^{2}+t^{4}-t^{6}+\cdots$ A1, for $\lvert t\rvert<1$ A1
 (b) $\displaystyle\int_0^{x}\dfrac{dt}{1+t^{2}}=\arctan x$ M1
 Integrating term by term: $\left[t-\dfrac{t^{3}}{3}+\dfrac{t^{5}}{5}-\cdots\right]_0^{x}$ M1
@@ -197,11 +197,12 @@ $=x-\dfrac{x^{3}}{3}+\dfrac{x^{5}}{5}-\cdots$ A1 AG
 (c) $\pi\approx4\left(1-\dfrac13+\dfrac15-\dfrac17+\dfrac19\right)$ M1
 $=3.34$ A1
 Not accurate (error about $0.2$): the terms decrease very slowly because $x=1$ R1
-(d) $\tan\left(\arctan\dfrac12+\arctan\dfrac13\right)=\dfrac{\frac12+\frac13}{1-\frac16}=1$ M1A1
-Both angles lie between $0$ and $\dfrac{\pi}{4}$, so their sum lies in $\left(0,\dfrac{\pi}{2}\right)$ and equals $\dfrac{\pi}{4}$ R1 AG
-(e) $\arctan\dfrac12\approx\dfrac12-\dfrac{1}{24}+\dfrac{1}{160}=0.464583$ A1
-$\arctan\dfrac13\approx\dfrac13-\dfrac{1}{81}+\dfrac{1}{1215}=0.321811$ A1
-$\pi\approx4(0.786394)=3.14558$ A1
-Absolute error $0.00399$ A1
-(f) $\tan\left(\arctan\dfrac13+\arctan\dfrac17\right)=\dfrac{\frac13+\frac17}{1-\frac{1}{21}}=\dfrac{10/21}{20/21}=\dfrac12$ M1A1 (both angles acute, so the sum is $\arctan\dfrac12$)
-$\dfrac{\pi}{4}=2\arctan\dfrac13+\arctan\dfrac17$ A1
+(d) $\tan2\theta=\dfrac{\frac25}{1-\frac{1}{25}}=\dfrac{2}{5}\times\dfrac{25}{24}=\dfrac{5}{12}$ M1A1 AG
+$\tan4\theta=\dfrac{\frac{10}{12}}{1-\frac{25}{144}}=\dfrac56\times\dfrac{144}{119}=\dfrac{120}{119}$ A1
+(e) $\tan\left(4\theta-\arctan\dfrac{1}{239}\right)=\dfrac{\frac{120}{119}-\frac{1}{239}}{1+\frac{120}{119}\times\frac{1}{239}}$ M1
+$=\dfrac{120\times239-119}{119\times239+120}=\dfrac{28\,561}{28\,561}=1$ A1
+$\tan2\theta<1$, so $0<2\theta<\dfrac{\pi}{4}$ and $0<4\theta<\dfrac{\pi}{2}$; the angle therefore lies between $-\dfrac{\pi}{2}$ and $\dfrac{\pi}{2}$, and must equal $\dfrac{\pi}{4}$ R1 AG
+(f) $\arctan\dfrac15\approx\dfrac15-\dfrac{1}{375}+\dfrac{1}{15\,625}=0.19739733$ A1
+$\pi\approx4\left(4(0.19739733)-\dfrac{1}{239}\right)$ M1
+$=3.14162$ A1 ($3.1416209$)
+Absolute error $2.83\times10^{-5}$ A1

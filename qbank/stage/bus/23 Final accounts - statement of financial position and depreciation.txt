@@ -1,14 +1,14 @@
 title: Final accounts: statement of financial position, intangible assets and depreciation
 subject: IB Business Management SL · Original question bank
-note: Original practice questions for 3.4 Final accounts (statement of financial position, intangible assets, straight-line depreciation). All businesses and figures are invented. Only the straight-line method of depreciation is used (the units of production method is HL only). Each 10-mark part has expected points and a brief level guide.
+note: Original practice questions for 3.4 Final accounts (statement of financial position, intangible assets, depreciation). All businesses and figures are invented. Calculating depreciation is HL only: those questions are marked (HL) and use the straight-line method. At SL the depreciation figure is given and you only place it in the accounts. Each 10-mark part has expected points and a brief level guide.
 intro: The statement of financial position shows what a business owns (assets), what it owes (liabilities) and how it is financed (equity) at one point in time.
 intro: Layout: net non-current assets (non-current assets − accumulated depreciation) + current assets (cash, debtors, stock) = total assets; current liabilities (overdraft, creditors, other short-term liabilities) + non-current liabilities (borrowing, other long-term liabilities) = total liabilities.
 intro: Net assets = total assets − total liabilities = total equity (share capital + retained earnings).
 intro: Intangible assets are non-physical non-current assets with value to the business: patents, copyrights, trademarks, brand value and goodwill (the amount paid for a business above the value of its net assets).
-intro: Straight-line depreciation: annual depreciation = (original cost − residual value) ÷ useful life (years). Net book value = original cost − accumulated depreciation.
+intro: (HL) Straight-line depreciation: annual depreciation = (original cost − residual value) ÷ useful life (years). Net book value = original cost − accumulated depreciation.
 
 @mc
-Sorrel Print buys a folding machine for \$48 000. It expects to use it for 7 years and then sell it for \$6 000. Using the straight-line method, what is the annual depreciation?
+(HL) Sorrel Print buys a folding machine for \$48 000. It expects to use it for 7 years and then sell it for \$6 000. Using the straight-line method, what is the annual depreciation?
 A. \$6 000
 B. \$6 857
 C. \$7 714
@@ -16,7 +16,7 @@ D. \$42 000
 = A | Annual depreciation = (\$48 000 − \$6 000) ÷ 7 = \$6 000. \$6 857 ignores the residual value, \$7 714 adds the residual value instead of subtracting it, and \$42 000 is the total depreciation over the machine's whole life.
 
 @mc
-A delivery van cost \$30 000 and is expected to last 5 years, with a residual value of \$4 000. What is its net book value after 3 years using straight-line depreciation?
+(HL) A delivery van cost \$30 000 and is expected to last 5 years, with a residual value of \$4 000. What is its net book value after 3 years using straight-line depreciation?
 A. \$10 400
 B. \$12 000
 C. \$14 400
@@ -56,7 +56,7 @@ D. Depreciation is added to non-current assets
 = B | Net assets (total assets − total liabilities) are financed by the owners, so they always equal total equity. Revenue and costs are in the statement of profit or loss, total assets exceed total liabilities in a solvent firm, and accumulated depreciation is deducted from non-current assets.
 
 @mc
-Four years ago Halberd Engineering bought a lathe for \$75 000. It is depreciated by the straight-line method over a useful life of 8 years and its net book value today is \$43 000. What residual value did Halberd estimate?
+(HL) Four years ago Halberd Engineering bought a lathe for \$75 000. It is depreciated by the straight-line method over a useful life of 8 years and its net book value today is \$43 000. What residual value did Halberd estimate?
 A. \$8 000
 B. \$11 000
 C. \$32 000
@@ -88,12 +88,12 @@ Define the term intangible asset, giving one example.
 = A non-current asset that has no physical form but has value to the business [1], e.g. a patent, copyright, trademark, brand or goodwill [1].
 
 @sa 4
-Crumbworks bought a bread oven for \$18 500. It expects to use the oven for 4 years and then sell it for \$2 500. Calculate the annual depreciation and the net book value of the oven at the end of each of the 4 years, using the straight-line method.
+(HL) Crumbworks bought a bread oven for \$18 500. It expects to use the oven for 4 years and then sell it for \$2 500. Calculate the annual depreciation and the net book value of the oven at the end of each of the 4 years, using the straight-line method.
 = Annual depreciation = (\$18 500 − \$2 500) ÷ 4 [1] = \$4 000 [1].
 Net book values: Year 1 \$14 500; Year 2 \$10 500 [1]; Year 3 \$6 500; Year 4 \$2 500 (equal to the residual value) [1]. ECF from the annual depreciation.
 
 @sa 4
-Explain two reasons why businesses depreciate their non-current assets.
+(HL) Explain two reasons why businesses depreciate their non-current assets.
 = Award [2] for each reason explained, up to [4]:
 - To show a fair value of assets in the statement of financial position, because assets lose value through wear and tear and obsolescence [2].
 - To spread the cost of an asset over the years in which it helps to earn revenue, so profit each year is not distorted by one large purchase [2].
@@ -128,11 +128,11 @@ Thornfield Ltd buys a \$40 000 van and pays for it immediately from its bank acc
 = Non-current assets rise by \$40 000 and cash (a current asset) falls by \$40 000 [1], so total assets, total liabilities and net assets are unchanged; only the type of assets has changed [1].
 
 @sa 2
-A packaging machine cost \$64 000 and has an estimated residual value of \$8 000. Its annual straight-line depreciation is \$7 000. Calculate the useful life the business has assumed for the machine.
+(HL) A packaging machine cost \$64 000 and has an estimated residual value of \$8 000. Its annual straight-line depreciation is \$7 000. Calculate the useful life the business has assumed for the machine.
 = Total depreciation = \$64 000 − \$8 000 = \$56 000 [1]; useful life = \$56 000 ÷ \$7 000 = 8 years [1].
 
 @sa 2
-Explain why the net book value of a machine shown in the statement of financial position may differ from the price the machine could be sold for.
+(HL) Explain why the net book value of a machine shown in the statement of financial position may differ from the price the machine could be sold for.
 = Net book value is based on the original cost minus depreciation using estimates of useful life and residual value [1]; the market price depends on current demand for second-hand machines, its condition and technological change, so it may be higher or lower [1].
 
 @sa 2
@@ -188,7 +188,7 @@ Award [1] net non-current assets; [1] total current assets; [1] total assets; [1
 (c) Any two, [1] each: it is a snapshot at one date and may change quickly; asset values are book values, not market values; it omits valuable assets such as staff skills and an unrecorded brand; it may be window-dressed.
 
 @st 10 Tarn Valley Buses: depreciating the fleet
-Tarn Valley Buses buys a new electric bus for \$240 000. The company expects to use it for 6 years and then sell it for \$30 000. Profit before depreciation, interest and tax is expected to be about \$90 000 a year.
+(HL) Tarn Valley Buses buys a new electric bus for \$240 000. The company expects to use it for 6 years and then sell it for \$30 000. Profit before depreciation, interest and tax is expected to be about \$90 000 a year.
 (a) Define the term depreciation. [2]
 (b) Using the straight-line method, calculate:
 (i) the annual depreciation charge; [2]
@@ -286,7 +286,7 @@ Some figures in Quarry Hill Ltd's statement of financial position are missing.
 (c) Liquidity is how quickly an asset can be turned into cash without loss of value [1]. Stock must first be sold, and if customers buy on credit it then becomes a debtor before cash is received [1]; it may take weeks or months [1], and stock can become damaged or out of date, so it may only be sold at a discount [1].
 
 @st 10 Verdant Print Ltd: choosing the depreciation estimates
-Verdant Print Ltd has bought a printing press for \$150 000. The production manager estimates it will last 10 years with a residual value of \$30 000. The managing director, whose bonus depends on profit, insists on an estimate of 15 years with a residual value of \$45 000. Verdant's profit before depreciation, interest and tax is expected to be \$62 000 this year.
+(HL) Verdant Print Ltd has bought a printing press for \$150 000. The production manager estimates it will last 10 years with a residual value of \$30 000. The managing director, whose bonus depends on profit, insists on an estimate of 15 years with a residual value of \$45 000. Verdant's profit before depreciation, interest and tax is expected to be \$62 000 this year.
 (a) Define the term residual value. [2]
 (b) Using the straight-line method, calculate for each estimate:
 (i) the annual depreciation; [2]
@@ -332,10 +332,10 @@ Conclusion: on balance weaker, particularly in liquidity and debt, though partly
 Level guide: 9–10 = balanced evaluation using calculations and context, justified judgement; 7–8 = balanced with some use of data; 5–6 = analysis with limited data or weak judgement; 3–4 = mainly descriptive or one-sided; 1–2 = isolated relevant points.
 
 @st 10 Nimbus Drone Tours Ltd: the first year
-Nimbus Drone Tours Ltd films property and events using drones. In its first year it bought drones for \$36 000 (useful life 3 years, residual value \$6 000) and a van for \$24 000 (useful life 4 years, residual value \$4 000). Both are depreciated by the straight-line method. At the end of the first year it had cash of \$7 500, debtors of \$3 200 and stock of spare parts of \$1 300. It owed \$4 000 to suppliers and had a long-term loan of \$25 000. Share capital is \$20 000.
+Nimbus Drone Tours Ltd films property and events using drones. In its first year it bought drones for \$36 000 and a van for \$24 000. Depreciation for the year was \$10 000 on the drones and \$5 000 on the van. At the end of the first year it had cash of \$7 500, debtors of \$3 200 and stock of spare parts of \$1 300. It owed \$4 000 to suppliers and had a long-term loan of \$25 000. Share capital is \$20 000.
 (a) Identify the two items that make up Nimbus's total equity. [2]
-(b) Calculate the total depreciation for the first year. [2]
+(b) Calculate Nimbus's net non-current assets at the end of the first year. [2]
 (c) Construct Nimbus's statement of financial position at the end of the first year. [6]
 = (a) Share capital [1] and retained earnings [1].
-(b) Drones: (\$36 000 − \$6 000) ÷ 3 = \$10 000; van: (\$24 000 − \$4 000) ÷ 4 = \$5 000 [1]; total = \$15 000 [1].
-(c) Non-current assets \$60 000; accumulated depreciation \$15 000; net non-current assets \$45 000 [1]. Total current assets \$12 000 [1]; total assets \$57 000 [1]. Current liabilities (creditors) \$4 000; non-current liabilities (borrowing) \$25 000; total liabilities \$29 000 [1]. Net assets \$28 000 [1]. Share capital \$20 000 + retained earnings \$8 000 = total equity \$28 000 [1]. ECF from (b).
+(b) Non-current assets = \$36 000 + \$24 000 = \$60 000; accumulated depreciation = \$10 000 + \$5 000 = \$15 000 [1]; net non-current assets = \$45 000 [1].
+(c) Correct title and order of sections, starting with non-current assets \$60 000, accumulated depreciation \$15 000 and net non-current assets \$45 000 [1]. Total current assets \$12 000 [1]; total assets \$57 000 [1]. Current liabilities (creditors) \$4 000; non-current liabilities (borrowing) \$25 000; total liabilities \$29 000 [1]. Net assets \$28 000 [1]. Share capital \$20 000 + retained earnings \$8 000 = total equity \$28 000 [1]. ECF from (b).

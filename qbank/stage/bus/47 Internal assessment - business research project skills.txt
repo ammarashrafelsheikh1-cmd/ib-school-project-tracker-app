@@ -117,7 +117,7 @@ A student writes: "Mossbank Café's revenue increased from \$410 000 in 2023 to 
 
 @sa 2
 Distinguish between *analysis* and *evaluation* in a business research project.
-= Award [1] for: analysis breaks down the evidence to show relationships, causes and effects (for example interpreting ratios or a SWOT) [1]. Award [1] for: evaluation weighs the evidence and arguments, considers their reliability and limitations, and reaches a supported judgement [1].
+= Award [1] for: analysis breaks down the evidence to show relationships, causes and effects (for example interpreting ratios or a SWOT). Award [1] for: evaluation weighs the evidence and arguments, considers their reliability and limitations, and reaches a supported judgement.
 
 @sa 4
 Explain **two** limitations of using a SWOT analysis in a business research project.

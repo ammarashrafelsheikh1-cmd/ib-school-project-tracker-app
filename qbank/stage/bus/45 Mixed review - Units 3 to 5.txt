@@ -88,11 +88,11 @@ D. Contribution per unit rises and the break-even quantity is unchanged
 
 @sa 2
 Define the term *working capital cycle*.
-= Award [1] for: the time between paying cash for inputs (such as materials and labour) [1] and [1] for: receiving cash from customers for the finished goods or services [1].
+= Award [1] for: the time between paying cash for inputs (such as materials and labour) and [1] for: receiving cash from customers for the finished goods or services.
 
 @sa 2
 Distinguish between *profit* and *cash flow*.
-= Award [1] for: profit is the difference between sales revenue and total costs over a period, recorded when sales are made even if not yet paid for [1]. Award [1] for: cash flow is the actual movement of money into and out of the business over a period [1].
+= Award [1] for: profit is the difference between sales revenue and total costs over a period, recorded when sales are made even if not yet paid for. Award [1] for: cash flow is the actual movement of money into and out of the business over a period.
 
 @sa 4
 Sakura Labs, a two-person start-up developing a language-learning app, needs \$150 000. Explain **two** sources of finance that might be suitable.
@@ -141,11 +141,11 @@ Explain **two** ethical issues a company should consider when conducting primary
 
 @sa 2
 Outline how *physical evidence* could influence customers of a dental clinic.
-= Award [1] for identifying physical evidence as the tangible aspects of a service, e.g. a clean, modern waiting room, staff uniforms, the website, or appointment cards [1]. Award [1] for explaining that because dental care is intangible, customers use these cues to judge quality and trustworthiness, which affects whether they book and return [1].
+= Award [1] for identifying physical evidence as the tangible aspects of a service, e.g. a clean, modern waiting room, staff uniforms, the website, or appointment cards [1]. Award [1] for explaining that because dental care is intangible, customers use these cues to judge quality and trustworthiness, which affects whether they book and return.
 
 @sa 4
 Explain the difference between *environmental* and *social* sustainability in operations management, using an example for each.
-= Award [1] for environmental sustainability: production that does not deplete natural resources or damage ecosystems [1], e.g. using renewable energy or recycled materials [1]. Award [1] for social sustainability: operations that protect the well-being of people and communities [1], e.g. fair wages, safe working conditions in the supply chain [1].
+= Award [1] for environmental sustainability: production that does not deplete natural resources or damage ecosystems, e.g. using renewable energy or recycled materials [1]. Award [1] for social sustainability: operations that protect the well-being of people and communities, e.g. fair wages, safe working conditions in the supply chain [1].
 
 @sa 4
 Explain **two** qualitative factors a business should consider when choosing where to locate a new factory.

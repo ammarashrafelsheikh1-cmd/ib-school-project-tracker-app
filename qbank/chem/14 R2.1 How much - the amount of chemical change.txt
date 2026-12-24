@@ -7,7 +7,7 @@ intro: Percentage yield = (experimental yield ÷ theoretical yield) × 100. Atom
 intro: Titration: n = cV for the solution of known concentration; use the mole ratio to find n of the other substance, then c = n/V.
 
 @mc
-What is the coefficient of CO when the equation is balanced? {{Fe2O3 + _CO -> 2Fe + _CO2}}
+What is the value of x when the equation is balanced? {{Fe2O3 + xCO -> 2Fe + xCO2}}
 A. 1
 B. 2
 C. 3
@@ -328,7 +328,7 @@ Suggest why the indicator is added in only a few drops in a titration.
 
 @sa 3
 1.25 g of impure calcium carbonate is added to 50.0 cm³ of 0.500 mol dm⁻³ HCl (an excess). The excess acid needs 25.0 cm³ of 0.200 mol dm⁻³ NaOH. Calculate the percentage purity of the calcium carbonate.
-= n(HCl) initial = 0.0250 mol; excess = 0.00500 mol, so 0.0200 mol reacted [1]; n({{CaCO3}}) = 0.0100 mol ({{CaCO3 + 2HCl}}) [1]; m = 1.00 g, purity = 1.00/1.25 × 100 = 80.0% [1].
+= n(HCl) initial = 0.0250 mol; excess = 0.00500 mol, so 0.0200 mol reacted [1]; n({{CaCO3}}) = 0.0100 mol ({{CaCO3 + 2HCl}}) [1]; m = 1.00 g, purity = 1.00/1.25 × 100 = 80.0% (accept 80.1%) [1].
 
 @sa 2
 Explain why a back titration is used to analyse calcium carbonate rather than a direct titration.
@@ -336,10 +336,10 @@ Explain why a back titration is used to analyse calcium carbonate rather than a 
 
 @sa 2
 Calculate the volume of 0.250 mol dm⁻³ HCl needed to react completely with 1.00 g of calcium carbonate.
-= n({{CaCO3}}) = 0.00999 mol, n(HCl) = 0.0200 mol [1]; V = 0.0200/0.250 = 0.0800 dm³ = 79.9 cm³ [1].
+= n({{CaCO3}}) = 0.00999 mol, n(HCl) = 0.0200 mol [1]; V = 0.01998/0.250 = 0.0799 dm³ = 79.9 cm³ [1].
 
 @sa 2
-In the reaction {{2Al + Fe2O3 -> Al2O3 + 2Fe}}, 54 g of Al reacts with 160 g of {{Fe2O3}}. Show which reactant is limiting.
+In the reaction {{2Al + Fe2O3 -> Al2O3 + 2Fe}}, 54 g of Al reacts with 160 g of {{Fe2O3}}. Determine whether either reactant is in excess.
 = n(Al) = 54/26.98 = 2.0 mol; n({{Fe2O3}}) = 160/159.70 = 1.0 mol [1]; ratio needed is 2 : 1, so neither is in excess: they react exactly (no limiting reactant) [1].
 
 @sa 2

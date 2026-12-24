@@ -407,7 +407,7 @@ D. Straw man
 = A | The argument attacks the person instead of engaging with her views, which is ad hominem.
 
 @mc
-A charity leaflet opens: "As a paediatric nurse for twenty years, I have seen what untreated asthma does to a child." What does the opening clause mainly establish?
+A charity leaflet opens: "As a paediatric nurse for twenty years, I have seen what untreated asthma does to a child." What does the opening phrase mainly establish?
 A. Ethos
 B. Kairos
 C. Logos
@@ -619,7 +619,7 @@ A youth manifesto declares: "We did not choose the crisis, but we will choose th
 
 @sa 2
 An advert for a budget airline uses the headline "Fly further. Pay less. Smile more." Identify two techniques and briefly explain their combined effect.
-= Imperatives and tricolon (accept parallelism or minor sentences) [1]. Together they create a brisk, upbeat rhythm and frame the product as a lifestyle (smiling), not just a cheap ticket; the commands push the reader towards booking [1].
+= Imperatives and tricolon (accept parallelism) [1]. Together they create a brisk, upbeat rhythm and frame the product as a lifestyle (smiling), not just a cheap ticket; the commands push the reader towards booking [1].
 
 @st 8 Charity appeal
 Read the following extract from a charity appeal letter.
@@ -652,7 +652,7 @@ Read the following extract from a speech by a youth employment campaigner.
 (b) Identify the repeated structure in the middle sentences and explain its effect. [3]
 (c) Analyse the effect of the final two sentences. [2]
 (d) Explain how the speaker positions the audience in relation to "they". [2]
-= (a) Rhetorical question / repetition of the label as a question (accept hypophora, since it is answered) [1].
+= (a) Hypophora: the speaker turns the label into a question and answers it at once (accept rhetorical question, or repetition of the label as a question) [1].
 (b) Anaphora / parallelism: "We are in..." [1]. The repetition builds a catalogue of concrete settings that proves the generation's situation is known and specific [1]. The details escalate in personal humiliation (queues → unpaid work → living with parents at thirty), so frustration accumulates [1].
 (c) Antithesis (lost / left) shifts responsibility: "lost" implies personal failure, whereas the passive "have been left" implies abandonment by others [1]. The short, emphatic sentences make the reversal memorable and give a defiant ending [1].
 (d) "They" (unnamed authorities or older generations) are set up as the outsiders who label and abandon, while "we" unites the speaker with the audience [1]. The audience is positioned as a wronged, capable group, encouraged to reject the label and blame those in power [1].
@@ -677,7 +677,7 @@ Read the following extract from a travel memoir.
 (c) Explain the contrast between the narrator and the old woman. [3]
 (d) Explain how the detail "a dog barked at nothing" contributes to the mood. [2]
 = (a) "like matches struck and blown out" [1].
-(b) Zeugma / syntactic linking: the train takes away both the narrator and "the last of my certainty" [1]. The literal departure mirrors an inner loss of security, which sets up the memoir as a journey of self-doubt [1].
+(b) The inverted clause "with it went the last of my certainty" links the two: the train takes away both the narrator and "the last of my certainty" [1]. The literal departure mirrors an inner loss of security, which sets up the memoir as a journey of self-doubt [1].
 (c) The old woman's calm, practised action ("one unbroken spiral") suggests patience and control [1]. The narrator, by contrast, is anxious and short of time ("time the world had forgotten to give me") [1]. The juxtaposition shows the narrator's restlessness and perhaps envy of the woman's contentment, deepening the reflective tone [1].
 (d) The detail suggests something unseen and slightly ominous in the dark, which creates unease [1]. "At nothing" also echoes the narrator's own uncertainty, as anxiety without a clear object [1].
 
