@@ -87,6 +87,28 @@
 
   // When a write fails the value is kept in memory, and memory wins over the stale stored value.
   var memory = Object.create(null);
+
+  // Some private windows and strict settings block localStorage. The browser's own history entry for this tab still survives
+  // a reload, so the values are mirrored there: a reload then brings the student back into the exam.
+  var blocked = false, mirrorTimer = null, mirroredAt = -1000;
+  try { localStorage.setItem("exam-room:test", "1"); localStorage.removeItem("exam-room:test"); } catch (e) {
+    // A full disk also fails to write, but what is stored can still be read.
+    try { blocked = !window.localStorage || localStorage.length === 0; } catch (e2) { blocked = true; }
+  }
+  if (blocked) {
+    try { Object.assign(memory, history.state && history.state.examStore); } catch (e) { /* nothing kept */ }
+    window.addEventListener("pagehide", mirror);
+    document.addEventListener("visibilitychange", function () { if (document.visibilityState === "hidden") mirror(); });
+  }
+  function mirror() {
+    clearTimeout(mirrorTimer);
+    mirrorTimer = null;
+    mirroredAt = performance.now();
+    try { history.replaceState(Object.assign({}, history.state, { examStore: Object.assign({}, memory) }), ""); } catch (e) { /* too big, or an embedded page */ }
+  }
+  // Safari allows 100 history changes in 30 seconds.
+  function mirrorSoon() { if (blocked && !mirrorTimer) mirrorTimer = setTimeout(mirror, Math.max(0, mirroredAt + 400 - performance.now())); }
+
   var store = {
     get: function (key, def) {
       var raw = null;
@@ -103,11 +125,13 @@
         return true;
       } catch (e) {
         memory[key] = raw;
+        mirrorSoon();
         return false;
       }
     },
     del: function (key) {
       delete memory[key];
+      mirrorSoon();
       try { localStorage.removeItem(key); } catch (e) { /* blocked */ }
     }
   };

@@ -276,12 +276,15 @@
 
     function place() {
       if (!active) return;
-      var W = window.innerWidth, H = window.innerHeight;
+      var W = window.innerWidth, H = window.innerHeight, vv = window.visualViewport;
       if (!pos) pos = { w: 340, h: 340, x: W - 340 - 24, y: H - 340 - 88 };
       pos.w = clamp(pos.w, 240, W - 16); pos.h = clamp(pos.h, 200, H - 16);
       pos.x = clamp(pos.x, 8, W - pos.w - 8); pos.y = clamp(pos.y, 8, H - pos.h - 8);
-      root.style.left = pos.x + "px"; root.style.top = pos.y + "px";
-      root.style.width = pos.w + "px"; root.style.height = pos.h + "px";
+      // An on-screen keyboard covers the foot of the page on an iPad: stay above it, and go back when it closes.
+      var covered = vv && vv.scale < 1.05 && H - vv.height > 120, first = covered ? Math.max(0, vv.offsetTop) : 0, room = covered ? vv.height : H;
+      var h = covered ? clamp(pos.h, 160, room - 16) : pos.h;
+      root.style.left = pos.x + "px"; root.style.top = (covered ? clamp(pos.y, first + 8, first + room - h - 8) : pos.y) + "px";
+      root.style.width = pos.w + "px"; root.style.height = h + "px";
     }
     var from = null;
     function hold() { from = { x: pos.x, y: pos.y, w: pos.w, h: pos.h }; }
@@ -322,12 +325,14 @@
         if (ta.value !== v) ta.value = v;
         document.body.appendChild(root);
         window.addEventListener("resize", place);
+        if (window.visualViewport) ["resize", "scroll"].forEach(function (n) { visualViewport.addEventListener(n, place); });
         place();
         (ta.readOnly ? grip : ta).focus({ preventScroll: true });
       } else {
         if (document.activeElement === ta) ta.blur();
         active = false;
         window.removeEventListener("resize", place);
+        if (window.visualViewport) ["resize", "scroll"].forEach(function (n) { visualViewport.removeEventListener(n, place); });
         giveFocusBack(before, root);
         root.remove();
       }
