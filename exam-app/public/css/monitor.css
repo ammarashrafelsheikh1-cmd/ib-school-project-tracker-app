@@ -88,7 +88,7 @@
 .mo-chosen.mo-unchosen { color: var(--flag); }
 .mo-chosen.mo-unused { color: var(--muted); font-weight: 400; }
 .mo-source { max-height: 28rem; overflow: auto; padding: 1rem; background: var(--panel); border-radius: var(--radius); max-width: 75ch; }
-.mo-question { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: 1rem 2rem; margin-block: 1.25rem 2rem; }
+.mo-question { display: grid; grid-template-columns: minmax(0, 1fr) 18.5rem; gap: 1rem 2rem; margin-block: 1.25rem 2rem; }
 .mo-qmain { max-width: 75ch; }
 .mo-prompt { margin-block: .25rem 1rem; }
 .mo-prompt, .mo-source, .mo-answer, .mo-plan, .mo-options, .mo-sheet-prompt, .mo-sheet-answer { font-family: var(--font-read); font-size: 1.0625rem; line-height: 1.6; }
@@ -124,7 +124,7 @@
   .mo-table { font-size: .875rem; }
   .mo-live th[scope="row"] { min-width: 7rem; }
   .mo-live .btn { padding-inline: .4rem; }
-  .mo-question { grid-template-columns: minmax(0, 1fr) 13rem; gap: 1rem; }
+  .mo-question { grid-template-columns: minmax(0, 1fr) 18.5rem; gap: 1rem; }
 }
 @media (max-width: 640px) {
   .mo-top, .mo-question { grid-template-columns: minmax(0, 1fr); }

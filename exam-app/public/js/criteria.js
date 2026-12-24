@@ -124,7 +124,7 @@
           if (key === "max") { sum(); o.total(q.marks); }
           o.changed();
         });
-        return el("div", { class: "field cr-" + key }, el("label", { for: n.id, text: label }), n, el("p", { class: "te-error", id: n.id + "-e" }));
+        return el("div", { class: "field cr-f-" + key }, el("label", { for: n.id, text: label }), n, el("p", { class: "te-error", id: n.id + "-e" }));
       }
       var del = el("button", { type: "button", class: "btn quiet te-mini te-del", text: "Remove", "aria-label": "Remove criterion " + (i + 1), onclick: function () {
         q.criteria.splice(i, 1);

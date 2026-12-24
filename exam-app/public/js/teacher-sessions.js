@@ -963,9 +963,10 @@
     // The other teacher's version is shown and this teacher decides. Nothing is overwritten unseen.
     function showClash(f, theirs) {
       function pick(label, fn) { return button(label, function () { f.clash.replaceChildren(); fn(); }); }
-      var parts = f.criteria && theirs.criteria ? f.q.criteria.map(function (c) { return c.name + " " + (theirs.criteria[c.id] == null ? "not marked" : theirs.criteria[c.id]); }).join(", ") : "";
+      var parts = f.criteria && theirs.criteria ? f.q.criteria.map(function (c) { return el("li", {}, el("bdi", { text: c.name }), ": " + (theirs.criteria[c.id] == null ? "not marked" : theirs.criteria[c.id])); }) : null;
       f.clash.replaceChildren(
-        el("p", { text: "Theirs: " + (hasScore(theirs) ? num(theirs.score) + " out of " + f.q.marks : "no full mark") + (parts ? " (" + parts + ")" : "") + "." }),
+        el("p", { text: "Theirs: " + (hasScore(theirs) ? num(theirs.score) + " out of " + f.q.marks : "no full mark") }),
+        parts ? el("ul", {}, parts) : null,
         theirs.comment ? el("p", { class: "mo-theirs", dir: "auto", text: theirs.comment }) : null,
         pick("Use mine", function () { f.from = theirs; save(f); }),
         pick("Use theirs", function () { f.dirty = false; setMark(f, theirs); sitting.marks[f.q.id] = theirs; state(f, ""); paintTotal(); }));
@@ -1286,7 +1287,7 @@
         el("div", { class: "mo-sheet-prompt", dir: dir, lang: lang }, Exam.markup.render(q.prompt || "", { lang: lang, dir: dir })),
         el("div", { class: "mo-sheet-answer" + (hasAnswer(a) ? "" : " mo-blank"), dir: hasAnswer(a) ? dir : "ltr", lang: hasAnswer(a) ? lang : "en", text: answer }),
         el("p", { class: "mo-sheet-mark", text: (q.type === "mc" || !hasAnswer(a) ? "" : plural(U.countWords(a), "word") + ". ") + "Mark: " + (hasScore(m) ? num(m.score) : "______") + " / " + (q.marks || 0) }),
-        q.criteria && m.criteria ? el("p", { text: q.criteria.map(function (c) { return c.name + ": " + (m.criteria[c.id] == null ? "not marked" : m.criteria[c.id]) + " / " + c.max; }).join("; ") }) : null,
+        q.criteria && m.criteria ? el("p", {}, q.criteria.map(function (c, i) { return [i ? "; " : "", el("bdi", { text: c.name }), ": " + (m.criteria[c.id] == null ? "not marked" : m.criteria[c.id]) + " / " + c.max]; })) : null,
         m.comment ? el("p", { class: "mo-sheet-comment", dir: "auto", text: m.comment }) : null));
     });
     if (exam.choose && !(chosen || []).length) page.append(el("p", { text: "No question was chosen." }));

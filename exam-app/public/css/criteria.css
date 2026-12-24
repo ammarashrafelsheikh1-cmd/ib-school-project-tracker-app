@@ -2,7 +2,7 @@
 .cr-list { display: grid; gap: 1rem; }
 .cr-name { font-weight: 550; }
 .cr-max { color: var(--muted); font-size: .875rem; font-weight: 400; white-space: nowrap; }
-.cr-about { margin-block: .1rem .4rem; color: var(--muted); font-size: .875rem; line-height: 1.4; }
+.cr-about { margin-block: .1rem .4rem; text-align: left; color: var(--muted); font-size: .875rem; line-height: 1.4; }
 .cr-row { display: flex; flex-wrap: wrap; gap: .3rem; }
 .cr-n { width: 44px; height: 44px; padding: 0; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--raised); font-weight: 600; font-variant-numeric: tabular-nums; touch-action: manipulation; }
 .cr-n:hover { background: var(--panel); }
@@ -14,8 +14,7 @@
 .cr-editor { display: grid; gap: .75rem; justify-items: start; }
 .cr-edit { display: grid; grid-template-columns: minmax(0, 2fr) 5rem minmax(0, 3fr) auto; gap: .25rem .75rem; align-items: start; width: 100%; }
 .cr-edit > .btn { margin-block-start: 1.8rem; }
-@media (max-width: 700px) { .cr-edit { grid-template-columns: minmax(0, 1fr) 5rem; } .cr-edit .cr-about { grid-column: 1 / -1; } }
-.cr-edit .cr-about { margin: 0; color: inherit; font-size: 1rem; }
+@media (max-width: 1000px) { .cr-edit { grid-template-columns: minmax(0, 1fr) 5rem auto; } .cr-edit .cr-f-about { grid-column: 1 / -1; order: 1; } .cr-edit + .cr-edit { padding-block-start: .75rem; border-block-start: 1px solid var(--line); } }
 
 .sm { margin-block-start: 2rem; padding-block-start: 1.25rem; border-block-start: 1px solid var(--line); }
 .sm h2 { font-size: 1.25rem; }
