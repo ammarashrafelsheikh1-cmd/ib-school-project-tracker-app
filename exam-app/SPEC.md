@@ -160,3 +160,13 @@ White work surface, near-black ink `--ink:#16181d`, one deep teal `--brand:#0b5c
 `Exam.teacher` (teacher.js) handles login, tabs and hash routing (`#exams`, `#exam/<id>`, `#sessions`, `#session/<id>`), `api(method,url,body)` helper (adds the header, throws Error with code/fields, sends to login on 401). Views register as `Exam.teacher.view(name, {render(root, arg), leave()})`. teacher-exams.js registers `exams`, `exam`; teacher-sessions.js registers `sessions`, `session`.
 Script order: util, markup, teacher, teacher-exams, teacher-sessions; teacher.js boots on DOMContentLoaded.
 Session view: big code + join address (projector-friendly full-screen "Show code" view), start/pause/resume/add 5 minutes/end with confirmations, polling every 3 s without losing focus or typed input, one row per student (online, words, current text, last saved, activity count, extra time select 0/10/25/50/100%, "Let back in"), student detail with answers, highlights count, activity log, version history, marks + comment per question, print one/all (each student on a new page), CSV.
+
+## Server protection
+
+- `lib/access.js`, `check(ctx, parts)` before every route: unknown `Host` → 421 `unknown_host`; a change from another site → 403 `other_site`;
+  teacher pages from another device while `teacherLocalOnly` → 403 `teacher_local_only`. `here(ctx)`: made on this computer, judged by the socket.
+- `GET/PUT /api/teacher/access` `{teacherLocalOnly}` (stored in `data/access.json`; changed only from the server computer).
+  `createApp({teacherLocalOnly, publicUrl, allowedHosts})`; env `TEACHER_LOCAL_ONLY`, `PUBLIC_URL`, `ALLOWED_HOSTS`. `app.access.teacherLocalOnly()`.
+- `POST /api/teacher/logout-all`. 429 `too_many_requests` (burst 120, then 8 a second per sit token), `too_many_joins` (300 per address and session).
+- `lib/lock.js`: one server per data folder (`data/.lock`); `createApp` throws `DATA_IN_USE`. `lib/time.js`: exam time independent of the computer's date.
+- CSP has no `unsafe-inline`: no inline scripts, no `style="..."` in HTML or `setAttribute("style")`; setting `node.style.x` is fine.

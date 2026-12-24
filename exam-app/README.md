@@ -135,6 +135,11 @@ The app uses plain HTTP, which means other people on the same network could in p
 school network. Do not put it on the public internet as it is: if students must reach it from outside, have IT staff put
 it behind a web server that provides HTTPS, and choose a strong teacher password.
 
+On a shared wifi, open the teacher page on the server computer, press Security and turn on "Teacher pages only on this
+computer". Students still join from their own devices. If you give the server a full name such as `exams.school.example`,
+set `PUBLIC_URL` or `ALLOWED_HOSTS`, or it will refuse that name. [SECURITY.md](SECURITY.md) says what is protected, what is
+not, and what the school has to do itself.
+
 ## Single-file practice page
 
 `node tools/build-practice.js` writes `dist/practice.html`, one file with all the practice papers inside. It opens with a
