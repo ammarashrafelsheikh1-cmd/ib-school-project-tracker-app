@@ -1,18 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.myday" android:versionCode="2" android:versionName="1.1">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.myday" android:versionCode="3" android:versionName="1.2">
   <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="33"/>
   <!-- To draw the widgets again after a restart. There is no INTERNET permission: nothing can leave the tablet through this app. -->
   <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+  <!-- Only for the daily reminder. Android 13 and later ask the person, and only when the reminder is turned on in the settings. -->
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
   <!-- allowBackup is on so that a new tablet gets the data back through the person's own account; @xml/backup and @xml/extract let only the settings file go, and to a cloud only with end-to-end encryption.
        Exported is only what other apps must start: the launcher icon, and the countdown's settings, which some home screens open themselves. Android's own system process reaches the widgets and the clock without it. -->
   <!-- Turning the tablet does not start a window again (configChanges), so an open question and half-typed words stay. -->
   <application android:label="My day" android:icon="@mipmap/ic" android:theme="@style/App" android:debuggable="false" android:allowBackup="true" android:fullBackupContent="@xml/backup" android:dataExtractionRules="@xml/extract" android:usesCleartextTraffic="false" android:supportsRtl="true" android:resizeableActivity="true">
-    <activity android:name=".MainActivity" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation" android:exported="true" android:launchMode="singleTop" android:windowSoftInputMode="adjustResize">
+    <activity android:name=".MainActivity" android:configChanges="uiMode|orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation" android:exported="true" android:launchMode="singleTop" android:windowSoftInputMode="adjustResize">
       <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
     </activity>
     <activity android:name=".AddActivity" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation" android:exported="false" android:theme="@style/Pop" android:excludeFromRecents="true" android:taskAffinity="" android:launchMode="singleInstance" android:windowSoftInputMode="stateVisible|adjustResize"/>
     <activity android:name=".PlanActivity" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation" android:exported="false" android:windowSoftInputMode="adjustResize"/>
     <activity android:name=".GuideActivity" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation" android:exported="false"/>
+    <activity android:name=".SettingsActivity" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation" android:exported="false"/>
+    <activity android:name=".StatsActivity" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation" android:exported="false"/>
     <activity android:name=".CountConfig" android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation" android:exported="true" android:theme="@style/Pop" android:excludeFromRecents="true" android:taskAffinity="">
       <intent-filter><action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/></intent-filter>
     </activity>

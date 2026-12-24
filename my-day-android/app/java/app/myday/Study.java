@@ -91,12 +91,36 @@ final class Study {
         long[] x = out.by.get(s); if (x == null) out.by.put(s, x = new long[2]);
         x[0] += d; x[1] += w; out.today += d; out.week += w;
     }
+    /** Time on each of some days, from the first one on. */
+    static long[] days(Context c, LocalDate first, int n) {
+        long[] edge = new long[n + 1], out = new long[n]; for (int i = 0; i <= n; i++) edge[i] = Now.start(first.plusDays(i));
+        for (Session s : sessions(c)) if (s.to > edge[0]) for (int i = 0; i < n; i++) out[i] += Math.max(0, Math.min(s.to, edge[i + 1]) - Math.max(s.from, edge[i]));
+        Run r = run(c); if (r != null) for (int i = 0; i < n; i++) out[i] += Math.max(0, Math.min(Now.ms(), edge[i + 1]) - Math.max(r.since, edge[i]));
+        return out;
+    }
+
+    // The break timer. Nothing about it is saved: it follows from the running session or the last one.
+    static final class Rest { String says = ""; boolean over; /** When the words change next; 0 for never. */ long next; }
+    static Rest rest(Context c) {
+        Rest x = new Rest(); long focus = Opt.focus(c) * 60000L, now = Now.ms(); if (focus == 0) return x; Run r = run(c);
+        if (r != null) { long at = Math.max(r.since, r.since + focus - before(c, r.since, 0)); x.over = now >= at; if (x.over) x.says = "Time for a break of " + Plan.hours(Opt.rest(c)); else { x.says = "Break at " + clock(at); x.next = at; } return x; }
+        if (sessions(c).isEmpty()) return x; Session s = sessions(c).get(0); long end = s.to + Opt.rest(c) * 60000L;
+        if (s.to - s.from + before(c, s.from, 1) >= focus && now < end && now >= s.to) { x.says = "Break until " + clock(end); x.next = end; }
+        return x;
+    }
+    /** Study time just before a session, back to the last pause that was as long as a break. So a change of subject is not a break. */
+    private static long before(Context c, long from, int i) {
+        long sum = 0, gap = Opt.rest(c) * 60000L; List<Session> l = sessions(c);
+        for (; i < l.size(); i++) { Session s = l.get(i); if (s.to > from || from - s.to >= gap) break; sum += s.to - s.from; from = s.from; }
+        return sum;
+    }
+    static String clock(long ms) { return TimerCard.hm(Instant.ofEpochMilli(ms).atZone(ZoneId.systemDefault())); }
     static String time(long ms) { return Plan.hours((int) (ms / 60000)); }
 
     /** The timer's list: the subjects in use, then Other. A subject that was taken off stays while it runs or has time this week. */
     static List<Plan.Subject> shown(Context c, Sum sum) {
         List<Plan.Subject> out = new ArrayList<Plan.Subject>(); Run r = run(c);
-        for (Plan.Subject s : Plan.all(c)) if (!s.off || sum.week(s.id) > 0 || r != null && r.s.equals(s.id)) out.add(s);
+        for (Plan.Subject s : Plan.all(c)) if (!s.off && (Opt.reading(c) || !s.id.equals("read")) || sum.week(s.id) > 0 || r != null && r.s.equals(s.id)) out.add(s);
         return out;
     }
     static int planned(List<Plan.Item> p, String s) { for (Plan.Item i : p) if (i.id.equals(s)) return i.minutes; return 0; }

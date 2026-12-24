@@ -15,9 +15,9 @@ import org.json.*;
  * A file is read by Check in its strict form: one fault and nothing is changed.
  */
 final class Copy {
-    static final int VERSION = 2, MOST = 8 << 20;
+    static final int VERSION = 3, MOST = 8 << 20;
     /** Short settings that are text, with their checks in text(). */
-    static final class Data { final Map<String, String> put = new LinkedHashMap<String, String>(); final List<String[]> counts = new ArrayList<String[]>(); long saved; boolean exact; int tasks, sessions; }
+    static final class Data { final Map<String, String> put = new LinkedHashMap<String, String>(); final List<String[]> counts = new ArrayList<String[]>(); long saved; boolean exact, old; int tasks, sessions; }
 
     private static String name(String s) { return s.length() > Check.NAME ? s.substring(0, Check.NAME) : s; }
     static String build(Context c, boolean undo) {
@@ -42,7 +42,7 @@ final class Copy {
     static Data read(String text) {
         JSONObject o = Check.map(Check.parse(text)); if (!"myday".equals(o.opt("app"))) throw new Check.Fault("not a copy of My day");
         if (Check.number(o, "v", 1, 1000000) > VERSION) throw new Check.Fault("from a newer version of My day");
-        Data out = new Data(); out.saved = Check.time(o, "saved"); out.exact = Boolean.TRUE.equals(o.opt("exact")); JSONObject d = Check.map(o.opt("data")); Check x = new Check(true);
+        Data out = new Data(); out.old = Check.number(o, "v", 1, 1000000) < 3; out.saved = Check.time(o, "saved"); out.exact = Boolean.TRUE.equals(o.opt("exact")); JSONObject d = Check.map(o.opt("data")); Check x = new Check(true);
         for (String k : Check.KEYS) if (d.has(k)) {
             Object v = x.value(k, d.opt(k)); out.put.put(k, v.toString());
             if (k.equals("tasks")) out.tasks = ((JSONArray) v).length(); if (k.equals("sess")) out.sessions = ((JSONArray) v).length();
@@ -56,7 +56,7 @@ final class Copy {
     static boolean restore(Context c, Data d) {
         if (!write(file(c, "undo.json"), build(c, true))) return false;
         SharedPreferences.Editor e = Store.p(c).edit();
-        for (String k : Store.p(c).getAll().keySet()) if (Check.known(k) || k.equals("notes") || k.equals("spare") || d.exact && k.matches("c[nd][0-9]+")) e.remove(k);
+        for (String k : Store.p(c).getAll().keySet()) if (Check.known(k) && !(d.old && k.equals("set")) || /* a copy from before the settings leaves them alone */ k.equals("notes") || k.equals("spare") || d.exact && k.matches("c[nd][0-9]+")) e.remove(k);
         for (Map.Entry<String, String> x : d.put.entrySet()) e.putString(x.getKey(), x.getValue());
         // Countdown widgets are known by a number that can be different on this tablet: first the same number, then in order; the others wait for a new widget
         Set<Integer> here = new TreeSet<Integer>(); int[] ids = AppWidgetManager.getInstance(c).getAppWidgetIds(new ComponentName(c, CountWidget.class)); if (ids != null) for (int i : ids) here.add(i);

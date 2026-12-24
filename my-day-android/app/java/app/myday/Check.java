@@ -9,7 +9,7 @@ import org.json.*;
  * Strict (a file to restore): the first fault stops the whole reading. Not strict (our own saved data): a faulty part is left out and "bad" is set.
  */
 final class Check {
-    static final String[] KEYS = {"tasks", "ticks", "prog", "sess", "run", "plans", "days", "subj"};
+    static final String[] KEYS = {"tasks", "ticks", "prog", "sess", "run", "plans", "days", "subj", "set"};
     static boolean known(String k) { return Arrays.asList(KEYS).contains(k); }
     static final int TEXT = 20000, NAME = 200, NOTES = 1000000;
     private final boolean strict; boolean bad;
@@ -18,7 +18,7 @@ final class Check {
     static final class Fault extends IllegalArgumentException { Fault(String s) { super(s); } }
     private void skip(Fault f) { if (strict) throw f; bad = true; }
 
-    static boolean isMap(String k) { return k.equals("ticks") || k.equals("days") || k.equals("run"); }
+    static boolean isMap(String k) { return k.equals("ticks") || k.equals("days") || k.equals("run") || k.equals("set"); }
     static Object empty(String k) { return isMap(k) ? new JSONObject() : new JSONArray(); }
 
     /** The checked value of one saved key. Null text means nothing saved. */
@@ -52,6 +52,7 @@ final class Check {
                 case "ticks": return ticks(v);
                 case "days": return days(v);
                 case "run": return run(v);
+                case "set": return settings(v);
                 default: throw new Fault("unknown " + k);
             }
         } catch (JSONException e) { throw new Fault(k); }
@@ -96,6 +97,19 @@ final class Check {
     private JSONObject run(Object v) throws JSONException {
         JSONObject o = map(v); if (o.length() == 0) return o;
         return new JSONObject().put("s", subject(o.opt("s"))).put("at", time(o, "at")).put("el", number(o, "el", 0, Long.MAX_VALUE / 4)).put("boot", number(o, "boot", 0, Integer.MAX_VALUE));
+    }
+    /** The choices of the settings screen. One that is missing has its default (see Opt). */
+    private JSONObject settings(Object v) throws JSONException {
+        JSONObject o = map(v), out = new JSONObject();
+        for (Iterator<String> i = o.keys(); i.hasNext(); ) { String k = i.next(); Object x = o.opt(k); try { switch (k) {
+            case "look": if (!"light".equals(x) && !"dark".equals(x)) throw new Fault("a look"); out.put(k, x); break;
+            case "color": out.put(k, (int) number(o, k, 0, 3)); break;
+            case "big": case "hide": case "noread": if (!(x instanceof Boolean)) throw new Fault("a choice"); out.put(k, x); break;
+            case "focus": case "rest": out.put(k, (int) number(o, k, 1, 240)); break;
+            case "bell": out.put(k, (int) number(o, k, 0, 1439)); break;
+            default: // a setting that we do not know changes nothing
+        } } catch (Fault f) { skip(f); } }
+        return out;
     }
     private JSONObject ticks(Object v) throws JSONException {
         JSONObject m = map(v), out = new JSONObject();

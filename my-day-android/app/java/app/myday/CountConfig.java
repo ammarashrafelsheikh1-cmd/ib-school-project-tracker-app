@@ -9,8 +9,9 @@ import android.widget.*;
 import java.time.LocalDate;
 
 /** The name and date of one countdown widget. */
-public class CountConfig extends Activity {
+public class CountConfig extends Screen {
     int id; LocalDate day; EditText name; TextView when;
+    @Override boolean pop() { return true; }
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
         try { id = getIntent().getIntExtra(AppWidgetManager.EXTRA_APPWIDGET_ID, AppWidgetManager.INVALID_APPWIDGET_ID); } catch (RuntimeException e) { id = AppWidgetManager.INVALID_APPWIDGET_ID; }

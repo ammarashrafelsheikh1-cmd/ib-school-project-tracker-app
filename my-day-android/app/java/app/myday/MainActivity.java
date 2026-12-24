@@ -15,7 +15,7 @@ import java.util.*;
 import org.json.JSONObject;
 
 /** The app itself: the day's list, the study timer, progress, the week, notes, the person's data, and the buttons that place widgets. */
-public class MainActivity extends Activity {
+public class MainActivity extends Screen {
     static final String[] WIDGETS = {"Today's list", "Progress", "Week ahead", "Countdown", "Study timer"};
     static final int MANY = 60;
     LocalDate day = Now.today(), seen = day; boolean all, fresh;
@@ -26,7 +26,7 @@ public class MainActivity extends Activity {
     private final SharedPreferences.OnSharedPreferenceChangeListener change = new SharedPreferences.OnSharedPreferenceChangeListener() { @Override public void onSharedPreferenceChanged(SharedPreferences p, String k) { if (!"notes".equals(k)) { later.removeCallbacks(redraw); later.post(redraw); } } };
 
     @Override protected void onCreate(Bundle b) {
-        super.onCreate(b); Copy.rescue(this);
+        super.onCreate(b); light = night(); Copy.rescue(this);
         if (b != null) { LocalDate d = Check.dayOr(b.getString("day")); if (d != null) day = d; } else if ((getIntent().getFlags() & Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY) == 0) fromIntent(getIntent());
         build(); draw(); fresh = true;
         if (b == null && GuideActivity.due(this)) startActivity(new Intent(this, GuideActivity.class).putExtra("welcome", true));
@@ -34,8 +34,11 @@ public class MainActivity extends Activity {
     private void build() {
         boolean two = getResources().getConfiguration().screenWidthDp >= 720;
         LinearLayout root = Ui.box(this, false); int p = Ui.dp(this, 16); root.setPadding(p, p, p, p);
-        LinearLayout top = Ui.box(this, true); top.addView(Ui.text(this, "My day", 32, R.color.ink, true), Ui.grow());
-        top.addView(Ui.button(this, "How to use", false, new View.OnClickListener() { @Override public void onClick(View v) { startActivity(new Intent(MainActivity.this, GuideActivity.class)); } })); root.addView(top);
+        TextView settings = Ui.button(this, "Settings", false, new View.OnClickListener() { @Override public void onClick(View v) { startActivity(new Intent(MainActivity.this, SettingsActivity.class)); } });
+        TextView help = Ui.button(this, "How to use", false, new View.OnClickListener() { @Override public void onClick(View v) { startActivity(new Intent(MainActivity.this, GuideActivity.class)); } });
+        TextView title = Ui.text(this, "My day", 32, R.color.ink, true); Configuration k = getResources().getConfiguration();
+        if (k.screenWidthDp / k.fontScale >= 480) { LinearLayout top = Ui.box(this, true); top.addView(title, Ui.grow()); top.addView(settings); top.addView(help, Ui.gap(this, 8)); root.addView(top); }
+        else { root.addView(title); Ui.Flow f = new Ui.Flow(this); f.addView(settings); f.addView(help); root.addView(f, Ui.wide(this, 6)); }
         notice = Ui.box(this, false); root.addView(notice);
         LinearLayout cols = Ui.box(this, two); if (two) cols.setGravity(Gravity.TOP);
         LinearLayout a = Ui.box(this, false), z = Ui.box(this, false);
@@ -69,14 +72,18 @@ public class MainActivity extends Activity {
     }
     /** The tablet was turned: the same content in one or two columns. An open question stays open. */
     @Override public void onConfigurationChanged(Configuration n) {
-        super.onConfigurationChanged(n); saveNotes(); String typed = input.getText().toString(); boolean in = input.hasFocus(), no = notes.hasFocus(); int at = Math.max(0, (no ? notes : input).getSelectionStart()); timer.pause();
+        super.onConfigurationChanged(n); int k = night(); if (k != light) { light = k; if (hasWindowFocus()) { recreate(); return; } old = true; } saveNotes(); String typed = input.getText().toString(); boolean in = input.hasFocus(), no = notes.hasFocus(); int at = Math.max(0, (no ? notes : input).getSelectionStart()); timer.pause();
         build(); draw(); input.setText(typed); if (in || no) { EditText e = no ? notes : input; e.requestFocus(); e.setSelection(Math.min(at, e.length())); }
     }
+    /** The tablet went to light or dark. While a question is open its words stay; the window is built again when it closes. */
+    private int light; private boolean old;
+    private int night() { return getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK; }
+    @Override public void onWindowFocusChanged(boolean on) { super.onWindowFocusChanged(on); if (on && old) { old = false; recreate(); } }
     @Override protected void onNewIntent(Intent i) { super.onNewIntent(i); setIntent(i); fromIntent(i); draw(); }
     /** Any app can open this window, so what comes with the call is only used if it is a sound date. */
     void fromIntent(Intent i) { LocalDate d = null; try { d = i == null ? null : Check.dayOr(i.getStringExtra("day")); } catch (RuntimeException e) { /* today */ } day = d == null ? Now.today() : d; }
     /** The day on the screen changes at midnight, also when no timer runs. Nothing listens while the app is not on the screen. */
-    private final BroadcastReceiver tick = new BroadcastReceiver() { @Override public void onReceive(Context c, Intent i) { if (newDay()) draw(); } };
+    private final BroadcastReceiver tick = new BroadcastReceiver() { @Override public void onReceive(Context c, Intent i) { if (newDay()) draw(); else if (timer.resting()) timer.draw(); } };
     @Override protected void onStart() { super.onStart(); IntentFilter f = new IntentFilter(Intent.ACTION_TIME_TICK); f.addAction(Intent.ACTION_TIME_CHANGED); f.addAction(Intent.ACTION_TIMEZONE_CHANGED); registerReceiver(tick, f); Store.p(this).registerOnSharedPreferenceChangeListener(change); }
     @Override protected void onResume() {
         super.onResume(); if (newDay() || !fresh) draw(); fresh = false;
@@ -91,7 +98,7 @@ public class MainActivity extends Activity {
     void newMinute() { if (newDay()) draw(); else timer.draw(); }
     void saveNotes() { later.removeCallbacks(keepNotes); if (notes != null) Store.setNotes(this, notes.getText().toString()); }
     /** After a restore: everything on the screen comes from the new data. */
-    void reload() { notes.setText(Store.notes(this)); later.removeCallbacks(keepNotes); draw(); }
+    void reload() { notes.setText(Store.notes(this)); later.removeCallbacks(keepNotes); draw(); skinned(); }
 
     void addTask() { String t = input.getText().toString(); if (t.trim().isEmpty()) return; Store.addTask(this, day, t); input.setText(""); drawTasks(); }
 
@@ -141,7 +148,7 @@ public class MainActivity extends Activity {
     /** After a task was changed. */
     void drawTasks() { drawToday(); drawComing(); drawn(); }
     void drawComing() {
-        coming.removeAllViews(); LinearLayout h = Ui.box(this, true); h.addView(Ui.text(this, "Coming up", 18, R.color.ink, true), Ui.grow());
+        coming.removeAllViews(); boolean big = getResources().getConfiguration().fontScale > 1.4f; LinearLayout h = Ui.box(this, !big); h.addView(Ui.text(this, "Coming up", 18, R.color.ink, true), big ? Ui.wide(this, 0) : Ui.grow()); // with very large letters the button goes below
         h.addView(Ui.button(this, "Add exam or deadline", false, new View.OnClickListener() { @Override public void onClick(View v) { new TaskWindow(MainActivity.this, null); } })); coming.addView(h);
         List<Store.Row> l = Store.coming(this); if (l.isEmpty()) coming.addView(Ui.text(this, "Exams and tasks with a due date show here.", 15, R.color.soft, false), Ui.wide(this, 6));
         for (final Store.Row r : l.subList(0, Math.min(l.size(), 8))) {

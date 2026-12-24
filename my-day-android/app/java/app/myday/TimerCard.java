@@ -12,29 +12,34 @@ import java.util.*;
 /** (A question can stay open while the tablet is turned and the card is built again, so its answers draw a.timer, not this card.) The study timer in the app: start and stop per subject, the time of today and this week, and the list of sessions. */
 final class TimerCard {
     private final MainActivity a; final LinearLayout card;
-    private final TextView sum, name; private final LinearLayout now, list; private final Chronometer clock; private final ImageView stop;
+    private final TextView sum, name, rest; private long next; private final LinearLayout now, list; private final Chronometer clock; private final ImageView stop;
     private final Map<String, View> rows = new LinkedHashMap<String, View>();
     private long minute = -1;
 
     TimerCard(MainActivity a0) {
         a = a0; card = Ui.card(a, R.drawable.card);
-        LinearLayout h = Ui.box(a, true); h.addView(Ui.text(a, "Study timer", 18, R.color.ink, true), Ui.grow());
-        h.addView(Ui.button(a, "Sessions", false, new View.OnClickListener() { @Override public void onClick(View v) { sessions(); } })); card.addView(h);
+        TextView title = Ui.text(a, "Study timer", 18, R.color.ink, true);
+        TextView stats = Ui.button(a, "Stats", false, new View.OnClickListener() { @Override public void onClick(View v) { a.startActivity(new android.content.Intent(a, StatsActivity.class)); } });
+        TextView list0 = Ui.button(a, "Sessions", false, new View.OnClickListener() { @Override public void onClick(View v) { sessions(); } });
+        android.content.res.Configuration k = a.getResources().getConfiguration(); // large text or a narrow screen: the buttons go under the title
+        if ((k.screenWidthDp >= 720 ? k.screenWidthDp / 2 : k.screenWidthDp) / k.fontScale >= 340) { LinearLayout h = Ui.box(a, true); h.addView(title, Ui.grow()); h.addView(stats, Ui.gap(a, 6)); h.addView(list0, Ui.gap(a, 6)); card.addView(h); }
+        else { card.addView(title); Ui.Flow f = new Ui.Flow(a); f.addView(stats); f.addView(list0); card.addView(f, Ui.wide(a, 6)); }
         sum = Ui.text(a, "", 14, R.color.soft, false); card.addView(sum);
         now = Ui.box(a, true); LinearLayout t = Ui.box(a, false); name = Ui.text(a, "", 15, R.color.ink, true); t.addView(name);
         clock = new Chronometer(a); clock.setTextSize(34); clock.setTextColor(a.getColor(R.color.ink)); clock.setTypeface(Typeface.create("sans-serif-medium", Typeface.BOLD)); clock.setId(R.id.clock); t.addView(clock); now.addView(t, Ui.grow());
         stop = Ui.icon(a, R.drawable.stop, R.drawable.pill, "Stop", new View.OnClickListener() { @Override public void onClick(View v) { stop(); } }); stop.setId(R.id.stop);
         int p = Ui.dp(a, 11); stop.setPadding(p, p, p, p); now.addView(stop, new LinearLayout.LayoutParams(Ui.dp(a, 48), Ui.dp(a, 48)));
-        card.addView(now, Ui.wide(a, 6)); list = Ui.box(a, false); card.addView(list, Ui.wide(a, 4));
-        clock.setOnChronometerTickListener(new Chronometer.OnChronometerTickListener() { @Override public void onChronometerTick(Chronometer c) { if (Now.ms() / 60000 != minute) a.newMinute(); } });
+        card.addView(now, Ui.wide(a, 6)); rest = Ui.text(a, "", 16, R.color.ink, true); int q = Ui.dp(a, 12); rest.setPadding(q, q / 2, q, q / 2); card.addView(rest, Ui.wide(a, 6)); list = Ui.box(a, false); card.addView(list, Ui.wide(a, 4));
+        clock.setOnChronometerTickListener(new Chronometer.OnChronometerTickListener() { @Override public void onChronometerTick(Chronometer c) { if (Now.ms() / 60000 != minute || next > 0 && Now.ms() >= next) a.newMinute(); } });
     }
 
     void draw() {
-        minute = Now.ms() / 60000; LocalDate d = Now.today(); final Study.Run r = Study.run(a); Study.Sum s = Study.sum(a, d); List<Plan.Item> plan = Plan.of(a, d); int all = 0; for (Plan.Item i : plan) all += i.minutes;
+        minute = Now.ms() / 60000; next = 0; LocalDate d = Now.today(); final Study.Run r = Study.run(a); Study.Sum s = Study.sum(a, d); List<Plan.Item> plan = Plan.of(a, d); int all = 0; for (Plan.Item i : plan) all += i.minutes;
         set(sum, Study.today(s.today, all) + (all > 0 ? " today" : "") + "\n" + Study.time(s.week) + " this week, from " + Store.date(Study.week(d), "EEE d MMM"));
         now.setVisibility(r == null ? View.GONE : View.VISIBLE);
         if (r == null) clock.stop();
         else { String t = Plan.title(a, r.s); set(name, t); clock.setBase(SystemClock.elapsedRealtime() - (Now.ms() - r.since)); clock.start(); stop.setContentDescription("Stop " + t); }
+        Study.Rest b = Study.rest(a); next = b.next; rest.setVisibility(b.says.isEmpty() ? View.GONE : View.VISIBLE); set(rest, b.says); rest.setBackgroundResource(b.over ? R.drawable.suncard : R.drawable.field); rest.setTextColor(a.getColor(b.over ? R.color.onsun : R.color.ink));
         List<Plan.Subject> want = Study.shown(a, s); List<String> ids = new ArrayList<String>(); for (Plan.Subject x : want) ids.add(x.id);
         if (!ids.equals(new ArrayList<String>(rows.keySet()))) { list.removeAllViews(); rows.clear(); for (String x : ids) { View v = a.getLayoutInflater().inflate(R.layout.row_timer, list, false); v.setBackground(null); rows.put(x, v); list.addView(v); } }
         for (final Plan.Subject x : want) {
@@ -46,6 +51,8 @@ final class TimerCard {
         }
     }
     static void set(TextView t, String s) { if (!s.contentEquals(t.getText())) t.setText(s); }
+    /** Is there a break that ends by the clock, with no timer that ticks? */
+    boolean resting() { return next > 0; }
     void pause() { clock.stop(); }
 
     private void stop() {

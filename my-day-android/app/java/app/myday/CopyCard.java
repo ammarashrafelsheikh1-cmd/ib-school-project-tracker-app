@@ -15,7 +15,7 @@ final class CopyCard {
 
     CopyCard(MainActivity a0) {
         a = a0; card = Ui.card(a, R.drawable.card); card.addView(Ui.text(a, "Your data", 18, R.color.ink, true));
-        card.addView(Ui.text(a, "A copy holds everything: tasks, ticks, study time, plan, progress, countdowns and notes. Keep one in a safe place, such as your Drive.", 14, R.color.soft, false), Ui.wide(a, 2));
+        card.addView(Ui.text(a, "A copy holds everything: tasks, ticks, study time, plan, progress, countdowns, notes and settings. Keep one in a safe place, such as your Drive.", 14, R.color.soft, false), Ui.wide(a, 2));
         card.addView(pair(Ui.button(a, "Save a copy", true, new View.OnClickListener() { @Override public void onClick(View v) { pick(SAVE); } }), Ui.button(a, "Restore a copy", false, new View.OnClickListener() { @Override public void onClick(View v) { pick(OPEN); } })), Ui.wide(a, 10));
         undo = Ui.box(a, false); card.addView(undo); draw();
     }

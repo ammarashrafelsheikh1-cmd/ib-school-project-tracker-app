@@ -49,7 +49,7 @@ public class HardTest extends Kit {
     @Test public void onlyTheNeededPartsAreOpen() throws Exception {
         PackageInfo i = c.getPackageManager().getPackageInfo("app.myday", PackageManager.GET_ACTIVITIES | PackageManager.GET_RECEIVERS | PackageManager.GET_SERVICES | PackageManager.GET_PERMISSIONS | PackageManager.GET_PROVIDERS);
         Set<String> open = new TreeSet<String>(); for (ActivityInfo a : i.activities) if (a.exported) open.add(a.name); for (ActivityInfo a : i.receivers) if (a.exported) open.add(a.name); for (ServiceInfo a : i.services) if (a.exported) open.add(a.name);
-        assertEquals("[app.myday.CountConfig, app.myday.MainActivity]", open.toString()); assertEquals("[android.permission.RECEIVE_BOOT_COMPLETED]", Arrays.toString(i.requestedPermissions)); assertNull(i.providers); assertEquals(0, i.applicationInfo.flags & ApplicationInfo.FLAG_DEBUGGABLE);
+        assertEquals("[app.myday.CountConfig, app.myday.MainActivity]", open.toString()); assertEquals("[android.permission.RECEIVE_BOOT_COMPLETED, android.permission.POST_NOTIFICATIONS]", Arrays.toString(i.requestedPermissions)); assertNull(i.providers); assertEquals(0, i.applicationInfo.flags & ApplicationInfo.FLAG_DEBUGGABLE);
     }
     @Test public void secondTapOnAnOldRowChangesNothing() throws Exception {
         at("2026-12-23T10:00"); View w = home(TodayWidget.class, 1, "today"); lay(w, 330, 900); tapRow(w, 1); tapRow(w, 1); assertTrue(Store.rows(c, Now.today()).get(1).done);

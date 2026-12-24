@@ -32,8 +32,23 @@ final class TaskWindow {
         d.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener(new View.OnClickListener() { @Override public void onClick(View v) {
             if (w.getText().toString().trim().isEmpty()) { w.setError("Write something first"); w.requestFocus(); return; }
             if (t.has("until") && t.optString("until").compareTo(t.optString("day")) < 0) { Toast.makeText(a, "The last day is before the first day", Toast.LENGTH_LONG).show(); return; }
-            put("t", w.getText().toString()); if (!was.equals(t.optString("day"))) put("done", ""); // on another day it is open again
-            Store.saveTask(a, t); d.dismiss(); a.drawTasks(); } });
+            if (t.has("until") && !comes()) { Toast.makeText(a, "The last day is before the first of these days", Toast.LENGTH_LONG).show(); return; }
+            put("t", w.getText().toString()); if (!fresh) ticks(); Store.saveTask(a, t); d.dismiss(); a.drawTasks(); } });
+    }
+    /** Is there a day between the first and the last one on which the task comes? */
+    private boolean comes() { LocalDate d = LocalDate.parse(t.optString("day")); for (int i = 0; i < 7; i++) if (Store.on(t, d.plusDays(i))) return true; return false; }
+    /** The ticks as they are saved now: a widget can have changed them while this window was open. */
+    private void ticks() {
+        JSONObject o = Store.task(a, "t" + t.optLong("id")); if (o == null) return; String today = now.toString(), day = t.optString("day");
+        try {
+            JSONObject on = o.has("rep") ? new JSONObject(o.getJSONObject("on").toString()) : new JSONObject();
+            if (t.has("rep")) { if (!o.has("rep") && o.optString("done").equals(today)) on.put(today, 1); t.put("on", on).put("done", ""); return; }
+            if (!o.has("rep")) { t.put("done", was.equals(day) ? o.optString("done") : ""); return; } // on another day it is open again
+            t.put("done", on.has(day) ? day : ""); boolean past = false; for (Iterator<String> i = on.keys(); i.hasNext(); ) if (i.next().compareTo(today) < 0) past = true;
+            if (!past) return; // else the days before today stay as they were, and a single task goes on from here
+            on.remove(today); String y = now.minusDays(1).toString(); JSONObject before = new JSONObject(o.toString()).put("on", on); if (!o.has("until") || o.optString("until").compareTo(y) > 0) before.put("until", y);
+            Store.saveTask(a, before); t.remove("id");
+        } catch (JSONException e) { throw new IllegalStateException(e); }
     }
     private TextView line(LinearLayout to, String what, View.OnClickListener f) { to.addView(Ui.text(a, what, 14, R.color.soft, false), Ui.wide(a, 14)); TextView b = Ui.button(a, "", false, f); to.addView(b, Ui.wide(a, 4)); b.setTag(what); return b; }
     private void put(String k, Object v) { try { t.put(k, v); } catch (JSONException e) { throw new IllegalStateException(e); } show(); }
@@ -68,10 +83,10 @@ final class TaskWindow {
     }
     private void days(boolean[] on) {
         JSONArray r = new JSONArray(); for (int i = 0; i < 7; i++) if (on[i]) r.put(i + 1);
-        if (r.length() == 0) { t.remove("rep"); t.remove("on"); t.remove("until"); show(); return; }
-        if (!t.has("rep")) { // it was a single task: it starts today at the earliest, and a tick of today stays
-            JSONObject x = new JSONObject(); try { if (t.optString("done").equals(now.toString())) x.put(now.toString(), 1); } catch (JSONException e) { throw new IllegalStateException(e); }
-            put("on", x); put("done", ""); t.remove("due"); if (LocalDate.parse(t.optString("day")).isBefore(now)) put("day", now.toString());
+        if (r.length() == 0 && !t.has("rep")) return;
+        if (r.length() == 0) { t.remove("rep"); t.remove("on"); t.remove("until"); if (LocalDate.parse(t.optString("day")).isBefore(now)) put("day", now.toString()); show(); return; }
+        if (!t.has("rep")) { // it was a single task: it starts today at the earliest
+            t.remove("due"); if (LocalDate.parse(t.optString("day")).isBefore(now)) put("day", now.toString());
         }
         put("rep", r);
     }

@@ -12,7 +12,7 @@ import java.util.*;
 import org.json.*;
 
 /** Change the plan: of one day (extra "day"), or the usual plan from a date on. Nothing is saved before Save. */
-public class PlanActivity extends Activity {
+public class PlanActivity extends Screen {
     /** What is being edited: {"items": [...]} or {"plan": {...}}, and the subjects. */
     private JSONObject draft; private String first; LocalDate day;
     private LinearLayout body; private JSONObject open;

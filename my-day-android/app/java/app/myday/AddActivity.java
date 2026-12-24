@@ -8,8 +8,9 @@ import android.widget.*;
 import java.time.LocalDate;
 
 /** The small window that the widget's plus opens. */
-public class AddActivity extends Activity {
+public class AddActivity extends Screen {
     EditText in;
+    @Override boolean pop() { return true; }
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
         LinearLayout l = Ui.box(this, false); int p = Ui.dp(this, 20); l.setPadding(p, p, p, p);

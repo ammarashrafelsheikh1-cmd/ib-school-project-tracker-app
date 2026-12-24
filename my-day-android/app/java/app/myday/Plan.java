@@ -34,8 +34,13 @@ final class Plan {
         d("2027-01-03", "A.4 rigid body booklet, Q1–30, pages 1–34", "R1.2 Energy cycles, R1.3 Combustion");
     }
 
-    /** The plan of a day, with the student's own changes. */
+    /** The plan of a day as the app shows it: without morning reading if the settings say so. */
     static List<Item> of(Context c, LocalDate day) {
+        List<Item> all = full(c, day); if (Opt.reading(c)) return all;
+        List<Item> out = new ArrayList<Item>(); for (Item i : all) if (!i.id.equals("read")) out.add(i); return out;
+    }
+    /** The plan of a day, with the student's own changes. */
+    private static List<Item> full(Context c, LocalDate day) {
         JSONArray own = Store.map(c, "days").optJSONArray(day.toString());
         if (own != null) return items(c, day, own, null);
         JSONObject p = version(c, day);
@@ -71,7 +76,7 @@ final class Plan {
         try {
             JSONArray own = Store.map(c, "days").optJSONArray(day.toString()), out = new JSONArray(); if (own != null) return new JSONArray(own.toString());
             JSONObject p = version(c, day); JSONArray raw = p == null || free(p, day) ? null : p.optJSONArray("days").optJSONArray(turn(p, day));
-            for (Item i : of(c, day)) {
+            for (Item i : full(c, day)) {
                 JSONObject o = new JSONObject().put("s", i.id).put("m", i.minutes).put("d", i.detail);
                 if (i.id.equals("read")) { o.put("m", 0).put("d", ""); if (raw != null) for (int k = 0; k < raw.length(); k++) if (raw.optJSONObject(k).optString("s").equals("read")) o = new JSONObject(raw.optJSONObject(k).toString()); }
                 out.put(o);
