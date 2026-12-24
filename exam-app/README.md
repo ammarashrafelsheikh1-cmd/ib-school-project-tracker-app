@@ -10,19 +10,29 @@ original practice material with invented texts.
 
 ## Start it
 
-You need one computer that stays on during the exam, and [Node.js](https://nodejs.org) version 22 or later on it.
-There is nothing else to install.
+You need one computer (Windows, Mac or Linux) that stays on during the exam. Tablets only join; they cannot run it.
 
-1. Open a terminal in the `exam-app` folder.
-2. Run `node server.js`. The first time, it prints a teacher password. Write it down, because it is shown only once.
-3. Open the `/teacher` address it prints and sign in.
+1. Unpack the whole folder somewhere you will find it again.
+2. Double-click `Start Exam Room` (the `.bat` file on Windows, the `.command` file on a Mac, the `.sh` file on Linux). A
+   ready-made package brings its own copy of Node.js. Without one, install [Node.js](https://nodejs.org) version 22 or later
+   first; the file says so if it is missing.
+3. The first time, a page opens where you choose the teacher password. After that the teacher page opens by itself.
 
-Students open the other address it prints, for example `http://192.168.1.5:8080`, on the same school network. If their
+Keep the Exam Room window open: closing it stops the exam for everybody. Windows may ask about the firewall; allow access, or
+students cannot connect. Windows and Mac also warn about files from the internet. On Windows choose More info, then Run anyway. On a
+Mac, open it once, then allow it in System Settings, Privacy and Security.
+
+The `data` folder holds your papers, exams and marks. When you move to a newer version, copy that folder into the new one.
+
+From a terminal, `node server.js` does the same and prints the addresses.
+
+Students open the other address the window shows, for example `http://192.168.1.5:8080`, on the same school network. If their
 devices cannot reach it, the usual causes are the computer's firewall blocking port 8080 or a guest wifi that keeps
 devices apart.
 
-To choose your own password, set `TEACHER_PASSWORD` before starting. If the password is lost, stop the server and run
-`node server.js --reset-password`. `PORT`, `HOST` and `DATA_DIR` can be set in the same way as `TEACHER_PASSWORD`.
+The password can be changed under Security on the teacher page. If it is lost, close the Exam Room window, delete `auth.json`
+in the `data` folder and start again; papers and exams are kept. `TEACHER_PASSWORD` fixes the password from outside, and
+`node server.js --reset-password` prints a new one. `PORT`, `HOST` and `DATA_DIR` can be set in the same way as `TEACHER_PASSWORD`.
 
 ## Run a session
 

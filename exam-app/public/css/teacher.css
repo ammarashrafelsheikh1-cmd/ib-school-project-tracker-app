@@ -176,3 +176,5 @@
   .te-top, .te-bar, .te-skip { display: none !important; }
   .te-main { max-width: none; padding: 0; }
 }
+
+.te-login-form .te-check { margin-block-start: .75rem; }

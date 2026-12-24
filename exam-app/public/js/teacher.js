@@ -67,10 +67,25 @@
     try {
       return await send(method, url, body);
     } catch (e) {
+      if (e.code === "setup_needed") return notSetUp(e);
       if (e.status !== 401) throw e;
       await showLogin(booted ? "Your sign-in has expired. Sign in again to carry on where you were." : "");
       return send(method, url, body);
     }
+  }
+
+  // No password has been chosen yet. That happens on the server computer only, so there is nothing to sign in to here.
+  function notSetUp(e) {
+    var el = Exam.util.el, box = id("te-login");
+    id("te-app").hidden = true;
+    box.hidden = false;
+    box.replaceChildren(el("div", { class: "te-login-form" },
+      el("h1", { text: "Exam Room is not set up yet" }),
+      el("p", { text: e.message }),
+      el("p", { text: "Go to that computer and open the address shown in the Exam Room window. It is a different address from this one." }),
+      el("button", { type: "button", class: "btn primary", text: "Try again", onclick: function () { location.reload(); } }),
+      el("p", { class: "te-small" }, el("a", { href: "/", text: "I am a student" }))));
+    return new Promise(function () {}); // the page is reloaded once there is a password
   }
 
   function showLogin(message) {
@@ -91,7 +106,7 @@
         el("p", { class: "te-muted", text: message || "Sign in to manage papers and exam sessions." }),
         el("div", { class: "field" }, el("label", { for: "te-password", text: "Teacher password" }), input),
         error, button,
-        el("p", { class: "te-muted te-small", text: "The password was shown in the server window the first time Exam Room started." }),
+        el("p", { class: "te-muted te-small", text: "Forgotten it? On the computer that runs Exam Room, close its window, delete auth.json in the data folder and start it again. Papers and exams are kept." }),
         el("p", { class: "te-small" }, el("a", { href: "/", text: "I am a student" })));
       form.addEventListener("submit", async function (ev) {
         ev.preventDefault();

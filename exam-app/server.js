@@ -1,4 +1,5 @@
 'use strict';
+const crypto = require('crypto');
 const http = require('http');
 const os = require('os');
 const path = require('path');
@@ -62,6 +63,7 @@ function createApp({
   const auth = require('./lib/auth');
   const authApi = { ...auth, ...auth.register(router, { store, config }) };
   access.register(router, authApi);
+  const setup = require('./lib/setup').register(router, { store, auth: authApi, config: { instance: instanceId(dataDir) } });
   const exams = require('./lib/exams').register(router, { store, auth: authApi, builtinDir });
   const media = require('./lib/media').register(router, { store, auth: authApi });
   const sessions = require('./lib/sessions').register(router, { store, auth: authApi, exams, now, limits });
@@ -74,6 +76,9 @@ function createApp({
     router.route('GET', `/${file}`, (ctx) => sendFile(ctx, [file]));
     if (url !== '/') router.route('GET', `${url}/`, (ctx) => ctx.send(null, { status: 308, headers: { Location: url } }));
   }
+  // Choosing the first password: only from this computer, and only while there is none.
+  router.route('GET', '/setup', (ctx) => (setup.setupKey() && setup.atThisComputer(ctx)
+    ? sendFile(ctx, ['setup.html']) : ctx.send(null, { status: 302, headers: { Location: '/teacher', 'Cache-Control': 'no-store' } })));
   // The home-screen icon and its description, for tablets.
   for (const file of ['icon.png', 'app.webmanifest']) router.route('GET', `/${file}`, (ctx) => sendFile(ctx, [file]));
   for (const dir of ['js', 'css']) {
@@ -110,11 +115,25 @@ function createApp({
     return closing;
   }
 
-  return { server, close, store, joinUrls, access };
+  /* The page to open on this computer: choosing the password the first time, the teacher page after that. */
+  function startUrl() {
+    const { port } = server.address();
+    const name = host && host !== '0.0.0.0' && host !== '::' ? (host.includes(':') ? `[${host}]` : host) : 'localhost';
+    const key = setup.setupKey();
+    return `http://${name}${port === 80 ? '' : `:${port}`}${key ? `/setup#key=${key}` : '/teacher'}`;
+  }
+
+  return { server, close, store, joinUrls, access, startUrl, needsPassword: () => Boolean(setup.setupKey()) };
 }
 
-function main() {
-  const port = process.env.PORT === undefined || process.env.PORT === '' ? 8080 : Number(process.env.PORT);
+/* Tells two copies of Exam Room apart without showing where they are on the disk. */
+function instanceId(dataDir) {
+  return crypto.createHash('sha256').update(`exam-room:${path.resolve(dataDir)}`).digest('hex').slice(0, 16);
+}
+
+/* onReady(app) runs once the server listens. nextPorts: how many ports to try after the first when it is taken. */
+function main({ onReady, nextPorts = 0 } = {}) {
+  let port = process.env.PORT === undefined || process.env.PORT === '' ? 8080 : Number(process.env.PORT);
   if (!Number.isInteger(port) || port < 0 || port > 65535) {
     console.error(`PORT must be a number from 0 to 65535, not "${process.env.PORT}".`);
     process.exit(1);
@@ -161,11 +180,18 @@ function main() {
   app.server.on('error', (err) => {
     // Once it is running, one failed connection must not end the exam for everyone.
     if (app.server.listening) { console.error('Connection problem:', err.message); return; }
+    if (err.code === 'EADDRINUSE' && nextPorts > 0) {
+      nextPorts -= 1;
+      port += 1;
+      app.server.listen(port, host);
+      return;
+    }
     if (err.code === 'EADDRINUSE') console.error(`Port ${port} is already in use. Set PORT to another number.`);
     else console.error(`Could not start: ${err.message}`);
     app.store.flush().finally(() => process.exit(1));
   });
-  app.server.listen(port, host, () => {
+  app.server.once('listening', () => {
+    if (onReady) { onReady(app); return; }
     const [first, ...others] = app.joinUrls();
     console.log('Exam Room is running.');
     console.log(`  Students:  ${first}`);
@@ -174,10 +200,16 @@ function main() {
     console.log(app.access.teacherLocalOnly()
       ? `  Teacher:   http://localhost${port === 80 ? '' : `:${app.server.address().port}`}/teacher (only on this computer)`
       : `  Teacher:   ${first}/teacher`);
+    if (app.needsPassword()) {
+      console.log('\nChoose the teacher password first. Open this address on this computer:');
+      console.log(`  ${app.startUrl()}`);
+      console.log('Without a browser on this computer, stop and run: node server.js --reset-password\n');
+    }
     console.log('Press Ctrl+C to stop.');
   });
+  app.server.listen(port, host);
 }
 
-module.exports = { createApp };
+module.exports = { createApp, main, instanceId };
 
 if (require.main === module) main();

@@ -293,12 +293,13 @@ describe('two servers', () => {
     assert.match(two.out, /already (being )?used/);
     assert.equal((await call(one.base, 'GET', '/api/practice')).status, 200);
     await one.stop('SIGKILL');
-    const three = run({ dataDir: one.dataDir });
+    let three = run({ dataDir: one.dataDir });
+    // Another test running at the same moment can take the port this one picked.
+    for (let i = 0; i < 5 && !(await three.up) && /Port \d+ is already in use/.test(three.out); i++) three = run({ dataDir: one.dataDir });
     assert.equal(await three.up, true, `after a crash: ${three.out}`);
     await three.stop();
   });
 });
-
 
 test('exam time follows the running time, counts sleep, and survives a restart after a date change', () => {
   const { createTime } = require('../lib/time');

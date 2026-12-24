@@ -2,7 +2,8 @@
 /*
  * Teacher sign-in: one password for the school, cookie sessions.
  *
- * data/auth.json              {salt, hash, source:"env"|"generated"}  scrypt, never the password itself
+ * data/auth.json              {salt, hash, source:"env"|"generated"|"chosen"}  scrypt, never the password itself
+ * With no password yet, nobody can sign in until one is chosen on the server computer (lib/setup.js).
  * data/teacher-sessions.json  {salt, list:[{hash, createdAt, lastSeen}]}  SHA-256 of each cookie token
  * Sessions belong to the salt of the password they were opened with, so changing the password signs everyone out.
  */
@@ -65,7 +66,7 @@ function loadPassword(store, config) {
     if (record && sameKey(deriveSync(password, record.salt), record.hash)) return record;
     record = makeRecord(password, 'env');
   } else {
-    if (record && !reset) return record;
+    if (!reset) return record;
     const password = makePassword();
     record = makeRecord(password, 'generated');
     console.log(`\nTeacher password: ${password}\nWrite it down: it is not shown again. To get a new one, run: node server.js --reset-password\n`);
@@ -78,14 +79,14 @@ let latest = null; // for callers that use the module instead of the object regi
 
 function register(router, { store, config = {} }) {
   const now = config.now || Date.now;
-  const record = loadPassword(store, config);
+  let record = loadPassword(store, config);
   const sessions = new Map(); // token hash -> {createdAt, lastSeen}
   const failures = new Map(); // ip -> [time]
 
   const alive = (s, t) => t - s.lastSeen < IDLE_LIMIT && t - s.createdAt < AGE_LIMIT;
 
   const saved = store.readJson('teacher-sessions.json', null);
-  if (saved && saved.salt === record.salt && Array.isArray(saved.list)) {
+  if (saved && record && saved.salt === record.salt && Array.isArray(saved.list)) {
     for (const s of saved.list) {
       if (s && /^[0-9a-f]{64}$/.test(s.hash) && alive(s, now())) {
         sessions.set(s.hash, { createdAt: s.createdAt, lastSeen: s.lastSeen });
@@ -109,7 +110,11 @@ function register(router, { store, config = {} }) {
     }
   }
 
+  const setupNeeded = (status) => new HttpError(status, 'setup_needed',
+    'Nobody has chosen a teacher password yet. Do that on the computer that runs Exam Room.');
+
   function requireTeacher(ctx) {
+    if (!record) throw setupNeeded(401);
     const hash = tokenHash(ctx);
     const session = hash && sessions.get(hash);
     const t = now();
@@ -146,8 +151,15 @@ function register(router, { store, config = {} }) {
   router.route('POST', '/api/teacher/login', async (ctx) => {
     requireHeader(ctx);
     const { password } = await ctx.json(10 * 1024);
+    if (!record) throw setupNeeded(409);
     if (typeof password !== 'string' || !password) throw new HttpError(400, 'password_missing', 'Enter the teacher password.');
+    const who = await checkPassword(ctx, password);
+    await openSession(ctx, who);
+    return { ok: true };
+  });
 
+  /** Throws unless this is the teacher password. Wrong guesses are counted. */
+  async function checkPassword(ctx, password) {
     const t = now();
     const who = guesser(ctx);
     const recent = recentFailures(who, t);
@@ -159,12 +171,17 @@ function register(router, { store, config = {} }) {
     }
     // Counted before the slow check, so sending many guesses at once does not get around the limit.
     failures.set(who, [...recent, t]);
-    if (!sameKey(await derive(password, record.salt), record.hash)) {
+    const asked = record;
+    if (!sameKey(await derive(password, asked.salt), asked.hash) || asked !== record) {
       if (failures.size > 5000) for (const ip of [...failures.keys()]) recentFailures(ip, t);
       throw new HttpError(401, 'bad_password', 'That password is not right.');
     }
     failures.delete(who);
+    return who;
+  }
 
+  async function openSession(ctx, who = ctx.ip) {
+    const t = now();
     for (const [hash, s] of sessions) if (!alive(s, t)) sessions.delete(hash);
     sessions.delete(tokenHash(ctx));
     while (sessions.size >= MAX_SESSIONS) sessions.delete(sessions.keys().next().value);
@@ -177,8 +194,16 @@ function register(router, { store, config = {} }) {
       const id = crypto.randomBytes(12).toString('base64url');
       ctx.setCookie(DEVICE, `${id}.${signDevice(id)}`, { httpOnly: true, sameSite: 'Strict', path: '/api/teacher/login', maxAge: 180 * 24 * 3600 });
     }
-    return { ok: true };
-  });
+  }
+
+  /** Replaces the password, signs everybody out, and signs this browser in. */
+  async function setPassword(ctx, password) {
+    const next = makeRecord(password, 'chosen');
+    await store.writeJson('auth.json', next);
+    record = next;
+    sessions.clear();
+    await openSession(ctx);
+  }
 
   router.route('POST', '/api/teacher/logout', async (ctx) => {
     requireHeader(ctx);
@@ -202,7 +227,11 @@ function register(router, { store, config = {} }) {
     return { ok: true, joinUrls: urls || [] };
   });
 
-  latest = { requireTeacher };
+  latest = {
+    requireTeacher, requireHeader, checkPassword, setPassword,
+    hasPassword: () => Boolean(record),
+    fixedPassword: () => Boolean(config.teacherPassword),
+  };
   return latest;
 }
 
