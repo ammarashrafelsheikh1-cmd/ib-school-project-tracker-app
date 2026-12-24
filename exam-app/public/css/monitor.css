@@ -172,3 +172,9 @@
   .mo-sheet-mark { font-weight: 700; break-before: avoid; }
   .mo-sheet-comment { margin-block-start: 1mm; padding-inline-start: 4mm; border-inline-start: 1px solid #000; white-space: pre-wrap; }
 }
+
+/* Grade boundaries */
+.gb-rows { display: grid; gap: .4rem; }
+.gb-row { display: grid; grid-template-columns: 4.5rem auto 4.5rem minmax(0, 1fr) auto; align-items: center; gap: .5rem; }
+.field.gb-row > span:first-of-type { margin: 0; font-weight: 400; }
+.gb-n { color: var(--muted); font-size: .875rem; }

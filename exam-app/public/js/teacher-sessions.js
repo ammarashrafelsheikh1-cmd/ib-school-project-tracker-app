@@ -83,14 +83,6 @@
     var n = 0;
     exam.parts.forEach(function (p) { p.questions.forEach(function (q) { fn(q, p, ++n); }); });
   }
-  function partMarks(p) { return p.questions.reduce(function (t, q) { return t + (Number(q.marks) || 0); }, 0); }
-  function maxMarks(exam, chosen) {
-    if (!exam.choose) return exam.parts.reduce(function (t, p) { return t + partMarks(p); }, 0);
-    var picked = exam.parts.filter(function (p) { return isChosen(exam, p, chosen); });
-    if (picked.length >= exam.choose) return picked.reduce(function (t, p) { return t + partMarks(p); }, 0);
-    return exam.parts.map(partMarks).sort(function (a, b) { return b - a; })
-      .slice(0, exam.choose).reduce(function (t, n) { return t + n; }, 0);
-  }
   function partName(exam, id) {
     var p = exam.parts.filter(function (x) { return x.id === id; })[0];
     return p ? p.title || "Part " + (exam.parts.indexOf(p) + 1) : "";
@@ -102,13 +94,10 @@
   function hasAnswer(v) { return typeof v === "number" || (typeof v === "string" && v.trim() !== ""); }
   function markOf(sitting, qid) { return (sitting.marks && sitting.marks[qid]) || {}; }
   function hasScore(m) { return typeof m.score === "number"; }
-  function totalMarks(exam, sitting) {
-    var t = null;
-    eachQuestion(exam, function (q, p) {
-      var m = markOf(sitting, q.id);
-      if (hasScore(m) && isChosen(exam, p, sitting.work && sitting.work.chosen)) t = (t || 0) + m.score;
-    });
-    return t;
+  function resultOf(session, sitting) {
+    var r = Exam.grades.paper(session.exam, sitting.work && sitting.work.chosen, sitting.marks);
+    r.grade = Exam.grades.grade(session.scale, r);
+    return r;
   }
   function numbered(exam) { var n = 0; eachQuestion(exam, function () { n++; }); return n > 1; }
   function lateText(late) {
@@ -380,7 +369,9 @@
         el("div", { class: "mo-time" }, r.phase, r.clock, r.clockNote,
           el("div", { class: "mo-controls" }, r.start, r.resume, r.pause, r.add, r.end, r.reopen))),
       r.board, r.detail,
-      r.foot = el("div", { class: "mo-foot" }, r.printAll, r.csv, r.del));
+      r.foot = el("div", { class: "mo-foot" }, button("Grade boundaries", function () {
+        Exam.gradeBoundaries.open(sessionUrl(id), V.data.session, V.data.students).then(function (done) { if (done) poll(); });
+      }), r.printAll, r.csv, r.del));
 
     root.replaceChildren(el("div", { class: "mo-page" },
       el("a", { class: "mo-back", href: "#sessions", text: "All sessions" }),
@@ -628,7 +619,8 @@
       setText(x.activity, s.flagCount ? String(s.flagCount) : "None");
       x.activity.disabled = !s.flagCount;
       x.activity.setAttribute("aria-label", plural(s.flagCount || 0, "activity entry", "activity entries") + " for " + s.name);
-      setText(x.marks, s.marksTotal == null ? "" : num(s.marksTotal) + " / " + maxMarks(exam, s.chosen));
+      setText(x.marks, Exam.gradeBoundaries.text(s.result));
+      x.marks.title = s.marksTotal == null ? "" : Exam.gradeBoundaries.reason(s.result);
       show(x.back, V.data.session.state !== "ended" && !s.released);
       x.back.setAttribute("aria-label", "Let " + s.name + " back in");
       setText(x.waiting, s.released && V.data.session.state !== "ended" ? "Can rejoin now" : "");
@@ -828,6 +820,7 @@
     x.left = el("span", { class: "mo-num" });
     x.late = el("p", { class: "mo-lateband", hidden: "" });
     x.total = el("span", { class: "mo-total" });
+    x.why = el("p", { class: "mo-note" });
     x.extra = percentSelect(function (v) { patch({ extraPercent: v }, v ? "Extra time is now " + v + "%" : "Extra time removed"); });
     x.extra.id = "mo-d-extra";
     x.mins = el("span", { class: "mo-minutes" });
@@ -847,7 +840,7 @@
       el("div", { class: "mo-bar" }, button("Back to all students", function () { close(); }), nav()),
       el("div", { class: "mo-who" },
         el("div", {}, x.name, x.number, el("span", { class: "mo-whostatus" }, x.status, x.left)), x.total),
-      x.late,
+      x.why, x.late,
       el("div", { class: "mo-tools" },
         el("label", { for: "mo-d-extra", text: "Extra time" }), x.extra,
         x.mins, button("Add 5 minutes for this student", function () {
@@ -986,8 +979,9 @@
       patch(body, "Marked " + plural(n, "multiple choice question"));
     }
     function paintTotal() {
-      var t = totalMarks(exam, sitting), max = maxMarks(exam, sitting.work && sitting.work.chosen);
-      setText(x.total, t == null ? "Not marked, out of " + max : num(t) + " out of " + max);
+      var r = resultOf(V.data.session, sitting);
+      setText(x.total, Exam.gradeBoundaries.text(r) || "Not marked, out of " + r.max);
+      setText(x.why, r.total === null ? "" : Exam.gradeBoundaries.reason(r));
     }
 
     function paint() {
@@ -1218,7 +1212,7 @@
     });
   }
   function printOne(session, exam, s) {
-    var chosen = s.work && s.work.chosen, t = totalMarks(exam, s);
+    var chosen = s.work && s.work.chosen, r = resultOf(session, s);
     var many = numbered(exam), last = null;
     var page = el("section", { class: "mo-sheet" },
       el("header", {},
@@ -1228,7 +1222,7 @@
         el("p", { text: dateOf(session.startedAt || session.createdAt) + (s.submittedAt ? ", submitted " + timeOf(s.submittedAt) : "") +
           (s.extraPercent ? ", " + s.extraPercent + "% extra time" : "") }),
         s.late ? el("p", { class: "mo-sheet-late", text: lateText(s.late) }) : null,
-        el("p", { class: "mo-sheet-total", text: "Total: " + (t == null ? "______" : num(t)) + " / " + maxMarks(exam, chosen) })));
+        el("p", { class: "mo-sheet-total", text: "Total: " + (Exam.gradeBoundaries.text(r) || "______ / " + r.max) })));
     eachQuestion(exam, function (q, p, n) {
       var a = answerOf(s, q.id), m = markOf(s, q.id), on = isChosen(exam, p, chosen);
       if (!on && !hasAnswer(a)) return;
