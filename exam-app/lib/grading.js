@@ -22,11 +22,59 @@ function resultOf(session, sitting) {
 
 /** Lines for the marking history: every score or comment that changed between two sets of marks. */
 function markChanges(before, after, sid) {
-  const at = (m, id) => { const x = Object.prototype.hasOwnProperty.call(obj(m), id) ? obj(m[id]) : {}; return { score: x.score ?? null, comment: x.comment || '' }; };
+  const at = (m, id) => { const x = Object.prototype.hasOwnProperty.call(obj(m), id) ? obj(m[id]) : {}; return { score: x.score ?? null, comment: x.comment || '', ...(x.criteria ? { criteria: x.criteria } : {}) }; };
   const out = [];
   for (const id of new Set([...Object.keys(obj(before)), ...Object.keys(obj(after))])) {
     const a = at(before, id), b = at(after, id);
     if (!same(a, b)) out.push({ type: 'mark', student: sid, question: id, from: a, to: b });
+  }
+  return out;
+}
+
+const badMark = (message, code = 'bad_mark') => new HttpError(400, code, message);
+
+/**
+ * The mark to keep from what a teacher sent: { score, comment, criteria?, auto? }. Parts not sent keep their old value.
+ * With criteria the score is their sum, null until each has a mark. A single score for the whole question is still
+ * accepted. from (optional) is the mark the teacher was looking at: if it has changed since, nothing is overwritten.
+ */
+function nextMark(q, old, sent) {
+  if (!isObj(sent)) throw badMark('Marks could not be read.', 'bad_value');
+  const now = { score: null, comment: '', ...obj(old) };
+  const criteriaNow = obj(now.criteria);
+  if (isObj(sent.from)) {
+    const seen = { score: sent.from.score ?? null, comment: sent.from.comment || '', criteria: obj(sent.from.criteria) };
+    const wanted = { score: sent.score ?? null, comment: sent.comment || '', criteria: obj(sent.criteria) };
+    // With criteria the score only follows from them.
+    const is = (x) => (sent.criteria !== undefined || x.score === now.score) && x.comment === now.comment
+      && [...Object.keys(x.criteria), ...Object.keys(criteriaNow)].every((k) => x.criteria[k] === criteriaNow[k]);
+    if (!is(seen) && !is(wanted)) {
+      throw new HttpError(409, 'mark_changed', 'Another teacher changed this mark while you were working.', { mark: now });
+    }
+  }
+  const out = { score: now.score, comment: typeof sent.comment === 'string' ? sent.comment.toWellFormed().slice(0, 20000) : now.comment };
+  const usable = (n, max) => {
+    if (n === null) return null;
+    if (G.cents(n) === null || (typeof max === 'number' && n > max)) throw badMark(`The mark must be between 0 and ${max}.`);
+    return G.cents(n) / 100;
+  };
+  if (sent.criteria !== undefined && sent.criteria !== null && Array.isArray(q.criteria)) {
+    if (!isObj(sent.criteria)) throw badMark('Marks could not be read.', 'bad_value');
+    const known = new Map(q.criteria.map((c) => [c.id, c]));
+    const criteria = {};
+    for (const [id, n] of Object.entries(sent.criteria)) {
+      if (!known.has(id)) throw badMark('This criterion is not part of the question.');
+      const v = usable(n, known.get(id).max);
+      if (v !== null) criteria[id] = v;
+    }
+    if (Object.keys(criteria).length || Object.keys(criteriaNow).length || sent.score === null) out.score = G.criteriaTotal(q.criteria, criteria);
+    if (Object.keys(criteria).length) out.criteria = criteria;
+  } else if (sent.score !== undefined) {
+    out.score = usable(sent.score, q.marks);
+    if (sent.auto === true && out.score !== null) out.auto = true;
+  } else {
+    if (now.criteria) out.criteria = now.criteria;
+    if (now.auto) out.auto = true;
   }
   return out;
 }
@@ -99,4 +147,4 @@ function register({ router, teacher, auth, store, now, save, getRoom }) {
   return { log };
 }
 
-module.exports = { register, resultOf, markChanges };
+module.exports = { register, resultOf, markChanges, nextMark };

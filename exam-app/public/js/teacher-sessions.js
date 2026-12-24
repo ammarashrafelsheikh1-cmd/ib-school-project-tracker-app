@@ -905,8 +905,18 @@
         f.score = el("input", { id: sId, type: "text", inputmode: "decimal", autocomplete: "off", class: "mo-score", "aria-describedby": sId + "-state" });
         f.comment = el("textarea", { id: cId, rows: "3", dir: "auto", maxlength: "5000" });
         f.state = el("span", { id: sId + "-state", class: "mo-savestate", role: "status" });
+        if (q.criteria) {
+          f.given = {};
+          f.criteria = Exam.criteria.inputs(q.criteria, f.given, function () {
+            touched(f);
+            f.sum.textContent = sumText(f);
+            clearTimeout(f.timer);
+            f.timer = setTimeout(function () { save(f); }, 600);
+          }, { lang: lang });
+          f.sum = el("p", { class: "mo-sum" });
+        }
         [f.score, f.comment].forEach(function (input) {
-          input.addEventListener("input", function () { f.dirty = true; f.seq++; state(f, "Not saved yet"); });
+          input.addEventListener("input", function () { touched(f); });
           input.addEventListener("blur", function () { save(f); });
         });
         f.score.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); save(f); } });
@@ -916,9 +926,9 @@
             p.title === "Question " + n ? null : el("h4", { class: "mo-label", text: many ? "Question " + n : "Question" }), f.prompt,
             el("h4", { class: "mo-label", text: "Answer" }), f.answer, f.count),
           el("div", { class: "mo-qmark" },
-            el("div", { class: "field" }, el("label", { for: sId, text: "Mark" }),
+            f.criteria ? [f.criteria.el, f.sum] : el("div", { class: "field" }, el("label", { for: sId, text: "Mark" }),
               el("div", { class: "mo-scoreline" }, f.score, el("span", { text: "out of " + (q.marks || 0) }))),
-            el("div", { class: "field" }, el("label", { for: cId, text: "Comment" }), f.comment), f.state)));
+            el("div", { class: "field" }, el("label", { for: cId, text: "Comment" }), f.comment), f.state, f.clash = el("div", { class: "mo-clash" }))));
       });
       show(x.mcAll, anyMc);
       if (where === "activity") {
@@ -938,30 +948,70 @@
       setText(f.state, text);
       setClass(f.state, "mo-bad", bad);
     }
+    function touched(f) {
+      if (!f.dirty) f.from = f.shown; // what the teacher was looking at, so that the server can tell if it changed since
+      f.dirty = true;
+      f.seq++;
+      if (!f.clash.firstChild) state(f, "Not saved yet");
+    }
+    function sumText(f) {
+      var n = Exam.grades.criteriaTotal(f.q.criteria, f.given), some = Object.keys(f.given);
+      if (n !== null) return num(n) + " out of " + f.q.marks;
+      if (some.length) return Exam.grades.add(some.map(function (k) { return f.given[k]; })) + " so far, " + plural(f.q.criteria.length - some.length, "criterion", "criteria") + " to go";
+      return hasScore(f.shown || {}) ? num(f.shown.score) + " out of " + f.q.marks + ", given as one mark. Marking by criteria replaces it." : "Not marked, out of " + f.q.marks;
+    }
+    // The other teacher's version is shown and this teacher decides. Nothing is overwritten unseen.
+    function showClash(f, theirs) {
+      function pick(label, fn) { return button(label, function () { f.clash.replaceChildren(); fn(); }); }
+      var parts = f.criteria && theirs.criteria ? f.q.criteria.map(function (c) { return c.name + " " + (theirs.criteria[c.id] == null ? "not marked" : theirs.criteria[c.id]); }).join(", ") : "";
+      f.clash.replaceChildren(
+        el("p", { text: "Theirs: " + (hasScore(theirs) ? num(theirs.score) + " out of " + f.q.marks : "no full mark") + (parts ? " (" + parts + ")" : "") + "." }),
+        theirs.comment ? el("p", { class: "mo-theirs", dir: "auto", text: theirs.comment }) : null,
+        pick("Use mine", function () { f.from = theirs; save(f); }),
+        pick("Use theirs", function () { f.dirty = false; setMark(f, theirs); sitting.marks[f.q.id] = theirs; state(f, ""); paintTotal(); }));
+      state(f, "Another teacher changed this mark. Yours is not saved yet.", true);
+    }
+    function setMark(f, m) {
+      f.shown = m;
+      if (f.criteria) {
+        f.given = Object.assign({}, m.criteria);
+        f.criteria.set(f.given);
+        setText(f.sum, sumText(f));
+      }
+      f.score.value = hasScore(m) ? num(m.score) : "";
+      f.comment.value = m.comment || "";
+    }
     // Returns {score} or {error}
     function readScore(f) {
       // Arabic-Indic digits are normal on an Arabic keyboard.
       var raw = f.score.value.trim().replace(/[\u0660-\u0669]/g, function (c) { return c.charCodeAt(0) - 0x660; }).replace(/[,\u066b]/, ".");
       if (!raw) return { score: null };
-      var n = Number(raw);
-      if (!isFinite(n) || n < 0 || n > (f.q.marks || 0)) return { error: "Enter a mark from 0 to " + (f.q.marks || 0) };
+      var n = Exam.criteria.parse(raw);
+      if (n !== n || n > (f.q.marks || 0)) return { error: "Enter a mark from 0 to " + (f.q.marks || 0) };
       return { score: n };
     }
     function save(f) {
-      if (!f.dirty) return Promise.resolve();
-      var got = readScore(f);
+      clearTimeout(f.timer);
+      if (!f.dirty || f.clash.firstChild) return Promise.resolve();
+      if (f.saving) return f.saving.then(function () { return save(f); }); // one at a time, in order
+      var got = f.criteria ? {} : readScore(f);
       f.score.setAttribute("aria-invalid", got.error ? "true" : "false");
       if (got.error) { state(f, got.error, true); return Promise.resolve(); }
-      var seq = f.seq, mark = { score: got.score, comment: f.comment.value };
+      var seq = f.seq, mark = f.criteria ? { criteria: Object.assign({}, f.given), comment: f.comment.value } : { score: got.score, comment: f.comment.value };
+      mark.from = f.from || {};
       var body = { marks: {} };
       body.marks[f.q.id] = mark;
       state(f, "Saving");
-      return V.change(function () { return api("PATCH", studentUrl(V.id, sid), body); }).then(function () {
-        sitting.marks = sitting.marks || {};
-        sitting.marks[f.q.id] = mark;
+      return f.saving = V.change(function () { return api("PATCH", studentUrl(V.id, sid), body); }).then(function (now) {
+        f.saving = null;
+        sitting.marks = now.marks;
+        f.from = markOf(now, f.q.id);
+        if (f.seq === seq) { f.shown = f.from; if (f.criteria) setText(f.sum, sumText(f)); }
         if (f.seq === seq) { f.dirty = false; state(f, "Saved " + timeOf(Date.now(), true)); }
         paintTotal();
       }).catch(function (err) {
+        f.saving = null;
+        if (err.code === "mark_changed" && err.data && err.data.mark) { showClash(f, err.data.mark); return; }
         state(f, "Not saved. " + message(err) + " It will be tried again.", true);
         f.retry = true;
       });
@@ -972,7 +1022,7 @@
       Object.keys(qs).forEach(function (k) {
         var f = qs[k], m = markOf(sitting, k), a = answerOf(sitting, k);
         if (f.q.type !== "mc" || typeof f.q.answer !== "number" || hasScore(m) || f.dirty) return;
-        body.marks[k] = { score: a === f.q.answer ? f.q.marks : 0, comment: m.comment || "" };
+        body.marks[k] = { score: a === f.q.answer ? f.q.marks : 0, comment: m.comment || "", auto: true };
         n++;
       });
       if (!n) { U.toast("Every multiple choice question already has a mark"); return; }
@@ -1028,10 +1078,9 @@
           setText(f.count, hasAnswer(a) ? plural(U.countWords(a), "word") : "");
         }
         if (f.dirty) {
-          if (f.retry && document.activeElement !== f.score && document.activeElement !== f.comment) { f.retry = false; save(f); }
+          if (f.retry && !f.saving && document.activeElement !== f.score && document.activeElement !== f.comment) { f.retry = false; save(f); }
         } else {
-          if (document.activeElement !== f.score) f.score.value = hasScore(m) ? num(m.score) : "";
-          if (document.activeElement !== f.comment && f.comment.value !== (m.comment || "")) f.comment.value = m.comment || "";
+          if (document.activeElement !== f.score && document.activeElement !== f.comment && JSON.stringify(f.shown) !== JSON.stringify(m)) setMark(f, m);
         }
       });
       paintNotes(work);
@@ -1237,6 +1286,7 @@
         el("div", { class: "mo-sheet-prompt", dir: dir, lang: lang }, Exam.markup.render(q.prompt || "", { lang: lang, dir: dir })),
         el("div", { class: "mo-sheet-answer" + (hasAnswer(a) ? "" : " mo-blank"), dir: hasAnswer(a) ? dir : "ltr", lang: hasAnswer(a) ? lang : "en", text: answer }),
         el("p", { class: "mo-sheet-mark", text: (q.type === "mc" || !hasAnswer(a) ? "" : plural(U.countWords(a), "word") + ". ") + "Mark: " + (hasScore(m) ? num(m.score) : "______") + " / " + (q.marks || 0) }),
+        q.criteria && m.criteria ? el("p", { text: q.criteria.map(function (c) { return c.name + ": " + (m.criteria[c.id] == null ? "not marked" : m.criteria[c.id]) + " / " + c.max; }).join("; ") }) : null,
         m.comment ? el("p", { class: "mo-sheet-comment", dir: "auto", text: m.comment }) : null));
     });
     if (exam.choose && !(chosen || []).length) page.append(el("p", { text: "No question was chosen." }));

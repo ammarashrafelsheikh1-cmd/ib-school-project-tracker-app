@@ -59,6 +59,10 @@
       choose: choose, instructions: instructions, practice: false, parts: parts
     };
   }
+  function withCriteria(x, id) {
+    x.parts.forEach(function (p) { p.questions.forEach(function (q) { q.criteria = Exam.criteria.template(id, x.lang); }); });
+    return x;
+  }
   function onePerPart(names, marks, prompt) {
     return names.map(function (n, i) {
       return { id: "p" + (i + 1), title: n, source: "", questions: [question("q" + (i + 1), "essay", marks, prompt)] };
@@ -68,21 +72,21 @@
   var TEMPLATES = [
     { name: "English A Paper 1 HL", note: "2 texts, students answer both. 2 h 15 min, 20 marks each.",
       make: function () {
-        return paper("English A Paper 1 HL", "English A: Language and Literature", 135, null,
+        return withCriteria(paper("English A Paper 1 HL", "English A: Language and Literature", 135, null,
           "Write an analysis of **both** texts. Each analysis is worth 20 marks.",
-          onePerPart(["Text 1", "Text 2"], 20, ANALYSE));
+          onePerPart(["Text 1", "Text 2"], 20, ANALYSE)), "p1");
       } },
     { name: "Language A Paper 1 SL", note: "2 texts, students choose 1. 1 h 15 min, 20 marks.",
       make: function () {
-        return paper("Language A Paper 1 SL", "Language A", 75, 1,
+        return withCriteria(paper("Language A Paper 1 SL", "Language A", 75, 1,
           "Write an analysis of **one** text only. The analysis is worth 20 marks.",
-          onePerPart(["Text 1", "Text 2"], 20, ANALYSE));
+          onePerPart(["Text 1", "Text 2"], 20, ANALYSE)), "p1");
       } },
     { name: "Language A Paper 2", note: "4 questions, students choose 1. 1 h 45 min, 30 marks.",
       make: function () {
-        return paper("Language A Paper 2", "Language A", 105, 1,
+        return withCriteria(paper("Language A Paper 2", "Language A", 105, 1,
           "Answer **one** question only. Compare and contrast two of the works you have studied. The answer is worth 30 marks.",
-          onePerPart(["Question 1", "Question 2", "Question 3", "Question 4"], 30));
+          onePerPart(["Question 1", "Question 2", "Question 3", "Question 4"], 30)), "p2");
       } },
     { name: "Language B reading and writing", note: "2 reading texts with questions, then a writing task. Change the timing to suit your paper.",
       make: function () {
@@ -126,6 +130,12 @@
         q = q && typeof q === "object" ? q : {};
         var type = q.type === "mc" || q.type === "short" ? q.type : "essay";
         var out = { id: fresh(q.id, usedQ, "q"), type: type, prompt: str(q.prompt), marks: num(q.marks), wordGuide: str(q.wordGuide) };
+        if (type !== "mc" && Array.isArray(q.criteria) && q.criteria.length) {
+          out.criteria = q.criteria.map(function (c) {
+            c = c && typeof c === "object" ? c : {};
+            return { id: str(c.id), name: str(c.name), max: num(c.max), about: str(c.about) };
+          });
+        }
         if (type === "mc") {
           out.options = (Array.isArray(q.options) ? q.options : []).map(str);
           while (out.options.length < 2) out.options.push("");
@@ -142,7 +152,7 @@
     var out = clone(x);
     out.parts.forEach(function (p) {
       p.questions.forEach(function (q) {
-        if (q.type === "mc") delete q.wordGuide;
+        if (q.type === "mc") { delete q.wordGuide; delete q.criteria; }
         else { delete q.options; delete q.answer; if (!q.wordGuide) delete q.wordGuide; }
       });
     });
@@ -872,6 +882,17 @@
           q.type === "mc" ? "" : text("Suggested length (optional)", q, "wordGuide", path + ".wordGuide", "For example: 250 to 400 words")),
         markup("Question", q, "prompt", path + ".prompt", { rows: 3 }));
       if (q.type === "mc") box.appendChild(options(q, path));
+      else {
+        var marks = box.querySelector("[data-path='" + path + ".marks']");
+        marks.disabled = !!(q.criteria && q.criteria.length);
+        var criteria = Exam.criteria.editor({
+          q: q, path: path, lang: p.lang || exam.lang, changed: changed, total: function (n) { marks.value = n; },
+          redraw: function () { redraw("[data-key='" + q.id + "-criteria']"); }
+        });
+        criteria.dataset.path = path + ".criteria";
+        criteria.id = "te-f" + ++counter;
+        box.append(criteria, el("p", { class: "te-error", id: criteria.id + "-e" }));
+      }
       return box;
     }
 

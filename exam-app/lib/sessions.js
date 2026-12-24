@@ -738,13 +738,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
         const q = questions.get(id);
         if (!q || BAD_KEYS.has(id)) continue;
         if (m === null) { delete next.marks[id]; continue; }
-        if (!isObj(m)) throw bad('Marks could not be read.');
-        const old = has(s.marks, id) ? s.marks[id] : { score: null, comment: '' };
-        const score = m.score === undefined ? old.score : m.score;
-        if (score !== null && (typeof score !== 'number' || !(score >= 0) || (typeof q.marks === 'number' && score > q.marks))) {
-          throw bad(`The mark must be between 0 and ${q.marks}.`, 'bad_mark');
-        }
-        next.marks[id] = { score, comment: typeof m.comment === 'string' ? m.comment.slice(0, 20000) : old.comment };
+        next.marks[id] = grading.nextMark(q, has(s.marks, id) ? s.marks[id] : null, m);
       }
     }
     if (body.status !== undefined && body.status !== 'active') throw bad('The status can only be set to active.');
@@ -794,7 +788,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
       'Added minutes', 'Activity count', ...(exam.choose ? ['Chosen'] : [])];
     questions.forEach(({ q }, i) => {
       const n = `Q${i + 1}`;
-      head.push(q.type === 'mc' ? `${n} answer` : `${n} words`, `${n} mark${q.marks ? ` (max ${q.marks})` : ''}`, `${n} comment`);
+      head.push(q.type === 'mc' ? `${n} answer` : `${n} words`, ...(q.criteria || []).map((c) => `${n} ${c.name} (max ${c.max})`), `${n} mark${q.marks ? ` (max ${q.marks})` : ''}`, `${n} comment`);
     });
     head.push('Total', 'Out of', 'Percentage', 'Grade', 'Marking');
     const lines = [head];
@@ -808,7 +802,8 @@ function register(router, { store, auth, exams, now = Date.now }) {
       for (const { q } of questions) {
         const a = has(s.work.answers, q.id) ? s.work.answers[q.id] : null;
         const m = has(s.marks, q.id) ? s.marks[q.id] : { score: null, comment: '' };
-        line.push(q.type === 'mc' ? (Number.isInteger(a) ? String.fromCharCode(65 + a) : '') : r.words[q.id] || 0, m.score, m.comment);
+        line.push(q.type === 'mc' ? (Number.isInteger(a) ? String.fromCharCode(65 + a) : '') : r.words[q.id] || 0,
+          ...(q.criteria || []).map((c) => obj(m.criteria)[c.id]), m.score, m.comment);
       }
       line.push(r.marksTotal, r.result.max, r.result.percent, r.result.grade, r.result.ready ? 'Finished' : 'Not fully marked');
       lines.push(line);

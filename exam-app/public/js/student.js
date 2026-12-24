@@ -1115,7 +1115,14 @@
       heading(!ex ? "The exam has ended" : practice ? "Practice finished" : timeup ? "Time is up" : "Exam submitted"),
       el("p", { class: "st-lead", role: "status", text: lead }),
       score.count ? el("p", { class: "st-score" }, el("strong", { text: score.correct + " of " + score.count }), " multiple-choice answers correct") : null,
-      list.length ? rows : ex ? el("p", { class: "st-problem", text: "No question was chosen." }) : null, actions), "h1");
+      list.length ? rows : ex ? el("p", { class: "st-problem", text: "No question was chosen." }) : null,
+      practice && list.length && Exam.selfmark ? Exam.selfmark.panel({ exam: ex, work: work, usedMs: usedTime(),
+        questions: list.map(function (x) { return { q: x.q, label: x.label, lang: langOf(ex, x.part) }; }) }) : null, actions), "h1");
+  }
+
+  function usedTime() {
+    var c = clock();
+    return c.phase === "writing" ? c.totalMs - c.remainingMs : c.phase === "ended" ? c.totalMs : 0;
   }
 
   // Back to the first page with nothing left of this attempt. Work the server has not confirmed is set aside by the transport.
@@ -1126,6 +1133,7 @@
     if (ui) ui.destroy();
     T.stop();
     T.clearDevice();
+    if (Exam.selfmark) Exam.selfmark.clear();
     Exam.editor.forgetClips();
     view = work = null;
     net = {};

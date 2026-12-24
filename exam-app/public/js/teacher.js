@@ -28,6 +28,7 @@
     e.status = status;
     e.code = (data && data.code) || "http_" + status;
     e.fields = (data && data.fields) || [];
+    e.data = data;
     return e;
   }
 

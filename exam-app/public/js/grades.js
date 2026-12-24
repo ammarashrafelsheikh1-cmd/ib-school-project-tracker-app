@@ -86,6 +86,12 @@
     };
   }
 
+  /* Sum of the criteria marks, or null until every criterion has one within its maximum. */
+  function criteriaTotal(list, given) {
+    var marks = list.map(function (c) { var n = isObj(given) && has(given, c.id) ? given[c.id] : null; return cents(n) !== null && n <= c.max ? n : null; });
+    return marks.indexOf(null) >= 0 ? null : add(marks);
+  }
+
   /* checkScale(input) -> {scale, errors:[text]}. A scale is {name, basis:"marks"|"percent", bands:[{label, from}]}. */
   function checkScale(input) {
     var errors = [], x = isObj(input) ? input : {}, seen = {};
@@ -128,6 +134,6 @@
 
   return {
     cents: cents, add: add, percent: percent, weighted: weighted, chosenParts: chosenParts, maxFor: maxFor,
-    paper: paper, checkScale: checkScale, grade: grade
+    paper: paper, criteriaTotal: criteriaTotal, checkScale: checkScale, grade: grade
   };
 });

@@ -19,7 +19,13 @@
           "id": "q1",
           "type": "essay",
           "prompt": "Authors often present characters who are confined, physically or socially. Compare how two works you have studied present such confinement, and to what effect.",
-          "marks": 30
+          "marks": 30,
+          "criteria": [
+            { "id": "c1", "name": "Knowledge and comparison", "max": 10, "about": "Knows both works well and uses them to answer the question, with real points of comparison." },
+            { "id": "c2", "name": "Analysing the writers' choices", "max": 10, "about": "Explains and compares how each writer shapes meaning." },
+            { "id": "c3", "name": "Structure and focus", "max": 5, "about": "Ideas are in a clear order and stay on the question." },
+            { "id": "c4", "name": "Language", "max": 5, "about": "Writing is clear, accurate and suited to an essay." }
+          ]
         }
       ]
     },
@@ -32,7 +38,13 @@
           "id": "q2",
           "type": "essay",
           "prompt": "Discuss how two works you have studied make the reader question preconceived ideas.",
-          "marks": 30
+          "marks": 30,
+          "criteria": [
+            { "id": "c1", "name": "Knowledge and comparison", "max": 10, "about": "Knows both works well and uses them to answer the question, with real points of comparison." },
+            { "id": "c2", "name": "Analysing the writers' choices", "max": 10, "about": "Explains and compares how each writer shapes meaning." },
+            { "id": "c3", "name": "Structure and focus", "max": 5, "about": "Ideas are in a clear order and stay on the question." },
+            { "id": "c4", "name": "Language", "max": 5, "about": "Writing is clear, accurate and suited to an essay." }
+          ]
         }
       ]
     },
@@ -45,7 +57,13 @@
           "id": "q3",
           "type": "essay",
           "prompt": "Discuss how two works you have studied use objects to reveal characters' inner lives.",
-          "marks": 30
+          "marks": 30,
+          "criteria": [
+            { "id": "c1", "name": "Knowledge and comparison", "max": 10, "about": "Knows both works well and uses them to answer the question, with real points of comparison." },
+            { "id": "c2", "name": "Analysing the writers' choices", "max": 10, "about": "Explains and compares how each writer shapes meaning." },
+            { "id": "c3", "name": "Structure and focus", "max": 5, "about": "Ideas are in a clear order and stay on the question." },
+            { "id": "c4", "name": "Language", "max": 5, "about": "Writing is clear, accurate and suited to an essay." }
+          ]
         }
       ]
     },
@@ -58,7 +76,13 @@
           "id": "q4",
           "type": "essay",
           "prompt": "Compare how the endings of two works you have studied shape the reader's or audience's judgement of what came before.",
-          "marks": 30
+          "marks": 30,
+          "criteria": [
+            { "id": "c1", "name": "Knowledge and comparison", "max": 10, "about": "Knows both works well and uses them to answer the question, with real points of comparison." },
+            { "id": "c2", "name": "Analysing the writers' choices", "max": 10, "about": "Explains and compares how each writer shapes meaning." },
+            { "id": "c3", "name": "Structure and focus", "max": 5, "about": "Ideas are in a clear order and stay on the question." },
+            { "id": "c4", "name": "Language", "max": 5, "about": "Writing is clear, accurate and suited to an essay." }
+          ]
         }
       ]
     }
