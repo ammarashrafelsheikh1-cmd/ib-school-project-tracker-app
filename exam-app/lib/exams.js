@@ -10,7 +10,7 @@ const { HttpError } = require('./http');
 
 const LIMITS = {
   title: 200, subject: 200, instructions: 10000, source: 100000, prompt: 10000, option: 1000, wordGuide: 200,
-  withImages: 1500000, parts: 20, questions: 50, options: 10, readingMinutes: 60, minutes: 600, marks: 200, errors: 50,
+  withImages: 1500000, parts: 20, questions: 50, options: 10, readingMinutes: 60, minutes: 600, marks: 200, errors: 50, criteria: 10,
 };
 const EXAM_ID = /^[a-z0-9][a-z0-9-]{0,63}$/;
 const ITEM_ID = /^[A-Za-z][A-Za-z0-9_-]{0,39}$/;
@@ -164,6 +164,30 @@ function validateExam(input) {
     return out;
   });
 
+  /* Optional list of {id, name, max, about}. The maxima must add up to the marks of the question. */
+  function markingCriteria(value, at, where, marks) {
+    if (value === undefined || value === null || (Array.isArray(value) && !value.length)) return null;
+    if (!Array.isArray(value) || value.length > LIMITS.criteria) {
+      fail(at, `Question ${where} can have at most ${LIMITS.criteria} marking criteria.`);
+      return null;
+    }
+    const newId = idMaker(value, 'c');
+    const out = value.map((raw, i) => {
+      const c = isObject(raw) ? raw : {};
+      const what = `criterion ${i + 1} of question ${where}`;
+      const one = {
+        id: newId(c, `${at}.${i}`, `Criterion ${i + 1} of question ${where}`),
+        name: text(c.name, `${at}.${i}.name`, `The name of ${what}`, { max: 80, required: true, line: true }),
+        max: whole(c.max, `${at}.${i}.max`, `Marks for ${what}`, 1, 100),
+      };
+      const about = text(c.about, `${at}.${i}.about`, `The description of ${what}`, { max: 300, line: true });
+      return about ? { ...one, about } : one;
+    });
+    const total = out.reduce((n, c) => n + c.max, 0);
+    if (total !== marks) fail(at, `The criteria of question ${where} add up to ${total}, but it is worth ${marks} marks.`);
+    return out;
+  }
+
   function question(q, at, name) {
     if (!isObject(q)) {
       fail(at, `${name} could not be read.`);
@@ -179,6 +203,8 @@ function validateExam(input) {
     if (out.type !== 'mc') {
       const guide = text(q.wordGuide, `${at}.wordGuide`, `The word guide of question ${place(at)}`, { max: LIMITS.wordGuide, line: true });
       if (guide) out.wordGuide = guide;
+      const criteria = markingCriteria(q.criteria, `${at}.criteria`, place(at), out.marks);
+      if (criteria) out.criteria = criteria;
       return out;
     }
     const options = Array.isArray(q.options) ? q.options : [];

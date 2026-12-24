@@ -45,6 +45,23 @@ to ask, not as proof: a notification or a dead battery looks much the same.
 Try a full run with two devices before the first real mock. The practice page at `/practice` lets students learn the
 tools on their own, without a code. Nothing they write there reaches the teacher.
 
+## Marks and grades
+
+Each question has one mark, or a list of criteria that add up to it. In a paper, choose a ready-made set under Marking
+criteria (four of 5 for Paper 1, or 10, 10, 5 and 5 for Paper 2) and change any line. The descriptions are our own short
+wording, so check them against your subject guide. A session keeps the criteria its paper had when the session was made.
+Marks save as you go. If another teacher has changed the same mark meanwhile, you see both and choose which to keep.
+
+To get grades, press Grade boundaries in a session and type your school's own boundaries, as whole percentages or as marks.
+The app does not come with any. It shows how many students would get each grade before you save, and a scale can be kept for
+other sessions. A percentage is rounded to the nearest whole number, halves up, and that number is compared with the
+boundaries. There is no percentage or grade until every question that counts has a mark, including blank answers. A student
+who chose fewer questions than the paper asks for gets no percentage or grade.
+
+Students are not shown marks or grades by the app. Print their page if you want to hand results back.
+
+On the practice page, students can mark their own work after they finish. Those marks stay on their device.
+
 ## Write papers
 
 In Papers, make a new paper or duplicate a starter paper and change the copy. Starter papers cannot be edited. A paper

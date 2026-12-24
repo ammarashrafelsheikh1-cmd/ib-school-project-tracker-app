@@ -210,7 +210,9 @@ describe('in a real browser', { skip: playwright ? false : 'Playwright is not in
     await teacher.goto(app.base + '/teacher#session/' + en.id);
     await teacher.getByRole('button', { name: 'Lena Osei', exact: true }).click();
     await teacher.getByText('Then a reload.').first().waitFor();
-    await teacher.getByLabel('Mark', { exact: true }).first().fill('15');
+    for (const [name, n] of [['Understanding the text', 4], ['Analysing the writer', 4], ['Structure and focus', 4], ['Language', 3]]) {
+      await teacher.getByRole('radiogroup', { name }).first().getByRole('radio', { name: String(n), exact: true }).click();
+    }
     await teacher.getByLabel('Comment').first().fill('Good on the image. Say more about tone.');
     await teacher.getByLabel('Comment').first().blur();
     await until('the mark is saved', async () => {
@@ -226,7 +228,7 @@ describe('in a real browser', { skip: playwright ? false : 'Playwright is not in
     assert.ok(s.events.some((e) => e.type === 'paste_blocked'), 'the blocked paste is not in the log');
     await teacher.goto(app.base + '/teacher#sessions');
     await teacher.goto(app.base + '/teacher#session/' + en.id);
-    await teacher.getByText('15 / 20').waitFor();
+    await teacher.getByText('15 / 20, 75%').waitFor();
     await shot(teacher, '08-monitor');
   });
 

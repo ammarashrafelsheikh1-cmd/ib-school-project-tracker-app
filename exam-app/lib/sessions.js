@@ -8,6 +8,7 @@ const path = require('path');
 const { performance } = require('perf_hooks');
 const { HttpError } = require('./http');
 const { clock, elapsed, endedAt } = require('./clock');
+const grading = require('./grading');
 
 const CODE_CHARS = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 const MAX_WORK_BYTES = 1.5 * 1024 * 1024;
@@ -619,13 +620,13 @@ function register(router, { store, auth, exams, now = Date.now, limits = {} }) {
       extraPercent: s.extraPercent, addMinutes: s.addMinutes, released: s.released,
       current: s.work.current, words: wordsOf(s.work.answers), chosen: s.work.chosen,
       flagCount: s.events.filter((e) => NOTABLE.has(e.type)).length,
-      clock: c, late: s.late, marksTotal: marksTotal(entry.room.data, s),
+      clock: c, late: s.late, marksTotal: marksTotal(entry.room.data, s), result: grading.resultOf(entry.room.data, s),
     };
   }
   function full(entry, t) {
     const c = refresh(entry, t);
     const { tokenHash, oldTokenHashes, hist, histBytes, aside, lateSaves, ...rest } = entry.data;
-    return { ...rest, words: wordsOf(rest.work.answers), marksTotal: marksTotal(entry.room.data, rest), clock: c };
+    return { ...rest, words: wordsOf(rest.work.answers), marksTotal: marksTotal(entry.room.data, rest), result: grading.resultOf(entry.room.data, rest), clock: c };
   }
   const inOrder = (room) => [...room.sittings.values()].sort((a, b) =>
     a.data.number.localeCompare(b.data.number, 'en', { numeric: true }) || a.data.joinedAt - b.data.joinedAt);
@@ -641,6 +642,8 @@ function register(router, { store, auth, exams, now = Date.now, limits = {} }) {
     await ready;
     return handler(ctx);
   });
+
+  const marking = grading.register({ router, teacher, auth, store, now, save, getRoom });
 
   function newCode() {
     // Unique among every stored session, so a reopened one can keep its code.
@@ -802,13 +805,7 @@ function register(router, { store, auth, exams, now = Date.now, limits = {} }) {
         const q = questions.get(id);
         if (!q || BAD_KEYS.has(id)) continue;
         if (m === null) { delete next.marks[id]; continue; }
-        if (!isObj(m)) throw bad('Marks could not be read.');
-        const old = has(s.marks, id) ? s.marks[id] : { score: null, comment: '' };
-        const score = m.score === undefined ? old.score : m.score;
-        if (score !== null && (typeof score !== 'number' || !(score >= 0) || (typeof q.marks === 'number' && score > q.marks))) {
-          throw bad(`The mark must be between 0 and ${q.marks}.`, 'bad_mark');
-        }
-        next.marks[id] = { score, comment: typeof m.comment === 'string' ? m.comment.slice(0, 20000) : old.comment };
+        next.marks[id] = grading.nextMark(q, has(s.marks, id) ? s.marks[id] : null, m);
       }
     }
     if (body.status !== undefined && body.status !== 'active') throw bad('The status can only be set to active.');
@@ -819,9 +816,10 @@ function register(router, { store, auth, exams, now = Date.now, limits = {} }) {
       if (next.released === undefined) next.released = true;
       addEvents(s, [{ t, type: 'reopened', detail: '' }]);
     }
+    const marked = next.marks ? grading.markChanges(s.marks, next.marks, s.id) : [];
     Object.assign(s, next);
     refresh(entry, t);
-    await save(entry);
+    await Promise.all([save(entry), marking.log(entry.room, body.by, marked)]);
     return full(entry, now());
   });
 
@@ -857,9 +855,9 @@ function register(router, { store, auth, exams, now = Date.now, limits = {} }) {
       'Added minutes', 'Activity count', ...(exam.choose ? ['Chosen'] : [])];
     questions.forEach(({ q }, i) => {
       const n = `Q${i + 1}`;
-      head.push(q.type === 'mc' ? `${n} answer` : `${n} words`, `${n} mark${q.marks ? ` (max ${q.marks})` : ''}`, `${n} comment`);
+      head.push(q.type === 'mc' ? `${n} answer` : `${n} words`, ...(q.criteria || []).map((c) => `${n} ${c.name} (max ${c.max})`), `${n} mark${q.marks ? ` (max ${q.marks})` : ''}`, `${n} comment`);
     });
-    head.push('Total');
+    head.push('Total', 'Out of', 'Percentage', 'Grade', 'Marking');
     const lines = [head];
     for (const e of inOrder(room)) {
       const r = row(e, t);
@@ -871,9 +869,10 @@ function register(router, { store, auth, exams, now = Date.now, limits = {} }) {
       for (const { q } of questions) {
         const a = has(s.work.answers, q.id) ? s.work.answers[q.id] : null;
         const m = has(s.marks, q.id) ? s.marks[q.id] : { score: null, comment: '' };
-        line.push(q.type === 'mc' ? (Number.isInteger(a) ? String.fromCharCode(65 + a) : '') : r.words[q.id] || 0, m.score, m.comment);
+        line.push(q.type === 'mc' ? (Number.isInteger(a) ? String.fromCharCode(65 + a) : '') : r.words[q.id] || 0,
+          ...(q.criteria || []).map((c) => obj(m.criteria)[c.id]), m.score, m.comment);
       }
-      line.push(r.marksTotal);
+      line.push(r.marksTotal, r.result.max, r.result.percent, r.result.grade, r.result.ready ? 'Finished' : 'Not fully marked');
       lines.push(line);
     }
     const body = `\ufeff${lines.map((l) => l.map(csvCell).join(',')).join('\r\n')}\r\n`;

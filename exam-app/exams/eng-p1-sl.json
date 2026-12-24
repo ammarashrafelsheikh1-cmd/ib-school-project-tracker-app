@@ -19,7 +19,13 @@
           "id": "q1",
           "type": "essay",
           "prompt": "Write a guided analysis of this text.\n**In what ways does the advertisement use image and text to persuade its audience?**",
-          "marks": 20
+          "marks": 20,
+          "criteria": [
+            { "id": "c1", "name": "Understanding the text", "max": 5, "about": "Shows what the text says and suggests, with fitting references to it." },
+            { "id": "c2", "name": "Analysing the writer's choices", "max": 5, "about": "Explains how language, form and layout create effects on the reader." },
+            { "id": "c3", "name": "Structure and focus", "max": 5, "about": "Ideas are in a clear order and stay on the question." },
+            { "id": "c4", "name": "Language", "max": 5, "about": "Writing is clear, accurate and suited to an essay." }
+          ]
         }
       ]
     },
@@ -32,7 +38,13 @@
           "id": "q2",
           "type": "essay",
           "prompt": "Write a guided analysis of this text.\n**How does the blogger use humour to engage her readers, and to what end?**",
-          "marks": 20
+          "marks": 20,
+          "criteria": [
+            { "id": "c1", "name": "Understanding the text", "max": 5, "about": "Shows what the text says and suggests, with fitting references to it." },
+            { "id": "c2", "name": "Analysing the writer's choices", "max": 5, "about": "Explains how language, form and layout create effects on the reader." },
+            { "id": "c3", "name": "Structure and focus", "max": 5, "about": "Ideas are in a clear order and stay on the question." },
+            { "id": "c4", "name": "Language", "max": 5, "about": "Writing is clear, accurate and suited to an essay." }
+          ]
         }
       ]
     }

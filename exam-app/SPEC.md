@@ -161,6 +161,15 @@ White work surface, near-black ink `--ink:#16181d`, one deep teal `--brand:#0b5c
 Script order: util, markup, teacher, teacher-exams, teacher-sessions; teacher.js boots on DOMContentLoaded.
 Session view: big code + join address (projector-friendly full-screen "Show code" view), start/pause/resume/add 5 minutes/end with confirmations, polling every 3 s without losing focus or typed input, one row per student (online, words, current text, last saved, activity count, extra time select 0/10/25/50/100%, "Let back in"), student detail with answers, highlights count, activity log, version history, marks + comment per question, print one/all (each student on a new page), CSV.
 
+## Marks and grades
+
+- `public/js/grades.js` holds every sum and is used by the server (`require`) and the pages (`Exam.grades`): `paper(exam, chosen, marks)` → `{total,max,percent,ready,unmarked,noMax,missingParts}`, `grade(scale, result)`, `criteriaTotal`, `checkScale`, `weighted`.
+- A question may have `criteria:[{id,name,max,about?}]` (max 10) that add up to `marks`; not sent to students in a session. `Exam.criteria` has templates, mark buttons and the paper editor.
+- Stored mark: `{score, comment, criteria?:{[id]:n}, auto?:true}`. With criteria, `score` is their sum, null until all are given. `PATCH .../students/:sid {marks:{[qid]:{score|criteria, comment, auto?, from?}}, by?}`: `from` is the mark the teacher was looking at; if the stored one differs, 409 `mark_changed` with `mark` and nothing is changed.
+- Rows and full sittings carry `result` (from `paper`, plus `grade`). Session has `scale:{name,basis:"percent"|"marks",bands:[{label,from}]}` or none.
+- `POST /api/teacher/sessions/:id/scale {scale|null, by?}`, `GET .../marking-history` (append-only `marking.jsonl`: mark and boundary changes), `GET/POST /api/teacher/scales`, `DELETE /api/teacher/scales/:id`.
+- `Exam.selfmark` (practice finish page) keeps `exam-room:selfmark`, `exam-room:attempts` and `exam-room:bounds` on the device.
+
 ## Server protection
 
 - `lib/access.js`, `check(ctx, parts)` before every route: unknown `Host` → 421 `unknown_host`; a change from another site → 403 `other_site`;
