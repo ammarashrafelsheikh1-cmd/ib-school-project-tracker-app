@@ -106,7 +106,7 @@
           loginWait = null;
           resolve();
         } catch (e) {
-          error.textContent = e.status === 401 || e.status === 403 ? "That password is not right." : e.message;
+          error.textContent = e.status === 401 ? "That password is not right." : e.message;
           button.disabled = false;
           input.select();
         }

@@ -169,3 +169,13 @@ Session view: big code + join address (projector-friendly full-screen "Show code
 - Rows and full sittings carry `result` (from `paper`, plus `grade`). Session has `scale:{name,basis:"percent"|"marks",bands:[{label,from}]}` or none.
 - `POST /api/teacher/sessions/:id/scale {scale|null, by?}`, `GET .../marking-history` (append-only `marking.jsonl`: mark and boundary changes), `GET/POST /api/teacher/scales`, `DELETE /api/teacher/scales/:id`.
 - `Exam.selfmark` (practice finish page) keeps `exam-room:selfmark`, `exam-room:attempts` and `exam-room:bounds` on the device.
+
+## Server protection
+
+- `lib/access.js`, `check(ctx, parts)` before every route: unknown `Host` → 421 `unknown_host`; a change from another site → 403 `other_site`;
+  teacher pages from another device while `teacherLocalOnly` → 403 `teacher_local_only`. `here(ctx)`: made on this computer, judged by the socket.
+- `GET/PUT /api/teacher/access` `{teacherLocalOnly}` (stored in `data/access.json`; changed only from the server computer).
+  `createApp({teacherLocalOnly, publicUrl, allowedHosts})`; env `TEACHER_LOCAL_ONLY`, `PUBLIC_URL`, `ALLOWED_HOSTS`. `app.access.teacherLocalOnly()`.
+- `POST /api/teacher/logout-all`. 429 `too_many_requests` (burst 120, then 8 a second per sit token), `too_many_joins` (300 per address and session).
+- `lib/lock.js`: one server per data folder (`data/.lock`); `createApp` throws `DATA_IN_USE`. `lib/time.js`: exam time independent of the computer's date.
+- CSP has no `unsafe-inline`: no inline scripts, no `style="..."` in HTML or `setAttribute("style")`; setting `node.style.x` is fine.

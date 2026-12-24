@@ -90,6 +90,27 @@ test('devices', opts, async (t) => {
       await look('back');
     });
 
+    for (const how of ['the teacher ends the exam', 'time runs out']) {
+      await t.test(`when ${how}, the work reaches the server and nothing is left on the device`, async () => {
+        const mine = await running(app);
+        const page = await (await browser.newContext()).newPage();
+        page.on('dialog', (d) => d.accept());
+        await join(page, app, mine.s, '9');
+        await answer(page).pressSequentially(SECRET);
+        await page.waitForTimeout(1500);
+        const id = (await mine.t.req('GET', `/sessions/${mine.s.id}`)).json.students[0].id;
+        if (how === 'time runs out') await mine.t.req('PATCH', `/sessions/${mine.s.id}/students/${id}`, { addMinutes: -29.95 });
+        else await mine.t.req('POST', `/sessions/${mine.s.id}/action`, { action: 'end' });
+        await page.getByRole('button', { name: 'Back to the join page' }).waitFor({ timeout: 20000 });
+        assert.match(JSON.stringify((await mine.t.req('GET', `/sessions/${mine.s.id}/students/${id}`)).json), /kettle sang quietly/);
+        await page.getByRole('button', { name: 'Back to the join page' }).click();
+        await page.getByRole('heading', { name: 'Join your exam' }).waitFor();
+        await page.waitForTimeout(600);
+        const seen = await page.evaluate(() => document.body.innerText + [...document.querySelectorAll('input,textarea')].map((n) => n.value).join(' '));
+        assert.doesNotMatch(seen + await stored(page), /kettle|Lena/);
+      });
+    }
+
     await t.test('work the server has not confirmed stays on the device, and the join page says so', async () => {
       const page = await (await browser.newContext()).newPage();
       page.on('dialog', (d) => d.accept());
