@@ -2,15 +2,19 @@
    Exam.editor.create({lang,dir,type,value,onInput,readOnly,label,wordGuide,maxChars})
      -> {el, setReadOnly(b), getValue(), setValue(v), focus()}
    Exam.editor.protect(textarea, {maxChars})  same paste guard and settings for any other textarea (used by notes)
-   Exam.editor.forgetClips()                  empty the in-exam clipboard when another student starts on the same page */
+   Exam.editor.forgetClips(overwrite)         empty the in-exam clipboard when another student starts on the same page;
+                                              overwrite also clears the device clipboard if text was copied in the exam */
 (function () {
   "use strict";
   var Exam = window.Exam = window.Exam || {};
   var DEFAULT_MAX = 60000;
+  var LONG = 80;               // characters arriving in one step that nobody types
+  var inserting = false;       // true while this file inserts text itself
 
   /* ---------- in-exam clipboard, shared by every pane and the source text ---------- */
 
   var clips = [];            // newest first: {raw, norm}
+  var carried = false;       // the device clipboard may still hold text from this exam
   var fields = [];           // every protected textarea
   var expectedUndo = null;   // the pane a toolbar undo or redo was asked for
 
@@ -28,6 +32,32 @@
     if (clips.length > 20) clips.length = 20;
   }
 
+  // For the end of an exam. The device's own clipboard may still hold part of an essay, which the next student could paste into
+  // another app, so when something was copied it is overwritten. Browsers only allow that during a tap or a key press.
+  function forgetClips(overwrite) {
+    var copied = clips.length > 0 || carried;
+    clips = [];
+    fields = fields.filter(function (f) { return f.isConnected; });
+    if (!overwrite || !copied) return;
+    carried = true;
+    function put(e) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      if (e.clipboardData) { e.clipboardData.setData("text/plain", " "); carried = false; }
+    }
+    window.addEventListener("copy", put, true);
+    var t = document.createElement("textarea"), was = document.activeElement;
+    t.value = "-";
+    t.className = "sr-only";
+    t.readOnly = true;
+    document.body.appendChild(t);
+    t.select();
+    try { document.execCommand("copy"); } catch (e) { /* not allowed here */ }
+    t.remove();
+    if (was && was.focus) was.focus({ preventScroll: true });
+    window.removeEventListener("copy", put, true);
+  }
+
   function isTextField(n) {
     return !!n && (n.tagName === "TEXTAREA" || (n.tagName === "INPUT" && /^(text|search|)$/.test(n.type || "")));
   }
@@ -40,11 +70,11 @@
 
   // Text already visible in the exam is not outside material. This also covers a copy made just before a page reload,
   // which the in-memory clipboard no longer knows about.
-  function fromInside(text) {
+  function fromInside(text, self) {   // self: a field that already contains the text and so proves nothing
     var norm = normalise(text);
     if (!norm) return true;
     if (clips.some(function (c) { return c.norm === norm; })) return true;
-    if (fields.some(function (f) { return f.isConnected && normalise(f.value).indexOf(norm) >= 0; })) return true;
+    if (fields.some(function (f) { return f !== self && f.isConnected && normalise(f.value).indexOf(norm) >= 0; })) return true;
     return !!document.body && normalise(document.body.textContent).indexOf(norm) >= 0;
   }
 
@@ -109,7 +139,9 @@
     if (ta.readOnly || ta.disabled) return false;
     focusField(ta);
     var before = ta.value, ok = false;
+    inserting = true;
     try { ok = document.execCommand("insertText", false, text); } catch (e) { ok = false; }
+    inserting = false;
     if (!ok && ta.value === before) {
       var room = ta.maxLength > 0 ? ta.maxLength - (before.length - (ta.selectionEnd - ta.selectionStart)) : text.length;
       ta.setRangeText(text.slice(0, Math.max(0, room)), ta.selectionStart, ta.selectionEnd, "end");
@@ -168,6 +200,19 @@
       if (!/^insertFrom(Paste|Drop|Yank)/.test(e.inputType || "")) return;
       var t = e.data || (e.dataTransfer && e.dataTransfer.getData("text/plain")) || "";
       if (t && !fromInside(t)) { e.preventDefault(); blocked(characters(t)); }
+    });
+    // Some Android keyboards insert from their own clipboard as if it had been typed, and rewriting tools replace whole passages,
+    // both without a paste event. Dictation and handwriting look the same, so this is noted for the teacher and never blocked.
+    var size = -1;
+    ta.addEventListener("focus", function () { size = ta.value.length; });
+    ta.addEventListener("beforeinput", function () { size = ta.value.length - (ta.selectionEnd - ta.selectionStart); });
+    ta.addEventListener("input", function (e) {
+      var added = size < 0 ? 0 : ta.value.length - size, kind = e.inputType || "";
+      size = ta.value.length;
+      if (added >= LONG && !inserting && /^insert(Text|CompositionText|FromComposition|ReplacementText)?$/.test(kind) &&
+          !fromInside(ta.value.slice(Math.max(0, ta.selectionEnd - added), ta.selectionEnd), ta)) {
+        document.dispatchEvent(new CustomEvent("exam:event", { detail: { type: "long_insert", detail: added + " characters" } }));
+      }
     });
     ta.addEventListener("input", function () {
       if (ta.value.length >= max) {
@@ -418,5 +463,5 @@
     };
   }
 
-  Exam.editor = { create: create, protect: protect, forgetClips: function () { clips = []; } };
+  Exam.editor = { create: create, protect: protect, forgetClips: forgetClips };
 })();

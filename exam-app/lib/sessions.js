@@ -24,7 +24,7 @@ const MAX_ASIDE = 5;
 
 const STYLES = new Set(['yellow', 'blue', 'pink', 'underline']);
 const NOTABLE = new Set(['left_window', 'fullscreen_exit', 'paste_blocked', 'drop_blocked', 'devtools_key',
-  'print_blocked', 'extra_work_kept']);
+  'print_blocked', 'extra_work_kept', 'screen_shared', 'long_insert']);
 const BAD_KEYS = new Set(['__proto__', 'constructor', 'prototype']);
 
 // ---------- small helpers ----------
@@ -317,20 +317,23 @@ function register(router, { store, auth, exams, now = Date.now }) {
   }
 
   /** Work that cannot become the current version (old device, or after submitting) is kept in the history. */
+  // Resolves true when the device may delete its copy: the answers are here, or were already.
   async function keepAside(entry, body, t, reason) {
     const s = entry.data;
-    if (!isObj(body.work) || !Number.isSafeInteger(body.rev) || clock(entry.room.data, s, t).phase === 'lobby') return;
+    if (!isObj(body.work) || !Number.isSafeInteger(body.rev) || clock(entry.room.data, s, t).phase === 'lobby') return false;
     s.aside = s.aside || {};
     const last = s.aside[reason] || { rev: 0, n: 0 };
-    if (body.rev <= last.rev || last.n >= MAX_ASIDE) return;
     let work;
-    try { work = cleanWork(body.work, entry.room.data.exam, s.work); } catch { return; }
-    if (sameAnswers(work, s.work) || textSize(work.answers) === 0) return;
-    s.aside[reason] = { rev: body.rev, n: last.n + 1 };
+    try { work = cleanWork(body.work, entry.room.data.exam, s.work); } catch { return false; }
+    const hash = sha(JSON.stringify(work.answers));
+    if (sameAnswers(work, s.work) || textSize(work.answers) === 0 || last.hash === hash) return true;
+    if (body.rev <= last.rev || last.n >= MAX_ASIDE) return false;
+    s.aside[reason] = { rev: body.rev, n: last.n + 1, hash };
     addEvents(s, [{ t, type: 'extra_work_kept', detail: reason === 'old_device'
       ? 'Different writing arrived from the previous device. It is in the version history.'
       : 'Different writing arrived after submitting. It is in the version history.' }]);
     await Promise.all([appendHistory(entry, version(body.rev, work, t, reason)), save(entry)]);
+    return true;
   }
 
   // ----- applying work -----
@@ -399,6 +402,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
   const moved = () => new HttpError(401, 'moved', 'This exam was opened on another device.');
 
   /** Reads the body, then finds the sitting: the token may have changed while the body was arriving. */
+  const withKept = (err, kept) => { err.extra = { ...err.extra, kept }; return err; };
   async function studentRequest(ctx) {
     await ready;
     lookup(ctx);
@@ -406,8 +410,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
     const { entry, old } = lookup(ctx);
     const t = now();
     if (old) {
-      await keepAside(entry, body, t, 'old_device');
-      throw moved();
+      throw withKept(moved(), await keepAside(entry, body, t, 'old_device'));
     }
     entry.data.lastSeen = t;
     return { entry, body, t };
@@ -498,8 +501,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
     const { entry, body, t } = await studentRequest(ctx);
     const s = entry.data;
     if (s.status === 'submitted') {
-      await keepAside(entry, body, t, 'after_submit');
-      throw alreadySubmitted(s);
+      throw withKept(alreadySubmitted(s), await keepAside(entry, body, t, 'after_submit'));
     }
     const { changed, waits } = applyWork(entry, body, t);
     const added = addEvents(s, cleanEvents(body.events, entry.room.data, t));
@@ -514,9 +516,9 @@ function register(router, { store, auth, exams, now = Date.now }) {
     const { entry, body, t } = await studentRequest(ctx);
     const s = entry.data;
     if (s.status === 'submitted') {
-      await keepAside(entry, body, t, 'after_submit');
+      const kept = await keepAside(entry, body, t, 'after_submit');
       await flush(entry);
-      return { status: 'submitted', submittedAt: s.submittedAt };
+      return { status: 'submitted', submittedAt: s.submittedAt, ...(kept ? {} : { savedRev: s.rev }) };
     }
     const c = refresh(entry, t);
     if (!entry.room.data.startedAt || c.phase === 'lobby' || c.phase === 'reading') {

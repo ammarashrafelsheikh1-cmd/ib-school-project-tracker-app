@@ -145,6 +145,8 @@
     online: "Connection came back",
     devtools_key: "Pressed a browser tools shortcut, which was blocked where possible",
     print_blocked: "Tried to print",
+    screen_shared: "Had another app beside the exam (split screen)",
+    long_insert: "A long passage arrived in one step. Dictation, handwriting or a keyboard's own clipboard can do this",
     extra_work_kept: "Other writing was kept, and the main answers were not changed",
     joined: "Joined the session",
     resumed: "Rejoined the session",
@@ -736,7 +738,11 @@
       });
       dlg.addEventListener("fullscreenchange", function () { if (!document.fullscreenElement && dlg.open) dlg.close(); });
       document.body.append(dlg);
-      dlg.showModal();
+      if (dlg.showModal) dlg.showModal();
+      else { // Safari before 15.4
+        dlg.setAttribute("open", "");
+        dlg.close = function () { dlg.removeAttribute("open"); dlg.dispatchEvent(new Event("close")); };
+      }
       V.beam.paint();
       tick();
       if (dlg.requestFullscreen) dlg.requestFullscreen().catch(function () {});
