@@ -7,6 +7,7 @@ const fs = require('fs');
 const path = require('path');
 const { HttpError } = require('./http');
 const { clock, elapsed, endedAt } = require('./clock');
+const grading = require('./grading');
 
 const CODE_CHARS = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 const MAX_WORK_BYTES = 1.5 * 1024 * 1024;
@@ -552,13 +553,13 @@ function register(router, { store, auth, exams, now = Date.now }) {
       extraPercent: s.extraPercent, addMinutes: s.addMinutes, released: s.released,
       current: s.work.current, words: wordsOf(s.work.answers), chosen: s.work.chosen,
       flagCount: s.events.filter((e) => NOTABLE.has(e.type)).length,
-      clock: c, late: s.late, marksTotal: marksTotal(entry.room.data, s),
+      clock: c, late: s.late, marksTotal: marksTotal(entry.room.data, s), result: grading.resultOf(entry.room.data, s),
     };
   }
   function full(entry, t) {
     const c = refresh(entry, t);
     const { tokenHash, oldTokenHashes, hist, aside, lateSaves, ...rest } = entry.data;
-    return { ...rest, words: wordsOf(rest.work.answers), marksTotal: marksTotal(entry.room.data, rest), clock: c };
+    return { ...rest, words: wordsOf(rest.work.answers), marksTotal: marksTotal(entry.room.data, rest), result: grading.resultOf(entry.room.data, rest), clock: c };
   }
   const inOrder = (room) => [...room.sittings.values()].sort((a, b) =>
     a.data.number.localeCompare(b.data.number, 'en', { numeric: true }) || a.data.joinedAt - b.data.joinedAt);
@@ -574,6 +575,8 @@ function register(router, { store, auth, exams, now = Date.now }) {
     await ready;
     return handler(ctx);
   });
+
+  const marking = grading.register({ router, teacher, auth, store, now, save, getRoom });
 
   function newCode() {
     // Unique among every stored session, so a reopened one can keep its code.
@@ -752,9 +755,10 @@ function register(router, { store, auth, exams, now = Date.now }) {
       if (next.released === undefined) next.released = true;
       addEvents(s, [{ t, type: 'reopened', detail: '' }]);
     }
+    const marked = next.marks ? grading.markChanges(s.marks, next.marks, s.id) : [];
     Object.assign(s, next);
     refresh(entry, t);
-    await save(entry);
+    await Promise.all([save(entry), marking.log(entry.room, body.by, marked)]);
     return full(entry, now());
   });
 
@@ -792,7 +796,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
       const n = `Q${i + 1}`;
       head.push(q.type === 'mc' ? `${n} answer` : `${n} words`, `${n} mark${q.marks ? ` (max ${q.marks})` : ''}`, `${n} comment`);
     });
-    head.push('Total');
+    head.push('Total', 'Out of', 'Percentage', 'Grade', 'Marking');
     const lines = [head];
     for (const e of inOrder(room)) {
       const r = row(e, t);
@@ -806,7 +810,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
         const m = has(s.marks, q.id) ? s.marks[q.id] : { score: null, comment: '' };
         line.push(q.type === 'mc' ? (Number.isInteger(a) ? String.fromCharCode(65 + a) : '') : r.words[q.id] || 0, m.score, m.comment);
       }
-      line.push(r.marksTotal);
+      line.push(r.marksTotal, r.result.max, r.result.percent, r.result.grade, r.result.ready ? 'Finished' : 'Not fully marked');
       lines.push(line);
     }
     const body = `\ufeff${lines.map((l) => l.map(csvCell).join(',')).join('\r\n')}\r\n`;
