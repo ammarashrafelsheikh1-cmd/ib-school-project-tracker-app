@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content><include domain="sharedpref" path="day.xml" requireFlags="clientSideEncryption"/><include domain="sharedpref" path="day.xml" requireFlags="deviceToDeviceTransfer"/></full-backup-content>

@@ -21,7 +21,7 @@ Smoke check. Run it after every change to `index.html`:
 node .claude/skills/run-ib-planner/driver.cjs smoke
 ```
 
-It runs 21 checks in about 8 s and ends with `SMOKE PASS (21 checks)` and exit 0. It covers:
+It runs 72 checks in about 35 s and ends with `SMOKE PASS (72 checks)` and exit 0. The first part covers:
 
 - every tab renders;
 - a marking with two test photos (the tall one is split, so 3 images are sent) streams a 5/7 result;
@@ -33,6 +33,8 @@ It runs 21 checks in about 8 s and ends with `SMOKE PASS (21 checks)` and exit 0
 - there's no sideways scroll at 375 px;
 - the page without Claude shows its "needs Claude" note;
 - there are no console errors.
+
+The second part (`faults()` in the driver) has one check for each fault found in the page before: HTML in saved, typed and Claude text, broken or oversized saved data, every migration step, midnight, forgotten stopwatches, the plan and its editor, typing while the page redraws, undo, backup, publishing, the guide, control sizes and timers. It fixes the clock with `page.clock` and brings its own saved data (`STATE()`), so the student's data can change without breaking it. Add a check there for each new fault.
 
 Screenshots go to `/tmp/ib-planner-shots/` (`mark-form.png`, `mark-result.png`, `mark-mobile.png`, `mark-mobile-dark.png`). Set `SHOTS=<dir>` to change that.
 
@@ -124,7 +126,12 @@ The live copy is the artifact with slug `771cdbf9-b41d-47b0-80fb-bdb91c3f9b38` (
   The driver's fake artifact reproduces the reload, so test this way and not with `--no-artifact`.
 - **After the first publish, the driver serves the published copy of `index.html`, not the file on disk.** Run `fresh`, or restart the driver, after editing the file.
 - **Saved state wins by `savedAt`.** The localStorage state (`ibp-state`) beats the state embedded in the page when its `savedAt` is newer. Use `fresh` for a clean start. Older saved states have no `marks` array; the loader adds one.
-- **Publishing is delayed on purpose.** It happens about 1.5 s after the last save. It's also held while a text field has focus or a marking call is running (`mkBusy`), because the reload would cut the stream. `published` can therefore read 0 right after an action; use `waitjs`.
+- **Publishing is delayed on purpose.** It happens about 1.5 s after the last save. It's also held while a text field has focus, a dialog is open or a marking call is running (`mkBusy`), because the reload would lose the text or cut the stream. Leaving the field starts it again. `published` can therefore read 0 right after an action; use `waitjs`.
+- **`render()` compares, it does not replace.** It builds the HTML of the open tab and `morph()` changes only the nodes that differ, so focus, typed text and open sections stay. A form control follows the saved data only when its default value changed. `render(true)` redraws the whole tab: use it when a form has to take new values (the marking form does).
+- **All saved data goes through `clean()`** when it is loaded, restored or taken from another tab. It checks the type of everything and drops nothing it does not know. When you add a field to the state, add it there too if it is an id, date, number, colour or link, because the views put those into HTML. If `clean()` had to change something, the old text is kept in localStorage `ibp-rescue`.
+- **Plan changes have a start day.** `planFromToday()` puts the old sessions and free days into `S.plan.old` with an `until` date, so earlier days keep their subjects. `planFor(day)` picks the right one.
+- **Other keys on the device:** `ibp-forms` (unsent form text), `ibp-undo`, `ibp-guide` in sessionStorage; `ibp-before` (planner before a restore) and `ibp-rescue` in localStorage.
+- **`TODAY` can change** while the page is open (`newDay()`), so do not copy it into a constant.
 - **New state must be declared above `render()`.** The script ends with a call to `render()`. Any `let` that a view reads must be declared above `function render()`, or loading straight into that view throws a temporal dead zone error. The marking block sits just above `render()` for this reason.
 - **The result panel shows a placeholder first.** Before the first streamed text it shows "Reading your work… N s", so `#mkfb` is never empty. To act on real text (Stop, for example), wait until `#mkthink` is gone.
 - **`#mark-<id>` is rewritten to `#mark`** with `history.replaceState`, after the subject is copied into the draft. `nav #mark-chem` ends on `#mark` with Chemistry selected.

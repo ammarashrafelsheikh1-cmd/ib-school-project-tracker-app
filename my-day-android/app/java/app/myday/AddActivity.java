@@ -23,5 +23,5 @@ public class AddActivity extends Activity {
         l.addView(r, Ui.wide(this, 16));
         setContentView(l); in.requestFocus();
     }
-    void save() { if (in.getText().toString().trim().isEmpty() || isFinishing()) return; Store.addTask(this, LocalDate.now(), in.getText().toString()); finish(); }
+    void save() { if (in.getText().toString().trim().isEmpty() || isFinishing()) return; Store.addTask(this, Now.today(), in.getText().toString()); finish(); }
 }
