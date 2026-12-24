@@ -182,6 +182,9 @@ not, and what the school has to do itself.
 `node tools/build-practice.js` writes `dist/practice.html`, one file with all the practice papers inside. It opens with a
 double click and needs no server, so it can be handed out for use at home. It includes the multiple-choice answers.
 
+`node tools/build-teacher-demo.js` writes `dist/teacher-demo.html`, the teacher console with made-up students, also one file. It runs
+the same pages and server code inside the browser. Nothing in it is saved, and real students cannot join it.
+
 ## Run the tests
 
 ```

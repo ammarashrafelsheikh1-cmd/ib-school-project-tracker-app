@@ -4,9 +4,11 @@
 const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
+const http = require('node:http');
 const net = require('node:net');
 const { spawn } = require('node:child_process');
 const { startApp, tempDir, Teacher, PASSWORD } = require('./helpers');
+const { build } = require('../tools/build-teacher-demo.js');
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const first = (...list) => list.find((p) => p && fs.existsSync(p));
@@ -181,6 +183,22 @@ for (const [name, engine] of Object.entries(ENGINES)) {
       await click('//a[normalize-space(.)="Room 4"]|//button[normalize-space(.)="Room 4"]');
       await el('//*[normalize-space(text())="Lena Osei"]');
       await clean('teacher page');
+
+      // The teacher demo: one file, with the server's code running in the page.
+      const demo = http.createServer((q, a) => { a.setHeader('Content-Type', 'text/html; charset=utf-8'); a.end(q.url === '/' ? build().html : ''); });
+      await new Promise((ok) => demo.listen(0, '127.0.0.1', ok));
+      try {
+        await wd('POST', S + '/url', { url: `http://127.0.0.1:${demo.address().port}/` });
+        await js("window.__e = []; addEventListener('error', (e) => __e.push(e.message)); addEventListener('unhandledrejection', (e) => __e.push(String(e.reason)));");
+        await click('//a[normalize-space(.)="Sessions"]');
+        await click('//a[normalize-space(.)="Year 11 English, set B"]');
+        await el('//*[normalize-space(text())="Lena Osei"]');
+        const words = () => js("return document.querySelector('.mo-live tbody').innerText.match(/\\d+ words/g).join()");
+        const start = await words();
+        await click(B('Skip 5 minutes'));
+        await until('the students to write', async () => (await words()) !== start);
+        await clean('teacher demo');
+      } finally { demo.closeAllConnections(); demo.close(); }
     } finally {
       if (S) await wd('DELETE', S).catch(() => {});
       for (const k of kids) k.kill();
