@@ -30,13 +30,16 @@ function createApp({
   teacherPassword,
   now = Date.now,
   host = '',
+  limits,
 } = {}) {
   const store = createStore(dataDir);
   const router = createRouter();
   const server = http.createServer(router.handle);
   // Longer than the 5 second sync interval, so a device keeps one connection for the whole exam.
   server.keepAliveTimeout = 65000;
-  server.headersTimeout = 70000;
+  // A device that starts a request and never finishes it is cut off.
+  server.headersTimeout = 20000;
+  server.requestTimeout = 120000;
 
   const joinUrls = () => {
     const address = server.address();
@@ -48,7 +51,7 @@ function createApp({
   const authApi = { ...auth, ...auth.register(router, { store, config }) };
   const exams = require('./lib/exams').register(router, { store, auth: authApi, builtinDir });
   const media = require('./lib/media').register(router, { store, auth: authApi });
-  const sessions = require('./lib/sessions').register(router, { store, auth: authApi, exams, now });
+  const sessions = require('./lib/sessions').register(router, { store, auth: authApi, exams, now, limits });
 
   const sendFile = serveStatic(publicDir);
   const pages = { '/': 'index.html', '/practice': 'practice.html', '/teacher': 'teacher.html' };

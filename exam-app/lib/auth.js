@@ -156,7 +156,7 @@ function register(router, { store, config = {} }) {
     while (sessions.size >= MAX_SESSIONS) sessions.delete(sessions.keys().next().value);
     const token = crypto.randomBytes(32).toString('base64url');
     sessions.set(sha256(token), { createdAt: t, lastSeen: t });
-    await save();
+    await save().catch(() => {}); // a full disk must not keep the teacher out: only a restart would sign them out
     // No Max-Age: closing the browser on a shared computer signs the teacher out.
     ctx.setCookie(COOKIE, token, { httpOnly: true, sameSite: 'Strict' });
     return { ok: true };
