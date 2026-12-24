@@ -114,8 +114,9 @@ for (const [name, start, lang] of [['English', 'Start Paper 1 practice, standard
       const groups = page.getByRole('radiogroup');
       await groups.first().waitFor();
       assert.equal(await groups.count(), 4);
+      await page.getByRole('group', { name: 'Your answer to Question 1' }).getByText('One two three').waitFor();
       for (const [i, n] of [5, 4, 3].entries()) await groups.nth(i).getByRole('radio', { name: String(n), exact: true }).tap();
-      await page.getByText('No marks yet, out of 20').waitFor();
+      await page.getByText('Not finished, out of 20').waitFor();
       await groups.nth(3).getByRole('radio', { name: '2', exact: true }).tap();
       await page.getByText('14 out of 20, 70%').waitFor();
       await page.getByText('Grade boundaries (optional)').tap();

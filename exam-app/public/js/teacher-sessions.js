@@ -509,7 +509,7 @@
       var s = V.data.session, list = V.data.students, c = V.data.clock;
       show(r.body, true);
       setText(r.title, s.title);
-      setText(r.paper, (s.exam.title !== s.title ? s.exam.title + ", " : "") + plural(s.exam.minutes, "minute") +
+      setText(r.paper, (s.exam.title !== s.title ? "\u2068" + s.exam.title + "\u2069, " : "") + plural(s.exam.minutes, "minute") +
         (s.exam.readingMinutes ? " after " + s.exam.readingMinutes + " min reading" : "") +
         (s.addMinutes ? ", " + s.addMinutes + " min added" : "") + (s.startedAt ? ", started " + timeOf(s.startedAt) : ""));
       setText(r.code, s.code);

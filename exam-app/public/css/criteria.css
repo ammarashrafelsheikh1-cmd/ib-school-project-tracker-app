@@ -20,7 +20,9 @@
 .sm h2 { font-size: 1.25rem; }
 .sm h3 { margin-block: 1.5rem .75rem; }
 .sm > p { margin-block-start: .5rem; }
-.sm-total { font-size: 1.25rem; font-weight: 650; }
+.sm-answer { margin-block-end: 1rem; }
+.sm-text { max-height: 22rem; overflow: auto; padding: .75rem 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--raised); font-family: var(--font-read); line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.sm-total { margin-block-start: 1.5rem !important; font-size: 1.25rem; font-weight: 650; }
 .sm summary { min-height: 44px; padding-block: .6rem; color: var(--brand); cursor: pointer; }
 .sm-bounds { display: flex; flex-wrap: wrap; gap: .75rem; }
 .sm-bounds label { display: grid; gap: .25rem; font-size: .875rem; }

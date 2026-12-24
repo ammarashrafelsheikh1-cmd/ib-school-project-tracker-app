@@ -39,7 +39,9 @@
           } });
         body = el("p", {}, el("label", { for: id, text: "Your mark out of " + x.q.marks }), " ", input);
       }
-      return el("section", {}, el("h3", { text: x.label }), body);
+      var said = String(o.work.answers[x.q.id] || "").trim();
+      return el("section", {}, el("h3", { text: x.label }), said ? el("details", { class: "sm-answer", open: true }, el("summary", { text: "Your answer" }),
+        el("div", { class: "sm-text", dir: "auto", lang: x.lang, tabindex: "0", role: "group", "aria-label": "Your answer to " + x.label, text: said })) : el("p", { class: "st-muted", text: "You left this answer blank." }), body);
     });
 
     function scale() {
@@ -52,10 +54,10 @@
     }
     function save() {
       var r = G.paper(o.exam, o.work.chosen, saved.marks), s = scale(), g = G.grade(s.scale, r);
-      total.textContent = r.total === null ? "No marks yet, out of " + r.max
+      total.textContent = r.total === null ? "Not finished, out of " + r.max
         : r.total + " out of " + r.max + (r.ready ? (r.percent === null ? "" : ", " + r.percent + "%") + (g ? ", grade " + g : "") : " so far");
       note.textContent = r.ready ? (g ? "The grade uses the boundaries you typed. It is not an IB result." : "")
-        : r.missingParts ? "You chose fewer questions than the paper asks for, so there is no percentage." : "A percentage appears when every question has a mark.";
+        : r.missingParts ? "You chose fewer questions than the paper asks for, so there is no percentage." : "Give every part a mark to see your total.";
       bounds.textContent = s.error;
       var ok = U.store.set(NOW, saved);
       var list = attempts(), old = list.filter(function (a) { return a.id === saved.id; })[0];
