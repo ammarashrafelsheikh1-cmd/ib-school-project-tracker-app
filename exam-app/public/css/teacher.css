@@ -57,7 +57,7 @@
 .te-papers { margin: .5rem 0 0; padding: 0; border-top: 1px solid var(--line); list-style: none; }
 .te-papers > li { display: flex; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
 .te-paper { min-width: 0; }
-.te-paper-title { display: inline-block; max-width: 100%; color: var(--ink); font-weight: 600; overflow-wrap: anywhere; text-decoration: none; }
+.te-paper-title { display: inline-block; max-width: 100%; color: var(--ink); font-weight: 600; overflow-wrap: break-word; overflow-wrap: anywhere; text-decoration: none; }
 .te-paper-title:hover { color: var(--brand); text-decoration: underline; }
 .te-paper .te-muted { font-size: .9rem; }
 .te-row-actions { display: flex; flex-shrink: 0; gap: .125rem; }
@@ -126,7 +126,7 @@
 .te-text:lang(ar), .te-text:lang(fa), .te-text:lang(ur) { font-family: "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", "Segoe UI", serif; font-size: 1.15rem; line-height: 1.8; }
 .te-preview-box { min-width: 0; margin-top: .75rem; }
 .te-preview-label { margin-bottom: .3rem; font-size: .875rem; font-weight: 550; color: var(--muted); }
-.te-preview { padding: .85rem 1rem; overflow-wrap: anywhere; border-radius: var(--radius); background: var(--panel); }
+.te-preview { padding: .85rem 1rem; overflow-wrap: break-word; overflow-wrap: anywhere; border-radius: var(--radius); background: var(--panel); }
 .te-preview > :first-child { margin-top: 0; }
 .te-preview > :last-child { margin-bottom: 0; }
 @media (min-width: 1000px) {
@@ -148,7 +148,7 @@
 .te-pv-tab[aria-pressed="true"] { color: var(--ink); box-shadow: inset 0 -3px 0 var(--brand); }
 .te-pv-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; }
 .te-pv-body.te-pv-single { grid-template-columns: minmax(0, 46rem); justify-content: center; }
-.te-pv-source { padding-inline-end: 2rem; border-inline-end: 1px solid var(--line); overflow-wrap: anywhere; }
+.te-pv-source { padding-inline-end: 2rem; border-inline-end: 1px solid var(--line); overflow-wrap: break-word; overflow-wrap: anywhere; }
 .te-pv-q { margin-bottom: 2rem; }
 .te-pv-choose { margin: 0 0 1rem; }
 .te-pv-qhead { display: flex; justify-content: space-between; gap: 1rem; margin-bottom: .5rem; }

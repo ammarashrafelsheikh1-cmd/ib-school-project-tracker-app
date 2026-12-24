@@ -2,6 +2,7 @@
 
 :root {
   color-scheme: light;
+  color-scheme: only light; /* Chrome and Samsung Internet on Android would otherwise recolour the page, highlights included */
   --bg: #ffffff;
   --panel: #f5f6f6;
   --raised: #ffffff;
@@ -107,6 +108,10 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 1rem 0; }
 [hidden] { display: none !important; }
 
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+/* iPadOS 15.0 to 15.3 */
+@supports not selector(:focus-visible) { button:focus, a:focus, input:focus, select:focus, [tabindex="0"]:focus { outline: 3px solid var(--focus); outline-offset: 2px; } }
+/* Two quick taps on a key or a button are two taps, not a zoom. Pinching still zooms. */
+button, a, label, input, select, textarea { touch-action: manipulation; }
 
 /* Buttons */
 .btn {

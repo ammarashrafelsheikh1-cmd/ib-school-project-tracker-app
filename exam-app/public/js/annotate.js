@@ -315,7 +315,7 @@
       mount({ mode: "edit", id: id, undo: o.undo || null, returnTo: o.returnTo }, "Highlight", "dialog");
       var p = pop;
 
-      var note = h("textarea", { "class": "an-note", rows: "3", dir: "auto", maxlength: String(NOTE_MAX), spellcheck: "false", autocomplete: "off", autocapitalize: "off", autocorrect: "off", "data-gramm": "false", "data-gramm_editor": "false", "data-enable-grammarly": "false", "data-lt-active": "false" });
+      var note = h("textarea", { "class": "an-note", rows: "3", dir: "auto", maxlength: String(NOTE_MAX), spellcheck: "false", autocomplete: "off", autocapitalize: "off", autocorrect: "off", writingsuggestions: "false", "data-gramm": "false", "data-gramm_editor": "false", "data-enable-grammarly": "false", "data-lt-active": "false" });
       note.value = noteOf(x);
       note.readOnly = !canEdit;
       p.note = note;
@@ -523,6 +523,8 @@
       drag = { id: ev.pointerId, x: ev.clientX, y: ev.clientY, from: at, words: words(), range: null,
         layer: document.body.appendChild(h("div", { "class": "an-drag " + opts.pen(), "aria-hidden": "true" })) };
     }
+    // Resting the finger first would start the tablet's own text selection and its Copy and Look Up menu.
+    function onDragSelect(ev) { if (drag) ev.preventDefault(); }
     function onPointerMove(ev) {
       if (!drag || ev.pointerId !== drag.id) return;
       if (!drag.range && Math.abs(ev.clientX - drag.x) < 8 && Math.abs(ev.clientY - drag.y) < 8) return;
@@ -724,6 +726,8 @@
       [document, "pointermove", onPointerMove, true],
       [document, "pointerup", onPointerUp, true],
       [document, "pointercancel", onPointerUp, true],
+      [document, "selectstart", onDragSelect, true],
+      [document, "contextmenu", onDragSelect, true],
       [document, "keydown", onKeyDown, true],
       [document, "scroll", onMove, true],
       [window, "resize", onMove, false],

@@ -3,7 +3,7 @@
 (function () {
   "use strict";
   var Exam = (window.Exam = window.Exam || {});
-  var U = Exam.util, el = U.el;
+  var U = Exam.util, el = U.el, D = Exam.device;
 
   var FIVE = 5 * 60000;
   var LETTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
@@ -19,6 +19,7 @@
   var screen = "";         // which screen is showing
   var finishing = "";      // "" | "submit" | "time" | "done" | "moved": no more editing
   var ticker = 0;
+  var backHold = null, awake = null; // see device.js
   var prefs = {};
 
   /* ---------- small helpers ---------- */
@@ -109,12 +110,11 @@
 
   /* ---------- full screen ---------- */
 
+  var ALT = D.apple ? "Option" : "Alt";
   function fsElement() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
-  // iPadOS calls itself a Mac. Safari there warns students about "typing in full screen" and drops out of it, so full screen
+  // Safari on an iPad warns students about "typing in full screen" and drops out of it, so full screen
   // is not offered on iPads and iPhones; Guided Access or the home-screen icon do that job.
-  var IOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-  var INSTALLED = navigator.standalone === true || !!(window.matchMedia && matchMedia("(display-mode: standalone), (display-mode: fullscreen)").matches);
-  var COARSE = !!(window.matchMedia && matchMedia("(pointer: coarse)").matches);
+  var IOS = D.ios, INSTALLED = D.installed, COARSE = D.coarse;
   function fsPossible() { return !IOS && !INSTALLED && !!(document.fullscreenEnabled || document.webkitFullscreenEnabled); }
   function enterFull() {
     guard.requestFullscreen().then(function (ok) {
@@ -146,7 +146,7 @@
   /* ---------- join ---------- */
 
   function field(id, label, attrs, hint) {
-    var input = el("input", Object.assign({ id: id, name: id, autocomplete: "off", spellcheck: "false" }, attrs));
+    var input = el("input", Object.assign({ id: id, name: id, autocomplete: "off", autocorrect: "off", spellcheck: "false" }, attrs));
     var err = el("span", { class: "error", id: id + "-e", hidden: true });
     input.setAttribute("aria-describedby", (hint ? id + "-h " : "") + id + "-e");
     return {
@@ -162,8 +162,8 @@
 
   function showJoin() {
     var code = field("code", "Exam code", { class: "st-code-in", maxlength: 9, autocapitalize: "characters", dir: "ltr" }, "Six letters and numbers, shown by your teacher.");
-    var name = field("name", "Full name", { maxlength: 80, dir: "auto" });
-    var number = field("number", "Candidate number", { maxlength: 40, dir: "ltr" }, "If you do not have one, use the number your teacher gives you.");
+    var name = field("name", "Full name", { maxlength: 80, dir: "auto", autocapitalize: "words" });
+    var number = field("number", "Candidate number", { maxlength: 40, dir: "ltr", autocapitalize: "off" }, "If you do not have one, use the number your teacher gives you.");
     var problem = el("p", { class: "st-problem", role: "alert", hidden: true });
     var go = el("button", { type: "submit", class: "btn primary st-wide", text: "Join" });
     var given = /[?&]code=([A-Za-z0-9]{6})\b/.exec(location.search);
@@ -194,7 +194,14 @@
         }
       });
     } }, code.el, name.el, number.el, problem, go);
-    show("join", page("st-narrow", heading("Join your exam"), form,
+    var kept = T.kept ? T.kept() : [], who = kept.map(function (k) { return k.number; }).filter(Boolean).join(", ");
+    show("join", page("st-narrow", heading("Join your exam"),
+      kept.length ? el("p", { class: "st-problem" }, "This device still holds work from an earlier student" + (who ? " (candidate number " : ""), who ? el("bdi", { text: who }) : null, who ? ")" : "",
+        kept.every(function (k) { return k.refused; }) ? " that the exam server did not accept. Tell your teacher, and do not clear this browser."
+          : " that has not reached the exam server. It is sent by itself when the server can be reached. Tell your teacher, and do not clear this browser.") : null,
+      form,
+      // The home-screen app and Safari keep separate storage, so a student who joins in one is a stranger to the other.
+      IOS && !INSTALLED ? el("p", { class: "st-aside", text: "If you use the Exam Room icon on the home screen, join from there and stay there. Safari and the icon do not share your exam." }) : null,
       el("p", { class: "st-aside" }, "Want to try the screen first? ", el("a", { href: "/practice", text: "Open the practice papers" }), ".")), "input");
   }
 
@@ -386,8 +393,8 @@
     if (practice) tool("pause", "Pause", function () { T.pause(); route(); });
     tool("help", "Help", function () {
       Exam.tools.help([
-        ["Alt + Page Down", "Next question"], ["Alt + Page Up", "Previous question"], ["Alt + 1", "Go to the text"], ["Alt + 2", "Go to your answer"],
-        ["Arrow keys in the text", "Pick a word. Hold Shift to pick more"], ["Enter or Alt + H", "Open the highlighter for the picked words"],
+        [ALT + " + Page Down", "Next question"], [ALT + " + Page Up", "Previous question"], [(D.apple ? "Control + Option" : "Alt") + " + 1", "Go to the text"], [(D.apple ? "Control + Option" : "Alt") + " + 2", "Go to your answer"],
+        ["Arrow keys in the text", "Pick a word. Hold Shift to pick more"], ["Enter or " + ALT + " + H", "Open the highlighter for the picked words"],
         ["1 to 4, or N", "In the highlighter: choose a style, or add a note"]
       ]);
     });
@@ -411,6 +418,8 @@
       practice ? btn("Start writing now", "", function () { skipped = true; T.finishReading(); tick(); setTab("write"); var ed = qPanes[qs[at].q.id].editor; if (ed && !COARSE) ed.focus(); }) : null);
     var fsNotice = el("div", { class: "st-banner st-warn", hidden: true },
       el("p", { text: "You are not in full screen. Your teacher can see this." }), btn("Return to full screen", "", enterFull));
+    var sharing = false, shareNotice = el("div", { class: "st-banner st-warn", hidden: true },
+      el("p", { text: "Another app is beside your exam. Close it so that the exam fills the screen. Your teacher can see this." }));
 
     /* work area */
     function makeTab(name, label) {
@@ -442,7 +451,7 @@
 
     var paper = el("main", { class: "st-area" }, tabs, workRow, review);
     var pauseBox = el("div", { class: "st-cover", hidden: true, role: "region", "aria-label": "Paused", tabindex: "-1" });
-    var root = el("div", { class: "st-exam" }, top, banner, fsNotice, paper, bottom, pauseBox);
+    var root = el("div", { class: "st-exam" }, top, banner, fsNotice, shareNotice, paper, bottom, pauseBox);
 
     /* tools */
     var splitter = Exam.tools.splitter({ handle: handle, container: workRow, start: src, end: write, onChange: function (mode, ratio) {
@@ -769,7 +778,7 @@
       });
       navBox.appendChild(el("p", { class: "st-key", "aria-hidden": "true" },
         el("span", {}, el("i", { class: "st-cell done" }), "Answered"), el("span", {}, el("i", { class: "st-cell" }), "Not answered"),
-        el("span", {}, el("i", { class: "st-cell" }, icon("flag")), "Flagged")));
+        el("span", {}, el("i", { class: "st-cell flagged" }, icon("flag")), "Flagged")));
       navBox.appendChild(btn("Go to review page", "st-wide", openReview));
     }
 
@@ -835,6 +844,19 @@
       planner.setReadOnly(!open);
       drawReview();
     }
+    // Split View on an iPad, split screen on Android. Looked at a moment later, because turning the tablet passes through odd sizes.
+    var shareTimer = 0;
+    function drawShare() {
+      clearTimeout(shareTimer);
+      shareTimer = setTimeout(function () {
+        if (!ui || practice) return;
+        var on = D.shared();
+        if (on === sharing) return;
+        sharing = on;
+        shareNotice.hidden = !on;
+        if (on) document.dispatchEvent(new CustomEvent("exam:event", { detail: { type: "screen_shared", detail: "" } }));
+      }, 800);
+    }
     function drawNotice() {
       fsNotice.hidden = practice || !fsPossible() || !!fsElement();
       if (fullBtn) fullBtn.lastChild.textContent = fsElement() ? "Exit full" : "Full screen";
@@ -857,7 +879,7 @@
         closeMenu();
         toolsOff();
       }
-      [top, banner, fsNotice, paper, bottom].forEach(function (n) { n.inert = on; });
+      [top, banner, fsNotice, shareNotice, paper, bottom].forEach(function (n) { n.inert = on; }); // .paused does the same in CSS for browsers without inert
       root.classList.toggle("paused", on);
       if (on) {
         pauseBox.replaceChildren(el("h2", { text: "Paused" }),
@@ -908,7 +930,10 @@
       if (finishing || e.defaultPrevented || U.$(".dialog-backdrop")) return;
       if (e.key === "Escape" && pen && !openMenu) setPen("");
       if (e.key === "Escape" && openMenu) { e.preventDefault(); closeMenu(true); return; }
-      if (!e.altKey || e.ctrlKey || e.metaKey || clock().paused) return;
+      if (!e.altKey || (e.ctrlKey && !D.apple) || e.metaKey || clock().paused) return;
+      // On a Mac or an iPad keyboard Option types characters: Option+1 is the Spanish \u00a1 and Option+2 the German closing quote.
+      // While writing they stay characters, and Control+Option does the jump.
+      if (D.apple && !e.ctrlKey && /^Digit/.test(e.code) && e.target.matches && e.target.matches("textarea,input")) return;
       if (e.key === "PageDown") { e.preventDefault(); if (!reviewing) next.click(); }
       else if (e.key === "PageUp") { e.preventDefault(); if (!back.disabled) back.click(); }
       else if (e.code === "Digit1" || e.code === "Digit2") {
@@ -939,6 +964,8 @@
       root.style.height = Math.round(vv.height) + "px";
       typing = !!field && COARSE && (covered > 120 || vv.height < tallest() - 120);
       root.classList.toggle("typing", typing);
+      // Messages at the foot of the page would otherwise sit behind the keyboard.
+      document.documentElement.style.setProperty("--covered", Math.max(0, Math.round(covered - vv.offsetTop)) + "px");
       if (typing && !was) requestAnimationFrame(showField);
     }
     // Android and Firefox shrink the whole page for the keyboard, so compare with the tallest height seen at this width.
@@ -953,7 +980,7 @@
       var box = (f.closest(".st-answer") || f).getBoundingClientRect();
       pane.scrollTop += box.top - pane.getBoundingClientRect().top;
     }
-    function fitSoon() { setTimeout(fit, 60); setTimeout(fit, 350); }
+    function fitSoon() { setTimeout(fit, 60); setTimeout(fit, 350); drawShare(); }
     if (vv) { vv.addEventListener("resize", fit); vv.addEventListener("scroll", fit); tallest(); }
     window.addEventListener("resize", fitSoon); // turning the tablet
     document.addEventListener("focusin", fitSoon);
@@ -977,13 +1004,17 @@
         if (narrow.removeEventListener) narrow.removeEventListener("change", onNarrow);
         annotations.forEach(function (n) { n.destroy(); });
         [reader, planner, splitter].forEach(function (t) { t.destroy(); });
+        clearTimeout(shareTimer);
+        document.documentElement.style.removeProperty("--covered");
         ui = null;
       }
     };
     show("exam", root);
+    document.body.dataset.side = ex.dir === "rtl" ? "rtl" : "ltr";
     if (prefs.split) splitter.set(prefs.split);
     go(at, true);
     drawNotice();
+    drawShare();
     drawSave();
     tick();
     // First sight of the paper: the directions, once.
@@ -1079,7 +1110,11 @@
   function showDone(status) {
     closeDialogs();
     if (guard) guard.stop();
+    letGo();
     var timeup = finishing === "time" || status === "timeup";
+    // The next student on a shared device must find nothing of this one. The transport removes the stored copy itself.
+    var unsent = !practice && net.rev > net.savedRev;
+    if (!practice && !unsent) Exam.editor.forgetClips(true);
     finishing = "done";
     if (ui) ui.destroy();
     var ex = exam(), all = ex ? questions(ex) : [];
@@ -1114,6 +1149,7 @@
     show("done", page("st-narrow",
       heading(!ex ? "The exam has ended" : practice ? "Practice finished" : timeup ? "Time is up" : "Exam submitted"),
       el("p", { class: "st-lead", role: "status", text: lead }),
+      unsent ? el("p", { class: "st-problem", text: "Your last changes have not been confirmed by the exam server. They are still on this device and will be sent when possible. Tell your teacher before you leave." }) : null,
       score.count ? el("p", { class: "st-score" }, el("strong", { text: score.correct + " of " + score.count }), " multiple-choice answers correct") : null,
       list.length ? rows : ex ? el("p", { class: "st-problem", text: "No question was chosen." }) : null, actions), "h1");
   }
@@ -1121,18 +1157,24 @@
   // Back to the first page with nothing left of this attempt. Work the server has not confirmed is set aside by the transport.
   function restart() {
     clearInterval(ticker);
+    letGo();
     finishing = finishing || "done";
     if (guard) guard.stop();
     if (ui) ui.destroy();
+    var online = net.connection !== "offline";
     T.stop();
     T.clearDevice();
-    Exam.editor.forgetClips();
+    Exam.editor.forgetClips(!practice);
     view = work = null;
     net = {};
     finishing = "";
     delete prefs.at;
+    if (!practice) prefs = {}; // text size, colours and layout were this student's own
     savePrefs();
-    if (practice) showPapers(); else showJoin();
+    if (practice) { showPapers(); return; }
+    showJoin();
+    // A fresh page also empties the browser's undo list. Not while offline, when it could not load, or while work is waiting.
+    if (online && !T.kept().length) location.replace(location.pathname);
   }
   function leavePractice() {
     U.dialog({ title: "Leave this practice?", body: "Your answers to this paper will be cleared from this device.",
@@ -1145,10 +1187,11 @@
     if (screen === "moved") return;
     closeDialogs();
     if (guard) guard.stop();
+    letGo();
     finishing = "moved";
     if (ui) ui.destroy();
     clearInterval(ticker);
-    var tab = e.reason === "tab", actions = el("div", { class: "st-actions" });
+    var what = practice ? "practice" : "exam", tab = e.reason === "tab", actions = el("div", { class: "st-actions" });
     if (exam()) copyButtons(actions);
     if (!tab) {
       actions.appendChild(btn("Join again", "primary", function () {
@@ -1156,8 +1199,8 @@
           actions: [{ label: "Stay here", value: false }, { label: "Join again", value: true, primary: true }] }).then(function (ok) { if (ok) restart(); });
       }));
     }
-    show("moved", page("st-narrow", heading("Your exam is open somewhere else"),
-      el("p", { class: "st-lead", text: tab ? "Your exam is now open in another tab on this device. Carry on there and close this one."
+    show("moved", page("st-narrow", heading("Your " + what + " is open somewhere else"),
+      el("p", { class: "st-lead", text: tab ? "Your " + what + " is now open in another tab on this device. Carry on there and close this one."
         : "Your exam was opened on another device, so this one has stopped saving to the server. If that is a mistake, tell your teacher." }),
       exam() ? el("p", { text: "The work you did here is still on this device." }) : null, actions), "h1");
   }
@@ -1165,6 +1208,11 @@
   /* ---------- flow ---------- */
 
   function savePrefs() { U.store.set("exam-room:prefs", prefs); }
+  function letGo() { backHold.off(); awake.off(); }
+  function onBack() {
+    if (practice) U.toast("You are still in your practice. To leave, choose Pause, then Leave this practice.");
+    else U.toast(exam() ? "You are still in your exam. Submit it when you have finished." : "You have joined. Stay on this page until the exam starts.");
+  }
 
   function begin(v) {
     view = v;
@@ -1175,6 +1223,8 @@
     if (screen === "moved") return;
     clearInterval(ticker);
     ticker = setInterval(function () { if (ui) ui.tick(); else if (screen === "lobby") route(); }, 250);
+    backHold.on();
+    awake.on();
     route();
   }
 
@@ -1192,6 +1242,7 @@
 
   function onError(e) {
     if (e.code === "moved") { showMoved(e); return; }
+    if (e.code === "stale") { if (guard) guard.stop(); location.reload(); return; }
     if (e.code === "storage") { net.stored = false; if (ui) ui.drawSave(); }
     if (e.code !== "submit") U.toast(e.message, { kind: "error" }); // a refused submit is reported by finish()
   }
@@ -1222,10 +1273,9 @@
 
   function boot() {
     app = document.getElementById("app");
-    if (!app.replaceChildren || !window.PointerEvent || !(window.CSS && CSS.supports && CSS.supports("inset", "0"))) {
-      app.textContent = "This browser is too old for Exam Room. Update the device (iPadOS 15 or later) or use another one.";
-      return;
-    }
+    if (Exam.unsupported) return; // support.js has explained why
+    backHold = D.holdBack(onBack);
+    awake = D.keepAwake();
     practice = document.body.dataset.mode === "practice";
     prefs = U.store.get("exam-room:prefs", {}) || {};
     if (prefs.look && prefs.look !== "light") document.documentElement.dataset.look = prefs.look;

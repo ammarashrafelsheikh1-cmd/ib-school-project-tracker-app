@@ -14,6 +14,7 @@
   var KEY_KEPT = "exam-room:kept";      // unsent work of earlier students on a shared device
   var KEY_TAB = "exam-room:tab";        // which tab is in charge
   var KEY_PRACTICE = "exam-room:practice";
+  var KEY_PRACTICE_TAB = "exam-room:practice:tab";
   var KEY_PRACTICE_EXAM = "exam-room:practice:exam";
 
   var SYNC_MS = 5000, LOBBY_MS = 3000, EDIT_MS = 1000, MAX_BACKOFF = 10000, TIMEOUT_MS = 12000;
@@ -106,6 +107,12 @@
     return util.store.set(KEY_KEPT, list);
   }
 
+  // What is still waiting on this device, for the join page to mention. Never the writing itself.
+  function keptList() {
+    return util.store.get(KEY_KEPT, []).filter(function (k) { return k.at > Date.now() - KEEP_DAYS * 864e5; })
+      .map(function (k) { return { number: k.number, refused: !!k.refused }; });
+  }
+
   var sendingKept = false;
   function sendKept() {
     var limit = Date.now() - KEEP_DAYS * 864e5;
@@ -122,7 +129,7 @@
       var rest = [];
       util.store.get(KEY_KEPT, []).forEach(function (k) {
         if (k.sitId === next.sitId && k.rev === next.rev && k.at === next.at) {
-          if (ok(r)) return;
+          if ((ok(r) && !(r.data.savedRev < next.rev)) || r.data.kept === true) return;
           k.refused = true;
         }
         rest.push(k);
@@ -343,8 +350,9 @@
     function refused(status, data, sent, submitting) {
       if (status === 401) return isMoved(data.code === "moved" ? "device" : "bad_token");
       if (data.code === "submitted") {
-        // The server closed this sitting. Anything it did not take stays on the device.
+        // The server closed this sitting. It sets late work aside for the teacher; anything it did not take stays on the device.
         connection = "online";
+        if (data.kept === true && sent.work) rec.savedRev = sent.rev;
         submitted(data);
         return;
       }
@@ -444,6 +452,16 @@
     function onStorage(e) {
       if (e.key === KEY_TAB && e.newValue && e.newValue !== JSON.stringify(tabId) && running && !moved) isMoved("tab");
     }
+    // Safari keeps a page in memory when the student goes somewhere else, and brings it back as it was. If the exam was
+    // opened again in the meantime, this copy is old and must not save over the newer work.
+    function onShow(e) {
+      if (e.persisted && running && !moved && util.store.get(KEY_TAB, tabId) !== tabId) {
+        halt();
+        report("stale", "");
+        return;
+      }
+      wake();
+    }
     function onHide() {
       if (!running || moved) return;
       if (!frozen) capture();
@@ -465,7 +483,7 @@
       clearInterval(ticker);
       window.removeEventListener("storage", onStorage);
       window.removeEventListener("pagehide", onHide);
-      window.removeEventListener("pageshow", wake);
+      window.removeEventListener("pageshow", onShow);
       window.removeEventListener("online", wake);
       document.removeEventListener("visibilitychange", onVisibility);
     }
@@ -607,7 +625,7 @@
       }
       window.addEventListener("storage", onStorage);
       window.addEventListener("pagehide", onHide);
-      window.addEventListener("pageshow", wake);
+      window.addEventListener("pageshow", onShow);
       window.addEventListener("online", wake);
       document.addEventListener("visibilitychange", onVisibility);
       ticker = setInterval(tick, 250);
@@ -675,7 +693,7 @@
 
     return {
       mode: "server", join: join, resume: resume, start: start, touch: touch, event: event, submit: submit, clock: clock,
-      stop: stop, clearDevice: clearDevice, rev: function () { return rec ? rec.rev : 0; }
+      stop: stop, clearDevice: clearDevice, kept: keptList, rev: function () { return rec ? rec.rev : 0; }
     };
   }
 
@@ -684,7 +702,7 @@
   function local(exams) {
     var rec = null, exam = null, callbacks = null, running = false, ticker = null, slow = 0;
     var runAt = null;      // performance time since which rec.elapsed is growing; null while the clock stands still
-    var warned = false, lastKey = "";
+    var warned = false, lastKey = "", tabId = util.uid();
 
     function readingMs() { return (Number(exam.readingMinutes) || 0) * 60000; }
     function elapsed() { return rec.elapsed + (runAt === null ? 0 : performance.now() - runAt); }
@@ -750,6 +768,19 @@
       if (++slow % 20 === 0 && rec.status === "active") { capture(); persist(); }
     }
     function onHide() { if (rec && running) { if (rec.status === "active") capture(); persist(); } }
+    // Two tabs with the same practice would save over each other: the newest one carries on, as in an exam.
+    function onStorage(e) {
+      if (e.key !== KEY_PRACTICE_TAB || !e.newValue || e.newValue === JSON.stringify(tabId) || !running) return;
+      halt();
+      rec = null;
+      callbacks.onError({ code: "moved", reason: "tab", message: "This practice is now open in another tab on this device." });
+    }
+    function onShow(e) {
+      if (!e.persisted || !running || util.store.get(KEY_PRACTICE_TAB, tabId) === tabId) return;
+      halt();
+      rec = null;
+      callbacks.onError({ code: "stale", message: "" });
+    }
 
     function getJson(path) {
       return request("GET", path).then(function (r) {
@@ -807,6 +838,9 @@
       callbacks = { getWork: cb.getWork, getRev: cb.getRev, onState: cb.onState || noop, onError: cb.onError || noop };
       if (rec.status !== "active") return emit();
       running = true;
+      util.store.set(KEY_PRACTICE_TAB, tabId);
+      window.addEventListener("storage", onStorage);
+      window.addEventListener("pageshow", onShow);
       go();
       ticker = setInterval(tick, 250);
       window.addEventListener("pagehide", onHide);
@@ -817,6 +851,8 @@
       if (rec) hold();
       running = false;
       clearInterval(ticker);
+      window.removeEventListener("storage", onStorage);
+      window.removeEventListener("pageshow", onShow);
       window.removeEventListener("pagehide", onHide);
       document.removeEventListener("visibilitychange", onHide);
     }

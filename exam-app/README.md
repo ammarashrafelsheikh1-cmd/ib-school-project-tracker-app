@@ -112,8 +112,18 @@ iPad settings or by IT staff: a web page can ask for the first two to be off but
 A keyboard makes a long paper much easier on a tablet. Students who will write in Arabic need the Arabic keyboard added
 in the device settings before the exam.
 
+When a student has submitted and the server has confirmed it, their work, name and settings are removed from the device, so
+the next student finds nothing. Practice answers stay until someone chooses another paper. If exam work could not be sent,
+it stays on the device and the join page says so. Safari may delete stored data after about seven days without a visit, so
+bring such a device back to the school wifi the same day.
+
+The log also notes another app beside the exam on a tablet, and a long passage arriving in one step. Dictation and
+handwriting with a pencil cause the second one too. Look Up and Translate in the iPad's text menu can only be turned off by
+IT staff.
+
 The app has been tested in the engines behind Chrome, Edge, Safari and Firefox on a computer, and with simulated touch
-tablets. It has not been tested on a physical iPad or Android tablet, so try one of each kind you will use.
+tablets. It has not been tested on a physical iPad or Android tablet, so go through [DEVICE-CHECK.md](DEVICE-CHECK.md) on one
+of each kind you will use. It takes five minutes.
 
 ## What it cannot do
 
@@ -147,4 +157,6 @@ node --test "test/*.test.js"
 ```
 
 `api.test.js` checks the server. `e2e.test.js` drives a real browser and needs
-[Playwright](https://playwright.dev). It is skipped if Playwright is not installed.
+[Playwright](https://playwright.dev). It is skipped if Playwright is not installed. `engines.test.js` walks through the
+app in WebKit and Firefox over WebDriver, and skips an engine that is missing. Give paths with `WEBKIT_DRIVER`,
+`WEBKIT_BROWSER`, `GECKODRIVER` and `FIREFOX`.
