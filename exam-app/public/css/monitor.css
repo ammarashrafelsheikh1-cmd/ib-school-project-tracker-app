@@ -1,7 +1,7 @@
 /* Teacher sessions: list, live monitor, marking, projector view, print. */
 
 .mo-page { display: block; }
-.mo-h1 { font-size: 1.625rem; overflow-wrap: anywhere; }
+.mo-h1 { font-size: 1.625rem; overflow-wrap: break-word; overflow-wrap: anywhere; }
 .mo-h1:focus, .mo-h2:focus { outline: none; }
 .mo-h2 { font-size: 1.125rem; margin-block-end: .6rem; }
 .mo-note { color: var(--muted); font-size: .9375rem; max-width: 70ch; }
@@ -27,7 +27,7 @@
 .mo-table tbody tr:hover { background: var(--panel); }
 .mo-table .mo-end { text-align: end; white-space: nowrap; }
 .mo-num, .mo-clock, .mo-score, .mo-beam-clock { font-variant-numeric: tabular-nums; }
-.mo-namelink { padding: 0; border: 0; background: none; color: var(--brand); font-weight: 600; text-align: start; text-decoration: none; overflow-wrap: anywhere; cursor: pointer; }
+.mo-namelink { padding: 0; border: 0; background: none; color: var(--brand); font-weight: 600; text-align: start; text-decoration: none; overflow-wrap: break-word; overflow-wrap: anywhere; cursor: pointer; }
 .mo-namelink:hover { text-decoration: underline; }
 .mo-list th[scope="row"] { min-width: 12rem; }
 .mo-list td:nth-child(2), .mo-list td:nth-child(3) { white-space: nowrap; }
@@ -55,7 +55,7 @@
 .mo-join { display: grid; justify-items: start; }
 .mo-code { font: 700 2.5rem/1.15 ui-monospace, Consolas, monospace; letter-spacing: .08em; }
 .mo-ended .mo-code { color: var(--muted); }
-.mo-address { overflow-wrap: anywhere; }
+.mo-address { overflow-wrap: break-word; overflow-wrap: anywhere; }
 .mo-showcode { margin-block-start: .75rem; }
 .mo-time { display: grid; justify-items: start; }
 .mo-phase { color: var(--muted); font-size: .875rem; font-weight: 600; }
@@ -93,7 +93,7 @@
 .mo-prompt { margin-block: .25rem 1rem; }
 .mo-prompt, .mo-source, .mo-answer, .mo-plan, .mo-options, .mo-sheet-prompt, .mo-sheet-answer { font-family: var(--font-read); font-size: 1.0625rem; line-height: 1.6; }
 .mo-page :lang(ar), .mo-print :lang(ar) { font-family: var(--font-arabic); line-height: 1.9; }
-.mo-answer, .mo-plan { white-space: pre-wrap; overflow-wrap: anywhere; unicode-bidi: isolate; }
+.mo-answer, .mo-plan { white-space: pre-wrap; overflow-wrap: break-word; overflow-wrap: anywhere; unicode-bidi: isolate; }
 .mo-answer { margin-block: .35rem; padding: .9rem 1rem; border: 1px solid var(--line); border-radius: var(--radius); }
 .mo-blank { color: var(--muted); font-family: var(--font-ui); }
 .mo-options { margin-block: .35rem; list-style: upper-alpha; }
@@ -132,14 +132,15 @@
 }
 
 /* Projector view: sized from the viewport so it is legible from the back of a room */
-.mo-beam { width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; padding: 1.5rem 2rem; border: 0; background: var(--bg); color: var(--ink); text-align: center; }
+.mo-beam { position: fixed; inset: 0; z-index: 1000; width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; padding: 1.5rem 2rem; border: 0; background: var(--bg); color: var(--ink); text-align: center; }
+.mo-beam:not([open]) { display: none; }
 .mo-beam[open] { display: flex; flex-direction: column; }
 .mo-beam::backdrop { background: var(--bg); }
 .mo-beam-bar { display: flex; align-items: center; gap: 1rem; }
 .mo-beam-title { flex: 1; text-align: start; font-size: 1.25rem; font-weight: 600; }
 .mo-beam-bar select { min-height: 44px; padding-inline: .5rem; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--raised); }
 .mo-beam-main { flex: 1; display: flex; flex-direction: column; justify-content: center; }
-.mo-beam-where { font-size: min(4vw, 7vh); overflow-wrap: anywhere; }
+.mo-beam-where { font-size: min(4vw, 7vh); overflow-wrap: break-word; overflow-wrap: anywhere; }
 .mo-beam-code { font: 700 min(17vw, 38vh)/1.15 ui-monospace, Consolas, monospace; letter-spacing: .04em; }
 .mo-beam-code span + span { margin-inline-start: .25em; }
 .mo-beam-phase { color: var(--muted); font-size: min(3vw, 5vh); }
@@ -168,7 +169,7 @@
   .mo-sheet-prompt * { font-size: inherit; }
   .mo-sheet article + article { margin-block-start: 6mm; }
   .mo-sheet-prompt img { max-height: 90mm; }
-  .mo-sheet-answer { margin-block: 3mm; font-size: 11.5pt; white-space: pre-wrap; overflow-wrap: anywhere; orphans: 3; widows: 3; }
+  .mo-sheet-answer { margin-block: 3mm; font-size: 11.5pt; white-space: pre-wrap; overflow-wrap: break-word; overflow-wrap: anywhere; orphans: 3; widows: 3; }
   .mo-sheet-mark { font-weight: 700; break-before: avoid; }
   .mo-sheet-comment { margin-block-start: 1mm; padding-inline-start: 4mm; border-inline-start: 1px solid #000; white-space: pre-wrap; }
 }

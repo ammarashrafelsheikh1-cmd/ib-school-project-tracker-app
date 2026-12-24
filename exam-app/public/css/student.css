@@ -86,8 +86,8 @@
 
 [data-screen="exam"] { min-height: 100vh; overflow: hidden; overscroll-behavior: none; }
 /* Messages sit at the foot of the text, clear of the question, the answer being typed and the question list. */
-[data-screen="exam"] .toasts { bottom: 5rem; align-items: flex-start; }
-[data-screen="exam"]:has(.st-work[dir="rtl"]) .toasts { align-items: flex-end; }
+[data-screen="exam"] .toasts { bottom: calc(5rem + var(--covered, 0px)); align-items: flex-start; }
+[data-screen="exam"][data-side="rtl"] .toasts { align-items: flex-end; }
 [data-screen="exam"] .toast { max-width: min(24rem, 38vw); }
 .st-exam { position: fixed; inset: 0; display: flex; flex-direction: column; background: var(--bg); }
 
@@ -123,9 +123,12 @@
 .st-pen { display: grid; justify-items: center; gap: .25rem; min-height: 64px; padding: .375rem 0; border: 1px solid var(--line); border-radius: var(--radius); background: transparent; font-size: .8125rem; }
 .st-pen:hover { border-color: var(--ink); }
 .st-pen span { padding: 0 .375rem; font: 600 1.125rem/1.6 var(--font-read); }
-.st-pen.yellow span, [data-pen="yellow"] .an-root ::selection { background: var(--hl-yellow); }
-.st-pen.blue span, [data-pen="blue"] .an-root ::selection { background: var(--hl-blue); }
-.st-pen.pink span, [data-pen="pink"] .an-root ::selection { background: var(--hl-pink); }
+.st-pen.yellow span { background: var(--hl-yellow); }
+[data-pen="yellow"] .an-root ::selection { background: var(--hl-yellow); }
+.st-pen.blue span { background: var(--hl-blue); }
+[data-pen="blue"] .an-root ::selection { background: var(--hl-blue); }
+.st-pen.pink span { background: var(--hl-pink); }
+[data-pen="pink"] .an-root ::selection { background: var(--hl-pink); }
 .st-pen.underline span { text-decoration: underline 2px; text-underline-offset: 3px; }
 .st-display * + h2 { margin-block-start: 1rem; }
 
@@ -178,6 +181,7 @@
 .st-opt.on .st-letter { border-color: var(--brand); background: var(--brand); color: var(--brand-ink); }
 .st-opt.out .st-opt-text { color: var(--muted); text-decoration: line-through; }
 .st-opt input:focus-visible + .st-letter { outline: 3px solid var(--focus); outline-offset: 2px; }
+@supports not selector(:focus-visible) { .st-opt input:focus + .st-letter { outline: 3px solid var(--focus); outline-offset: 2px; } }
 .st-mc.locked label { cursor: default; }
 .st-cross { display: inline-flex; flex: none; align-items: center; justify-content: center; gap: .375rem; min-width: 7rem; padding: 0 .75rem; border: 0; border-inline-start: 1px solid var(--line); background: transparent; color: var(--muted); font-size: .875rem; }
 .st-cross:hover { color: var(--ink); background: var(--panel); }
@@ -208,7 +212,7 @@ button.st-cell:hover { border-color: var(--ink); }
 .st-key { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin-block: 1rem; color: var(--muted); font-size: .8125rem; }
 .st-key > span { display: inline-flex; align-items: center; gap: .375rem; }
 .st-key .st-cell { width: 16px; height: 16px; }
-.st-key .st-cell:has(.st-icon) { border: 0; }
+.st-key .st-cell.flagged { border: 0; }
 .st-key .st-icon { position: static; width: 16px; height: 16px; padding: 0; }
 
 /* ---------- review and done ---------- */
@@ -238,6 +242,7 @@ button.st-row:hover { background: var(--panel); }
 
 .st-cover { position: absolute; inset: 0; z-index: 900; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .75rem; padding: 2rem; background: var(--bg); text-align: center; }
 .st-cover:focus { outline: 0; }
+.paused > :not(.st-cover) { visibility: hidden; } /* out of reach of the keyboard where inert is missing */
 .st-cover h2 { font-size: 1.75rem; }
 .st-cover p { max-width: 30rem; }
 
