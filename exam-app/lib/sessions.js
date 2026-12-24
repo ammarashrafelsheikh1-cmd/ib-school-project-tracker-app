@@ -5,6 +5,7 @@
 const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
+const { performance } = require('perf_hooks');
 const { HttpError } = require('./http');
 const { clock, elapsed, endedAt } = require('./clock');
 
@@ -21,6 +22,14 @@ const ONLINE_MS = 20000;
 const WRONG_CODES_PER_MINUTE = 60;
 const MAX_LATE_VERSIONS = 200;
 const MAX_ASIDE = 5;
+// One device may add this many students to a session (a class can share one address), so it cannot fill the room.
+const MAX_JOINS_PER_IP = 300;
+// Kept versions of one student's work, in bytes. Ordinary use stays far below; it stops one device filling the disk.
+const HISTORY_BYTES = 40 * 1024 * 1024;
+// Requests per device: a burst, then a steady rate. The app sends about one a second at most.
+const BURST = 120;
+const PER_SECOND = 8;
+const MAX_AT_ONCE = 8;
 
 const STYLES = new Set(['yellow', 'blue', 'pink', 'underline']);
 const NOTABLE = new Set(['left_window', 'fullscreen_exit', 'paste_blocked', 'drop_blocked', 'devtools_key',
@@ -215,7 +224,8 @@ function localTime(ms) {
 
 // ---------- module ----------
 
-function register(router, { store, auth, exams, now = Date.now }) {
+function register(router, { store, auth, exams, now = Date.now, limits = {} }) {
+  const historyBytes = limits.history || HISTORY_BYTES;
   const sessions = new Map(); // id -> room { path, data, sittings: Map, version, saved, running }
   const tokens = new Map(); // token hash -> { room, entry, old }
   const wrongCodes = new Map(); // ip -> [times]
@@ -244,6 +254,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
   function addRoom(data) {
     const room = holder(`sessions/${data.id}/session.json`, data);
     room.sittings = new Map();
+    room.joins = new Map(); // ip -> students added
     room.paper = studentExam(data.exam);
     sessions.set(data.id, room);
     return room;
@@ -251,12 +262,19 @@ function register(router, { store, auth, exams, now = Date.now }) {
   function addSitting(room, data) {
     const entry = holder(`sessions/${room.data.id}/s-${data.id}.json`, data);
     entry.room = room;
+    entry.unwritten = []; // history lines that could not be written yet
     entry.historyPath = `sessions/${room.data.id}/h-${data.id}.jsonl`;
     room.sittings.set(data.id, entry);
     if (data.tokenHash) tokens.set(data.tokenHash, { entry, old: false });
     for (const t of data.oldTokenHashes || []) tokens.set(t, { entry, old: true });
     return entry;
   }
+
+  const newSitting = (room, who) => ({
+    id: newId(), sessionId: room.data.id, name: '', number: '', tokenHash: null, joinedAt: 0, lastSeen: 0,
+    extraPercent: 0, addMinutes: 0, released: false, status: 'active', submittedAt: null,
+    rev: 0, work: emptyWork(room.data.exam), events: [], late: null, marks: {}, lastSaved: null, ...who,
+  });
 
   async function load() {
     for (const id of (await store.list('sessions')) || []) {
@@ -270,7 +288,12 @@ function register(router, { store, auth, exams, now = Date.now }) {
           if (!m) continue;
           try {
             const s = await store.readJson(`sessions/${id}/${f}`, null);
-            if (s) addSitting(room, s);
+            if (!s) continue;
+            if (s.id !== m[1] || typeof s.number !== 'string') { console.error(`sessions/${id}/${f} is not a student's work and was skipped.`); continue; }
+            addSitting(room, {
+              ...newSitting(room, {}), ...s, work: { ...emptyWork(data.exam), ...obj(s.work) },
+              marks: obj(s.marks), events: Array.isArray(s.events) ? s.events : [],
+            });
           } catch (e) { console.error(`Could not read sessions/${id}/${f}: ${e.message}`); }
         }
       } catch (e) { console.error(`Could not read session ${id}: ${e.message}`); }
@@ -302,10 +325,23 @@ function register(router, { store, auth, exams, now = Date.now }) {
 
   // ----- history -----
 
-  async function appendHistory(entry, line) {
+  function appendHistory(entry, line) {
+    const text = JSON.stringify(line);
+    entry.data.histBytes = (entry.data.histBytes || 0) + Buffer.byteLength(text);
+    entry.unwritten.push(text);
+    return writeHistory(entry);
+  }
+  /** Lines that fail, for example on a full disk, stay in memory and are tried again with the next request. */
+  async function writeHistory(entry) {
+    if (!entry.unwritten.length || entry.deleted) return;
+    const lines = entry.unwritten;
+    entry.unwritten = [];
     try {
-      await store.append(entry.historyPath, JSON.stringify(line));
-    } catch (e) { console.error(`Could not write ${entry.historyPath}: ${e.message}`); }
+      await store.append(entry.historyPath, lines.join('\n'));
+    } catch (e) {
+      entry.unwritten = [...lines, ...entry.unwritten];
+      console.error(`Could not write ${entry.historyPath}: ${e.message}`);
+    }
   }
   const version = (rev, work, t, reason) => ({
     t, rev, ...(reason ? { reason } : {}), words: wordsOf(work.answers), answers: work.answers, chosen: work.chosen,
@@ -354,6 +390,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
     const answersChanged = !sameAnswers(work, before);
     const waits = [];
     const hist = s.hist || { at: 0, rev: 0 };
+    const room = (s.histBytes || 0) < historyBytes;
 
     if (answersChanged) {
       const stopped = c.phase === 'ended' ? endedAt(entry.room.data, s, t) : null;
@@ -361,7 +398,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
       const shrunk = textSize(before.answers) - textSize(work.answers) > 200;
       if (late) s.lateSaves = (s.lateSaves || 0) + 1;
       // Keep the version about to be replaced when it is the last one from exam time, or when a lot of text goes.
-      if (s.rev > hist.rev && ((late && s.lateSaves <= MAX_LATE_VERSIONS) || shrunk)) {
+      if (s.rev > hist.rev && ((late && s.lateSaves <= MAX_LATE_VERSIONS && (s.histBytes || 0) < 2 * historyBytes) || (shrunk && room))) {
         waits.push(snapshot(entry, s.lastSaved || t, late ? 'before_late' : undefined));
       }
       if (late) {
@@ -372,7 +409,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
     s.work = work;
     s.rev = body.rev;
     s.lastSaved = t;
-    if (answersChanged && t - hist.at >= HISTORY_EVERY) waits.push(snapshot(entry, t));
+    if (answersChanged && room && t - hist.at >= HISTORY_EVERY) waits.push(snapshot(entry, t));
     return { changed: true, waits };
   }
 
@@ -399,14 +436,32 @@ function register(router, { store, auth, exams, now = Date.now }) {
     if (!hit) throw new HttpError(401, 'bad_token', 'This device is not signed in to an exam. Join again with the code.');
     return hit;
   }
+  /** Slows a device that sends far more than the app does. The app treats 429 as "try again soon" and keeps the work. */
+  function takeTurn(ctx, hit) {
+    const t = performance.now();
+    const p = hit.pace || (hit.pace = { left: BURST, at: t, open: 0 });
+    p.left = Math.min(BURST, p.left + (t - p.at) / 1000 * PER_SECOND);
+    p.at = t;
+    if (!limits.off && (p.left < 1 || p.open >= MAX_AT_ONCE)) {
+      ctx.res.setHeader('Retry-After', '1');
+      throw new HttpError(429, 'too_many_requests', 'This device is sending too much at once. It will try again by itself.');
+    }
+    p.left -= 1;
+    return p;
+  }
   const moved = () => new HttpError(401, 'moved', 'This exam was opened on another device.');
 
   /** Reads the body, then finds the sitting: the token may have changed while the body was arriving. */
   const withKept = (err, kept) => { err.extra = { ...err.extra, kept }; return err; };
   async function studentRequest(ctx) {
     await ready;
-    lookup(ctx);
-    const body = obj(await ctx.json(BODY_LIMIT));
+    const hit = lookup(ctx);
+    const pace = takeTurn(ctx, hit);
+    pace.open++;
+    let body;
+    try { body = obj(await ctx.json(BODY_LIMIT)); } finally { pace.open--; }
+    // Charged afterwards, so work that has arrived is never turned away for its size.
+    pace.left -= Number(ctx.req.headers['content-length'] || 0) / 65536;
     const { entry, old } = lookup(ctx);
     const t = now();
     if (old) {
@@ -445,10 +500,11 @@ function register(router, { store, auth, exams, now = Date.now }) {
     await ready;
     const body = obj(await ctx.json(16 * 1024));
     const t = now();
-    rateLimit(ctx.ip, t);
     const code = String(typeof body.code === 'string' ? body.code : '').normalize('NFKC').toUpperCase().replace(/[^A-Z0-9]/g, '');
     const room = [...sessions.values()].find((r) => r.data.code === code);
     if (!room) {
+      // Only wrong codes are limited: a class shares one address, and one student guessing must not keep the others out.
+      rateLimit(ctx.ip, t);
       wrongCode(ctx.ip, t);
       throw new HttpError(404, 'bad_code', 'No exam has this code. Check it and try again.');
     }
@@ -461,6 +517,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
     const key = numberKey(number);
     let entry = [...room.sittings.values()].find((e) => numberKey(e.data.number) === key);
     let token;
+    let isNew = false;
     if (entry) {
       const s = entry.data;
       if (!s.released) {
@@ -473,21 +530,29 @@ function register(router, { store, auth, exams, now = Date.now }) {
       addEvents(s, [{ t, type: 'rejoined', detail: cleanLine(as, 200) }]);
     } else {
       if (room.sittings.size >= MAX_STUDENTS) throw new HttpError(409, 'session_full', 'This session is full.');
-      entry = addSitting(room, {
-        id: newId(), sessionId: room.data.id, name, number, tokenHash: null, joinedAt: t, lastSeen: t,
-        extraPercent: 0, addMinutes: 0, released: false, status: 'active', submittedAt: null,
-        rev: 0, work: emptyWork(room.data.exam), events: [], late: null, marks: {}, lastSaved: null,
-      });
+      const joins = room.joins.get(ctx.ip) || 0;
+      if (joins >= MAX_JOINS_PER_IP) {
+        throw new HttpError(429, 'too_many_joins', 'Too many students have joined from this device or network. Tell your teacher.');
+      }
+      room.joins.set(ctx.ip, joins + 1);
+      entry = addSitting(room, newSitting(room, { name, number, joinedAt: t, lastSeen: t }));
+      isNew = true;
       token = issueToken(entry);
     }
     const out = { token, sitId: entry.data.id, view: view(entry, t) };
-    await save(entry);
+    try { await save(entry); } catch (e) {
+      // The device never got its token, so the number has to stay free for another try.
+      if (isNew) await drop(entry); else entry.data.released = true;
+      throw e;
+    }
     return out;
   });
 
   router.route('GET', '/api/sit', async (ctx) => {
     await ready;
-    const { entry, old } = lookup(ctx);
+    const hit = lookup(ctx);
+    takeTurn(ctx, hit);
+    const { entry, old } = hit;
     if (old) throw moved();
     const t = now();
     entry.data.lastSeen = t;
@@ -507,7 +572,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
     const added = addEvents(s, cleanEvents(body.events, entry.room.data, t));
     const savedRev = s.rev;
     // A heartbeat writes nothing, but it does retry a write that failed earlier.
-    await Promise.all([...waits, changed || added ? save(entry) : flush(entry)]);
+    await Promise.all([...waits, writeHistory(entry), changed || added ? save(entry) : flush(entry)]);
     const c = refresh(entry, now());
     return { clock: c, status: s.status, savedRev, state: entry.room.data.state, examReady: examReady(entry.room.data) };
   });
@@ -559,7 +624,7 @@ function register(router, { store, auth, exams, now = Date.now }) {
   }
   function full(entry, t) {
     const c = refresh(entry, t);
-    const { tokenHash, oldTokenHashes, hist, aside, lateSaves, ...rest } = entry.data;
+    const { tokenHash, oldTokenHashes, hist, histBytes, aside, lateSaves, ...rest } = entry.data;
     return { ...rest, words: wordsOf(rest.work.answers), marksTotal: marksTotal(entry.room.data, rest), clock: c };
   }
   const inOrder = (room) => [...room.sittings.values()].sort((a, b) =>
@@ -825,7 +890,11 @@ function register(router, { store, auth, exams, now = Date.now }) {
     await Promise.allSettled(all.map(flush));
   }
 
-  return { ready, close };
+  /** Is an exam under way? A session nobody ended stops counting after a day. */
+  const live = (t) => [...sessions.values()].some(({ data: d }) => d.startedAt && d.state !== 'ended'
+    && t - d.startedAt < 24 * 60 * 60000 && (d.pausedAt || clock(d, { extraPercent: 100 }, t).phase !== 'ended'));
+
+  return { ready, close, live };
 }
 
 module.exports = { register, countWords, cleanWork, studentExam, csvCell };

@@ -4,6 +4,9 @@ const os = require('os');
 const path = require('path');
 const { createRouter, serveStatic, HttpError } = require('./lib/http');
 const { createStore } = require('./lib/store');
+const { acquire } = require('./lib/lock');
+const { createAccess } = require('./lib/access');
+const { createTime } = require('./lib/time');
 
 /* Addresses other devices on the school network can use, most likely one first. */
 function lanUrls(host, port) {
@@ -28,17 +31,29 @@ function createApp({
   builtinDir = path.join(__dirname, 'exams'),
   publicDir = path.join(__dirname, 'public'),
   teacherPassword,
-  now = Date.now,
+  now,
   host = '',
+  limits,
+  publicUrl,
+  allowedHosts,
+  teacherLocalOnly, // true or false fixes the setting, undefined leaves it to the teacher
+  onLost = () => {},
 } = {}) {
+  const release = acquire(dataDir, onLost);
   const store = createStore(dataDir);
-  const router = createRouter();
+  const time = now ? null : createTime({ store });
+  if (time) now = time.now;
+  const joinUrls = () => (publicUrl ? [publicUrl.replace(/\/+$/, '')] : ownUrls());
+  const access = createAccess({ store, joinUrls: () => config.joinUrls(), publicUrl, allowedHosts, teacherLocalOnly });
+  const router = createRouter({ check: access.check });
   const server = http.createServer(router.handle);
   // Longer than the 5 second sync interval, so a device keeps one connection for the whole exam.
   server.keepAliveTimeout = 65000;
-  server.headersTimeout = 70000;
+  // A device that starts a request and never finishes it is cut off.
+  server.headersTimeout = 20000;
+  server.requestTimeout = 120000;
 
-  const joinUrls = () => {
+  const ownUrls = () => {
     const address = server.address();
     return lanUrls(host, address && address.port ? address.port : 8080);
   };
@@ -46,9 +61,11 @@ function createApp({
 
   const auth = require('./lib/auth');
   const authApi = { ...auth, ...auth.register(router, { store, config }) };
+  access.register(router, authApi);
   const exams = require('./lib/exams').register(router, { store, auth: authApi, builtinDir });
   const media = require('./lib/media').register(router, { store, auth: authApi });
-  const sessions = require('./lib/sessions').register(router, { store, auth: authApi, exams, now });
+  const sessions = require('./lib/sessions').register(router, { store, auth: authApi, exams, now, limits });
+  if (time) sessions.ready.then(() => time.start(sessions.live));
 
   const sendFile = serveStatic(publicDir);
   const pages = { '/': 'index.html', '/practice': 'practice.html', '/teacher': 'teacher.html' };
@@ -85,13 +102,15 @@ function createApp({
         for (const part of [sessions, media, exams, authApi]) {
           if (part && typeof part.close === 'function') await part.close();
         }
+        if (time) time.close();
         await store.flush();
+        release();
       })();
     }
     return closing;
   }
 
-  return { server, close, store, joinUrls };
+  return { server, close, store, joinUrls, access };
 }
 
 function main() {
@@ -101,11 +120,24 @@ function main() {
     process.exit(1);
   }
   const host = process.env.HOST || '0.0.0.0';
-  const app = createApp({
+  let app;
+  const yes = { 1: true, yes: true, true: true, on: true, 0: false, no: false, false: false, off: false };
+  const options = {
     dataDir: path.resolve(process.env.DATA_DIR || path.join(__dirname, 'data')),
     teacherPassword: process.env.TEACHER_PASSWORD || undefined,
     host,
-  });
+    publicUrl: process.env.PUBLIC_URL || '',
+    allowedHosts: (process.env.ALLOWED_HOSTS || '').split(','),
+    teacherLocalOnly: yes[String(process.env.TEACHER_LOCAL_ONLY || '').toLowerCase()],
+    onLost: () => {
+      console.error('Another Exam Room server has taken over this data folder. This one stops, so that it cannot overwrite newer work.');
+      process.exit(1);
+    },
+  };
+  try { app = createApp(options); } catch (err) {
+    console.error(err.code === 'DATA_IN_USE' ? err.message : `Could not start: ${err.message}`);
+    process.exit(1);
+  }
 
   // An unexpected error in one request must not stop everyone else's exam.
   process.on('uncaughtException', (err) => console.error('Unexpected error:', err));
@@ -127,6 +159,8 @@ function main() {
   for (const signal of ['SIGINT', 'SIGTERM', 'SIGHUP']) process.on(signal, stop);
 
   app.server.on('error', (err) => {
+    // Once it is running, one failed connection must not end the exam for everyone.
+    if (app.server.listening) { console.error('Connection problem:', err.message); return; }
     if (err.code === 'EADDRINUSE') console.error(`Port ${port} is already in use. Set PORT to another number.`);
     else console.error(`Could not start: ${err.message}`);
     app.store.flush().finally(() => process.exit(1));
@@ -137,7 +171,9 @@ function main() {
     console.log(`  Students:  ${first}`);
     for (const url of others) console.log(`         or  ${url}`);
     console.log(`  Practice:  ${first}/practice`);
-    console.log(`  Teacher:   ${first}/teacher`);
+    console.log(app.access.teacherLocalOnly()
+      ? `  Teacher:   http://localhost${port === 80 ? '' : `:${app.server.address().port}`}/teacher (only on this computer)`
+      : `  Teacher:   ${first}/teacher`);
     console.log('Press Ctrl+C to stop.');
   });
 }
