@@ -1,0 +1,52 @@
+{
+  "id": "eng-p1-hl",
+  "title": "Paper 1 practice, higher level",
+  "subject": "English A: Language and Literature",
+  "lang": "en",
+  "dir": "ltr",
+  "readingMinutes": 5,
+  "minutes": 135,
+  "choose": null,
+  "instructions": "This paper has two texts, each with a guiding question.\nWrite an analysis of **both** texts. Each answer is worth 20 marks, so plan to spend about the same time on each.\nDuring reading time you can highlight and make notes, but you cannot type an answer.\nAll people and organisations in the texts are invented.",
+  "practice": true,
+  "parts": [
+    {
+      "id": "p1",
+      "title": "Text 1",
+      "source": "*Opinion column from the weekend edition of a regional newspaper*\n**Closing time on Station Road** · by Ruth Adair\nFor forty-one years, Halloran's Books has kept the same hours, the same bell above the door and, as far as anyone can tell, the same cat. On Saturday it will close. A notice in the window, handwritten in green ink, thanks \"three generations of readers\" and apologises for \"the inconvenience\". The inconvenience. As if the loss of the last bookshop in a town of thirty thousand were a delayed train.\nWe will be told that this is progress. Books are cheaper online, delivered by tomorrow, recommended by an algorithm that knows what we bought last March. All true. But an algorithm has never pressed a novel into a nervous fourteen-year-old's hands and said, \"Trust me. This one.\" Mr Halloran did that for me in 1998. I still have the book. I still have the receipt, folded inside it like a pressed flower.\nA bookshop is not a warehouse with a till. It is one of the few rooms left where you can stand still without being asked to buy something, where a pensioner and a schoolboy can argue about detective fiction, where nobody checks your loyalty card before they say hello. When it goes, the town does not merely lose a shop. It loses a habit of meeting.\nSo, yes, the shelves will be emptied on Saturday. The cat, I am told, has been rehomed. And the rest of us will go home and order something, in two clicks, that arrives in a cardboard box and asks for a five-star review.\nBefore you do, walk down Station Road. Buy one book, any book, at full price. Call it a farewell. Call it a protest. Call it the last time anyone in this town will hand you a story and mean it.",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "essay",
+          "prompt": "Write a guided analysis of this text.\n**How does the writer convey her attitude towards the closure of the bookshop?**",
+          "marks": 20,
+          "criteria": [
+            { "id": "c1", "name": "Understanding the text", "max": 5, "about": "Shows what the text says and suggests, with fitting references to it." },
+            { "id": "c2", "name": "Analysing the writer's choices", "max": 5, "about": "Explains how language, form and layout create effects on the reader." },
+            { "id": "c3", "name": "Structure and focus", "max": 5, "about": "Ideas are in a clear order and stay on the question." },
+            { "id": "c4", "name": "Language", "max": 5, "about": "Writing is clear, accurate and suited to an essay." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Text 2",
+      "source": "*Speech delivered by a young farmer at a national conference on water and agriculture*\nGood morning. My name is Ana Ferreira. I am twenty-six years old, and I am the fourth generation of my family to farm the same two hundred hectares.\nI want to start with my grandfather's hands. They were enormous, cracked like dry riverbeds, and they could tell you whether a field was ready to plant just by holding a fistful of soil. He used to say that soil is a bank account: you can only take out what you have put in.\nFor years, we have been taking out. And now the account is overdrawn.\nLast summer it did not rain for ninety-four days. Ninety-four. We watched our wells drop a metre a month. We sold half the herd at a loss. My father, who has never asked anyone for anything, queued at a council office for an emergency water permit and was told to fill in a form.\nI know what some of you think of farmers. You read that agriculture uses most of this country's fresh water, and you picture us as the problem: wasteful, stubborn, stuck in the past. I understand. I used to think some of it myself.\nBut let me tell you what I see. I see neighbours sharing pumps at midnight. I see sixty-year-old men learning to read soil-moisture data on their phones. I see a generation of young farmers who want to change everything, if you will give us the tools to do it.\nSo here is what I am asking. Fund the drip irrigation. Fund the training. Fund the research into crops that drink less. Not for us, for you, because every meal on every table in this room started in a field like ours.\nWe are not the problem. We are the people who will fix it. Let us.",
+      "questions": [
+        {
+          "id": "q2",
+          "type": "essay",
+          "prompt": "Write a guided analysis of this text.\n**How does the speaker attempt to change the audience's view of farmers?**",
+          "marks": 20,
+          "criteria": [
+            { "id": "c1", "name": "Understanding the text", "max": 5, "about": "Shows what the text says and suggests, with fitting references to it." },
+            { "id": "c2", "name": "Analysing the writer's choices", "max": 5, "about": "Explains how language, form and layout create effects on the reader." },
+            { "id": "c3", "name": "Structure and focus", "max": 5, "about": "Ideas are in a clear order and stay on the question." },
+            { "id": "c4", "name": "Language", "max": 5, "about": "Writing is clear, accurate and suited to an essay." }
+          ]
+        }
+      ]
+    }
+  ]
+}

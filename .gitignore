@@ -7,3 +7,7 @@ __pycache__/
 qbank/out/
 qbank/work/*-out/
 qbank/work/*-out-*/
+
+# exam app: student data and local config
+exam-app/data/
+exam-app/dist/

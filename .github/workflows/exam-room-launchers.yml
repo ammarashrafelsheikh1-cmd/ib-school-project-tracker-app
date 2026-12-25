@@ -1,0 +1,53 @@
+# Starts Exam Room on real Windows and Mac computers the way a teacher does, by running the file they double-click.
+name: Exam Room launchers
+on:
+  push:
+    paths:
+      - 'exam-app/Start Exam Room.*'
+      - 'exam-app/tools/start.js'
+      - '.github/workflows/exam-room-launchers.yml'
+permissions:
+  contents: read
+jobs:
+  start:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    env:
+      NODE_BUILD: v26.15.1
+      EXAM_ROOM_NO_BROWSER: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Double-click, Windows
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          $app = Join-Path $env:RUNNER_TEMP 'My exams (2026)\Exam Room'
+          New-Item -ItemType Directory -Force $app | Out-Null
+          Copy-Item exam-app\* $app -Recurse
+          New-Item -ItemType Directory -Force "$app\node" | Out-Null
+          Invoke-WebRequest "https://nodejs.org/dist/$env:NODE_BUILD/win-x64/node.exe" -OutFile "$app\node\node.exe"
+          $env:PATH = "$env:SystemRoot\System32;$env:SystemRoot"
+          '' | Set-Content empty.txt
+          $p = Start-Process -FilePath "$app\Start Exam Room.bat" -RedirectStandardInput empty.txt -RedirectStandardOutput out.txt -RedirectStandardError err.txt -PassThru
+          $ok = $false
+          foreach ($i in 1..40) { Start-Sleep 1; try { $r = Invoke-WebRequest -UseBasicParsing http://localhost:8080/setup; if ($r.Content -match 'Set up Exam Room') { $ok = $true; break } } catch {} }
+          Get-Content out.txt, err.txt
+          if (-not $ok) { throw 'The setup page did not open.' }
+          if (-not ((Get-Content out.txt -Raw) -match '/setup#key=')) { throw 'The window does not show the address.' }
+          Start-Process -FilePath "$app\Start Exam Room.bat" -RedirectStandardInput empty.txt -RedirectStandardOutput out2.txt -Wait
+          Get-Content out2.txt
+          if (-not ((Get-Content out2.txt -Raw) -match 'already running')) { throw 'A second start did not find the first.' }
+      - name: Double-click, Mac
+        if: runner.os == 'macOS'
+        run: |
+          app="$RUNNER_TEMP/My exams (2026)/Exam Room"; mkdir -p "$app"; cp -R exam-app/. "$app"
+          m=$(uname -m); n=$([ "$m" = arm64 ] && echo arm64 || echo x64); mkdir -p "$app/node/$m"
+          curl -sSf "https://nodejs.org/dist/$NODE_BUILD/node-$NODE_BUILD-darwin-$n.tar.gz" | tar xz -C "$app/node/$m" --strip-components 2 "node-$NODE_BUILD-darwin-$n/bin/node"
+          cd /; env PATH=/usr/bin:/bin "$app/Start Exam Room.command" </dev/null >"$RUNNER_TEMP/out.txt" 2>&1 &
+          for i in $(seq 40); do sleep 1; curl -s localhost:8080/setup | grep -q 'Set up Exam Room' && ok=1 && break; done
+          cat "$RUNNER_TEMP/out.txt"; [ "$ok" = 1 ] && grep -q '/setup#key=' "$RUNNER_TEMP/out.txt"
+          env PATH=/usr/bin:/bin "$app/Start Exam Room.command" </dev/null | grep 'already running'

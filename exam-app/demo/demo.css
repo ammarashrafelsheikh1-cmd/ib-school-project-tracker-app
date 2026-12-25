@@ -1,0 +1,8 @@
+.demo-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1.5rem; padding: .5rem 1.5rem; background: var(--brand); color: var(--bg); font-size: .9375rem; }
+.demo-strip[hidden] { display: none; }
+.demo-strip p { flex: 1 1 24rem; margin: 0; }
+.demo-strip div { display: flex; flex-wrap: wrap; gap: .5rem; }
+.demo-strip button { min-height: 44px; padding: 0 .9rem; border: 1px solid currentColor; border-radius: var(--radius); background: transparent; color: inherit; font: inherit; font-weight: 550; cursor: pointer; }
+.demo-strip button:disabled { opacity: .6; }
+.demo-strip button:focus-visible { outline: 3px solid var(--bg); outline-offset: 2px; }
+.mo-printing .demo-strip { display: none; }

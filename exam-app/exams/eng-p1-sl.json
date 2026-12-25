@@ -1,0 +1,52 @@
+{
+  "id": "eng-p1-sl",
+  "title": "Paper 1 practice, standard level",
+  "subject": "English A: Language and Literature",
+  "lang": "en",
+  "dir": "ltr",
+  "readingMinutes": 5,
+  "minutes": 75,
+  "choose": 1,
+  "instructions": "This paper has two texts, each with a guiding question.\nWrite an analysis of **one** text. Your answer is worth 20 marks.\nUse the reading time to look at both texts before you decide. You can highlight and make notes then, but you cannot type an answer.\nAll people, brands and places in the texts are invented.",
+  "practice": true,
+  "parts": [
+    {
+      "id": "p1",
+      "title": "Text 1",
+      "source": "*Print advertisement in a city lifestyle magazine*\n[Image: Sunrise on a city bridge. A woman in her fifties, wearing a business suit and white trainers, rides an electric bicycle past a long line of stationary cars. Her hair is moving and she is smiling. The drivers behind their windscreens are grey and slightly blurred; she is in sharp focus and warm light.]\nHeadline, top left, in bold white capitals: **OVERTAKE YOUR MONDAY.**\nBody copy: The LUMA City+ glides up hills with a whisper-quiet motor and a battery that lasts the whole week's commute. No fuel. No parking fees. No gym membership required. Just you, the road, and an extra forty minutes every morning that used to belong to traffic.\nCall to action: Test-ride one free this weekend at any LUMA showroom.\nSmall print: Battery range varies with rider weight, terrain and weather conditions. Journey time savings are based on average city-centre routes.\n[Logo, bottom right: a thin crescent moon above the word LUMA.]",
+      "questions": [
+        {
+          "id": "q1",
+          "type": "essay",
+          "prompt": "Write a guided analysis of this text.\n**In what ways does the advertisement use image and text to persuade its audience?**",
+          "marks": 20,
+          "criteria": [
+            { "id": "c1", "name": "Understanding the text", "max": 5, "about": "Shows what the text says and suggests, with fitting references to it." },
+            { "id": "c2", "name": "Analysing the writer's choices", "max": 5, "about": "Explains how language, form and layout create effects on the reader." },
+            { "id": "c3", "name": "Structure and focus", "max": 5, "about": "Ideas are in a clear order and stay on the question." },
+            { "id": "c4", "name": "Language", "max": 5, "about": "Writing is clear, accurate and suited to an essay." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "title": "Text 2",
+      "source": "*Post from a travel blog, \"Solo and Slightly Lost\"*\n**Day 3: In which I lose my map, my pride and (briefly) my sandals** · Posted by Priya · 7 min read\nTravel guides promise that if you wander an old port city alone, you will \"find yourself\". Nobody mentions that you will first have to lose everything else.\nIt started well. I had a paper map (vintage, authentic, deeply impractical), a plan, and the confidence of a woman who had watched four videos about the city on the plane. By ten o'clock the map had blown into the harbour. By eleven I had walked up the same staircase three times. It was a lovely staircase. I could now draw it from memory.\nAt noon a woman of about eighty, in a black dress and spectacular orange slippers, watched me pass her doorway for the fourth time. She said something I did not understand, pointed at my face (red), my feet (blistered) and finally at a plastic chair. I sat. She brought bread, tomatoes, a jug of water and an expression that said, quite clearly, \"Tourists.\"\nWe had no language in common. We managed anyway. She showed me photographs of a son who lives in Canada. I showed her photographs of my cat, which she found unconvincing. When I stood up to leave, she pressed a lemon into my hand, for reasons I still do not understand, and pointed down the hill. Ten minutes later I was at my hostel.\nHere is what the guides get wrong. You do not find yourself when you are lost. You find other people, and they find you, and for an hour you are no longer a visitor but a guest.\nI still have the lemon. It is going a bit soft. I cannot bring myself to throw it away.\n[Below the post: \"Read next: My ultra-light packing list\". Comments (14). Top comment, from Tomas: \"The lemon is the whole story. Don't throw it away!\"]",
+      "questions": [
+        {
+          "id": "q2",
+          "type": "essay",
+          "prompt": "Write a guided analysis of this text.\n**How does the blogger use humour to engage her readers, and to what end?**",
+          "marks": 20,
+          "criteria": [
+            { "id": "c1", "name": "Understanding the text", "max": 5, "about": "Shows what the text says and suggests, with fitting references to it." },
+            { "id": "c2", "name": "Analysing the writer's choices", "max": 5, "about": "Explains how language, form and layout create effects on the reader." },
+            { "id": "c3", "name": "Structure and focus", "max": 5, "about": "Ideas are in a clear order and stay on the question." },
+            { "id": "c4", "name": "Language", "max": 5, "about": "Writing is clear, accurate and suited to an essay." }
+          ]
+        }
+      ]
+    }
+  ]
+}
